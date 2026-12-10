@@ -1,0 +1,21 @@
+﻿tp,way_id,highway,railway,construction,proposed,proposal,cap,trang_thai,name,ref,dai_m
+dn,816271921,,proposed,,rail,,duong_sat,quy hoạch,Đường sắt cao tốc Bắc - Nam,,1926.046187779948
+dn,816271926,,proposed,,platform,,duong_sat,quy hoạch,,,823.5274806346958
+hcm,1124624511,,proposed,,rail,,duong_sat,quy hoạch,Đường sắt cao tốc Bắc - Nam,,58844.030304150154
+hcm,1180696085,construction,,motorway_link,,,motorway,đang xây,N5.1,,652.5965200646906
+hcm,876314845,construction,,trunk,,,trunk,đang xây,Võ Văn Kiệt,,2346.32766783498
+hcm,1469974337,construction,,primary,,,primary,đang xây,Đường song hành Vành đai 3 Thành phố Hồ Chí Minh,,257.13291164801774
+hcm,1182378919,proposed,,,motorway_link,,motorway,quy hoạch,,,347.41594982839706
+hcm,1413516773,construction,,trunk,,,trunk,đang xây,,,34.44587973551033
+hcm,1409418682,construction,,primary,,,primary,đang xây,Dự án hầm chui Ngã tư Bình Phước,,356.81796943115074
+hcm,495445629,,construction,subway,,,duong_sat,đang xây,HCMC Metro Tuyến 2 (Phân đoạn Bến Thành - Tham Lương),L2,8740.362743310889
+hcm,1557378504,,proposed,,subway,,duong_sat,quy hoạch,HCMC Metro Tuyến 6 (Phân đoạn Phú Hữu - Sân bay Tân Sơn Nhất),L6,4264.512094112955
+hcm,1415315628,construction,,primary,,,primary,đang xây,Đường song hành vành đai 3 Thành phố Hồ Chí Minh,,556.5392859849875
+hcm,1182385574,construction,,motorway_link,,,motorway,đang xây,N5.2,,273.32637030510034
+hcm,1182378920,proposed,,,motorway_link,,motorway,quy hoạch,Hầm chui Long Trường,,148.90972999371894
+hcm,1493541945,construction,,motorway_link,,,motorway,đang xây,N1.1,,408.82790691009814
+hcm,1187071470,construction,,motorway,,,motorway,đang xây,Đường cao tốc Thành phố Hồ Chí Minh - Mộc Bài,CT.31,49236.37449386646
+hcm,1460163108,construction,,primary,,,primary,đang xây,Cầu Nguyễn Khoái,,1030.397835155273
+hcm,1451927775,,proposed,,,,duong_sat,quy hoạch,,,94.05933823079239
+hcm,1569772056,construction,,primary,,,primary,đang xây,Đường song hành Vành đai 3 Thành phố Hồ Chí Minh,,1156.6028538799628
+hcm,1569772047,construction,,primary,,,primary,đang xây,,,295.06969287169005

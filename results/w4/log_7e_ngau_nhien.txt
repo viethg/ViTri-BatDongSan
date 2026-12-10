@@ -1,0 +1,17 @@
+
+===== 2026-11-26 14:01 | 7e − v7 chia ngẫu nhiên (điểm 365) | commit cd7bdc670a7adcc0533ee359678039073bbcf3f7+sua_chua_commit =====
+Kho đếm phần CV: 43,187 văn bản × 49,621 cụm (40 giây)
+Kiểm (i): điểm Ridge fold 0 s42 bằng cách mới, lệch lớn nhất so với điểm 7e đã lưu 0.00e+00
+  fold 0: xong (88 giây)
+  fold 1: xong (175 giây)
+  fold 2: xong (273 giây)
+  fold 3: xong (379 giây)
+  fold 4: xong (477 giây)
+Kiểm (ii): v6 chạy lại lệch lớn nhất so với OOF v6 đã lưu ở kịch bản này 0.00e+00
+Không có OOF v7 đã lưu ở kịch bản chia ngẫu nhiên; v7 chạy mới ở đây.
+R²: v6 0.8890 | v7 0.8875 | 7e 0.8972
+7e − v7 (chia ngẫu nhiên): ΔR² +0.0097 [+0.0080; +0.0116] | kịch bản chính +0,0179 [+0,0134; +0,0233] | ΔMdAPE -0.26 [-0.39; -0.12] | ΔMAE -0.81 [-1.00; -0.64] | ΔPPE10 +0.89 [+0.42; +1.37] | ΔPPE20 +1.57 [+1.16; +2.00] → SAI giả thuyết (ΔR² > +0,009)
+  v7: giữa 0.0028 [0.0017; 0.0042] | trong 0.1096 [0.0999; 0.1213] | phần giữa 2.5%
+  7e: giữa 0.0015 [0.0005; 0.0025] | trong 0.1013 [0.0925; 0.1120] | phần giữa 1.4%
+  7e − v7: Δgiữa -0.0014 [-0.0019; -0.0009] | Δtrong -0.0083 [-0.0102; -0.0066] (kịch bản chính: Δgiữa −0,0119, Δtrong −0,0060)
+Kết thúc 14:10

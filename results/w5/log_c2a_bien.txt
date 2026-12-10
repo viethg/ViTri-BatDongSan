@@ -1,0 +1,44 @@
+===== w5 đợt 2 mục 1: biến (2026-12-05 10:48) =====
+  nguồn: data/processed/w5/df_cc_b0b.parquet md5 a938b43155983dedacefe74d69b996a4; data/processed/w5/dac_diem_regex.parquet md5 ca9bb89a2267b4b5fe2590a587212988; data/labels/w5/chu_dau_tu_top200.csv md5 8fe60d135508dac54fe30517cb3c82d4; data/labels/w5/khu_du_an.csv md5 6153468bcc5928c160a20a1cb72e868a; results/w5/c1a_vi_tri_du_an.csv md5 f99d7df1d04aa6fc41fe3a3b9e5a7ebf
+  script md5 1703e5d25afa53a60c4afd2494a8fa41
+  tin kham_pha + kiem_chung: 147,405; có dự án: 134,075 (loại 13,330 tin không có dự án)
+
+--- (a) Độ phủ đặc điểm regex, phần kham_pha (72,101 tin có dự án) ---
+  noi_that    Hà Nội      : khong_ro: 17,029 (42.2%); day_du: 16,972 (42.1%); co_ban: 3,423 (8.5%); cao_cap: 2,721 (6.7%); tho: 169 (0.4%) | dự án có ≥ 2 mức (không tính khong_ro): 307 / 369
+  noi_that    Hồ Chí Minh : khong_ro: 18,667 (58.7%); day_du: 7,367 (23.2%); co_ban: 3,292 (10.4%); cao_cap: 2,114 (6.7%); tho: 347 (1.1%) | dự án có ≥ 2 mức (không tính khong_ro): 258 / 340
+  so_hong     Hà Nội      : khong_ro: 22,189 (55.0%); co_so: 17,090 (42.4%); hdmb: 867 (2.2%); cho_so: 168 (0.4%) | dự án có ≥ 2 mức (không tính khong_ro): 111 / 369
+  so_hong     Hồ Chí Minh : khong_ro: 20,128 (63.3%); co_so: 10,460 (32.9%); hdmb: 869 (2.7%); cho_so: 330 (1.0%) | dự án có ≥ 2 mức (không tính khong_ro): 115 / 340
+  nguoi_dang  Hà Nội      : khong_ro: 22,798 (56.6%); ban_lai: 14,636 (36.3%); chu_dau_tu: 2,880 (7.1%) | dự án có ≥ 2 mức (không tính khong_ro): 179 / 369
+  nguoi_dang  Hồ Chí Minh : khong_ro: 20,523 (64.6%); ban_lai: 7,273 (22.9%); chu_dau_tu: 3,991 (12.6%) | dự án có ≥ 2 mức (không tính khong_ro): 162 / 340
+  uu_dai      Hà Nội      : khong: 37,635 (93.4%); co: 2,679 (6.6%) | dự án có ≥ 2 mức (không tính khong_ro): 237 / 369
+  uu_dai      Hồ Chí Minh : khong: 28,042 (88.2%); co: 3,745 (11.8%) | dự án có ≥ 2 mức (không tính khong_ro): 217 / 340
+  tinh_trang  Hà Nội      : khong_ro: 34,628 (85.9%); da_ban_giao: 5,108 (12.7%); dang_xay: 578 (1.4%) | dự án có ≥ 2 mức (không tính khong_ro): 87 / 369
+  tinh_trang  Hồ Chí Minh : khong_ro: 26,690 (84.0%); da_ban_giao: 4,779 (15.0%); dang_xay: 318 (1.0%) | dự án có ≥ 2 mức (không tính khong_ro): 38 / 340
+  chiet_khau_pct Hà Nội      : có số 919 tin (2.3%), trung vị 11.5%
+  chiet_khau_pct Hồ Chí Minh : có số 1,253 tin (3.9%), trung vị 12.5%
+
+  Dự án (kham_pha + kiem_chung): 1,354 ({'Hà Nội': 721, 'Hồ Chí Minh': 633})
+
+--- (b) Chủ đầu tư: bảng 200 dự án; dùng cho B3 (tin cậy cao/vừa, một chủ đầu tư, lớn/vừa/nhỏ): 158 (lớn 90, vừa 57, nhỏ 11); loại: tin cậy thấp 32, nhiều chủ đầu tư 14, nhà nước / không rõ 30 (có chồng lấn)
+  Hà Nội      : B3 dùng được 73 dự án (29,723 tin; lớn 35, vừa/nhỏ 38); V 24 dự án (9,547 tin), trong đó có trong B3 17
+  Hồ Chí Minh : B3 dùng được 63 dự án (25,960 tin; lớn 40, vừa/nhỏ 23); V 12 dự án (6,040 tin), trong đó có trong B3 8
+
+--- (d) Khu lớn ---
+  Hà Nội      : dai_do_thi (khu ≥ 3 dự án) 110 / 721 dự án (16,226 tin); vùng khớp OSM > 0 và tọa độ chính xác: 330 dự án, diện tích trung vị 0.0042 km², phân vị 10/90: 0.0011 / 0.1012
+  Hồ Chí Minh : dai_do_thi (khu ≥ 3 dự án) 59 / 633 dự án (10,122 tin); vùng khớp OSM > 0 và tọa độ chính xác: 335 dự án, diện tích trung vị 0.0044 km², phân vị 10/90: 0.0011 / 0.0326
+  tương quan log diện tích vùng với dai_do_thi (dự án có vùng): 0.211
+
+--- (c) Loại hình theo dự án (tên dự án khớp, hoặc ≥ 30% tin khớp trong tiêu đề + mô tả; kham_pha + kiem_chung, chỉ văn bản) ---
+  noxh     Hà Nội      : 22 dự án có cờ (436 tin; theo tên 9); tin khớp từ khóa 274; dự án có ≥ 1 tin khớp 60
+  noxh     Hồ Chí Minh : 12 dự án có cờ (186 tin; theo tên 3); tin khớp từ khóa 148; dự án có ≥ 1 tin khớp 27
+  tap_the  Hà Nội      : 2 dự án có cờ (4 tin; theo tên 0); tin khớp từ khóa 49; dự án có ≥ 1 tin khớp 37
+  tap_the  Hồ Chí Minh : 0 dự án có cờ (0 tin; theo tên 0); tin khớp từ khóa 6; dự án có ≥ 1 tin khớp 6
+  nam50    Hà Nội      : 2 dự án có cờ (17 tin; theo tên 0); tin khớp từ khóa 535; dự án có ≥ 1 tin khớp 126
+  nam50    Hồ Chí Minh : 7 dự án có cờ (353 tin; theo tên 0); tin khớp từ khóa 1,528; dự án có ≥ 1 tin khớp 122
+  tdc      Hà Nội      : 2 dự án có cờ (60 tin; theo tên 2); tin khớp từ khóa 78; dự án có ≥ 1 tin khớp 21
+  tdc      Hồ Chí Minh : 1 dự án có cờ (114 tin; theo tên 1); tin khớp từ khóa 44; dự án có ≥ 1 tin khớp 5
+  (tin chứa 'tập thể dục/thao/hình' — đã bỏ trước khi khớp tập thể: 1,522)
+  nam50: 9 dự án có cờ, trong đó 2 dự án mà 3 từ khóa hay gặp nhất chỉ là 'thương mại dịch vụ' (cần soát)
+  dự án có ≥ 2 cờ loại hình: 1
+
+  Ghi results/w5/c2a_bien_du_an.csv (1354 dòng) md5 7516df1e0fb46ebce151e1346bbcbd2b; results/w5/c2a_loai_hinh_du_an.csv (404 dòng) md5 88cb185d74b4349419586befd689de06; results/w5/c2a_do_phu.csv; tổng 12 s

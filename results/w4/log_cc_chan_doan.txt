@@ -1,0 +1,80 @@
+=== D0. Kiểm đường ống ===
+  y so với ln(price_vnd/area/1e6): lệch lớn nhất 0.00e+00
+  giá/m² (triệu): p1 26.7, trung vị 69.2, p99 212.3, nhỏ nhất 0.7, lớn nhất 999.9
+  diện tích (m²): p1 31.0, trung vị 66.0, p99 202.0
+  nhóm dự án nằm ở > 1 fold: 0 / 140
+  Fold dự án s42 (dự đoán đã lưu; mốc tính lại):
+  mốc trung bình         R² -0.0190 [-0.1305; -0.0014] | MdAPE 20.66% | RMSE log 0.4187
+  c0                     R² -0.1086 [-0.3581; +0.0265] | MdAPE 26.52% | RMSE log 0.4367 | − mốc trung bình: -0.0896 [-0.3095; +0.0510]
+  c3                     R² +0.1982 [-0.1646; +0.3965] | MdAPE 18.59% | RMSE log 0.3714 | − mốc trung bình: +0.2172 [-0.1218; +0.4379]
+  c0 chạy lại khớp dự đoán đã lưu: lệch lớn nhất 0.00e+00
+
+=== D1. Chia ngẫu nhiên theo nhóm tài sản (GroupKFold 5, seed 42) ===
+  mốc trung bình         R² -0.0004 [-0.1107; -0.0004] | MdAPE 20.10% | RMSE log 0.4149
+  c0                     R² +0.2859 [+0.1216; +0.3796] | MdAPE 17.40% | RMSE log 0.3505 | − mốc trung bình: +0.2864 [+0.1441; +0.4004]
+  c3                     R² +0.6830 [+0.5216; +0.7833] | MdAPE  8.74% | RMSE log 0.2335 | − mốc trung bình: +0.6834 [+0.5354; +0.8330]
+  c3                     R² +0.6830 [+0.5216; +0.7833] | MdAPE  8.74% | RMSE log 0.2335 | − c0: +0.3971 [+0.3396; +0.4914]
+  Kiểm: nhóm dự án nằm ở > 1 fold trong cách chia này: 70 / 140 (dự án đã thấy khi học)
+
+=== D2. R² trong dự án (nhóm ≥ 2 tin; trừ trung bình nhóm ở y và dự đoán) ===
+  c0, fold dự án       R²_trong -0.4722 [-0.7712; -0.2931] (n 7,782; phương sai y trong dự án = 32.4% tổng)
+  c3, fold dự án       R²_trong -0.0795 [-0.2716; +0.0088] (n 7,782; phương sai y trong dự án = 32.4% tổng)
+  c0, D1 ngẫu nhiên    R²_trong -0.3003 [-0.5243; -0.1760] (n 7,782; phương sai y trong dự án = 32.4% tổng)
+  c3, D1 ngẫu nhiên    R²_trong +0.1064 [+0.0512; +0.1660] (n 7,782; phương sai y trong dự án = 32.4% tổng)
+  v1 nhà đất           R²_trong đơn vị +0.2699 [+0.2493; +0.2898] (n 42,372; phương sai y trong đơn vị = 22.3% tổng)
+  v6 nhà đất           R²_trong đơn vị +0.4886 [+0.4642; +0.5145] (n 42,372; phương sai y trong đơn vị = 22.3% tổng)
+  v7 nhà đất           R²_trong đơn vị +0.4999 [+0.4750; +0.5249] (n 42,372; phương sai y trong đơn vị = 22.3% tổng)
+
+=== D3. Mô hình đơn giản, cột c0, fold dự án s42 ===
+  mốc trung bình         R² -0.0190 [-0.1305; -0.0014] | MdAPE 20.66% | RMSE log 0.4187
+  tuyến tính, chỉ ln diện tích R² -0.0236 [-0.1409; -0.0048] | MdAPE 21.12% | RMSE log 0.4196 | − mốc trung bình: -0.0046 [-0.0190; +0.0043]
+  tuyến tính, đủ cột c0  R² -0.0451 [-0.1817; -0.0030] | MdAPE 23.14% | RMSE log 0.4240 | − mốc trung bình: -0.0262 [-0.0905; +0.0178]
+  LightGBM nông          R² -0.0393 [-0.2070; +0.0383] | MdAPE 24.15% | RMSE log 0.4229 | − mốc trung bình: -0.0204 [-0.1435; +0.0649]
+  c0 (PARAMS_V4)         R² -0.1086 [-0.3581; +0.0265] | MdAPE 26.52% | RMSE log 0.4367 | − mốc trung bình: -0.0896 [-0.3095; +0.0510]
+
+=== D4a. Dự án có tên, ≥ 30 tin phần CV ===
+  32 dự án ≥ 30 tin; trung vị giá/m² giữa các dự án từ 34.4 đến 203.8 triệu
+  times square                 n  234 | quảng cáo  56% | giá/m² tv  155.3 [ 92.9;  246.9] | dt tv  47.0 | PN 1.0 | sai số tb c0 +0.702 | 10.8% SSE,  3.0% tin
+  legend city                  n  355 | quảng cáo  36% | giá/m² tv  136.0 [103.8;  156.6] | dt tv  64.0 | PN 2.0 | sai số tb c0 +0.598 |  9.9% SSE,  4.5% tin
+  masteri rivera               n  747 | quảng cáo  49% | giá/m² tv   75.7 [ 65.0;   88.3] | dt tv  68.7 | PN 2.0 | sai số tb c0 +0.169 |  7.7% SSE,  9.5% tin
+  ori garden                   n  247 | quảng cáo   7% | giá/m² tv   34.4 [ 25.5;   40.4] | dt tv  58.9 | PN 2.0 | sai số tb c0 -0.599 |  6.9% SSE,  3.1% tin
+  fpt plaza 1 3 4              n  413 | quảng cáo  21% | giá/m² tv   48.9 [ 40.3;   58.8] | dt tv  62.0 | PN 2.0 | sai số tb c0 -0.360 |  5.7% SSE,  5.3% tin
+  newtown diamond              n  573 | quảng cáo  31% | giá/m² tv   66.8 [ 54.9;   83.1] | dt tv  82.5 | PN 2.0 | sai số tb c0 -0.209 |  4.7% SSE,  7.3% tin
+  sun cora tower               n  558 | quảng cáo  34% | giá/m² tv   58.9 [ 45.1;   73.4] | dt tv  54.2 | PN 2.0 | sai số tb c0 -0.193 |  4.6% SSE,  7.1% tin
+  mia center point             n  278 | quảng cáo  31% | giá/m² tv   43.2 [ 38.1;   50.9] | dt tv  64.0 | PN 2.0 | sai số tb c0 -0.475 |  4.6% SSE,  3.5% tin
+
+=== D4b. 20 tin của 5 dự án có tổng bình phương sai số c0 lớn nhất (ghi cache, LLM đọc) ===
+  5 dự án: times square; legend city; masteri rivera; ori garden; fpt plaza 1 3 4
+
+=== D4c. Độ nhạy: bỏ tin co_quang_cao = 1 ===
+  Học lại trên 5,284 tin không quảng cáo:
+  mốc trung bình         R² -0.0095 [-0.1309; +0.0002] | MdAPE 21.82% | RMSE log 0.4237
+  c0                     R² -0.1414 [-0.4147; +0.0066] | MdAPE 28.84% | RMSE log 0.4505 | − mốc trung bình: -0.1319 [-0.3749; +0.0327]
+  c3                     R² +0.1910 [-0.1846; +0.4238] | MdAPE 19.46% | RMSE log 0.3793 | − mốc trung bình: +0.2005 [-0.1571; +0.4709]
+  Dự đoán đã lưu (học trên mọi tin), chỉ chấm trên tin không quảng cáo:
+  mốc trung bình         R² -0.0142 [-0.1448; +0.0034] | MdAPE 22.13% | RMSE log 0.4247
+  c0                     R² -0.0894 [-0.3448; +0.0466] | MdAPE 27.53% | RMSE log 0.4402 | − mốc trung bình: -0.0752 [-0.3020; +0.0756]
+  c3                     R² +0.1984 [-0.1779; +0.4291] | MdAPE 19.46% | RMSE log 0.3776 | − mốc trung bình: +0.2127 [-0.1243; +0.4804]
+
+=== D6. Đặt cạnh hai phân khúc ===
+  Phương sai y: chung cư 0.1720 (độ lệch chuẩn 0.415); nhà đất 0.5235 (độ lệch chuẩn 0.724)
+  chung cư  mốc trung bình   R² -0.0190 | MdAPE 20.66% | RMSE log 0.4187
+  chung cư  c0               R² -0.1086 | MdAPE 26.52% | RMSE log 0.4367
+  chung cư  c1               R² -0.0494 | MdAPE 24.64% | RMSE log 0.4249
+  chung cư  c2               R² +0.0906 | MdAPE 19.96% | RMSE log 0.3955
+  chung cư  c3b              R² +0.1982 | MdAPE 18.59% | RMSE log 0.3714
+  chung cư  c4b              R² +0.0684 | MdAPE 25.74% | RMSE log 0.4004
+  chung cư  c5b              R² -0.0587 | MdAPE 27.82% | RMSE log 0.4268
+  chung cư  c6b              R² +0.0707 | MdAPE 25.61% | RMSE log 0.3999
+  chung cư  c3a              R² +0.2180 | MdAPE 19.00% | RMSE log 0.3668
+  chung cư  c4a              R² +0.1465 | MdAPE 20.24% | RMSE log 0.3832
+  chung cư  c5a              R² +0.0850 | MdAPE 19.62% | RMSE log 0.3968
+  nhà đất   mốc trung bình   R² -0.0006 | MdAPE 42.09% | RMSE log 0.7237
+  nhà đất   v0               R² +0.0523 | MdAPE 41.40% | RMSE log 0.7043
+  nhà đất   v1               R² +0.7260 | MdAPE 20.59% | RMSE log 0.3787
+  nhà đất   v2               R² +0.7908 | MdAPE 17.16% | RMSE log 0.3309
+  nhà đất   v3               R² +0.8232 | MdAPE 14.90% | RMSE log 0.3042
+  nhà đất   v4               R² +0.8357 | MdAPE 13.99% | RMSE log 0.2933
+  nhà đất   v5               R² +0.8345 | MdAPE 13.90% | RMSE log 0.2943
+  nhà đất   v6               R² +0.8410 | MdAPE 13.38% | RMSE log 0.2885
+  nhà đất   v7               R² +0.8469 | MdAPE 13.45% | RMSE log 0.2831

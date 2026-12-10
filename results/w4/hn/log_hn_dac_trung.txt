@@ -1,0 +1,24 @@
+df_scope_hn 268,739 tin (phần CV 227,281); quy tắc ×10: mặt tiền 109, độ rộng đường 2
+
+Tỉ lệ có giá trị, phần CV (gốc / regex / hợp nhất), nhà | đất:
+  frontage_width  nhà 62.1% / 41.1% / 67.8% | đất 78.8% / 55.9% / 83.7%
+  road_width      nhà 20.7% / 13.1% / 29.1% | đất 33.8% / 27.6% / 49.1%
+  floor_count     nhà 44.3% / 73.3% / 83.4% | đất 0.3% / 8.6% / 8.8%
+  bedroom_count   nhà 58.4% / 38.8% / 67.2% | đất 0.2% / 0.5% / 0.7%
+  bathroom_count  nhà 52.5% / 11.8% / 54.8% | đất 0.1% / 0.1% / 0.3%
+
+Độ phủ cờ, phần CV (nhà | đất):
+  co_kiet         49.5% | 35.1%
+  co_mat_tien     59.4% | 70.8%
+  co_lo_goc       16.4% | 12.6%
+  co_2_mat_tien   14.8% | 19.4%
+  co_cap4         1.2% | 4.7%
+  co_so           64.8% | 53.0%
+  co_oto          61.1% | 63.1%
+  co_kinh_doanh   42.7% | 36.2%
+  co_gan_bien     0.5% | 0.9%
+  co_noi_that     33.6% | 0.4%
+  co_dang_thue    19.4% | 8.8%
+  co_khu_do_thi   13.5% | 20.6%
+  co_can_gap      10.4% | 14.4%
+  co_toa_can_ho   2.4% | 0.0%

@@ -1,0 +1,67 @@
+
+====================================================================================================
+1. NHÓM CHIA FOLD (chưa lưu)
+====================================================================================================
+a. Nhóm tài sản (tin nối qua (i), (ii), (iii)): 49,004 nhóm từ 50,537 tin | nhóm ≥2 tin 1,480 (3,013 tin) | lớn nhất 4 tin | cỡ 5 fold [10114, 10105, 10127, 10094, 10097] (lớn/nhỏ 1.003)
+   Ghi chú: khóa (ii) = (tiêu đề, giá, diện tích) chứa khóa (i) = (tiêu đề, giá, diện tích, phường), nên (i) không thêm liên kết nào ngoài (ii).
+b. Nhóm đơn vị (unit_cv nối qua (i)): 3,962 đơn vị → 3,858 nhóm | nhóm ≥2 đơn vị 93 | lớn nhất 909 tin | nhóm trải ≥2 phường: 0 | cỡ 5 fold [11320, 9206, 9413, 9672, 10926] (lớn/nhỏ 1.230)
+   Đối chiếu fold đường chưa thấy hiện tại: [9532, 10776, 10553, 10378, 9298]
+c. Phường chưa thấy (giữ 47 phường): tin có bản gần trùng (tiêu đề, giá, diện tích) ở phường khác: 68 (0.13%); nới khóa bỏ giá (tiêu đề, diện tích): 109 (0.22%)
+   trong đó nằm ở ≥2 fold phường hiện tại: 64 tin
+
+====================================================================================================
+2. MÔ PHỎNG TẬP KHÓA (seed 42, KHÔNG LƯU)
+====================================================================================================
+Tin được bảo vệ (mẫu 150 + holdout 40) tìm thấy trong df_scope: 190/190
+Nhóm đơn vị chọn: 573/3,858 (14.9%); nhóm bị loại khỏi diện chọn vì chứa tin bảo vệ: 169
+Tập khóa: 6,560 tin (13.0%) | phần CV: 43,977 tin
+Tỉ lệ nhà: tập khóa 43.3% | toàn bộ 44.5% | phần CV 44.7%
+Phân bố theo tháng đăng:
+         toàn bộ %  tập khóa %  chênh (điểm %)
+06/2025       9.20        9.53            0.32
+07/2025      13.13       13.23            0.11
+08/2025      12.11       11.91           -0.21
+09/2025      10.41       10.64            0.23
+10/2025      10.16        9.92           -0.24
+11/2025       8.94        9.19            0.25
+12/2025       9.33        8.77           -0.57
+01/2026       6.78        6.62           -0.16
+02/2026       5.88        5.96            0.08
+03/2026      14.05       14.24            0.18
+Phần CV: số phường 47; 5 phường ít tin nhất: Hòa Phong 55 tin (khóa 3), Hòa Nhơn 53 tin (khóa 3), Hòa Phát 45 tin (khóa 67), Hòa Phú 28 tin (khóa 1), Hòa Bắc 12 tin (khóa 1)
+Phường có 0 nhóm được chọn (ít nhóm, round(15%)=0): 0
+
+====================================================================================================
+3. REGEX "m2" THEO QUY TẮC SỬA (mặt tiền: a→x, b→x, c giữ, d trống; đường: a trống, b→x, c giữ)
+====================================================================================================
+                              ca_vao_mo_hinh  doi
+đặc trưng     loại hành động                     
+mặt tiền      a    x                       8    8
+              b    x                       3    3
+              c    giu                    20    0
+              d    trong                   1    1
+độ rộng đường a    trong                  28   28
+              b    x                       3    3
+              c    giu                     8    0
+Tổng giá trị mô hình đổi: 43 (trên 43 tin)
+
+====================================================================================================
+4. SỐ KHOẢNG CÁCH: 'cách|ra|tới|đến' trong 15 ký tự ngay trước số regex đọc được
+====================================================================================================
+Số giá trị regex có từ khoảng cách trong 15 ký tự trước số: mặt tiền 39, độ rộng đường 11; đã vào mô hình (cột gốc trống): mặt tiền 14, độ rộng đường 7
+Từ khớp: {'cách': 28, 'ra': 13, 'tới': 8, 'đến': 1}
+Nếu bỏ mọi giá trị này (cận trên): 21 tin đổi. Ví dụ: W2/audit/khoang_cach_vi_du.txt; toàn bộ: W2/audit/khoang_cach_tat_ca.csv
+
+====================================================================================================
+5. GIÁ TRỊ KHÔNG THỂ CÓ
+====================================================================================================
+Chiều sâu < 3 m: 45 tin | theo nguồn mặt tiền: {'goc': 29, 'regex': 16}
+Độ rộng đường ≥ 20 m và mô tả có kiệt/hẻm/ngõ: 304 tin | theo nguồn: {'regex': 187, 'goc': 117}
+Nếu bỏ mặt tiền khi sâu < 3 m: 36 tin đổi; nếu bỏ đường ≥ 20 m + kiệt nguồn regex: 167 tin đổi (sau khi đã áp mục 3, 4)
+
+====================================================================================================
+6. TỔNG HỢP: TIN ĐỔI ÍT NHẤT MỘT ĐẶC TRƯNG MÔ HÌNH DÙNG (mặt tiền, độ rộng đường)
+====================================================================================================
+Áp đồng thời 3, 4, 5: 266 tin đổi (0.53%); mặt tiền đổi 61, độ rộng đường đổi 205
+Theo từng hành động (áp tuần tự 3 → 4 → 5; tin đã đổi ở bước trước không tính lại): 3 m2: 43; 4 khoảng cách (cận trên): 21; 5a sâu < 3 m: 36; 5b đường ≥20 + kiệt (regex): 167
+Trong đó tin thuộc tập khóa mô phỏng: 49; mẫu 150 + holdout 40: 1

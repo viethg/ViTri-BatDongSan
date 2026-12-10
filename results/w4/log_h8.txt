@@ -1,0 +1,16 @@
+
+===== 2026-11-26 09:42 | chinh | điểm 357 | commit 7403edd32d94b22f0760c982d864aea1bb4fa668 =====
+Phần CV TP. HCM: 256,354 tin; 6,504 nhóm đơn vị. Cột 15 điều chế: tỉ lệ cờ = 1 hem_xe_hoi 29.7%, no_hau 10.3%, top_hau 0.1%, lo_goc 13.0%, so_rieng 27.2%, chinh_chu 29.0%, ban_gap 14.5%, nha_nat_dat_trong 5.0%, kinh_doanh 26.9%, view 0.9%, phap_ly_yeu 0.5%, thang_may 5.8%, dong_tien 14.9%
+  fold 0: xong (600 giây)
+  fold 1: xong (1326 giây)
+  fold 2: xong (2069 giây)
+  fold 3: xong (2767 giây)
+  fold 4: xong (3680 giây)
+Kiểm mốc h7 chạy lại: lệch lớn nhất 0.00e+00
+Điểm Ridge riêng (tin kiểm tra, gộp 5 fold): R² 0.7474
+h8 − h7 (QĐ): R² 0.8004 → 0.8415 | ΔR² +0.0411 [+0.0373; +0.0450] | ΔMdAPE -1.49 [-1.64; -1.35] | ΔMAE -3.82 [-4.16; -3.51] | ΔPPE10 +3.00 [+2.70; +3.32] | ΔPPE20 +4.18 [+3.85; +4.52] → GIỮ → h8 là bậc cuối TP. HCM
+(ước đoán ghi trước +0,005 đến +0,02)
+  h7: giữa 0.0249 [0.0216; 0.0286] | trong 0.1747 [0.1678; 0.1820] | phần giữa 12.5%
+  h8: giữa 0.0165 [0.0142; 0.0192] | trong 0.1421 [0.1364; 0.1485] | phần giữa 10.4%
+  h8 − h7: Δgiữa -0.0085 [-0.0101; -0.0069] | Δtrong -0.0326 [-0.0351; -0.0304]
+Kết thúc 10:46

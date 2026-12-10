@@ -1,0 +1,295 @@
+{
+ "tinh": "Hà Nội",
+ "funnel": [
+  {
+   "buoc": "0. Toàn bộ",
+   "con_lai": 1140542,
+   "bi_loai": 0,
+   "pct_mat": 0.0,
+   "pct_con": 100.0
+  },
+  {
+   "buoc": "1. Loại tin cho thuê",
+   "con_lai": 1140471,
+   "bi_loai": 71,
+   "pct_mat": 0.01,
+   "pct_con": 99.99
+  },
+  {
+   "buoc": "2. Giữ Đất/Nhà/Biệt thự/Shophouse",
+   "con_lai": 836895,
+   "bi_loai": 303576,
+   "pct_mat": 26.62,
+   "pct_con": 73.38
+  },
+  {
+   "buoc": "3. Giá > 0 và diện tích > 0",
+   "con_lai": 778152,
+   "bi_loai": 58743,
+   "pct_mat": 7.02,
+   "pct_con": 68.23
+  },
+  {
+   "buoc": "4. Đủ tên đường và phường",
+   "con_lai": 515162,
+   "bi_loai": 262990,
+   "pct_mat": 33.8,
+   "pct_con": 45.17
+  },
+  {
+   "buoc": "5. Giá/m² trong [p1, p99] theo loại",
+   "con_lai": 504919,
+   "bi_loai": 10243,
+   "pct_mat": 1.99,
+   "pct_con": 44.27
+  },
+  {
+   "buoc": "6. Khử trùng lặp (chặt + đường số)",
+   "con_lai": 262410,
+   "bi_loai": 242509,
+   "pct_mat": 48.03,
+   "pct_con": 23.01
+  }
+ ],
+ "truoc_khu_trung": {
+  "n": 504919,
+  "n_quan": 30,
+  "n_phuong": 489,
+  "n_ten_phuong": 465,
+  "n_duong": 1573,
+  "n_don_vi": 8034,
+  "don_vi_ge10": 2871,
+  "don_vi_eq1": 1656,
+  "tin_tb_don_vi": 62.8,
+  "tin_tv_don_vi": 4.0,
+  "ti_le_tin_trong_don_vi_ge10": 0.9697,
+  "n_don_vi_khong_tinh_quan": 8030,
+  "don_vi_ge10_khong_tinh_quan": 2870
+ },
+ "sau_khu_trung": {
+  "n": 262410,
+  "n_quan": 30,
+  "n_phuong": 488,
+  "n_ten_phuong": 464,
+  "n_duong": 1571,
+  "n_don_vi": 7980,
+  "don_vi_ge10": 2394,
+  "don_vi_eq1": 2553,
+  "tin_tb_don_vi": 32.9,
+  "tin_tv_don_vi": 3.0,
+  "ti_le_tin_trong_don_vi_ge10": 0.9438,
+  "n_don_vi_khong_tinh_quan": 7976,
+  "don_vi_ge10_khong_tinh_quan": 2393
+ },
+ "sau_khu_trung_neu_khoa_co_quan": 262410,
+ "loai_hinh_goc": {
+  "Nhà": 549408,
+  "Căn hộ chung cư": 303589,
+  "Đất": 181534,
+  "Biệt thự/Nhà liền kề": 92936,
+  "Shophouse": 13075
+ },
+ "loai_hinh_sau_buoc1": {
+  "Nhà": 549355,
+  "Căn hộ chung cư": 303576,
+  "Đất": 181534,
+  "Biệt thự/Nhà liền kề": 92935,
+  "Shophouse": 13071
+ },
+ "loai_hinh_cuoi": {
+  "Nhà": 197847,
+  "Đất": 41389,
+  "Biệt thự/Nhà liền kề": 20756,
+  "Shophouse": 2418
+ },
+ "trung_vi_gia_m2_cuoi": {
+  "Biệt thự/Nhà liền kề": 281.5,
+  "Nhà": 255.8,
+  "Shophouse": 189.4,
+  "Đất": 119.1
+ },
+ "nguong_gia_m2": {
+  "Biệt thự/Nhà liền kề": {
+   "p1": 60.0,
+   "p99": 700.0
+  },
+  "Nhà": {
+   "p1": 81.25,
+   "p99": 884.73
+  },
+  "Shophouse": {
+   "p1": 37.5,
+   "p99": 666.67
+  },
+  "Đất": {
+   "p1": 6.5,
+   "p99": 537.28
+  }
+ },
+ "gia_duoi_50tr_sau_buoc1": 334,
+ "thieu_ngay_cuoi": 0,
+ "phuong_theo_thang": [
+  {
+   "thang": "2025-06",
+   "so_phuong": 487,
+   "so_ten": 465,
+   "so_tin": 78202
+  },
+  {
+   "thang": "2025-07",
+   "so_phuong": 488,
+   "so_ten": 466,
+   "so_tin": 111603
+  },
+  {
+   "thang": "2025-08",
+   "so_phuong": 488,
+   "so_ten": 468,
+   "so_tin": 113312
+  },
+  {
+   "thang": "2025-09",
+   "so_phuong": 489,
+   "so_ten": 466,
+   "so_tin": 107570
+  },
+  {
+   "thang": "2025-10",
+   "so_phuong": 496,
+   "so_ten": 475,
+   "so_tin": 121506
+  },
+  {
+   "thang": "2025-11",
+   "so_phuong": 488,
+   "so_ten": 466,
+   "so_tin": 116707
+  },
+  {
+   "thang": "2025-12",
+   "so_phuong": 490,
+   "so_ten": 468,
+   "so_tin": 125103
+  },
+  {
+   "thang": "2026-01",
+   "so_phuong": 472,
+   "so_ten": 452,
+   "so_tin": 69063
+  },
+  {
+   "thang": "2026-02",
+   "so_phuong": 452,
+   "so_ten": 434,
+   "so_tin": 45635
+  },
+  {
+   "thang": "2026-03",
+   "so_phuong": 488,
+   "so_ten": 465,
+   "so_tin": 106560
+  }
+ ],
+ "vi_du_phuong": [
+  {
+   "quan": "Cầu Giấy",
+   "phuong": "Nghĩa Đô",
+   "so_tin_sau_loc": 5372.0
+  },
+  {
+   "quan": "Phú Xuyên",
+   "phuong": "Phượng Dực",
+   "so_tin_sau_loc": 11.0
+  },
+  {
+   "quan": "Đông Anh",
+   "phuong": "Kim Chung",
+   "so_tin_sau_loc": 413.0
+  },
+  {
+   "quan": "Gia Lâm",
+   "phuong": "Dương Xá",
+   "so_tin_sau_loc": 188.0
+  },
+  {
+   "quan": "Thạch Thất",
+   "phuong": "Thạch Xá",
+   "so_tin_sau_loc": 1.0
+  },
+  {
+   "quan": "Ứng Hòa",
+   "phuong": "Quảng Phú Cầu",
+   "so_tin_sau_loc": 6.0
+  },
+  {
+   "quan": "Mê Linh",
+   "phuong": "Tiền Phong",
+   "so_tin_sau_loc": 65.0
+  },
+  {
+   "quan": "Chương Mỹ",
+   "phuong": "Tốt Động",
+   "so_tin_sau_loc": 13.0
+  },
+  {
+   "quan": "Gia Lâm",
+   "phuong": "Phù Đổng",
+   "so_tin_sau_loc": 38.0
+  },
+  {
+   "quan": "Sóc Sơn",
+   "phuong": "Đức Hòa",
+   "so_tin_sau_loc": 3.0
+  },
+  {
+   "quan": "Ba Vì",
+   "phuong": "Tây Đằng",
+   "so_tin_sau_loc": 2.0
+  },
+  {
+   "quan": "Cầu Giấy",
+   "phuong": "Dịch Vọng",
+   "so_tin_sau_loc": 3430.0
+  },
+  {
+   "quan": "Đông Anh",
+   "phuong": "Võng La",
+   "so_tin_sau_loc": 204.0
+  },
+  {
+   "quan": "Thường Tín",
+   "phuong": "Lê Lợi",
+   "so_tin_sau_loc": 7.0
+  },
+  {
+   "quan": "Quốc Oai",
+   "phuong": "Ngọc Liệp",
+   "so_tin_sau_loc": 28.0
+  },
+  {
+   "quan": "Thanh Xuân",
+   "phuong": "Thượng Đình",
+   "so_tin_sau_loc": 868.0
+  },
+  {
+   "quan": "Đông Anh",
+   "phuong": "Cổ Loa",
+   "so_tin_sau_loc": 149.0
+  },
+  {
+   "quan": "Bắc Từ Liêm",
+   "phuong": "Liên Mạc",
+   "so_tin_sau_loc": 622.0
+  },
+  {
+   "quan": "Hoàng Mai",
+   "phuong": "Tân Mai",
+   "so_tin_sau_loc": 1816.0
+  },
+  {
+   "quan": "Đông Anh",
+   "phuong": "Nguyên Khê",
+   "so_tin_sau_loc": 579.0
+  }
+ ]
+}

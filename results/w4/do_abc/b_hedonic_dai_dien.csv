@@ -1,0 +1,17 @@
+﻿nhom,so_don_vi,so_tin,so_tin_kiet,ti_le_quan,gia_m2_trung_vi_don_vi,do_dai_trung_vi_m,so_tin_trung_vi,ti_le_dat,ti_le_tin_chi_biet_phuong
+(i) nhận dạng,375.0,20385.0,5607.0,Sơn Trà 25%; Ngũ Hành Sơn 25%; Liên Chiểu 15%; Hải Châu 14%; Thanh Khê 13%; Hòa Vang 4%; Cẩm Lệ 3%,89.3939393939394,786.2461324470128,31.0,0.4904096149129262,0.0990924699533971
+"(ii) có KIET, không nhận dạng",499.0,5541.0,868.0,Ngũ Hành Sơn 27%; Sơn Trà 20%; Liên Chiểu 19%; Hải Châu 15%; Thanh Khê 7%; Cẩm Lệ 7%; Hòa Vang 5%,73.52941176470586,736.9504199724961,4.0,0.5794982855080311,0.20357336220898756
+(iii) mọi đơn vị,3060.0,43187.0,6475.0,Ngũ Hành Sơn 27%; Sơn Trà 24%; Liên Chiểu 16%; Hải Châu 12%; Cẩm Lệ 10%; Thanh Khê 8%; Hòa Vang 3%,80.91319444444443,628.3989218606176,4.0,0.5529673281311506,0.143214393220182
+độ phủ,,20385.0,5607.0,KIET 0.8659; mọi tin 0.4720,,,,,
+tầng theo quận: Cẩm Lệ,28.0,,265.0,tỉ lệ KIET đích 0.0494; β +nan ngoài phạm vi kết luận,,,,,
+tầng theo quận: Hòa Vang,21.0,,76.0,tỉ lệ KIET đích 0.0165; β +nan ngoài phạm vi kết luận,,,,,
+tầng theo quận: Hải Châu,77.0,,993.0,tỉ lệ KIET đích 0.1986; β -0.5299 ,,,,,
+tầng theo quận: Liên Chiểu,48.0,,876.0,tỉ lệ KIET đích 0.1531; β -0.4343 ,,,,,
+tầng theo quận: Ngũ Hành Sơn,63.0,,1019.0,tỉ lệ KIET đích 0.1717; β -0.4345 ,,,,,
+tầng theo quận: Sơn Trà,77.0,,1105.0,tỉ lệ KIET đích 0.1856; β -0.4042 ,,,,,
+tầng theo quận: Thanh Khê,61.0,,1273.0,tỉ lệ KIET đích 0.2250; β -0.5188 ,,,,,
+tính lại trọng số theo quận,,,,β -0.4690 [-0.5017; -0.4349]; ngoài phạm vi 0.0659,,,,,
+tầng theo mức giá đơn vị: cao,150.0,,1925.0,tỉ lệ KIET đích 0.3186; β -0.5043 ,,,,,
+tầng theo mức giá đơn vị: thấp,105.0,,1478.0,tỉ lệ KIET đích 0.2724; β -0.3768 ,,,,,
+tầng theo mức giá đơn vị: vừa,120.0,,2204.0,tỉ lệ KIET đích 0.4090; β -0.4695 ,,,,,
+tính lại trọng số theo mức giá đơn vị,,,,β -0.4553 [-0.4850; -0.4245]; ngoài phạm vi 0.0000,,,,,

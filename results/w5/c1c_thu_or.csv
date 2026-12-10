@@ -1,0 +1,40 @@
+﻿nguon,cot,nhom,n_cham,n_thieu_tin,n_doc_gan,precision,n_nhan_gan,recall,khop,nham_lan
+OR-sail-research/fp4,tang_so,ngau_nhien,45,0.0,2,1.0,3,0.667,0.978,31.0→None:1
+OR-sail-research/fp4,tang_so,lam_giau,83,0.0,11,1.0,12,0.917,0.988,24.0→None:1
+OR-sail-research/fp4,tang_so,tat_ca,128,0.0,13,1.0,15,0.867,0.984,24.0→None:1; 31.0→None:1
+OR-sail-research/fp4,tang_nhom,ngau_nhien,45,0.0,7,0.857,6,1.0,0.978,khong_ro→cao:1
+OR-sail-research/fp4,tang_nhom,lam_giau,83,0.0,21,1.0,26,0.808,0.94,thap→khong_ro:2; trung→khong_ro:2; cao→khong_ro:1
+OR-sail-research/fp4,tang_nhom,tat_ca,128,0.0,28,0.964,32,0.844,0.953,thap→khong_ro:2; trung→khong_ro:2; khong_ro→cao:1; cao→khong_ro:1
+OR-sail-research/fp4,view,ngau_nhien,45,0.0,7,0.714,7,0.714,0.956,noi_khu→cong_vien:1; mat_nuoc→cong_vien:1
+OR-sail-research/fp4,view,lam_giau,83,0.0,34,0.941,38,0.842,0.928,thanh_pho→khong_ro:2; noi_khu→khong_ro:1; mat_nuoc→khong_ro:1; mat_nuoc→cong_vien:1; mat_nuoc→noi_khu:1
+OR-sail-research/fp4,view,tat_ca,128,0.0,41,0.902,45,0.822,0.938,thanh_pho→khong_ro:2; mat_nuoc→cong_vien:2; noi_khu→khong_ro:1; mat_nuoc→khong_ro:1; noi_khu→cong_vien:1; mat_nuoc→noi_khu:1
+OR-sail-research/fp4,can_goc,ngau_nhien,45,0.0,6,1.0,6,1.0,1.0,
+OR-sail-research/fp4,can_goc,lam_giau,83,0.0,22,1.0,23,0.957,0.988,co→khong_ro:1
+OR-sail-research/fp4,can_goc,tat_ca,128,0.0,28,1.0,29,0.966,0.992,co→khong_ro:1
+OR-sail-research/fp4,noi_that,ngau_nhien,45,0.0,36,0.889,34,0.941,0.911,cao_cap→day_du:2; khong_ro→day_du:2
+OR-sail-research/fp4,noi_that,lam_giau,83,0.0,41,0.829,44,0.773,0.867,cao_cap→day_du:4; co_ban→khong_ro:4; co_ban→day_du:2; khong_ro→day_du:1
+OR-sail-research/fp4,noi_that,tat_ca,128,0.0,77,0.857,78,0.846,0.883,cao_cap→day_du:6; co_ban→khong_ro:4; khong_ro→day_du:3; co_ban→day_du:2
+OR-sail-research/fp4,so_hong,ngau_nhien,45,0.0,20,1.0,21,0.952,0.978,hdmb→khong_ro:1
+OR-sail-research/fp4,so_hong,lam_giau,83,0.0,40,0.95,46,0.826,0.88,hdmb→khong_ro:6; cho_so→khong_ro:1; khong_ro→co_so:1; co_so→khong_ro:1; khong_ro→hdmb:1
+OR-sail-research/fp4,so_hong,tat_ca,128,0.0,60,0.967,67,0.866,0.914,hdmb→khong_ro:7; cho_so→khong_ro:1; khong_ro→co_so:1; co_so→khong_ro:1; khong_ro→hdmb:1
+OR-sail-research/fp4,nguoi_dang,ngau_nhien,50,0.0,23,0.957,30,0.733,0.82,chu_dau_tu→khong_ro:5; ban_lai→khong_ro:3; khong_ro→ban_lai:1
+OR-sail-research/fp4,nguoi_dang,lam_giau,100,0.0,52,0.942,67,0.731,0.8,ban_lai→khong_ro:10; chu_dau_tu→khong_ro:7; khong_ro→ban_lai:2; ban_lai→chu_dau_tu:1
+OR-sail-research/fp4,nguoi_dang,tat_ca,150,0.0,75,0.947,97,0.732,0.807,ban_lai→khong_ro:13; chu_dau_tu→khong_ro:12; khong_ro→ban_lai:3; ban_lai→chu_dau_tu:1
+OR-sail-research/fp4,uu_dai,ngau_nhien,50,0.0,7,0.857,8,0.75,0.94,co→khong:2; khong→co:1
+OR-sail-research/fp4,uu_dai,lam_giau,100,0.0,27,0.926,29,0.862,0.94,co→khong:4; khong→co:2
+OR-sail-research/fp4,uu_dai,tat_ca,150,0.0,34,0.912,37,0.838,0.94,co→khong:6; khong→co:3
+OR-sail-research/fp4,chiet_khau_pct,ngau_nhien,50,0.0,2,1.0,2,1.0,1.0,
+OR-sail-research/fp4,chiet_khau_pct,lam_giau,100,0.0,19,0.947,19,0.947,0.99,6.5→11.0:1
+OR-sail-research/fp4,chiet_khau_pct,tat_ca,150,0.0,21,0.952,21,0.952,0.993,6.5→11.0:1
+OR-sail-research/fp4,loai_hinh,ngau_nhien,50,0.0,0,,0,,1.0,
+OR-sail-research/fp4,loai_hinh,lam_giau,100,0.0,9,1.0,10,0.9,0.99,condotel_50nam→thuong_mai:1
+OR-sail-research/fp4,loai_hinh,tat_ca,150,0.0,9,1.0,10,0.9,0.993,condotel_50nam→thuong_mai:1
+OR-sail-research/fp4,tinh_trang,ngau_nhien,50,0.0,3,1.0,18,0.167,0.7,da_ban_giao→khong_ro:13; dang_xay→khong_ro:2
+OR-sail-research/fp4,tinh_trang,lam_giau,100,0.0,21,1.0,41,0.512,0.8,da_ban_giao→khong_ro:17; dang_xay→khong_ro:3
+OR-sail-research/fp4,tinh_trang,tat_ca,150,0.0,24,1.0,59,0.407,0.767,da_ban_giao→khong_ro:30; dang_xay→khong_ro:5
+OR-sail-research/fp4,nhieu_can,ngau_nhien,50,0.0,4,1.0,5,0.8,0.98,co→khong:1
+OR-sail-research/fp4,nhieu_can,lam_giau,100,0.0,17,0.765,17,0.765,0.92,khong→co:4; co→khong:4
+OR-sail-research/fp4,nhieu_can,tat_ca,150,0.0,21,0.81,22,0.773,0.94,co→khong:5; khong→co:4
+OR-sail-research/fp4,view_dep,ngau_nhien,45,,4,0.75,3,1.0,0.978,
+OR-sail-research/fp4,view_dep,lam_giau,83,,20,1.0,22,0.909,0.976,
+OR-sail-research/fp4,view_dep,tat_ca,128,,24,0.958,25,0.92,0.977,

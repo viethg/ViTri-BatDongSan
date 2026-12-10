@@ -1,0 +1,25 @@
+===== 2026-12-05 21:59 | A2(a) vector vị trí | thử=True =====
+Tin: 51,511; thiếu tọa độ: 0; điểm tọa độ duy nhất: 2,326
+Kinh độ 107.9680–108.2807, vĩ độ 15.9324–16.1518
+geoclip: (200, 512); độ lệch chuẩn theo chiều: trung vị 0.0047, số chiều gần hằng (sd < 1e-6): 0
+  GeoCLIP 0 giây
+SatCLIP LỖI:
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\Desktop\New folder\src\geo\a2a_vector.py", line 48, in <module>
+    from satclip.location_encoder import get_neural_network, get_positional_encoding, LocationEncoder as SLE
+  File "C:\Users\ADMIN\Desktop\New folder\cache/geo_a/satclip_ma/satclip-main\satclip\__init__.py", line 6, in <module>
+    from .load import get_satclip
+  File "C:\Users\ADMIN\Desktop\New folder\cache/geo_a/satclip_ma/satclip-main\satclip\load.py", line 3, in <module>
+    from .main import *
+  File "C:\Users\ADMIN\Desktop\New folder\cache/geo_a/satclip_ma/satclip-main\satclip\main.py", line 4, in <module>
+    import lightning.pytorch
+ModuleNotFoundError: No module named 'lightning'
+
+Xong A2(a).
+===== 2026-12-05 22:00 | A2(a) vector vị trí | thử=True =====
+Tin: 51,511; thiếu tọa độ: 0; điểm tọa độ duy nhất: 2,326
+Kinh độ 107.9680–108.2807, vĩ độ 15.9324–16.1518
+  SatCLIP hp: le_type sphericalharmonics, L 40, pe_type siren, embed_dim 256
+satclip: (200, 256); độ lệch chuẩn theo chiều: trung vị 0.0386, số chiều gần hằng (sd < 1e-6): 0
+  SatCLIP 1 giây
+Xong A2(a).

@@ -1,0 +1,119 @@
+
+===== geo_f F2 đầy đủ bắt đầu 2026-12-06 02:37:47, pid 23636, n_jobs 2 =====
+Thành phố HF có đặc trưng: ['hcm', 'hn']
+hcm S2: nạp 256,354 tin CV, 6,504 nhóm đơn vị, 272 phường, fold fold_phuong; có ln_gia_nn 194,484 (75.9%); L0 21 cột (2 s; bộ nhớ 0.7 GB)
+  hcm_L0__S2: R² 0.5486, MdAPE 25.34% (31 s; tổng 33 s)
+  hcm_K1__S2: R² 0.7284, MdAPE 18.89% (45 s; tổng 78 s)
+  hcm_L0nn__S2: R² 0.6839, MdAPE 20.90% (30 s; tổng 108 s)
+  hcm_K1nn__S2: R² 0.7435, MdAPE 18.49% (30 s; tổng 138 s)
+  hcm_K5__S2: R² 0.7281, MdAPE 18.90% (29 s; tổng 166 s)
+    KIỂM hcm_K5__S2 so với results/w4/oof_hcm/h2__fold_phuong.parquet: lệch lớn nhất 1.79e-13; thiếu 0
+hn S2: nạp 227,281 tin CV, 4,576 nhóm đơn vị, 494 phường, fold fold_phuong; có ln_gia_nn 186,378 (82.0%); L0 21 cột (1 s; bộ nhớ 0.7 GB)
+  hn_L0__S2: R² 0.5445, MdAPE 22.57% (24 s; tổng 191 s)
+  hn_K1__S2: R² 0.7207, MdAPE 19.38% (43 s; tổng 235 s)
+  hn_L0nn__S2: R² 0.6733, MdAPE 19.65% (28 s; tổng 262 s)
+  hn_K1nn__S2: R² 0.7318, MdAPE 18.79% (28 s; tổng 290 s)
+dn S2: nạp 43,187 tin CV, fold fold_phuong; có ln_gia_nn 32,211
+  dn_K1__S2: R² 0.3349, MdAPE 31.60% (9 s; tổng 299 s)
+    KIỂM dn_K1__S2 so với results/geo/e_oof/K1__S2.parquet: lệch lớn nhất 0
+  dn_L0nn__S2: R² 0.5713, MdAPE 23.23% (6 s; tổng 306 s)
+    KIỂM dn_L0nn__S2 so với results/geo/e_oof/L0nn__S2.parquet: lệch lớn nhất 0
+  dn_K1nn__S2: R² 0.5062, MdAPE 27.30% (7 s; tổng 312 s)
+hcm S1: nạp 256,354 tin CV, 6,504 nhóm đơn vị, 272 phường, fold fold_don_vi_s42; có ln_gia_nn 194,484 (75.9%); L0 21 cột (1 s; bộ nhớ 0.6 GB)
+  hcm_L0__S1: R² 0.5591, MdAPE 25.08% (29 s; tổng 343 s)
+    KIỂM hcm_L0__S1 so với results/geo/d_oof/hcm_L0_p100.parquet: lệch lớn nhất 0; thiếu 0
+  hcm_K1__S1: R² 0.7766, MdAPE 17.28% (40 s; tổng 383 s)
+    KIỂM hcm_K1__S1 so với results/geo/d_oof/hcm_K1_p100.parquet: lệch lớn nhất 0; thiếu 0
+  hcm_L0nn__S1: R² 0.6927, MdAPE 20.57% (30 s; tổng 413 s)
+  hcm_K1nn__S1: R² 0.7802, MdAPE 17.16% (29 s; tổng 442 s)
+hn S1: nạp 227,281 tin CV, 4,576 nhóm đơn vị, 494 phường, fold fold_don_vi_s42; có ln_gia_nn 186,378 (82.0%); L0 21 cột (1 s; bộ nhớ 0.7 GB)
+  hn_L0__S1: R² 0.5469, MdAPE 22.49% (22 s; tổng 465 s)
+    KIỂM hn_L0__S1 so với results/geo/d_oof/hn_L0_p100.parquet: lệch lớn nhất 0; thiếu 0
+  hn_K1__S1: R² 0.7455, MdAPE 18.07% (37 s; tổng 502 s)
+    KIỂM hn_K1__S1 so với results/geo/d_oof/hn_K1_p100.parquet: lệch lớn nhất 8.88e-16; thiếu 0
+  hn_L0nn__S1: R² 0.6776, MdAPE 19.58% (27 s; tổng 529 s)
+  hn_K1nn__S1: R² 0.7549, MdAPE 17.65% (28 s; tổng 557 s)
+dn S1: nạp 43,187 tin CV, fold fold_don_vi_s42; có ln_gia_nn 32,211
+  dn_K1__S1: R² 0.7886, MdAPE 17.47% (9 s; tổng 566 s)
+    KIỂM dn_K1__S1 so với results/geo/e_oof/K1__S1.parquet: lệch lớn nhất 0
+  dn_L0nn__S1: R² 0.6228, MdAPE 21.49% (6 s; tổng 572 s)
+    KIỂM dn_L0nn__S1 so với results/geo/e_oof/L0nn__S1.parquet: lệch lớn nhất 0
+  dn_K1nn__S1: R² 0.8182, MdAPE 15.57% (7 s; tổng 579 s)
+Đà Nẵng  S1      phép 2 toan_bo  n= 43,187 nhóm= 2973: R² 0.7886→0.8182 Δ +0.0297 [+0.0211; +0.0393] | MdAPE 17.47→15.57 Δ -1.91 [-2.32; -1.51]
+Đà Nẵng  S1      phép 2 tin_khop n= 32,211 nhóm= 2279: R² 0.7318→0.7868 Δ +0.0550 [+0.0407; +0.0727] | MdAPE 17.42→14.84 Δ -2.58 [-3.09; -2.11]
+Đà Nẵng  S1      phép 3 toan_bo  n= 43,187 nhóm= 2973: R² 0.7886→0.6228 Δ -0.1658 [-0.1954; -0.1344] | MdAPE 17.47→21.49 Δ +4.02 [+2.95; +5.22]
+Đà Nẵng  S1      phép 3 tin_khop n= 32,211 nhóm= 2279: R² 0.7318→0.6881 Δ -0.0437 [-0.0759; -0.0140] | MdAPE 17.42→18.66 Δ +1.24 [+0.40; +2.18]
+Đà Nẵng  S2      phép 2 toan_bo  n= 43,187 nhóm=   47: R² 0.3349→0.5062 Δ +0.1713 [+0.0279; +0.2971] | MdAPE 31.60→27.30 Δ -4.30 [-9.50; -0.20] | Holm R² 0.0111 MdAPE 0.0616
+Đà Nẵng  S2      phép 2 tin_khop n= 32,211 nhóm=   44: R² 0.1509→0.4584 Δ +0.3076 [+0.1052; +0.4906] | MdAPE 31.06→24.75 Δ -6.31 [-11.57; -2.73]
+Đà Nẵng  S2      phép 3 toan_bo  n= 43,187 nhóm=   47: R² 0.3349→0.5713 Δ +0.2364 [-0.0708; +0.4829] | MdAPE 31.60→23.23 Δ -8.37 [-18.24; -1.03]
+Đà Nẵng  S2      phép 3 tin_khop n= 32,211 nhóm=   44: R² 0.1509→0.6421 Δ +0.4912 [+0.1111; +0.8453] | MdAPE 31.06→20.23 Δ -10.82 [-21.34; -3.54]
+TP. HCM  S1      phép 1 toan_bo  n=256,354 nhóm= 6504: R² 0.5591→0.6927 Δ +0.1336 [+0.1234; +0.1438] | MdAPE 25.08→20.57 Δ -4.51 [-4.89; -4.07]
+TP. HCM  S1      phép 1 tin_khop n=194,484 nhóm= 3247: R² 0.5480→0.7302 Δ +0.1822 [+0.1716; +0.1939] | MdAPE 24.75→19.44 Δ -5.31 [-5.77; -4.87]
+TP. HCM  S1      phép 2 toan_bo  n=256,354 nhóm= 6504: R² 0.7766→0.7802 Δ +0.0036 [+0.0020; +0.0054] | MdAPE 17.28→17.16 Δ -0.12 [-0.23; -0.01]
+TP. HCM  S1      phép 2 tin_khop n=194,484 nhóm= 3247: R² 0.7590→0.7645 Δ +0.0055 [+0.0033; +0.0077] | MdAPE 17.68→17.54 Δ -0.14 [-0.28; -0.02]
+TP. HCM  S1      phép 3 toan_bo  n=256,354 nhóm= 6504: R² 0.7766→0.6927 Δ -0.0839 [-0.0948; -0.0738] | MdAPE 17.28→20.57 Δ +3.29 [+2.88; +3.75]
+TP. HCM  S1      phép 3 tin_khop n=194,484 nhóm= 3247: R² 0.7590→0.7302 Δ -0.0288 [-0.0367; -0.0212] | MdAPE 17.68→19.44 Δ +1.76 [+1.35; +2.16]
+TP. HCM  S2      phép 1 toan_bo  n=256,354 nhóm=  272: R² 0.5486→0.6839 Δ +0.1352 [+0.1152; +0.1544] | MdAPE 25.34→20.90 Δ -4.44 [-5.17; -3.78]
+TP. HCM  S2      phép 1 tin_khop n=194,484 nhóm=  266: R² 0.5381→0.7250 Δ +0.1870 [+0.1675; +0.2074] | MdAPE 24.97→19.67 Δ -5.30 [-6.03; -4.58]
+TP. HCM  S2      phép 2 toan_bo  n=256,354 nhóm=  272: R² 0.7284→0.7435 Δ +0.0151 [+0.0090; +0.0229] | MdAPE 18.89→18.49 Δ -0.40 [-0.70; -0.17] | Holm R² 9.45e-05 MdAPE 0.00608
+TP. HCM  S2      phép 2 tin_khop n=194,484 nhóm=  266: R² 0.7200→0.7399 Δ +0.0199 [+0.0112; +0.0312] | MdAPE 18.92→18.39 Δ -0.53 [-0.90; -0.25]
+TP. HCM  S2      phép 3 toan_bo  n=256,354 nhóm=  272: R² 0.7284→0.6839 Δ -0.0445 [-0.0645; -0.0250] | MdAPE 18.89→20.90 Δ +2.01 [+1.22; +2.72]
+TP. HCM  S2      phép 3 tin_khop n=194,484 nhóm=  266: R² 0.7200→0.7250 Δ +0.0050 [-0.0123; +0.0262] | MdAPE 18.92→19.67 Δ +0.75 [+0.11; +1.33]
+Hà Nội   S1      phép 1 toan_bo  n=227,281 nhóm= 4576: R² 0.5469→0.6776 Δ +0.1306 [+0.1090; +0.1520] | MdAPE 22.49→19.58 Δ -2.91 [-3.46; -2.42]
+Hà Nội   S1      phép 1 tin_khop n=186,378 nhóm= 2912: R² 0.4262→0.6132 Δ +0.1870 [+0.1539; +0.2198] | MdAPE 21.43→18.42 Δ -3.01 [-3.52; -2.50]
+Hà Nội   S1      phép 2 toan_bo  n=227,281 nhóm= 4576: R² 0.7455→0.7549 Δ +0.0094 [+0.0037; +0.0168] | MdAPE 18.07→17.65 Δ -0.41 [-0.72; -0.18]
+Hà Nội   S1      phép 2 tin_khop n=186,378 nhóm= 2912: R² 0.6257→0.6421 Δ +0.0164 [+0.0063; +0.0305] | MdAPE 18.29→17.80 Δ -0.49 [-0.86; -0.18]
+Hà Nội   S1      phép 3 toan_bo  n=227,281 nhóm= 4576: R² 0.7455→0.6776 Δ -0.0680 [-0.0845; -0.0518] | MdAPE 18.07→19.58 Δ +1.51 [+0.90; +2.12]
+Hà Nội   S1      phép 3 tin_khop n=186,378 nhóm= 2912: R² 0.6257→0.6132 Δ -0.0125 [-0.0337; +0.0099] | MdAPE 18.29→18.42 Δ +0.13 [-0.51; +0.76]
+Hà Nội   S2      phép 1 toan_bo  n=227,281 nhóm=  494: R² 0.5445→0.6733 Δ +0.1287 [+0.1021; +0.1527] | MdAPE 22.57→19.65 Δ -2.92 [-3.52; -2.36]
+Hà Nội   S2      phép 1 tin_khop n=186,378 nhóm=  356: R² 0.4206→0.6080 Δ +0.1874 [+0.1442; +0.2254] | MdAPE 21.51→18.46 Δ -3.06 [-3.65; -2.48]
+Hà Nội   S2      phép 2 toan_bo  n=227,281 nhóm=  494: R² 0.7207→0.7318 Δ +0.0111 [+0.0052; +0.0176] | MdAPE 19.38→18.79 Δ -0.59 [-0.94; -0.29] | Holm R² 0.00103 MdAPE 0.000938
+Hà Nội   S2      phép 2 tin_khop n=186,378 nhóm=  356: R² 0.6075→0.6280 Δ +0.0205 [+0.0104; +0.0317] | MdAPE 19.00→18.31 Δ -0.70 [-1.11; -0.36]
+Hà Nội   S2      phép 3 toan_bo  n=227,281 nhóm=  494: R² 0.7207→0.6733 Δ -0.0474 [-0.0679; -0.0300] | MdAPE 19.38→19.65 Δ +0.26 [-0.27; +0.87]
+Hà Nội   S2      phép 3 tin_khop n=186,378 nhóm=  356: R² 0.6075→0.6080 Δ +0.0005 [-0.0277; +0.0240] | MdAPE 19.00→18.46 Δ -0.54 [-1.09; -0.06]
+
+
+
+----- ĐUÔI: fold seed 43 -----
+hcm S1_s43: nạp 256,354 tin CV, 6,504 nhóm đơn vị, 272 phường, fold fold_don_vi_s43; có ln_gia_nn 194,484 (75.9%); L0 21 cột (2 s; bộ nhớ 0.8 GB)
+  hcm_K1__S1_s43: R² 0.7770, MdAPE 17.30% (50 s; tổng 929 s)
+    KIỂM hcm_K1__S1_s43 so với results/geo/d_oof/hcm_K1_p100_s43.parquet: lệch lớn nhất 8.88e-16; thiếu 0
+  hcm_K1nn__S1_s43: R² 0.7794, MdAPE 17.29% (30 s; tổng 959 s)
+hn S1_s43: nạp 227,281 tin CV, 4,576 nhóm đơn vị, 494 phường, fold fold_don_vi_s43; có ln_gia_nn 186,378 (82.0%); L0 21 cột (1 s; bộ nhớ 0.8 GB)
+  hn_K1__S1_s43: R² 0.7411, MdAPE 18.19% (35 s; tổng 995 s)
+    KIỂM hn_K1__S1_s43 so với results/geo/d_oof/hn_K1_p100_s43.parquet: lệch lớn nhất 8.88e-16; thiếu 0
+  hn_K1nn__S1_s43: R² 0.7482, MdAPE 17.82% (28 s; tổng 1023 s)
+dn S1_s43: nạp 43,187 tin CV, fold fold_don_vi_s43; có ln_gia_nn 32,211
+  dn_K1__S1_s43: R² 0.7908, MdAPE 17.38% (9 s; tổng 1032 s)
+    KIỂM dn_K1__S1_s43 so với results/geo/e_oof/K1__S1_s43.parquet: lệch lớn nhất 0
+  dn_K1nn__S1_s43: R² 0.8178, MdAPE 15.63% (7 s; tổng 1039 s)
+
+----- ĐUÔI: fold seed 44 -----
+hcm S1_s44: nạp 256,354 tin CV, 6,504 nhóm đơn vị, 272 phường, fold fold_don_vi_s44; có ln_gia_nn 194,484 (75.9%); L0 21 cột (1 s; bộ nhớ 0.8 GB)
+  hcm_K1__S1_s44: R² 0.7753, MdAPE 17.27% (43 s; tổng 1083 s)
+    KIỂM hcm_K1__S1_s44 so với results/geo/d_oof/hcm_K1_p100_s44.parquet: lệch lớn nhất 8.88e-16; thiếu 0
+  hcm_K1nn__S1_s44: R² 0.7783, MdAPE 17.28% (32 s; tổng 1115 s)
+hn S1_s44: nạp 227,281 tin CV, 4,576 nhóm đơn vị, 494 phường, fold fold_don_vi_s44; có ln_gia_nn 186,378 (82.0%); L0 21 cột (1 s; bộ nhớ 0.8 GB)
+  hn_K1__S1_s44: R² 0.7403, MdAPE 18.13% (39 s; tổng 1155 s)
+    KIỂM hn_K1__S1_s44 so với results/geo/d_oof/hn_K1_p100_s44.parquet: lệch lớn nhất 8.88e-16; thiếu 0
+  hn_K1nn__S1_s44: R² 0.7497, MdAPE 17.64% (29 s; tổng 1184 s)
+dn S1_s44: nạp 43,187 tin CV, fold fold_don_vi_s44; có ln_gia_nn 32,211
+  dn_K1__S1_s44: R² 0.7858, MdAPE 17.74% (9 s; tổng 1193 s)
+    KIỂM dn_K1__S1_s44 so với results/geo/e_oof/K1__S1_s44.parquet: lệch lớn nhất 0
+  dn_K1nn__S1_s44: R² 0.8148, MdAPE 15.88% (7 s; tổng 1200 s)
+Đà Nẵng  S1_s43  phép 2 toan_bo  n= 43,187 nhóm= 2973: R² 0.7908→0.8178 Δ +0.0270 [+0.0183; +0.0371] | MdAPE 17.38→15.63 Δ -1.76 [-2.15; -1.36]
+Đà Nẵng  S1_s43  phép 2 tin_khop n= 32,211 nhóm= 2279: R² 0.7370→0.7896 Δ +0.0525 [+0.0391; +0.0700] | MdAPE 17.16→14.89 Δ -2.27 [-2.78; -1.83]
+TP. HCM  S1_s43  phép 2 toan_bo  n=256,354 nhóm= 6504: R² 0.7770→0.7794 Δ +0.0024 [+0.0009; +0.0039] | MdAPE 17.30→17.29 Δ -0.00 [-0.11; +0.10]
+TP. HCM  S1_s43  phép 2 tin_khop n=194,484 nhóm= 3247: R² 0.7593→0.7631 Δ +0.0037 [+0.0018; +0.0059] | MdAPE 17.69→17.67 Δ -0.02 [-0.15; +0.11]
+Hà Nội   S1_s43  phép 2 toan_bo  n=227,281 nhóm= 4576: R² 0.7411→0.7482 Δ +0.0071 [+0.0010; +0.0140] | MdAPE 18.19→17.82 Δ -0.37 [-0.64; -0.15]
+Hà Nội   S1_s43  phép 2 tin_khop n=186,378 nhóm= 2912: R² 0.6199→0.6326 Δ +0.0128 [+0.0024; +0.0242] | MdAPE 18.34→17.91 Δ -0.43 [-0.78; -0.16]
+Đà Nẵng  S1_s44  phép 2 toan_bo  n= 43,187 nhóm= 2973: R² 0.7858→0.8148 Δ +0.0290 [+0.0177; +0.0395] | MdAPE 17.74→15.88 Δ -1.86 [-2.33; -1.40]
+Đà Nẵng  S1_s44  phép 2 tin_khop n= 32,211 nhóm= 2279: R² 0.7276→0.7868 Δ +0.0592 [+0.0432; +0.0786] | MdAPE 17.66→15.02 Δ -2.64 [-3.21; -2.10]
+TP. HCM  S1_s44  phép 2 toan_bo  n=256,354 nhóm= 6504: R² 0.7753→0.7783 Δ +0.0030 [+0.0012; +0.0050] | MdAPE 17.27→17.28 Δ +0.01 [-0.09; +0.09]
+TP. HCM  S1_s44  phép 2 tin_khop n=194,484 nhóm= 3247: R² 0.7577→0.7621 Δ +0.0044 [+0.0020; +0.0071] | MdAPE 17.71→17.71 Δ +0.01 [-0.12; +0.11]
+Hà Nội   S1_s44  phép 2 toan_bo  n=227,281 nhóm= 4576: R² 0.7403→0.7497 Δ +0.0094 [+0.0038; +0.0169] | MdAPE 18.13→17.64 Δ -0.49 [-0.79; -0.23]
+Hà Nội   S1_s44  phép 2 tin_khop n=186,378 nhóm= 2912: R² 0.6185→0.6348 Δ +0.0163 [+0.0067; +0.0295] | MdAPE 18.31→17.73 Δ -0.58 [-0.98; -0.29]
+
+
+Bước lỗi: không có
+===== geo_f kết thúc 2026-12-06 03:00:04, 1337 s =====

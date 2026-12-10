@@ -1,0 +1,82 @@
+Nhóm nhà: 22,514 tin | theo loại: {'Nhà': 20306, 'Biệt thự/Nhà liền kề': 1336, 'Shophouse': 872}
+
+=== C1. Chiều sâu suy ra = diện tích / mặt tiền ===
+                loai  n_co_mat_tien  p10  trung_vi  p90  p99  n_sau_gt_30  pct_sau_gt_30  n_sau_gt_40  pct_sau_gt_40  n_sau_gt_60  pct_sau_gt_60
+          Tất cả nhà          18484 10.9      18.0 25.0 42.7          712            3.8          233            1.3           32            0.2
+                 Nhà          16796 10.8      18.0 25.0 40.0          552            3.3          169            1.0           21            0.1
+Biệt thự/Nhà liền kề           1065 14.8      20.0 32.1 57.7          118           11.1           52            4.9            9            0.8
+           Shophouse            623 11.8      20.0 28.5 46.4           42            6.7           12            1.9            2            0.3
+
+=== C2. Từ khóa trong mô tả và số m² ===
+                                           0              1                     2            3
+loai                              Tất cả nhà            Nhà  Biệt thự/Nhà liền kề    Shophouse
+n                                      22514          20306                  1336          872
+DTSD                              759 (3.4%)     724 (3.6%)             17 (1.3%)    18 (2.1%)
+diện tích sử dụng                 620 (2.8%)     536 (2.6%)             35 (2.6%)    49 (5.6%)
+tổng diện tích sàn                145 (0.6%)      98 (0.5%)             18 (1.3%)    29 (3.3%)
+DT sàn / diện tích sàn            950 (4.2%)     793 (3.9%)             76 (5.7%)    81 (9.3%)
+sàn (mọi nghĩa)                 1,467 (6.5%)   1,246 (6.1%)            105 (7.9%)  116 (13.3%)
+DT đất / diện tích đất         3,965 (17.6%)  3,506 (17.3%)           320 (24.0%)  139 (15.9%)
+≥2 số m² khác nhau             3,073 (13.6%)  2,490 (12.3%)           280 (21.0%)  303 (34.7%)
+trong đó cột DT = số lớn nhất          14.9%          13.7%                 23.2%        17.2%
+= số nhỏ nhất                          72.8%          78.1%                 52.1%        48.8%
+
+Có con số sau nhãn sàn (DTSD/diện tích sử dụng/sàn): 2,356; trong đó cột diện tích = số sàn: 90
+Có con số sau nhãn đất (DT đất/công nhận/sổ/thổ cư): 3,849; trong đó cột diện tích = số đất: 3,684
+Cột diện tích = số sàn VÀ ≠ số đất (nhãn rõ cả hai): 9
+
+=== C3. Diện tích ≈ số tầng × số m² khác (±5%, số tầng ≥ 2, số tầng hợp nhất gốc+regex) ===
+  Tất cả nhà: 77 / 22,514 (0.34%) | trong số tin có ≥1 số m² khác và số tầng ≥ 2: 77 / 13,341
+  Nhà: 25 / 20,306 (0.12%) | trong số tin có ≥1 số m² khác và số tầng ≥ 2: 25 / 11,972
+  Biệt thự/Nhà liền kề: 9 / 1,336 (0.67%) | trong số tin có ≥1 số m² khác và số tầng ≥ 2: 9 / 872
+  Shophouse: 43 / 872 (4.93%) | trong số tin có ≥1 số m² khác và số tầng ≥ 2: 43 / 497
+
+=== C5. Tin nghi là diện tích sàn ===
+  Tất cả nhà: nghi mạnh 136 (0.60%) | chỉ dựa chiều sâu > 60 m: 26 | hợp: 162 (0.72%)
+  Nhà: nghi mạnh 64 (0.32%) | chỉ dựa chiều sâu > 60 m: 17 | hợp: 81 (0.40%)
+  Biệt thự/Nhà liền kề: nghi mạnh 6 (0.45%) | chỉ dựa chiều sâu > 60 m: 9 | hợp: 15 (1.12%)
+  Shophouse: nghi mạnh 66 (7.57%) | chỉ dựa chiều sâu > 60 m: 0 | hợp: 66 (7.57%)
+  Ảnh hưởng (nghi mạnh): 124 tin ở đơn vị có ≥ 3 tin không nghi | chênh ln trung vị -0.149 (giá/m² ×0.86) | 25%–75%: -0.522 đến +0.026 | giá/m² trung vị nhóm nghi 100.4 so với phần còn lại cùng đơn vị 128.8 triệu/m²
+  Ảnh hưởng (chiều sâu > 60 m (không kể nghi mạnh)): 26 tin ở đơn vị có ≥ 3 tin không nghi | chênh ln trung vị -0.270 (giá/m² ×0.76) | 25%–75%: -0.492 đến +0.023 | giá/m² trung vị nhóm nghi 66.4 so với phần còn lại cùng đơn vị 112.2 triệu/m²
+
+=== C4. 20 ví dụ đáng ngờ nhất ===
+- id r115407 | Nhà | DT 417 m² | MT 4.0 m | sâu 104 m | tầng 6.0 | 55.2 tr/m² | tầng×số: True | DT=số sàn: True | số m² trong mô tả: [62.0, 68.0, 417.0]
+    «ền 80 triệu/ tháng. Diện tích: 68m², ngang 4m5 dài 15m.Diện tích xây dựng:62m2. Diện tích sử dụng: 417m2 Thiết kế 6 tầng gồm 7 căn hộ, dòng tiền kinh doanh mỗi tháng 80tr/tháng.»
+- id r156880 | Nhà | DT 300 m² | MT 5.0 m | sâu 60 m | tầng 3.0 | 26.0 tr/m² | tầng×số: True | DT=số sàn: True | số m² trong mô tả: [100.0, 300.0]
+    «à Nẵng & ĐH Ngoại Ngữ Đà Nẵng, gần Chợ Hòa Khánh Diện tích: 100m² đất vuông vức Diện tích sử dụng 300m2 Kết cấu: Nhà 3 tầng kiên cố, thiết kế hiện đại Công năng: 3PN, phòng khác»
+- id r20756 | Nhà | DT 290 m² | MT 5.0 m | sâu 58 m | tầng 4.0 | 51.0 tr/m² | tầng×số: True | DT=số sàn: True | số m² trong mô tả: [75.0, 290.0]
+    « tầng ngay sát bên Nguyễn Văn Thoại + Mặt tiền đường Tô Hiến Thành + 4 tầng với diện tích sử dụng 290m2 DTD: 75m2 ngang 5m Gồm 10 phòng đang khai thác cho thuê với công suất cao»
+- id r88373 | Nhà | DT 250 m² | MT 2.0 m | sâu 125 m | tầng 3.0 | 72.0 tr/m² | tầng×số: False | DT=số sàn: True | số m² trong mô tả: [97.0, 142.0, 250.0]
+    «thoáng, thuận tiện kinh doanh hoặc ở. Diện tích đất; 8x19m = 142m2. DTXD: 97m2. DTSD: 250m2. Nhà 3 tầng gồm 4 phòng ngủ, + 3WC phòng thờ, sinh hoạt chung sân thượng»
+- id r14282 | Nhà | DT 937 m² | MT 10.0 m | sâu 94 m | tầng 4.0 | 37.4 tr/m² | tầng×số: False | DT=số sàn: True | số m² trong mô tả: [250.1, 937.3]
+    «hâu, Đà nẵng. ( mặt sau nhà đều thông đi được.) + Diện tích xây dựng: 250,1m2 + Diện tích sàn:937,3m2 + Ngang 5,40 + Hướng Đông. + sàn trông suốt 4 tầng +6 pn+6wc. Thích hợp»
+- id r63598 | Shophouse | DT 375 m² | MT 5.0 m | sâu 75 m | tầng 4.0 | 52.0 tr/m² | tầng×số: False | DT=số sàn: True | số m² trong mô tả: [375.0]
+    «howroom, cửa hàng hoặc văn phòng. Thông tin chi tiết: Kết cấu: 4 tầng hiện đại. Diện tích sàn: 375m². Pháp lý: Đầy đủ, sẵn sàng sang tên ngay! Giá: 19,5 tỷ VND. Ưu điểm nổi »
+- id r3697 | Nhà | DT 200 m² | MT 3.0 m | sâu 67 m | tầng 3.0 | 42.0 tr/m² | tầng×số: True | DT=số sàn: False | số m² trong mô tả: [65.5]
+    «êng 3 tầng tại đường Hà Huy Tập, Phường An Khê, Thanh Khê, Đà Nẵng. - Diện tích 65,5m2, giá 8,4 tỷ VND. - Có 5PN, 3WC, nội thất đầy đủ tiện nghi - Đường rộng 10.5m, t»
+- id r51540 | Shophouse | DT 307.5 m² | MT 5.0 m | sâu 62 m | tầng 3.0 | 48.7 tr/m² | tầng×số: True | DT=số sàn: False | số m² trong mô tả: [102.5, 241.0, 307.5, 723.0]
+    «làn xe cực rộng. - Diện tích đất: 102.5m2 ngang 5m (3 căn 307.5m2 ngang 15m). - Diện tích sàn: 241m2/ căn (723 m2). - Hướng Đông Nam mát mẻ. - Giá nhà gần tương đương giá đấ»
+- id r157756 | Nhà | DT 155 m² | MT 5.0 m | sâu 31 m | tầng 2.0 | 77.4 tr/m² | tầng×số: True | DT=số sàn: True | số m² trong mô tả: [80.0, 155.0]
+    « Hoài Thanh cách cầu Trần Thị Lý 100m,Phường Mỹ An,NHS - Diện tích: 5x16= 80m², dtsd: 155m2 - Đường 7,5m lề 4m - Công năng: 3PN, 2wc, phòng khách, bếp, sân rộng rãi»
+- id r103195 | Shophouse | DT 191.11 m² | MT 7.0 m | sâu 27 m | tầng 2.0 | 101.7 tr/m² | tầng×số: True | DT=số sàn: True | số m² trong mô tả: [95.5, 191.1]
+    « Thông tin chi tiết: Diện tích tầng 1: 95,5 m2. Diện tích tầng 2: 95,5 m2. Tổng diện tích sử dụng: Gần 191,1 m2. Giá bán: 19,441 tỷ. Đặc điểm nổi bật: Vị trí: Ngay góc ngã tư Tr»
+- id r29622 | Nhà | DT 300 m² | MT 11.0 m | sâu 27 m | tầng 3.0 | 57.3 tr/m² | tầng×số: True | DT=số sàn: True | số m² trong mô tả: [100.0, 300.0]
+    «được xây dựng kiên cố 3 tầng, với diện tích đất 100m2 (ngang 11m x dài 9,1m) và tổng diện tích sàn lên đến 300m2, mang đến không gian sống rộng rãi và thoải mái. Cấu trúc 3 tầng:»
+- id r139966 | Shophouse | DT 191.11 m² | MT 7.1 m | sâu 27 m | tầng 2.0 | 101.0 tr/m² | tầng×số: True | DT=số sàn: True | số m² trong mô tả: [95.54, 191.11]
+    « Sun Group). - Diện tích tầng 1: 95.54 m². - Diện tích tầng 2: 95.57 m². - Tổng DTSD: 191.11 m2. Mặt tiền dài 7,1 m - Giá TT chuẩn: 19,4 tỷ VNĐ. - TT vay, ngân hàng»
+- id r97378 | Shophouse | DT 202 m² | MT 7.8 m | sâu 26 m | tầng 2.0 | 114.2 tr/m² | tầng×số: True | DT=số sàn: True | số m² trong mô tả: [98.3, 104.4, 200.0]
+    « Mã căn: S2B 01 03. Diện tích tầng 1: 104,4 m². Diện tích tầng 2: 98,3 m². Tổng diện tích sử dụng: Hơn 200 m². Giá bán: 23,07 tỷ. Mặt tiền rộng 7,8 m, thuận lợi cho kinh doanh. »
+- id r133951 | Shophouse | DT 145 m² | MT 7.9 m | sâu 18 m | tầng 2.0 | 124.1 tr/m² | tầng×số: True | DT=số sàn: True | số m² trong mô tả: [73.0, 145.0]
+    «a bậc nhất Đà Nẵng. Thông tin chi tiết: Diện tích mỗi tầng: 73m². - 2 tầng tổng diện tích sử dụng lên tới ~145m². - Tầng 1 cao 7m dễ dàng thiết kế thành nhà hàng sang trọng, sho»
+- id r24497 | Nhà | DT 200 m² | MT 11.0 m | sâu 18 m | tầng 2.0 | 86.0 tr/m² | tầng×số: True | DT=số sàn: True | số m² trong mô tả: [100.0, 200.0]
+    «được xây dựng kiên cố 2 tầng, với diện tích đất 100m² (ngang 11m x dài 9,1m) và tổng diện tích sàn lên đến 200m², mang đến không gian sống rộng rãi và thoải mái. Tầng 1 cao 7m có»
+- id r25877 | Shophouse | DT 200 m² | MT 11.0 m | sâu 18 m | tầng 2.0 | 86.0 tr/m² | tầng×số: True | DT=số sàn: True | số m² trong mô tả: [100.0, 200.0, 300.0]
+    « gian cho kinh doanh và an cư: - Diện tích đất: 100m² (ngang 11m x dài 9.1m). - Tổng diện tích sàn: 200m². Cấu trúc 2 tầng: - Tầng 1: 100m², trần cao 7m, có thể xây thêm tầng lửn»
+- id r19816 | Shophouse | DT 150 m² | MT 8.3 m | sâu 18 m | tầng 2.0 | 114.7 tr/m² | tầng×số: True | DT=số sàn: True | số m² trong mô tả: [73.7]
+    « 1 Sun Group). - Diện tích tầng 1: 73.8 m2. - Diện tích tầng 2: 73.7 m2. - Tổng DTSD: Gần 150 m. - Giá bán: 22.626.524.075 VNĐ. - TT sớm còn: 17,2 tỷ. - TT vay, ngâ»
+- id r142471 | Shophouse | DT 126 m² | MT 7.9 m | sâu 16 m | tầng 2.0 | 87.3 tr/m² | tầng×số: True | DT=số sàn: True | số m² trong mô tả: [66.0, 126.0]
+    « nhất Đà Nẵng. Thông tin chi tiết: Diện tích mỗi tầng: 60 - 66m². - 2 tầng tổng diện tích sử dụng lên tới ~126m². - Tầng 1 cao 7m dễ dàng thiết kế thành nhà hàng sang trọng, sho»
+- id r159331 | Nhà | DT 32 m² | MT 5.0 m | sâu 6 m | tầng 2.0 | 70.3 tr/m² | tầng×số: True | DT=số sàn: True | số m² trong mô tả: [16.0, 32.0]
+    «- Dt đất 16m2 Dtsd 32m2 ngang 5m x 3,7m. - Nhà 1 trệt 1 lầu công Năng : phòng khách bếp 1 wc trên »
+- id r147549 | Shophouse | DT 191.11 m² | MT 71.0 m | sâu 3 m | tầng 2.0 | 101.5 tr/m² | tầng×số: True | DT=số sàn: True | số m² trong mô tả: [95.54, 191.11]
+    «P: P1.01.12A - Diện tích tầng 1: 95.54 m². - Diện tích tầng 2: 95.57 m². - Tổng DTSD: 191.11 m². Mặt tiền dài 7,1 m - Tổng giá chưa CK: 23 tỷ. - TT vay vốn tự có 25»

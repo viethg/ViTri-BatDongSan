@@ -1,0 +1,22 @@
+ten_cu,ten_moi_2025,quan,loai_thay_doi,ghi_chu
+Hòa Khê,Thanh Khê Đông,Thanh Khê,nhap,
+Thanh Khê Đông,Thanh Khê Đông,Thanh Khê,nhan_nhap,
+Tam Thuận,Xuân Hà,Thanh Khê,nhap,
+Xuân Hà,Xuân Hà,Thanh Khê,nhan_nhap,
+Vĩnh Trung,Thạc Gián,Thanh Khê,nhap,
+Thạc Gián,Thạc Gián,Thanh Khê,nhan_nhap,
+Tân Chính,Chính Gián,Thanh Khê,nhap,
+Chính Gián,Chính Gián,Thanh Khê,nhan_nhap,
+Nam Dương,Phước Ninh,Hải Châu,nhap,
+Bình Hiên,Phước Ninh,Hải Châu,nhap,
+Phước Ninh,Phước Ninh,Hải Châu,nhan_nhap,
+Hòa Thuận Đông,Bình Thuận,Hải Châu,nhap,
+Bình Thuận,Bình Thuận,Hải Châu,nhan_nhap,
+Hải Châu I,Hải Châu,Hải Châu,nhap,phường mới
+Hải Châu II,Hải Châu,Hải Châu,nhap,phường mới
+An Hải Đông,An Hải Nam,Sơn Trà,nhap,phường mới
+An Hải Tây,An Hải Nam,Sơn Trà,nhap,phường mới
+Hòa Minh,Hòa Minh,Liên Chiểu,dieu_chinh_mot_phan,một phần chuyển sang Thanh Khê Tây; gộp đa giác không tái tạo được chính xác
+Thanh Khê Tây,Thanh Khê Tây,Thanh Khê,dieu_chinh_mot_phan,nhận một phần Hòa Minh
+Thuận Phước,Thuận Phước,Hải Châu,dieu_chinh_mot_phan,một phần chuyển sang Thanh Bình
+Thanh Bình,Thanh Bình,Hải Châu,dieu_chinh_mot_phan,nhận một phần Thuận Phước

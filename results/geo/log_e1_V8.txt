@@ -1,0 +1,6 @@
+
+===== 2026-12-05 22:30 | V8 (fold_don_vi_s42, mức học 100%) | thử=False | pid 24868 =====
+v8: R² 0.8648 | MdAPE 12.84% (279 giây)
+v8nn: R² 0.8668 | MdAPE 12.63% (316 giây)
+Kiểm v8 so với OOF 7e: lệch lớn nhất 0.00e+00; R² cũ 0.8648 / mới 0.8648
+Xong V8 (10.0 phút)

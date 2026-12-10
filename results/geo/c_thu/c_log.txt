@@ -1,0 +1,24 @@
+
+===== geo_c CHẠY THỬ bắt đầu 2026-12-05 21:46:34 =====
+Phần CV: 500 tin, 409 đơn vị, 91 phường; ln(giá/m²) trung bình 4.459
+Position (số tin): {'không khai': 202, 'Đường chính': 201, 'Trong hẻm': 97}
+  goc (B,U): R² 0.6475
+  goc (B+D,U): R² 0.6591
+  goc (B,E_xáo): R² 0.6231
+  goc (B+D,E_xáo): R² 0.6483
+  nạp OSM xong (15 s)
+R0_s42: đặc trưng 34 cột; độ dịch trung vị 0.0 m, max 0.0 m; trung vị kc_khong_hem 34.1 m, tỉ lệ gan_hem 0.436 (13 s)
+  KIỂM R = 0: lệch tuyệt đối lớn nhất so với kg5_osm_E 0, so với vi mô kg3 0 → TRÙNG
+R0_s42: R² (B,E) 0.6584, (B,E+) 0.6953, (B+D,E) 0.6696, (B+D,E+) 0.6955 (15 s; tổng 19 s)
+R25_s42: đặc trưng 34 cột; độ dịch trung vị 17.7 m, max 25.0 m; trung vị kc_khong_hem 35.2 m, tỉ lệ gan_hem 0.434 (2 s)
+R25_s42: R² (B,E) 0.6611, (B,E+) 0.6996, (B+D,E) 0.6704, (B+D,E+) 0.6929 (4 s; tổng 23 s)
+===== geo_c kết thúc 2026-12-05 21:46:57, 23 s =====
+
+===== geo_c CHẠY THỬ bắt đầu 2026-12-05 21:49:12 =====
+Phần CV: 500 tin, 409 đơn vị, 91 phường; ln(giá/m²) trung bình 4.459
+Position (số tin): {'không khai': 202, 'Đường chính': 201, 'Trong hẻm': 97}
+goc: đã có, bỏ qua
+R0_s42: đã có OOF, bỏ qua
+R25_s42: đã có OOF, bỏ qua
+Bước lỗi: không có
+===== geo_c kết thúc 2026-12-05 21:49:13, 0 s =====

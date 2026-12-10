@@ -1,0 +1,1228 @@
+2026-12-05 21:47:04 vòng quét: RAM trống 2.9 GB, đĩa trống 20.6 GB
+2026-12-05 21:47:14 === bắt đầu canh gác ===
+2026-12-05 21:47:14 vòng quét: RAM trống 2.7 GB, đĩa trống 20.6 GB
+2026-12-05 21:47:14 không còn việc dang_chay → vẫn canh tiếp (việc có thể chưa đăng ký)
+2026-12-05 22:02:14 vòng quét: RAM trống 4.9 GB, đĩa trống 20.2 GB
+2026-12-05 22:02:14 b_trang_thai.json: tong=None → không canh
+2026-12-05 22:02:14 c_trang_thai.json: pid 20692 đang sống
+2026-12-05 22:17:14 vòng quét: RAM trống 4.3 GB, đĩa trống 20.2 GB
+2026-12-05 22:17:14 a_trang_thai.json: pid 21480 đang sống
+2026-12-05 22:17:14 b_trang_thai.json: tong=xong → không canh
+2026-12-05 22:17:14 c_trang_thai.json: tong=xong → không canh
+2026-12-05 22:32:14 vòng quét: RAM trống 3.3 GB, đĩa trống 20.0 GB
+2026-12-05 22:32:14 a_trang_thai.json: pid 21480 đang sống
+2026-12-05 22:32:14 b_trang_thai.json: tong=xong → không canh
+2026-12-05 22:32:14 c_trang_thai.json: tong=xong → không canh
+2026-12-05 22:32:14 d_trang_thai.json: pid 1044 đang sống
+2026-12-05 22:32:14 e_trang_thai.json: pid 10556 đang sống
+2026-12-05 22:47:14 vòng quét: RAM trống 4.1 GB, đĩa trống 19.9 GB
+2026-12-05 22:47:14 a_trang_thai.json: pid 21480 đang sống
+2026-12-05 22:47:14 b_trang_thai.json: tong=xong → không canh
+2026-12-05 22:47:14 c_trang_thai.json: tong=xong → không canh
+2026-12-05 22:47:14 d_trang_thai.json: pid 1044 đang sống
+2026-12-05 22:47:14 e_trang_thai.json: pid 10556 đang sống
+2026-12-05 23:02:14 vòng quét: RAM trống 3.9 GB, đĩa trống 19.8 GB
+2026-12-05 23:02:14 a_trang_thai.json: pid 21480 đang sống
+2026-12-05 23:02:14 b_trang_thai.json: tong=xong → không canh
+2026-12-05 23:02:14 c_trang_thai.json: tong=xong → không canh
+2026-12-05 23:02:14 d_trang_thai.json: pid 1044 đang sống
+2026-12-05 23:02:14 e_trang_thai.json: pid 10556 đang sống
+2026-12-05 23:17:14 vòng quét: RAM trống 4.2 GB, đĩa trống 19.7 GB
+2026-12-05 23:17:14 a_trang_thai.json: pid 21480 đang sống
+2026-12-05 23:17:14 b_trang_thai.json: tong=xong → không canh
+2026-12-05 23:17:14 c_trang_thai.json: tong=xong → không canh
+2026-12-05 23:17:14 d_trang_thai.json: pid 1044 đang sống
+2026-12-05 23:17:14 e_trang_thai.json: pid 10556 đang sống
+2026-12-05 23:32:14 vòng quét: RAM trống 4.7 GB, đĩa trống 19.7 GB
+2026-12-05 23:32:14 a_trang_thai.json: pid 21480 đang sống
+2026-12-05 23:32:14 b_trang_thai.json: tong=xong → không canh
+2026-12-05 23:32:14 c_trang_thai.json: tong=xong → không canh
+2026-12-05 23:32:14 d_trang_thai.json: tong=xong → không canh
+2026-12-05 23:32:14 e_trang_thai.json: tong=xong → không canh
+2026-12-05 23:47:14 vòng quét: RAM trống 4.5 GB, đĩa trống 19.7 GB
+2026-12-05 23:47:14 a_trang_thai.json: pid 21480 đang sống
+2026-12-05 23:47:14 b_trang_thai.json: tong=xong → không canh
+2026-12-05 23:47:14 c_trang_thai.json: tong=xong → không canh
+2026-12-05 23:47:14 d_trang_thai.json: tong=xong → không canh
+2026-12-05 23:47:14 e_trang_thai.json: tong=xong → không canh
+2026-12-06 00:02:14 vòng quét: RAM trống 4.4 GB, đĩa trống 19.7 GB
+2026-12-06 00:02:14 a_trang_thai.json: pid 21480 đang sống
+2026-12-06 00:02:14 b_trang_thai.json: tong=xong → không canh
+2026-12-06 00:02:14 c_trang_thai.json: tong=xong → không canh
+2026-12-06 00:02:14 d_trang_thai.json: tong=xong → không canh
+2026-12-06 00:02:14 e_trang_thai.json: tong=xong → không canh
+2026-12-06 00:17:14 vòng quét: RAM trống 4.6 GB, đĩa trống 19.6 GB
+2026-12-06 00:17:14 a_trang_thai.json: pid 21480 đang sống
+2026-12-06 00:17:14 b_trang_thai.json: tong=xong → không canh
+2026-12-06 00:17:14 c_trang_thai.json: tong=xong → không canh
+2026-12-06 00:17:14 d_trang_thai.json: tong=xong → không canh
+2026-12-06 00:17:14 e_trang_thai.json: tong=xong → không canh
+2026-12-06 00:32:14 vòng quét: RAM trống 4.4 GB, đĩa trống 19.6 GB
+2026-12-06 00:32:14 a_trang_thai.json: pid 21480 đang sống
+2026-12-06 00:32:14 b_trang_thai.json: tong=xong → không canh
+2026-12-06 00:32:14 c_trang_thai.json: tong=xong → không canh
+2026-12-06 00:32:14 d_trang_thai.json: tong=xong → không canh
+2026-12-06 00:32:14 e_trang_thai.json: tong=xong → không canh
+2026-12-06 00:47:14 vòng quét: RAM trống 4.3 GB, đĩa trống 19.6 GB
+2026-12-06 00:47:14 a_trang_thai.json: pid 21480 đang sống
+2026-12-06 00:47:14 b_trang_thai.json: tong=xong → không canh
+2026-12-06 00:47:14 c_trang_thai.json: tong=xong → không canh
+2026-12-06 00:47:14 d_trang_thai.json: tong=xong → không canh
+2026-12-06 00:47:14 e_trang_thai.json: tong=xong → không canh
+2026-12-06 01:02:14 vòng quét: RAM trống 4.3 GB, đĩa trống 19.6 GB
+2026-12-06 01:02:14 a_trang_thai.json: pid 21480 đang sống
+2026-12-06 01:02:14 b_trang_thai.json: tong=xong → không canh
+2026-12-06 01:02:14 c_trang_thai.json: tong=xong → không canh
+2026-12-06 01:02:14 d_trang_thai.json: tong=xong → không canh
+2026-12-06 01:02:14 e_trang_thai.json: tong=xong → không canh
+2026-12-06 01:17:14 vòng quét: RAM trống 4.4 GB, đĩa trống 19.6 GB
+2026-12-06 01:17:14 a_trang_thai.json: pid 21480 đang sống
+2026-12-06 01:17:14 b_trang_thai.json: tong=xong → không canh
+2026-12-06 01:17:14 c_trang_thai.json: tong=xong → không canh
+2026-12-06 01:17:14 d_trang_thai.json: tong=xong → không canh
+2026-12-06 01:17:14 e_trang_thai.json: tong=xong → không canh
+2026-12-06 01:32:14 vòng quét: RAM trống 5.1 GB, đĩa trống 19.6 GB
+2026-12-06 01:32:14 a_trang_thai.json: tong=xong → không canh
+2026-12-06 01:32:14 b_trang_thai.json: tong=xong → không canh
+2026-12-06 01:32:14 c_trang_thai.json: tong=xong → không canh
+2026-12-06 01:32:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 01:32:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 01:32:15 không còn việc dang_chay → vẫn canh tiếp (việc có thể chưa đăng ký)
+2026-12-06 01:47:15 vòng quét: RAM trống 5.1 GB, đĩa trống 19.6 GB
+2026-12-06 01:47:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 01:47:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 01:47:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 01:47:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 01:47:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 01:47:15 không còn việc dang_chay → vẫn canh tiếp (việc có thể chưa đăng ký)
+2026-12-06 02:02:15 vòng quét: RAM trống 5.5 GB, đĩa trống 19.6 GB
+2026-12-06 02:02:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 02:02:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 02:02:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 02:02:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 02:02:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 02:02:15 không còn việc dang_chay → vẫn canh tiếp (việc có thể chưa đăng ký)
+2026-12-06 02:17:15 vòng quét: RAM trống 5.4 GB, đĩa trống 19.5 GB
+2026-12-06 02:17:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 02:17:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 02:17:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 02:17:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 02:17:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 02:17:15 g_trang_thai.json: pid 32004 đã chết → KHỞI ĐỘNG LẠI lần 1: pid mới 22236, lệnh ['src/geo/g0_chay.py']
+2026-12-06 02:17:15 h_trang_thai.json: pid 18800 đang sống
+2026-12-06 02:32:15 vòng quét: RAM trống 4.7 GB, đĩa trống 19.3 GB
+2026-12-06 02:32:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 02:32:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 02:32:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 02:32:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 02:32:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 02:32:15 g_trang_thai.json: pid 22236 đang sống
+2026-12-06 02:32:15 h_trang_thai.json: pid 18800 đang sống
+2026-12-06 02:47:15 vòng quét: RAM trống 4.3 GB, đĩa trống 19.2 GB
+2026-12-06 02:47:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 02:47:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 02:47:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 02:47:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 02:47:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 02:47:15 f_trang_thai.json: pid 23636 đang sống
+2026-12-06 02:47:15 g_trang_thai.json: pid 22236 đang sống
+2026-12-06 02:47:15 h_trang_thai.json: pid 18800 đang sống
+2026-12-06 03:02:15 vòng quét: RAM trống 4.7 GB, đĩa trống 19.1 GB
+2026-12-06 03:02:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 03:02:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 03:02:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 03:02:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 03:02:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 03:02:15 f_trang_thai.json: tong=xong → không canh
+2026-12-06 03:02:15 g_trang_thai.json: pid 22236 đang sống
+2026-12-06 03:02:15 h_trang_thai.json: pid 18800 đang sống
+2026-12-06 03:17:15 vòng quét: RAM trống 4.4 GB, đĩa trống 19.0 GB
+2026-12-06 03:17:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 03:17:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 03:17:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 03:17:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 03:17:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 03:17:15 f_trang_thai.json: tong=xong → không canh
+2026-12-06 03:17:15 g_trang_thai.json: pid 22236 đang sống
+2026-12-06 03:17:15 h_trang_thai.json: pid 18800 đang sống
+2026-12-06 03:32:15 vòng quét: RAM trống 5.1 GB, đĩa trống 19.0 GB
+2026-12-06 03:32:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 03:32:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 03:32:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 03:32:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 03:32:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 03:32:15 f_trang_thai.json: tong=xong → không canh
+2026-12-06 03:32:15 g_trang_thai.json: pid 22236 đang sống
+2026-12-06 03:32:15 h_trang_thai.json: pid 18800 đang sống
+2026-12-06 03:47:15 vòng quét: RAM trống 5.4 GB, đĩa trống 19.0 GB
+2026-12-06 03:47:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 03:47:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 03:47:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 03:47:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 03:47:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 03:47:15 f_trang_thai.json: tong=xong → không canh
+2026-12-06 03:47:15 g_trang_thai.json: tong=xong → không canh
+2026-12-06 03:47:15 h_trang_thai.json: pid 18800 đang sống
+2026-12-06 04:02:15 vòng quét: RAM trống 5.1 GB, đĩa trống 19.0 GB
+2026-12-06 04:02:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 04:02:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 04:02:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 04:02:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 04:02:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 04:02:15 f_trang_thai.json: tong=xong → không canh
+2026-12-06 04:02:15 g_trang_thai.json: tong=xong → không canh
+2026-12-06 04:02:15 h_trang_thai.json: pid 18800 đang sống
+2026-12-06 04:17:15 vòng quét: RAM trống 5.4 GB, đĩa trống 19.0 GB
+2026-12-06 04:17:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 04:17:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 04:17:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 04:17:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 04:17:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 04:17:15 f_trang_thai.json: tong=xong → không canh
+2026-12-06 04:17:15 g_trang_thai.json: tong=xong → không canh
+2026-12-06 04:17:15 h_trang_thai.json: pid 18800 đang sống
+2026-12-06 04:32:15 vòng quét: RAM trống 5.6 GB, đĩa trống 18.9 GB
+2026-12-06 04:32:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 04:32:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 04:32:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 04:32:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 04:32:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 04:32:15 f_trang_thai.json: tong=xong → không canh
+2026-12-06 04:32:15 g_trang_thai.json: tong=xong → không canh
+2026-12-06 04:32:15 h_trang_thai.json: pid 18800 đang sống
+2026-12-06 04:47:15 vòng quét: RAM trống 5.5 GB, đĩa trống 18.9 GB
+2026-12-06 04:47:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 04:47:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 04:47:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 04:47:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 04:47:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 04:47:15 f_trang_thai.json: tong=xong → không canh
+2026-12-06 04:47:15 g_trang_thai.json: tong=xong → không canh
+2026-12-06 04:47:15 h_trang_thai.json: pid 18800 đang sống
+2026-12-06 05:02:15 vòng quét: RAM trống 5.0 GB, đĩa trống 18.9 GB
+2026-12-06 05:02:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 05:02:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 05:02:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 05:02:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 05:02:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 05:02:15 f_trang_thai.json: tong=xong → không canh
+2026-12-06 05:02:15 g_trang_thai.json: tong=xong → không canh
+2026-12-06 05:02:15 h_trang_thai.json: pid 18800 đang sống
+2026-12-06 05:17:15 vòng quét: RAM trống 5.4 GB, đĩa trống 18.9 GB
+2026-12-06 05:17:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 05:17:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 05:17:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 05:17:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 05:17:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 05:17:15 f_trang_thai.json: tong=xong → không canh
+2026-12-06 05:17:15 g_trang_thai.json: tong=xong → không canh
+2026-12-06 05:17:15 h_trang_thai.json: pid 18800 đang sống
+2026-12-06 05:32:15 vòng quét: RAM trống 6.1 GB, đĩa trống 18.9 GB
+2026-12-06 05:32:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 05:32:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 05:32:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 05:32:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 05:32:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 05:32:15 f_trang_thai.json: tong=xong → không canh
+2026-12-06 05:32:15 g_trang_thai.json: tong=xong → không canh
+2026-12-06 05:32:15 h_trang_thai.json: tong=xong → không canh
+2026-12-06 05:32:15 không còn việc dang_chay → vẫn canh tiếp (việc có thể chưa đăng ký)
+2026-12-06 05:47:15 vòng quét: RAM trống 6.2 GB, đĩa trống 18.9 GB
+2026-12-06 05:47:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 05:47:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 05:47:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 05:47:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 05:47:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 05:47:15 f_trang_thai.json: tong=xong → không canh
+2026-12-06 05:47:15 g_trang_thai.json: tong=xong → không canh
+2026-12-06 05:47:15 h_trang_thai.json: tong=xong → không canh
+2026-12-06 05:47:15 không còn việc dang_chay → vẫn canh tiếp (việc có thể chưa đăng ký)
+2026-12-06 06:02:15 vòng quét: RAM trống 6.1 GB, đĩa trống 18.9 GB
+2026-12-06 06:02:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 06:02:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 06:02:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 06:02:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 06:02:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 06:02:15 f_trang_thai.json: tong=xong → không canh
+2026-12-06 06:02:15 g_trang_thai.json: tong=xong → không canh
+2026-12-06 06:02:15 h_trang_thai.json: tong=xong → không canh
+2026-12-06 06:02:15 không còn việc dang_chay → vẫn canh tiếp (việc có thể chưa đăng ký)
+2026-12-06 06:17:15 vòng quét: RAM trống 6.1 GB, đĩa trống 18.9 GB
+2026-12-06 06:17:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 06:17:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 06:17:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 06:17:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 06:17:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 06:17:15 f_trang_thai.json: tong=xong → không canh
+2026-12-06 06:17:15 g_trang_thai.json: tong=xong → không canh
+2026-12-06 06:17:15 h_trang_thai.json: tong=xong → không canh
+2026-12-06 06:17:15 không còn việc dang_chay → vẫn canh tiếp (việc có thể chưa đăng ký)
+2026-12-06 06:32:15 vòng quét: RAM trống 6.1 GB, đĩa trống 18.9 GB
+2026-12-06 06:32:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 06:32:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 06:32:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 06:32:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 06:32:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 06:32:15 f_trang_thai.json: tong=xong → không canh
+2026-12-06 06:32:15 g_trang_thai.json: tong=xong → không canh
+2026-12-06 06:32:15 h_trang_thai.json: tong=xong → không canh
+2026-12-06 06:32:15 không còn việc dang_chay → vẫn canh tiếp (việc có thể chưa đăng ký)
+2026-12-06 06:47:15 vòng quét: RAM trống 6.1 GB, đĩa trống 18.9 GB
+2026-12-06 06:47:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 06:47:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 06:47:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 06:47:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 06:47:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 06:47:15 f_trang_thai.json: tong=xong → không canh
+2026-12-06 06:47:15 g_trang_thai.json: tong=xong → không canh
+2026-12-06 06:47:15 h_trang_thai.json: tong=xong → không canh
+2026-12-06 06:47:15 không còn việc dang_chay → vẫn canh tiếp (việc có thể chưa đăng ký)
+2026-12-06 07:02:15 vòng quét: RAM trống 5.9 GB, đĩa trống 18.9 GB
+2026-12-06 07:02:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 07:02:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 07:02:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 07:02:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 07:02:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 07:02:15 f_trang_thai.json: tong=xong → không canh
+2026-12-06 07:02:15 g_trang_thai.json: tong=xong → không canh
+2026-12-06 07:02:15 h_trang_thai.json: tong=xong → không canh
+2026-12-06 07:02:15 không còn việc dang_chay → vẫn canh tiếp (việc có thể chưa đăng ký)
+2026-12-06 07:17:15 vòng quét: RAM trống 6.1 GB, đĩa trống 18.9 GB
+2026-12-06 07:17:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 07:17:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 07:17:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 07:17:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 07:17:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 07:17:15 f_trang_thai.json: tong=xong → không canh
+2026-12-06 07:17:15 g_trang_thai.json: tong=xong → không canh
+2026-12-06 07:17:15 h_trang_thai.json: tong=xong → không canh
+2026-12-06 07:17:15 không còn việc dang_chay → vẫn canh tiếp (việc có thể chưa đăng ký)
+2026-12-06 07:32:15 vòng quét: RAM trống 6.1 GB, đĩa trống 18.9 GB
+2026-12-06 07:32:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 07:32:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 07:32:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 07:32:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 07:32:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 07:32:15 f_trang_thai.json: tong=xong → không canh
+2026-12-06 07:32:15 g_trang_thai.json: tong=xong → không canh
+2026-12-06 07:32:15 h_trang_thai.json: tong=xong → không canh
+2026-12-06 07:32:15 không còn việc dang_chay → vẫn canh tiếp (việc có thể chưa đăng ký)
+2026-12-06 07:47:15 vòng quét: RAM trống 6.1 GB, đĩa trống 18.9 GB
+2026-12-06 07:47:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 07:47:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 07:47:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 07:47:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 07:47:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 07:47:15 f_trang_thai.json: tong=xong → không canh
+2026-12-06 07:47:15 g_trang_thai.json: tong=xong → không canh
+2026-12-06 07:47:15 h_trang_thai.json: tong=xong → không canh
+2026-12-06 07:47:15 không còn việc dang_chay → vẫn canh tiếp (việc có thể chưa đăng ký)
+2026-12-06 08:02:15 vòng quét: RAM trống 6.1 GB, đĩa trống 18.9 GB
+2026-12-06 08:02:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 08:02:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 08:02:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 08:02:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 08:02:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 08:02:15 f_trang_thai.json: tong=xong → không canh
+2026-12-06 08:02:15 g_trang_thai.json: tong=xong → không canh
+2026-12-06 08:02:15 h_trang_thai.json: tong=xong → không canh
+2026-12-06 08:02:15 không còn việc dang_chay → vẫn canh tiếp (việc có thể chưa đăng ký)
+2026-12-06 08:17:15 vòng quét: RAM trống 6.5 GB, đĩa trống 18.9 GB
+2026-12-06 08:17:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 08:17:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 08:17:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 08:17:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 08:17:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 08:17:15 f_trang_thai.json: tong=xong → không canh
+2026-12-06 08:17:15 g_trang_thai.json: tong=xong → không canh
+2026-12-06 08:17:15 h_trang_thai.json: tong=xong → không canh
+2026-12-06 08:17:15 không còn việc dang_chay → vẫn canh tiếp (việc có thể chưa đăng ký)
+2026-12-06 08:32:15 vòng quét: RAM trống 6.2 GB, đĩa trống 18.9 GB
+2026-12-06 08:32:15 a_trang_thai.json: tong=xong → không canh
+2026-12-06 08:32:15 b_trang_thai.json: tong=xong → không canh
+2026-12-06 08:32:15 c_trang_thai.json: tong=xong → không canh
+2026-12-06 08:32:15 d_trang_thai.json: tong=xong → không canh
+2026-12-06 08:32:15 e_trang_thai.json: tong=xong → không canh
+2026-12-06 08:32:15 f_trang_thai.json: tong=xong → không canh
+2026-12-06 08:32:15 g_trang_thai.json: tong=xong → không canh
+2026-12-06 08:32:15 h_trang_thai.json: tong=xong → không canh
+2026-12-06 08:32:15 không còn việc dang_chay → vẫn canh tiếp (việc có thể chưa đăng ký)
+2026-12-06 09:37:51 === bắt đầu canh gác ===
+2026-12-06 09:37:51 vòng quét: RAM trống 4.4 GB, đĩa trống 18.6 GB
+2026-12-06 09:37:51 a_trang_thai.json: tong=xong → không canh
+2026-12-06 09:37:51 b_trang_thai.json: tong=xong → không canh
+2026-12-06 09:37:51 c_trang_thai.json: tong=xong → không canh
+2026-12-06 09:37:51 d_trang_thai.json: tong=xong → không canh
+2026-12-06 09:37:51 e_trang_thai.json: tong=xong → không canh
+2026-12-06 09:37:51 f_trang_thai.json: tong=xong → không canh
+2026-12-06 09:37:51 g_trang_thai.json: tong=xong → không canh
+2026-12-06 09:37:51 h_trang_thai.json: tong=xong → không canh
+2026-12-06 09:37:51 i_trang_thai.json: tong=xong → không canh
+2026-12-06 09:37:51 không còn việc dang_chay → vẫn canh tiếp (việc có thể chưa đăng ký)
+2026-12-06 09:52:51 vòng quét: RAM trống 4.2 GB, đĩa trống 18.6 GB
+2026-12-06 09:52:51 a_trang_thai.json: tong=xong → không canh
+2026-12-06 09:52:51 b_trang_thai.json: tong=xong → không canh
+2026-12-06 09:52:51 c_trang_thai.json: tong=xong → không canh
+2026-12-06 09:52:51 d_trang_thai.json: tong=xong → không canh
+2026-12-06 09:52:51 e_trang_thai.json: tong=xong → không canh
+2026-12-06 09:52:51 f_trang_thai.json: tong=xong → không canh
+2026-12-06 09:52:51 g_trang_thai.json: tong=xong → không canh
+2026-12-06 09:52:51 h_trang_thai.json: tong=xong → không canh
+2026-12-06 09:52:51 i_trang_thai.json: tong=xong → không canh
+2026-12-06 09:52:51 j_trang_thai.json: pid 22236 đang sống
+2026-12-06 09:52:51 k_trang_thai.json: pid 7404 đang sống
+2026-12-06 10:07:51 vòng quét: RAM trống 4.4 GB, đĩa trống 18.5 GB
+2026-12-06 10:07:51 a_trang_thai.json: tong=xong → không canh
+2026-12-06 10:07:51 b_trang_thai.json: tong=xong → không canh
+2026-12-06 10:07:51 c_trang_thai.json: tong=xong → không canh
+2026-12-06 10:07:51 d_trang_thai.json: tong=xong → không canh
+2026-12-06 10:07:51 e_trang_thai.json: tong=xong → không canh
+2026-12-06 10:07:51 f_trang_thai.json: tong=xong → không canh
+2026-12-06 10:07:51 g_trang_thai.json: tong=xong → không canh
+2026-12-06 10:07:51 h_trang_thai.json: tong=xong → không canh
+2026-12-06 10:07:51 i_trang_thai.json: tong=xong → không canh
+2026-12-06 10:07:51 j_trang_thai.json: pid 22236 đang sống
+2026-12-06 10:07:51 k_trang_thai.json: pid 7404 đang sống
+2026-12-06 10:22:51 vòng quét: RAM trống 4.0 GB, đĩa trống 18.5 GB
+2026-12-06 10:22:51 a_trang_thai.json: tong=xong → không canh
+2026-12-06 10:22:51 b_trang_thai.json: tong=xong → không canh
+2026-12-06 10:22:51 c_trang_thai.json: tong=xong → không canh
+2026-12-06 10:22:51 d_trang_thai.json: tong=xong → không canh
+2026-12-06 10:22:51 e_trang_thai.json: tong=xong → không canh
+2026-12-06 10:22:51 f_trang_thai.json: tong=xong → không canh
+2026-12-06 10:22:51 g_trang_thai.json: tong=xong → không canh
+2026-12-06 10:22:51 h_trang_thai.json: tong=xong → không canh
+2026-12-06 10:22:51 i_trang_thai.json: tong=xong → không canh
+2026-12-06 10:22:51 j_trang_thai.json: tong=xong → không canh
+2026-12-06 10:22:51 k_trang_thai.json: pid 7404 đang sống
+2026-12-06 10:37:51 vòng quét: RAM trống 4.2 GB, đĩa trống 18.5 GB
+2026-12-06 10:37:51 a_trang_thai.json: tong=xong → không canh
+2026-12-06 10:37:51 b_trang_thai.json: tong=xong → không canh
+2026-12-06 10:37:51 c_trang_thai.json: tong=xong → không canh
+2026-12-06 10:37:51 d_trang_thai.json: tong=xong → không canh
+2026-12-06 10:37:51 e_trang_thai.json: tong=xong → không canh
+2026-12-06 10:37:51 f_trang_thai.json: tong=xong → không canh
+2026-12-06 10:37:51 g_trang_thai.json: tong=xong → không canh
+2026-12-06 10:37:51 h_trang_thai.json: tong=xong → không canh
+2026-12-06 10:37:51 i_trang_thai.json: tong=xong → không canh
+2026-12-06 10:37:51 j_trang_thai.json: tong=xong → không canh
+2026-12-06 10:37:51 k_trang_thai.json: pid 7404 đang sống
+2026-12-06 10:52:51 vòng quét: RAM trống 4.1 GB, đĩa trống 18.5 GB
+2026-12-06 10:52:51 a_trang_thai.json: tong=xong → không canh
+2026-12-06 10:52:51 b_trang_thai.json: tong=xong → không canh
+2026-12-06 10:52:51 c_trang_thai.json: tong=xong → không canh
+2026-12-06 10:52:51 d_trang_thai.json: tong=xong → không canh
+2026-12-06 10:52:51 e_trang_thai.json: tong=xong → không canh
+2026-12-06 10:52:51 f_trang_thai.json: tong=xong → không canh
+2026-12-06 10:52:51 g_trang_thai.json: tong=xong → không canh
+2026-12-06 10:52:51 h_trang_thai.json: tong=xong → không canh
+2026-12-06 10:52:51 i_trang_thai.json: tong=xong → không canh
+2026-12-06 10:52:51 j_trang_thai.json: tong=xong → không canh
+2026-12-06 10:52:51 k_trang_thai.json: pid 7404 đang sống
+2026-12-06 11:07:51 vòng quét: RAM trống 4.3 GB, đĩa trống 18.5 GB
+2026-12-06 11:07:51 a_trang_thai.json: tong=xong → không canh
+2026-12-06 11:07:51 b_trang_thai.json: tong=xong → không canh
+2026-12-06 11:07:51 c_trang_thai.json: tong=xong → không canh
+2026-12-06 11:07:51 d_trang_thai.json: tong=xong → không canh
+2026-12-06 11:07:51 e_trang_thai.json: tong=xong → không canh
+2026-12-06 11:07:51 f_trang_thai.json: tong=xong → không canh
+2026-12-06 11:07:51 g_trang_thai.json: tong=xong → không canh
+2026-12-06 11:07:51 h_trang_thai.json: tong=xong → không canh
+2026-12-06 11:07:51 i_trang_thai.json: tong=xong → không canh
+2026-12-06 11:07:51 j_trang_thai.json: tong=xong → không canh
+2026-12-06 11:07:51 k_trang_thai.json: pid 7404 đang sống
+2026-12-06 11:22:51 vòng quét: RAM trống 4.5 GB, đĩa trống 18.5 GB
+2026-12-06 11:22:51 a_trang_thai.json: tong=xong → không canh
+2026-12-06 11:22:51 b_trang_thai.json: tong=xong → không canh
+2026-12-06 11:22:51 c_trang_thai.json: tong=xong → không canh
+2026-12-06 11:22:51 d_trang_thai.json: tong=xong → không canh
+2026-12-06 11:22:51 e_trang_thai.json: tong=xong → không canh
+2026-12-06 11:22:51 f_trang_thai.json: tong=xong → không canh
+2026-12-06 11:22:51 g_trang_thai.json: tong=xong → không canh
+2026-12-06 11:22:51 h_trang_thai.json: tong=xong → không canh
+2026-12-06 11:22:51 i_trang_thai.json: tong=xong → không canh
+2026-12-06 11:22:51 j_trang_thai.json: tong=xong → không canh
+2026-12-06 11:22:51 k_trang_thai.json: pid 7404 đang sống
+2026-12-06 11:37:51 vòng quét: RAM trống 4.5 GB, đĩa trống 18.5 GB
+2026-12-06 11:37:51 a_trang_thai.json: tong=xong → không canh
+2026-12-06 11:37:51 b_trang_thai.json: tong=xong → không canh
+2026-12-06 11:37:51 c_trang_thai.json: tong=xong → không canh
+2026-12-06 11:37:51 d_trang_thai.json: tong=xong → không canh
+2026-12-06 11:37:51 e_trang_thai.json: tong=xong → không canh
+2026-12-06 11:37:51 f_trang_thai.json: tong=xong → không canh
+2026-12-06 11:37:51 g_trang_thai.json: tong=xong → không canh
+2026-12-06 11:37:51 h_trang_thai.json: tong=xong → không canh
+2026-12-06 11:37:51 i_trang_thai.json: tong=xong → không canh
+2026-12-06 11:37:51 j_trang_thai.json: tong=xong → không canh
+2026-12-06 11:37:51 k_trang_thai.json: pid 7404 đang sống
+2026-12-06 11:52:51 vòng quét: RAM trống 4.4 GB, đĩa trống 18.5 GB
+2026-12-06 11:52:51 a_trang_thai.json: tong=xong → không canh
+2026-12-06 11:52:51 b_trang_thai.json: tong=xong → không canh
+2026-12-06 11:52:51 c_trang_thai.json: tong=xong → không canh
+2026-12-06 11:52:51 d_trang_thai.json: tong=xong → không canh
+2026-12-06 11:52:51 e_trang_thai.json: tong=xong → không canh
+2026-12-06 11:52:51 f_trang_thai.json: tong=xong → không canh
+2026-12-06 11:52:51 g_trang_thai.json: tong=xong → không canh
+2026-12-06 11:52:51 h_trang_thai.json: tong=xong → không canh
+2026-12-06 11:52:51 i_trang_thai.json: tong=xong → không canh
+2026-12-06 11:52:51 j_trang_thai.json: tong=xong → không canh
+2026-12-06 11:52:51 k_trang_thai.json: pid 7404 đang sống
+2026-12-06 12:07:51 vòng quét: RAM trống 4.7 GB, đĩa trống 18.5 GB
+2026-12-06 12:07:51 a_trang_thai.json: tong=xong → không canh
+2026-12-06 12:07:51 b_trang_thai.json: tong=xong → không canh
+2026-12-06 12:07:51 c_trang_thai.json: tong=xong → không canh
+2026-12-06 12:07:51 d_trang_thai.json: tong=xong → không canh
+2026-12-06 12:07:51 e_trang_thai.json: tong=xong → không canh
+2026-12-06 12:07:51 f_trang_thai.json: tong=xong → không canh
+2026-12-06 12:07:51 g_trang_thai.json: tong=xong → không canh
+2026-12-06 12:07:51 h_trang_thai.json: tong=xong → không canh
+2026-12-06 12:07:51 i_trang_thai.json: tong=xong → không canh
+2026-12-06 12:07:51 j_trang_thai.json: tong=xong → không canh
+2026-12-06 12:07:51 k_trang_thai.json: tong=xong → không canh
+2026-12-06 12:07:51 không còn việc dang_chay → vẫn canh tiếp (việc có thể chưa đăng ký)
+2026-12-06 12:43:37 vòng quét: RAM trống 4.8 GB, đĩa trống 18.5 GB
+2026-12-06 12:43:37 a_trang_thai.json: tong=xong → không canh
+2026-12-06 12:43:37 b_trang_thai.json: tong=xong → không canh
+2026-12-06 12:43:37 c_trang_thai.json: tong=xong → không canh
+2026-12-06 12:43:37 d_trang_thai.json: tong=xong → không canh
+2026-12-06 12:43:37 e_trang_thai.json: tong=xong → không canh
+2026-12-06 12:43:37 f_trang_thai.json: tong=xong → không canh
+2026-12-06 12:43:37 g_trang_thai.json: tong=xong → không canh
+2026-12-06 12:43:37 h_trang_thai.json: tong=xong → không canh
+2026-12-06 12:43:37 i_trang_thai.json: tong=xong → không canh
+2026-12-06 12:43:37 j_trang_thai.json: tong=xong → không canh
+2026-12-06 12:43:37 k_trang_thai.json: tong=xong → không canh
+2026-12-06 12:43:37 không còn việc dang_chay → vẫn canh tiếp (việc có thể chưa đăng ký)
+2026-12-06 12:58:37 vòng quét: RAM trống 5.4 GB, đĩa trống 18.5 GB
+2026-12-06 12:58:37 a_trang_thai.json: tong=xong → không canh
+2026-12-06 12:58:37 b_trang_thai.json: tong=xong → không canh
+2026-12-06 12:58:37 c_trang_thai.json: tong=xong → không canh
+2026-12-06 12:58:37 d_trang_thai.json: tong=xong → không canh
+2026-12-06 12:58:37 e_trang_thai.json: tong=xong → không canh
+2026-12-06 12:58:37 f_trang_thai.json: tong=xong → không canh
+2026-12-06 12:58:37 g_trang_thai.json: tong=xong → không canh
+2026-12-06 12:58:37 h_trang_thai.json: tong=xong → không canh
+2026-12-06 12:58:37 i_trang_thai.json: tong=xong → không canh
+2026-12-06 12:58:37 j_trang_thai.json: tong=xong → không canh
+2026-12-06 12:58:37 k_trang_thai.json: tong=xong → không canh
+2026-12-06 12:58:37 không còn việc dang_chay → vẫn canh tiếp (việc có thể chưa đăng ký)
+2026-12-06 13:13:37 vòng quét: RAM trống 6.1 GB, đĩa trống 18.5 GB
+2026-12-06 13:13:37 a_trang_thai.json: tong=xong → không canh
+2026-12-06 13:13:37 b_trang_thai.json: tong=xong → không canh
+2026-12-06 13:13:37 c_trang_thai.json: tong=xong → không canh
+2026-12-06 13:13:37 d_trang_thai.json: tong=xong → không canh
+2026-12-06 13:13:37 e_trang_thai.json: tong=xong → không canh
+2026-12-06 13:13:37 f_trang_thai.json: tong=xong → không canh
+2026-12-06 13:13:37 g_trang_thai.json: tong=xong → không canh
+2026-12-06 13:13:37 h_trang_thai.json: tong=xong → không canh
+2026-12-06 13:13:37 i_trang_thai.json: tong=xong → không canh
+2026-12-06 13:13:37 j_trang_thai.json: tong=xong → không canh
+2026-12-06 13:13:37 k_trang_thai.json: tong=xong → không canh
+2026-12-06 13:13:37 không còn việc dang_chay → vẫn canh tiếp (việc có thể chưa đăng ký)
+2026-12-06 13:28:37 vòng quét: RAM trống 4.1 GB, đĩa trống 18.5 GB
+2026-12-06 13:28:37 a_trang_thai.json: tong=xong → không canh
+2026-12-06 13:28:37 b_trang_thai.json: tong=xong → không canh
+2026-12-06 13:28:37 c_trang_thai.json: tong=xong → không canh
+2026-12-06 13:28:37 d_trang_thai.json: tong=xong → không canh
+2026-12-06 13:28:37 e_trang_thai.json: tong=xong → không canh
+2026-12-06 13:28:37 f_trang_thai.json: tong=xong → không canh
+2026-12-06 13:28:37 g_trang_thai.json: tong=xong → không canh
+2026-12-06 13:28:37 h_trang_thai.json: tong=xong → không canh
+2026-12-06 13:28:37 i_trang_thai.json: tong=xong → không canh
+2026-12-06 13:28:37 j_trang_thai.json: tong=xong → không canh
+2026-12-06 13:28:37 k_trang_thai.json: tong=xong → không canh
+2026-12-06 13:28:37 không còn việc dang_chay → vẫn canh tiếp (việc có thể chưa đăng ký)
+2026-12-06 13:43:37 vòng quét: RAM trống 4.5 GB, đĩa trống 18.5 GB
+2026-12-06 13:43:37 a_trang_thai.json: tong=xong → không canh
+2026-12-06 13:43:37 b_trang_thai.json: tong=xong → không canh
+2026-12-06 13:43:37 c_trang_thai.json: tong=xong → không canh
+2026-12-06 13:43:37 d_trang_thai.json: tong=xong → không canh
+2026-12-06 13:43:37 e_trang_thai.json: tong=xong → không canh
+2026-12-06 13:43:37 f_trang_thai.json: tong=xong → không canh
+2026-12-06 13:43:37 g_trang_thai.json: tong=xong → không canh
+2026-12-06 13:43:37 h_trang_thai.json: tong=xong → không canh
+2026-12-06 13:43:37 i_trang_thai.json: tong=xong → không canh
+2026-12-06 13:43:37 j_trang_thai.json: tong=xong → không canh
+2026-12-06 13:43:37 k_trang_thai.json: tong=xong → không canh
+2026-12-06 13:43:37 không còn việc dang_chay → vẫn canh tiếp (việc có thể chưa đăng ký)
+2026-12-06 13:58:37 vòng quét: RAM trống 3.4 GB, đĩa trống 18.5 GB
+2026-12-06 13:58:37 a_trang_thai.json: tong=xong → không canh
+2026-12-06 13:58:37 b_trang_thai.json: tong=xong → không canh
+2026-12-06 13:58:37 c_trang_thai.json: tong=xong → không canh
+2026-12-06 13:58:37 d_trang_thai.json: tong=xong → không canh
+2026-12-06 13:58:37 e_trang_thai.json: tong=xong → không canh
+2026-12-06 13:58:37 f_trang_thai.json: tong=xong → không canh
+2026-12-06 13:58:37 g_trang_thai.json: tong=xong → không canh
+2026-12-06 13:58:37 h_trang_thai.json: tong=xong → không canh
+2026-12-06 13:58:37 i_trang_thai.json: tong=xong → không canh
+2026-12-06 13:58:37 j_trang_thai.json: tong=xong → không canh
+2026-12-06 13:58:37 k_trang_thai.json: tong=xong → không canh
+2026-12-06 13:58:37 m_trang_thai.json: pid 25856 đang sống
+2026-12-06 14:13:37 vòng quét: RAM trống 3.7 GB, đĩa trống 18.5 GB
+2026-12-06 14:13:37 a_trang_thai.json: tong=xong → không canh
+2026-12-06 14:13:37 b_trang_thai.json: tong=xong → không canh
+2026-12-06 14:13:37 c_trang_thai.json: tong=xong → không canh
+2026-12-06 14:13:37 d_trang_thai.json: tong=xong → không canh
+2026-12-06 14:13:37 e_trang_thai.json: tong=xong → không canh
+2026-12-06 14:13:37 f_trang_thai.json: tong=xong → không canh
+2026-12-06 14:13:37 g_trang_thai.json: tong=xong → không canh
+2026-12-06 14:13:37 h_trang_thai.json: tong=xong → không canh
+2026-12-06 14:13:37 i_trang_thai.json: tong=xong → không canh
+2026-12-06 14:13:37 j_trang_thai.json: tong=xong → không canh
+2026-12-06 14:13:37 k_trang_thai.json: tong=xong → không canh
+2026-12-06 14:13:37 m_trang_thai.json: pid 25856 đang sống
+2026-12-06 14:13:37 === 14:00, dừng canh gác ===
+2026-12-06 23:23:50 === bắt đầu canh gác (geo_q, giờ dừng 2026-12-07 12:00) ===
+2026-12-06 23:23:50 vòng quét: RAM trống 4.7 GB, đĩa trống 16.6 GB
+2026-12-06 23:23:50 a_trang_thai.json: tong=xong → không canh
+2026-12-06 23:23:50 b_trang_thai.json: tong=xong → không canh
+2026-12-06 23:23:50 c_trang_thai.json: tong=xong → không canh
+2026-12-06 23:23:50 d_trang_thai.json: tong=xong → không canh
+2026-12-06 23:23:50 e_trang_thai.json: tong=xong → không canh
+2026-12-06 23:23:50 f_trang_thai.json: tong=xong → không canh
+2026-12-06 23:23:50 g_trang_thai.json: tong=xong → không canh
+2026-12-06 23:23:50 h_trang_thai.json: tong=xong → không canh
+2026-12-06 23:23:50 i_trang_thai.json: tong=xong → không canh
+2026-12-06 23:23:50 j_trang_thai.json: tong=xong → không canh
+2026-12-06 23:23:50 k_trang_thai.json: tong=xong → không canh
+2026-12-06 23:23:50 m_trang_thai.json: tong=xong → không canh
+2026-12-06 23:38:50 vòng quét: RAM trống 5.6 GB, đĩa trống 16.6 GB
+2026-12-06 23:38:50 a_trang_thai.json: tong=xong → không canh
+2026-12-06 23:38:50 b_trang_thai.json: tong=xong → không canh
+2026-12-06 23:38:50 c_trang_thai.json: tong=xong → không canh
+2026-12-06 23:38:50 d_trang_thai.json: tong=xong → không canh
+2026-12-06 23:38:50 e_trang_thai.json: tong=xong → không canh
+2026-12-06 23:38:50 f_trang_thai.json: tong=xong → không canh
+2026-12-06 23:38:50 g_trang_thai.json: tong=xong → không canh
+2026-12-06 23:38:50 h_trang_thai.json: tong=xong → không canh
+2026-12-06 23:38:50 i_trang_thai.json: tong=xong → không canh
+2026-12-06 23:38:50 j_trang_thai.json: tong=xong → không canh
+2026-12-06 23:38:50 k_trang_thai.json: tong=xong → không canh
+2026-12-06 23:38:50 m_trang_thai.json: tong=xong → không canh
+2026-12-06 23:38:50 q_trang_thai.json: tong=xong → không canh
+2026-12-06 23:53:50 vòng quét: RAM trống 3.0 GB, đĩa trống 16.6 GB
+2026-12-06 23:53:50 a_trang_thai.json: tong=xong → không canh
+2026-12-06 23:53:50 b_trang_thai.json: tong=xong → không canh
+2026-12-06 23:53:50 c_trang_thai.json: tong=xong → không canh
+2026-12-06 23:53:50 d_trang_thai.json: tong=xong → không canh
+2026-12-06 23:53:50 e_trang_thai.json: tong=xong → không canh
+2026-12-06 23:53:50 f_trang_thai.json: tong=xong → không canh
+2026-12-06 23:53:50 g_trang_thai.json: tong=xong → không canh
+2026-12-06 23:53:50 h_trang_thai.json: tong=xong → không canh
+2026-12-06 23:53:50 i_trang_thai.json: tong=xong → không canh
+2026-12-06 23:53:50 j_trang_thai.json: tong=xong → không canh
+2026-12-06 23:53:50 k_trang_thai.json: tong=xong → không canh
+2026-12-06 23:53:50 m_trang_thai.json: tong=xong → không canh
+2026-12-06 23:53:50 q_trang_thai.json: tong=xong → không canh
+2026-12-06 23:53:50 r_trang_thai.json: pid 20064 đang sống
+2026-12-07 00:08:50 vòng quét: RAM trống 2.0 GB, đĩa trống 16.6 GB
+2026-12-07 00:08:50 a_trang_thai.json: tong=xong → không canh
+2026-12-07 00:08:50 b_trang_thai.json: tong=xong → không canh
+2026-12-07 00:08:50 c_trang_thai.json: tong=xong → không canh
+2026-12-07 00:08:50 d_trang_thai.json: tong=xong → không canh
+2026-12-07 00:08:50 e_trang_thai.json: tong=xong → không canh
+2026-12-07 00:08:50 f_trang_thai.json: tong=xong → không canh
+2026-12-07 00:08:50 g_trang_thai.json: tong=xong → không canh
+2026-12-07 00:08:50 h_trang_thai.json: tong=xong → không canh
+2026-12-07 00:08:50 i_trang_thai.json: tong=xong → không canh
+2026-12-07 00:08:50 j_trang_thai.json: tong=xong → không canh
+2026-12-07 00:08:50 k_trang_thai.json: tong=xong → không canh
+2026-12-07 00:08:50 m_trang_thai.json: tong=xong → không canh
+2026-12-07 00:08:50 q_trang_thai.json: tong=xong → không canh
+2026-12-07 00:08:50 r_trang_thai.json: pid 20864 đang sống
+2026-12-07 00:23:50 vòng quét: RAM trống 2.1 GB, đĩa trống 16.4 GB
+2026-12-07 00:23:50 a_trang_thai.json: tong=xong → không canh
+2026-12-07 00:23:50 b_trang_thai.json: tong=xong → không canh
+2026-12-07 00:23:50 c_trang_thai.json: tong=xong → không canh
+2026-12-07 00:23:50 d_trang_thai.json: tong=xong → không canh
+2026-12-07 00:23:50 e_trang_thai.json: tong=xong → không canh
+2026-12-07 00:23:50 f_trang_thai.json: tong=xong → không canh
+2026-12-07 00:23:50 g_trang_thai.json: tong=xong → không canh
+2026-12-07 00:23:50 h_trang_thai.json: tong=xong → không canh
+2026-12-07 00:23:50 i_trang_thai.json: tong=xong → không canh
+2026-12-07 00:23:50 j_trang_thai.json: tong=xong → không canh
+2026-12-07 00:23:50 k_trang_thai.json: tong=xong → không canh
+2026-12-07 00:23:50 m_trang_thai.json: tong=xong → không canh
+2026-12-07 00:23:50 q_trang_thai.json: tong=xong → không canh
+2026-12-07 00:23:50 r_trang_thai.json: tong=xong → không canh
+2026-12-07 00:23:50 s_trang_thai.json: pid 1756 đang sống
+2026-12-07 00:23:50 t_trang_thai.json: pid 21280 đang sống
+2026-12-07 00:38:50 vòng quét: RAM trống 3.5 GB, đĩa trống 16.0 GB
+2026-12-07 00:38:50 a_trang_thai.json: tong=xong → không canh
+2026-12-07 00:38:50 b_trang_thai.json: tong=xong → không canh
+2026-12-07 00:38:50 c_trang_thai.json: tong=xong → không canh
+2026-12-07 00:38:50 d_trang_thai.json: tong=xong → không canh
+2026-12-07 00:38:50 e_trang_thai.json: tong=xong → không canh
+2026-12-07 00:38:50 f_trang_thai.json: tong=xong → không canh
+2026-12-07 00:38:50 g_trang_thai.json: tong=xong → không canh
+2026-12-07 00:38:50 h_trang_thai.json: tong=xong → không canh
+2026-12-07 00:38:50 i_trang_thai.json: tong=xong → không canh
+2026-12-07 00:38:50 j_trang_thai.json: tong=xong → không canh
+2026-12-07 00:38:50 k_trang_thai.json: tong=xong → không canh
+2026-12-07 00:38:50 m_trang_thai.json: tong=xong → không canh
+2026-12-07 00:38:50 q_trang_thai.json: tong=xong → không canh
+2026-12-07 00:38:50 r_trang_thai.json: tong=xong → không canh
+2026-12-07 00:38:50 s_trang_thai.json: pid 1756 đang sống
+2026-12-07 00:38:50 t_trang_thai.json: pid 21280 đang sống
+2026-12-07 00:53:50 vòng quét: RAM trống 3.0 GB, đĩa trống 16.0 GB
+2026-12-07 00:53:50 a_trang_thai.json: tong=xong → không canh
+2026-12-07 00:53:50 b_trang_thai.json: tong=xong → không canh
+2026-12-07 00:53:50 c_trang_thai.json: tong=xong → không canh
+2026-12-07 00:53:50 d_trang_thai.json: tong=xong → không canh
+2026-12-07 00:53:50 e_trang_thai.json: tong=xong → không canh
+2026-12-07 00:53:50 f_trang_thai.json: tong=xong → không canh
+2026-12-07 00:53:50 g_trang_thai.json: tong=xong → không canh
+2026-12-07 00:53:50 h_trang_thai.json: tong=xong → không canh
+2026-12-07 00:53:50 i_trang_thai.json: tong=xong → không canh
+2026-12-07 00:53:50 j_trang_thai.json: tong=xong → không canh
+2026-12-07 00:53:50 k_trang_thai.json: tong=xong → không canh
+2026-12-07 00:53:50 m_trang_thai.json: tong=xong → không canh
+2026-12-07 00:53:50 q_trang_thai.json: tong=xong → không canh
+2026-12-07 00:53:50 r_trang_thai.json: tong=xong → không canh
+2026-12-07 00:53:50 s_trang_thai.json: pid 1756 đang sống
+2026-12-07 00:53:50 t_trang_thai.json: pid 21280 đang sống
+2026-12-07 01:08:50 vòng quét: RAM trống 3.0 GB, đĩa trống 15.9 GB
+2026-12-07 01:08:50 a_trang_thai.json: tong=xong → không canh
+2026-12-07 01:08:50 b_trang_thai.json: tong=xong → không canh
+2026-12-07 01:08:50 c_trang_thai.json: tong=xong → không canh
+2026-12-07 01:08:50 d_trang_thai.json: tong=xong → không canh
+2026-12-07 01:08:50 e_trang_thai.json: tong=xong → không canh
+2026-12-07 01:08:50 f_trang_thai.json: tong=xong → không canh
+2026-12-07 01:08:50 g_trang_thai.json: tong=xong → không canh
+2026-12-07 01:08:50 h_trang_thai.json: tong=xong → không canh
+2026-12-07 01:08:50 i_trang_thai.json: tong=xong → không canh
+2026-12-07 01:08:50 j_trang_thai.json: tong=xong → không canh
+2026-12-07 01:08:50 k_trang_thai.json: tong=xong → không canh
+2026-12-07 01:08:50 m_trang_thai.json: tong=xong → không canh
+2026-12-07 01:08:50 q_trang_thai.json: tong=xong → không canh
+2026-12-07 01:08:50 r_trang_thai.json: tong=xong → không canh
+2026-12-07 01:08:50 s_trang_thai.json: pid 1756 đang sống
+2026-12-07 01:08:50 t_trang_thai.json: pid 21280 đang sống
+2026-12-07 01:23:50 vòng quét: RAM trống 4.0 GB, đĩa trống 15.9 GB
+2026-12-07 01:23:50 a_trang_thai.json: tong=xong → không canh
+2026-12-07 01:23:50 b_trang_thai.json: tong=xong → không canh
+2026-12-07 01:23:50 c_trang_thai.json: tong=xong → không canh
+2026-12-07 01:23:50 d_trang_thai.json: tong=xong → không canh
+2026-12-07 01:23:50 e_trang_thai.json: tong=xong → không canh
+2026-12-07 01:23:50 f_trang_thai.json: tong=xong → không canh
+2026-12-07 01:23:50 g_trang_thai.json: tong=xong → không canh
+2026-12-07 01:23:50 h_trang_thai.json: tong=xong → không canh
+2026-12-07 01:23:50 i_trang_thai.json: tong=xong → không canh
+2026-12-07 01:23:50 j_trang_thai.json: tong=xong → không canh
+2026-12-07 01:23:50 k_trang_thai.json: tong=xong → không canh
+2026-12-07 01:23:50 m_trang_thai.json: tong=xong → không canh
+2026-12-07 01:23:50 q_trang_thai.json: tong=xong → không canh
+2026-12-07 01:23:50 r_trang_thai.json: tong=xong → không canh
+2026-12-07 01:23:50 s_trang_thai.json: pid 1756 đang sống
+2026-12-07 01:23:50 t_trang_thai.json: pid 21280 đang sống
+2026-12-07 01:38:50 vòng quét: RAM trống 3.8 GB, đĩa trống 15.9 GB
+2026-12-07 01:38:50 a_trang_thai.json: tong=xong → không canh
+2026-12-07 01:38:50 b_trang_thai.json: tong=xong → không canh
+2026-12-07 01:38:50 c_trang_thai.json: tong=xong → không canh
+2026-12-07 01:38:50 d_trang_thai.json: tong=xong → không canh
+2026-12-07 01:38:50 e_trang_thai.json: tong=xong → không canh
+2026-12-07 01:38:50 f_trang_thai.json: tong=xong → không canh
+2026-12-07 01:38:50 g_trang_thai.json: tong=xong → không canh
+2026-12-07 01:38:50 h_trang_thai.json: tong=xong → không canh
+2026-12-07 01:38:50 i_trang_thai.json: tong=xong → không canh
+2026-12-07 01:38:50 j_trang_thai.json: tong=xong → không canh
+2026-12-07 01:38:50 k_trang_thai.json: tong=xong → không canh
+2026-12-07 01:38:50 m_trang_thai.json: tong=xong → không canh
+2026-12-07 01:38:50 q_trang_thai.json: tong=xong → không canh
+2026-12-07 01:38:50 r_trang_thai.json: tong=xong → không canh
+2026-12-07 01:38:50 s_trang_thai.json: pid 1756 đang sống
+2026-12-07 01:38:50 t_trang_thai.json: pid 21280 đang sống
+2026-12-07 01:53:50 vòng quét: RAM trống 3.5 GB, đĩa trống 15.8 GB
+2026-12-07 01:53:50 a_trang_thai.json: tong=xong → không canh
+2026-12-07 01:53:50 b_trang_thai.json: tong=xong → không canh
+2026-12-07 01:53:50 c_trang_thai.json: tong=xong → không canh
+2026-12-07 01:53:50 d_trang_thai.json: tong=xong → không canh
+2026-12-07 01:53:50 e_trang_thai.json: tong=xong → không canh
+2026-12-07 01:53:50 f_trang_thai.json: tong=xong → không canh
+2026-12-07 01:53:50 g_trang_thai.json: tong=xong → không canh
+2026-12-07 01:53:50 h_trang_thai.json: tong=xong → không canh
+2026-12-07 01:53:50 i_trang_thai.json: tong=xong → không canh
+2026-12-07 01:53:50 j_trang_thai.json: tong=xong → không canh
+2026-12-07 01:53:50 k_trang_thai.json: tong=xong → không canh
+2026-12-07 01:53:50 m_trang_thai.json: tong=xong → không canh
+2026-12-07 01:53:50 q_trang_thai.json: tong=xong → không canh
+2026-12-07 01:53:50 r_trang_thai.json: tong=xong → không canh
+2026-12-07 01:53:50 s_trang_thai.json: pid 1756 đang sống
+2026-12-07 01:53:50 t_trang_thai.json: pid 21280 đang sống
+2026-12-07 02:08:50 vòng quét: RAM trống 3.4 GB, đĩa trống 15.8 GB
+2026-12-07 02:08:50 a_trang_thai.json: tong=xong → không canh
+2026-12-07 02:08:50 b_trang_thai.json: tong=xong → không canh
+2026-12-07 02:08:50 c_trang_thai.json: tong=xong → không canh
+2026-12-07 02:08:50 d_trang_thai.json: tong=xong → không canh
+2026-12-07 02:08:50 e_trang_thai.json: tong=xong → không canh
+2026-12-07 02:08:50 f_trang_thai.json: tong=xong → không canh
+2026-12-07 02:08:50 g_trang_thai.json: tong=xong → không canh
+2026-12-07 02:08:50 h_trang_thai.json: tong=xong → không canh
+2026-12-07 02:08:50 i_trang_thai.json: tong=xong → không canh
+2026-12-07 02:08:50 j_trang_thai.json: tong=xong → không canh
+2026-12-07 02:08:50 k_trang_thai.json: tong=xong → không canh
+2026-12-07 02:08:50 m_trang_thai.json: tong=xong → không canh
+2026-12-07 02:08:50 q_trang_thai.json: tong=xong → không canh
+2026-12-07 02:08:50 r_trang_thai.json: tong=xong → không canh
+2026-12-07 02:08:50 s_trang_thai.json: pid 1756 đang sống
+2026-12-07 02:08:50 t_trang_thai.json: pid 21280 đang sống
+2026-12-07 02:23:50 vòng quét: RAM trống 2.8 GB, đĩa trống 15.8 GB
+2026-12-07 02:23:50 a_trang_thai.json: tong=xong → không canh
+2026-12-07 02:23:50 b_trang_thai.json: tong=xong → không canh
+2026-12-07 02:23:50 c_trang_thai.json: tong=xong → không canh
+2026-12-07 02:23:50 d_trang_thai.json: tong=xong → không canh
+2026-12-07 02:23:50 e_trang_thai.json: tong=xong → không canh
+2026-12-07 02:23:50 f_trang_thai.json: tong=xong → không canh
+2026-12-07 02:23:50 g_trang_thai.json: tong=xong → không canh
+2026-12-07 02:23:50 h_trang_thai.json: tong=xong → không canh
+2026-12-07 02:23:50 i_trang_thai.json: tong=xong → không canh
+2026-12-07 02:23:50 j_trang_thai.json: tong=xong → không canh
+2026-12-07 02:23:50 k_trang_thai.json: tong=xong → không canh
+2026-12-07 02:23:50 m_trang_thai.json: tong=xong → không canh
+2026-12-07 02:23:50 q_trang_thai.json: tong=xong → không canh
+2026-12-07 02:23:50 r_trang_thai.json: tong=xong → không canh
+2026-12-07 02:23:50 s_trang_thai.json: pid 1756 đang sống
+2026-12-07 02:23:50 t_trang_thai.json: pid 21280 đang sống
+2026-12-07 02:38:50 vòng quét: RAM trống 2.9 GB, đĩa trống 15.8 GB
+2026-12-07 02:38:50 a_trang_thai.json: tong=xong → không canh
+2026-12-07 02:38:50 b_trang_thai.json: tong=xong → không canh
+2026-12-07 02:38:50 c_trang_thai.json: tong=xong → không canh
+2026-12-07 02:38:50 d_trang_thai.json: tong=xong → không canh
+2026-12-07 02:38:50 e_trang_thai.json: tong=xong → không canh
+2026-12-07 02:38:50 f_trang_thai.json: tong=xong → không canh
+2026-12-07 02:38:50 g_trang_thai.json: tong=xong → không canh
+2026-12-07 02:38:50 h_trang_thai.json: tong=xong → không canh
+2026-12-07 02:38:50 i_trang_thai.json: tong=xong → không canh
+2026-12-07 02:38:50 j_trang_thai.json: tong=xong → không canh
+2026-12-07 02:38:50 k_trang_thai.json: tong=xong → không canh
+2026-12-07 02:38:50 m_trang_thai.json: tong=xong → không canh
+2026-12-07 02:38:50 q_trang_thai.json: tong=xong → không canh
+2026-12-07 02:38:50 r_trang_thai.json: tong=xong → không canh
+2026-12-07 02:38:50 s_trang_thai.json: pid 1756 đang sống
+2026-12-07 02:38:50 t_trang_thai.json: pid 21280 đang sống
+2026-12-07 02:53:50 vòng quét: RAM trống 3.1 GB, đĩa trống 15.8 GB
+2026-12-07 02:53:50 a_trang_thai.json: tong=xong → không canh
+2026-12-07 02:53:50 b_trang_thai.json: tong=xong → không canh
+2026-12-07 02:53:50 c_trang_thai.json: tong=xong → không canh
+2026-12-07 02:53:50 d_trang_thai.json: tong=xong → không canh
+2026-12-07 02:53:50 e_trang_thai.json: tong=xong → không canh
+2026-12-07 02:53:50 f_trang_thai.json: tong=xong → không canh
+2026-12-07 02:53:50 g_trang_thai.json: tong=xong → không canh
+2026-12-07 02:53:50 h_trang_thai.json: tong=xong → không canh
+2026-12-07 02:53:50 i_trang_thai.json: tong=xong → không canh
+2026-12-07 02:53:50 j_trang_thai.json: tong=xong → không canh
+2026-12-07 02:53:50 k_trang_thai.json: tong=xong → không canh
+2026-12-07 02:53:50 m_trang_thai.json: tong=xong → không canh
+2026-12-07 02:53:50 q_trang_thai.json: tong=xong → không canh
+2026-12-07 02:53:50 r_trang_thai.json: tong=xong → không canh
+2026-12-07 02:53:50 s_trang_thai.json: pid 1756 đang sống
+2026-12-07 02:53:50 t_trang_thai.json: pid 21280 đang sống
+2026-12-07 03:08:50 vòng quét: RAM trống 2.5 GB, đĩa trống 15.8 GB
+2026-12-07 03:08:50 a_trang_thai.json: tong=xong → không canh
+2026-12-07 03:08:50 b_trang_thai.json: tong=xong → không canh
+2026-12-07 03:08:50 c_trang_thai.json: tong=xong → không canh
+2026-12-07 03:08:50 d_trang_thai.json: tong=xong → không canh
+2026-12-07 03:08:50 e_trang_thai.json: tong=xong → không canh
+2026-12-07 03:08:50 f_trang_thai.json: tong=xong → không canh
+2026-12-07 03:08:50 g_trang_thai.json: tong=xong → không canh
+2026-12-07 03:08:50 h_trang_thai.json: tong=xong → không canh
+2026-12-07 03:08:50 i_trang_thai.json: tong=xong → không canh
+2026-12-07 03:08:50 j_trang_thai.json: tong=xong → không canh
+2026-12-07 03:08:50 k_trang_thai.json: tong=xong → không canh
+2026-12-07 03:08:50 m_trang_thai.json: tong=xong → không canh
+2026-12-07 03:08:50 q_trang_thai.json: tong=xong → không canh
+2026-12-07 03:08:50 r_trang_thai.json: tong=xong → không canh
+2026-12-07 03:08:51 s_trang_thai.json: pid 18132 đang sống
+2026-12-07 03:08:51 t_trang_thai.json: pid 21280 đang sống
+2026-12-07 03:23:51 vòng quét: RAM trống 2.8 GB, đĩa trống 15.8 GB
+2026-12-07 03:23:51 a_trang_thai.json: tong=xong → không canh
+2026-12-07 03:23:51 b_trang_thai.json: tong=xong → không canh
+2026-12-07 03:23:51 c_trang_thai.json: tong=xong → không canh
+2026-12-07 03:23:51 d_trang_thai.json: tong=xong → không canh
+2026-12-07 03:23:51 e_trang_thai.json: tong=xong → không canh
+2026-12-07 03:23:51 f_trang_thai.json: tong=xong → không canh
+2026-12-07 03:23:51 g_trang_thai.json: tong=xong → không canh
+2026-12-07 03:23:51 h_trang_thai.json: tong=xong → không canh
+2026-12-07 03:23:51 i_trang_thai.json: tong=xong → không canh
+2026-12-07 03:23:51 j_trang_thai.json: tong=xong → không canh
+2026-12-07 03:23:51 k_trang_thai.json: tong=xong → không canh
+2026-12-07 03:23:51 m_trang_thai.json: tong=xong → không canh
+2026-12-07 03:23:51 q_trang_thai.json: tong=xong → không canh
+2026-12-07 03:23:51 r_trang_thai.json: tong=xong → không canh
+2026-12-07 03:23:51 s_trang_thai.json: pid 18132 đang sống
+2026-12-07 03:23:51 t_trang_thai.json: pid 21280 đang sống
+2026-12-07 03:38:51 vòng quét: RAM trống 2.6 GB, đĩa trống 15.8 GB
+2026-12-07 03:38:51 a_trang_thai.json: tong=xong → không canh
+2026-12-07 03:38:51 b_trang_thai.json: tong=xong → không canh
+2026-12-07 03:38:51 c_trang_thai.json: tong=xong → không canh
+2026-12-07 03:38:51 d_trang_thai.json: tong=xong → không canh
+2026-12-07 03:38:51 e_trang_thai.json: tong=xong → không canh
+2026-12-07 03:38:51 f_trang_thai.json: tong=xong → không canh
+2026-12-07 03:38:51 g_trang_thai.json: tong=xong → không canh
+2026-12-07 03:38:51 h_trang_thai.json: tong=xong → không canh
+2026-12-07 03:38:51 i_trang_thai.json: tong=xong → không canh
+2026-12-07 03:38:51 j_trang_thai.json: tong=xong → không canh
+2026-12-07 03:38:51 k_trang_thai.json: tong=xong → không canh
+2026-12-07 03:38:51 m_trang_thai.json: tong=xong → không canh
+2026-12-07 03:38:51 q_trang_thai.json: tong=xong → không canh
+2026-12-07 03:38:51 r_trang_thai.json: tong=xong → không canh
+2026-12-07 03:38:51 s_trang_thai.json: pid 18132 đang sống
+2026-12-07 03:38:51 t_trang_thai.json: pid 21280 đang sống
+2026-12-07 03:53:51 vòng quét: RAM trống 2.5 GB, đĩa trống 15.8 GB
+2026-12-07 03:53:51 a_trang_thai.json: tong=xong → không canh
+2026-12-07 03:53:51 b_trang_thai.json: tong=xong → không canh
+2026-12-07 03:53:51 c_trang_thai.json: tong=xong → không canh
+2026-12-07 03:53:51 d_trang_thai.json: tong=xong → không canh
+2026-12-07 03:53:51 e_trang_thai.json: tong=xong → không canh
+2026-12-07 03:53:51 f_trang_thai.json: tong=xong → không canh
+2026-12-07 03:53:51 g_trang_thai.json: tong=xong → không canh
+2026-12-07 03:53:51 h_trang_thai.json: tong=xong → không canh
+2026-12-07 03:53:51 i_trang_thai.json: tong=xong → không canh
+2026-12-07 03:53:51 j_trang_thai.json: tong=xong → không canh
+2026-12-07 03:53:51 k_trang_thai.json: tong=xong → không canh
+2026-12-07 03:53:51 m_trang_thai.json: tong=xong → không canh
+2026-12-07 03:53:51 q_trang_thai.json: tong=xong → không canh
+2026-12-07 03:53:51 r_trang_thai.json: tong=xong → không canh
+2026-12-07 03:53:51 s_trang_thai.json: pid 19056 đang sống
+2026-12-07 03:53:51 t_trang_thai.json: pid 21280 đang sống
+2026-12-07 04:08:51 vòng quét: RAM trống 2.8 GB, đĩa trống 15.8 GB
+2026-12-07 04:08:51 a_trang_thai.json: tong=xong → không canh
+2026-12-07 04:08:51 b_trang_thai.json: tong=xong → không canh
+2026-12-07 04:08:51 c_trang_thai.json: tong=xong → không canh
+2026-12-07 04:08:51 d_trang_thai.json: tong=xong → không canh
+2026-12-07 04:08:51 e_trang_thai.json: tong=xong → không canh
+2026-12-07 04:08:51 f_trang_thai.json: tong=xong → không canh
+2026-12-07 04:08:51 g_trang_thai.json: tong=xong → không canh
+2026-12-07 04:08:51 h_trang_thai.json: tong=xong → không canh
+2026-12-07 04:08:51 i_trang_thai.json: tong=xong → không canh
+2026-12-07 04:08:51 j_trang_thai.json: tong=xong → không canh
+2026-12-07 04:08:51 k_trang_thai.json: tong=xong → không canh
+2026-12-07 04:08:51 m_trang_thai.json: tong=xong → không canh
+2026-12-07 04:08:51 q_trang_thai.json: tong=xong → không canh
+2026-12-07 04:08:51 r_trang_thai.json: tong=xong → không canh
+2026-12-07 04:08:51 s_trang_thai.json: pid 19056 đang sống
+2026-12-07 04:08:51 t_trang_thai.json: pid 21280 đang sống
+2026-12-07 04:23:51 vòng quét: RAM trống 2.8 GB, đĩa trống 15.8 GB
+2026-12-07 04:23:51 a_trang_thai.json: tong=xong → không canh
+2026-12-07 04:23:51 b_trang_thai.json: tong=xong → không canh
+2026-12-07 04:23:51 c_trang_thai.json: tong=xong → không canh
+2026-12-07 04:23:51 d_trang_thai.json: tong=xong → không canh
+2026-12-07 04:23:51 e_trang_thai.json: tong=xong → không canh
+2026-12-07 04:23:51 f_trang_thai.json: tong=xong → không canh
+2026-12-07 04:23:51 g_trang_thai.json: tong=xong → không canh
+2026-12-07 04:23:51 h_trang_thai.json: tong=xong → không canh
+2026-12-07 04:23:51 i_trang_thai.json: tong=xong → không canh
+2026-12-07 04:23:51 j_trang_thai.json: tong=xong → không canh
+2026-12-07 04:23:51 k_trang_thai.json: tong=xong → không canh
+2026-12-07 04:23:51 m_trang_thai.json: tong=xong → không canh
+2026-12-07 04:23:51 q_trang_thai.json: tong=xong → không canh
+2026-12-07 04:23:51 r_trang_thai.json: tong=xong → không canh
+2026-12-07 04:23:51 s_trang_thai.json: pid 19056 đang sống
+2026-12-07 04:23:51 t_trang_thai.json: pid 21280 đang sống
+2026-12-07 04:38:51 vòng quét: RAM trống 2.7 GB, đĩa trống 15.8 GB
+2026-12-07 04:38:51 a_trang_thai.json: tong=xong → không canh
+2026-12-07 04:38:51 b_trang_thai.json: tong=xong → không canh
+2026-12-07 04:38:51 c_trang_thai.json: tong=xong → không canh
+2026-12-07 04:38:51 d_trang_thai.json: tong=xong → không canh
+2026-12-07 04:38:51 e_trang_thai.json: tong=xong → không canh
+2026-12-07 04:38:51 f_trang_thai.json: tong=xong → không canh
+2026-12-07 04:38:51 g_trang_thai.json: tong=xong → không canh
+2026-12-07 04:38:51 h_trang_thai.json: tong=xong → không canh
+2026-12-07 04:38:51 i_trang_thai.json: tong=xong → không canh
+2026-12-07 04:38:51 j_trang_thai.json: tong=xong → không canh
+2026-12-07 04:38:51 k_trang_thai.json: tong=xong → không canh
+2026-12-07 04:38:51 m_trang_thai.json: tong=xong → không canh
+2026-12-07 04:38:51 q_trang_thai.json: tong=xong → không canh
+2026-12-07 04:38:51 r_trang_thai.json: tong=xong → không canh
+2026-12-07 04:38:51 s_trang_thai.json: pid 19056 đang sống
+2026-12-07 04:38:51 t_trang_thai.json: pid 21280 đang sống
+2026-12-07 04:53:51 vòng quét: RAM trống 2.9 GB, đĩa trống 15.8 GB
+2026-12-07 04:53:51 a_trang_thai.json: tong=xong → không canh
+2026-12-07 04:53:51 b_trang_thai.json: tong=xong → không canh
+2026-12-07 04:53:51 c_trang_thai.json: tong=xong → không canh
+2026-12-07 04:53:51 d_trang_thai.json: tong=xong → không canh
+2026-12-07 04:53:51 e_trang_thai.json: tong=xong → không canh
+2026-12-07 04:53:51 f_trang_thai.json: tong=xong → không canh
+2026-12-07 04:53:51 g_trang_thai.json: tong=xong → không canh
+2026-12-07 04:53:51 h_trang_thai.json: tong=xong → không canh
+2026-12-07 04:53:51 i_trang_thai.json: tong=xong → không canh
+2026-12-07 04:53:51 j_trang_thai.json: tong=xong → không canh
+2026-12-07 04:53:51 k_trang_thai.json: tong=xong → không canh
+2026-12-07 04:53:51 m_trang_thai.json: tong=xong → không canh
+2026-12-07 04:53:51 q_trang_thai.json: tong=xong → không canh
+2026-12-07 04:53:51 r_trang_thai.json: tong=xong → không canh
+2026-12-07 04:53:51 s_trang_thai.json: pid 19056 đang sống
+2026-12-07 04:53:51 t_trang_thai.json: pid 21280 đang sống
+2026-12-07 05:08:51 vòng quét: RAM trống 3.0 GB, đĩa trống 15.8 GB
+2026-12-07 05:08:51 a_trang_thai.json: tong=xong → không canh
+2026-12-07 05:08:51 b_trang_thai.json: tong=xong → không canh
+2026-12-07 05:08:51 c_trang_thai.json: tong=xong → không canh
+2026-12-07 05:08:51 d_trang_thai.json: tong=xong → không canh
+2026-12-07 05:08:51 e_trang_thai.json: tong=xong → không canh
+2026-12-07 05:08:51 f_trang_thai.json: tong=xong → không canh
+2026-12-07 05:08:51 g_trang_thai.json: tong=xong → không canh
+2026-12-07 05:08:51 h_trang_thai.json: tong=xong → không canh
+2026-12-07 05:08:51 i_trang_thai.json: tong=xong → không canh
+2026-12-07 05:08:51 j_trang_thai.json: tong=xong → không canh
+2026-12-07 05:08:51 k_trang_thai.json: tong=xong → không canh
+2026-12-07 05:08:51 m_trang_thai.json: tong=xong → không canh
+2026-12-07 05:08:51 q_trang_thai.json: tong=xong → không canh
+2026-12-07 05:08:51 r_trang_thai.json: tong=xong → không canh
+2026-12-07 05:08:51 s_trang_thai.json: pid 19056 đang sống
+2026-12-07 05:08:51 t_trang_thai.json: pid 21280 đang sống
+2026-12-07 05:23:51 vòng quét: RAM trống 4.3 GB, đĩa trống 15.8 GB
+2026-12-07 05:23:51 a_trang_thai.json: tong=xong → không canh
+2026-12-07 05:23:51 b_trang_thai.json: tong=xong → không canh
+2026-12-07 05:23:51 c_trang_thai.json: tong=xong → không canh
+2026-12-07 05:23:51 d_trang_thai.json: tong=xong → không canh
+2026-12-07 05:23:51 e_trang_thai.json: tong=xong → không canh
+2026-12-07 05:23:51 f_trang_thai.json: tong=xong → không canh
+2026-12-07 05:23:51 g_trang_thai.json: tong=xong → không canh
+2026-12-07 05:23:51 h_trang_thai.json: tong=xong → không canh
+2026-12-07 05:23:51 i_trang_thai.json: tong=xong → không canh
+2026-12-07 05:23:51 j_trang_thai.json: tong=xong → không canh
+2026-12-07 05:23:51 k_trang_thai.json: tong=xong → không canh
+2026-12-07 05:23:51 m_trang_thai.json: tong=xong → không canh
+2026-12-07 05:23:51 q_trang_thai.json: tong=xong → không canh
+2026-12-07 05:23:51 r_trang_thai.json: tong=xong → không canh
+2026-12-07 05:23:51 s_trang_thai.json: tong=xong → không canh
+2026-12-07 05:23:51 t_trang_thai.json: pid 21280 đang sống
+2026-12-07 05:38:51 vòng quét: RAM trống 4.0 GB, đĩa trống 15.8 GB
+2026-12-07 05:38:51 a_trang_thai.json: tong=xong → không canh
+2026-12-07 05:38:51 b_trang_thai.json: tong=xong → không canh
+2026-12-07 05:38:51 c_trang_thai.json: tong=xong → không canh
+2026-12-07 05:38:51 d_trang_thai.json: tong=xong → không canh
+2026-12-07 05:38:51 e_trang_thai.json: tong=xong → không canh
+2026-12-07 05:38:51 f_trang_thai.json: tong=xong → không canh
+2026-12-07 05:38:51 g_trang_thai.json: tong=xong → không canh
+2026-12-07 05:38:51 h_trang_thai.json: tong=xong → không canh
+2026-12-07 05:38:51 i_trang_thai.json: tong=xong → không canh
+2026-12-07 05:38:51 j_trang_thai.json: tong=xong → không canh
+2026-12-07 05:38:51 k_trang_thai.json: tong=xong → không canh
+2026-12-07 05:38:51 m_trang_thai.json: tong=xong → không canh
+2026-12-07 05:38:51 q_trang_thai.json: tong=xong → không canh
+2026-12-07 05:38:51 r_trang_thai.json: tong=xong → không canh
+2026-12-07 05:38:51 s_trang_thai.json: tong=xong → không canh
+2026-12-07 05:38:51 t_trang_thai.json: tong=xong → không canh
+2026-12-07 05:53:51 vòng quét: RAM trống 4.3 GB, đĩa trống 15.8 GB
+2026-12-07 05:53:51 a_trang_thai.json: tong=xong → không canh
+2026-12-07 05:53:51 b_trang_thai.json: tong=xong → không canh
+2026-12-07 05:53:51 c_trang_thai.json: tong=xong → không canh
+2026-12-07 05:53:51 d_trang_thai.json: tong=xong → không canh
+2026-12-07 05:53:51 e_trang_thai.json: tong=xong → không canh
+2026-12-07 05:53:51 f_trang_thai.json: tong=xong → không canh
+2026-12-07 05:53:51 g_trang_thai.json: tong=xong → không canh
+2026-12-07 05:53:51 h_trang_thai.json: tong=xong → không canh
+2026-12-07 05:53:51 i_trang_thai.json: tong=xong → không canh
+2026-12-07 05:53:51 j_trang_thai.json: tong=xong → không canh
+2026-12-07 05:53:51 k_trang_thai.json: tong=xong → không canh
+2026-12-07 05:53:51 m_trang_thai.json: tong=xong → không canh
+2026-12-07 05:53:51 q_trang_thai.json: tong=xong → không canh
+2026-12-07 05:53:51 r_trang_thai.json: tong=xong → không canh
+2026-12-07 05:53:51 s_trang_thai.json: tong=xong → không canh
+2026-12-07 05:53:51 t_trang_thai.json: tong=xong → không canh
+2026-12-07 06:08:51 vòng quét: RAM trống 4.3 GB, đĩa trống 15.8 GB
+2026-12-07 06:08:51 a_trang_thai.json: tong=xong → không canh
+2026-12-07 06:08:51 b_trang_thai.json: tong=xong → không canh
+2026-12-07 06:08:51 c_trang_thai.json: tong=xong → không canh
+2026-12-07 06:08:51 d_trang_thai.json: tong=xong → không canh
+2026-12-07 06:08:51 e_trang_thai.json: tong=xong → không canh
+2026-12-07 06:08:51 f_trang_thai.json: tong=xong → không canh
+2026-12-07 06:08:51 g_trang_thai.json: tong=xong → không canh
+2026-12-07 06:08:51 h_trang_thai.json: tong=xong → không canh
+2026-12-07 06:08:51 i_trang_thai.json: tong=xong → không canh
+2026-12-07 06:08:51 j_trang_thai.json: tong=xong → không canh
+2026-12-07 06:08:51 k_trang_thai.json: tong=xong → không canh
+2026-12-07 06:08:51 m_trang_thai.json: tong=xong → không canh
+2026-12-07 06:08:51 q_trang_thai.json: tong=xong → không canh
+2026-12-07 06:08:51 r_trang_thai.json: tong=xong → không canh
+2026-12-07 06:08:51 s_trang_thai.json: tong=xong → không canh
+2026-12-07 06:08:51 t_trang_thai.json: tong=xong → không canh
+2026-12-07 06:23:51 vòng quét: RAM trống 4.3 GB, đĩa trống 15.8 GB
+2026-12-07 06:23:51 a_trang_thai.json: tong=xong → không canh
+2026-12-07 06:23:51 b_trang_thai.json: tong=xong → không canh
+2026-12-07 06:23:51 c_trang_thai.json: tong=xong → không canh
+2026-12-07 06:23:51 d_trang_thai.json: tong=xong → không canh
+2026-12-07 06:23:51 e_trang_thai.json: tong=xong → không canh
+2026-12-07 06:23:51 f_trang_thai.json: tong=xong → không canh
+2026-12-07 06:23:51 g_trang_thai.json: tong=xong → không canh
+2026-12-07 06:23:51 h_trang_thai.json: tong=xong → không canh
+2026-12-07 06:23:51 i_trang_thai.json: tong=xong → không canh
+2026-12-07 06:23:51 j_trang_thai.json: tong=xong → không canh
+2026-12-07 06:23:51 k_trang_thai.json: tong=xong → không canh
+2026-12-07 06:23:51 m_trang_thai.json: tong=xong → không canh
+2026-12-07 06:23:51 q_trang_thai.json: tong=xong → không canh
+2026-12-07 06:23:51 r_trang_thai.json: tong=xong → không canh
+2026-12-07 06:23:51 s_trang_thai.json: tong=xong → không canh
+2026-12-07 06:23:51 t_trang_thai.json: tong=xong → không canh
+2026-12-07 06:38:51 vòng quét: RAM trống 3.9 GB, đĩa trống 15.8 GB
+2026-12-07 06:38:51 a_trang_thai.json: tong=xong → không canh
+2026-12-07 06:38:51 b_trang_thai.json: tong=xong → không canh
+2026-12-07 06:38:51 c_trang_thai.json: tong=xong → không canh
+2026-12-07 06:38:51 d_trang_thai.json: tong=xong → không canh
+2026-12-07 06:38:51 e_trang_thai.json: tong=xong → không canh
+2026-12-07 06:38:51 f_trang_thai.json: tong=xong → không canh
+2026-12-07 06:38:51 g_trang_thai.json: tong=xong → không canh
+2026-12-07 06:38:51 h_trang_thai.json: tong=xong → không canh
+2026-12-07 06:38:51 i_trang_thai.json: tong=xong → không canh
+2026-12-07 06:38:51 j_trang_thai.json: tong=xong → không canh
+2026-12-07 06:38:51 k_trang_thai.json: tong=xong → không canh
+2026-12-07 06:38:51 m_trang_thai.json: tong=xong → không canh
+2026-12-07 06:38:51 q_trang_thai.json: tong=xong → không canh
+2026-12-07 06:38:51 r_trang_thai.json: tong=xong → không canh
+2026-12-07 06:38:51 s_trang_thai.json: tong=xong → không canh
+2026-12-07 06:38:51 t_trang_thai.json: tong=xong → không canh
+2026-12-07 06:53:51 vòng quét: RAM trống 4.0 GB, đĩa trống 15.8 GB
+2026-12-07 06:53:51 a_trang_thai.json: tong=xong → không canh
+2026-12-07 06:53:51 b_trang_thai.json: tong=xong → không canh
+2026-12-07 06:53:51 c_trang_thai.json: tong=xong → không canh
+2026-12-07 06:53:51 d_trang_thai.json: tong=xong → không canh
+2026-12-07 06:53:51 e_trang_thai.json: tong=xong → không canh
+2026-12-07 06:53:51 f_trang_thai.json: tong=xong → không canh
+2026-12-07 06:53:51 g_trang_thai.json: tong=xong → không canh
+2026-12-07 06:53:51 h_trang_thai.json: tong=xong → không canh
+2026-12-07 06:53:51 i_trang_thai.json: tong=xong → không canh
+2026-12-07 06:53:51 j_trang_thai.json: tong=xong → không canh
+2026-12-07 06:53:51 k_trang_thai.json: tong=xong → không canh
+2026-12-07 06:53:51 m_trang_thai.json: tong=xong → không canh
+2026-12-07 06:53:51 q_trang_thai.json: tong=xong → không canh
+2026-12-07 06:53:51 r_trang_thai.json: tong=xong → không canh
+2026-12-07 06:53:51 s_trang_thai.json: tong=xong → không canh
+2026-12-07 06:53:51 t_trang_thai.json: tong=xong → không canh
+2026-12-07 08:22:29 vòng quét: RAM trống 4.5 GB, đĩa trống 16.0 GB
+2026-12-07 08:22:29 a_trang_thai.json: tong=xong → không canh
+2026-12-07 08:22:29 b_trang_thai.json: tong=xong → không canh
+2026-12-07 08:22:29 c_trang_thai.json: tong=xong → không canh
+2026-12-07 08:22:29 d_trang_thai.json: tong=xong → không canh
+2026-12-07 08:22:29 e_trang_thai.json: tong=xong → không canh
+2026-12-07 08:22:29 f_trang_thai.json: tong=xong → không canh
+2026-12-07 08:22:29 g_trang_thai.json: tong=xong → không canh
+2026-12-07 08:22:29 h_trang_thai.json: tong=xong → không canh
+2026-12-07 08:22:29 i_trang_thai.json: tong=xong → không canh
+2026-12-07 08:22:29 j_trang_thai.json: tong=xong → không canh
+2026-12-07 08:22:29 k_trang_thai.json: tong=xong → không canh
+2026-12-07 08:22:29 m_trang_thai.json: tong=xong → không canh
+2026-12-07 08:22:29 q_trang_thai.json: tong=xong → không canh
+2026-12-07 08:22:29 r_trang_thai.json: tong=xong → không canh
+2026-12-07 08:22:29 s_trang_thai.json: tong=xong → không canh
+2026-12-07 08:22:29 t_trang_thai.json: tong=xong → không canh
+2026-12-07 08:37:29 vòng quét: RAM trống 5.1 GB, đĩa trống 15.9 GB
+2026-12-07 08:37:29 a_trang_thai.json: tong=xong → không canh
+2026-12-07 08:37:29 b_trang_thai.json: tong=xong → không canh
+2026-12-07 08:37:29 c_trang_thai.json: tong=xong → không canh
+2026-12-07 08:37:29 d_trang_thai.json: tong=xong → không canh
+2026-12-07 08:37:29 e_trang_thai.json: tong=xong → không canh
+2026-12-07 08:37:29 f_trang_thai.json: tong=xong → không canh
+2026-12-07 08:37:29 g_trang_thai.json: tong=xong → không canh
+2026-12-07 08:37:29 h_trang_thai.json: tong=xong → không canh
+2026-12-07 08:37:29 i_trang_thai.json: tong=xong → không canh
+2026-12-07 08:37:29 j_trang_thai.json: tong=xong → không canh
+2026-12-07 08:37:29 k_trang_thai.json: tong=xong → không canh
+2026-12-07 08:37:29 m_trang_thai.json: tong=xong → không canh
+2026-12-07 08:37:29 q_trang_thai.json: tong=xong → không canh
+2026-12-07 08:37:29 r_trang_thai.json: tong=xong → không canh
+2026-12-07 08:37:29 s_trang_thai.json: tong=xong → không canh
+2026-12-07 08:37:29 t_trang_thai.json: tong=xong → không canh
+2026-12-07 08:52:29 vòng quét: RAM trống 4.6 GB, đĩa trống 15.9 GB
+2026-12-07 08:52:29 a_trang_thai.json: tong=xong → không canh
+2026-12-07 08:52:29 b_trang_thai.json: tong=xong → không canh
+2026-12-07 08:52:29 c_trang_thai.json: tong=xong → không canh
+2026-12-07 08:52:29 d_trang_thai.json: tong=xong → không canh
+2026-12-07 08:52:29 e_trang_thai.json: tong=xong → không canh
+2026-12-07 08:52:29 f_trang_thai.json: tong=xong → không canh
+2026-12-07 08:52:29 g_trang_thai.json: tong=xong → không canh
+2026-12-07 08:52:29 h_trang_thai.json: tong=xong → không canh
+2026-12-07 08:52:29 i_trang_thai.json: tong=xong → không canh
+2026-12-07 08:52:29 j_trang_thai.json: tong=xong → không canh
+2026-12-07 08:52:29 k_trang_thai.json: tong=xong → không canh
+2026-12-07 08:52:29 m_trang_thai.json: tong=xong → không canh
+2026-12-07 08:52:29 q_trang_thai.json: tong=xong → không canh
+2026-12-07 08:52:29 r_trang_thai.json: tong=xong → không canh
+2026-12-07 08:52:29 s_trang_thai.json: tong=xong → không canh
+2026-12-07 08:52:29 t_trang_thai.json: tong=xong → không canh
+2026-12-07 09:07:29 vòng quét: RAM trống 4.4 GB, đĩa trống 15.9 GB
+2026-12-07 09:07:29 a_trang_thai.json: tong=xong → không canh
+2026-12-07 09:07:29 b_trang_thai.json: tong=xong → không canh
+2026-12-07 09:07:29 c_trang_thai.json: tong=xong → không canh
+2026-12-07 09:07:29 d_trang_thai.json: tong=xong → không canh
+2026-12-07 09:07:29 e_trang_thai.json: tong=xong → không canh
+2026-12-07 09:07:29 f_trang_thai.json: tong=xong → không canh
+2026-12-07 09:07:29 g_trang_thai.json: tong=xong → không canh
+2026-12-07 09:07:29 h_trang_thai.json: tong=xong → không canh
+2026-12-07 09:07:29 i_trang_thai.json: tong=xong → không canh
+2026-12-07 09:07:29 j_trang_thai.json: tong=xong → không canh
+2026-12-07 09:07:29 k_trang_thai.json: tong=xong → không canh
+2026-12-07 09:07:29 m_trang_thai.json: tong=xong → không canh
+2026-12-07 09:07:29 q_trang_thai.json: tong=xong → không canh
+2026-12-07 09:07:29 r_trang_thai.json: tong=xong → không canh
+2026-12-07 09:07:29 s_trang_thai.json: tong=xong → không canh
+2026-12-07 09:07:29 t_trang_thai.json: tong=xong → không canh
+2026-12-07 09:22:29 vòng quét: RAM trống 3.5 GB, đĩa trống 15.8 GB
+2026-12-07 09:22:29 a_trang_thai.json: tong=xong → không canh
+2026-12-07 09:22:29 b_trang_thai.json: tong=xong → không canh
+2026-12-07 09:22:29 c_trang_thai.json: tong=xong → không canh
+2026-12-07 09:22:29 d_trang_thai.json: tong=xong → không canh
+2026-12-07 09:22:29 e_trang_thai.json: tong=xong → không canh
+2026-12-07 09:22:29 f_trang_thai.json: tong=xong → không canh
+2026-12-07 09:22:29 g_trang_thai.json: tong=xong → không canh
+2026-12-07 09:22:29 h_trang_thai.json: tong=xong → không canh
+2026-12-07 09:22:29 i_trang_thai.json: tong=xong → không canh
+2026-12-07 09:22:29 j_trang_thai.json: tong=xong → không canh
+2026-12-07 09:22:29 k_trang_thai.json: tong=xong → không canh
+2026-12-07 09:22:29 m_trang_thai.json: tong=xong → không canh
+2026-12-07 09:22:29 q_trang_thai.json: tong=xong → không canh
+2026-12-07 09:22:29 r_trang_thai.json: tong=xong → không canh
+2026-12-07 09:22:29 s_trang_thai.json: tong=xong → không canh
+2026-12-07 09:22:29 t_trang_thai.json: tong=xong → không canh
+2026-12-07 09:37:29 vòng quét: RAM trống 4.3 GB, đĩa trống 15.8 GB
+2026-12-07 09:37:29 a_trang_thai.json: tong=xong → không canh
+2026-12-07 09:37:29 b_trang_thai.json: tong=xong → không canh
+2026-12-07 09:37:29 c_trang_thai.json: tong=xong → không canh
+2026-12-07 09:37:29 d_trang_thai.json: tong=xong → không canh
+2026-12-07 09:37:29 e_trang_thai.json: tong=xong → không canh
+2026-12-07 09:37:29 f_trang_thai.json: tong=xong → không canh
+2026-12-07 09:37:29 g_trang_thai.json: tong=xong → không canh
+2026-12-07 09:37:29 h_trang_thai.json: tong=xong → không canh
+2026-12-07 09:37:29 i_trang_thai.json: tong=xong → không canh
+2026-12-07 09:37:29 j_trang_thai.json: tong=xong → không canh
+2026-12-07 09:37:29 k_trang_thai.json: tong=xong → không canh
+2026-12-07 09:37:29 m_trang_thai.json: tong=xong → không canh
+2026-12-07 09:37:29 q_trang_thai.json: tong=xong → không canh
+2026-12-07 09:37:29 r_trang_thai.json: tong=xong → không canh
+2026-12-07 09:37:29 s_trang_thai.json: tong=xong → không canh
+2026-12-07 09:37:29 t_trang_thai.json: tong=xong → không canh
+2026-12-07 09:52:29 vòng quét: RAM trống 4.5 GB, đĩa trống 15.8 GB
+2026-12-07 09:52:29 a_trang_thai.json: tong=xong → không canh
+2026-12-07 09:52:29 b_trang_thai.json: tong=xong → không canh
+2026-12-07 09:52:29 c_trang_thai.json: tong=xong → không canh
+2026-12-07 09:52:29 d_trang_thai.json: tong=xong → không canh
+2026-12-07 09:52:29 e_trang_thai.json: tong=xong → không canh
+2026-12-07 09:52:29 f_trang_thai.json: tong=xong → không canh
+2026-12-07 09:52:29 g_trang_thai.json: tong=xong → không canh
+2026-12-07 09:52:29 h_trang_thai.json: tong=xong → không canh
+2026-12-07 09:52:29 i_trang_thai.json: tong=xong → không canh
+2026-12-07 09:52:29 j_trang_thai.json: tong=xong → không canh
+2026-12-07 09:52:29 k_trang_thai.json: tong=xong → không canh
+2026-12-07 09:52:29 m_trang_thai.json: tong=xong → không canh
+2026-12-07 09:52:29 q_trang_thai.json: tong=xong → không canh
+2026-12-07 09:52:29 r_trang_thai.json: tong=xong → không canh
+2026-12-07 09:52:29 s_trang_thai.json: tong=xong → không canh
+2026-12-07 09:52:29 t_trang_thai.json: tong=xong → không canh
+2026-12-07 10:07:29 vòng quét: RAM trống 4.9 GB, đĩa trống 15.8 GB
+2026-12-07 10:07:29 a_trang_thai.json: tong=xong → không canh
+2026-12-07 10:07:29 b_trang_thai.json: tong=xong → không canh
+2026-12-07 10:07:29 c_trang_thai.json: tong=xong → không canh
+2026-12-07 10:07:29 d_trang_thai.json: tong=xong → không canh
+2026-12-07 10:07:29 e_trang_thai.json: tong=xong → không canh
+2026-12-07 10:07:29 f_trang_thai.json: tong=xong → không canh
+2026-12-07 10:07:29 g_trang_thai.json: tong=xong → không canh
+2026-12-07 10:07:29 h_trang_thai.json: tong=xong → không canh
+2026-12-07 10:07:29 i_trang_thai.json: tong=xong → không canh
+2026-12-07 10:07:29 j_trang_thai.json: tong=xong → không canh
+2026-12-07 10:07:29 k_trang_thai.json: tong=xong → không canh
+2026-12-07 10:07:29 m_trang_thai.json: tong=xong → không canh
+2026-12-07 10:07:29 q_trang_thai.json: tong=xong → không canh
+2026-12-07 10:07:29 r_trang_thai.json: tong=xong → không canh
+2026-12-07 10:07:29 s_trang_thai.json: tong=xong → không canh
+2026-12-07 10:07:29 t_trang_thai.json: tong=xong → không canh
+2026-12-07 15:26:25 === 12:00 07/12, dừng canh gác (geo_q) ===

@@ -1,0 +1,4 @@
+Mẫu 5 (decision_log điểm 243): 30 tin; nhãn rõ 28; luật bản 2 chọn đúng 27/28 = 96% (ngưỡng 80%) → ĐẠT
+Giữ nguyên cột thì đúng 6/28
+   sai: raw_row 130895 | cột fpt plaza 1 | nhãn fpt plaza 4 | luật fpt plaza 1
+Đã ghi cache/w4/chung_cu/cc_doc_cheo_mau5_10.txt

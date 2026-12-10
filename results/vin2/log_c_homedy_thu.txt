@@ -1,0 +1,5 @@
+2026-12-05 15:19:39 [homedy] BẮT ĐẦU thư mục C:\Users\ADMIN\Desktop\New folder\data\raw\vin2\homedy\20261205_thu | thử=30 | đã có 0 tin
+2026-12-05 15:19:42 [homedy] vinhomes-ocean-park trang 1: 18 tin mới
+2026-12-05 15:19:49 [homedy] vinhomes-ocean-park trang 2: 18 tin mới
+2026-12-05 15:19:49 [homedy] hàng đợi chi tiết: 30 (đã ghi 0); số hiển thị theo dự án: {'Vinhomes Ocean Park | vinhomes-ocean-park': 562}
+2026-12-05 15:25:22 [homedy] XONG: 30 tin; đếm bỏ qua {}; lượt tải phiên này 32

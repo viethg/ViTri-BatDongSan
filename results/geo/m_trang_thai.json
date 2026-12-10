@@ -1,0 +1,41 @@
+{
+ "tong": "xong",
+ "pid": 25856,
+ "lenh_chay_lai": [
+  "C:\\Users\\ADMIN\\miniconda3\\python.exe",
+  "src/geo/m0_chay.py"
+ ],
+ "bat_dau": "2026-12-06 13:53:19",
+ "buoc_loi": [],
+ "buoc": {
+  "m1_dn": {
+   "trang_thai": "xong",
+   "ma": 0,
+   "giay": 754,
+   "lan": 1,
+   "luc": "2026-12-06 14:05:53"
+  },
+  "m1_hcm": {
+   "trang_thai": "xong",
+   "ma": 0,
+   "giay": 1378,
+   "lan": 1,
+   "luc": "2026-12-06 14:28:50"
+  },
+  "m1_hn": {
+   "trang_thai": "xong",
+   "ma": 0,
+   "giay": 1258,
+   "lan": 1,
+   "luc": "2026-12-06 14:49:49"
+  },
+  "m2_tong_hop": {
+   "trang_thai": "xong",
+   "ma": 0,
+   "giay": 4,
+   "lan": 1,
+   "luc": "2026-12-06 14:49:53"
+  }
+ },
+ "ket_thuc": "2026-12-06 14:49:53"
+}

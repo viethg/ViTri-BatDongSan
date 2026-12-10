@@ -1,0 +1,31 @@
+10 tin có cờ nghi_can_ho (tiêu đề có 'chung cư'), ngẫu nhiên seed 42 trong 325 tin của PHẦN CV (không lấy tập kiểm tra cuối).
+ 1. r13476 | Đất | Huỳnh Thị Bảo Hòa / Hòa Hiệp Nam | 3.29 tỷ | 90 m²
+    tiêu đề: "Cơ hội sở hữu" Đất mặt tiền đường 10m5 TĐC Hòa Hiệp 3, gần 10 tòa chung cư Ori Garden
+    mô tả  : Đất mặt tiền đường 10m5 khu TĐC Hòa Hiệp 3 | 90m² sạch đẹp. + Vị trí: Đường 10m5 vỉa hè 5m khu Hòa Hiệp 3 gần 10 tòa chung cư Ori Garden, P. Hòa Hiệp Nam, Liên Chiểu. Gần ngay trục đường Huỳnh Dạng, N
+ 2. r150040 | Đất | Hồng Phước / Hòa Khánh Bắc | 3.8 tỷ | 107.5 m²
+    tiêu đề: Bán đất đường Hồng Phước 2, Liên Chiểu. Gần 9 toà chung cư đang xây dựng
+    mô tả  : Bán đất đường Hồng Phước 2, Liên Chiểu, gần 9 toà chung cư đang xây. Lô sạch đẹp, ko dính cống trụ. - Đường 7,5m, vỉa hè 4m. - Diện tích đất: 107,5 m2. - Ngang 5m. - Hướng Tây Nam. - Sổ đỏ đầy đủ công
+ 3. r14577 | Đất | Trần Văn Kỷ / Hòa Hiệp Nam | 3.65 tỷ | 100 m²
+    tiêu đề: " Sở hữu ngay " đất mặt tiền đường 7m5 Trần Văn Quế gần Hồ Bàu Tràm, chung cư Ori Garden | 100m2
+    mô tả  : Đất mặt tiền đường 7m5 Trần Văn Quế gần 10 tòa chung cư Ori Garden. + Vị trí: Đường Trần Văn Quế, P. Hòa Hòa Hiệp Nam, Liên Chiểu. Thuộc khu đô thị Xanh Bàu Tràm Lakeside, gần ngay trục đường Mê Linh.
+ 4. r129579 | Đất | Số 5 / Hòa Hiệp Nam | 4.83 tỷ | 111 m²
+    tiêu đề: chính chủ bán lô đất dg 7,5m, dt 111m khu đô thị homeland, ngay gần chung cư, giá tốt
+    mô tả  : chào bán lô đất đg quy hoạch 7,5m Võ Tự, khu đô thị homeland center part , phường hải vân, tp đà nẵng - Đất nền có sổ hồng cá nhân, sử dụng lâu dài - với Dt 111m2, ngang 5m, hướng đông nam mát - trục 
+ 5. r89524 | Shophouse | Mê Linh / Hòa Hiệp Nam | 2.35 tỷ | 58 m²
+    tiêu đề: Bán căn Shophouse khối đế Chung Cư Ori Garden giá 2 tỷ 350. Lh
+    mô tả  : Cần bán căn Shophouse Khối Đế Dự án Chung cư Ori Garden , Q Liên Chiểu, Đà Nẵng - Nằm mặt tiền kinh doanh, đông người qua lại. Chung cư mật đông, thuận tiện mọi ngành nghề - Diện tích 58m2. - Giá 2 tỷ
+ 6. r88749 | Đất | Trương Vân Lĩnh / Hòa Hiệp Nam | 3.5 tỷ | 100 m²
+    tiêu đề: (Hiếm có) 100m đất MT Trương Văn Lĩnh | 3 tỷ 5 gần chung cư Ori, Liên Chiểu
+    mô tả  : (Hiếm có) 100m đất MT Trương Văn Lĩnh | 3 tỷ 5 gần chung cư Ori, Liên Chiểu. Vị trí đẹp: Trục đường Trương Văn Lĩnh, gần chung cư Ori Gaden, khu dân cư đông đúc, tiềm năng tăng giá cao. Diện tích: 100
+ 7. r135377 | Đất | Hồn Phước / Hòa Hiệp Nam | 4 tỷ | 100 m²
+    tiêu đề: Bán lô mặt tiền 7.5 Hồng Phước sát Chung cư ECOHOME đang xây dựng, sát KĐT Lakeside Hồ Bàu Tràm
+    mô tả  : Cần bán lô đất mặt tiền Hồng Phước, trục thông đường 15m B1 Hồng Phước, sát Chung Cư ECOHOME và KĐT Lakeside Hồ Bàu Tràm - Khu dân cư đông đúc, vị trí kinh doanh buôn bán, Gần khu công nghiệp Hòa Khán
+ 8. r17936 | Đất | Cao Sơn 4 / Hòa Hải | 8 tỷ | 200 m²
+    tiêu đề: Chính chủ gửi bán 1 cặp đất biển Tân Trà, vị trí gần biển đối diện tòa chung cư, giá đầu tư
+    mô tả  : Chính chủ gửi bán 1 cặp đất biển Tân Trà, lô sạch đẹp, giá đầu tư. - Vị trí gần biển, đối diện tòa chung cư, không khí mát mẻ có thể mua ở kết hợp kinh doanh buôn bán cafe, quán ăn hoặc có thể kinh do
+ 9. r39773 | Nhà | Gia Tròn 1 / Hòa Hiệp Nam | 3.35 tỷ | 100 m²
+    tiêu đề: Bán nhà kiên cố gần ngay chung cư The Ori. Đường 5m5. Dân cư đông đúc. LH
+    mô tả  : Bán nhà đường Gia Tròn 1 - Liên Chiểu - Đà Nẵng. DT 100m2. Đường 5m5. Đối diện công viên. Gần ngay chung cư Ori. Đấu lưng đường Huỳnh Dạng. Ra biển chỉ 1km. Giá 3 tỷ 350 thương lượng. LH làm việc chín
+10. r160361 | Đất | Hồng Phước / Hòa Khánh Bắc | 3.85 tỷ | 107.5 m²
+    tiêu đề: Hồng Phước 3 đường 7,5m trục thông chung cư Ecohome
+    mô tả  : Hồng Phước 3 đường 7,5m lô đẹp sát gần chung cư. Xung quanh dân cư đông đúc, phù hợp xây ở hoặc đầu tư lâu dài. DT: 107,5m2 hướng Tây Nam. Giá: 3 tỷ 850 TL. Liên hệ: Thanh Hoan LVCC.

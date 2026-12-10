@@ -1,0 +1,12 @@
+
+===== 2026-12-05 22:25 | S2 (fold_phuong, mức học 100%) | thử=False | pid 6708 =====
+L0: R² 0.3875 | MdAPE 30.88% (12 giây)
+L0nn: R² 0.5713 | MdAPE 23.23% (13 giây)
+K1: R² 0.3349 | MdAPE 31.60% (21 giây)
+K2: R² 0.7326 | MdAPE 18.52% (13 giây)
+K3: R² 0.7853 | MdAPE 16.65% (32 giây)
+K5: R² 0.8013 | MdAPE 15.92% (59 giây)
+K5nn: R² 0.8046 | MdAPE 15.93% (43 giây)
+Kiểm L0 so với results/w2/oof_p1/w4_2a_L0__fold_phuong.parquet: lệch lớn nhất 0.00e+00; R² cũ 0.3875 / mới 0.3875
+Kiểm K3 so với results/w2/oof_p1/w4_2a_K3__fold_phuong.parquet: lệch lớn nhất 0.00e+00; R² cũ 0.7853 / mới 0.7853
+Xong S2 (3.2 phút)

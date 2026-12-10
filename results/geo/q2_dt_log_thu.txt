@@ -1,0 +1,17 @@
+
+===== q2 đặc trưng ['G', 'D', 'E', 'A', 'B', 'C'] THỬ 2026-12-06 23:16:44 =====
+
+===== q2 đặc trưng ['G', 'D', 'E', 'A', 'B', 'C'] THỬ 2026-12-06 23:16:50 =====
+chạy thử lãnh thổ quangninh: 1,485 tin
+1,485 tin; lãnh thổ: {'quangninh': 1485}
+Nhóm G: xong 7 cột (10 s); tỉ lệ thiếu lớn nhất 0.000; quá nặng: []
+  khối nhà OSM: 456,562 đa giác (4 s)
+Nhóm D: xong 6 cột (22 s); tỉ lệ thiếu lớn nhất 0.981; quá nặng: []
+Nhóm E: xong 16 cột (2 s); tỉ lệ thiếu lớn nhất 0.000; quá nặng: []
+  [A] quangninh: đồ thị 1,195,737 nút, 1,224,244 cạnh (4 s)
+Nhóm A: xong 8 cột (6 s); tỉ lệ thiếu lớn nhất 0.000; quá nặng: []
+  [B] quangninh: xong (6 s)
+Nhóm B: xong 6 cột (17 s); tỉ lệ thiếu lớn nhất 0.000; quá nặng: []
+  [C] quangninh: xong (9 s)
+Nhóm C: xong 5 cột (9 s); tỉ lệ thiếu lớn nhất 0.000; quá nặng: []
+q2 đặc trưng xong 65 s

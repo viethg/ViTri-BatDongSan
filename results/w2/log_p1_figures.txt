@@ -1,0 +1,132 @@
+Giá/m²: độ lệch thang gốc 2.608, thang log -0.705; trung vị 85.71
+Phân rã phương sai: code chép tái hiện đúng r1_r3_results.json ('sau', df_scope cũ): True
+                    cap  cu_da_hieu_chinh  moi_da_hieu_chinh  cu_tho  moi_tho
+                   Quận            0.3828             0.4218  0.3828   0.4218
+                 Phường            0.2108             0.1963  0.2110   0.1965
+Đơn vị (đường × phường)            0.1599             0.1418  0.1791   0.1602
+           Phần còn lại            0.2465             0.2401  0.2272   0.2215
+           mo_hinh  so_tham_so     R2  R2_dieu_chinh     cu
+Chỉ biến kiểm soát           5 0.0629         0.0629 0.0781
+            + Quận          11 0.4582         0.4581 0.4309
+          + Phường          51 0.6423         0.6420 0.6252
+           + Đường        1995 0.7715         0.7623 0.7583
+    + Đường×phường        3995 0.7925         0.7750 0.7728
+nhom tap     n  he_so_goc  ktc_thap  ktc_cao
+ Nhà  cũ 16183     0.5170    0.5082   0.5257
+ Nhà  p1 16418     0.5293    0.5211   0.5375
+ Đất  cũ 22306     0.6891    0.6836   0.6947
+ Đất  p1 22831     0.6814    0.6760   0.6868
+VIF: code chép tái hiện đúng r5_results.json (df_scope cũ): True
+
+Bảng đối chiếu tuần 1: 110 dòng → W2/eval/p1_doi_chieu_tuan1.csv
+                                                       nhom                                                        chi_so  tuan1_df_scope_cu  moi_df_scope_p1         ghi_chu
+                                                       Phễu                                Sau bước cũ 0. Toàn bộ Đà Nẵng        185973.0000              NaN                
+                                                       Phễu                              Sau bước cũ 1. Loại tin cho thuê        185968.0000              NaN                
+                                                       Phễu                 Sau bước cũ 2. Giữ Đất/Nhà/Biệt thự/Shophouse        155239.0000              NaN                
+                                                       Phễu                       Sau bước cũ 3. Giá > 0 và diện tích > 0        144876.0000              NaN                
+                                                       Phễu                         Sau bước cũ 4. Đủ tên đường và phường        100934.0000              NaN                
+                                                       Phễu               Sau bước cũ 5. Giá/m² trong [p1, p99] theo loại         98920.0000              NaN                
+                                                       Phễu                Sau bước cũ 6. Khử trùng lặp (chặt + đường số)         50537.0000              NaN                
+                                                       Phễu                               Sau bước mới 0. Toàn bộ Đà Nẵng                NaN      185973.0000                
+                                                       Phễu       Sau bước mới 1. Loại tin có tên bắt đầu bằng 'cho thuê'                NaN      185968.0000                
+                                                       Phễu Sau bước mới 2. Giữ Đất, Nhà, Biệt thự/Nhà liền kề, Shophouse                NaN      155239.0000                
+                                                       Phễu                      Sau bước mới 3. Giá > 0 và diện tích > 0                NaN      144876.0000                
+                                                       Phễu                 Sau bước mới 4. Có đủ tên đường và tên phường                NaN      100934.0000                
+                                                       Phễu             Sau bước mới 5. Giá/m² trong [0.5; 1500] triệu/m²                NaN      100866.0000                
+                                                       Phễu      Sau bước mới 6. Loại tin nhà nghi mạnh ghi diện tích sàn                NaN      100664.0000                
+                                                       Phễu   Sau bước mới 7. Khử trùng lặp, quy tắc A (giữ tin mới nhất)                NaN       51511.0000                
+                                             Phân bố giá/m²                                  Độ lệch (skewness) thang gốc             1.4280           2.6080                
+                                             Phân bố giá/m²                                  Độ lệch (skewness) thang log            -0.3250          -0.7050                
+                                             Phân bố giá/m²                                       Trung vị giá/m² (triệu)            85.8700          85.7100                
+                                                 Theo tháng                                                Số tin 06/2025          4651.0000        4734.0000                
+                                                 Theo tháng                                                Số tin 07/2025          6633.0000        6738.0000                
+                                                 Theo tháng                                                Số tin 08/2025          6121.0000        6236.0000                
+                                                 Theo tháng                                                Số tin 09/2025          5263.0000        5379.0000                
+                                                 Theo tháng                                                Số tin 10/2025          5136.0000        5258.0000                
+                                                 Theo tháng                                                Số tin 11/2025          4520.0000        4596.0000                
+                                                 Theo tháng                                                Số tin 12/2025          4716.0000        4805.0000                
+                                                 Theo tháng                                                Số tin 01/2026          3425.0000        3488.0000                
+                                                 Theo tháng                                                Số tin 02/2026          2970.0000        3034.0000                
+                                                 Theo tháng                                                Số tin 03/2026          7102.0000        7243.0000                
+                                       Tỉ lệ có giá trị (%)                            Mặt tiền, Nhà, cột gốc đã làm sạch            71.9000          71.9000                
+                                       Tỉ lệ có giá trị (%)                                       Mặt tiền, Nhà, hợp nhất            82.1000          81.9000                
+                                       Tỉ lệ có giá trị (%)                            Mặt tiền, Đất, cột gốc đã làm sạch            79.6000          79.7000                
+                                       Tỉ lệ có giá trị (%)                                       Mặt tiền, Đất, hợp nhất            89.0000          89.0000                
+                                       Tỉ lệ có giá trị (%)                       Độ rộng đường, Nhà, cột gốc đã làm sạch            18.5000          18.4000                
+                                       Tỉ lệ có giá trị (%)                                  Độ rộng đường, Nhà, hợp nhất            56.9000          56.4000                
+                                       Tỉ lệ có giá trị (%)                       Độ rộng đường, Đất, cột gốc đã làm sạch            37.9000          38.0000                
+                                       Tỉ lệ có giá trị (%)                                  Độ rộng đường, Đất, hợp nhất            74.8000          74.6000                
+                                       Tỉ lệ có giá trị (%)                             Số tầng, Nhà, cột gốc đã làm sạch            32.0000          31.7000                
+                                       Tỉ lệ có giá trị (%)                                        Số tầng, Nhà, hợp nhất            86.3000          86.1000                
+                                       Tỉ lệ có giá trị (%)                             Số tầng, Đất, cột gốc đã làm sạch             0.2000           0.2000                
+                                       Tỉ lệ có giá trị (%)                                        Số tầng, Đất, hợp nhất             6.9000           6.8000                
+                                       Tỉ lệ có giá trị (%)                           Phòng ngủ, Nhà, cột gốc đã làm sạch            66.4000          66.0000                
+                                       Tỉ lệ có giá trị (%)                                      Phòng ngủ, Nhà, hợp nhất            74.5000          74.1000                
+                                       Tỉ lệ có giá trị (%)                           Phòng ngủ, Đất, cột gốc đã làm sạch             0.1000           0.1000                
+                                       Tỉ lệ có giá trị (%)                                      Phòng ngủ, Đất, hợp nhất             0.7000           0.7000                
+                                       Tỉ lệ có giá trị (%)                           Phòng tắm, Nhà, cột gốc đã làm sạch            62.7000          62.3000                
+                                       Tỉ lệ có giá trị (%)                                      Phòng tắm, Nhà, hợp nhất            67.5000          67.1000                
+                                       Tỉ lệ có giá trị (%)                           Phòng tắm, Đất, cột gốc đã làm sạch             0.1000           0.1000                
+                                       Tỉ lệ có giá trị (%)                                      Phòng tắm, Đất, hợp nhất             0.5000           0.5000                
+Tỉ lệ có giá trị (%) cột gốc chưa làm sạch (cách R5 tuần 1)                                                 Mặt tiền, Nhà            71.9300          71.9900                
+Tỉ lệ có giá trị (%) cột gốc chưa làm sạch (cách R5 tuần 1)                                            Độ rộng đường, Nhà            18.5700          18.5100                
+Tỉ lệ có giá trị (%) cột gốc chưa làm sạch (cách R5 tuần 1)                                                  Số tầng, Nhà            32.0300          31.7800                
+Tỉ lệ có giá trị (%) cột gốc chưa làm sạch (cách R5 tuần 1)                                                Phòng ngủ, Nhà            66.4300          66.0800                
+Tỉ lệ có giá trị (%) cột gốc chưa làm sạch (cách R5 tuần 1)                                                Phòng tắm, Nhà            62.7300          62.3700                
+Tỉ lệ có giá trị (%) cột gốc chưa làm sạch (cách R5 tuần 1)                                                 Mặt tiền, Đất            79.6400          79.7500                
+Tỉ lệ có giá trị (%) cột gốc chưa làm sạch (cách R5 tuần 1)                                            Độ rộng đường, Đất            37.9300          38.0300                
+Tỉ lệ có giá trị (%) cột gốc chưa làm sạch (cách R5 tuần 1)                                                  Số tầng, Đất             0.1600           0.1600                
+Tỉ lệ có giá trị (%) cột gốc chưa làm sạch (cách R5 tuần 1)                                                Phòng ngủ, Đất             0.1200           0.1200                
+Tỉ lệ có giá trị (%) cột gốc chưa làm sạch (cách R5 tuần 1)                                                Phòng tắm, Đất             0.1100           0.1100                
+                                         R² điều chỉnh (R3)                                            Chỉ biến kiểm soát             0.0781           0.0629                
+                                         R² điều chỉnh (R3)                                                        + Quận             0.4309           0.4581                
+                                         R² điều chỉnh (R3)                                                      + Phường             0.6252           0.6420                
+                                         R² điều chỉnh (R3)                                                       + Đường             0.7583           0.7623                
+                                         R² điều chỉnh (R3)                                                + Đường×phường             0.7728           0.7750                
+                      Phân rã phương sai, đã hiệu chỉnh (%)                                                          Quận            38.2800          42.1800                
+                      Phân rã phương sai, đã hiệu chỉnh (%)                                                        Phường            21.0800          19.6300                
+                      Phân rã phương sai, đã hiệu chỉnh (%)                                       Đơn vị (đường × phường)            15.9900          14.1800                
+                      Phân rã phương sai, đã hiệu chỉnh (%)                                                  Phần còn lại            24.6500          24.0100                
+                                                     Đơn vị           Số đơn vị (cách R3: tên đường viết thường × phường)          3967.0000        3991.0000                
+                                                     Đơn vị                                     Đơn vị ≥ 10 tin (cách R3)          1168.0000        1182.0000                
+                                                     Đơn vị                                           Trung vị tin/đơn vị             4.0000           4.0000                
+                                                     Đơn vị                    Biến kiểm soát giải thích (% phương sai y)             7.8200           6.2900                
+                    Tương quan (cột gốc đã làm sạch, mục S)                Nhà: hệ số góc ln(mặt tiền) theo ln(diện tích)             0.5170           0.5290 n 16183 → 16418
+                    Tương quan (cột gốc đã làm sạch, mục S)                                 Nhà: Pearson ln_area–ln_front             0.6730           0.7030 n 16183 → 16418
+                    Tương quan (cột gốc đã làm sạch, mục S)                                Nhà: Spearman ln_area–ln_front             0.5980           0.6110 n 16183 → 16418
+                    Tương quan (cột gốc đã làm sạch, mục S)                                   Nhà: Pearson ln_area–ln_fos             0.0300           0.0550 n 16183 → 16418
+                    Tương quan (cột gốc đã làm sạch, mục S)                                  Nhà: Spearman ln_area–ln_fos            -0.0890          -0.0750 n 16183 → 16418
+                    Tương quan (cột gốc đã làm sạch, mục S)                     Nhà: Pearson bedroom_count–bathroom_count             0.9280           0.9280 n 13876 → 14010
+                    Tương quan (cột gốc đã làm sạch, mục S)                    Nhà: Spearman bedroom_count–bathroom_count             0.7840           0.7860 n 13876 → 14010
+                    Tương quan (cột gốc đã làm sạch, mục S)                                  Nhà: Pearson ln_area–ln_road             0.4560           0.4420   n 4161 → 4211
+                    Tương quan (cột gốc đã làm sạch, mục S)                                 Nhà: Spearman ln_area–ln_road             0.5690           0.5520   n 4161 → 4211
+                    Tương quan (cột gốc đã làm sạch, mục S)                               Nhà: Pearson floor_count–ln_ppm             0.5450           0.5650   n 7207 → 7255
+                    Tương quan (cột gốc đã làm sạch, mục S)                              Nhà: Spearman floor_count–ln_ppm             0.5000           0.5180   n 7207 → 7255
+                    Tương quan (cột gốc đã làm sạch, mục S)                Đất: hệ số góc ln(mặt tiền) theo ln(diện tích)             0.6890           0.6810 n 22306 → 22831
+                    Tương quan (cột gốc đã làm sạch, mục S)                                 Đất: Pearson ln_area–ln_front             0.8520           0.8540 n 22306 → 22831
+                    Tương quan (cột gốc đã làm sạch, mục S)                                Đất: Spearman ln_area–ln_front             0.8010           0.8050 n 22306 → 22831
+                    Tương quan (cột gốc đã làm sạch, mục S)                                   Đất: Pearson ln_area–ln_fos             0.4080           0.4010 n 22306 → 22831
+                    Tương quan (cột gốc đã làm sạch, mục S)                                  Đất: Spearman ln_area–ln_fos             0.3820           0.3860 n 22306 → 22831
+                    Tương quan (cột gốc đã làm sạch, mục S)                                  Đất: Pearson ln_area–ln_road             0.3740           0.3530 n 10610 → 10878
+                    Tương quan (cột gốc đã làm sạch, mục S)                                 Đất: Spearman ln_area–ln_road             0.3500           0.3390 n 10610 → 10878
+                VIF (cách R5 tuần 1, cột gốc chưa làm sạch)                                                        Nhà: n          3738.0000        3780.0000                
+                VIF (cách R5 tuần 1, cột gốc chưa làm sạch)                                       Nhà: bộ A, ln diện tích             2.2900           2.2380                
+                VIF (cách R5 tuần 1, cột gốc chưa làm sạch)                                        Nhà: bộ A, ln mặt tiền             2.1000           2.0710                
+                VIF (cách R5 tuần 1, cột gốc chưa làm sạch)                                   Nhà: bộ A, ln độ rộng đường             1.2110           1.1970                
+                VIF (cách R5 tuần 1, cột gốc chưa làm sạch)                                       Nhà: bộ B, ln diện tích             1.2110           1.1970                
+                VIF (cách R5 tuần 1, cột gốc chưa làm sạch)                                Nhà: bộ B, mặt tiền/√diện tích             1.0060           1.0060                
+                VIF (cách R5 tuần 1, cột gốc chưa làm sạch)                                   Nhà: bộ B, ln độ rộng đường             1.2180           1.2030                
+                VIF (cách R5 tuần 1, cột gốc chưa làm sạch)                                                        Đất: n          9835.0000       10091.0000                
+                VIF (cách R5 tuần 1, cột gốc chưa làm sạch)                                       Đất: bộ A, ln diện tích             4.0530           4.0130                
+                VIF (cách R5 tuần 1, cột gốc chưa làm sạch)                                        Đất: bộ A, ln mặt tiền             3.8480           3.8540                
+                VIF (cách R5 tuần 1, cột gốc chưa làm sạch)                                   Đất: bộ A, ln độ rộng đường             1.1600           1.1410                
+                VIF (cách R5 tuần 1, cột gốc chưa làm sạch)                                       Đất: bộ B, ln diện tích             1.3080           1.2910                
+                VIF (cách R5 tuần 1, cột gốc chưa làm sạch)                                Đất: bộ B, mặt tiền/√diện tích             1.1420           1.1460                
+                VIF (cách R5 tuần 1, cột gốc chưa làm sạch)                                   Đất: bộ B, ln độ rộng đường             1.1600           1.1410                
+                                                 Gắn vị trí                                    Tỉ lệ tin mức duong_phuong            85.2200          84.8700                
+                                                 Gắn vị trí                                          Tỉ lệ tin mức phuong            14.7800          15.1300                
+                                                 Gắn vị trí                                            Đơn vị có hình học          2463.0000        2467.0000                
+                                                 Gắn vị trí                                                  Điểm lấy mẫu          6349.0000        6357.0000                
+                                                     Số tin                                                          Tổng         50537.0000       51511.0000                
+                                                     Số tin                                                           Nhà         22514.0000       22860.0000                
+                                                     Số tin                                                           Đất         28023.0000       28651.0000                

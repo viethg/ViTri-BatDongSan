@@ -1,0 +1,17 @@
+
+===== ov3 2026-12-09 14:25:29 (pid 12488) | RAM trống 2.9 GB =====
+Tin phát triển: 38,480; TP. HCM cũ 10,473, ngoài 28,007
+Kiểm tái tạo 22 cột tiện ích so với q1_osm_E: lệch lớn nhất 0
+[fold 44] goc (OSM): (B,E+) MdAPE 26.265% (24 s)
+[fold 44] bo_poi: (B,E+) MdAPE 26.415% (21 s; tổng 95 s)
+[fold 44] gop05: (B,E+) MdAPE 25.915% (23 s; tổng 117 s)
+[fold 44] gop08: (B,E+) MdAPE 25.973% (28 s; tổng 146 s)
+[fold 45] goc (OSM): (B,E+) MdAPE 26.321% (25 s)
+[fold 45] bo_poi: (B,E+) MdAPE 26.438% (20 s; tổng 246 s)
+[fold 45] gop05: (B,E+) MdAPE 25.849% (34 s; tổng 280 s)
+[fold 45] gop08: (B,E+) MdAPE 25.876% (31 s; tổng 311 s)
+[fold 46] goc (OSM): (B,E+) MdAPE 26.631% (22 s)
+[fold 46] bo_poi: (B,E+) MdAPE 27.017% (23 s; tổng 422 s)
+[fold 46] gop05: (B,E+) MdAPE 26.181% (20 s; tổng 442 s)
+[fold 46] gop08: (B,E+) MdAPE 26.193% (16 s; tổng 458 s)
+ov3 xong (458 s)

@@ -1,0 +1,118 @@
+
+===== 2026-11-26 13:36 | SHAP v8 (điểm 364) =====
+  fold 0: xong; tổng SHAP + hằng số lệch dự đoán tối đa 5.1e-14 (144 giây)
+  fold 1: xong; tổng SHAP + hằng số lệch dự đoán tối đa 6.4e-14 (293 giây)
+  fold 2: xong; tổng SHAP + hằng số lệch dự đoán tối đa 6.8e-14 (495 giây)
+  fold 3: xong; tổng SHAP + hằng số lệch dự đoán tối đa 4.9e-14 (692 giây)
+  fold 4: xong; tổng SHAP + hằng số lệch dự đoán tối đa 5.3e-14 (889 giây)
+Kiểm: v8 học lại lệch lớn nhất so với OOF 7e 0.00e+00
+15 đặc trưng có |SHAP| trung bình lớn nhất (thang log giá/m²):
+   1. Điểm văn bản (Ridge trên TF-IDF)                        0.2728
+   2. Tháng đăng tin                                          0.0712
+   3. Mức giá phường                                          0.0589
+   4. Độ rộng đường trước nhà                                 0.0562
+   5. Khoảng cách tới trung tâm thành phố (gần nhất trong đơn vị) 0.0557
+   6. Diện tích                                               0.0383
+   7. Số điểm du lịch trong 500 m                             0.0341
+   8. Số tầng                                                 0.0304
+   9. Cấp đường (OSM)                                         0.0233
+  10. Khoảng cách tới trung tâm thành phố                     0.0231
+  11. Độ sâu lô (ước từ diện tích và mặt tiền)                0.0216
+  12. Cờ mô tả: kiệt / hẻm                                    0.0202
+  13. Mặt tiền / √diện tích                                   0.0174
+  14. Tọa độ đông – tây                                       0.0147
+  15. Số điểm giải trí trong 1000 m                           0.0127
+Tổng |SHAP| của 32 thành phần PCA văn bản: 0.0859; điểm Ridge: 0.2728
+13 cờ điều chế: SHAP trung bình khi cờ = 1, quy ra % = exp(SHAP) − 1:
+  hẻm/kiệt/ngõ xe hơi (ô tô)       số tin  4,621 (10.7%) | SHAP -0.0203 → -2.01%
+  cần bán gấp / cắt lỗ             số tin  2,555 ( 5.9%) | SHAP -0.0046 → -0.45%
+  nhà nát / đất trống              số tin    628 ( 1.5%) | SHAP -0.0043 → -0.43%
+  nở hậu                           số tin  2,878 ( 6.7%) | SHAP -0.0031 → -0.31%
+  chính chủ                        số tin 14,245 (33.0%) | SHAP -0.0015 → -0.15%
+  đang cho thuê / dòng tiền        số tin  7,564 (17.5%) | SHAP -0.0003 → -0.03%
+  pháp lý chưa hoàn chỉnh          số tin     31 ( 0.1%) | SHAP +0.0000 → +0.00%
+  tóp hậu                          số tin      4 ( 0.0%) | SHAP +0.0000 → +0.00%
+  view sông/biển/hồ/công viên      số tin  1,890 ( 4.4%) | SHAP +0.0014 → +0.14%
+  sổ hồng/sổ đỏ riêng              số tin    755 ( 1.7%) | SHAP +0.0016 → +0.16%
+  kinh doanh / buôn bán            số tin 14,414 (33.4%) | SHAP +0.0029 → +0.29%
+  lô góc / hai mặt tiền            số tin 10,209 (23.6%) | SHAP +0.0102 → +1.03%
+  thang máy                        số tin  1,235 ( 2.9%) | SHAP +0.0170 → +1.71%
+Hình: C:\Users\ADMIN\Desktop\New folder\figures\_nhap_w4\fig_w6_shap_v8_tam_quan_trong.png, C:\Users\ADMIN\Desktop\New folder\figures\_nhap_w4\fig_w6_shap_v8_phu_thuoc.png; 8 đặc trưng: Điểm văn bản (Ridge trên TF-IDF), Tháng đăng tin, Mức giá phường, Độ rộng đường trước nhà, Khoảng cách tới trung tâm thành phố (gần nhất trong đơn vị), Diện tích, Số điểm du lịch trong 500 m, Số tầng
+Kết thúc 13:51
+
+===== 2026-11-26 15:22 | SHAP v8 (điểm 364) =====
+  fold 0: xong; tổng SHAP + hằng số lệch dự đoán tối đa 5.1e-14 (222 giây)
+  fold 1: xong; tổng SHAP + hằng số lệch dự đoán tối đa 6.4e-14 (456 giây)
+  fold 2: xong; tổng SHAP + hằng số lệch dự đoán tối đa 6.8e-14 (650 giây)
+  fold 3: xong; tổng SHAP + hằng số lệch dự đoán tối đa 4.9e-14 (807 giây)
+  fold 4: xong; tổng SHAP + hằng số lệch dự đoán tối đa 5.3e-14 (964 giây)
+Kiểm: v8 học lại lệch lớn nhất so với OOF 7e 0.00e+00
+15 đặc trưng có |SHAP| trung bình lớn nhất (thang log giá/m²):
+   1. Điểm văn bản (Ridge trên TF-IDF)                        0.2728
+   2. Tháng đăng tin                                          0.0712
+   3. Mức giá phường                                          0.0589
+   4. Độ rộng đường trước nhà                                 0.0562
+   5. Khoảng cách tới trung tâm thành phố (gần nhất trong đơn vị) 0.0557
+   6. Diện tích                                               0.0383
+   7. Số điểm du lịch trong 500 m                             0.0341
+   8. Số tầng                                                 0.0304
+   9. Cấp đường (OSM)                                         0.0233
+  10. Khoảng cách tới trung tâm thành phố                     0.0231
+  11. Độ sâu lô (ước từ diện tích và mặt tiền)                0.0216
+  12. Cờ mô tả: kiệt / hẻm                                    0.0202
+  13. Mặt tiền / √diện tích                                   0.0174
+  14. Tọa độ đông – tây                                       0.0147
+  15. Số điểm giải trí trong 1000 m                           0.0127
+Tổng |SHAP| của 32 thành phần PCA văn bản: 0.0859; điểm Ridge: 0.2728
+13 cờ điều chế: SHAP trung bình khi cờ = 1, quy ra % = exp(SHAP) − 1:
+  hẻm/kiệt/ngõ xe hơi (ô tô)       số tin  4,621 (10.7%) | SHAP -0.0203 → -2.01%
+  cần bán gấp / cắt lỗ             số tin  2,555 ( 5.9%) | SHAP -0.0046 → -0.45%
+  nhà nát / đất trống              số tin    628 ( 1.5%) | SHAP -0.0043 → -0.43%
+  nở hậu                           số tin  2,878 ( 6.7%) | SHAP -0.0031 → -0.31%
+  chính chủ                        số tin 14,245 (33.0%) | SHAP -0.0015 → -0.15%
+  đang cho thuê / dòng tiền        số tin  7,564 (17.5%) | SHAP -0.0003 → -0.03%
+  pháp lý chưa hoàn chỉnh          số tin     31 ( 0.1%) | SHAP +0.0000 → +0.00%
+  tóp hậu                          số tin      4 ( 0.0%) | SHAP +0.0000 → +0.00%
+  view sông/biển/hồ/công viên      số tin  1,890 ( 4.4%) | SHAP +0.0014 → +0.14%
+  sổ hồng/sổ đỏ riêng              số tin    755 ( 1.7%) | SHAP +0.0016 → +0.16%
+  kinh doanh / buôn bán            số tin 14,414 (33.4%) | SHAP +0.0029 → +0.29%
+  lô góc / hai mặt tiền            số tin 10,209 (23.6%) | SHAP +0.0102 → +1.03%
+  thang máy                        số tin  1,235 ( 2.9%) | SHAP +0.0170 → +1.71%
+Hình: C:\Users\ADMIN\Desktop\New folder\figures\_nhap_w4\fig_w6_shap_v8_tam_quan_trong.png, C:\Users\ADMIN\Desktop\New folder\figures\_nhap_w4\fig_w6_shap_v8_phu_thuoc.png; 8 đặc trưng: Điểm văn bản (Ridge trên TF-IDF), Tháng đăng tin, Mức giá phường, Độ rộng đường trước nhà, Khoảng cách tới trung tâm thành phố (gần nhất trong đơn vị), Diện tích, Số điểm du lịch trong 500 m, Số tầng
+Kết thúc 15:38
+
+===== 2026-11-26 15:39 | SHAP v8 (điểm 364) =====
+Chỉ vẽ lại từ cache (số liệu không đổi).
+15 đặc trưng có |SHAP| trung bình lớn nhất (thang log giá/m²):
+   1. Điểm văn bản (Ridge trên TF-IDF)                        0.2728
+   2. Tháng đăng tin                                          0.0712
+   3. Mức giá phường                                          0.0589
+   4. Độ rộng đường trước nhà                                 0.0562
+   5. Khoảng cách tới trung tâm thành phố (gần nhất trong đơn vị) 0.0557
+   6. Diện tích                                               0.0383
+   7. Số điểm du lịch trong 500 m                             0.0341
+   8. Số tầng                                                 0.0304
+   9. Cấp đường (OSM)                                         0.0233
+  10. Khoảng cách tới trung tâm thành phố                     0.0231
+  11. Độ sâu lô (ước từ diện tích và mặt tiền)                0.0216
+  12. Cờ mô tả: kiệt / hẻm                                    0.0202
+  13. Mặt tiền / √diện tích                                   0.0174
+  14. Tọa độ đông – tây                                       0.0147
+  15. Số điểm giải trí trong 1000 m                           0.0127
+Tổng |SHAP| của 32 thành phần PCA văn bản: 0.0859; điểm Ridge: 0.2728
+13 cờ điều chế: SHAP trung bình khi cờ = 1, quy ra % = exp(SHAP) − 1:
+  hẻm/kiệt/ngõ xe hơi (ô tô)       số tin  4,621 (10.7%) | SHAP -0.0203 → -2.01%
+  cần bán gấp / cắt lỗ             số tin  2,555 ( 5.9%) | SHAP -0.0046 → -0.45%
+  nhà nát / đất trống              số tin    628 ( 1.5%) | SHAP -0.0043 → -0.43%
+  nở hậu                           số tin  2,878 ( 6.7%) | SHAP -0.0031 → -0.31%
+  chính chủ                        số tin 14,245 (33.0%) | SHAP -0.0015 → -0.15%
+  đang cho thuê / dòng tiền        số tin  7,564 (17.5%) | SHAP -0.0003 → -0.03%
+  pháp lý chưa hoàn chỉnh          số tin     31 ( 0.1%) | SHAP +0.0000 → +0.00%
+  tóp hậu                          số tin      4 ( 0.0%) | SHAP +0.0000 → +0.00%
+  view sông/biển/hồ/công viên      số tin  1,890 ( 4.4%) | SHAP +0.0014 → +0.14%
+  sổ hồng/sổ đỏ riêng              số tin    755 ( 1.7%) | SHAP +0.0016 → +0.16%
+  kinh doanh / buôn bán            số tin 14,414 (33.4%) | SHAP +0.0029 → +0.29%
+  lô góc / hai mặt tiền            số tin 10,209 (23.6%) | SHAP +0.0102 → +1.03%
+  thang máy                        số tin  1,235 ( 2.9%) | SHAP +0.0170 → +1.71%
+Hình: C:\Users\ADMIN\Desktop\New folder\figures\_nhap_w4\fig_w6_shap_v8_tam_quan_trong.png, C:\Users\ADMIN\Desktop\New folder\figures\_nhap_w4\fig_w6_shap_v8_phu_thuoc.png; 8 đặc trưng: Điểm văn bản (Ridge trên TF-IDF), Tháng đăng tin, Mức giá phường, Độ rộng đường trước nhà, Khoảng cách tới trung tâm thành phố (gần nhất trong đơn vị), Diện tích, Số điểm du lịch trong 500 m, Số tầng
+Kết thúc 15:39

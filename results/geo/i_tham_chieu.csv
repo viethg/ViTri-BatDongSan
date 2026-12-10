@@ -1,0 +1,13 @@
+﻿dich,thanh_pho,mo_hinh,kich_ban,n_tin,R2,MdAPE,PPE10
+dn,Đà Nẵng,L0,"S2 phường chưa thấy, học trong thành phố",43187,0.3875343936802954,30.877802297183223,17.57473313728668
+dn,Đà Nẵng,L0 + OSM (K3),"S2 phường chưa thấy, học trong thành phố",43187,0.7853187872533827,16.651127237748188,31.896172459304882
+dn,Đà Nẵng,L0 + giá NN,"S2 phường chưa thấy, học trong thành phố",43187,0.5712920886100867,23.228708066383795,23.5441220737722
+dn,Đà Nẵng,đầy đủ: + mức giá khu vực + tọa độ + OSM (A0 L3),"S2 phường chưa thấy, học trong thành phố",43187,0.8101521716935203,15.885466698905937,33.47766689049946
+hcm,TP. HCM,L0,"S2 phường chưa thấy, học trong thành phố",256354,0.5486413661443139,25.34195587015382,21.437543397021305
+hcm,TP. HCM,L0 + OSM (K3),"S2 phường chưa thấy, học trong thành phố",256354,0.7640723857563876,18.075914176876662,29.754558150058124
+hcm,TP. HCM,L0 + giá NN,"S2 phường chưa thấy, học trong thành phố",256354,0.6838809643347472,20.900760882843873,25.845900590589576
+hcm,TP. HCM,đầy đủ: + mức giá khu vực + tọa độ + OSM (K5),"S2 phường chưa thấy, học trong thành phố",256354,0.7731962300457427,17.53437577354883,30.636541657239597
+hn,Hà Nội,L0,"S2 phường chưa thấy, học trong thành phố",227281,0.5445314036140261,22.572107709264234,23.87441097144064
+hn,Hà Nội,L0 + OSM (K3),"S2 phường chưa thấy, học trong thành phố",227281,0.7344585359846758,18.21169115591712,29.17577800168074
+hn,Hà Nội,L0 + giá NN,"S2 phường chưa thấy, học trong thành phố",227281,0.673280913650145,19.647433672971303,27.241168421469457
+hn,Hà Nội,đầy đủ: + mức giá khu vực + tọa độ + OSM (K5),"S2 phường chưa thấy, học trong thành phố",227281,0.7458825001790927,17.90612143533098,29.628961505801186

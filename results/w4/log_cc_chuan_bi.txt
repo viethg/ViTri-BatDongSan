@@ -1,0 +1,61 @@
+1. Phễu chung cư, bước 4 nới:
+   0. Toàn bộ Đà Nẵng                          185,973
+   1. Loại tin cho thuê                        185,968
+   2. Chỉ căn hộ chung cư                       30,729
+   3. Giá > 0, diện tích > 0                    22,999
+   4. Có phường và (đường hoặc tên dự án)       19,707
+   5. Giá/m² trong [0,5; 1.500] triệu           19,690
+   Bước 3 → 4 loại: thiếu phường 2,885; có phường nhưng thiếu cả đường lẫn dự án 407
+   Sau bước 5: có tên dự án 17,012 (86.4%); có đường 14,684; có cả hai 12,006; chỉ dự án 5,006; chỉ đường 2,678
+   Bước 1 trong nhóm chung cư: loại cho thuê 1 tin
+
+2. Luật A (mô tả chuẩn hóa giống hệt ≥ 50 ký tự, hoặc cùng (đường, phường, giá, diện tích)): 19,690 → 10,116 tin (loại 48.6%)
+   chỉ khóa mô tả: còn 16,564; chỉ khóa thuộc tính: còn 11,049
+   khóa thuộc tính với tên đường TRỐNG (tin chỉ có tên dự án): 5,006 tin; các tin này nối với nhau chỉ theo (phường, giá, diện tích)
+   nhóm luật A (≥ 2 tin) có ≥ 2 tên dự án khác nhau: 1,172/3,887 (30.2%)
+   nhóm luật A (≥ 2 tin) có ≥ 2 số phòng ngủ khác nhau: 239/3,887 (6.1%)
+   nhóm luật A (≥ 2 tin) có ≥ 2 tên đường khác nhau: 410/3,887 (10.5%)
+   nhóm luật A có ≥ 2 tiêu đề khác nhau: 2,235/3,887; cỡ nhóm lớn nhất 114 tin; nhóm ≥ 5 tin: 614
+
+3. Luật B′: 19,690 → 13,655 tin (loại 30.7%); nhóm ≥ 2 tin 4,615; nhóm có ≥ 2 tên dự án khác nhau 991; nhóm có ≥ 2 số phòng ngủ khác nhau 24; nhóm lớn nhất 25 tin; nhóm ≥ 5 tin 132
+
+3. Luật C: 19,690 → 9,510 tin (loại 51.7%); nhóm ≥ 2 tin 4,257; nhóm có ≥ 2 tên dự án khác nhau 711; nhóm có ≥ 2 số phòng ngủ khác nhau 193; nhóm lớn nhất 114 tin; nhóm ≥ 5 tin 649
+   riêng B1: còn 14,598; riêng B2: còn 16,685; riêng C3: còn 11,334
+   nhóm C bị B′ tách thành ≥ 2 nhóm: 1,936; nhóm B′ trải ≥ 2 nhóm A: 973; nhóm C trải ≥ 2 nhóm A: 914
+
+4. Mẫu đọc tay ghi ở cache/w4/chung_cu/cc_doc_khu_trung.txt: 30 nhóm C bị B′ tách, 30 nhóm B′, 20 nhóm B′ có ≥ 2 tên dự án (chưa gán nhãn; gán sau khi duyệt spec)
+
+5. Sau luật B′: 13,655 tin; có tên dự án 11,910 (87.2%); 90 tên dự án chuẩn hóa; dự án ≥ 10 tin 60 (chứa 99.3% tin có tên dự án); 10 dự án lớn nhất 53.3%; lớn nhất 6.2% toàn bộ tin
+   tin không có tên dự án: 1,745; tìm được đúng 1 tên dự án đã biết trong văn bản: 679; ≥ 2 tên: 203
+   tin có tên dự án, văn bản so với cột project_name (khớp chuỗi, xấp xỉ): có nhắc đúng dự án 49.1%, không nhắc dự án ≥ 10 tin nào 38.2%, chỉ nhắc dự án khác 12.8%
+   Mẫu 4 (30 tin 'chỉ nhắc dự án khác') ghi ở cache/w4/chung_cu/cc_doc_du_an.txt (chưa gán nhãn)
+   phần không có tên dự án, theo (đường × phường): 168 đơn vị; đơn vị ≥ 10 tin 10
+   dự án có tin ở ≥ 2 phường: 7/90; dự án có tin ở ≥ 2 quận: 2
+   số tin theo quận: Sơn Trà 4,087, Hải Châu 3,322, Ngũ Hành Sơn 2,772, Cẩm Lệ 2,223, Liên Chiểu 1,077, Thanh Khê 174
+   số dự án (≥ 1 tin) theo quận (quận phổ biến nhất của dự án): Sơn Trà 28, Hải Châu 23, Ngũ Hành Sơn 22, Liên Chiểu 8, Cẩm Lệ 5, Thanh Khê 4
+   số tin theo tháng: 2025-06 907, 2025-07 1,222, 2025-08 936, 2025-09 1,317, 2025-10 1,453, 2025-11 1,689, 2025-12 1,975, 2026-01 1,376, 2026-02 868, 2026-03 1,912
+   Đã ghi cache/w4/chung_cu/cc_du_an_dinh_vi.csv: 60 dự án ≥ 10 tin, chứa 11,824 tin (86.6% toàn bộ tin sau luật B′); 13 dự án có tên gần giống dự án khác (cột ten_gan_giong)
+
+6. Độ phủ đặc trưng regex dự kiến (trên 13,655 tin sau luật B′):
+   tầng của căn (số)                           26.6%
+   tầng của căn (chữ: cao/trung/thấp)          23.7%
+   view biển                                   21.4%
+   view sông                                   28.3%
+   view thành phố/pháo hoa/núi                 14.6%
+   sổ hồng/sổ đỏ                               27.7%
+   sở hữu lâu dài                              44.0%
+   50 năm                                       3.1%
+   HĐMB                                         5.1%
+   nội thất đầy đủ                             25.2%
+   bàn giao thô / cơ bản                        4.8%
+   căn góc                                     10.8%
+   studio                                      12.5%
+   duplex/penthouse                            11.3%
+   condotel/officetel                           0.8%
+   đang cho thuê / dòng tiền                   15.1%
+   chiết khấu/trả góp (giá bán của chủ đầu tư)  35.4%
+   cột gốc bedroom_count                           91.2%
+   cột gốc bathroom_count                          84.8%
+   cột gốc house_direction                         53.2%
+   cột gốc balcony_direction                       50.4%
+   cột gốc floor_count                              0.3%

@@ -1,0 +1,4 @@
+Phần CV Vinhomes: 16,378 văn bản (11 s). Luật che src/w4/w4_2b_che.py (1943 ký tự mã).
+Cổng: còn chữ số 0; đơn vị rõ 0; đơn vị mơ hồ sau số 0; chuỗi số bằng chữ 0
+Tin có lóng giá ngay sau <số> (đã bỏ từ lóng): 5 (0.03%); thẻ trong văn bản: {'<số>': 200348, '<đv>': 36348}
+Cổng đều bằng 0. Đã lưu cache/vin/van_ban_che.parquet

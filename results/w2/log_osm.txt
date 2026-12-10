@@ -1,0 +1,40 @@
+Ngẫu nhiên        M4 Đặc trưng bảng, không vị trí       R²=0.5322 [0.5139, 0.5498] so với M6 -0.3463 [-0.3612, -0.3323] MdAPE=25.0% | chỉ tin mức đường×phường R²=0.5146 | theo fold 0.531 0.537 0.532 0.531 0.530
+Ngẫu nhiên        M6 Đầy đủ: gốc + regex + vị trí       R²=0.8778 [0.8679, 0.8867] so với M6 +0.0000 [+0.0000, +0.0000] MdAPE=11.6% | chỉ tin mức đường×phường R²=0.8723 | theo fold 0.877 0.879 0.874 0.882 0.877
+Ngẫu nhiên        M7 M6 + OSM                           R²=0.8889 [0.8797, 0.8965] so với M6 +0.0110 [+0.0096, +0.0124] MdAPE=10.7% | chỉ tin mức đường×phường R²=0.8863 | theo fold 0.887 0.890 0.884 0.893 0.889
+Ngẫu nhiên        M8 M6 rồi OSM theo phần dư            R²=0.8813 [0.8714, 0.8898] so với M6 +0.0034 [+0.0029, +0.0040] MdAPE=11.3% | chỉ tin mức đường×phường R²=0.8765 | theo fold 0.880 0.882 0.877 0.886 0.881
+Ngẫu nhiên        M9 Bảng + OSM, không mức giá vị trí   R²=0.8801 [0.8701, 0.8886] so với M6 +0.0022 [-0.0003, +0.0045] MdAPE=11.3% | chỉ tin mức đường×phường R²=0.8839 | theo fold 0.880 0.879 0.876 0.885 0.881
+   (167 giây)
+Đường chưa thấy   M4 Đặc trưng bảng, không vị trí       R²=0.4999 [0.4804, 0.5172] so với M6 -0.2973 [-0.3144, -0.2802] MdAPE=26.1% | chỉ tin mức đường×phường R²=0.4787 | theo fold 0.480 0.492 0.532 0.519 0.452
+Đường chưa thấy   M6 Đầy đủ: gốc + regex + vị trí       R²=0.7971 [0.7781, 0.8125] so với M6 +0.0000 [+0.0000, +0.0000] MdAPE=16.2% | chỉ tin mức đường×phường R²=0.7817 | theo fold 0.793 0.789 0.808 0.811 0.773
+Đường chưa thấy   M7 M6 + OSM                           R²=0.8418 [0.8269, 0.8546] so với M6 +0.0449 [+0.0355, +0.0544] MdAPE=13.1% | chỉ tin mức đường×phường R²=0.8414 | theo fold 0.832 0.846 0.843 0.861 0.816
+Đường chưa thấy   M8 M6 rồi OSM theo phần dư            R²=0.8214 [0.8044, 0.8358] so với M6 +0.0244 [+0.0197, +0.0293] MdAPE=14.7% | chỉ tin mức đường×phường R²=0.8124 | theo fold 0.816 0.820 0.828 0.837 0.795
+Đường chưa thấy   M9 Bảng + OSM, không mức giá vị trí   R²=0.8395 [0.8232, 0.8532] so với M6 +0.0426 [+0.0330, +0.0523] MdAPE=13.3% | chỉ tin mức đường×phường R²=0.8382 | theo fold 0.820 0.848 0.844 0.861 0.814
+   (199 giây)
+Độ quan trọng (gain %), top 20: {'te_phuong': 25.1, 'kc_trung_tam_m_min': 17.21, 'n_du_lich_500m': 6.18, 'te_unit': 6.0, 'kc_trung_tam_m': 5.29, 'floor_count': 4.94, 'ln_road': 4.39, 'mat_do_dan_so': 4.06, 'co_kiet': 2.9, 'thang_idx': 2.24, 'ln_area': 1.99, 'te_quan': 1.62, 'n_du_lich_1000m': 1.41, 'mt_tren_can_dt': 1.26, 'kc_bien_m': 1.04, 'kc_bien_m_min': 1.03, 'n_giai_tri_1000m': 0.87, 'la_dat': 0.86, 'co_mat_tien': 0.74, 'cap_duong': 0.72}
+Phường chưa thấy  M4 Đặc trưng bảng, không vị trí       R²=0.4425 [0.3310, 0.4864] so với M6 +0.1769 [-0.1824, +0.5974] MdAPE=28.3% | chỉ tin mức đường×phường R²=0.4194 | theo fold 0.374 0.348 0.474 0.344 0.457
+Phường chưa thấy  M6 Đầy đủ: gốc + regex + vị trí       R²=0.2593 [-0.2205, 0.6447] so với M6 +0.0000 [+0.0000, +0.0000] MdAPE=31.5% | chỉ tin mức đường×phường R²=0.1619 | theo fold -0.351 -0.308 0.649 0.445 0.573
+Phường chưa thấy  M7 M6 + OSM                           R²=0.7776 [0.6487, 0.8387] so với M6 +0.5183 [+0.1167, +0.9875] MdAPE=16.4% | chỉ tin mức đường×phường R²=0.7698 | theo fold 0.616 0.809 0.854 0.726 0.776
+Phường chưa thấy  M8 M6 rồi OSM theo phần dư            R²=0.4368 [0.1798, 0.5977] so với M6 +0.1632 [-0.1821, +0.5348] MdAPE=32.2% | chỉ tin mức đường×phường R²=0.3733 | theo fold 0.243 0.001 0.766 0.296 0.528
+Phường chưa thấy  M9 Bảng + OSM, không mức giá vị trí   R²=0.7656 [0.6195, 0.8309] so với M6 +0.5055 [+0.0974, +0.9812] MdAPE=16.8% | chỉ tin mức đường×phường R²=0.7596 | theo fold 0.597 0.808 0.851 0.732 0.720
+   (103 giây)
+Tin tương lai     M4 Đặc trưng bảng, không vị trí       R²=0.5109 [0.4814, 0.5350] so với M6 -0.3593 [-0.3839, -0.3384] MdAPE=25.0% | chỉ tin mức đường×phường R²=0.4856 | theo fold 0.511
+Tin tương lai     M6 Đầy đủ: gốc + regex + vị trí       R²=0.8692 [0.8545, 0.8812] so với M6 +0.0000 [+0.0000, +0.0000] MdAPE=12.2% | chỉ tin mức đường×phường R²=0.8619 | theo fold 0.869
+Tin tương lai     M7 M6 + OSM                           R²=0.8784 [0.8651, 0.8902] so với M6 +0.0093 [+0.0070, +0.0119] MdAPE=11.7% | chỉ tin mức đường×phường R²=0.8740 | theo fold 0.878
+Tin tương lai     M8 M6 rồi OSM theo phần dư            R²=0.8710 [0.8568, 0.8832] so với M6 +0.0018 [+0.0009, +0.0028] MdAPE=12.1% | chỉ tin mức đường×phường R²=0.8640 | theo fold 0.871
+Tin tương lai     M9 Bảng + OSM, không mức giá vị trí   R²=0.8714 [0.8572, 0.8838] so với M6 +0.0022 [-0.0010, +0.0059] MdAPE=11.9% | chỉ tin mức đường×phường R²=0.8729 | theo fold 0.871
+   (27 giây)
+
+Thêm MỘT nhóm OSM vào M6: hiệu R² so với M6
+  Đường chưa thấy   Tiện ích (POI)                           (20 cột): +0.0328 [+0.0239, +0.0412]
+  Đường chưa thấy   Khoảng cách (biển, sông, trung tâm...)   (15 cột): +0.0377 [+0.0290, +0.0455]
+  Đường chưa thấy   Công trình                               (6 cột): +0.0179 [+0.0110, +0.0244]
+  Đường chưa thấy   Sử dụng đất                              (4 cột): +0.0131 [+0.0059, +0.0200]
+  Đường chưa thấy   Đường (cấp, mật độ, chiều dài)           (5 cột): +0.0051 [-0.0073, +0.0150]
+  Đường chưa thấy   Phường (diện tích, mật độ dân số)        (2 cột): +0.0048 [+0.0024, +0.0073]
+  Phường chưa thấy  Tiện ích (POI)                           (20 cột): +0.4751 [+0.1270, +0.8794]
+  Phường chưa thấy  Khoảng cách (biển, sông, trung tâm...)   (15 cột): +0.5262 [+0.1522, +0.9736]
+  Phường chưa thấy  Công trình                               (6 cột): +0.2082 [+0.0071, +0.4814]
+  Phường chưa thấy  Sử dụng đất                              (4 cột): +0.0709 [-0.0159, +0.1708]
+  Phường chưa thấy  Đường (cấp, mật độ, chiều dài)           (5 cột): +0.0756 [+0.0172, +0.1415]
+  Phường chưa thấy  Phường (diện tích, mật độ dân số)        (2 cột): +0.2277 [-0.1171, +0.6558]
+Xong

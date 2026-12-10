@@ -1,0 +1,133 @@
+﻿buoc,nhan,truoc,con_lai,bi_loai,ly_do
+1. Nhãn tỉnh có ≥ 1.500 tin có tọa độ,tp-ho-chi-minh,72442,72442,0,tỉnh ít tin có tọa độ
+1. Nhãn tỉnh có ≥ 1.500 tin có tọa độ,binh-duong,19566,19566,0,tỉnh ít tin có tọa độ
+1. Nhãn tỉnh có ≥ 1.500 tin có tọa độ,ba-ria-vung-tau,5800,5800,0,tỉnh ít tin có tọa độ
+1. Nhãn tỉnh có ≥ 1.500 tin có tọa độ,dong-nai,11443,11443,0,tỉnh ít tin có tọa độ
+1. Nhãn tỉnh có ≥ 1.500 tin có tọa độ,binh-phuoc,4494,4494,0,tỉnh ít tin có tọa độ
+1. Nhãn tỉnh có ≥ 1.500 tin có tọa độ,dak-lak,6101,6101,0,tỉnh ít tin có tọa độ
+1. Nhãn tỉnh có ≥ 1.500 tin có tọa độ,ha-noi,45762,45762,0,tỉnh ít tin có tọa độ
+1. Nhãn tỉnh có ≥ 1.500 tin có tọa độ,lam-dong,6064,6064,0,tỉnh ít tin có tọa độ
+1. Nhãn tỉnh có ≥ 1.500 tin có tọa độ,khanh-hoa,7620,7620,0,tỉnh ít tin có tọa độ
+1. Nhãn tỉnh có ≥ 1.500 tin có tọa độ,tay-ninh,3325,3325,0,tỉnh ít tin có tọa độ
+1. Nhãn tỉnh có ≥ 1.500 tin có tọa độ,hai-phong,4196,4196,0,tỉnh ít tin có tọa độ
+1. Nhãn tỉnh có ≥ 1.500 tin có tọa độ,quang-ninh,2779,2779,0,tỉnh ít tin có tọa độ
+2. Có tọa độ,tp-ho-chi-minh,72442,21698,50744,thiếu Latitude/Longitude
+2. Có tọa độ,binh-duong,19566,7777,11789,thiếu Latitude/Longitude
+2. Có tọa độ,ba-ria-vung-tau,5800,2786,3014,thiếu Latitude/Longitude
+2. Có tọa độ,dong-nai,11443,6233,5210,thiếu Latitude/Longitude
+2. Có tọa độ,binh-phuoc,4494,2822,1672,thiếu Latitude/Longitude
+2. Có tọa độ,dak-lak,6101,5543,558,thiếu Latitude/Longitude
+2. Có tọa độ,ha-noi,45762,4813,40949,thiếu Latitude/Longitude
+2. Có tọa độ,lam-dong,6064,3186,2878,thiếu Latitude/Longitude
+2. Có tọa độ,khanh-hoa,7620,2773,4847,thiếu Latitude/Longitude
+2. Có tọa độ,tay-ninh,3325,2483,842,thiếu Latitude/Longitude
+2. Có tọa độ,hai-phong,4196,1623,2573,thiếu Latitude/Longitude
+2. Có tọa độ,quang-ninh,2779,1613,1166,thiếu Latitude/Longitude
+3. Tọa độ trong khung Việt Nam,tp-ho-chi-minh,21698,21638,60,tọa độ hỏng hoặc đảo lat/lon
+3. Tọa độ trong khung Việt Nam,binh-duong,7777,7481,296,tọa độ hỏng hoặc đảo lat/lon
+3. Tọa độ trong khung Việt Nam,ba-ria-vung-tau,2786,2755,31,tọa độ hỏng hoặc đảo lat/lon
+3. Tọa độ trong khung Việt Nam,dong-nai,6233,6210,23,tọa độ hỏng hoặc đảo lat/lon
+3. Tọa độ trong khung Việt Nam,binh-phuoc,2822,2819,3,tọa độ hỏng hoặc đảo lat/lon
+3. Tọa độ trong khung Việt Nam,dak-lak,5543,5540,3,tọa độ hỏng hoặc đảo lat/lon
+3. Tọa độ trong khung Việt Nam,ha-noi,4813,4800,13,tọa độ hỏng hoặc đảo lat/lon
+3. Tọa độ trong khung Việt Nam,lam-dong,3186,3181,5,tọa độ hỏng hoặc đảo lat/lon
+3. Tọa độ trong khung Việt Nam,khanh-hoa,2773,2770,3,tọa độ hỏng hoặc đảo lat/lon
+3. Tọa độ trong khung Việt Nam,tay-ninh,2483,2480,3,tọa độ hỏng hoặc đảo lat/lon
+3. Tọa độ trong khung Việt Nam,hai-phong,1623,1621,2,tọa độ hỏng hoặc đảo lat/lon
+3. Tọa độ trong khung Việt Nam,quang-ninh,1613,1612,1,tọa độ hỏng hoặc đảo lat/lon
+4. Tọa độ trong ranh tỉnh (lãnh thổ tỉnh mới của nhãn),tp-ho-chi-minh,21638,21618,20,tọa độ ngoài ranh tỉnh của nhãn
+4. Tọa độ trong ranh tỉnh (lãnh thổ tỉnh mới của nhãn),binh-duong,7481,7465,16,tọa độ ngoài ranh tỉnh của nhãn
+4. Tọa độ trong ranh tỉnh (lãnh thổ tỉnh mới của nhãn),ba-ria-vung-tau,2755,2754,1,tọa độ ngoài ranh tỉnh của nhãn
+4. Tọa độ trong ranh tỉnh (lãnh thổ tỉnh mới của nhãn),dong-nai,6210,6204,6,tọa độ ngoài ranh tỉnh của nhãn
+4. Tọa độ trong ranh tỉnh (lãnh thổ tỉnh mới của nhãn),binh-phuoc,2819,2817,2,tọa độ ngoài ranh tỉnh của nhãn
+4. Tọa độ trong ranh tỉnh (lãnh thổ tỉnh mới của nhãn),dak-lak,5540,5537,3,tọa độ ngoài ranh tỉnh của nhãn
+4. Tọa độ trong ranh tỉnh (lãnh thổ tỉnh mới của nhãn),ha-noi,4800,4794,6,tọa độ ngoài ranh tỉnh của nhãn
+4. Tọa độ trong ranh tỉnh (lãnh thổ tỉnh mới của nhãn),lam-dong,3181,3176,5,tọa độ ngoài ranh tỉnh của nhãn
+4. Tọa độ trong ranh tỉnh (lãnh thổ tỉnh mới của nhãn),khanh-hoa,2770,2770,0,tọa độ ngoài ranh tỉnh của nhãn
+4. Tọa độ trong ranh tỉnh (lãnh thổ tỉnh mới của nhãn),tay-ninh,2480,2477,3,tọa độ ngoài ranh tỉnh của nhãn
+4. Tọa độ trong ranh tỉnh (lãnh thổ tỉnh mới của nhãn),hai-phong,1621,1621,0,tọa độ ngoài ranh tỉnh của nhãn
+4. Tọa độ trong ranh tỉnh (lãnh thổ tỉnh mới của nhãn),quang-ninh,1612,1611,1,tọa độ ngoài ranh tỉnh của nhãn
+"5. Đất hoặc Nhà riêng (slug dat-tho-cu, nha-mat-pho-mat-tien)",tp-ho-chi-minh,21618,21337,281,"kho xưởng, căn hộ, nhà trọ, văn phòng, khách sạn"
+"5. Đất hoặc Nhà riêng (slug dat-tho-cu, nha-mat-pho-mat-tien)",binh-duong,7465,7417,48,"kho xưởng, căn hộ, nhà trọ, văn phòng, khách sạn"
+"5. Đất hoặc Nhà riêng (slug dat-tho-cu, nha-mat-pho-mat-tien)",ba-ria-vung-tau,2754,2749,5,"kho xưởng, căn hộ, nhà trọ, văn phòng, khách sạn"
+"5. Đất hoặc Nhà riêng (slug dat-tho-cu, nha-mat-pho-mat-tien)",dong-nai,6204,6197,7,"kho xưởng, căn hộ, nhà trọ, văn phòng, khách sạn"
+"5. Đất hoặc Nhà riêng (slug dat-tho-cu, nha-mat-pho-mat-tien)",binh-phuoc,2817,2816,1,"kho xưởng, căn hộ, nhà trọ, văn phòng, khách sạn"
+"5. Đất hoặc Nhà riêng (slug dat-tho-cu, nha-mat-pho-mat-tien)",dak-lak,5537,5533,4,"kho xưởng, căn hộ, nhà trọ, văn phòng, khách sạn"
+"5. Đất hoặc Nhà riêng (slug dat-tho-cu, nha-mat-pho-mat-tien)",ha-noi,4794,4778,16,"kho xưởng, căn hộ, nhà trọ, văn phòng, khách sạn"
+"5. Đất hoặc Nhà riêng (slug dat-tho-cu, nha-mat-pho-mat-tien)",lam-dong,3176,3166,10,"kho xưởng, căn hộ, nhà trọ, văn phòng, khách sạn"
+"5. Đất hoặc Nhà riêng (slug dat-tho-cu, nha-mat-pho-mat-tien)",khanh-hoa,2770,2741,29,"kho xưởng, căn hộ, nhà trọ, văn phòng, khách sạn"
+"5. Đất hoặc Nhà riêng (slug dat-tho-cu, nha-mat-pho-mat-tien)",tay-ninh,2477,2469,8,"kho xưởng, căn hộ, nhà trọ, văn phòng, khách sạn"
+"5. Đất hoặc Nhà riêng (slug dat-tho-cu, nha-mat-pho-mat-tien)",hai-phong,1621,1620,1,"kho xưởng, căn hộ, nhà trọ, văn phòng, khách sạn"
+"5. Đất hoặc Nhà riêng (slug dat-tho-cu, nha-mat-pho-mat-tien)",quang-ninh,1611,1581,30,"kho xưởng, căn hộ, nhà trọ, văn phòng, khách sạn"
+6. Tin bán,tp-ho-chi-minh,21337,21286,51,tiêu đề 'cho thuê'/'cần thuê' không có chữ 'bán'
+6. Tin bán,binh-duong,7417,7405,12,tiêu đề 'cho thuê'/'cần thuê' không có chữ 'bán'
+6. Tin bán,ba-ria-vung-tau,2749,2749,0,tiêu đề 'cho thuê'/'cần thuê' không có chữ 'bán'
+6. Tin bán,dong-nai,6197,6195,2,tiêu đề 'cho thuê'/'cần thuê' không có chữ 'bán'
+6. Tin bán,binh-phuoc,2816,2814,2,tiêu đề 'cho thuê'/'cần thuê' không có chữ 'bán'
+6. Tin bán,dak-lak,5533,5533,0,tiêu đề 'cho thuê'/'cần thuê' không có chữ 'bán'
+6. Tin bán,ha-noi,4778,4776,2,tiêu đề 'cho thuê'/'cần thuê' không có chữ 'bán'
+6. Tin bán,lam-dong,3166,3165,1,tiêu đề 'cho thuê'/'cần thuê' không có chữ 'bán'
+6. Tin bán,khanh-hoa,2741,2740,1,tiêu đề 'cho thuê'/'cần thuê' không có chữ 'bán'
+6. Tin bán,tay-ninh,2469,2469,0,tiêu đề 'cho thuê'/'cần thuê' không có chữ 'bán'
+6. Tin bán,hai-phong,1620,1620,0,tiêu đề 'cho thuê'/'cần thuê' không có chữ 'bán'
+6. Tin bán,quang-ninh,1581,1579,2,tiêu đề 'cho thuê'/'cần thuê' không có chữ 'bán'
+7. Giá > 0 và diện tích > 0,tp-ho-chi-minh,21286,21286,0,giá hoặc diện tích thiếu/≤ 0
+7. Giá > 0 và diện tích > 0,binh-duong,7405,7405,0,giá hoặc diện tích thiếu/≤ 0
+7. Giá > 0 và diện tích > 0,ba-ria-vung-tau,2749,2749,0,giá hoặc diện tích thiếu/≤ 0
+7. Giá > 0 và diện tích > 0,dong-nai,6195,6195,0,giá hoặc diện tích thiếu/≤ 0
+7. Giá > 0 và diện tích > 0,binh-phuoc,2814,2814,0,giá hoặc diện tích thiếu/≤ 0
+7. Giá > 0 và diện tích > 0,dak-lak,5533,5532,1,giá hoặc diện tích thiếu/≤ 0
+7. Giá > 0 và diện tích > 0,ha-noi,4776,4776,0,giá hoặc diện tích thiếu/≤ 0
+7. Giá > 0 và diện tích > 0,lam-dong,3165,3165,0,giá hoặc diện tích thiếu/≤ 0
+7. Giá > 0 và diện tích > 0,khanh-hoa,2740,2737,3,giá hoặc diện tích thiếu/≤ 0
+7. Giá > 0 và diện tích > 0,tay-ninh,2469,2467,2,giá hoặc diện tích thiếu/≤ 0
+7. Giá > 0 và diện tích > 0,hai-phong,1620,1620,0,giá hoặc diện tích thiếu/≤ 0
+7. Giá > 0 và diện tích > 0,quang-ninh,1579,1578,1,giá hoặc diện tích thiếu/≤ 0
+"8. Giá/m² trong [0,5; 1.500] triệu",tp-ho-chi-minh,21286,21011,275,giá/m² ngoài ngưỡng tuyệt đối
+"8. Giá/m² trong [0,5; 1.500] triệu",binh-duong,7405,7259,146,giá/m² ngoài ngưỡng tuyệt đối
+"8. Giá/m² trong [0,5; 1.500] triệu",ba-ria-vung-tau,2749,2680,69,giá/m² ngoài ngưỡng tuyệt đối
+"8. Giá/m² trong [0,5; 1.500] triệu",dong-nai,6195,4924,1271,giá/m² ngoài ngưỡng tuyệt đối
+"8. Giá/m² trong [0,5; 1.500] triệu",binh-phuoc,2814,1767,1047,giá/m² ngoài ngưỡng tuyệt đối
+"8. Giá/m² trong [0,5; 1.500] triệu",dak-lak,5532,4947,585,giá/m² ngoài ngưỡng tuyệt đối
+"8. Giá/m² trong [0,5; 1.500] triệu",ha-noi,4776,4750,26,giá/m² ngoài ngưỡng tuyệt đối
+"8. Giá/m² trong [0,5; 1.500] triệu",lam-dong,3165,2637,528,giá/m² ngoài ngưỡng tuyệt đối
+"8. Giá/m² trong [0,5; 1.500] triệu",khanh-hoa,2737,2472,265,giá/m² ngoài ngưỡng tuyệt đối
+"8. Giá/m² trong [0,5; 1.500] triệu",tay-ninh,2467,2280,187,giá/m² ngoài ngưỡng tuyệt đối
+"8. Giá/m² trong [0,5; 1.500] triệu",hai-phong,1620,1607,13,giá/m² ngoài ngưỡng tuyệt đối
+"8. Giá/m² trong [0,5; 1.500] triệu",quang-ninh,1578,1569,9,giá/m² ngoài ngưỡng tuyệt đối
+9. Khử trùng lặp theo Listing ID,tp-ho-chi-minh,21011,19482,1529,"trùng Listing ID, giữ bản mới nhất"
+9. Khử trùng lặp theo Listing ID,binh-duong,7259,1317,5942,"trùng Listing ID, giữ bản mới nhất"
+9. Khử trùng lặp theo Listing ID,ba-ria-vung-tau,2680,251,2429,"trùng Listing ID, giữ bản mới nhất"
+9. Khử trùng lặp theo Listing ID,dong-nai,4924,4521,403,"trùng Listing ID, giữ bản mới nhất"
+9. Khử trùng lặp theo Listing ID,binh-phuoc,1767,407,1360,"trùng Listing ID, giữ bản mới nhất"
+9. Khử trùng lặp theo Listing ID,dak-lak,4947,4947,0,"trùng Listing ID, giữ bản mới nhất"
+9. Khử trùng lặp theo Listing ID,ha-noi,4750,4750,0,"trùng Listing ID, giữ bản mới nhất"
+9. Khử trùng lặp theo Listing ID,lam-dong,2637,2637,0,"trùng Listing ID, giữ bản mới nhất"
+9. Khử trùng lặp theo Listing ID,khanh-hoa,2472,2472,0,"trùng Listing ID, giữ bản mới nhất"
+9. Khử trùng lặp theo Listing ID,tay-ninh,2280,2280,0,"trùng Listing ID, giữ bản mới nhất"
+9. Khử trùng lặp theo Listing ID,hai-phong,1607,1607,0,"trùng Listing ID, giữ bản mới nhất"
+9. Khử trùng lặp theo Listing ID,quang-ninh,1569,1569,0,"trùng Listing ID, giữ bản mới nhất"
+"10. Khử trùng lặp (tọa độ 5 chữ số, diện tích, giá)",tp-ho-chi-minh,19482,18727,755,"cùng tọa độ làm tròn, diện tích, giá; giữ tin mới nhất"
+"10. Khử trùng lặp (tọa độ 5 chữ số, diện tích, giá)",binh-duong,1317,1272,45,"cùng tọa độ làm tròn, diện tích, giá; giữ tin mới nhất"
+"10. Khử trùng lặp (tọa độ 5 chữ số, diện tích, giá)",ba-ria-vung-tau,251,248,3,"cùng tọa độ làm tròn, diện tích, giá; giữ tin mới nhất"
+"10. Khử trùng lặp (tọa độ 5 chữ số, diện tích, giá)",dong-nai,4521,4300,221,"cùng tọa độ làm tròn, diện tích, giá; giữ tin mới nhất"
+"10. Khử trùng lặp (tọa độ 5 chữ số, diện tích, giá)",binh-phuoc,407,400,7,"cùng tọa độ làm tròn, diện tích, giá; giữ tin mới nhất"
+"10. Khử trùng lặp (tọa độ 5 chữ số, diện tích, giá)",dak-lak,4947,4764,183,"cùng tọa độ làm tròn, diện tích, giá; giữ tin mới nhất"
+"10. Khử trùng lặp (tọa độ 5 chữ số, diện tích, giá)",ha-noi,4750,4610,140,"cùng tọa độ làm tròn, diện tích, giá; giữ tin mới nhất"
+"10. Khử trùng lặp (tọa độ 5 chữ số, diện tích, giá)",lam-dong,2637,2527,110,"cùng tọa độ làm tròn, diện tích, giá; giữ tin mới nhất"
+"10. Khử trùng lặp (tọa độ 5 chữ số, diện tích, giá)",khanh-hoa,2472,2364,108,"cùng tọa độ làm tròn, diện tích, giá; giữ tin mới nhất"
+"10. Khử trùng lặp (tọa độ 5 chữ số, diện tích, giá)",tay-ninh,2280,2199,81,"cùng tọa độ làm tròn, diện tích, giá; giữ tin mới nhất"
+"10. Khử trùng lặp (tọa độ 5 chữ số, diện tích, giá)",hai-phong,1607,1511,96,"cùng tọa độ làm tròn, diện tích, giá; giữ tin mới nhất"
+"10. Khử trùng lặp (tọa độ 5 chữ số, diện tích, giá)",quang-ninh,1569,1485,84,"cùng tọa độ làm tròn, diện tích, giá; giữ tin mới nhất"
+11. Có phường trong Location,tp-ho-chi-minh,18727,18727,0,Location không có Phường/Xã
+11. Có phường trong Location,binh-duong,1272,1272,0,Location không có Phường/Xã
+11. Có phường trong Location,ba-ria-vung-tau,248,248,0,Location không có Phường/Xã
+11. Có phường trong Location,dong-nai,4300,4300,0,Location không có Phường/Xã
+11. Có phường trong Location,binh-phuoc,400,400,0,Location không có Phường/Xã
+11. Có phường trong Location,dak-lak,4764,4764,0,Location không có Phường/Xã
+11. Có phường trong Location,ha-noi,4610,4610,0,Location không có Phường/Xã
+11. Có phường trong Location,lam-dong,2527,2527,0,Location không có Phường/Xã
+11. Có phường trong Location,khanh-hoa,2364,2364,0,Location không có Phường/Xã
+11. Có phường trong Location,tay-ninh,2199,2199,0,Location không có Phường/Xã
+11. Có phường trong Location,hai-phong,1511,1511,0,Location không có Phường/Xã
+11. Có phường trong Location,quang-ninh,1485,1485,0,Location không có Phường/Xã

@@ -1,0 +1,28 @@
+
+===== 2026-11-17 12:33:23 | T1 chế độ buoc0 | commit f1bbb05f0e45bbe1c2e9fdf8e90792a62ad805cb =====
+Tham số: {'n_estimators': 400, 'learning_rate': 0.04, 'num_leaves': 31, 'min_child_samples': 30, 'subsample': 0.8, 'subsample_freq': 1, 'colsample_bytree': 0.8, 'random_state': 42, 'n_jobs': 8, 'verbose': -1}
+Bước 0 v4 (79 cột, 13 giây): n 43187, R² chạy lại 0.8356528419, R² từ OOF đã lưu 0.8356528419, lệch tuyệt đối lớn nhất 0.000e+00 → khớp
+Bước 0 v5 (134 cột, 16 giây): n 43187, R² chạy lại 0.8345464835, R² từ OOF đã lưu 0.8345464835, lệch tuyệt đối lớn nhất 0.000e+00 → khớp
+Bước 0 đạt. Điểm dừng 1.
+
+===== 2026-11-17 13:28:43 | T1 chế độ chay | commit 40619970d3213185ee448ed7eea365865d9f2969 =====
+Tham số: {'n_estimators': 400, 'learning_rate': 0.04, 'num_leaves': 31, 'min_child_samples': 30, 'subsample': 0.8, 'subsample_freq': 1, 'colsample_bytree': 0.8, 'random_state': 42, 'n_jobs': 8, 'verbose': -1}
+w3_t1_v4_pca: 111 cột, R² 0.8347, MdAPE 13.88% (19 giây)
+w3_t1_v4_pho: 98 cột, R² 0.8343, MdAPE 13.95% (16 giây)
+w3_t1_v4_dh: 83 cột, R² 0.8347, MdAPE 13.95% (26 giây)
+w3_t1_v3_anh: 81 cột, R² 0.8267, MdAPE 14.54% (12 giây)
+w3_t1_v2_anh: 79 cột, R² 0.8267, MdAPE 14.67% (27 giây)
+Kết quả (n = 43.187, kịch bản chính, s42; KTC 95% bootstrap 1.000 lần theo nhóm đơn vị, seed 42):
+  M1: (v4 + PCA ResNet, 32 cột) − v4: ΔR² -0.0010 [-0.0034; +0.0010] (-2.7% của 0,036) → không phân biệt được với 0
+  M2: (v4 + chỉ số phổ, 19 cột) − v4: ΔR² -0.0013 [-0.0037; +0.0006] (-3.7% của 0,036) → không phân biệt được với 0
+  M3: (v4 + địa hình, 4 cột) − v4: ΔR² -0.0010 [-0.0027; +0.0006] (-2.8% của 0,036) → không phân biệt được với 0
+  M4: (v3 + ảnh đủ, 55 cột) − v3: ΔR² +0.0035 [-0.0011; +0.0080] (+9.7% của 0,036) → xem hiệu M4 − (v5 − v4)
+  v5 − v4 (tuần 2): (v4 + ảnh đủ) − v4, OOF tuần 2: ΔR² -0.0011 [-0.0046; +0.0014] (-3.1% của 0,036) → chỉ báo số (đặt cạnh M4)
+  M5: S4 − S1 = (v2 + ảnh đủ) − v3: ΔR² +0.0035 [-0.0014; +0.0082] (+9.7% của 0,036) → chưa xác định
+  M6: (v2 + ảnh đủ) − v2: ΔR² +0.0359 [+0.0264; +0.0460] (+99.7% của 0,036) → có đóng góp riêng
+  M4 − (v5 − v4): mức tăng của ảnh trên nền v3 trừ mức tăng trên nền v4: ΔR² +0.0046 [+0.0002; +0.0091] (+12.8% của 0,036) → phần ảnh thêm được trên nền tọa độ đã nằm trong OSM
+Hình: figures/fig_w3_t1_anh.png. Điểm dừng 2.
+
+===== 2026-11-17 13:31:17 | T1 chế độ hinh | commit 43d2b9ae176e7393804fbc493321d75429a300a7 =====
+Tham số: {'n_estimators': 400, 'learning_rate': 0.04, 'num_leaves': 31, 'min_child_samples': 30, 'subsample': 0.8, 'subsample_freq': 1, 'colsample_bytree': 0.8, 'random_state': 42, 'n_jobs': 8, 'verbose': -1}
+Hình: figures/fig_w3_t1_anh.png. Điểm dừng 2.

@@ -1,0 +1,22 @@
+(a)+(b) theo fold (tỉ lệ):
+ fold      tap    n  te_pk_trong  te_dt_trong  te_quan_trong  n_pk_hoc_gt0  dt_da_thay  pk_trung_hoc_kiem
+    0      học 7793          1.0        0.206          0.056           0.0       0.794                NaN
+    0 kiểm tra 1756          1.0        0.287          0.000           0.0       0.713                0.0
+    1      học 7933          1.0        0.221          0.055           0.0       0.779                NaN
+    1 kiểm tra 1616          1.0        0.223          0.000           0.0       0.777                0.0
+    2      học 7383          1.0        0.366          0.140           0.0       0.634                NaN
+    2 kiểm tra 2166          1.0        0.000          0.000           0.0       1.000                0.0
+    3      học 7481          1.0        0.203          0.035           0.0       0.797                NaN
+    3 kiểm tra 2068          1.0        0.287          0.287           0.0       0.713                0.0
+    4      học 7606          1.0        0.192          0.023           0.0       0.808                NaN
+    4 kiểm tra 1943          1.0        0.337          0.136           0.0       0.663                0.0
+
+(a) mã: te_feats() dùng GroupKFold(5, shuffle, seed 42) với groups = KB['chinh']['nhom'] = nhom_pk (38 nhóm = 38 phân khu, không nhóm nối 2 phân khu; V3); tin học nhận giá trị từ LocationEncoder khớp trên 4/5 tin học (ngoài fold trong).
+
+(c) c0, c1 theo nhóm tin kiểm tra:
+  đại đô thị đã thấy     c0: n 7,435 (14 phân khu) | R² -0.1541 | MdAPE 14.27% | sai số TB +0.063 | SSE 429.3
+  đại đô thị đã thấy     c1: n 7,435 (14 phân khu) | R² -0.6758 | MdAPE 15.35% | sai số TB +0.098 | SSE 623.3
+      phân khu: Vinhomes Grand Park | Glory Heights, Vinhomes Grand Park | The Beverly, Vinhomes Grand Park | The Origami, Vinhomes Grand Park | The Rainbow, Vinhomes Ocean Park | The Beverly, Vinhomes Ocean Park | The Sapphire 1, Vinhomes Ocean Park | The Sapphire 2, Vinhomes Ocean Park | The Zurich, Vinhomes Smart City | The Canopy Residences, Vinhomes Smart City | The Miami, Vinhomes Smart City | The Sakura, Vinhomes Smart City | The Sapphire (không số), Vinhomes Smart City | The Sapphire 2, Vinhomes Smart City | The Sapphire 3
+  đại đô thị chưa thấy   c0: n 2,114 (12 phân khu) | R² -0.6717 | MdAPE 22.67% | sai số TB -0.145 | SSE 280.0
+  đại đô thị chưa thấy   c1: n 2,114 (12 phân khu) | R² -0.5970 | MdAPE 22.85% | sai số TB +0.059 | SSE 267.5
+      phân khu: Vinhomes Galaxy, Vinhomes Gardenia, Vinhomes Golden River | The Aqua, Vinhomes Metropolis, Vinhomes Nguyễn Chí Thanh, Vinhomes Ocean Park 2 | Chà Là, Vinhomes Ocean Park 2 | Mega Complex, Vinhomes Riverside | Symphony, Vinhomes Royal City, Vinhomes Skylake, Vinhomes Thăng Long, Vinhomes West Point

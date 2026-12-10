@@ -1,0 +1,63 @@
+﻿ma,loai,ten,tinh,uoc_luong,ktc_lo,ktc_hi,don_vi,so_tin,so_du_an,so_khu,chieu,n_boot_hop_le,du_du_lieu,so_du_an_bien_1,so_du_an_bien_0,so_du_an_bien_doi
+L0,mo_ta,giữa quận,Hà Nội,35.549,27.158,47.492,% phương sai,36295,352,286,,,,,,
+L0,mo_ta,giữa phường trong quận,Hà Nội,14.222,9.973,20.542,% phương sai,36295,352,286,,,,,,
+L0,mo_ta,giữa dự án trong phường,Hà Nội,12.897,6.544,14.071,% phương sai,36295,352,286,,,,,,
+L0,mo_ta,trong dự án,Hà Nội,37.331,28.405,48.062,% phương sai,36295,352,286,,,,,,
+L0,mo_ta,giữa quận,Hồ Chí Minh,35.974,23.177,54.192,% phương sai,25679,293,250,,,,,,
+L0,mo_ta,giữa phường trong quận,Hồ Chí Minh,31.498,21.184,42.65,% phương sai,25679,293,250,,,,,,
+L0,mo_ta,giữa dự án trong phường,Hồ Chí Minh,13.238,5.533,17.311,% phương sai,25679,293,250,,,,,,
+L0,mo_ta,trong dự án,Hồ Chí Minh,19.29,14.105,28.216,% phương sai,25679,293,250,,,,,,
+B1,quyet_dinh,"xa trung tâm rẻ dần (dốc 0–15 km, % mỗi km)",Hà Nội,-5.652,-7.341,-4.461,% mỗi km,35672,254,207,-,2000.0,True,,,
+B1,quyet_dinh,"xa trung tâm rẻ dần (dốc 0–15 km, % mỗi km)",Hồ Chí Minh,-8.207,-10.309,-5.808,% mỗi km,25082,193,163,-,2000.0,True,,,
+B1,quyet_dinh,"xa trung tâm rẻ dần (dốc 0–15 km, % mỗi km)",chung,-6.779,-8.084,-5.493,% mỗi km,60754,447,370,-,2000.0,True,,,
+B2,quyet_dinh,ga metro trong 800 m,Hà Nội,0.213,-8.201,8.369,%,18774,128,117,+,2000.0,True,20.0,108.0,
+B2,quyet_dinh,ga metro trong 800 m,Hồ Chí Minh,73.92,25.718,121.401,%,18750,135,120,+,2000.0,True,16.0,119.0,
+B2,quyet_dinh,ga metro trong 800 m,chung,21.96,6.064,37.487,%,37524,263,237,+,2000.0,True,36.0,227.0,
+B8,quyet_dinh,mặt nước / công viên lớn trong 500 m,Hà Nội,-6.024,-14.418,0.493,%,18774,128,117,+,2000.0,True,84.0,44.0,
+B8,quyet_dinh,mặt nước / công viên lớn trong 500 m,Hồ Chí Minh,19.343,-3.78,41.438,%,18750,135,120,+,2000.0,True,99.0,36.0,
+B8,quyet_dinh,mặt nước / công viên lớn trong 500 m,chung,4.444,-6.805,14.447,%,37524,263,237,+,2000.0,True,183.0,80.0,
+B9,quyet_dinh,trung tâm thương mại trong 1 km (định nghĩa sửa ở điểm 430),Hà Nội,-0.779,-8.188,8.704,%,18774,128,117,+,2000.0,True,60.0,68.0,
+B9,quyet_dinh,trung tâm thương mại trong 1 km (định nghĩa sửa ở điểm 430),Hồ Chí Minh,15.716,-0.019,41.375,%,18750,135,120,+,2000.0,True,59.0,76.0,
+B9,quyet_dinh,trung tâm thương mại trong 1 km (định nghĩa sửa ở điểm 430),chung,6.495,-0.35,17.748,%,37524,263,237,+,2000.0,True,119.0,144.0,
+B10,quyet_dinh,nghĩa trang / bãi rác / khu công nghiệp trong 500 m,Hà Nội,-0.747,-6.99,7.413,%,18774,128,117,-,2000.0,True,72.0,56.0,
+B10,quyet_dinh,nghĩa trang / bãi rác / khu công nghiệp trong 500 m,Hồ Chí Minh,-24.344,-32.297,-12.19,%,18750,135,120,-,2000.0,True,20.0,115.0,
+B10,quyet_dinh,nghĩa trang / bãi rác / khu công nghiệp trong 500 m,chung,-9.069,-14.76,-1.375,%,37524,263,237,-,2000.0,True,92.0,171.0,
+A1,quyet_dinh,tầng cao đắt hơn (tuyến tính; báo % mỗi 10 tầng = e^(10β) − 1),Hà Nội,1.262,-1.296,3.132,% mỗi 10 tầng,2227,238,197,+,2000.0,True,,,172.0
+A1,quyet_dinh,tầng cao đắt hơn (tuyến tính; báo % mỗi 10 tầng = e^(10β) − 1),Hồ Chí Minh,1.146,-0.703,3.444,% mỗi 10 tầng,1326,203,172,+,2000.0,True,,,139.0
+A1,quyet_dinh,tầng cao đắt hơn (tuyến tính; báo % mỗi 10 tầng = e^(10β) − 1),chung,1.284,-0.517,2.837,% mỗi 10 tầng,3553,441,369,+,2000.0,True,,,311.0
+A3,quyet_dinh,"ban công Tây + Tây Nam so với Đông Nam + Nam (như 1a, mọi tin)",Hà Nội,1.344,0.173,2.352,%,36295,352,286,-,2000.0,True,,,
+A3,quyet_dinh,"ban công Tây + Tây Nam so với Đông Nam + Nam (như 1a, mọi tin)",Hồ Chí Minh,2.571,0.356,4.705,%,25679,293,250,-,2000.0,True,,,
+A3,quyet_dinh,"ban công Tây + Tây Nam so với Đông Nam + Nam (như 1a, mọi tin)",chung,1.943,0.834,2.875,%,61974,645,536,-,2000.0,True,,,
+A4,phu,view mặt nước / công viên (LLM; xuống phụ theo luật điểm 432),Hà Nội,2.633,1.303,3.892,%,35035,350,284,+,2000.0,True,,,172.0
+A4,phu,view mặt nước / công viên (LLM; xuống phụ theo luật điểm 432),Hồ Chí Minh,6.507,4.041,9.053,%,24783,293,250,+,2000.0,True,,,128.0
+A4,phu,view mặt nước / công viên (LLM; xuống phụ theo luật điểm 432),chung,4.607,3.229,5.918,%,59818,643,534,+,2000.0,True,,,300.0
+A5,quyet_dinh,"căn góc (regex, mọi tin)",Hà Nội,-0.519,-1.353,0.317,%,35035,350,284,+,2000.0,True,,,296.0
+A5,quyet_dinh,"căn góc (regex, mọi tin)",Hồ Chí Minh,5.196,3.836,6.604,%,24783,293,250,+,2000.0,True,,,219.0
+A5,quyet_dinh,"căn góc (regex, mọi tin)",chung,1.174,0.368,2.025,%,59818,643,534,+,2000.0,True,,,515.0
+A1,phu,cờ tầng ≤ 3 so với > 3,Hà Nội,-6.781,-12.348,-3.053,%,2227,238,197,-,2000.0,True,,,50.0
+A1,phu,cờ tầng ≤ 3 so với > 3,Hồ Chí Minh,3.936,0.345,7.752,%,1326,203,172,-,2000.0,True,,,64.0
+A1,phu,cờ tầng ≤ 3 so với > 3,chung,-1.645,-5.213,1.98,%,3553,441,369,-,2000.0,True,,,114.0
+A1,phu,gãy khúc tại tầng 20: dốc tầng 1–20,Hà Nội,0.22,-0.077,0.417,% mỗi tầng,2227,238,197,+,2000.0,True,,,166.0
+A1,phu,gãy khúc tại tầng 20: dốc tầng 1–20,Hồ Chí Minh,0.04,-0.249,0.351,% mỗi tầng,1326,203,172,+,2000.0,True,,,135.0
+A1,phu,gãy khúc tại tầng 20: dốc tầng 1–20,chung,0.16,-0.045,0.321,% mỗi tầng,3553,441,369,+,2000.0,True,,,301.0
+A1,phu,gãy khúc tại tầng 20: dốc trên tầng 20,Hà Nội,-0.032,-0.549,0.31,% mỗi tầng,2227,238,197,+,2000.0,True,,,95.0
+A1,phu,gãy khúc tại tầng 20: dốc trên tầng 20,Hồ Chí Minh,0.345,-0.234,1.076,% mỗi tầng,1326,203,172,+,2000.0,True,,,42.0
+A1,phu,gãy khúc tại tầng 20: dốc trên tầng 20,chung,0.065,-0.347,0.378,% mỗi tầng,3553,441,369,+,2000.0,True,,,137.0
+A2,phu,"tầng 4, 13, 14 (kiểm soát tang_so)",Hà Nội,0.331,-3.387,3.41,%,2227,238,197,-,2000.0,True,,,45.0
+A2,phu,"tầng 4, 13, 14 (kiểm soát tang_so)",Hồ Chí Minh,1.768,-3.171,8.12,%,1326,203,172,-,2000.0,True,,,42.0
+A2,phu,"tầng 4, 13, 14 (kiểm soát tang_so)",chung,0.733,-2.009,3.604,%,3553,441,369,-,2000.0,True,,,87.0
+A3,phu,cơ chế: A3 có kiểm soát view_dep + căn góc,Hà Nội,1.351,0.326,2.296,%,35035,350,284,-,2000.0,True,,,172.0
+A3,phu,cơ chế: A3 có kiểm soát view_dep + căn góc,Hồ Chí Minh,2.666,0.472,4.858,%,24783,293,250,-,2000.0,True,,,128.0
+A3,phu,cơ chế: A3 có kiểm soát view_dep + căn góc,chung,1.978,1.027,2.855,%,59818,643,534,-,2000.0,True,,,300.0
+A4,phu,view_dep chỉ trên tin đã đọc LLM,Hà Nội,3.137,1.884,4.143,%,13539,324,261,+,2000.0,True,,,170.0
+A4,phu,view_dep chỉ trên tin đã đọc LLM,Hồ Chí Minh,4.81,2.491,7.315,%,7634,258,218,+,2000.0,True,,,125.0
+A4,phu,view_dep chỉ trên tin đã đọc LLM,chung,4.105,2.909,5.222,%,21173,582,479,+,2000.0,True,,,295.0
+CHUNG,phu,đo chung A1 + A3 + A4 + A5 (tin có tang_so): tang_so,Hà Nội,0.102,-0.154,0.288,% mỗi tầng,2227,238,197,+,2000.0,True,,,172.0
+CHUNG,phu,đo chung A1 + A3 + A4 + A5 (tin có tang_so): tang_so,Hồ Chí Minh,0.116,-0.074,0.351,% mỗi tầng,1326,203,172,+,2000.0,True,,,139.0
+CHUNG,phu,đo chung A1 + A3 + A4 + A5 (tin có tang_so): tang_so,chung,0.116,-0.061,0.269,% mỗi tầng,3553,441,369,+,2000.0,True,,,311.0
+CHUNG,phu,đo chung A3 + A4 + A5 (mọi tin): view_dep,Hà Nội,2.692,1.362,3.938,%,35035,350,284,+,2000.0,True,,,172.0
+CHUNG,phu,đo chung A3 + A4 + A5 (mọi tin): view_dep,Hồ Chí Minh,5.565,3.036,8.053,%,24783,293,250,+,2000.0,True,,,128.0
+CHUNG,phu,đo chung A3 + A4 + A5 (mọi tin): view_dep,chung,4.407,2.991,5.722,%,59818,643,534,+,2000.0,True,,,300.0
+CHUNG,phu,đo chung A3 + A4 + A5 (mọi tin): căn góc,Hà Nội,-0.608,-1.447,0.227,%,35035,350,284,+,2000.0,True,,,296.0
+CHUNG,phu,đo chung A3 + A4 + A5 (mọi tin): căn góc,Hồ Chí Minh,4.664,3.179,6.065,%,24783,293,250,+,2000.0,True,,,219.0
+CHUNG,phu,đo chung A3 + A4 + A5 (mọi tin): căn góc,chung,0.946,0.12,1.815,%,59818,643,534,+,2000.0,True,,,515.0

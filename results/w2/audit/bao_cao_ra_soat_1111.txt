@@ -1,0 +1,63 @@
+Tôi sẽ xem cấu trúc dự án trước, rồi phân tích các lỗ hổng logic.
+
+Hai script cuối ổn về logic. Tôi kiểm tra thêm tương tác giữa lỗi "m2" và quy tắc sửa mất dấu phẩy ×10, cùng lỗi thiếu từ "năm" trong đếm tầng.
+
+Kiểm tra lại số dòng của các điểm trích dẫn trước khi viết báo cáo.
+
+Đã xác minh xong các trích dẫn. Dưới đây là báo cáo tổng hợp.
+
+# Lỗ hổng logic của dự án — xếp theo mức nghiêm trọng
+
+## MỨC CAO
+
+### 1. Khử trùng lặp gộp nhầm Nhà với Đất, xóa oan dữ liệu thật
+[R2_phieu_du_lieu.ipynb:878](file:///C:/Users/ADMIN/Desktop/New%20folder/R2_phieu_du_lieu.ipynb#L878) — khóa thuộc tính `k_attr = (đường, phường, giá, diện tích)` **thiếu loại hình** (Nhà/Đất), lại dùng union-find (thuật toán gộp nhóm) **bắc cầu giữa khóa mô tả và khóa thuộc tính**: một tin Nhà và một tin Đất cùng giá/diện tích bị nối vào cùng nhóm, rồi kéo theo cả chùm tin khác loại.
+
+Đo trên dữ liệu thật
+- **1.298 nhóm trộn loại** (6.418 tin bị gộp còn 1.304). Ví dụ Nguyễn Tất Thành/Xuân Hà, 15,5 tỷ, 125 m²: 39 tin gồm 6 Nhà + 33 Đất → giữ 1; nhóm lớn nhất 58 tin → 1.
+- Hệ quả dây chuyền: 5.885 nhóm trộn giá trị mặt tiền, 5.720 nhóm trộn số tầng, 2.965 nhóm trộn số phòng ngủ — tức đặc trưng của tin giữ lại có thể đến từ tin loại khác.
+- Có nhóm "bắc cầu" xóa sạch bản ghi: Diên Hồng/Hòa Xuân, 7 tỷ, 100 m², 35 tin → 0 tin nào mang đúng khóa đó.
+- Bước 6 xóa **48.383 tin (48,91%)** — gần một nửa dữ liệu. Một phần đáng kể trong đó là oan.
+
+Hướng sửa: thêm `property_type_name` vào khóa, không bắc cầu chéo hai loại khóa. Đây là lỗ hổng lớn nhất vì nó định hình lại toàn bộ tập huấn luyện.
+
+### 2. Tin cận trùng lặp lọt qua nhiều fold → thổi phồng R²
+Khử trùng lặp chỉ bắt đúng khóa, không bắt tin "gần như y hệt" đăng khác đường/phường. Đo trên `df_scope`
+- 320 nhóm / 642 tin trùng (tiêu đề, giá, diện tích, phường) nhưng khác đường; **256 nhóm nằm ở ≥2 fold của `fold_unit`** — kịch bản chính "đường chưa thấy".
+- 354 nhóm / 710 tin trùng tiêu đề+giá+diện tích nhưng khác phường (rò rỉ cho `fold_ward`).
+- 1.141 nhóm / 2.321 tin cùng (tiêu đề, diện tích, đơn vị) khác giá; **284 nhóm / 593 tin nằm hai phía mốc thời gian** của `fold_time`; 938 nhóm vượt `fold_random`.
+
+Mô hình "đoán" được tin test vì đã thấy gần như chính tin đó lúc train → R² báo cáo cao hơn năng lực thật. STATE.md đã ghi nhận rủi ro này nhưng chưa đo; các con số trên là mức đo được.
+
+## MỨC TRUNG BÌNH
+
+### 3. Regex đọc "5m2" thành 5,2 m
+[W2/regex_extract.py:11](file:///C:/Users/ADMIN/Desktop/New%20folder/W2/regex_extract.py#L11) — nhóm `(\d{1,2})` sau chữ "m" intended để bắt "7m5" (=7,5) nhưng nuốt cả chữ số của "m2": "5m2" → 5,2; "4,5m2" → 4,7. Đo được **188 giá trị `re_frontage` sai + 22 `re_road_width` sai; 49 giá trị đã vào đặc trưng mô hình** qua quy tắc "gốc trước, regex bổ sung". Kiểm định holdout dùng dung sai 0,25 m nên không bắt được (7,7 so với nhãn 7,5 vẫn tính là khớp). Quy tắc sửa mất dấu phẩy x10 hiện không sửa nhầm tin nào — đã kiểm tra.
+
+### 4. Bootstrap không nhất quán cụm giữa các bước
+[W2/step_baseline.py:68](file:///C:/Users/ADMIN/Desktop/New%20folder/W2/step_baseline.py#L68) lấy lại mẫu theo `unit_cv` cho **mọi** kịch bản, kể cả `fold_ward`; trong khi [W2/step_osm_eval.py:69](file:///C:/Users/ADMIN/Desktop/New%20folder/W2/step_osm_eval.py#L69) lấy theo phường cho `fold_ward`. Bootstrap (ước lượng khoảng tin cậy bằng cách lấy lại mẫu) phải lấy theo đúng đơn vị độc lập của kịch bản — KTC phường của M0–M6 vì thế sai phương pháp và không so được với các bước sau.
+
+### 5. Trộn OOF cũ và mới, không có chốt phiên bản
+[W2/step_osm_eval.py:18](file:///C:/Users/ADMIN/Desktop/New%20folder/W2/step_osm_eval.py#L18) (và `step_sat_eval`, `step_summary`) đọc `oof_baseline.parquet` từ đĩa mà không kiểm tra nó khớp phiên bản `tab_features` hiện tại. Sau lần sửa mặt tiền 10/11, chạy lại từng phần sẽ ghép ΔR² giữa dự đoán cũ và mới — chênh lệch đo được không còn ý nghĩa. `record()` đã append kèm md5 (tốt), nhưng phía đọc chưa dùng thông tin đó.
+
+### 6. Cache không tự mất hiệu lực
+[W2/step_s2_features.py:122](file:///C:/Users/ADMIN/Desktop/New%20folder/W2/step_s2_features.py#L122) — embedding vệ tinh cache theo tên file, không gắn với `unit_points`; dựng lại điểm đơn vị thì vẫn dùng embedding cũ. Tương tự `step_osm_download.py` bỏ qua nếu file đã tồn tại (ngày dữ liệu các lớp OSM đã lệch nhau sẵn).
+
+### 7. Không có lockbox — quyết định thiết kế chọn trên chính tập test
+"Lockbox" = tập dữ liệu khóa lại, chỉ mở một lần cuối. Ở đây: bộ đặc trưng vệ tinh tốt nhất được chọn bằng R² trên `fold_unit` rồi `two_step` lại đánh giá trên chính fold đó ([W2/step_sat_eval.py:92](file:///C:/Users/ADMIN/Desktop/New%20folder/W2/step_sat_eval.py#L92)); regex tinh chỉnh trên 150 mẫu trong scope; p1–p99 tính trước khi chia fold. Mỗi quyết định riêng lẻ nhỏ, nhưng cộng lại làm R² cuối lạc quan có hệ thống. STATE đã ghi nhận — vẫn là lỗ hổng thật.
+
+## MỨC THẤP
+
+- **14 nhóm trùng lặp còn sót sau bước 6**: 5 do biến thể Unicode NFC/NFD của tên đường ("Phan Văn Trường" ≠ "Phan Văn Trường"; 9/1.938 tên không ở dạng NFC), 9 nhóm cùng chuỗi thô nhưng khác mô tả (có thể là lô dự án thật).
+- **Lọc tin thuê chỉ khớp đầu câu** (R2 cells 9/11): chỉ loại 5/185.973 tin, trong khi raw có 1.072 tin tiêu đề thuê-không-bán. Hiện an toàn vì ngưỡng p1 chặn hết (giá nhỏ nhất trong scope 500 triệu, 0 tin thuê thật; 377 tin "thuê không bán" là tin bán kèm dòng tiền thuê) — nhưng lưới lọc mong manh, phụ thuộc bước sau cứu.
+- `_FLOOR` thiếu từ "năm" (0 tin bị ảnh hưởng trong dữ liệu hiện tại); `co_gan_bien` lẫn từ khóa sông; assert `remark` của Overpass chỉ chặn chữ "error" nên dữ liệu timeout một phần vẫn có thể được lưu; `step_prelabel` không tái hiện quy tắc x10; KTC của OLS trong `fig_corr_report.py` không theo cụm (đã chú thích rõ); p1/p99 cắt cả đất rẻ hợp lệ (Hòa Sơn 2,5 tr/m² < p1 = 7,13 — chủ ý, có ghi nhận); R4 chỉ n=26 (minh bạch); hard-code `worst=4` ở cell 36; ward-centroid và PCA dùng toàn bộ dữ liệu nhưng không giám sát nên không đáng kể.
+
+## Đã kiểm tra và thấy ĐÚNG (không phải lỗ hổng)
+
+LocationEncoder + inner-OOF + mô hình hai bước M8 không rò rỉ target; bootstrap ghép cặp đúng; `street_norm` giữ chữ số (không gộp "đường 3" với "đường 30"); đơn vị VND nhất quán; R3 không rò rỉ y, adj-R² và bậc tự do ANOVA lồng đúng; R4 join đúng khóa; R5 không có -inf, n theo cặp đúng; ánh xạ `scope_row`/`id` khớp; CRS UTM 32649 nhất quán chuỗi vệ tinh; `build_wards` vượt kiểm tra hình học; `record()` đã append (mục rủi ro #22 trong STATE.md hiện đã lỗi thời).
+
+---
+
+Tóm lại: hai lỗ hổng đáng xử lý trước là **#1 (khử trùng lặp trộn loại — xóa oan gần nửa dữ liệu)** và **#2 (cận trùng lặp vượt fold — thổi phồng R²)**, kế đến là bug regex "m2" và chốt phiên bản OOF. Tôi chưa sửa gì; nếu bạn muốn, tôi có thể bắt đầu từ #1 vì mọi kết quả downstream đều phụ thuộc nó.
+
+Báo cáo hoàn tất: 2 lỗ hổng mức cao, 5 mức trung bình, 8 mức thấp, kèm danh sách những phần đã kiểm tra và thấy đúng. Toàn bộ là rà soát chỉ-đọc, không file nào bị thay đổi.

@@ -1,0 +1,90 @@
+﻿ma_gia_thuyet,tinh,chi_tieu,uoc_luong_pct,ktc_lo,ktc_hi,so_tin,so_du_an,so_khu,n_boot_hop_le,ghi_chu,tho_pct,so_tin_tay_taynam,so_tin_dongnam_nam,so_tin_nhom,so_tin_dong_nam,so_du_an_bien_1,so_du_an_bien_0
+L0,Hà Nội,giữa quận,26.932,21.195,36.051,40314,369,319,1000,% phương sai (đã trừ),26.95,,,,,,
+L0,Hà Nội,giữa phường trong quận,8.717,7.442,14.667,40314,369,319,1000,% phương sai (đã trừ),8.83,,,,,,
+L0,Hà Nội,giữa dự án trong phường,16.082,8.475,16.996,40314,369,319,1000,% phương sai (đã trừ),16.39,,,,,,
+L0,Hà Nội,trong dự án,48.269,39.094,57.956,40314,369,319,1000,% phương sai (đã trừ),47.83,,,,,,
+L0,Hồ Chí Minh,giữa quận,40.699,28.133,58.151,31787,340,314,1000,% phương sai (đã trừ),40.71,,,,,,
+L0,Hồ Chí Minh,giữa phường trong quận,25.188,14.824,35.655,31787,340,314,1000,% phương sai (đã trừ),25.27,,,,,,
+L0,Hồ Chí Minh,giữa dự án trong phường,12.064,5.62,13.925,31787,340,314,1000,% phương sai (đã trừ),12.21,,,,,,
+L0,Hồ Chí Minh,trong dự án,22.049,17.66,28.748,31787,340,314,1000,% phương sai (đã trừ),21.81,,,,,,
+A3,Hà Nội,(Tây + Tây Nam) so với (Đông Nam + Nam),1.44,0.339,2.495,40314,369,319,1000,đại lượng chính,,3256.0,10488.0,,,,
+A3,Hà Nội,Đông so với Đông Nam,0.744,-1.01,2.237,40314,369,319,1000,phụ,,,,755.0,8949.0,,
+A3,Hà Nội,Tây so với Đông Nam,1.674,-0.969,3.937,40314,369,319,1000,phụ,,,,436.0,8949.0,,
+A3,Hà Nội,Nam so với Đông Nam,0.534,-1.34,2.342,40314,369,319,1000,phụ,,,,1539.0,8949.0,,
+A3,Hà Nội,Bắc so với Đông Nam,2.254,0.923,3.699,40314,369,319,1000,phụ,,,,984.0,8949.0,,
+A3,Hà Nội,Đông Bắc so với Đông Nam,0.164,-0.826,1.104,40314,369,319,1000,phụ,,,,3633.0,8949.0,,
+A3,Hà Nội,Tây Nam so với Đông Nam,1.496,0.406,2.558,40314,369,319,1000,phụ,,,,2820.0,8949.0,,
+A3,Hà Nội,Tây Bắc so với Đông Nam,1.141,0.04,2.404,40314,369,319,1000,phụ,,,,3103.0,8949.0,,
+A3,Hà Nội,không ghi so với Đông Nam,1.001,0.006,1.971,40314,369,319,1000,phụ,,,,18095.0,8949.0,,
+A3,Hồ Chí Minh,(Tây + Tây Nam) so với (Đông Nam + Nam),1.348,-0.455,3.387,31787,340,314,1000,đại lượng chính,,1505.0,3699.0,,,,
+A3,Hồ Chí Minh,Đông so với Đông Nam,1.146,-1.167,4.265,31787,340,314,1000,phụ,,,,845.0,2724.0,,
+A3,Hồ Chí Minh,Tây so với Đông Nam,3.608,0.837,7.322,31787,340,314,1000,phụ,,,,388.0,2724.0,,
+A3,Hồ Chí Minh,Nam so với Đông Nam,0.676,-0.859,2.943,31787,340,314,1000,phụ,,,,975.0,2724.0,,
+A3,Hồ Chí Minh,Bắc so với Đông Nam,1.314,-1.693,4.862,31787,340,314,1000,phụ,,,,611.0,2724.0,,
+A3,Hồ Chí Minh,Đông Bắc so với Đông Nam,-0.339,-2.756,3.397,31787,340,314,1000,phụ,,,,1461.0,2724.0,,
+A3,Hồ Chí Minh,Tây Nam so với Đông Nam,0.815,-1.206,3.273,31787,340,314,1000,phụ,,,,1117.0,2724.0,,
+A3,Hồ Chí Minh,Tây Bắc so với Đông Nam,0.117,-2.086,3.869,31787,340,314,1000,phụ,,,,1383.0,2724.0,,
+A3,Hồ Chí Minh,không ghi so với Đông Nam,-3.657,-4.832,-1.834,31787,340,314,1000,phụ,,,,22283.0,2724.0,,
+A3,chung,(Tây + Tây Nam) so với (Đông Nam + Nam),1.637,0.693,2.618,72101,707,633,1000,đại lượng chính,,4761.0,14187.0,,,,
+A3,chung,Đông so với Đông Nam,1.854,0.329,3.52,72101,707,633,1000,phụ,,,,1600.0,11673.0,,
+A3,chung,Tây so với Đông Nam,3.263,1.404,5.091,72101,707,633,1000,phụ,,,,824.0,11673.0,,
+A3,chung,Nam so với Đông Nam,1.069,-0.203,2.483,72101,707,633,1000,phụ,,,,2514.0,11673.0,,
+A3,chung,Bắc so với Đông Nam,2.26,0.784,3.798,72101,707,633,1000,phụ,,,,1595.0,11673.0,,
+A3,chung,Đông Bắc so với Đông Nam,0.269,-0.797,1.456,72101,707,633,1000,phụ,,,,5094.0,11673.0,,
+A3,chung,Tây Nam so với Đông Nam,1.532,0.549,2.546,72101,707,633,1000,phụ,,,,3937.0,11673.0,,
+A3,chung,Tây Bắc so với Đông Nam,1.307,0.128,2.663,72101,707,633,1000,phụ,,,,4486.0,11673.0,,
+A3,chung,không ghi so với Đông Nam,-0.597,-1.418,0.318,72101,707,633,1000,phụ,,,,40378.0,11673.0,,
+B1,chung,dốc 0–15 km (mỗi km),-6.12,-7.863,-5.08,70769,483,431,1000,mọi dự án ≥ 20 tin; % mỗi km; có biến tỉnh,,,,,,,
+B1,chung,dốc > 15 km (mỗi km),1.738,-0.156,15.353,70769,483,431,1000,mọi dự án ≥ 20 tin; % mỗi km; có biến tỉnh; chỉ 15 dự án > 15 km,,,,,,,
+B2,chung,B2: metro_800m,4.059,-4.976,13.065,42100,312,289,1000,chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,57.0,255.0
+B8,chung,B8: nuoc_cv_500m,3.346,-2.978,8.962,42100,312,289,1000,chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,216.0,96.0
+B9,chung,B9: tien_ich_1km,43.775,15.73,111.872,42100,312,289,880,chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc; KHÔNG ĐỦ DỮ LIỆU (< 5 dự án ở một nhóm),,,,,,310.0,2.0
+B10,chung,B10: kho_chiu_500m,-7.446,-12.302,-3.176,42100,312,289,1000,chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,113.0,199.0
+B9,chung,B9 (mall): mall_1km,4.864,-2.087,11.475,42100,312,289,1000,phụ; chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,131.0,181.0
+B9,chung,B9 (trường): truong_1km,43.775,15.73,111.872,42100,312,289,880,phụ; chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc; KHÔNG ĐỦ DỮ LIỆU (< 5 dự án ở một nhóm),,,,,,310.0,2.0
+B9,chung,"B9 (bệnh viện, mô tả): benh_vien_1km",-10.102,-15.377,-2.532,42100,312,289,1000,mô tả; chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,219.0,93.0
+B10,chung,B10 (nghĩa trang): nghia_trang_500m,-6.291,-12.048,-1.641,42100,312,289,1000,phụ; chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,93.0,219.0
+B10,chung,B10 (khu công nghiệp): kcn_500m,-4.474,-11.713,4.869,42100,312,289,1000,phụ; chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,32.0,280.0
+B10,chung,B10 (bãi rác): bai_rac_500m,,,,42100,312,289,0,phụ; chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc; KHÔNG ƯỚC ĐƯỢC (biến không thay đổi trong mẫu),,,,,,0.0,312.0
+B10,chung,"B10 (đường sắt, mô tả): duong_sat_500m",-3.944,-14.109,3.439,42100,312,289,1000,mô tả; chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,34.0,278.0
+B10,chung,"B10 (cao tốc, mô tả): cao_toc_500m",2.39,-2.347,10.022,42100,312,289,1000,mô tả; chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,39.0,273.0
+B2,chung,B2: metro_800m (cả bốn cùng lúc),4.861,-4.234,14.074,42100,312,289,1000,chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,57.0,255.0
+B8,chung,B8: nuoc_cv_500m (cả bốn cùng lúc),3.94,-2.282,9.699,42100,312,289,1000,chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,216.0,96.0
+B9,chung,B9: tien_ich_1km (cả bốn cùng lúc),45.361,18.016,112.453,42100,312,289,880,chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc; KHÔNG ĐỦ DỮ LIỆU (< 5 dự án ở một nhóm),,,,,,310.0,2.0
+B10,chung,B10: kho_chiu_500m (cả bốn cùng lúc),-7.79,-12.595,-3.328,42100,312,289,1000,chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,113.0,199.0
+B1,Hà Nội,dốc 0–15 km (mỗi km),-4.173,-5.349,-3.367,39693,264,226,1000,mọi dự án ≥ 20 tin; % mỗi km,,,,,,,
+B1,Hà Nội,dốc > 15 km (mỗi km),-1.772,-2.25,2.521,39693,264,226,1000,mọi dự án ≥ 20 tin; % mỗi km; chỉ 5 dự án > 15 km,,,,,,,
+B2,Hà Nội,B2: metro_800m,0.173,-7.042,7.045,24742,175,156,1000,chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,45.0,130.0
+B8,Hà Nội,B8: nuoc_cv_500m,1.741,-4.979,8.856,24742,175,156,1000,chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,117.0,58.0
+B9,Hà Nội,B9: tien_ich_1km,,,,24742,175,156,0,chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc; KHÔNG ƯỚC ĐƯỢC (biến không thay đổi trong mẫu),,,,,,175.0,0.0
+B10,Hà Nội,B10: kho_chiu_500m,-6.024,-11.551,-1.087,24742,175,156,1000,chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,93.0,82.0
+B9,Hà Nội,B9 (mall): mall_1km,7.472,1.09,13.576,24742,175,156,1000,phụ; chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,86.0,89.0
+B9,Hà Nội,B9 (trường): truong_1km,,,,24742,175,156,0,phụ; chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc; KHÔNG ƯỚC ĐƯỢC (biến không thay đổi trong mẫu),,,,,,175.0,0.0
+B9,Hà Nội,"B9 (bệnh viện, mô tả): benh_vien_1km",-10.929,-16.594,-3.477,24742,175,156,1000,mô tả; chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,135.0,40.0
+B10,Hà Nội,B10 (nghĩa trang): nghia_trang_500m,-4.89,-10.952,-0.315,24742,175,156,1000,phụ; chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,84.0,91.0
+B10,Hà Nội,B10 (khu công nghiệp): kcn_500m,-3.974,-12.701,3.801,24742,175,156,1000,phụ; chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,20.0,155.0
+B10,Hà Nội,B10 (bãi rác): bai_rac_500m,,,,24742,175,156,0,phụ; chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc; KHÔNG ƯỚC ĐƯỢC (biến không thay đổi trong mẫu),,,,,,0.0,175.0
+B10,Hà Nội,"B10 (đường sắt, mô tả): duong_sat_500m",-0.278,-9.196,6.832,24742,175,156,1000,mô tả; chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,25.0,150.0
+B10,Hà Nội,"B10 (cao tốc, mô tả): cao_toc_500m",2.97,-1.793,11.049,24742,175,156,1000,mô tả; chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,37.0,138.0
+B2,Hà Nội,B2: metro_800m (cả bốn cùng lúc),1.191,-6.613,8.11,24742,175,156,1000,chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,45.0,130.0
+B8,Hà Nội,B8: nuoc_cv_500m (cả bốn cùng lúc),1.863,-4.964,9.346,24742,175,156,1000,chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,117.0,58.0
+B9,Hà Nội,B9: tien_ich_1km (cả bốn cùng lúc),,,,24742,175,156,0,chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc; KHÔNG ƯỚC ĐƯỢC (biến không thay đổi trong mẫu),,,,,,175.0,0.0
+B10,Hà Nội,B10: kho_chiu_500m (cả bốn cùng lúc),-6.11,-11.525,-1.046,24742,175,156,1000,chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,93.0,82.0
+B1,Hồ Chí Minh,dốc 0–15 km (mỗi km),-7.554,-11.397,-5.936,31076,219,205,1000,mọi dự án ≥ 20 tin; % mỗi km,,,,,,,
+B1,Hồ Chí Minh,dốc > 15 km (mỗi km),5.913,2.607,50.09,31076,219,205,1000,mọi dự án ≥ 20 tin; % mỗi km; chỉ 10 dự án > 15 km,,,,,,,
+B2,Hồ Chí Minh,B2: metro_800m,18.721,-10.659,61.666,17358,137,133,1000,chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,12.0,125.0
+B8,Hồ Chí Minh,B8: nuoc_cv_500m,8.459,-2.579,19.138,17358,137,133,1000,chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,99.0,38.0
+B9,Hồ Chí Minh,B9: tien_ich_1km,26.29,-0.629,92.055,17358,137,133,880,chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc; KHÔNG ĐỦ DỮ LIỆU (< 5 dự án ở một nhóm),,,,,,135.0,2.0
+B10,Hồ Chí Minh,B10: kho_chiu_500m,-11.031,-20.967,1.338,17358,137,133,1000,chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,20.0,117.0
+B9,Hồ Chí Minh,B9 (mall): mall_1km,-1.966,-15.701,14.832,17358,137,133,1000,phụ; chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,45.0,92.0
+B9,Hồ Chí Minh,B9 (trường): truong_1km,26.29,-0.629,92.055,17358,137,133,880,phụ; chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc; KHÔNG ĐỦ DỮ LIỆU (< 5 dự án ở một nhóm),,,,,,135.0,2.0
+B9,Hồ Chí Minh,"B9 (bệnh viện, mô tả): benh_vien_1km",-9.086,-18.335,5.334,17358,137,133,1000,mô tả; chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,84.0,53.0
+B10,Hồ Chí Minh,B10 (nghĩa trang): nghia_trang_500m,-15.794,-29.887,-1.408,17358,137,133,1000,phụ; chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,9.0,128.0
+B10,Hồ Chí Minh,B10 (khu công nghiệp): kcn_500m,-3.805,-18.799,13.74,17358,137,133,1000,phụ; chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,12.0,125.0
+B10,Hồ Chí Minh,B10 (bãi rác): bai_rac_500m,,,,17358,137,133,0,phụ; chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc; KHÔNG ƯỚC ĐƯỢC (biến không thay đổi trong mẫu),,,,,,0.0,137.0
+B10,Hồ Chí Minh,"B10 (đường sắt, mô tả): duong_sat_500m",-31.392,-43.555,-15.689,17358,137,133,1000,mô tả; chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,9.0,128.0
+B10,Hồ Chí Minh,"B10 (cao tốc, mô tả): cao_toc_500m",-6.591,-13.288,14.293,17358,137,133,875,mô tả; chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc; KHÔNG ĐỦ DỮ LIỆU (< 5 dự án ở một nhóm),,,,,,2.0,135.0
+B2,Hồ Chí Minh,B2: metro_800m (cả bốn cùng lúc),17.466,-13.444,60.414,17358,137,133,1000,chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,12.0,125.0
+B8,Hồ Chí Minh,B8: nuoc_cv_500m (cả bốn cùng lúc),7.645,-3.451,17.228,17358,137,133,1000,chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,99.0,38.0
+B9,Hồ Chí Minh,B9: tien_ich_1km (cả bốn cùng lúc),25.22,-0.053,90.965,17358,137,133,880,chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc; KHÔNG ĐỦ DỮ LIỆU (< 5 dự án ở một nhóm),,,,,,135.0,2.0
+B10,Hồ Chí Minh,B10: kho_chiu_500m (cả bốn cùng lúc),-10.993,-20.551,-0.917,17358,137,133,1000,chỉ dự án toa_do_chinh_xac = 1; FE quận + kc_tt gãy khúc,,,,,,20.0,117.0

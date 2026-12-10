@@ -1,0 +1,12 @@
+{
+ "kich_ban": "S2",
+ "fold": 0,
+ "so_hang_kiem_tra": 1500,
+ "so_cot": 81,
+ "lech_lon_nhat": 3.605055548441052,
+ "nguong": 1e-06,
+ "dat": false,
+ "n_jobs": 2,
+ "thu": true,
+ "giay": 0
+}

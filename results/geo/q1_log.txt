@@ -1,0 +1,163 @@
+
+===== q1 đặc trưng THỬ 2026-12-06 23:16:10 =====
+chạy thử vùng Tỉnh Hải Dương: 27 tin
+POI (PBF): 96480 {'giao_duc': 8418, 'y_te': 4226, 'cho_sieu_thi': 8978, 'an_uong': 15628, 'tai_chinh': 4291, 'du_lich': 8238, 'giai_tri': 12443, 'ton_giao': 5338, 'cua_hang': 20083}
+Trung tâm vùng:
+          vung   tinh_ly           nguon  kc_toi_trung_vi_tin_km
+Tỉnh Hải Dương hải dương place city/town                     7.3
+Sân bay có IATA trong khung: 10
+Sông/kênh 10,053 way; mặt nước 24,116 way
+
+===== q1 đặc trưng THỬ 2026-12-06 23:16:25 =====
+chạy thử vùng Tỉnh Hải Dương: 27 tin
+POI (PBF): 96480 {'giao_duc': 8418, 'y_te': 4226, 'cho_sieu_thi': 8978, 'an_uong': 15628, 'tai_chinh': 4291, 'du_lich': 8238, 'giai_tri': 12443, 'ton_giao': 5338, 'cua_hang': 20083}
+Trung tâm vùng:
+          vung   tinh_ly           nguon  kc_toi_trung_vi_tin_km
+Tỉnh Hải Dương hải dương place city/town                     7.3
+Sân bay có IATA trong khung: 10
+Sông/kênh 10,053 way; mặt nước 24,116 way
+Đường: 1,564,157 way; có tên 157,521 (hẻm 42,266); đường lớn 74,249 (8 s)
+Xáo trong đơn vị: 7.4% tin đổi tọa độ
+E: 27 điểm khác nhau → 28 cột OSM; trung vị kc_trung_tam 16785 m, n_poi_500m 0 (9 s)
+  vi mô E: trung vị kc_khong_hem 252.4 m, tỉ lệ gan_hem 0.000
+U: 25 điểm khác nhau → 28 cột OSM; trung vị kc_trung_tam 16785 m, n_poi_500m 0 (9 s)
+EX: 27 điểm khác nhau → 28 cột OSM; trung vị kc_trung_tam 16785 m, n_poi_500m 0 (9 s)
+  vi mô EX: trung vị kc_khong_hem 252.4 m, tỉ lệ gan_hem 0.000
+q1 xong 9 s
+
+===== q1 đặc trưng 2026-12-06 23:16:42 =====
+POI (PBF): 96480 {'giao_duc': 8418, 'y_te': 4226, 'cho_sieu_thi': 8978, 'an_uong': 15628, 'tai_chinh': 4291, 'du_lich': 8238, 'giai_tri': 12443, 'ton_giao': 5338, 'cua_hang': 20083}
+Trung tâm vùng:
+                  vung               tinh_ly                                         nguon  kc_toi_trung_vi_tin_km
+      Thành phố Hà Nội                hà nội                               place city/town                     3.7
+   Thành phố Hải Phòng             hải phòng                               place city/town                     3.4
+ Thành phố Hồ Chí Minh         chợ bến thành                             POI chợ Bến Thành                    10.8
+Tỉnh Bà Rịa - Vũng Tàu                bà rịa                               place (mọi cấp)                     6.9
+       Tỉnh Bình Dương           thủ dầu một                               place (mọi cấp)                     7.0
+       Tỉnh Bình Phước             đồng xoài                               place city/town                    26.0
+       Tỉnh Bình Thuận            phan thiết                               place city/town                     3.5
+        Tỉnh Hải Dương             hải dương                               place city/town                     7.3
+        Tỉnh Khánh Hòa             nha trang                               place city/town                    25.6
+          Tỉnh Long An                tân an                               place city/town                    17.8
+         Tỉnh Lâm Đồng                đà lạt                               place city/town                    36.4
+       Tỉnh Ninh Thuận phan rang - tháp chàm KHÔNG TÌM THẤY → trung vị tọa độ tin của vùng                     0.0
+          Tỉnh Phú Yên               tuy hòa                               place city/town                    14.9
+       Tỉnh Quảng Ninh               hạ long                               place (mọi cấp)                    12.0
+         Tỉnh Tây Ninh              tây ninh                               place city/town                     8.0
+          Tỉnh Đăk Lăk         buôn ma thuột                               place city/town                     3.1
+         Tỉnh Đăk Nông             gia nghĩa                               place city/town                    16.4
+         Tỉnh Đồng Nai              biên hòa                               place (mọi cấp)                    21.6
+Sân bay có IATA trong khung: 10
+Sông/kênh 10,053 way; mặt nước 24,116 way
+Đường: 1,564,157 way; có tên 157,521 (hẻm 42,266); đường lớn 74,249 (9 s)
+Xáo trong đơn vị: 77.1% tin đổi tọa độ
+E: 43,363 điểm khác nhau → 28 cột OSM; trung vị kc_trung_tam 14531 m, n_poi_500m 1 (55 s)
+  vi mô E: trung vị kc_khong_hem 102.6 m, tỉ lệ gan_hem 0.107
+U: 9,704 điểm khác nhau → 28 cột OSM; trung vị kc_trung_tam 14425 m, n_poi_500m 1 (78 s)
+EX: 43,363 điểm khác nhau → 28 cột OSM; trung vị kc_trung_tam 14531 m, n_poi_500m 1 (124 s)
+  vi mô EX: trung vị kc_khong_hem 102.6 m, tỉ lệ gan_hem 0.107
+q1 xong 128 s
+
+===== q1 mô hình 2026-12-06 23:19:18 =====
+  kiểm khớp (B,U): MdAPE 24.49 (geo_c 24.37), R² 0.8344
+  kiểm khớp (B+D,U): MdAPE 21.52 (geo_c 21.61), R² 0.8579
+  kiểm khớp (B,E_xáo): MdAPE 24.56 (geo_c 24.32), R² 0.8439
+  kiểm khớp (B+D,E_xáo): MdAPE 21.42 (geo_c 21.66), R² 0.8633
+  kiểm khớp (B,E): MdAPE 23.01 (geo_c 23.27), R² 0.8610
+  kiểm khớp (B+D,E): MdAPE 20.92 (geo_c 20.82), R² 0.8749
+  kiểm khớp (B,E+): MdAPE 21.53 (geo_c 21.67), R² 0.8752
+  kiểm khớp (B+D,E+): MdAPE 20.00 (geo_c 20.09), R² 0.8845
+Kiểm khớp geo_c (TP. HCM cũ, phần CV cũ 8.553 tin):
+ ho    muc  MdAPE    R2  MdAPE_geo_c   lech
+  B      U 24.488 0.834       24.370  0.118
+B+D      U 21.518 0.858       21.608 -0.090
+  B  E_xáo 24.556 0.844       24.320  0.236
+B+D  E_xáo 21.423 0.863       21.655 -0.232
+  B      E 23.005 0.861       23.270 -0.265
+B+D      E 20.919 0.875       20.819  0.100
+  B     E+ 21.527 0.875       21.668 -0.141
+B+D     E+ 20.002 0.885       20.090 -0.088
+  B E+ − U -2.961   NaN       -2.701 -0.259
+B+D E+ − U -1.516   NaN       -1.518  0.003
+  lệch tuyệt đối lớn nhất 0.27 điểm % → ĐẠT (≤ 0,3) (90 s)
+Phần phát triển: 38,480 tin, 8,271 đơn vị, 798 phường, 18 vùng
+  (B,U): {'R2': np.float64(0.8706127921720488), 'MdAPE': np.float64(30.63000041839046), 'PPE10': np.float64(18.238045738045738)} (120 s)
+  (B,E_xáo): {'R2': np.float64(0.8779364431665997), 'MdAPE': np.float64(29.907086530038352), 'PPE10': np.float64(18.523908523908524)} (127 s)
+  (B,E): {'R2': np.float64(0.8895808345816892), 'MdAPE': np.float64(28.23840437508108), 'PPE10': np.float64(19.85966735966736)} (134 s)
+  (B,E+): {'R2': np.float64(0.8967294592004255), 'MdAPE': np.float64(26.453156548437946), 'PPE10': np.float64(20.509355509355508)} (141 s)
+  (B+D,U): {'R2': np.float64(0.8812404877978496), 'MdAPE': np.float64(28.654562442291414), 'PPE10': np.float64(19.802494802494802)} (148 s)
+  (B+D,E_xáo): {'R2': np.float64(0.8852359009086173), 'MdAPE': np.float64(28.577247743343705), 'PPE10': np.float64(19.61018711018711)} (158 s)
+  (B+D,E): {'R2': np.float64(0.8962643802997536), 'MdAPE': np.float64(26.691741135446893), 'PPE10': np.float64(20.556133056133056)} (167 s)
+  (B+D,E+): {'R2': np.float64(0.9013260828471925), 'MdAPE': np.float64(25.41038631233239), 'PPE10': np.float64(21.556652806652806)} (177 s)
+Từng mô hình (gộp, TP. HCM cũ):
+         pham_vi     n     mo_hinh     R2   MdAPE   PPE10
+             Gộp 38480       (B,U) 0.8706 30.6300 18.2380
+             Gộp 38480   (B,E_xáo) 0.8779 29.9071 18.5239
+             Gộp 38480       (B,E) 0.8896 28.2384 19.8597
+             Gộp 38480      (B,E+) 0.8967 26.4532 20.5094
+             Gộp 38480     (B+D,U) 0.8812 28.6546 19.8025
+             Gộp 38480 (B+D,E_xáo) 0.8852 28.5772 19.6102
+             Gộp 38480     (B+D,E) 0.8963 26.6917 20.5561
+             Gộp 38480    (B+D,E+) 0.9013 25.4104 21.5567
+      TP. HCM cũ 10473       (B,U) 0.8415 24.6144 22.4196
+      TP. HCM cũ 10473   (B,E_xáo) 0.8471 24.5705 22.4673
+      TP. HCM cũ 10473       (B,E) 0.8592 23.9664 23.0497
+      TP. HCM cũ 10473      (B,E+) 0.8720 22.5748 24.0428
+      TP. HCM cũ 10473     (B+D,U) 0.8616 22.2289 25.0931
+      TP. HCM cũ 10473 (B+D,E_xáo) 0.8639 22.3735 24.8448
+      TP. HCM cũ 10473     (B+D,E) 0.8730 21.8586 24.5488
+      TP. HCM cũ 10473    (B+D,E+) 0.8817 20.8233 25.9047
+Ngoài TP. HCM cũ 28007       (B,U) 0.8576 33.1945 16.6744
+Ngoài TP. HCM cũ 28007   (B,E_xáo) 0.8665 32.1356 17.0493
+Ngoài TP. HCM cũ 28007       (B,E) 0.8799 29.9084 18.6668
+Ngoài TP. HCM cũ 28007      (B,E+) 0.8867 28.1967 19.1881
+Ngoài TP. HCM cũ 28007     (B+D,U) 0.8674 31.5822 17.8241
+Ngoài TP. HCM cũ 28007 (B+D,E_xáo) 0.8725 31.1609 17.6527
+Ngoài TP. HCM cũ 28007     (B+D,E) 0.8858 28.7594 19.0631
+Ngoài TP. HCM cũ 28007    (B+D,E+) 0.8907 27.3298 19.9307
+E+ − U, E+ − E_xáo (họ B):
+               pham_vi     n               phep  dMdAPE  dMdAPE_lo  dMdAPE_hi    dR2  dR2_lo  dR2_hi  dPPE10
+                   Gộp 38480     (B,E+) − (B,U)  -4.177     -4.886     -3.541  0.026   0.023   0.030   2.271
+                   Gộp 38480 (B,E+) − (B,E_xáo)  -3.454     -4.031     -2.842  0.019   0.016   0.022   1.985
+            TP. HCM cũ 10473     (B,E+) − (B,U)  -2.040     -2.782     -1.307  0.030   0.023   0.039   1.623
+            TP. HCM cũ 10473 (B,E+) − (B,E_xáo)  -1.996     -2.677     -1.403  0.025   0.020   0.031   1.575
+      Ngoài TP. HCM cũ 28007     (B,E+) − (B,U)  -4.998     -6.085     -4.054  0.029   0.024   0.034   2.514
+      Ngoài TP. HCM cũ 28007 (B,E+) − (B,E_xáo)  -3.939     -4.654     -3.278  0.020   0.016   0.024   2.139
+ Thành phố Hồ Chí Minh 10473     (B,E+) − (B,U)  -2.040     -2.782     -1.307  0.030   0.023   0.039   1.623
+ Thành phố Hồ Chí Minh 10473 (B,E+) − (B,E_xáo)  -1.996     -2.677     -1.403  0.025   0.020   0.031   1.575
+       Tỉnh Bình Dương  5903     (B,E+) − (B,U)  -5.452     -8.104     -3.076  0.028   0.002   0.055   3.727
+       Tỉnh Bình Dương  5903 (B,E+) − (B,E_xáo)  -3.922     -5.205     -2.459  0.015  -0.006   0.033   2.592
+          Tỉnh Đăk Lăk  3976     (B,E+) − (B,U)  -7.334    -10.358     -4.825  0.071   0.054   0.089   5.332
+          Tỉnh Đăk Lăk  3976 (B,E+) − (B,E_xáo)  -8.612    -11.966     -6.537  0.078   0.059   0.101   5.156
+      Thành phố Hà Nội  3882     (B,E+) − (B,U)  -2.088     -3.335     -0.676  0.006  -0.003   0.016   1.108
+      Thành phố Hà Nội  3882 (B,E+) − (B,E_xáo)  -1.776     -2.881     -0.384  0.007   0.001   0.015   1.597
+         Tỉnh Đồng Nai  2330     (B,E+) − (B,U)  -7.650    -11.672     -3.772  0.090   0.057   0.127   0.215
+         Tỉnh Đồng Nai  2330 (B,E+) − (B,E_xáo)  -5.866     -7.460     -3.985  0.056   0.039   0.076  -0.129
+Tỉnh Bà Rịa - Vũng Tàu  2161     (B,E+) − (B,U)  -8.115    -10.601     -5.231  0.065   0.048   0.086   3.239
+Tỉnh Bà Rịa - Vũng Tàu  2161 (B,E+) − (B,E_xáo)  -5.579     -7.571     -3.522  0.045   0.033   0.060   3.100
+        Tỉnh Khánh Hòa  1734     (B,E+) − (B,U)  -4.356     -6.791     -1.922  0.051   0.031   0.073   2.768
+        Tỉnh Khánh Hòa  1734 (B,E+) − (B,E_xáo)  -2.827     -4.748     -0.210  0.039   0.024   0.056   3.172
+       Tỉnh Bình Phước  1509     (B,E+) − (B,U)  -4.546    -17.595      0.488  0.093   0.019   0.186   1.789
+       Tỉnh Bình Phước  1509 (B,E+) − (B,E_xáo)  -2.055     -6.307      3.491 -0.016  -0.065   0.028  -1.392
+          Tỉnh Long An  1204     (B,E+) − (B,U)  -3.158     -7.780     -0.201  0.071   0.035   0.107   2.492
+          Tỉnh Long An  1204 (B,E+) − (B,E_xáo)  -0.881     -3.636      1.290  0.038   0.010   0.066   1.329
+   Thành phố Hải Phòng  1194     (B,E+) − (B,U)  -3.995     -5.497     -2.034  0.138   0.058   0.263   3.518
+   Thành phố Hải Phòng  1194 (B,E+) − (B,E_xáo)  -5.071     -7.198     -2.449  0.120   0.053   0.205   2.764
+       Tỉnh Quảng Ninh  1164     (B,E+) − (B,U)  -1.316     -4.475      1.011  0.030   0.009   0.052  -0.687
+       Tỉnh Quảng Ninh  1164 (B,E+) − (B,E_xáo)  -2.124     -3.931      0.240  0.030   0.011   0.048   1.375
+         Tỉnh Lâm Đồng  1090     (B,E+) − (B,U) -12.756    -28.531      2.811  0.060   0.033   0.100  -0.459
+         Tỉnh Lâm Đồng  1090 (B,E+) − (B,E_xáo)   1.148     -4.207      2.980  0.020  -0.002   0.059  -0.183
+       Tỉnh Bình Thuận   913     (B,E+) − (B,U)  -8.962    -16.230     -2.208  0.131   0.059   0.194   3.614
+       Tỉnh Bình Thuận   913 (B,E+) − (B,E_xáo)  -4.617     -8.502     -0.215  0.068   0.041   0.099   2.300
+         Tỉnh Tây Ninh   700     (B,E+) − (B,U)  -4.937     -9.605     -1.273  0.113   0.049   0.200  -1.000
+         Tỉnh Tây Ninh   700 (B,E+) − (B,E_xáo)  -3.623     -6.370     -0.719  0.059   0.035   0.088   0.000
+         Tỉnh Đăk Nông   100     (B,E+) − (B,U)  -7.072    -22.343      9.194  0.075  -0.028   0.201   1.000
+         Tỉnh Đăk Nông   100 (B,E+) − (B,E_xáo)  -3.846    -17.969      3.982  0.032  -0.008   0.082   5.000
+       Tỉnh Ninh Thuận    64     (B,E+) − (B,U)  -5.558    -16.664     13.872  0.011  -0.109   0.102  -4.688
+       Tỉnh Ninh Thuận    64 (B,E+) − (B,E_xáo)   4.210     -9.385     14.736  0.044  -0.004   0.103  -6.250
+          Tỉnh Phú Yên    62     (B,E+) − (B,U)  -0.336    -16.998     11.298  0.014  -0.073   0.106  -3.226
+          Tỉnh Phú Yên    62 (B,E+) − (B,E_xáo)   7.219    -15.865     15.387  0.004  -0.065   0.059  -3.226
+        Tỉnh Hải Dương    21     (B,E+) − (B,U)  -2.019    -12.963     10.932  0.001  -0.174   0.094  -9.524
+        Tỉnh Hải Dương    21 (B,E+) − (B,E_xáo)  -0.568    -12.083     11.913 -0.069  -0.433   0.071  -9.524
+Vùng có ≥ 2.000 tin phát triển: 6; trong đó Δ MdAPE (B,E+) − (B,U) âm: 6 (100%)
+q1 mô hình xong 215 s

@@ -1,0 +1,36 @@
+{
+ "so_phep": 8,
+ "kich_ban_co": [
+  "S1",
+  "S2",
+  "S3_02",
+  "S3_10"
+ ],
+ "thu": true,
+ "dat": {
+  "S2": {
+   "J1": false,
+   "J2": false
+  },
+  "S3_02": {
+   "J1": false,
+   "J2": false
+  },
+  "S3_10": {
+   "J1": false,
+   "J2": false
+  },
+  "S1": {
+   "J1": false,
+   "J2": false
+  }
+ },
+ "S2_dMdAPE": {
+  "J1": -0.20610959662484873,
+  "J2": -0.3507606096933529
+ },
+ "chon": "J2",
+ "ly_do_chon": "ở S2 Δ MdAPE J1 -0.206, J2 -0.351 điểm %; cách nhau 0.145 ≥ 0,1 → chọn biến thể nhỏ hơn: J2",
+ "chay_phan_2": false,
+ "ly_do_phan_2": "ở cả S2 và S3 2% không biến thể nào đạt (Δ MdAPE < 0, ΔR² > 0, hai KTC không chứa 0, Holm) → KHÔNG chạy phần 2"
+}

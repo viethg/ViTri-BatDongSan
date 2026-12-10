@@ -1,0 +1,300 @@
+
+===== 2026-12-05 22:21:45 bắt đầu, pid 10556 =====
+
+--- e1_cham_S1 (mã 0, 4.0 phút)
+
+===== 2026-12-05 22:21 | S1 (fold_don_vi_s42, mức học 100%) | thử=False | pid 16336 =====
+L0: R² 0.4452 | MdAPE 28.79% (7 giây)
+L0nn: R² 0.6228 | MdAPE 21.49% (14 giây)
+K1: R² 0.7886 | MdAPE 17.47% (23 giây)
+K2: R² 0.8217 | MdAPE 14.80% (17 giây)
+K3: R² 0.8286 | MdAPE 14.06% (38 giây)
+K5: R² 0.8345 | MdAPE 13.90% (59 giây)
+K5nn: R² 0.8388 | MdAPE 13.69% (63 giây)
+L0nn45: R² 0.4899 | MdAPE 26.00% (13 giây)
+Kiểm L0 so với results/w2/oof_p1/w4_2a_L0__fold_don_vi_s42.parquet: lệch lớn nhất 0.00e+00; R² cũ 0.4452 / mới 0.4452
+Kiểm K1 so với results/w2/oof_p1/w4_2a_K1__fold_don_vi_s42.parquet: lệch lớn nhất 0.00e+00; R² cũ 0.7886 / mới 0.7886
+Xong S1 (3.9 phút)
+
+
+
+--- e1_cham_S2 (mã 0, 3.3 phút)
+
+===== 2026-12-05 22:25 | S2 (fold_phuong, mức học 100%) | thử=False | pid 6708 =====
+L0: R² 0.3875 | MdAPE 30.88% (12 giây)
+L0nn: R² 0.5713 | MdAPE 23.23% (13 giây)
+K1: R² 0.3349 | MdAPE 31.60% (21 giây)
+K2: R² 0.7326 | MdAPE 18.52% (13 giây)
+K3: R² 0.7853 | MdAPE 16.65% (32 giây)
+K5: R² 0.8013 | MdAPE 15.92% (59 giây)
+K5nn: R² 0.8046 | MdAPE 15.93% (43 giây)
+Kiểm L0 so với results/w2/oof_p1/w4_2a_L0__fold_phuong.parquet: lệch lớn nhất 0.00e+00; R² cũ 0.3875 / mới 0.3875
+Kiểm K3 so với results/w2/oof_p1/w4_2a_K3__fold_phuong.parquet: lệch lớn nhất 0.00e+00; R² cũ 0.7853 / mới 0.7853
+Xong S2 (3.2 phút)
+
+
+
+--- e1_cham_S3_10 (mã 0, 1.0 phút)
+
+===== 2026-12-05 22:29 | S3_10 (fold_don_vi_s42, mức học 10%) | thử=False | pid 28720 =====
+S3: giữ 298/2,973 nhóm đơn vị; tin học mỗi fold 3,178–4,377
+L0: R² 0.2945 | MdAPE 31.64% (5 giây)
+L0nn: R² 0.4850 | MdAPE 25.50% (5 giây)
+K1: R² 0.6874 | MdAPE 21.31% (7 giây)
+K2: R² 0.7326 | MdAPE 18.20% (5 giây)
+K3: R² 0.7501 | MdAPE 18.67% (8 giây)
+K5: R² 0.7572 | MdAPE 18.41% (13 giây)
+K5nn: R² 0.7657 | MdAPE 18.07% (13 giây)
+Kiểm L0 so với results/w4/thua/oof/w6_thua_L0_p010__fold_don_vi_s42.parquet: lệch lớn nhất 0.00e+00; R² cũ 0.2945 / mới 0.2945
+Kiểm K5 so với results/w4/thua/oof/w6_thua_K5_p010__fold_don_vi_s42.parquet: lệch lớn nhất 0.00e+00; R² cũ 0.7572 / mới 0.7572
+Xong S3_10 (1.0 phút)
+
+
+
+--- e1_cham_S3_02 (mã 0, 0.7 phút)
+
+===== 2026-12-05 22:30 | S3_02 (fold_don_vi_s42, mức học 2%) | thử=False | pid 13184 =====
+S3: giữ 60/2,973 nhóm đơn vị; tin học mỗi fold 915–1,869
+L0: R² 0.1197 | MdAPE 34.41% (4 giây)
+L0nn: R² 0.2971 | MdAPE 30.40% (4 giây)
+K1: R² 0.4182 | MdAPE 28.45% (5 giây)
+K2: R² 0.6489 | MdAPE 21.93% (4 giây)
+K3: R² 0.5885 | MdAPE 24.40% (5 giây)
+K5: R² 0.6196 | MdAPE 24.39% (6 giây)
+K5nn: R² 0.6226 | MdAPE 24.22% (7 giây)
+Kiểm L0 so với results/w4/thua/oof/w6_thua_L0_p002__fold_don_vi_s42.parquet: lệch lớn nhất 0.00e+00; R² cũ 0.1197 / mới 0.1197
+Kiểm K5 so với results/w4/thua/oof/w6_thua_K5_p002__fold_don_vi_s42.parquet: lệch lớn nhất 0.00e+00; R² cũ 0.6196 / mới 0.6196
+Xong S3_02 (0.6 phút)
+
+
+
+--- e1_cham_V8 (mã 0, 10.1 phút)
+
+===== 2026-12-05 22:30 | V8 (fold_don_vi_s42, mức học 100%) | thử=False | pid 24868 =====
+v8: R² 0.8648 | MdAPE 12.84% (279 giây)
+v8nn: R² 0.8668 | MdAPE 12.63% (316 giây)
+Kiểm v8 so với OOF 7e: lệch lớn nhất 0.00e+00; R² cũ 0.8648 / mới 0.8648
+Xong V8 (10.0 phút)
+
+
+
+--- e1_tong_hop (mã 0, 1.9 phút)
+S1: xong
+S2: xong
+S3_10: xong
+S3_02: xong
+V8: xong
+           kich_ban   so_sanh  R2_nen  R2_moi     dR2  dR2_lo  dR2_hi  MdAPE_nen   dMdAPE  dMdAPE_lo  dMdAPE_hi
+S1 đơn vị chưa thấy L0nn − L0  0.4452  0.6228  0.1776  0.1520  0.2039    28.7863  -7.2985    -8.6732    -6.1130
+S1 đơn vị chưa thấy   K1 − L0  0.4452  0.7886  0.3434  0.3220  0.3652    28.7863 -11.3143   -12.8888    -9.8861
+S1 đơn vị chưa thấy   K2 − L0  0.4452  0.8217  0.3766  0.3570  0.3980    28.7863 -13.9828   -15.3901   -12.5727
+S1 đơn vị chưa thấy   K3 − L0  0.4452  0.8286  0.3834  0.3602  0.4071    28.7863 -14.7217   -16.1463   -13.2993
+S1 đơn vị chưa thấy K5nn − K5  0.8345  0.8388  0.0043  0.0005  0.0091    13.9012  -0.2086    -0.3796    -0.0396
+S2 phường chưa thấy L0nn − L0  0.3875  0.5713  0.1838  0.1574  0.2219    30.8778  -7.6491    -9.9107    -5.3608
+S2 phường chưa thấy   K1 − L0  0.3875  0.3349 -0.0526 -0.2945  0.2577    30.8778   0.7252    -6.3228    10.2160
+S2 phường chưa thấy   K2 − L0  0.3875  0.7326  0.3450  0.2563  0.4283    30.8778 -12.3582   -16.1214    -8.1993
+S2 phường chưa thấy   K3 − L0  0.3875  0.7853  0.3978  0.3190  0.4723    30.8778 -14.2267   -18.6188    -9.7673
+S2 phường chưa thấy K5nn − K5  0.8013  0.8046  0.0034 -0.0013  0.0100    15.9235   0.0016    -0.3225     0.3861
+     S3 độ thưa 10% L0nn − L0  0.2945  0.4850  0.1905  0.1538  0.2279    31.6363  -6.1380    -7.1845    -5.0446
+     S3 độ thưa 10%   K1 − L0  0.2945  0.6874  0.3929  0.3615  0.4266    31.6363 -10.3304   -11.4917    -9.1068
+     S3 độ thưa 10%   K2 − L0  0.2945  0.7326  0.4381  0.4073  0.4728    31.6363 -13.4374   -14.6206   -12.0822
+     S3 độ thưa 10%   K3 − L0  0.2945  0.7501  0.4556  0.4217  0.4908    31.6363 -12.9639   -14.1441   -11.5985
+     S3 độ thưa 10% K5nn − K5  0.7572  0.7657  0.0084  0.0042  0.0131    18.4086  -0.3406    -0.7122    -0.0456
+      S3 độ thưa 2% L0nn − L0  0.1197  0.2971  0.1775  0.1392  0.2180    34.4085  -4.0067    -4.7755    -3.0583
+      S3 độ thưa 2%   K1 − L0  0.1197  0.4182  0.2986  0.2378  0.3625    34.4085  -5.9560    -7.1944    -4.8120
+      S3 độ thưa 2%   K2 − L0  0.1197  0.6489  0.5293  0.4776  0.5906    34.4085 -12.4797   -13.7979   -11.1275
+      S3 độ thưa 2%   K3 − L0  0.1197  0.5885  0.4688  0.4153  0.5271    34.4085 -10.0036   -11.6152    -8.2371
+      S3 độ thưa 2% K5nn − K5  0.6196  0.6226  0.0031 -0.0020  0.0086    24.3906  -0.1669    -0.4820     0.1812
+S1 đơn vị chưa thấy v8nn − v8  0.8648  0.8668  0.0020  0.0002  0.0040    12.8375  -0.2025    -0.3267    -0.0660
+           kich_ban       tap  ti_le_R2    lo    hi
+S1 đơn vị chưa thấy   toan_bo     0.463 0.400 0.531
+S1 đơn vị chưa thấy      khop     0.746 0.669 0.827
+S1 đơn vị chưa thấy khop_dung     0.840 0.744 0.996
+S2 phường chưa thấy   toan_bo     0.462 0.373 0.613
+S2 phường chưa thấy      khop     0.766 0.622 1.067
+S2 phường chưa thấy khop_dung     0.814 0.585 1.304
+     S3 độ thưa 10%   toan_bo     0.418 0.339 0.501
+     S3 độ thưa 10%      khop     0.673 0.577 0.783
+     S3 độ thưa 10% khop_dung     0.781 0.568 1.052
+      S3 độ thưa 2%   toan_bo     0.379 0.302 0.453
+      S3 độ thưa 2%      khop     0.613 0.542 0.694
+      S3 độ thưa 2% khop_dung     0.704 0.615 0.817
+
+
+
+--- duoi_cham_S1_s43 (mã 0, 3.1 phút)
+
+===== 2026-12-05 22:42 | S1_s43 (fold_don_vi_s43, mức học 100%) | thử=False | pid 29348 =====
+L0: R² 0.4379 | MdAPE 29.02% (16 giây)
+L0nn: R² 0.6128 | MdAPE 21.53% (15 giây)
+K1: R² 0.7908 | MdAPE 17.38% (21 giây)
+K2: R² 0.8195 | MdAPE 14.93% (15 giây)
+K3: R² 0.8301 | MdAPE 14.22% (28 giây)
+K5: R² 0.8341 | MdAPE 14.10% (44 giây)
+K5nn: R² 0.8382 | MdAPE 13.86% (42 giây)
+Xong S1_s43 (3.0 phút)
+
+
+
+--- duoi_cham_S3_10_s43 (mã 0, 1.1 phút)
+
+===== 2026-12-05 22:45 | S3_10_s43 (fold_don_vi_s43, mức học 10%) | thử=False | pid 28536 =====
+S3: giữ 298/2,973 nhóm đơn vị; tin học mỗi fold 3,090–4,404
+L0: R² 0.2858 | MdAPE 32.03% (5 giây)
+L0nn: R² 0.4829 | MdAPE 25.73% (5 giây)
+K1: R² 0.7024 | MdAPE 21.12% (7 giây)
+K2: R² 0.7384 | MdAPE 18.41% (5 giây)
+K3: R² 0.7526 | MdAPE 18.66% (9 giây)
+K5: R² 0.7581 | MdAPE 18.32% (15 giây)
+K5nn: R² 0.7655 | MdAPE 17.89% (16 giây)
+Xong S3_10_s43 (1.1 phút)
+
+
+
+--- duoi_cham_S3_02_s43 (mã 0, 1.0 phút)
+
+===== 2026-12-05 22:47 | S3_02_s43 (fold_don_vi_s43, mức học 2%) | thử=False | pid 5268 =====
+S3: giữ 60/2,973 nhóm đơn vị; tin học mỗi fold 880–1,913
+L0: R² 0.1180 | MdAPE 34.78% (8 giây)
+L0nn: R² 0.2996 | MdAPE 30.75% (6 giây)
+K1: R² 0.3767 | MdAPE 30.05% (8 giây)
+K2: R² 0.6374 | MdAPE 23.03% (7 giây)
+K3: R² 0.6000 | MdAPE 24.65% (9 giây)
+K5: R² 0.6101 | MdAPE 25.19% (9 giây)
+K5nn: R² 0.6184 | MdAPE 25.09% (11 giây)
+Xong S3_02_s43 (1.0 phút)
+
+
+
+--- duoi_cham_V8_s43 (mã 0, 10.3 phút)
+
+===== 2026-12-05 22:48 | V8_s43 (fold_don_vi_s43, mức học 100%) | thử=False | pid 15392 =====
+v8: R² 0.8627 | MdAPE 12.85% (306 giây)
+v8nn: R² 0.8650 | MdAPE 12.74% (298 giây)
+Xong V8_s43 (10.2 phút)
+
+
+
+--- duoi_tong_hop_s43 (mã 0, 1.4 phút)
+S1_s43: xong
+S3_10_s43: xong
+S3_02_s43: xong
+V8_s43: xong
+                           kich_ban   so_sanh  R2_nen  R2_moi    dR2  dR2_lo  dR2_hi  MdAPE_nen   dMdAPE  dMdAPE_lo  dMdAPE_hi
+S1 đơn vị chưa thấy (chia fold s43) L0nn − L0  0.4379  0.6128 0.1749  0.1458  0.2021    29.0189  -7.4871    -8.7338    -6.3210
+S1 đơn vị chưa thấy (chia fold s43)   K1 − L0  0.4379  0.7908 0.3528  0.3328  0.3739    29.0189 -11.6370   -13.1683   -10.2604
+S1 đơn vị chưa thấy (chia fold s43)   K2 − L0  0.4379  0.8195 0.3816  0.3616  0.4023    29.0189 -14.0926   -15.5447   -12.7256
+S1 đơn vị chưa thấy (chia fold s43)   K3 − L0  0.4379  0.8301 0.3921  0.3720  0.4133    29.0189 -14.7966   -16.2498   -13.4660
+S1 đơn vị chưa thấy (chia fold s43) K5nn − K5  0.8341  0.8382 0.0041  0.0009  0.0074    14.0964  -0.2350    -0.4374    -0.0416
+     S3 độ thưa 10% (chia fold s43) L0nn − L0  0.2858  0.4829 0.1970  0.1606  0.2328    32.0307  -6.2981    -7.3422    -5.3331
+     S3 độ thưa 10% (chia fold s43)   K1 − L0  0.2858  0.7024 0.4165  0.3875  0.4503    32.0307 -10.9121   -12.3694    -9.6209
+     S3 độ thưa 10% (chia fold s43)   K2 − L0  0.2858  0.7384 0.4526  0.4233  0.4887    32.0307 -13.6190   -14.8033   -12.4263
+     S3 độ thưa 10% (chia fold s43)   K3 − L0  0.2858  0.7526 0.4668  0.4368  0.5010    32.0307 -13.3743   -14.7490   -12.0083
+     S3 độ thưa 10% (chia fold s43) K5nn − K5  0.7581  0.7655 0.0073  0.0027  0.0117    18.3177  -0.4267    -0.6814    -0.1596
+      S3 độ thưa 2% (chia fold s43) L0nn − L0  0.1180  0.2996 0.1816  0.1445  0.2226    34.7835  -4.0294    -4.7880    -3.1943
+      S3 độ thưa 2% (chia fold s43)   K1 − L0  0.1180  0.3767 0.2586  0.1778  0.3437    34.7835  -4.7309    -6.2543    -3.0842
+      S3 độ thưa 2% (chia fold s43)   K2 − L0  0.1180  0.6374 0.5194  0.4708  0.5802    34.7835 -11.7525   -13.1690   -10.4700
+      S3 độ thưa 2% (chia fold s43)   K3 − L0  0.1180  0.6000 0.4820  0.4318  0.5395    34.7835 -10.1342   -11.8816    -8.5196
+      S3 độ thưa 2% (chia fold s43) K5nn − K5  0.6101  0.6184 0.0083  0.0030  0.0135    25.1863  -0.0954    -0.3756     0.2087
+S1 đơn vị chưa thấy (chia fold s43) v8nn − v8  0.8627  0.8650 0.0023 -0.0001  0.0053    12.8480  -0.1070    -0.2586     0.0236
+                           kich_ban       tap  ti_le_R2    lo    hi
+S1 đơn vị chưa thấy (chia fold s43)   toan_bo     0.446 0.372 0.516
+S1 đơn vị chưa thấy (chia fold s43)      khop     0.707 0.612 0.797
+S1 đơn vị chưa thấy (chia fold s43) khop_dung     0.718 0.542 0.881
+     S3 độ thưa 10% (chia fold s43)   toan_bo     0.422 0.346 0.497
+     S3 độ thưa 10% (chia fold s43)      khop     0.689 0.599 0.783
+     S3 độ thưa 10% (chia fold s43) khop_dung     0.742 0.560 0.940
+      S3 độ thưa 2% (chia fold s43)   toan_bo     0.377 0.307 0.451
+      S3 độ thưa 2% (chia fold s43)      khop     0.620 0.554 0.696
+      S3 độ thưa 2% (chia fold s43) khop_dung     0.707 0.623 0.830
+
+
+
+--- duoi_cham_S1_s44 (mã 0, 3.2 phút)
+
+===== 2026-12-05 22:59 | S1_s44 (fold_don_vi_s44, mức học 100%) | thử=False | pid 10996 =====
+L0: R² 0.4396 | MdAPE 29.04% (14 giây)
+L0nn: R² 0.6097 | MdAPE 21.92% (15 giây)
+K1: R² 0.7858 | MdAPE 17.74% (20 giây)
+K2: R² 0.8210 | MdAPE 14.82% (14 giây)
+K3: R² 0.8283 | MdAPE 14.20% (30 giây)
+K5: R² 0.8339 | MdAPE 13.97% (46 giây)
+K5nn: R² 0.8375 | MdAPE 14.05% (46 giây)
+Xong S1_s44 (3.1 phút)
+
+
+
+--- duoi_cham_S3_10_s44 (mã 0, 1.7 phút)
+
+===== 2026-12-05 23:03 | S3_10_s44 (fold_don_vi_s44, mức học 10%) | thử=False | pid 29524 =====
+S3: giữ 298/2,973 nhóm đơn vị; tin học mỗi fold 3,396–4,450
+L0: R² 0.2977 | MdAPE 31.70% (13 giây)
+L0nn: R² 0.4742 | MdAPE 25.82% (12 giây)
+K1: R² 0.7045 | MdAPE 21.41% (13 giây)
+K2: R² 0.7385 | MdAPE 17.97% (9 giây)
+K3: R² 0.7509 | MdAPE 18.19% (14 giây)
+K5: R² 0.7574 | MdAPE 18.29% (18 giây)
+K5nn: R² 0.7649 | MdAPE 17.89% (18 giây)
+Xong S3_10_s44 (1.6 phút)
+
+
+
+--- duoi_cham_S3_02_s44 (mã 0, 1.2 phút)
+
+===== 2026-12-05 23:04 | S3_02_s44 (fold_don_vi_s44, mức học 2%) | thử=False | pid 16880 =====
+S3: giữ 60/2,973 nhóm đơn vị; tin học mỗi fold 911–1,845
+L0: R² 0.1267 | MdAPE 33.96% (8 giây)
+L0nn: R² 0.3068 | MdAPE 30.13% (8 giây)
+K1: R² 0.4343 | MdAPE 28.94% (10 giây)
+K2: R² 0.6554 | MdAPE 22.41% (9 giây)
+K3: R² 0.6045 | MdAPE 23.69% (10 giây)
+K5: R² 0.6213 | MdAPE 23.45% (10 giây)
+K5nn: R² 0.6246 | MdAPE 23.46% (10 giây)
+Xong S3_02_s44 (1.1 phút)
+
+
+
+--- duoi_cham_V8_s44 (mã 0, 10.5 phút)
+
+===== 2026-12-05 23:05 | V8_s44 (fold_don_vi_s44, mức học 100%) | thử=False | pid 27152 =====
+v8: R² 0.8647 | MdAPE 12.82% (312 giây)
+v8nn: R² 0.8665 | MdAPE 12.75% (307 giây)
+Xong V8_s44 (10.5 phút)
+
+
+
+--- duoi_tong_hop_s44 (mã 0, 1.5 phút)
+S1_s44: xong
+S3_10_s44: xong
+S3_02_s44: xong
+V8_s44: xong
+                           kich_ban   so_sanh  R2_nen  R2_moi    dR2  dR2_lo  dR2_hi  MdAPE_nen   dMdAPE  dMdAPE_lo  dMdAPE_hi
+S1 đơn vị chưa thấy (chia fold s44) L0nn − L0  0.4396  0.6097 0.1701  0.1431  0.1962    29.0420  -7.1251    -8.4389    -5.9400
+S1 đơn vị chưa thấy (chia fold s44)   K1 − L0  0.4396  0.7858 0.3462  0.3250  0.3678    29.0420 -11.3056   -12.5791   -10.0050
+S1 đơn vị chưa thấy (chia fold s44)   K2 − L0  0.4396  0.8210 0.3814  0.3621  0.4027    29.0420 -14.2245   -15.6030   -12.8272
+S1 đơn vị chưa thấy (chia fold s44)   K3 − L0  0.4396  0.8283 0.3887  0.3672  0.4114    29.0420 -14.8382   -16.2323   -13.4598
+S1 đơn vị chưa thấy (chia fold s44) K5nn − K5  0.8339  0.8375 0.0035  0.0004  0.0069    13.9739   0.0765    -0.1114     0.2667
+     S3 độ thưa 10% (chia fold s44) L0nn − L0  0.2977  0.4742 0.1765  0.1354  0.2173    31.7043  -5.8879    -6.9305    -4.8904
+     S3 độ thưa 10% (chia fold s44)   K1 − L0  0.2977  0.7045 0.4068  0.3779  0.4387    31.7043 -10.2966   -11.5554    -9.0504
+     S3 độ thưa 10% (chia fold s44)   K2 − L0  0.2977  0.7385 0.4408  0.4089  0.4790    31.7043 -13.7337   -14.9010   -12.5138
+     S3 độ thưa 10% (chia fold s44)   K3 − L0  0.2977  0.7509 0.4533  0.4196  0.4885    31.7043 -13.5151   -14.7738   -12.2095
+     S3 độ thưa 10% (chia fold s44) K5nn − K5  0.7574  0.7649 0.0074  0.0030  0.0123    18.2931  -0.4037    -0.6672    -0.1786
+      S3 độ thưa 2% (chia fold s44) L0nn − L0  0.1267  0.3068 0.1801  0.1394  0.2247    33.9569  -3.8243    -4.6829    -2.9399
+      S3 độ thưa 2% (chia fold s44)   K1 − L0  0.1267  0.4343 0.3076  0.2484  0.3688    33.9569  -5.0126    -6.3333    -3.5730
+      S3 độ thưa 2% (chia fold s44)   K2 − L0  0.1267  0.6554 0.5287  0.4766  0.5901    33.9569 -11.5502   -12.9745   -10.1332
+      S3 độ thưa 2% (chia fold s44)   K3 − L0  0.1267  0.6045 0.4778  0.4216  0.5379    33.9569 -10.2671   -11.9374    -8.7692
+      S3 độ thưa 2% (chia fold s44) K5nn − K5  0.6213  0.6246 0.0034 -0.0017  0.0085    23.4509   0.0102    -0.2619     0.3562
+S1 đơn vị chưa thấy (chia fold s44) v8nn − v8  0.8647  0.8665 0.0018 -0.0003  0.0042    12.8212  -0.0737    -0.2079     0.0367
+                           kich_ban       tap  ti_le_R2    lo    hi
+S1 đơn vị chưa thấy (chia fold s44)   toan_bo     0.437 0.369 0.505
+S1 đơn vị chưa thấy (chia fold s44)      khop     0.712 0.621 0.800
+S1 đơn vị chưa thấy (chia fold s44) khop_dung     0.731 0.590 0.891
+     S3 độ thưa 10% (chia fold s44)   toan_bo     0.389 0.294 0.477
+     S3 độ thưa 10% (chia fold s44)      khop     0.653 0.545 0.767
+     S3 độ thưa 10% (chia fold s44) khop_dung     0.735 0.498 1.018
+      S3 độ thưa 2% (chia fold s44)   toan_bo     0.377 0.301 0.448
+      S3 độ thưa 2% (chia fold s44)      khop     0.621 0.552 0.707
+      S3 độ thưa 2% (chia fold s44) khop_dung     0.713 0.619 0.874
+
+
+===== 23:17:52 xong: {"e1_dac_trung": "da_co", "e1_cham_S1": "xong", "e1_cham_S2": "xong", "e1_cham_S3_10": "xong", "e1_cham_S3_02": "xong", "e1_cham_V8": "xong", "e1_tong_hop": "xong", "e2_ti_le": "da_co", "duoi_cham_S1_s43": "xong", "duoi_cham_S3_10_s43": "xong", "duoi_cham_S3_02_s43": "xong", "duoi_cham_V8_s43": "xong", "duoi_tong_hop_s43": "xong", "duoi_cham_S1_s44": "xong", "duoi_cham_S3_10_s44": "xong", "duoi_cham_S3_02_s44": "xong", "duoi_cham_V8_s44": "xong", "duoi_tong_hop_s44": "xong"}

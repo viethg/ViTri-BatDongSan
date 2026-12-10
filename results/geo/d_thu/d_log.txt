@@ -1,0 +1,38 @@
+
+===== geo_d CHẠY THỬ bắt đầu 2026-12-05 22:15:39, pid 32084 =====
+kg: nạp 8,553 tin phần CV, 2,017 nhóm đơn vị, 110 phường (1 s; bộ nhớ 0.2 GB)
+  bậc: L0: 10 cột; K1: 10 cột + mức giá khu vực; K2: 12 cột; K3: 38 cột; K5: 44 cột + mức giá khu vực
+kg mức 100%: 2,017/2,017 nhóm; tin học mỗi fold 6,709–7,019; phường có tin học 104–109/110; tin kiểm tra ở phường không còn tin học 30
+  kg_L0_p100: R² 0.7209, MdAPE 34.86% (12 s; tổng 14 s)
+  kg_K1_p100: R² 0.8288, MdAPE 24.00% (12 s; tổng 26 s)
+  kg_K2_p100: R² 0.8583, MdAPE 22.00% (10 s; tổng 37 s)
+  kg_K3_p100: R² 0.8654, MdAPE 21.80% (10 s; tổng 47 s)
+  kg_K5_p100: R² 0.8850, MdAPE 20.09% (14 s; tổng 61 s)
+  KIỂM Kaggle K5 100% so với (B+D,E+) của kg6 = 0,8850: 0.8850
+kg mức 2%: 41/2,017 nhóm; tin học mỗi fold 119–158; phường có tin học 21–23/110; tin kiểm tra ở phường không còn tin học 5,267
+  kg_L0_p002: R² 0.6101, MdAPE 45.41% (3 s; tổng 64 s)
+  kg_K1_p002: R² 0.6096, MdAPE 42.77% (3 s; tổng 68 s)
+  kg_K2_p002: R² 0.6334, MdAPE 38.47% (2 s; tổng 69 s)
+  kg_K3_p002: R² 0.7488, MdAPE 34.60% (2 s; tổng 71 s)
+  kg_K5_p002: R² 0.7611, MdAPE 33.63% (1 s; tổng 72 s)
+hcm: nạp 256,354 tin phần CV, 6,504 nhóm đơn vị, 272 phường (2 s; bộ nhớ 0.7 GB)
+  bậc: L0: 21 cột; K1: 21 cột + mức giá khu vực; K5: 22 cột + mức giá khu vực
+hcm mức 2%: 131/6,504 nhóm; tin học mỗi fold 3,197–4,160; phường có tin học 79–87/272; tin kiểm tra ở phường không còn tin học 156,929
+  hcm_L0_p002: R² 0.4395, MdAPE 27.54% (15 s; tổng 90 s)
+  hcm_K1_p002: R² 0.5989, MdAPE 23.88% (27 s; tổng 118 s)
+  hcm_K5_p002: R² 0.5993, MdAPE 23.77% (15 s; tổng 133 s)
+hn: nạp 227,281 tin phần CV, 4,576 nhóm đơn vị, 494 phường (2 s; bộ nhớ 0.8 GB)
+  bậc: L0: 21 cột; K1: 21 cột + mức giá khu vực; K5: 22 cột + mức giá khu vực
+hn mức 2%: 92/4,576 nhóm; tin học mỗi fold 2,518–3,782; phường có tin học 53–61/494; tin kiểm tra ở phường không còn tin học 171,203
+  hn_L0_p002: R² 0.4250, MdAPE 25.63% (29 s; tổng 165 s)
+  hn_K1_p002: R² 0.4006, MdAPE 26.33% (35 s; tổng 200 s)
+  hn_K5_p002: R² 0.4006, MdAPE 26.33% (17 s; tổng 217 s)
+Bước lỗi: không có
+===== geo_d kết thúc 2026-12-05 22:19:15, 217 s =====
+
+===== geo_d CHẠY THỬ bắt đầu 2026-12-05 22:22:00, pid 26852 =====
+kg: đã đủ OOF, bỏ qua
+hcm: đã đủ OOF, bỏ qua
+hn: đã đủ OOF, bỏ qua
+Bước lỗi: không có
+===== geo_d kết thúc 2026-12-05 22:22:00, 0 s =====

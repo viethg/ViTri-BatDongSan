@@ -1,0 +1,150 @@
+
+===== 2026-12-06 18:41 | o1_do =====
+
+[dn] 43,187 tin phần CV; 2,973 nhóm đơn vị; 3,060 đơn vị; 47 phường; giá cả căn trung vị 9,640 triệu (0 giây)
+  kiểm dn S0 L1: MdAPE đọc 11.2870% | n_bang_slide 11.287 | lệch -0.00000
+  kiểm dn S0 L3: MdAPE đọc 10.1054% | n_bang_slide 10.1054 | lệch -0.00000
+  O1 dn S0 L1: phủ 80.0% [79.9; 80.1]; rộng 63.8% [61.2; 66.3] (fold 63.6–63.9); 4.81 tỷ/căn 9.64 tỷ [4.65; 4.97]
+  O1 dn S0 L3: phủ 80.0% [79.9; 80.0]; rộng 57.5% [55.0; 59.8] (fold 57.4–57.9); 4.43 tỷ/căn 9.64 tỷ [4.26; 4.57]
+  O1 dn S0 L3 − L1: rộng -6.2 điểm % [-7.1; -5.5]; -0.38 tỷ [-0.44; -0.34]
+  (bootstrap khoảng 2 giây)
+  tercile số tin cùng phường (phần học): ngưỡng 941 / 2490
+  O2 xep_hang_don_vi dn S0 L1: 1847 khu (≥ 3 tin; 1780 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.977 [0.974; 0.980]; nhóm 20% đắt nhất đúng 88.1% [85.3; 90.8]
+  O2 xep_hang_don_vi dn S0 L3: 1847 khu (≥ 3 tin; 1780 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.983 [0.980; 0.985]; nhóm 20% đắt nhất đúng 89.5% [87.3; 92.2]
+  O2 xep_hang_don_vi dn S0 L3 − L1: Spearman +0.006 [+0.004; +0.007]; top 20% +1.4 [-0.5; +4.3]
+  O2 xep_hang_phuong dn S0 L1: 47 khu (≥ 10 tin; 47 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.997 [0.986; 0.999]; nhóm 20% đắt nhất đúng 100.0% [70.0; 100.0]
+  O2 xep_hang_phuong dn S0 L3: 47 khu (≥ 10 tin; 47 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.998 [0.992; 1.000]; nhóm 20% đắt nhất đúng 100.0% [70.0; 100.0]
+  O2 xep_hang_phuong dn S0 L3 − L1: Spearman +0.002 [-0.001; +0.008]; top 20% +0.0 [-0.9; +18.2]
+  [dn S0] xong (5 giây từ đầu bộ)
+  kiểm dn S1 L1: MdAPE đọc 16.8545% | n_bang_slide 16.8545 | lệch +0.00000
+  kiểm dn S1 L3: MdAPE đọc 13.3873% | n_bang_slide 13.3873 | lệch +0.00000
+  O1 dn S1 L1: phủ 79.9% [79.6; 80.0]; rộng 105.0% [98.8; 111.5] (fold 102.3–106.3); 7.20 tỷ/căn 9.64 tỷ [6.78; 7.63]
+  O1 dn S1 L3: phủ 80.0% [79.8; 80.0]; rộng 80.7% [75.8; 85.9] (fold 78.7–81.8); 5.89 tỷ/căn 9.64 tỷ [5.55; 6.22]
+  O1 dn S1 L3 − L1: rộng -24.4 điểm % [-28.9; -19.1]; -1.31 tỷ [-1.63; -0.96]
+  (bootstrap khoảng 2 giây)
+  tercile số tin cùng phường (phần học): ngưỡng 862 / 2277
+  O2 xep_hang_don_vi dn S1 L1: 1847 khu (≥ 3 tin; 1780 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.924 [0.915; 0.932]; nhóm 20% đắt nhất đúng 76.8% [73.1; 79.8]
+  O2 xep_hang_don_vi dn S1 L3: 1847 khu (≥ 3 tin; 1780 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.953 [0.946; 0.959]; nhóm 20% đắt nhất đúng 82.7% [79.9; 85.7]
+  O2 xep_hang_don_vi dn S1 L3 − L1: Spearman +0.029 [+0.023; +0.035]; top 20% +5.9 [+3.3; +9.8]
+  O2 xep_hang_phuong dn S1 L1: 47 khu (≥ 10 tin; 47 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.994 [0.976; 0.998]; nhóm 20% đắt nhất đúng 90.0% [66.7; 100.0]
+  O2 xep_hang_phuong dn S1 L3: 47 khu (≥ 10 tin; 47 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.997 [0.987; 0.999]; nhóm 20% đắt nhất đúng 90.0% [66.7; 100.0]
+  O2 xep_hang_phuong dn S1 L3 − L1: Spearman +0.004 [-0.002; +0.017]; top 20% +0.0 [-18.2; +30.0]
+  [dn S1] xong (10 giây từ đầu bộ)
+  kiểm dn S3_10 L1: MdAPE đọc 21.4029% | n_bang_slide 21.4029 | lệch +0.00000
+  kiểm dn S3_10 L3: MdAPE đọc 18.5632% | n_bang_slide 18.5632 | lệch +0.00000
+  O1 dn S3_10 L1: phủ 79.8% [79.3; 80.0]; rộng 150.2% [137.9; 162.9] (fold 148.6–151.3); 9.94 tỷ/căn 9.64 tỷ [9.23; 10.77]
+  O1 dn S3_10 L3: phủ 79.9% [79.5; 80.0]; rộng 119.8% [112.0; 127.7] (fold 117.6–123.1); 8.16 tỷ/căn 9.64 tỷ [7.68; 8.68]
+  O1 dn S3_10 L3 − L1: rộng -30.3 điểm % [-39.5; -20.2]; -1.77 tỷ [-2.42; -1.21]
+  (bootstrap khoảng 2 giây)
+  tercile số tin cùng phường (phần học): ngưỡng 61 / 165
+  O2 xep_hang_don_vi dn S3_10 L1: 1847 khu (≥ 3 tin; 1780 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.880 [0.867; 0.892]; nhóm 20% đắt nhất đúng 67.0% [63.5; 71.4]
+  O2 xep_hang_don_vi dn S3_10 L3: 1847 khu (≥ 3 tin; 1780 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.916 [0.906; 0.925]; nhóm 20% đắt nhất đúng 76.2% [73.2; 80.0]
+  O2 xep_hang_don_vi dn S3_10 L3 − L1: Spearman +0.037 [+0.028; +0.045]; top 20% +9.2 [+4.8; +13.0]
+  O2 xep_hang_phuong dn S3_10 L1: 47 khu (≥ 10 tin; 47 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.969 [0.916; 0.986]; nhóm 20% đắt nhất đúng 90.0% [60.0; 100.0]
+  O2 xep_hang_phuong dn S3_10 L3: 47 khu (≥ 10 tin; 47 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.984 [0.954; 0.992]; nhóm 20% đắt nhất đúng 80.0% [54.5; 100.0]
+  O2 xep_hang_phuong dn S3_10 L3 − L1: Spearman +0.015 [-0.004; +0.049]; top 20% -10.0 [-27.3; +28.9]
+  [dn S3_10] xong (14 giây từ đầu bộ)
+  kiểm dn S3_02 L1: MdAPE đọc 28.1341% | n_bang_slide 28.1341 | lệch +0.00000
+  kiểm dn S3_02 L3: MdAPE đọc 24.0501% | n_bang_slide 24.0501 | lệch +0.00000
+  O1 dn S3_02 L1: phủ 79.4% [78.7; 79.8]; rộng 236.2% [211.8; 254.7] (fold 231.1–236.9); 13.67 tỷ/căn 9.64 tỷ [12.73; 14.97]
+  O1 dn S3_02 L3: phủ 79.9% [79.5; 80.0]; rộng 175.9% [160.3; 196.2] (fold 171.0–182.1); 10.92 tỷ/căn 9.64 tỷ [10.21; 11.72]
+  O1 dn S3_02 L3 − L1: rộng -60.4 điểm % [-79.9; -33.8]; -2.75 tỷ [-3.81; -1.93]
+  (bootstrap khoảng 2 giây)
+  tercile số tin cùng phường (phần học): ngưỡng 3 / 62
+  O2 xep_hang_don_vi dn S3_02 L1: 1847 khu (≥ 3 tin; 1780 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.716 [0.689; 0.741]; nhóm 20% đắt nhất đúng 52.7% [48.7; 56.9]
+  O2 xep_hang_don_vi dn S3_02 L3: 1847 khu (≥ 3 tin; 1780 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.832 [0.815; 0.848]; nhóm 20% đắt nhất đúng 68.1% [64.8; 72.4]
+  O2 xep_hang_don_vi dn S3_02 L3 − L1: Spearman +0.116 [+0.089; +0.144]; top 20% +15.4 [+11.1; +20.5]
+  O2 xep_hang_phuong dn S3_02 L1: 47 khu (≥ 10 tin; 47 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.895 [0.798; 0.944]; nhóm 20% đắt nhất đúng 60.0% [27.3; 88.9]
+  O2 xep_hang_phuong dn S3_02 L3: 47 khu (≥ 10 tin; 47 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.966 [0.921; 0.981]; nhóm 20% đắt nhất đúng 70.0% [44.4; 100.0]
+  O2 xep_hang_phuong dn S3_02 L3 − L1: Spearman +0.071 [+0.016; +0.147]; top 20% +10.0 [-18.2; +50.0]
+  [dn S3_02] xong (19 giây từ đầu bộ)
+  kiểm dn S2 L1: MdAPE đọc 31.0141% | n_bang_slide 31.0141 | lệch +0.00000
+  kiểm dn S2 L3: MdAPE đọc 15.8855% | n_bang_slide 15.8855 | lệch +0.00000
+  O1 dn S2 L1: phủ 74.2% [59.8; 79.0]; rộng 301.8% [159.2; 412.5] (fold 263.1–383.2); 19.68 tỷ/căn 9.64 tỷ [9.49; 24.80]
+  O1 dn S2 L3: phủ 79.7% [78.3; 80.4]; rộng 95.3% [88.2; 105.7] (fold 89.3–98.4); 6.84 tỷ/căn 9.64 tỷ [6.36; 7.40]
+  O1 dn S2 L3 − L1: rộng -206.5 điểm % [-315.4; -61.7]; -12.83 tỷ [-17.86; -2.76]
+  (bootstrap khoảng 2 giây)
+  bản phụ tercile: không áp dụng ở S2 (phường của tin cần đoán không có tin nào trong phần học → mọi tin có số tin cùng phường = 0)
+  O2 xep_hang_don_vi dn S2 L1: 1847 khu (≥ 3 tin; 47 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.614 [0.364; 0.827]; nhóm 20% đắt nhất đúng 42.2% [24.6; 64.1]
+  O2 xep_hang_don_vi dn S2 L3: 1847 khu (≥ 3 tin; 47 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.933 [0.893; 0.946]; nhóm 20% đắt nhất đúng 78.6% [70.6; 83.9]
+  O2 xep_hang_don_vi dn S2 L3 − L1: Spearman +0.319 [+0.103; +0.559]; top 20% +36.5 [+11.2; +56.5]
+  O2 xep_hang_phuong dn S2 L1: 47 khu (≥ 10 tin; 47 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.849 [0.685; 0.935]; nhóm 20% đắt nhất đúng 70.0% [30.0; 90.0]
+  O2 xep_hang_phuong dn S2 L3: 47 khu (≥ 10 tin; 47 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.980 [0.942; 0.991]; nhóm 20% đắt nhất đúng 80.0% [54.5; 100.0]
+  O2 xep_hang_phuong dn S2 L3 − L1: Spearman +0.131 [+0.037; +0.289]; top 20% +10.0 [-20.0; +63.6]
+  [dn S2] xong (23 giây từ đầu bộ)
+
+[hcm] 256,354 tin phần CV; 6,504 nhóm đơn vị; 6,740 đơn vị; 272 phường; giá cả căn trung vị 8,600 triệu (1 giây)
+  kiểm hcm S0 K1: MdAPE đọc 16.1420% | n_bang_slide 16.142 | lệch +0.00000
+  kiểm hcm S0 K5: MdAPE đọc 15.9277% | n_bang_slide 15.9277 | lệch +0.00000
+  O1 hcm S0 K1: phủ 80.0% [80.0; 80.0]; rộng 103.0% [99.9; 106.5] (fold 102.8–103.4); 6.20 tỷ/căn 8.60 tỷ [6.06; 6.36]
+  O1 hcm S0 K5: phủ 80.0% [80.0; 80.0]; rộng 101.5% [98.3; 104.9] (fold 101.3–101.8); 6.13 tỷ/căn 8.60 tỷ [6.00; 6.29]
+  O1 hcm S0 K5 − K1: rộng -1.5 điểm % [-2.0; -1.1]; -0.07 tỷ [-0.09; -0.04]
+  (bootstrap khoảng 17 giây)
+  tercile số tin cùng phường (phần học): ngưỡng 1005 / 1975
+  O2 xep_hang_don_vi hcm S0 K1: 3748 khu (≥ 3 tin; 3550 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.962 [0.957; 0.966]; nhóm 20% đắt nhất đúng 83.6% [81.9; 85.9]
+  O2 xep_hang_don_vi hcm S0 K5: 3748 khu (≥ 3 tin; 3550 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.964 [0.960; 0.968]; nhóm 20% đắt nhất đúng 84.9% [82.6; 86.7]
+  O2 xep_hang_don_vi hcm S0 K5 − K1: Spearman +0.002 [+0.001; +0.003]; top 20% +1.3 [-0.4; +2.1]
+  O2 xep_hang_phuong hcm S0 K1: 268 khu (≥ 10 tin; 268 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.995 [0.992; 0.997]; nhóm 20% đắt nhất đúng 92.6% [86.8; 98.1]
+  O2 xep_hang_phuong hcm S0 K5: 268 khu (≥ 10 tin; 268 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.996 [0.993; 0.997]; nhóm 20% đắt nhất đúng 92.6% [87.0; 100.0]
+  O2 xep_hang_phuong hcm S0 K5 − K1: Spearman +0.001 [+0.000; +0.002]; top 20% +0.0 [-3.5; +5.8]
+  [hcm S0] xong (23 giây từ đầu bộ)
+  kiểm hcm S2 K1: MdAPE đọc 18.8926% | n_bang_slide 18.8926 | lệch -0.00000
+  kiểm hcm S2 K3: MdAPE đọc 18.0759% | n_bang_slide 18.0759 | lệch -0.00000
+  kiểm hcm S2 K5: MdAPE đọc 17.5344% | n_bang_slide 17.5344 | lệch +0.00000
+  O1 hcm S2 K1: phủ 79.9% [79.7; 80.1]; rộng 132.8% [121.1; 146.8] (fold 130.5–134.6); 7.57 tỷ/căn 8.60 tỷ [7.03; 8.29]
+  O1 hcm S2 K3: phủ 80.0% [79.8; 80.1]; rộng 120.1% [112.0; 129.8] (fold 117.6–122.0); 7.06 tỷ/căn 8.60 tỷ [6.69; 7.46]
+  O1 hcm S2 K5: phủ 80.0% [79.8; 80.1]; rộng 115.5% [107.9; 125.2] (fold 112.9–117.8); 6.79 tỷ/căn 8.60 tỷ [6.45; 7.22]
+  O1 hcm S2 K5 − K1: rộng -17.3 điểm % [-25.0; -11.3]; -0.79 tỷ [-1.23; -0.43]
+  O1 hcm S2 K3 − K1: rộng -12.7 điểm % [-20.8; -6.5]; -0.51 tỷ [-1.01; -0.15]
+  (bootstrap khoảng 22 giây)
+  bản phụ tercile: không áp dụng ở S2 (phường của tin cần đoán không có tin nào trong phần học → mọi tin có số tin cùng phường = 0)
+  O2 xep_hang_don_vi hcm S2 K1: 3748 khu (≥ 3 tin; 268 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.901 [0.868; 0.926]; nhóm 20% đắt nhất đúng 73.1% [66.1; 80.4]
+  O2 xep_hang_don_vi hcm S2 K3: 3748 khu (≥ 3 tin; 268 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.935 [0.920; 0.947]; nhóm 20% đắt nhất đúng 78.7% [74.5; 83.2]
+  O2 xep_hang_don_vi hcm S2 K5: 3748 khu (≥ 3 tin; 268 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.939 [0.924; 0.951]; nhóm 20% đắt nhất đúng 79.6% [75.7; 84.0]
+  O2 xep_hang_don_vi hcm S2 K5 − K1: Spearman +0.039 [+0.018; +0.063]; top 20% +6.5 [+2.1; +12.0]
+  O2 xep_hang_don_vi hcm S2 K3 − K1: Spearman +0.034 [+0.013; +0.058]; top 20% +5.6 [+1.1; +10.6]
+  O2 xep_hang_phuong hcm S2 K1: 268 khu (≥ 10 tin; 268 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.958 [0.936; 0.972]; nhóm 20% đắt nhất đúng 85.2% [75.9; 92.6]
+  O2 xep_hang_phuong hcm S2 K3: 268 khu (≥ 10 tin; 268 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.986 [0.980; 0.989]; nhóm 20% đắt nhất đúng 88.9% [77.8; 94.4]
+  O2 xep_hang_phuong hcm S2 K5: 268 khu (≥ 10 tin; 268 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.987 [0.981; 0.991]; nhóm 20% đắt nhất đúng 88.9% [79.6; 94.4]
+  O2 xep_hang_phuong hcm S2 K5 − K1: Spearman +0.029 [+0.016; +0.048]; top 20% +3.7 [-3.8; +11.6]
+  O2 xep_hang_phuong hcm S2 K3 − K1: Spearman +0.028 [+0.014; +0.047]; top 20% +3.7 [-7.0; +11.6]
+  [hcm S2] xong (52 giây từ đầu bộ)
+
+[hn] 227,281 tin phần CV; 4,576 nhóm đơn vị; 4,953 đơn vị; 494 phường; giá cả căn trung vị 13,400 triệu (1 giây)
+  kiểm hn S0 K1: MdAPE đọc 15.8524% | n_bang_slide 15.8524 | lệch +0.00000
+  kiểm hn S0 K5: MdAPE đọc 15.6656% | n_bang_slide 15.6656 | lệch +0.00000
+  O1 hn S0 K1: phủ 80.0% [80.0; 80.0]; rộng 91.4% [89.2; 93.4] (fold 90.9–91.5); 8.92 tỷ/căn 13.40 tỷ [8.76; 9.07]
+  O1 hn S0 K5: phủ 80.0% [80.0; 80.0]; rộng 90.0% [87.9; 91.9] (fold 89.5–90.2); 8.81 tỷ/căn 13.40 tỷ [8.65; 8.96]
+  O1 hn S0 K5 − K1: rộng -1.5 điểm % [-1.8; -1.1]; -0.11 tỷ [-0.14; -0.08]
+  (bootstrap khoảng 13 giây)
+  tercile số tin cùng phường (phần học): ngưỡng 922 / 1749
+  O2 xep_hang_don_vi hn S0 K1: 2949 khu (≥ 3 tin; 2613 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.973 [0.969; 0.977]; nhóm 20% đắt nhất đúng 88.5% [86.0; 90.0]
+  O2 xep_hang_don_vi hn S0 K5: 2949 khu (≥ 3 tin; 2613 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.975 [0.971; 0.978]; nhóm 20% đắt nhất đúng 87.8% [85.6; 89.7]
+  O2 xep_hang_don_vi hn S0 K5 − K1: Spearman +0.002 [+0.001; +0.003]; top 20% -0.7 [-1.6; +1.0]
+  O2 xep_hang_phuong hn S0 K1: 376 khu (≥ 10 tin; 376 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.996 [0.994; 0.997]; nhóm 20% đắt nhất đúng 96.1% [90.8; 98.7]
+  O2 xep_hang_phuong hn S0 K5: 376 khu (≥ 10 tin; 376 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.997 [0.995; 0.997]; nhóm 20% đắt nhất đúng 97.4% [92.2; 100.0]
+  O2 xep_hang_phuong hn S0 K5 − K1: Spearman +0.000 [+0.000; +0.001]; top 20% +1.3 [-1.4; +4.1]
+  [hn S0] xong (19 giây từ đầu bộ)
+  kiểm hn S2 K1: MdAPE đọc 19.3826% | n_bang_slide 19.3826 | lệch +0.00000
+  kiểm hn S2 K3: MdAPE đọc 18.2117% | n_bang_slide 18.2117 | lệch +0.00000
+  kiểm hn S2 K5: MdAPE đọc 17.9061% | n_bang_slide 17.9061 | lệch +0.00000
+  O1 hn S2 K1: phủ 80.0% [79.8; 80.1]; rộng 120.4% [114.9; 128.7] (fold 119.0–123.9); 11.15 tỷ/căn 13.40 tỷ [10.64; 11.86]
+  O1 hn S2 K3: phủ 80.0% [79.8; 80.1]; rộng 110.5% [105.5; 117.0] (fold 109.3–113.0); 10.48 tỷ/căn 13.40 tỷ [10.03; 11.08]
+  O1 hn S2 K5: phủ 80.0% [79.9; 80.1]; rộng 107.9% [103.6; 113.9] (fold 106.4–109.9); 10.27 tỷ/căn 13.40 tỷ [9.89; 10.85]
+  O1 hn S2 K5 − K1: rộng -12.6 điểm % [-19.3; -7.3]; -0.87 tỷ [-1.48; -0.36]
+  O1 hn S2 K3 − K1: rộng -9.9 điểm % [-16.5; -4.6]; -0.66 tỷ [-1.34; -0.11]
+  (bootstrap khoảng 20 giây)
+  bản phụ tercile: không áp dụng ở S2 (phường của tin cần đoán không có tin nào trong phần học → mọi tin có số tin cùng phường = 0)
+  O2 xep_hang_don_vi hn S2 K1: 2949 khu (≥ 3 tin; 430 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.937 [0.921; 0.951]; nhóm 20% đắt nhất đúng 82.2% [77.2; 85.9]
+  O2 xep_hang_don_vi hn S2 K3: 2949 khu (≥ 3 tin; 430 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.939 [0.917; 0.956]; nhóm 20% đắt nhất đúng 81.5% [77.4; 85.2]
+  O2 xep_hang_don_vi hn S2 K5: 2949 khu (≥ 3 tin; 430 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.943 [0.924; 0.959]; nhóm 20% đắt nhất đúng 81.7% [77.5; 85.2]
+  O2 xep_hang_don_vi hn S2 K5 − K1: Spearman +0.006 [-0.010; +0.016]; top 20% -0.5 [-3.3; +2.2]
+  O2 xep_hang_don_vi hn S2 K3 − K1: Spearman +0.001 [-0.017; +0.013]; top 20% -0.7 [-3.8; +2.0]
+  O2 xep_hang_phuong hn S2 K1: 376 khu (≥ 10 tin; 376 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.970 [0.961; 0.976]; nhóm 20% đắt nhất đúng 86.8% [76.3; 92.1]
+  O2 xep_hang_phuong hn S2 K3: 376 khu (≥ 10 tin; 376 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.975 [0.966; 0.982]; nhóm 20% đắt nhất đúng 88.2% [81.6; 93.4]
+  O2 xep_hang_phuong hn S2 K5: 376 khu (≥ 10 tin; 376 nhóm bootstrap; khu thuộc > 1 nhóm: 0); Spearman 0.980 [0.972; 0.985]; nhóm 20% đắt nhất đúng 89.5% [81.8; 94.7]
+  O2 xep_hang_phuong hn S2 K5 − K1: Spearman +0.010 [+0.004; +0.015]; top 20% +2.6 [-3.9; +11.8]
+  O2 xep_hang_phuong hn S2 K3 − K1: Spearman +0.005 [-0.003; +0.013]; top 20% +1.3 [-5.3; +11.6]
+  [hn S2] xong (44 giây từ đầu bộ)
+
+Ghi o_bang.csv (93 dòng), o_kiem_mdape.csv (20 dòng), o_khoang_tercile.csv (36 dòng). Lệch MdAPE lớn nhất: 0.00000 điểm %. Xong o1.

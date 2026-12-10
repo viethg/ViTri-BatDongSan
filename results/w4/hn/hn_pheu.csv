@@ -1,0 +1,9 @@
+﻿buoc,quy_tac,truoc,sau,bi_loai,pct_loai,pct_con_so_voi_ban_dau
+0,Toàn bộ Hà Nội,1140542,1140542,0,0.0,100.0
+1,Loại tin có tên bắt đầu bằng 'cho thuê',1140542,1140471,71,0.01,99.99
+2,"Giữ Đất, Nhà, Biệt thự/Nhà liền kề, Shophouse",1140471,836895,303576,26.62,73.38
+3,Giá > 0 và diện tích > 0,836895,778152,58743,7.02,68.23
+4,"Có đủ tên đường, phường và quận; loại tin nhiễu sai thành phố",778152,514873,263279,33.83,45.14
+5,Giá/m² trong [0.5; 1500] triệu/m²,514873,514278,595,0.12,45.09
+6,Cờ diện tích sàn (chỉ gắn cờ),514278,514278,0,0.0,45.09
+7,"Khử trùng lặp, quy tắc A, khóa thuộc tính có quận (giữ tin mới nhất)",514278,268739,245539,47.74,23.56

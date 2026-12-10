@@ -1,0 +1,17 @@
+{
+ "kb": "S1",
+ "nhan": "h2_xao",
+ "fold": 0,
+ "bien_the": [
+  "day_du",
+  "chi_2000"
+ ],
+ "so_cum": {
+  "day_du": null,
+  "chi_2000": 200
+ },
+ "alpha": 3.0,
+ "xao": true,
+ "chon_cum": "lồng trong fold ngoài",
+ "git": "affab83b5b2418dc960b6ab4429ab3fb801f2c55+sua_chua_commit"
+}

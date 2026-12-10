@@ -1,0 +1,19 @@
+﻿tinh,bien,so_tin_co_gia_tri,so_du_an_co_2_tin_khac_gia_tri,mau
+Hà Nội,tang_so (LLM; tin có số),1829,185,39371
+Hà Nội,tang_nhom (chỉ DeepSeek; tin có nhóm),234,16,410
+Hà Nội,can_goc = 1 (regex),5584,305,39371
+Hà Nội,view_dep = 1 (llm),1867,202,39371
+Hà Nội,"view_dep = 1 (regex, tham khảo)",3557,214,39371
+Hà Nội,"view_dep = 1 (LLM, tham khảo; chỉ tin đã đọc)",1867,199,13087
+Hồ Chí Minh,tang_so (LLM; tin có số),0,0,31787
+Hồ Chí Minh,tang_nhom (chỉ DeepSeek; tin có nhóm),0,0,0
+Hồ Chí Minh,can_goc = 1 (regex),3209,247,31787
+Hồ Chí Minh,view_dep = 1 (llm),0,0,31787
+Hồ Chí Minh,"view_dep = 1 (regex, tham khảo)",3584,149,31787
+Hồ Chí Minh,"view_dep = 1 (LLM, tham khảo; chỉ tin đã đọc)",0,0,0
+chung,tang_so (LLM; tin có số),1829,185,71158
+chung,tang_nhom (chỉ DeepSeek; tin có nhóm),234,16,410
+chung,can_goc = 1 (regex),8793,552,71158
+chung,view_dep = 1 (llm),1867,202,71158
+chung,"view_dep = 1 (regex, tham khảo)",7141,363,71158
+chung,"view_dep = 1 (LLM, tham khảo; chỉ tin đã đọc)",1867,199,13087

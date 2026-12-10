@@ -1,0 +1,5 @@
+
+===== 2026-12-05 22:48 | V8_s43 (fold_don_vi_s43, mức học 100%) | thử=False | pid 15392 =====
+v8: R² 0.8627 | MdAPE 12.85% (306 giây)
+v8nn: R² 0.8650 | MdAPE 12.74% (298 giây)
+Xong V8_s43 (10.2 phút)

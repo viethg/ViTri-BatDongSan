@@ -1,0 +1,35 @@
+{
+ "tong": "xong",
+ "pid": 11144,
+ "lenh_chay_lai": [
+  "src/geo/q0_chay.py"
+ ],
+ "q1_dac_trung": {
+  "trang_thai": "bo_qua_da_co"
+ },
+ "q1_mo_hinh": {
+  "trang_thai": "bo_qua_da_co"
+ },
+ "q2_tang": {
+  "trang_thai": "xong",
+  "ma_thoat": 0,
+  "giay": 69,
+  "luc": "2026-12-06 23:34:48"
+ },
+ "ghi_chu": "q3_cham lỗi sau khi đã dự đoán và ghi file; chỉ số tính bằng q3b_chi_so.py từ dự đoán đã ghi",
+ "q3_cham": {
+  "trang_thai": "loi",
+  "ma_thoat": 1,
+  "giay": 16,
+  "luc": "2026-12-06 23:35:04"
+ },
+ "q9_tong_hop": {
+  "trang_thai": "xong",
+  "ma_thoat": 0,
+  "giay": 38,
+  "luc": "2026-12-06 23:35:43"
+ },
+ "buoc_loi": [
+  "q3_cham"
+ ]
+}

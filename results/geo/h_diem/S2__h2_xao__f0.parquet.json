@@ -1,0 +1,25 @@
+{
+ "kb": "S2",
+ "nhan": "h2_xao",
+ "fold": 0,
+ "bien_the": [
+  "bo_vi_mo",
+  "bo_cau_truc",
+  "bo_phap_ly",
+  "bo_tinh_trang",
+  "bo_tiep_thi",
+  "bo_khac"
+ ],
+ "so_cum": {
+  "bo_vi_mo": 277,
+  "bo_cau_truc": 165,
+  "bo_phap_ly": 50,
+  "bo_tinh_trang": 15,
+  "bo_tiep_thi": 159,
+  "bo_khac": 619
+ },
+ "alpha": 3.0,
+ "xao": true,
+ "chon_cum": "lồng trong fold ngoài",
+ "git": "affab83b5b2418dc960b6ab4429ab3fb801f2c55+sua_chua_commit"
+}

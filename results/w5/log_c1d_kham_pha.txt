@@ -1,0 +1,78 @@
+===== w5 kiểm chứng đợt 1 — phần kham_pha (2026-12-04 22:09) =====
+  cấu hình results/w5/c1d_cau_hinh_dot1.json md5 e70e4475af997f9fc2c9ba9c4bd152f6 (da_khoa = False); script md5 88b79ea9db2b7c2c6ac7c4427db9ddab; lib md5 28cbad80ead53ba3002b0cb164517c27
+  Mẫu: 72,101 tin phần kham_pha có dự án; {'Hà Nội': 369, 'Hồ Chí Minh': 340} dự án; 633 khu; đã đọc LLM {'Hà Nội': 16080, 'Hồ Chí Minh': 10835}; nhieu_can 2,239; tin có tang_so 3,655
+  30 lượt mô hình cấp căn + L0 (2 tỉnh) + nhóm B; mỗi lượt 1000 lần bootstrap (theo khu, phân tầng tỉnh, seed 42); 6 tiến trình
+  xong 687 s
+
+--- L0 (mô tả): % phương sai y, đã trừ phần ảo do nhóm ít tin ---
+  Hà Nội      : quận 26.9, phường 8.7, dự án 16.1, trong dự án 48.3 → giữa dự án (gồm quận, phường) 51.7%
+  Hồ Chí Minh : quận 40.7, phường 25.2, dự án 12.1, trong dự án 22.0 → giữa dự án (gồm quận, phường) 78.0%
+
+--- Kết luận (8 giả thuyết quyết định, Holm; dòng 'chung') ---
+  B1   quyet_dinh xa trung tâm rẻ dần (dốc 0–15 km, % mỗi km)                  - |   -6.13 [  -7.87;   -5.09] | p 0.002 hạng 2.0 p_Holm 0.016 KTC hc [-8.335; -4.706] → xác nhận
+  B2   quyet_dinh ga metro trong 800 m                                         + |   +4.06 [  -4.98;  +13.08] | p 0.3437 hạng 8.0 p_Holm 0.6354 KTC hc [-4.976; 13.077] → không đủ dữ liệu
+  B8   quyet_dinh mặt nước / công viên lớn trong 500 m                         + |   +3.33 [  -3.00;   +8.94] | p 0.3177 hạng 7.0 p_Holm 0.6354 KTC hc [-3.521; 10.048] → không đủ dữ liệu
+  B9   quyet_dinh trung tâm thương mại trong 1 km (định nghĩa sửa ở điểm 430)  + |   +4.85 [  -2.10;  +11.48] | p 0.2098 hạng 6.0 p_Holm 0.6294 KTC hc [-3.018; 13.061] → không đủ dữ liệu
+  B10  quyet_dinh nghĩa trang / bãi rác / khu công nghiệp trong 500 m          - |   -7.44 [ -12.30;   -3.18] | p 0.01 hạng 4.0 p_Holm 0.05 KTC hc [-13.275; -0.136] → xác nhận
+  A1   quyet_dinh tầng cao đắt hơn (% mỗi tầng, tuyến tính)                    + |   +0.25 [  +0.14;   +0.40] | p 0.002 hạng 1.0 p_Holm 0.016 KTC hc [0.091; 0.491] → xác nhận
+  A3   quyet_dinh ban công Tây + Tây Nam so với Đông Nam + Nam (như 1a, mọi ti - |   +1.63 [  +0.68;   +2.62] | p 0.006 hạng 3.0 p_Holm 0.036 KTC hc [0.383; 2.775] → ngược chiều
+  A4   phu        view mặt nước / công viên (LLM; xuống phụ theo luật điểm 432 + |   +4.58 [  +3.44;   +5.73] | p 0.002 hạng nan p_Holm nan KTC hc [3.436; 5.727] → (phụ) xác nhận
+  A5   quyet_dinh căn góc (regex, mọi tin)                                     + |   +0.86 [  +0.17;   +1.65] | p 0.018 hạng 5.0 p_Holm 0.0719 KTC hc [-0.012; 1.911] → không đủ dữ liệu
+
+--- Chi tiết theo tỉnh và phép phụ ---
+  B1    Hà Nội       xa trung tâm rẻ dần (dốc 0–15 km, % mỗi km)                   :   -4.18 [  -5.35;   -3.37] % mỗi km | tin 39,693, dự án 264
+  B1    Hồ Chí Minh  xa trung tâm rẻ dần (dốc 0–15 km, % mỗi km)                   :   -7.56 [ -11.40;   -5.95] % mỗi km | tin 31,076, dự án 219
+  B1    chung        xa trung tâm rẻ dần (dốc 0–15 km, % mỗi km)                   :   -6.13 [  -7.87;   -5.09] % mỗi km | tin 70,769, dự án 483
+  B2    Hà Nội       ga metro trong 800 m                                          :   +0.17 [  -7.04;   +7.03] % | tin 24,742, dự án 175, dự án biến = 1 / 0: 45 / 130
+  B2    Hồ Chí Minh  ga metro trong 800 m                                          :  +18.74 [ -10.65;  +61.76] % | tin 17,358, dự án 137, dự án biến = 1 / 0: 12 / 125
+  B2    chung        ga metro trong 800 m                                          :   +4.06 [  -4.98;  +13.08] % | tin 42,100, dự án 312, dự án biến = 1 / 0: 57 / 255
+  B8    Hà Nội       mặt nước / công viên lớn trong 500 m                          :   +1.73 [  -4.97;   +8.84] % | tin 24,742, dự án 175, dự án biến = 1 / 0: 117 / 58
+  B8    Hồ Chí Minh  mặt nước / công viên lớn trong 500 m                          :   +8.46 [  -2.56;  +19.18] % | tin 17,358, dự án 137, dự án biến = 1 / 0: 99 / 38
+  B8    chung        mặt nước / công viên lớn trong 500 m                          :   +3.33 [  -3.00;   +8.94] % | tin 42,100, dự án 312, dự án biến = 1 / 0: 216 / 96
+  B9    Hà Nội       trung tâm thương mại trong 1 km (định nghĩa sửa ở điểm 430)   :   +7.46 [  +1.07;  +13.55] % | tin 24,742, dự án 175, dự án biến = 1 / 0: 86 / 89
+  B9    Hồ Chí Minh  trung tâm thương mại trong 1 km (định nghĩa sửa ở điểm 430)   :   -1.97 [ -15.72;  +14.85] % | tin 17,358, dự án 137, dự án biến = 1 / 0: 45 / 92
+  B9    chung        trung tâm thương mại trong 1 km (định nghĩa sửa ở điểm 430)   :   +4.85 [  -2.10;  +11.48] % | tin 42,100, dự án 312, dự án biến = 1 / 0: 131 / 181
+  B10   Hà Nội       nghĩa trang / bãi rác / khu công nghiệp trong 500 m           :   -6.01 [ -11.53;   -1.08] % | tin 24,742, dự án 175, dự án biến = 1 / 0: 93 / 82
+  B10   Hồ Chí Minh  nghĩa trang / bãi rác / khu công nghiệp trong 500 m           :  -11.05 [ -21.00;   +1.32] % | tin 17,358, dự án 137, dự án biến = 1 / 0: 20 / 117
+  B10   chung        nghĩa trang / bãi rác / khu công nghiệp trong 500 m           :   -7.44 [ -12.30;   -3.18] % | tin 42,100, dự án 312, dự án biến = 1 / 0: 113 / 199
+  A1    Hà Nội       tầng cao đắt hơn (% mỗi tầng, tuyến tính)                     :   +0.21 [  +0.11;   +0.38] % mỗi tầng | tin 2,085, dự án 250, có biến đổi 190
+  A1    Hồ Chí Minh  tầng cao đắt hơn (% mỗi tầng, tuyến tính)                     :   +0.30 [  +0.07;   +0.75] % mỗi tầng | tin 1,570, dự án 225, có biến đổi 161
+  A1    chung        tầng cao đắt hơn (% mỗi tầng, tuyến tính)                     :   +0.25 [  +0.14;   +0.40] % mỗi tầng | tin 3,655, dự án 475, có biến đổi 351
+  A3    Hà Nội       ban công Tây + Tây Nam so với Đông Nam + Nam (như 1a, mọi tin):   +1.44 [  +0.34;   +2.49] % | tin 40,314, dự án 369
+  A3    Hồ Chí Minh  ban công Tây + Tây Nam so với Đông Nam + Nam (như 1a, mọi tin):   +1.29 [  -0.50;   +3.33] % | tin 31,787, dự án 340
+  A3    chung        ban công Tây + Tây Nam so với Đông Nam + Nam (như 1a, mọi tin):   +1.63 [  +0.68;   +2.62] % | tin 72,101, dự án 709
+  A4    Hà Nội       view mặt nước / công viên (LLM; xuống phụ theo luật điểm 432) :   +2.01 [  +0.95;   +3.18] % | tin 39,271, dự án 369, có biến đổi 210
+  A4    Hồ Chí Minh  view mặt nước / công viên (LLM; xuống phụ theo luật điểm 432) :   +6.69 [  +5.16;   +8.38] % | tin 30,591, dự án 338, có biến đổi 129
+  A4    chung        view mặt nước / công viên (LLM; xuống phụ theo luật điểm 432) :   +4.58 [  +3.44;   +5.73] % | tin 69,862, dự án 707, có biến đổi 339
+  A5    Hà Nội       căn góc (regex, mọi tin)                                      :   +0.03 [  -0.63;   +0.79] % | tin 39,271, dự án 369, có biến đổi 304
+  A5    Hồ Chí Minh  căn góc (regex, mọi tin)                                      :   +2.74 [  +1.32;   +4.31] % | tin 30,591, dự án 338, có biến đổi 246
+  A5    chung        căn góc (regex, mọi tin)                                      :   +0.86 [  +0.17;   +1.65] % | tin 69,862, dự án 707, có biến đổi 550
+  A1    Hà Nội       cờ tầng ≤ 3 so với > 3                                        :   -1.90 [  -5.74;   +3.17] % | tin 2,085, dự án 250, có biến đổi 78
+  A1    Hồ Chí Minh  cờ tầng ≤ 3 so với > 3                                        :   -3.57 [  -8.58;   +1.85] % | tin 1,570, dự án 225, có biến đổi 69
+  A1    chung        cờ tầng ≤ 3 so với > 3                                        :   -2.69 [  -5.66;   +0.66] % | tin 3,655, dự án 475, có biến đổi 147
+  A1    Hà Nội       gãy khúc tại tầng 20: dốc tầng 1–20                           :   +0.16 [  -0.04;   +0.36] % mỗi tầng | tin 2,085, dự án 250, có biến đổi 185
+  A1    Hồ Chí Minh  gãy khúc tại tầng 20: dốc tầng 1–20                           :   +0.35 [  +0.05;   +0.84] % mỗi tầng | tin 1,570, dự án 225, có biến đổi 159
+  A1    chung        gãy khúc tại tầng 20: dốc tầng 1–20                           :   +0.24 [  +0.07;   +0.43] % mỗi tầng | tin 3,655, dự án 475, có biến đổi 344
+  A1    Hà Nội       gãy khúc tại tầng 20: dốc trên tầng 20                        :   +0.29 [  +0.14;   +0.60] % mỗi tầng | tin 2,085, dự án 250, có biến đổi 107
+  A1    Hồ Chí Minh  gãy khúc tại tầng 20: dốc trên tầng 20                        :   +0.20 [  -0.32;   +1.51] % mỗi tầng | tin 1,570, dự án 225, có biến đổi 56
+  A1    chung        gãy khúc tại tầng 20: dốc trên tầng 20                        :   +0.26 [  +0.06;   +0.59] % mỗi tầng | tin 3,655, dự án 475, có biến đổi 163
+  A2    Hà Nội       tầng 4, 13, 14 (kiểm soát tang_so)                            :   -1.62 [  -4.16;   +1.47] % | tin 2,085, dự án 250, có biến đổi 46
+  A2    Hồ Chí Minh  tầng 4, 13, 14 (kiểm soát tang_so)                            :   +4.26 [  -1.53;   +9.66] % | tin 1,570, dự án 225, có biến đổi 48
+  A2    chung        tầng 4, 13, 14 (kiểm soát tang_so)                            :   +1.35 [  -2.01;   +5.00] % | tin 3,655, dự án 475, có biến đổi 94
+  A3    Hà Nội       cơ chế: A3 có kiểm soát view_dep + căn góc                    :   +1.26 [  +0.18;   +2.29] % | tin 39,271, dự án 369, có biến đổi 210
+  A3    Hồ Chí Minh  cơ chế: A3 có kiểm soát view_dep + căn góc                    :   +1.40 [  -0.35;   +3.41] % | tin 30,591, dự án 338, có biến đổi 129
+  A3    chung        cơ chế: A3 có kiểm soát view_dep + căn góc                    :   +1.51 [  +0.60;   +2.43] % | tin 69,862, dự án 707, có biến đổi 339
+  A4    Hà Nội       view_dep chỉ trên tin đã đọc LLM                              :   +2.18 [  +0.89;   +3.65] % | tin 15,037, dự án 338, có biến đổi 207
+  A4    Hồ Chí Minh  view_dep chỉ trên tin đã đọc LLM                              :   +6.21 [  +4.65;   +8.08] % | tin 9,639, dự án 293, có biến đổi 126
+  A4    chung        view_dep chỉ trên tin đã đọc LLM                              :   +4.26 [  +3.06;   +5.61] % | tin 24,676, dự án 631, có biến đổi 333
+  CHUNG Hà Nội       đo chung A1 + A3 + A4 + A5 (tin có tang_so): tang_so          :   +0.21 [  +0.11;   +0.39] % mỗi tầng | tin 2,085, dự án 250, có biến đổi 190
+  CHUNG Hồ Chí Minh  đo chung A1 + A3 + A4 + A5 (tin có tang_so): tang_so          :   +0.29 [  +0.07;   +0.71] % mỗi tầng | tin 1,570, dự án 225, có biến đổi 161
+  CHUNG chung        đo chung A1 + A3 + A4 + A5 (tin có tang_so): tang_so          :   +0.24 [  +0.14;   +0.40] % mỗi tầng | tin 3,655, dự án 475, có biến đổi 351
+  CHUNG Hà Nội       đo chung A3 + A4 + A5 (mọi tin): view_dep                     :   +2.07 [  +1.00;   +3.21] % | tin 39,271, dự án 369, có biến đổi 210
+  CHUNG Hồ Chí Minh  đo chung A3 + A4 + A5 (mọi tin): view_dep                     :   +6.28 [  +4.80;   +7.92] % | tin 30,591, dự án 338, có biến đổi 129
+  CHUNG chung        đo chung A3 + A4 + A5 (mọi tin): view_dep                     :   +4.49 [  +3.33;   +5.66] % | tin 69,862, dự án 707, có biến đổi 339
+  CHUNG Hà Nội       đo chung A3 + A4 + A5 (mọi tin): căn góc                      :   -0.06 [  -0.71;   +0.70] % | tin 39,271, dự án 369, có biến đổi 304
+  CHUNG Hồ Chí Minh  đo chung A3 + A4 + A5 (mọi tin): căn góc                      :   +2.06 [  +0.60;   +3.67] % | tin 30,591, dự án 338, có biến đổi 246
+  CHUNG chung        đo chung A3 + A4 + A5 (mọi tin): căn góc                      :   +0.61 [  -0.11;   +1.44] % | tin 69,862, dự án 707, có biến đổi 550
+
+  Ghi results/w5/c1d_ket_luan_kham_pha.csv md5 ee7977943a1b46d1d7c74eb380fac5d9; results/w5/c1d_chi_tiet_kham_pha.csv md5 4979f3d8e250b3d984c6e1bcdda08382; tổng 688 s

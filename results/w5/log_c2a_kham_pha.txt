@@ -1,0 +1,153 @@
+===== w5 đợt 2 mục 2: khám phá — chỉ kham_pha (2026-12-04 23:45); 1000 lần bootstrap theo khu, seed 42 =====
+  script md5 d1ef2defc8840f780b7c506fbe4e9a4d; do_dot2_lib md5 1c2345dd4ad565b09b7cec0442480d85; do_dot1_lib md5 28cbad80ead53ba3002b0cb164517c27; c2a_bien_du_an.csv md5 7926630e5ce2f7346ff5f4c34d0da8b9
+  Mẫu: 72,101 tin kham_pha có dự án; {'Hà Nội': 369, 'Hồ Chí Minh': 340} dự án; 633 khu. Không lọc nhieu_can (đợt 2 không dùng LLM).
+  30 lượt cấp căn + 1 lượt giữa dự án (14 đặc tả); 6 tiến trình
+  xong 864 s
+
+--- Bảng hiệu ứng (KTC 95%) ---
+  A6     Hà Nội       (a) diện tích, không phòng ngủ                       diện tích gấp đôi                       :   -5.73 [  -7.76;   -3.46] | tin 40,314, dự án 369, dự án có cả hai nhóm 342
+  A6     Hồ Chí Minh  (a) diện tích, không phòng ngủ                       diện tích gấp đôi                       :   -3.20 [  -7.01;   +1.00] | tin 31,787, dự án 340, dự án có cả hai nhóm 299
+  A6     chung        (a) diện tích, không phòng ngủ                       diện tích gấp đôi                       :   -4.51 [  -6.66;   -2.07] | tin 72,101, dự án 709, dự án có cả hai nhóm 641
+  A6     Hà Nội       (b) diện tích, có phòng ngủ                          diện tích gấp đôi                       :   -7.51 [ -10.09;   -4.49] | tin 40,314, dự án 369, dự án có cả hai nhóm 342
+  A6     Hồ Chí Minh  (b) diện tích, có phòng ngủ                          diện tích gấp đôi                       :   -8.45 [ -14.09;   -3.50] | tin 31,787, dự án 340, dự án có cả hai nhóm 299
+  A6     chung        (b) diện tích, có phòng ngủ                          diện tích gấp đôi                       :   -7.66 [ -10.87;   -4.86] | tin 72,101, dự án 709, dự án có cả hai nhóm 641
+  A6     Hà Nội       (c) đường cong spline 4 nút, không phòng ngủ         hệ số tuyến tính (không đọc riêng)      :   -8.72 [ -12.29;   +0.38] | tin 40,314, dự án 369, dự án có cả hai nhóm 342
+  A6     Hồ Chí Minh  (c) đường cong spline 4 nút, không phòng ngủ         hệ số tuyến tính (không đọc riêng)      :  -21.06 [ -26.05;  -17.80] | tin 31,787, dự án 340, dự án có cả hai nhóm 299
+  A6     chung        (c) đường cong spline 4 nút, không phòng ngủ         hệ số tuyến tính (không đọc riêng)      :  -14.39 [ -17.35;  -11.29] | tin 72,101, dự án 709, dự án có cả hai nhóm 641
+  A8     Hà Nội       đầy đủ + cao cấp so với thô + cơ bản                 đầy đủ + cao cấp                        :   +0.97 [  -0.48;   +2.48] | tin 40,314, dự án 369, dự án có cả hai nhóm 278
+  A8     Hà Nội       đầy đủ + cao cấp so với thô + cơ bản                 không rõ (cờ)                           :   +0.24 [  -1.07;   +1.57] | tin 40,314, dự án 369, dự án có cả hai nhóm 325
+  A8     Hồ Chí Minh  đầy đủ + cao cấp so với thô + cơ bản                 đầy đủ + cao cấp                        :   +2.21 [  +0.73;   +4.38] | tin 31,787, dự án 340, dự án có cả hai nhóm 246
+  A8     Hồ Chí Minh  đầy đủ + cao cấp so với thô + cơ bản                 không rõ (cờ)                           :   +4.39 [  +2.83;   +6.77] | tin 31,787, dự án 340, dự án có cả hai nhóm 282
+  A8     chung        đầy đủ + cao cấp so với thô + cơ bản                 đầy đủ + cao cấp                        :   +1.80 [  +0.73;   +2.95] | tin 72,101, dự án 709, dự án có cả hai nhóm 524
+  A8     chung        đầy đủ + cao cấp so với thô + cơ bản                 không rõ (cờ)                           :   +2.40 [  +1.39;   +3.50] | tin 72,101, dự án 709, dự án có cả hai nhóm 607
+  A8     Hà Nội       từng mức, mốc cơ bản                                 thô                                     :   -6.24 [ -19.07;   +3.75] | tin 40,314, dự án 369, dự án có cả hai nhóm 63
+  A8     Hà Nội       từng mức, mốc cơ bản                                 đầy đủ                                  :   +0.52 [  -0.70;   +1.54] | tin 40,314, dự án 369, dự án có cả hai nhóm 274
+  A8     Hà Nội       từng mức, mốc cơ bản                                 cao cấp                                 :   +1.56 [  -0.10;   +2.97] | tin 40,314, dự án 369, dự án có cả hai nhóm 236
+  A8     Hà Nội       từng mức, mốc cơ bản                                 không rõ (cờ)                           :   -0.09 [  -1.24;   +0.87] | tin 40,314, dự án 369, dự án có cả hai nhóm 325
+  A8     Hồ Chí Minh  từng mức, mốc cơ bản                                 thô                                     :   +5.09 [  +1.51;   +8.87] | tin 31,787, dự án 340, dự án có cả hai nhóm 99
+  A8     Hồ Chí Minh  từng mức, mốc cơ bản                                 đầy đủ                                  :   +2.27 [  +0.57;   +4.56] | tin 31,787, dự án 340, dự án có cả hai nhóm 237
+  A8     Hồ Chí Minh  từng mức, mốc cơ bản                                 cao cấp                                 :   +4.24 [  +2.05;   +6.96] | tin 31,787, dự án 340, dự án có cả hai nhóm 201
+  A8     Hồ Chí Minh  từng mức, mốc cơ bản                                 không rõ (cờ)                           :   +4.85 [  +3.12;   +7.31] | tin 31,787, dự án 340, dự án có cả hai nhóm 282
+  A8     chung        từng mức, mốc cơ bản                                 thô                                     :   +0.58 [  -5.61;   +5.06] | tin 72,101, dự án 709, dự án có cả hai nhóm 162
+  A8     chung        từng mức, mốc cơ bản                                 đầy đủ                                  :   +1.63 [  +0.63;   +2.70] | tin 72,101, dự án 709, dự án có cả hai nhóm 511
+  A8     chung        từng mức, mốc cơ bản                                 cao cấp                                 :   +2.89 [  +1.60;   +4.37] | tin 72,101, dự án 709, dự án có cả hai nhóm 437
+  A8     chung        từng mức, mốc cơ bản                                 không rõ (cờ)                           :   +2.41 [  +1.46;   +3.53] | tin 72,101, dự án 709, dự án có cả hai nhóm 607
+  A9     Hà Nội       có sổ so với HĐMB + chờ sổ                           có sổ                                   :   +3.48 [  -0.12;   +9.42] | tin 40,314, dự án 369, dự án có cả hai nhóm 105
+  A9     Hà Nội       có sổ so với HĐMB + chờ sổ                           không rõ (cờ)                           :   +2.63 [  -0.07;   +8.02] | tin 40,314, dự án 369, dự án có cả hai nhóm 328
+  A9     Hồ Chí Minh  có sổ so với HĐMB + chờ sổ                           có sổ                                   :   -1.16 [  -3.23;   +0.48] | tin 31,787, dự án 340, dự án có cả hai nhóm 115
+  A9     Hồ Chí Minh  có sổ so với HĐMB + chờ sổ                           không rõ (cờ)                           :   -1.24 [  -2.95;   +0.11] | tin 31,787, dự án 340, dự án có cả hai nhóm 277
+  A9     chung        có sổ so với HĐMB + chờ sổ                           có sổ                                   :   +0.96 [  -0.90;   +3.10] | tin 72,101, dự án 709, dự án có cả hai nhóm 220
+  A9     chung        có sổ so với HĐMB + chờ sổ                           không rõ (cờ)                           :   +0.34 [  -1.14;   +1.96] | tin 72,101, dự án 709, dự án có cả hai nhóm 605
+  A10    Hà Nội       chủ đầu tư so với bán lại, bỏ quang_cao              chủ đầu tư                              :   +0.26 [  -1.53;   +2.04] | tin 40,314, dự án 369, dự án có cả hai nhóm 179
+  A10    Hà Nội       chủ đầu tư so với bán lại, bỏ quang_cao              không rõ (cờ)                           :   +1.95 [  +1.08;   +2.61] | tin 40,314, dự án 369, dự án có cả hai nhóm 334
+  A10    Hồ Chí Minh  chủ đầu tư so với bán lại, bỏ quang_cao              chủ đầu tư                              :   +4.51 [  +2.74;   +7.51] | tin 31,787, dự án 340, dự án có cả hai nhóm 162
+  A10    Hồ Chí Minh  chủ đầu tư so với bán lại, bỏ quang_cao              không rõ (cờ)                           :   +4.12 [  +3.10;   +5.40] | tin 31,787, dự án 340, dự án có cả hai nhóm 283
+  A10    chung        chủ đầu tư so với bán lại, bỏ quang_cao              chủ đầu tư                              :   +2.35 [  +1.14;   +3.93] | tin 72,101, dự án 709, dự án có cả hai nhóm 341
+  A10    chung        chủ đầu tư so với bán lại, bỏ quang_cao              không rõ (cờ)                           :   +2.89 [  +2.29;   +3.51] | tin 72,101, dự án 709, dự án có cả hai nhóm 617
+  A10    Hà Nội       chủ đầu tư so với bán lại, có quang_cao              chủ đầu tư                              :   +2.76 [  +0.80;   +5.08] | tin 40,314, dự án 369, dự án có cả hai nhóm 179
+  A10    Hà Nội       chủ đầu tư so với bán lại, có quang_cao              không rõ (cờ)                           :   +1.70 [  +0.84;   +2.36] | tin 40,314, dự án 369, dự án có cả hai nhóm 334
+  A10    Hồ Chí Minh  chủ đầu tư so với bán lại, có quang_cao              chủ đầu tư                              :   +3.46 [  +1.74;   +5.47] | tin 31,787, dự án 340, dự án có cả hai nhóm 162
+  A10    Hồ Chí Minh  chủ đầu tư so với bán lại, có quang_cao              không rõ (cờ)                           :   +4.35 [  +3.26;   +5.72] | tin 31,787, dự án 340, dự án có cả hai nhóm 283
+  A10    chung        chủ đầu tư so với bán lại, có quang_cao              chủ đầu tư                              :   +2.92 [  +1.76;   +4.28] | tin 72,101, dự án 709, dự án có cả hai nhóm 341
+  A10    chung        chủ đầu tư so với bán lại, có quang_cao              không rõ (cờ)                           :   +2.81 [  +2.19;   +3.44] | tin 72,101, dự án 709, dự án có cả hai nhóm 617
+  A11    Hà Nội       ưu đãi (phụ)                                         có ưu đãi                               :   +0.83 [  -1.03;   +2.86] | tin 40,314, dự án 369, dự án có cả hai nhóm 237
+  A11    Hồ Chí Minh  ưu đãi (phụ)                                         có ưu đãi                               :   +0.41 [  -0.85;   +2.55] | tin 31,787, dự án 340, dự án có cả hai nhóm 217
+  A11    chung        ưu đãi (phụ)                                         có ưu đãi                               :   +0.55 [  -0.51;   +2.01] | tin 72,101, dự án 709, dự án có cả hai nhóm 454
+  P6     Hà Nội       đang xây so với đã bàn giao (phụ)                    đang xây                                :   -0.42 [  -3.79;   +2.69] | tin 40,314, dự án 369, dự án có cả hai nhóm 87
+  P6     Hà Nội       đang xây so với đã bàn giao (phụ)                    không rõ (cờ)                           :   -0.54 [  -1.19;   +0.04] | tin 40,314, dự án 369, dự án có cả hai nhóm 314
+  P6     Hồ Chí Minh  đang xây so với đã bàn giao (phụ)                    đang xây                                :   -0.90 [  -4.69;   +5.49] | tin 31,787, dự án 340, dự án có cả hai nhóm 38
+  P6     Hồ Chí Minh  đang xây so với đã bàn giao (phụ)                    không rõ (cờ)                           :   -1.19 [  -2.72;   +0.07] | tin 31,787, dự án 340, dự án có cả hai nhóm 270
+  P6     chung        đang xây so với đã bàn giao (phụ)                    đang xây                                :   -0.98 [  -3.50;   +1.82] | tin 72,101, dự án 709, dự án có cả hai nhóm 125
+  P6     chung        đang xây so với đã bàn giao (phụ)                    không rõ (cờ)                           :   -0.84 [  -1.60;   -0.18] | tin 72,101, dự án 709, dự án có cả hai nhóm 584
+  B3+D1  Hà Nội       cdt_lon và V cùng mô hình (mẫu B3 ∪ V)               B3: chủ đầu tư lớn (không V) so với vừa/:  +12.60 [  -9.59;  +41.61] | tin 15,167, dự án 36, dự án biến = 1 / 0: 8 / 28
+  B3+D1  Hà Nội       cdt_lon và V cùng mô hình (mẫu B3 ∪ V)               D1: V so với vừa/nhỏ                    :  +14.53 [  -5.89; +601.14] | tin 15,167, dự án 36, dự án biến = 1 / 0: 9 / 27
+  B3+D1  Hồ Chí Minh  cdt_lon và V cùng mô hình (mẫu B3 ∪ V)               B3: chủ đầu tư lớn (không V) so với vừa/:   +6.89 [ -23.62;  +46.11] | tin 16,004, dự án 40, dự án biến = 1 / 0: 16 / 24
+  B3+D1  Hồ Chí Minh  cdt_lon và V cùng mô hình (mẫu B3 ∪ V)               D1: V so với vừa/nhỏ                    :   +1.66 [ -97.19; +1856.41] | tin 16,004, dự án 40, dự án biến = 1 / 0: 8 / 32
+  B3+D1  chung        cdt_lon và V cùng mô hình (mẫu B3 ∪ V)               B3: chủ đầu tư lớn (không V) so với vừa/:  +10.23 [  -8.55;  +31.05] | tin 31,171, dự án 76, dự án biến = 1 / 0: 24 / 52
+  B3+D1  chung        cdt_lon và V cùng mô hình (mẫu B3 ∪ V)               D1: V so với vừa/nhỏ                    :   +6.66 [ -13.20;  +36.34] | tin 31,171, dự án 76, dự án biến = 1 / 0: 17 / 59
+  D1     Hà Nội       V so với mọi dự án khác (phụ)                        V                                       :  +18.37 [  +0.00;  +37.88] | tin 39,693, dự án 264, dự án biến = 1 / 0: 9 / 255
+  D1     Hồ Chí Minh  V so với mọi dự án khác (phụ)                        V                                       :   +2.90 [ -71.40;  +87.17] | tin 31,076, dự án 219, dự án biến = 1 / 0: 8 / 211
+  D1     chung        V so với mọi dự án khác (phụ)                        V                                       :  +10.14 [  -2.88;  +40.83] | tin 70,769, dự án 483, dự án biến = 1 / 0: 17 / 466
+  B5     Hà Nội       (i) đại đô thị: khu ≥ 3 dự án                        đại đô thị                              :  -11.14 [ -20.62;   +0.62] | tin 39,693, dự án 264, dự án biến = 1 / 0: 39 / 225
+  B5     Hồ Chí Minh  (i) đại đô thị: khu ≥ 3 dự án                        đại đô thị                              :  -13.24 [ -34.78;   +7.01] | tin 31,076, dự án 219, dự án biến = 1 / 0: 13 / 206
+  B5     chung        (i) đại đô thị: khu ≥ 3 dự án                        đại đô thị                              :   -8.54 [ -17.27;   +3.32] | tin 70,769, dự án 483, dự án biến = 1 / 0: 52 / 431
+  B5     Hà Nội       (ii) log diện tích vùng khớp OSM                     diện tích vùng gấp đôi                  :   +0.89 [  -0.23;   +2.47] | tin 23,490, dự án 157
+  B5     Hồ Chí Minh  (ii) log diện tích vùng khớp OSM                     diện tích vùng gấp đôi                  :   +2.48 [  -0.66;   +5.31] | tin 15,265, dự án 129
+  B5     chung        (ii) log diện tích vùng khớp OSM                     diện tích vùng gấp đôi                  :   +1.36 [  +0.12;   +2.72] | tin 38,755, dự án 286
+  B5     Hà Nội       (i) đại đô thị, chỉ dự án có vùng khớp (so với ii)   đại đô thị                              :  -10.30 [ -19.18;   +2.19] | tin 23,490, dự án 157, dự án biến = 1 / 0: 20 / 137
+  B5     Hồ Chí Minh  (i) đại đô thị, chỉ dự án có vùng khớp (so với ii)   đại đô thị                              :   +2.28 [ -33.13; +794.10] | tin 15,265, dự án 129, dự án biến = 1 / 0: 4 / 125
+  B5     chung        (i) đại đô thị, chỉ dự án có vùng khớp (so với ii)   đại đô thị                              :   -3.98 [ -15.99;  +12.34] | tin 38,755, dự án 286, dự án biến = 1 / 0: 24 / 262
+  P1     Hà Nội       nhà ở xã hội, dự án ≥ 20 tin                         nhà ở xã hội                            :  -32.11 [ -38.25; +639.24] | tin 39,693, dự án 264, dự án biến = 1 / 0: 1 / 263
+  P1     Hồ Chí Minh  nhà ở xã hội, dự án ≥ 20 tin                         nhà ở xã hội                            : KHÔNG ƯỚC ĐƯỢC (biến không đổi trong mẫu) | tin 31,076, dự án 219, dự án biến = 1 / 0: 0 / 219
+  P1     chung        nhà ở xã hội, dự án ≥ 20 tin                         nhà ở xã hội                            :  -16.04 [ -22.44; +809.43] | tin 70,769, dự án 483, dự án biến = 1 / 0: 1 / 482
+  P1     Hà Nội       nhà ở xã hội, dự án ≥ 5 tin                          nhà ở xã hội                            :  -37.95 [ -54.91; +598.23] | tin 40,195, dự án 311, dự án biến = 1 / 0: 3 / 308
+  P1     Hồ Chí Minh  nhà ở xã hội, dự án ≥ 5 tin                          nhà ở xã hội                            :   -6.13 [ -15.80;  +22.74] | tin 31,672, dự án 272, dự án biến = 1 / 0: 2 / 270
+  P1     chung        nhà ở xã hội, dự án ≥ 5 tin                          nhà ở xã hội                            :  -21.61 [ -53.47;  +24.23] | tin 71,867, dự án 583, dự án biến = 1 / 0: 5 / 578
+  P3     Hà Nội       tập thể, dự án ≥ 20 tin                              tập thể                                 : KHÔNG ƯỚC ĐƯỢC (biến không đổi trong mẫu) | tin 39,693, dự án 264, dự án biến = 1 / 0: 0 / 264
+  P3     Hồ Chí Minh  tập thể, dự án ≥ 20 tin                              tập thể                                 : KHÔNG ƯỚC ĐƯỢC (biến không đổi trong mẫu) | tin 31,076, dự án 219, dự án biến = 1 / 0: 0 / 219
+  P3     chung        tập thể, dự án ≥ 20 tin                              tập thể                                 : KHÔNG ƯỚC ĐƯỢC (biến không đổi trong mẫu) | tin 70,769, dự án 483, dự án biến = 1 / 0: 0 / 483
+  P3     Hà Nội       tập thể, dự án ≥ 5 tin                               tập thể                                 : KHÔNG ƯỚC ĐƯỢC (biến không đổi trong mẫu) | tin 40,195, dự án 311, dự án biến = 1 / 0: 0 / 311
+  P3     Hồ Chí Minh  tập thể, dự án ≥ 5 tin                               tập thể                                 : KHÔNG ƯỚC ĐƯỢC (biến không đổi trong mẫu) | tin 31,672, dự án 272, dự án biến = 1 / 0: 0 / 272
+  P3     chung        tập thể, dự án ≥ 5 tin                               tập thể                                 : KHÔNG ƯỚC ĐƯỢC (biến không đổi trong mẫu) | tin 71,867, dự án 583, dự án biến = 1 / 0: 0 / 583
+  P5     Hà Nội       50 năm, dự án ≥ 20 tin                               50 năm                                  : KHÔNG ƯỚC ĐƯỢC (biến không đổi trong mẫu) | tin 39,693, dự án 264, dự án biến = 1 / 0: 0 / 264
+  P5     Hồ Chí Minh  50 năm, dự án ≥ 20 tin                               50 năm                                  :  +14.94 [  -3.12;  +30.84] | tin 31,076, dự án 219, dự án biến = 1 / 0: 2 / 217
+  P5     chung        50 năm, dự án ≥ 20 tin                               50 năm                                  :  +16.95 [  -2.21;  +33.75] | tin 70,769, dự án 483, dự án biến = 1 / 0: 2 / 481
+  P5     Hà Nội       50 năm, dự án ≥ 5 tin                                50 năm                                  : KHÔNG ƯỚC ĐƯỢC (biến không đổi trong mẫu) | tin 40,195, dự án 311, dự án biến = 1 / 0: 0 / 311
+  P5     Hồ Chí Minh  50 năm, dự án ≥ 5 tin                                50 năm                                  :  +14.64 [ -12.43;  +35.06] | tin 31,672, dự án 272, dự án biến = 1 / 0: 3 / 269
+  P5     chung        50 năm, dự án ≥ 5 tin                                50 năm                                  :  +16.56 [ -13.94;  +38.02] | tin 71,867, dự án 583, dự án biến = 1 / 0: 3 / 580
+  CHUNG  Hà Nội       B3 + D1 + B5(i) + P1 + P5 (mẫu B3 ∪ V)               B3                                      :  +12.48 [ -16.76;  +38.17] | tin 15,167, dự án 36, dự án biến = 1 / 0: 8 / 28
+  CHUNG  Hà Nội       B3 + D1 + B5(i) + P1 + P5 (mẫu B3 ∪ V)               D1                                      :  +25.95 [  -5.91; +203.64] | tin 15,167, dự án 36, dự án biến = 1 / 0: 9 / 27
+  CHUNG  Hà Nội       B3 + D1 + B5(i) + P1 + P5 (mẫu B3 ∪ V)               B5(i)                                   :  -19.68 [ -38.19; +855.50] | tin 15,167, dự án 36, dự án biến = 1 / 0: 12 / 24
+  CHUNG  Hà Nội       B3 + D1 + B5(i) + P1 + P5 (mẫu B3 ∪ V)               P1                                      : KHÔNG ƯỚC ĐƯỢC (biến không đổi trong mẫu) | tin 15,167, dự án 36, dự án biến = 1 / 0: 0 / 36
+  CHUNG  Hà Nội       B3 + D1 + B5(i) + P1 + P5 (mẫu B3 ∪ V)               P5                                      : KHÔNG ƯỚC ĐƯỢC (biến không đổi trong mẫu) | tin 15,167, dự án 36, dự án biến = 1 / 0: 0 / 36
+  CHUNG  Hồ Chí Minh  B3 + D1 + B5(i) + P1 + P5 (mẫu B3 ∪ V)               B3                                      :   +5.39 [ -26.19;  +46.99] | tin 16,004, dự án 40, dự án biến = 1 / 0: 16 / 24
+  CHUNG  Hồ Chí Minh  B3 + D1 + B5(i) + P1 + P5 (mẫu B3 ∪ V)               D1                                      :  +23.14 [-100.00; +2585.62] | tin 16,004, dự án 40, dự án biến = 1 / 0: 8 / 32
+  CHUNG  Hồ Chí Minh  B3 + D1 + B5(i) + P1 + P5 (mẫu B3 ∪ V)               B5(i)                                   :  -30.32 [ -98.27; +893617.36] | tin 16,004, dự án 40, dự án biến = 1 / 0: 6 / 34
+  CHUNG  Hồ Chí Minh  B3 + D1 + B5(i) + P1 + P5 (mẫu B3 ∪ V)               P1                                      : KHÔNG ƯỚC ĐƯỢC (biến không đổi trong mẫu) | tin 16,004, dự án 40, dự án biến = 1 / 0: 0 / 40
+  CHUNG  Hồ Chí Minh  B3 + D1 + B5(i) + P1 + P5 (mẫu B3 ∪ V)               P5                                      :  +18.34 [  -4.94; +1098.22] | tin 16,004, dự án 40, dự án biến = 1 / 0: 1 / 39
+  CHUNG  chung        B3 + D1 + B5(i) + P1 + P5 (mẫu B3 ∪ V)               B3                                      :   +9.66 [ -12.59;  +31.19] | tin 31,171, dự án 76, dự án biến = 1 / 0: 24 / 52
+  CHUNG  chung        B3 + D1 + B5(i) + P1 + P5 (mẫu B3 ∪ V)               D1                                      :  +13.35 [ -15.80;  +45.00] | tin 31,171, dự án 76, dự án biến = 1 / 0: 17 / 59
+  CHUNG  chung        B3 + D1 + B5(i) + P1 + P5 (mẫu B3 ∪ V)               B5(i)                                   :  -14.78 [ -96.56;  +89.40] | tin 31,171, dự án 76, dự án biến = 1 / 0: 18 / 58
+  CHUNG  chung        B3 + D1 + B5(i) + P1 + P5 (mẫu B3 ∪ V)               P1                                      : KHÔNG ƯỚC ĐƯỢC (biến không đổi trong mẫu) | tin 31,171, dự án 76, dự án biến = 1 / 0: 0 / 76
+  CHUNG  chung        B3 + D1 + B5(i) + P1 + P5 (mẫu B3 ∪ V)               P5                                      :  +15.67 [  -0.00; +901.26] | tin 31,171, dự án 76, dự án biến = 1 / 0: 1 / 75
+  CHUNG  Hà Nội       B3 + D1 + B5(i) + P1 + P5 (mọi dự án, cờ ngoài bảng  B3                                      :  +14.41 [  -3.23;  +30.27] | tin 39,693, dự án 264, dự án biến = 1 / 0: 8 / 256
+  CHUNG  Hà Nội       B3 + D1 + B5(i) + P1 + P5 (mọi dự án, cờ ngoài bảng  ngoài bảng (cờ)                         :   -5.87 [ -17.11;   +0.73] | tin 39,693, dự án 264, dự án biến = 1 / 0: 228 / 36
+  CHUNG  Hà Nội       B3 + D1 + B5(i) + P1 + P5 (mọi dự án, cờ ngoài bảng  D1                                      :  +27.72 [  -0.00;  +48.25] | tin 39,693, dự án 264, dự án biến = 1 / 0: 9 / 255
+  CHUNG  Hà Nội       B3 + D1 + B5(i) + P1 + P5 (mọi dự án, cờ ngoài bảng  B5(i)                                   :  -13.86 [ -22.70;   -2.38] | tin 39,693, dự án 264, dự án biến = 1 / 0: 39 / 225
+  CHUNG  Hà Nội       B3 + D1 + B5(i) + P1 + P5 (mọi dự án, cờ ngoài bảng  P1                                      :  -32.56 [ -39.17; +650.11] | tin 39,693, dự án 264, dự án biến = 1 / 0: 1 / 263
+  CHUNG  Hà Nội       B3 + D1 + B5(i) + P1 + P5 (mọi dự án, cờ ngoài bảng  P5                                      : KHÔNG ƯỚC ĐƯỢC (biến không đổi trong mẫu) | tin 39,693, dự án 264, dự án biến = 1 / 0: 0 / 264
+  CHUNG  Hồ Chí Minh  B3 + D1 + B5(i) + P1 + P5 (mọi dự án, cờ ngoài bảng  B3                                      :   +2.47 [ -17.24;  +26.76] | tin 31,076, dự án 219, dự án biến = 1 / 0: 16 / 203
+  CHUNG  Hồ Chí Minh  B3 + D1 + B5(i) + P1 + P5 (mọi dự án, cờ ngoài bảng  ngoài bảng (cờ)                         :  -21.00 [ -33.46;   -6.74] | tin 31,076, dự án 219, dự án biến = 1 / 0: 179 / 40
+  CHUNG  Hồ Chí Minh  B3 + D1 + B5(i) + P1 + P5 (mọi dự án, cờ ngoài bảng  D1                                      :   +2.94 [ -58.00; +126.34] | tin 31,076, dự án 219, dự án biến = 1 / 0: 8 / 211
+  CHUNG  Hồ Chí Minh  B3 + D1 + B5(i) + P1 + P5 (mọi dự án, cờ ngoài bảng  B5(i)                                   :  -11.57 [ -42.19;  +14.55] | tin 31,076, dự án 219, dự án biến = 1 / 0: 13 / 206
+  CHUNG  Hồ Chí Minh  B3 + D1 + B5(i) + P1 + P5 (mọi dự án, cờ ngoài bảng  P1                                      : KHÔNG ƯỚC ĐƯỢC (biến không đổi trong mẫu) | tin 31,076, dự án 219, dự án biến = 1 / 0: 0 / 219
+  CHUNG  Hồ Chí Minh  B3 + D1 + B5(i) + P1 + P5 (mọi dự án, cờ ngoài bảng  P5                                      :   +4.83 [ -14.14;  +22.25] | tin 31,076, dự án 219, dự án biến = 1 / 0: 2 / 217
+  CHUNG  chung        B3 + D1 + B5(i) + P1 + P5 (mọi dự án, cờ ngoài bảng  B3                                      :  +10.22 [  -4.31;  +24.91] | tin 70,769, dự án 483, dự án biến = 1 / 0: 24 / 459
+  CHUNG  chung        B3 + D1 + B5(i) + P1 + P5 (mọi dự án, cờ ngoài bảng  ngoài bảng (cờ)                         :  -13.91 [ -22.94;   -6.13] | tin 70,769, dự án 483, dự án biến = 1 / 0: 407 / 76
+  CHUNG  chung        B3 + D1 + B5(i) + P1 + P5 (mọi dự án, cờ ngoài bảng  D1                                      :  +12.90 [  -6.40;  +38.41] | tin 70,769, dự án 483, dự án biến = 1 / 0: 17 / 466
+  CHUNG  chung        B3 + D1 + B5(i) + P1 + P5 (mọi dự án, cờ ngoài bảng  B5(i)                                   :  -10.82 [ -20.09;   +2.32] | tin 70,769, dự án 483, dự án biến = 1 / 0: 52 / 431
+  CHUNG  chung        B3 + D1 + B5(i) + P1 + P5 (mọi dự án, cờ ngoài bảng  P1                                      :   -4.11 [ -14.40; +874.93] | tin 70,769, dự án 483, dự án biến = 1 / 0: 1 / 482
+  CHUNG  chung        B3 + D1 + B5(i) + P1 + P5 (mọi dự án, cờ ngoài bảng  P5                                      :   +5.07 [  -8.29;  +19.19] | tin 70,769, dự án 483, dự án biến = 1 / 0: 2 / 481
+  CHUNG  Hà Nội       B3 + D1 + B5(i) + P1 + P5 (mọi dự án, ≥ 5 tin)       B3                                      :  +14.40 [  -2.98;  +30.25] | tin 40,195, dự án 311, dự án biến = 1 / 0: 8 / 303
+  CHUNG  Hà Nội       B3 + D1 + B5(i) + P1 + P5 (mọi dự án, ≥ 5 tin)       ngoài bảng (cờ)                         :   -5.83 [ -17.10;   +0.67] | tin 40,195, dự án 311, dự án biến = 1 / 0: 275 / 36
+  CHUNG  Hà Nội       B3 + D1 + B5(i) + P1 + P5 (mọi dự án, ≥ 5 tin)       D1                                      :  +27.93 [  +0.00;  +48.10] | tin 40,195, dự án 311, dự án biến = 1 / 0: 9 / 302
+  CHUNG  Hà Nội       B3 + D1 + B5(i) + P1 + P5 (mọi dự án, ≥ 5 tin)       B5(i)                                   :  -13.65 [ -22.02;   -2.17] | tin 40,195, dự án 311, dự án biến = 1 / 0: 42 / 269
+  CHUNG  Hà Nội       B3 + D1 + B5(i) + P1 + P5 (mọi dự án, ≥ 5 tin)       P1                                      :  -38.42 [ -55.94; +592.90] | tin 40,195, dự án 311, dự án biến = 1 / 0: 3 / 308
+  CHUNG  Hà Nội       B3 + D1 + B5(i) + P1 + P5 (mọi dự án, ≥ 5 tin)       P5                                      : KHÔNG ƯỚC ĐƯỢC (biến không đổi trong mẫu) | tin 40,195, dự án 311, dự án biến = 1 / 0: 0 / 311
+  CHUNG  Hồ Chí Minh  B3 + D1 + B5(i) + P1 + P5 (mọi dự án, ≥ 5 tin)       B3                                      :   +2.47 [ -16.91;  +26.15] | tin 31,672, dự án 272, dự án biến = 1 / 0: 16 / 256
+  CHUNG  Hồ Chí Minh  B3 + D1 + B5(i) + P1 + P5 (mọi dự án, ≥ 5 tin)       ngoài bảng (cờ)                         :  -21.63 [ -34.03;   -7.75] | tin 31,672, dự án 272, dự án biến = 1 / 0: 232 / 40
+  CHUNG  Hồ Chí Minh  B3 + D1 + B5(i) + P1 + P5 (mọi dự án, ≥ 5 tin)       D1                                      :   +3.80 [ -56.78; +104.53] | tin 31,672, dự án 272, dự án biến = 1 / 0: 8 / 264
+  CHUNG  Hồ Chí Minh  B3 + D1 + B5(i) + P1 + P5 (mọi dự án, ≥ 5 tin)       B5(i)                                   :  -11.97 [ -40.38;  +14.75] | tin 31,672, dự án 272, dự án biến = 1 / 0: 15 / 257
+  CHUNG  Hồ Chí Minh  B3 + D1 + B5(i) + P1 + P5 (mọi dự án, ≥ 5 tin)       P1                                      :   +5.53 [  -8.63;  +31.17] | tin 31,672, dự án 272, dự án biến = 1 / 0: 2 / 270
+  CHUNG  Hồ Chí Minh  B3 + D1 + B5(i) + P1 + P5 (mọi dự án, ≥ 5 tin)       P5                                      :   +4.47 [ -16.78;  +28.01] | tin 31,672, dự án 272, dự án biến = 1 / 0: 3 / 269
+  CHUNG  chung        B3 + D1 + B5(i) + P1 + P5 (mọi dự án, ≥ 5 tin)       B3                                      :  +10.32 [  -4.38;  +24.76] | tin 71,867, dự án 583, dự án biến = 1 / 0: 24 / 559
+  CHUNG  chung        B3 + D1 + B5(i) + P1 + P5 (mọi dự án, ≥ 5 tin)       ngoài bảng (cờ)                         :  -14.27 [ -23.50;   -6.50] | tin 71,867, dự án 583, dự án biến = 1 / 0: 507 / 76
+  CHUNG  chung        B3 + D1 + B5(i) + P1 + P5 (mọi dự án, ≥ 5 tin)       D1                                      :  +12.96 [  -6.18;  +39.03] | tin 71,867, dự án 583, dự án biến = 1 / 0: 17 / 566
+  CHUNG  chung        B3 + D1 + B5(i) + P1 + P5 (mọi dự án, ≥ 5 tin)       B5(i)                                   :  -10.58 [ -19.55;   +2.59] | tin 71,867, dự án 583, dự án biến = 1 / 0: 57 / 526
+  CHUNG  chung        B3 + D1 + B5(i) + P1 + P5 (mọi dự án, ≥ 5 tin)       P1                                      :  -12.46 [ -53.58;  +28.34] | tin 71,867, dự án 583, dự án biến = 1 / 0: 5 / 578
+  CHUNG  chung        B3 + D1 + B5(i) + P1 + P5 (mọi dự án, ≥ 5 tin)       P5                                      :   +4.77 [ -16.20;  +27.99] | tin 71,867, dự án 583, dự án biến = 1 / 0: 3 / 580
+
+--- A6 đường cong (chung; mốc 76.2 m², nút 43.5 / 70.0 / 88.0 / 145.5 m²) ---
+  25: +21.7; 30: +16.8; 35: +12.8; 40: +9.5; 45: +6.6; 50: +4.2; 55: +2.4; 60: +1.0; 65: +0.2; 70: -0.1; 75: -0.1; 80: +0.2; 90: +0.8; 100: +0.9; 110: +0.8; 120: +0.4; 130: +0.0; 140: -0.4; 150: -0.9; 170: -1.6
+
+  Ghi results/w5/c2a_kham_pha.csv (141 dòng) md5 3ca5766faf2c63a85c804da0f07f7d72; results/w5/c2a_a6_duong_cong.csv; figures/fig_w5_c2a_a6_dien_tich.png; tổng 865 s

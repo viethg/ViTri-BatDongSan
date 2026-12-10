@@ -1,0 +1,91 @@
+
+=== 2026-12-05 22:04 b1_doc_qd59
+so dong: 3847 | theo loai: {'duong': 2953, 'doan': 855, 'tiep': 25, 'quan': 12, 'muc': 2}
+dong co gia o1: 3330 | co canh bao: 24
+trang khong co cot (x_o1 None): 4
+
+
+
+=== 2026-12-05 22:04 b1_doc_qd45
+so dong: 2641 | co o1: 2201
+I dong 2388 stt max 2618 thieu 268 o1 co 1992
+II dong 253 stt max 235 thieu 35 o1 co 209
+
+
+
+=== 2026-12-05 22:05 b1_noi_qd59
+              n_don_vi  pct_don_vi_khop    n_tin  pct_tin_khop  pct_tin_cua_so  pct_tin_nhieu_doan
+Cẩm Lệ           496.0             76.6   5012.0          75.8            41.2                24.4
+Hòa Vang         185.0             23.8   1767.0          15.9             0.0                 2.1
+Hải Châu         610.0             80.8   6185.0          78.5            31.8                40.5
+Liên Chiểu       701.0             79.3   8130.0          75.3            35.7                18.9
+Ngũ Hành Sơn     747.0             72.4  13674.0          70.0            45.3                18.1
+Sơn Trà          848.0             77.7  12570.0          79.4            46.1                31.0
+Thanh Khê        404.0             83.7   4173.0          87.7            33.8                58.9
+TOÀN BỘ         3991.0             75.4  51511.0          74.3            39.5                27.4
+khong khop top 5: [['I', '5', 'khong', 661], ['I', 'an thuong', 'khong', 311], ['I', 'nguyen huu tho', 'mo_ho', 303], ['I', 'hai trieu', 'khong', 290], ['I', 'trung nu vuong', 'khong', 261]]
+kieu khop (ten): {'cua_so': 743, 'chinh_xac': 738, 'khong': 405, 'mo_ho': 72, 'gan_dung_pl2': 13}
+dn_2025: so dong (duong) = 2774 | theo PL: {'I': 2548, 'II': 226} | nhieu_doan: 278 | co canh bao doc: 3
+
+
+
+=== 2026-12-05 22:05 b1_noi_qd45
+              n_don_vi  pct_don_vi_khop    n_tin  pct_tin_khop  pct_tin_cua_so  pct_tin_nhieu_doan
+Cẩm Lệ           496.0             36.9   5012.0          37.3            29.9                 0.0
+Hòa Vang         185.0              6.5   1767.0           2.3             0.0                 0.0
+Hải Châu         610.0             36.6   6185.0          27.5            20.0                 0.0
+Liên Chiểu       701.0             39.2   8130.0          36.9            25.1                 0.0
+Ngũ Hành Sơn     747.0             40.3  13674.0          34.4            24.5                 0.0
+Sơn Trà          848.0             46.3  12570.0          44.0            32.0                 0.0
+Thanh Khê        404.0             31.2   4173.0          17.1            13.5                 0.0
+TOÀN BỘ         3991.0             37.9  51511.0          34.1            24.7                 0.0
+khong khop top 5: [['I', 'nguyen van thoai', 'khong', 736], ['I', '5', 'khong', 661], ['I', 'nguyen tat thanh', 'khong', 570], ['I', 'tran hung dao', 'khong', 515], ['I', 'ho nghinh', 'khong', 459]]
+kieu khop (ten): {'khong': 1130, 'cua_so': 535, 'chinh_xac': 237, 'mo_ho': 66, 'gan_dung_pl2': 3}
+dn_2025: so dong (duong) = 2143 | theo PL: {'I': 1964, 'II': 179} | nhieu_doan: 1 | co canh bao doc: 10
+
+
+
+=== 2026-12-05 22:05 b2_kiem_toa
+nguon                       homedy  meeyland
+n_mau                        15.00      15.0
+co_toa                       11.00      15.0
+trong_DN                     10.00      10.0
+ngoai_DN_hoac_0               5.00       5.0
+so_toa_khac_nhau_trong_DN    10.00       9.0
+tin_trung_toa                 0.00       2.0
+co_ten_duong_de_do           10.00      10.0
+kc_trung_vi_m              1710.85      19.2
+kc_max_m                   2114.20     347.6
+       nguon            duong  trong_dn  trung  kc_toi_duong_m
+0     homedy       Lê Văn Hưu      True  False          1563.1
+1     homedy      Thạch Sơn 3      True  False          2114.2
+2     homedy    Nguyễn Văn Cừ      True  False             0.0
+3     homedy              NaN      True  False            -1.0
+4     homedy              NaN     False  False             NaN
+5     homedy      Thạch Sơn 7      True  False          1858.6
+6     homedy              NaN      True  False            -1.0
+7     homedy              NaN      True  False            -1.0
+8     homedy              NaN     False  False             NaN
+9     homedy              NaN     False  False             NaN
+10    homedy              NaN     False  False             NaN
+11    homedy              NaN      True  False            -1.0
+12    homedy              NaN     False  False             NaN
+13    homedy              NaN      True  False            -1.0
+14    homedy              NaN      True  False            -1.0
+15  meeyland     Trần Cao Vân      True  False           190.5
+16  meeyland              NaN     False  False             NaN
+17  meeyland    Điện Biên Phủ     False  False             NaN
+18  meeyland            Lê Cơ      True  False            21.7
+19  meeyland  Trần Quý Khoách      True  False             6.3
+20  meeyland          Hải Vân      True  False            -1.0
+21  meeyland          Tây Bắc     False  False             NaN
+22  meeyland              NaN      True   True            -1.0
+23  meeyland          Hải Vân     False  False             NaN
+24  meeyland  Nguyễn Như Hạnh      True  False           347.6
+25  meeyland    Trung Nghĩa 4      True  False             2.5
+26  meeyland         Phú Long     False  False             NaN
+27  meeyland     Lê Duy Lương      True  False            16.7
+28  meeyland              NaN      True  False            -1.0
+29  meeyland              NaN      True   True            -1.0
+
+

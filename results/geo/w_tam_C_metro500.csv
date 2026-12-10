@@ -1,0 +1,4 @@
+﻿phan,ma,ma_so,thuoc_tinh,so_sanh,vai,pham_vi,n_tin,n_don_vi,n_dv_thay_doi,n_tin_trong_dv_thay_doi,n_dv_co_ca_hai_muc,beta,se_cum,pct,pct_lo,pct_hi,pct_lo_cum,pct_hi_cum,p_cum,p_gia,ma_hoi_quy,ghi_chu
+C,C_metro500,metro_500,Trong 500 m quanh ga metro tuyến 1 TP. HCM,có so với không,chinh,Gộp,34597,4437,4,14,4,,,,,,,,,,,"dưới 50 đơn vị thay đổi bên trong: chỉ đếm, không ước"
+C,C_metro500,metro_500,Trong 500 m quanh ga metro tuyến 1 TP. HCM,có so với không,chinh,TP. HCM cũ,9405,1481,4,14,4,,,,,,,,,,,"dưới 50 đơn vị thay đổi bên trong: chỉ đếm, không ước"
+C,C_metro500,metro_500,Trong 500 m quanh ga metro tuyến 1 TP. HCM,có so với không,chinh,Ngoài TP. HCM cũ,25192,2956,0,0,0,,,,,,,,,,,"dưới 50 đơn vị thay đổi bên trong: chỉ đếm, không ước"

@@ -1,0 +1,12 @@
+Id dạng r<số> trong các file đọc tay cũ của W2/audit/: 1.064; trong số đó thuộc phần CV: 491
+Loại khỏi vùng rút mẫu: tin có trong file đọc tay cũ 491; tin thuộc vùng phát triển regex (scope_row chia hết cho 5) 8.652; hợp 9.023/43.187
+Lớp MT: 22.871 tin CV; vùng rút mẫu 18.172; rút 50
+Lớp KIET: 6.475 tin CV; vùng rút mẫu 5.087; rút 50
+Lớp KHONG_RO: 13.841 tin CV; vùng rút mẫu 10.905; rút 50
+
+Đã ghi 150 tin: 83.926 ký tự trong g2_vi_tri_doc.txt.
+Kiểm: hai file đọc tay cùng thứ tự id với file khóa; file nhãn chỉ có id và 4 cột trống; file đọc tay chỉ có id, tiêu đề, mô tả; không tin nào của tập kiểm tra cuối.
+Kiểm xáo trộn: số lần lớp dự đoán đổi giữa hai tin liền nhau 100/149 (xáo ngẫu nhiên kỳ vọng khoảng 99; xếp theo lớp sẽ là 2).
+Mẫu theo loại hình: Đất 75, Nhà 69, Biệt thự/Nhà liền kề 4, Shophouse 2; chỉ biết phường (xy_muc_phuong = 1): 23
+Trong lớp KIET của mẫu: có độ rộng 30/50, có độ sâu 3/50 (số của file khóa; không in nội dung).
+Không in nội dung tin nào.

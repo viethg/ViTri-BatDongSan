@@ -1,0 +1,14 @@
+B1, bước 0: XEM NHANH từ OOF đã lưu của v6 (số sơ bộ, không phải số chính thức)
+n 43.187 tin, 3.060 đơn vị, 2.973 nhóm đơn vị
+Độ lệch chuẩn sai số: kịch bản ngẫu nhiên 0,2410, kịch bản đơn vị chưa thấy 0,2883
+Bootstrap: 1000 lần, lấy mẫu lại 2.973 nhóm đơn vị, seed 42; phân vị giữ cố định
+
+Phân vị lấy từ sai số kịch bản ngẫu nhiên, áp lên sai số kịch bản đơn vị chưa thấy:
+  mức 90%: q_dưới -0,3270, q_trên 0,3299 | độ phủ 83,4% [82,1%; 84,7%] | hụt dưới 7,7% [7,0%; 8,5%] | hụt trên 8,9% [7,8%; 10,1%] | kỳ vọng mỗi phía 5,0%
+  mức 80%: q_dưới -0,2257, q_trên 0,2279 | độ phủ 70,5% [69,0%; 72,1%] | hụt dưới 13,9% [12,8%; 15,0%] | hụt trên 15,6% [14,2%; 17,1%] | kỳ vọng mỗi phía 10,0%
+
+Phân vị lấy từ sai số kịch bản đơn vị chưa thấy, áp lên sai số kịch bản ngẫu nhiên:
+  mức 90%: q_dưới -0,3993, q_trên 0,4451 | độ phủ 94,3% [93,7%; 94,8%] | hụt dưới 3,2% [2,9%; 3,6%] | hụt trên 2,5% [2,3%; 2,7%] | kỳ vọng mỗi phía 5,0%
+  mức 80%: q_dưới -0,2803, q_trên 0,3090 | độ phủ 87,4% [86,6%; 88,2%] | hụt dưới 6,8% [6,4%; 7,3%] | hụt trên 5,8% [5,4%; 6,2%] | kỳ vọng mỗi phía 10,0%
+
+Xong trong 0,5 giây. Không học mô hình nào; không đọc tập kiểm tra cuối.

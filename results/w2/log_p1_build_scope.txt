@@ -1,0 +1,107 @@
+danang_raw.parquet: 185,973 tin (kỳ vọng 185.973)
+
+--- Bước 1. Loại tin có tên bắt đầu bằng 'cho thuê' [chất lượng] | trước 185,973 → sau 185,968 | bị loại 5 (0.00%)
+    5 ví dụ bị loại (seed 42):
+    - r31328 | Nhà | nan / nan | giá 28000000.0 | 500.0 m² | 0.056 tr/m² | Cho thuê nhà ở và KD gồm 5 căn hộ gần sông Hàn
+    - r129122 | Đất | Phạm Hùng / Hòa Xuân | giá nan | 322.5 m² | nan tr/m² | Cho thuê kho 322.5m2 mặt tiền đường Phạm Hùng
+    - r57218 | Căn hộ chung cư | Bạch Đằng / Hải Châu | giá 30000000.0 | 123.0 m² | 0.244 tr/m² | CHO THUÊ PENHOUSE INDOCHINA RIVERSIDE- FULL NOI THAT
+    - r15027 | Nhà | Tô Hiệu / Hòa Minh | giá 8000000.0 | 90.0 m² | 0.0889 tr/m² | Cho thuê nhà 2 tầng đường Tô Hiệu, Hòa Minh, Đà Nẵng
+    - r115193 | Đất | nan / Hòa Xuân | giá nan | 322.5 m² | nan tr/m² | Cho thuê kho 322.5m2 mặt tiền đường Phạm Hùng
+
+--- Bước 2. Giữ Đất, Nhà, Biệt thự/Nhà liền kề, Shophouse [phạm vi] | trước 185,968 → sau 155,239 | bị loại 30,729 (16.52%)
+    5 ví dụ bị loại (seed 42):
+    - r64274 | Căn hộ chung cư | Lý Thường Kiệt / Thạch Thang | giá 4450000000.0 | 70.0 m² | 63.6 tr/m² | Bán căn hộ F.Home 2PN, đường Lý Thường Kiệt, Hải Châu, TTTP Đà Nẵng
+    - r3674 | Căn hộ chung cư | Ngô Thì Nhậm / Hòa Khánh Bắc | giá 2530000000.0 | 63.0 m² | 40.2 tr/m² | Bán căn hộ cao cấp Mia Center Point, ngay trung tâm Liên Chiểu, TP Đà Nẵng giá đầu tư
+    - r149498 | Căn hộ chung cư | nan / Hòa Hải | giá 2950000000.0 | 60.0 m² | 49.2 tr/m² | Độc quyền căn 2BR FPT giá 2ty950, dọn vào ở ngay
+    - r109597 | Căn hộ chung cư | nan / Phước Mỹ | giá nan | 45.49 m² | nan tr/m² | Đà Nẵng Times Square CT7, ra mắt giỏ hàng độc quyền studio trực diện biển chỉ 150tr/m2.
+    - r149568 | Căn hộ chung cư | Quy Mỹ / Hòa Cường Nam | giá 0.0 | 82.0 m² | 0 tr/m² | Căn hộ 2 phòng ngủ view sông siêu đẹp duy nhất trên thị trường, sẵn sàng bàn giao quý I/20
+    số tin căn hộ chung cư bị bỏ ở bước 2: 30,729
+
+--- Bước 3. Giá > 0 và diện tích > 0 [chất lượng] | trước 155,239 → sau 144,876 | bị loại 10,363 (6.68%)
+    5 ví dụ bị loại (seed 42):
+    - r101488 | Nhà | Đỗ Anh Hàn / An Hải Bắc | giá nan | 182.0 m² | nan tr/m² | GIẢM 500 TRIỆU BÁN GẤP NHÀ 2 TẦNG ĐÀ NẴNG 19,X TỶ - THẾ LỮ & ĐỖ ANH HÀN, SƠN TRÀ
+    - r159604 | Đất | nan / Hòa Hải | giá 0.0 | 240.0 m² | 0 tr/m² | Mặt tiền đường Nam Kỳ Khởi Nghĩa, 240m2 khu FPT City gần sông Cổ Cò cách biển chỉ 1km
+    - r118711 | Đất | Trà Khê 7 / Hòa Hải | giá nan | 104.0 m² | nan tr/m² | Chính chủ bán lô MT Trà Khê 7- Cách biển 2 phút- sát khu đô thị FPT Đà Nẵng- Giá đầu tư 5.
+    - r40328 | Đất | nan / Phước Mỹ | giá nan | 203.0 m² | nan tr/m² | Cực phẩm - cặp đất mặt tiền vương thừa vũ sát biển ngay cạnh toà tháp đôi
+    - r74846 | Đất | nan / nan | giá nan | 180.0 m² | nan tr/m² | Chính chủ gửi bán góc 2 mặt tiền đường Đoàn Khuê & Nước Mặn 3 - khu ĐT Nam Việt Á
+
+--- Bước 4. Có đủ tên đường và tên phường [phạm vi] | trước 144,876 → sau 100,934 | bị loại 43,942 (30.33%)
+    5 ví dụ bị loại (seed 42):
+    - r146723 | Đất | nan / nan | giá 13800000000.0 | 200.0 m² | 69 tr/m² | Bán cặp đất nam hoà xuân đường bờ quan 9 gần đảo kim cương b2.149 lô 7,8 giá 13ty8. lh: [p
+    - r86593 | Nhà | nan / Nại Hiên Đông | giá 23500000000.0 | 147.0 m² | 160 tr/m² | vị trị lô góc Trần Thánh Tông Ngay trung tâm sơn trà .
+    - r57899 | Nhà | nan / Hòa Minh | giá 3380000000.0 | 65.0 m² | 52 tr/m² | Mua 1 được 2-nhà kiệt nguyễn như hạnh-chỉ 3ty hơn
+    - r129136 | Nhà | nan / Hòa Quý | giá 6300000000.0 | 100.0 m² | 63 tr/m² | Bán nhà 2 tầng đường 7,5m Từ Giấy, gần Đảo Kim Cương (khu đô thị Nam Hòa Xuân)
+    - r136931 | Đất | nan / Hòa Quý | giá 4280000000.0 | 100.0 m² | 42.8 tr/m² | Chào bán lô đất đẹp đường 7m5 Nguyễn Quý Cảnh - trục thông Mai Đăng Chơn
+
+--- Bước 5. Giá/m² trong [0.5; 1500] triệu/m² [chất lượng] | trước 100,934 → sau 100,866 | bị loại 68 (0.07%)
+    5 ví dụ bị loại (seed 42):
+    - r79730 | Nhà | Lê Văn Thịnh / Hòa Minh | giá 7950000000.0 | 5.0 m² | 1.59e+03 tr/m² | Bán nhà 3 tầng đường lê văn thịnh, hoà minh,đà nẵng
+    - r11170 | Biệt thự/Nhà liền kề | Thân Cảnh Phúc / Hòa Cường Bắc | giá 11500000.0 | 149.0 m² | 0.0772 tr/m² | Bán biệt thự 3 tầng lô đôi - mặt tiền thân cảnh phúc, hòa cường bắc hải châu - chỉ 11.5 tỷ
+    - r4027 | Nhà | Dương Tự Minh / Phước Mỹ | giá 17000000.0 | 75.0 m² | 0.227 tr/m² | Hàng hiếm! toà căn hộ biển phố hàn quốc đường 10m5 dòng tiền 65tr/tháng giá tốt pháp lý đầ
+    - r6459 | Nhà | Dương Tự Minh / Phước Mỹ | giá 17000000.0 | 75.0 m² | 0.227 tr/m² | Hàng hiếm! toà căn hộ biển phố hàn quốc đường 10m5 dòng tiền 65tr/tháng giá tốt pháp lý đầ
+    - r30391 | Nhà | Tiên Sơn / Hòa Cường Nam | giá 8300000.0 | 100.0 m² | 0.083 tr/m² | Bán nhà 2 mt đường tiên sơn siêu đẹp. vị trí hot
+    dưới 0.5: 40 | trên 1500: 28
+
+--- Bước 6. Loại tin nhà nghi mạnh ghi diện tích sàn [chất lượng] | trước 100,866 → sau 100,664 | bị loại 202 (0.20%)
+    5 ví dụ bị loại (seed 42):
+    - r92974 | Nhà | Đống Đa / Thanh Bình | giá 4180000000.0 | 100.0 m² | 41.8 tr/m² | Bán nhà mới 2 mặt kiệt đường đống đa, tt hải châu đà nẵng full nội thất cao cấp - 4.x
+    - r15898 | Biệt thự/Nhà liền kề | Nguyễn Thi / Hòa Cường Nam | giá 44000000000.0 | 300.0 m² | 147 tr/m² | Biệt thự sông Hàn (12x25m) 300m2 đất 500m2 sàn, giá 44 tỷ: cọc chính chủ
+    - r23964 | Shophouse | Trần Hưng Đạo / Nại Hiên Đông | giá 10029600000.0 | 79.6 m² | 126 tr/m² | Bán nhanh shophouse khối đế 2 tầng S1 - 01 - 08 Sun Symphony, sát sông Hàn
+    - r139966 | Shophouse | Trần Thị Lý / Mỹ An | giá 19302110000.0 | 191.11 m² | 101 tr/m² | P1.01.12A Shop khối đế PANOMA 1 MT Ngô Quyền, liền kề khu phố TÂY AN THƯỢNG, SỞ HỮU LÂU DÀ
+    - r163913 | Nhà | Nguyễn Hoàng / Bình Thuận | giá 8650000000.0 | 162.42 m² | 53.3 tr/m² | Bán nhà mặt phố chính chủ, số nhà 413 Hoàng Diệu, phường Hòa Cường, thành phố Đà Nẵng
+    theo loại hình (bị loại / số tin nhà trước bước 6): Nhà 93/36025 (0.26%); Biệt thự/Nhà liền kề 17/2729 (0.62%); Shophouse 92/1515 (6.07%)
+
+--- Bước 7: hàm chuẩn hóa mô tả (nguyên văn, W2/p1_lib.py = DEDUP_SRC của notebook R2):
+def norm_text(s, keep_digits=True):
+    # Chuẩn hóa: NFC, chữ thường, ký tự không phải chữ/số -> khoảng trắng, gộp khoảng trắng.
+    # keep_digits=True: GIỮ chữ số (số nhà, diện tích, giá nằm trong chữ số).
+    s = unicodedata.normalize("NFC", s if isinstance(s, str) else "").lower()
+    s = re.sub(r"[\W_]+" if keep_digits else r"[\W_\d]+", " ", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+Khóa mô tả = norm_text(description, keep_digits=True), chỉ dùng khi dài ≥ 50 ký tự. Khóa thuộc tính = (đường, phường, giá, diện tích) với đường/phường = strip().lower(); tên đường dạng số (RE_NUM_STREET = '^\\s*(số\\s*)?\\d+\\s*$') không dùng khóa thuộc tính. Nối bắc cầu (union-find). Giữ tin published_at mới nhất.
+
+--- Bước 7. Khử trùng lặp, quy tắc A (giữ tin mới nhất) [chất lượng] | trước 100,664 → sau 51,511 | bị loại 49,153 (48.83%)
+    5 ví dụ bị loại (seed 42):
+    - r17140 | Đất | Loseby / Phước Mỹ | giá 37500000000.0 | 171.0 m² | 219 tr/m² | Lô góc quyền lực 2 mặt tiền đường Loseby & Dương Trí Trạch - 3x.x tỷ
+    - r22392 | Đất | Lê Văn Quý / Phước Mỹ | giá 80000000000.0 | 434.0 m² | 184 tr/m² | Chào bán lô góc 2 mặt tiền Lê Văn Quý, diện tích 434m2, giá 80 tỷ
+    - r117854 | Nhà | Bắc Đẩu / Thanh Bình | giá 6300000000.0 | 71.0 m² | 88.7 tr/m² | Chính chủ cần bán 2 căn nhà 3 tầng kiệt ô tô 5m Hải Châu, Đà Nẵng.
+    - r157422 | Đất | Đông Kinh Nghĩa Thục / An Hải Bắc | giá 25000000000.0 | 126.0 m² | 198 tr/m² | Bán đất biển lô góc 2 mặt tiền đường thông ra biển Phạm Văn Đồng Đà Nẵng 126m2 giá 25 tỷ
+    - r143312 | Đất | Lương Thúc Kỳ / Hòa Hải | giá 16000000000.0 | 164.0 m² | 97.6 tr/m² | Bán đất góc 2 MT Lương Thúc Kỳ- sơn Thuỷ 2 164 m2, Ngũ Hành Sơn, Đà Nẵng
+    nhóm ≥ 2 tin: 24,222; nhóm lớn nhất 58 tin
+    So sánh: chỉ khớp mô tả (không dùng khóa thuộc tính) → còn 89,120 tin; quy tắc A → 51,511
+
+Đã lưu df_scope_p1.parquet: 51,511 tin | nhà 22,860 / đất 28,651
+ buoc                                       quy_tac   tieu_chi  truoc    sau  bi_loai  pct_loai  pct_con_so_voi_ban_dau
+    0                               Toàn bộ Đà Nẵng            185973 185973        0      0.00                  100.00
+    1       Loại tin có tên bắt đầu bằng 'cho thuê' chất lượng 185973 185968        5      0.00                  100.00
+    2 Giữ Đất, Nhà, Biệt thự/Nhà liền kề, Shophouse    phạm vi 185968 155239    30729     16.52                   83.47
+    3                      Giá > 0 và diện tích > 0 chất lượng 155239 144876    10363      6.68                   77.90
+    4                 Có đủ tên đường và tên phường    phạm vi 144876 100934    43942     30.33                   54.27
+    5             Giá/m² trong [0.5; 1500] triệu/m² chất lượng 100934 100866       68      0.07                   54.24
+    6      Loại tin nhà nghi mạnh ghi diện tích sàn chất lượng 100866 100664      202      0.20                   54.13
+    7   Khử trùng lặp, quy tắc A (giữ tin mới nhất) chất lượng 100664  51511    49153     48.83                   27.70
+
+Cờ gia_m2_bien: 32 tin ([0,5; 1): 18; (1.000; 1.500]: 14)
+Cờ nhieu_so_m2 (mô tả có ≥ 2 số m² ≥ 10 lệch nhau > 2%): nhà 3,094/22,860 (13.5%); đất 1,322/28,651 (4.6%)
+Cờ nghi_duong_rong, co_toa_can_ho: để giai đoạn 2 (cần tab_features bản mới).
+
+--- Mẫu 150 tin và 40 tin holdout trong df_scope_p1
+mẫu 150 tin (W2/label_sample.csv): còn 149/150
+   thiếu r98166: bị loại ở bước [6]
+holdout 40 tin (W2/eval/holdout_sample.csv): còn 39/40
+   thiếu r112659: bị loại ở bước [7]; nhóm trùng giữ r147300
+
+--- Kiểm hồi quy với phễu cũ
+Phễu cũ (p1–p99, không bước 6) dựng lại bằng p1_lib: 50,537 tin, trùng tập raw_row của df_scope.parquet: True
+Bước 6 trên df_scope cũ bằng p1_lib: 136 tin nghi mạnh, trùng từng tin với W2/eval/mentor_C_flags.parquet: True; số tầng hợp nhất trùng tab_features: True
+nhieu_so_m2 trên nhóm nhà df_scope cũ: 3,073/22,514 (13.6%) (PROTOCOL ghi khoảng 13,6%)
+
+--- Bằng chứng ngưỡng giá/m² (trên tin sau bước 4)
+                                       cach  bi_cat  duoi  tren  pct  cat_Đất  cat_Nhà  cat_Biệt thự/Nhà liền kề  cat_Shophouse  cat_Hoa_Vang
+                      p1–p99 theo loại hình    2014  1009  1005 2.00     1214      717                        52             31           673
+Hàng rào IQR trên thang log, theo loại hình    1811  1594   217 1.79     1315      437                        44             15          1312
+           Ngưỡng chọn [0.5; 1500] triệu/m²      68    40    28 0.07       36       29                         2              1            12
+Ngưỡng theo loại hình (triệu/m²): Đất: p1 7.13, p99 348.8, IQR [12.09; 549.0]; Nhà: p1 25.20, p99 425.0, IQR [22.95; 484.2]; Biệt thự/Nhà liền kề: p1 25.85, p99 314.7, IQR [26.75; 418.1]; Shophouse: p1 42.25, p99 357.1, IQR [29.47; 407.8]
+Tin bị IQR cắt mà ngưỡng chọn giữ: 1,743; 10 tin để đọc: W2/audit/p1_iqr_doc.txt
+Đã lưu figures/fig_p1_nguong_gia.png

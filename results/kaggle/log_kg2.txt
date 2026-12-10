@@ -1,0 +1,31 @@
+Way đường: 68,937; có tên 67,079 (33,431 tên); đường lớn 19,332; có tên trừ 'Hẻm/Kiệt/Ngõ…' 36,327
+Cấp đường có tên: {'residential': 29369, 'service': 18029, 'tertiary': 5196, 'secondary': 4813, 'primary': 4645, 'trunk': 2820, 'unclassified': 534, 'motorway': 484, 'motorway_link': 276, 'trunk_link': 267, 'primary_link': 262, 'secondary_link': 114}
+Tin có Position: 7,125 {'Đường chính': 4438, 'Trong hẻm': 2687}
+     loai               khoang_cach_toi  n_duong_chinh  n_trong_hem   AUC  AUC_lo  AUC_hi  AUC_lo_cum_phuong  AUC_hi_cum_phuong  dc_p25   dc_tv  dc_p75  dc_duoi2m  th_p25   th_tv  th_p75  th_duoi2m
+      Gộp                  đường có tên           4438         2687 0.436   0.422   0.451              0.396              0.486   6.575  18.667  87.457      0.082   5.211  13.356  53.087      0.115
+      Gộp                     đường lớn           4438         2687 0.475   0.461   0.488              0.445              0.505  46.776 146.203 325.383      0.022  62.399 125.234 237.623      0.019
+      Gộp đường có tên trừ Hẻm/Kiệt/Ngõ           4438         2687 0.582   0.568   0.596              0.552              0.623   9.190  33.835 117.848      0.062  29.957  64.401 112.670      0.042
+      Đất                  đường có tên           2778          846 0.545   0.524   0.565              0.500              0.590  10.450  46.298 147.952      0.050  24.379  65.015 128.732      0.032
+      Đất                     đường lớn           2778          846 0.516   0.495   0.536              0.480              0.552  67.314 194.248 404.706      0.016 100.410 176.765 356.338      0.002
+      Đất đường có tên trừ Hẻm/Kiệt/Ngõ           2778          846 0.608   0.588   0.627              0.575              0.638  11.991  58.849 168.822      0.045  55.594  94.288 182.152      0.017
+Nhà riêng                  đường có tên           1660         1841 0.491   0.472   0.509              0.450              0.533   4.183   9.317  17.989      0.135   3.662   8.703  19.786      0.154
+Nhà riêng                     đường lớn           1660         1841 0.529   0.511   0.548              0.498              0.563  24.752  96.757 200.308      0.033  51.755 105.099 197.656      0.027
+Nhà riêng đường có tên trừ Hẻm/Kiệt/Ngõ           1660         1841 0.672   0.653   0.690              0.645              0.702   6.696  15.657  53.125      0.090  22.110  52.995  91.415      0.054
+Spearman(kc tới đường có tên, Alley Width), Trong hẻm, Gộp: rho = 0.076 (p = 0.0025, n = 1,564)
+Spearman(kc tới đường có tên, Alley Width), Trong hẻm, Đất: rho = -0.058 (p = 0.16, n = 594)
+Spearman(kc tới đường có tên, Alley Width), Trong hẻm, Nhà riêng: rho = 0.062 (p = 0.053, n = 970)
+Đường gần nhất theo Position (tỉ lệ highway):
+Position      Trong hẻm  Đường chính
+hw_gan                              
+residential       0.588        0.565
+tertiary          0.109        0.212
+secondary         0.055        0.094
+service           0.206        0.052
+primary           0.022        0.042
+unclassified      0.006        0.018
+trunk             0.009        0.010
+motorway          0.004        0.007
+Mọi tin trong phạm vi (n = 10,473): trung vị kc tới đường có tên 19.9 m; < 2 m: 7.1%; > 300 m: 8.0%
+
+QUYẾT ĐỊNH (luật mục 4, AUC gộp = 0.436 [0.422; 0.451]): AUC < 0,60: dừng hẳn, viết báo cáo ngắn
+Đã lưu figures/fig_kg_p1_khoang_cach.png

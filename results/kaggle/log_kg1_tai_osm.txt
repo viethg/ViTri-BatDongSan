@@ -1,0 +1,18 @@
+đã có data\external\osm_kaggle\duong_00.json
+đã có data\external\osm_kaggle\duong_01.json
+đã có data\external\osm_kaggle\duong_10.json
+duong 11: HTTP 502, thử lại sau 30 s
+duong 11: HTTP 502, thử lại sau 60 s
+data\external\osm_kaggle\duong_11.json: 26,056 phần tử, 18.2 MB, 45 s, md5 c8d1d01dcc67eb32123295413e054e2f
+data\external\osm_kaggle\poi_00.json: 1,960 phần tử, 0.5 MB, 34 s, md5 fa05f19cb2e26cb363e8390a5fc0ff38
+data\external\osm_kaggle\poi_01.json: 223 phần tử, 0.1 MB, 19 s, md5 d460bacd33d85ef0f16a7284d6e2ce9b
+poi 10: HTTP 502, thử lại sau 30 s
+data\external\osm_kaggle\poi_10.json: 13,086 phần tử, 3.5 MB, 26 s, md5 6ddce9cca44b7ed61a335d7fb1758ead
+poi 11: HTTP 502, thử lại sau 30 s
+data\external\osm_kaggle\poi_11.json: 13,306 phần tử, 3.4 MB, 32 s, md5 ab310ec11530b70e3dd59048dd478bb3
+data\external\osm_kaggle\nuoc_00.json: 618 phần tử, 1.8 MB, 23 s, md5 3e27b994ee0b824da1c7c02a069431e0
+nuoc 01: HTTP 502, thử lại sau 30 s
+data\external\osm_kaggle\nuoc_01.json: 1,479 phần tử, 4.6 MB, 26 s, md5 111b67ed733c65d05df8557f41a78275
+data\external\osm_kaggle\nuoc_10.json: 1,353 phần tử, 3.4 MB, 28 s, md5 4aa1aa3aff7ee094289979e632f02192
+data\external\osm_kaggle\nuoc_11.json: 2,517 phần tử, 5.3 MB, 28 s, md5 5c7d13695b6a1c112c6c9f66f7e73cb3
+Xong 2026-11-29 15:49:52

@@ -1,0 +1,13 @@
+﻿id,ten,ngu_canh,max_ra
+baidu/ernie-5.5-flash-preview:free,Baidu: ERNIE-5.5-Flash-Preview (free),1024000,921600
+google/gemma-4-26b-a4b-it:free,Google: Gemma 4 26B A4B  (free),262144,32768
+google/gemma-4-31b-it:free,Google: Gemma 4 31B (free),262144,32768
+liquid/lfm-3-1.7b:free,LiquidAI: LFM3-1.7B (free),262144,8192
+nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free,NVIDIA: Nemotron 3 Nano Omni (free),256000,65536
+nvidia/nemotron-3-ultra-550b-a55b:free,NVIDIA: Nemotron 3 Ultra (free),1000000,65536
+nvidia/nemotron-3.5-lightning:free,NVIDIA: Nemotron 3.5 Lightning (free),1000000,65536
+nvidia/nemotron-3.5-super-vl:free,NVIDIA: Nemotron 3.5 Super VL (free),1000000,131072
+particle-ai/particle-1:free,Particle AI: Particle-1 (free),1048576,943718
+recursive/flint-v1.1:free,Recursive: Flint 1.1 (free),262144,235929
+scaledown/toolcall:free,ScaleDown: Toolcall (free),1000000,900000
+~recursive/flint-latest:free,Recursive: Flint Latest (free),262144,235929

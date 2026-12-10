@@ -1,0 +1,16 @@
+
+===== hb2 H2 hồi quy 2026-12-09 14:55:29 | RAM trống 1.5 GB =====
+Đà Nẵng: 37,002 tin (1,816 tọa độ khác nhau); khoảng cách tới đường sắp có: trung vị 926 m; ≤ 300 m 6,342 tin, ≤ 500 m 10,800, ≤ 1.000 m 20,117; cấp gần nhất {'duong_sat': 29264, 'tertiary': 6034, 'secondary': 1172, 'motorway': 309, 'primary': 118, 'trunk': 105}; thiếu kc hiện có 0
+RAM trống 1.26 GB < 1.5 GB, chờ 3 phút
+  ≤ 500 m: -15.80% [-19.97; -11.68] (cụm [-19.83; -11.57]); 10,800 tin / 568 đơn vị gần; phường có cả hai 20 (89 s)
+  ≤ 300 m: -11.94% [-16.25; -7.56] (cụm [-16.31; -7.35]); 6,342 tin / 374 đơn vị gần; phường có cả hai 19 (86 s)
+  ≤ 1000 m: -2.53% [-7.66; +4.06] (cụm [-7.83; +3.07]); 20,117 tin / 943 đơn vị gần; phường có cả hai 26 (80 s)
+  phép giả 200 lần xong (57 s)
+  phép giả: β giả → % trung bình +0.82, khoảng 95% [-10.32; +13.26]; p một phía theo dấu 0.000
+TP. HCM cũ: 10,443 tin (10,259 tọa độ khác nhau); khoảng cách tới đường sắp có: trung vị 1544 m; ≤ 300 m 1,099 tin, ≤ 500 m 1,862, ≤ 1.000 m 3,592; cấp gần nhất {'duong_sat': 3441, 'motorway': 2328, 'primary': 1476, 'secondary': 1386, 'tertiary': 1212, 'trunk': 600}; thiếu kc hiện có 0
+  ≤ 500 m: +4.27% [-1.17; +9.77] (cụm [-0.97; +9.78]); 1,862 tin / 751 đơn vị gần; phường có cả hai 76 (9 s)
+  ≤ 300 m: +4.44% [-1.77; +10.31] (cụm [-1.54; +10.77]); 1,099 tin / 493 đơn vị gần; phường có cả hai 74 (9 s)
+  ≤ 1000 m: +2.21% [-2.50; +7.14] (cụm [-2.38; +7.01]); 3,592 tin / 1,217 đơn vị gần; phường có cả hai 70 (9 s)
+  phép giả 200 lần xong (159 s)
+  phép giả: β giả → % trung bình -0.21, khoảng 95% [-6.94; +7.33]; p một phía theo dấu 0.090
+đã ghi results/geo/hb_h2_he_so.csv, hb_h2_gia.csv

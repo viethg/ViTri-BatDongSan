@@ -1,0 +1,176 @@
+===== Vinhomes Pha 1: phép đếm (điểm V1) =====
+Bộ dữ liệu gốc: 3,500,744 tin, 63 tỉnh; căn hộ chung cư 762,800
+Thô (trước phễu): theo cột 52,511; theo tiêu đề khi cột trống 1,133
+Tên cột có 'vinhome': 67 khóa; chưa có trong bản đồ: không
+Ứng viên tên không có 'vinhome' (thô): 168 tên cột, 45,193 tin
+Lượt 2: 30 tỉnh: An Giang, Bà Rịa - Vũng Tàu, Bình Dương, Bình Định, Bắc Giang, Bắc Ninh, Cần Thơ, Hà Nam, Hà Nội, Hà Tĩnh, Hưng Yên, Hải Phòng, Hồ Chí Minh, Khánh Hòa, Kiên Giang, Long An, Nghệ An, Ninh Thuận, Phú Thọ, Phú Yên, Quảng Nam, Quảng Ngãi, Quảng Ninh, Thanh Hóa, Thái Nguyên, Tiền Giang, Tây Ninh, Vĩnh Long, Đà Nẵng, Đồng Nai
+Đọc 759,377 tin căn hộ chung cư của 30 tỉnh
+
+=== Phễu theo tỉnh (căn hộ chung cư toàn tỉnh → … → luật C; rồi nhận diện Vinhomes trên tin được giữ) ===
+  An Giang: 18 → bỏ thuê 18 → giá, dt > 0 17 → phường và (đường hoặc dự án) 7 → giá/m² [0,5; 1.500] 7 → luật C 5 | Vinhomes 0 [cột 0; tiêu đề 0] | ứng viên 4 | chỉ nhắc trong mô tả (không tính) 0
+      tin Vinhomes trên dòng qua từng bước: 0 → 0 → 0 → 0 → 0; nhóm luật C trộn Vinhomes/không Vinhomes 0 (tin được giữ không Vinhomes: 0)
+  Bà Rịa - Vũng Tàu: 5,894 → bỏ thuê 5,892 → giá, dt > 0 5,591 → phường và (đường hoặc dự án) 4,056 → giá/m² [0,5; 1.500] 4,054 → luật C 1,853 | Vinhomes 1 [cột 1; tiêu đề 0] | ứng viên 0 | chỉ nhắc trong mô tả (không tính) 1
+      tin Vinhomes trên dòng qua từng bước: 1 → 1 → 1 → 1 → 1; nhóm luật C trộn Vinhomes/không Vinhomes 0 (tin được giữ không Vinhomes: 0)
+  Bình Dương: 54,725 → bỏ thuê 54,713 → giá, dt > 0 51,871 → phường và (đường hoặc dự án) 46,430 → giá/m² [0,5; 1.500] 46,409 → luật C 16,405 | Vinhomes 0 [cột 0; tiêu đề 0] | ứng viên 1,140 | chỉ nhắc trong mô tả (không tính) 16
+      tin Vinhomes trên dòng qua từng bước: 0 → 0 → 0 → 0 → 0; nhóm luật C trộn Vinhomes/không Vinhomes 0 (tin được giữ không Vinhomes: 0)
+  Bình Định: 2,423 → bỏ thuê 2,423 → giá, dt > 0 2,264 → phường và (đường hoặc dự án) 1,539 → giá/m² [0,5; 1.500] 1,537 → luật C 595 | Vinhomes 0 [cột 0; tiêu đề 0] | ứng viên 62 | chỉ nhắc trong mô tả (không tính) 0
+      tin Vinhomes trên dòng qua từng bước: 0 → 0 → 0 → 0 → 0; nhóm luật C trộn Vinhomes/không Vinhomes 0 (tin được giữ không Vinhomes: 0)
+  Bắc Giang: 1,425 → bỏ thuê 1,425 → giá, dt > 0 1,041 → phường và (đường hoặc dự án) 947 → giá/m² [0,5; 1.500] 945 → luật C 547 | Vinhomes 28 [cột 28; tiêu đề 0] | ứng viên 157 | chỉ nhắc trong mô tả (không tính) 1
+      tin Vinhomes trên dòng qua từng bước: 55 → 55 → 35 → 35 → 35; nhóm luật C trộn Vinhomes/không Vinhomes 1 (tin được giữ không Vinhomes: 0)
+  Bắc Ninh: 1,373 → bỏ thuê 1,373 → giá, dt > 0 1,129 → phường và (đường hoặc dự án) 785 → giá/m² [0,5; 1.500] 785 → luật C 510 | Vinhomes 33 [cột 33; tiêu đề 0] | ứng viên 29 | chỉ nhắc trong mô tả (không tính) 5
+      tin Vinhomes trên dòng qua từng bước: 70 → 70 → 48 → 48 → 48; nhóm luật C trộn Vinhomes/không Vinhomes 0 (tin được giữ không Vinhomes: 0)
+  Cần Thơ: 1,296 → bỏ thuê 1,293 → giá, dt > 0 1,189 → phường và (đường hoặc dự án) 1,066 → giá/m² [0,5; 1.500] 1,066 → luật C 478 | Vinhomes 0 [cột 0; tiêu đề 0] | ứng viên 107 | chỉ nhắc trong mô tả (không tính) 0
+      tin Vinhomes trên dòng qua từng bước: 0 → 0 → 0 → 0 → 0; nhóm luật C trộn Vinhomes/không Vinhomes 0 (tin được giữ không Vinhomes: 0)
+  Hà Nam: 4,359 → bỏ thuê 4,359 → giá, dt > 0 3,784 → phường và (đường hoặc dự án) 1,794 → giá/m² [0,5; 1.500] 1,792 → luật C 783 | Vinhomes 0 [cột 0; tiêu đề 0] | ứng viên 49 | chỉ nhắc trong mô tả (không tính) 0
+      tin Vinhomes trên dòng qua từng bước: 0 → 0 → 0 → 0 → 0; nhóm luật C trộn Vinhomes/không Vinhomes 0 (tin được giữ không Vinhomes: 0)
+  Hà Nội: 303,589 → bỏ thuê 303,576 → giá, dt > 0 257,633 → phường và (đường hoặc dự án) 203,613 → giá/m² [0,5; 1.500] 203,526 → luật C 102,509 | Vinhomes 11,024 [cột 10,911; tiêu đề 113] | ứng viên 4,710 | chỉ nhắc trong mô tả (không tính) 3,708
+      tin Vinhomes trên dòng qua từng bước: 29,593 → 29,590 → 26,686 → 19,536 → 19,529; nhóm luật C trộn Vinhomes/không Vinhomes 319 (tin được giữ không Vinhomes: 178)
+  Hà Tĩnh: 13 → bỏ thuê 13 → giá, dt > 0 8 → phường và (đường hoặc dự án) 0 → giá/m² [0,5; 1.500] 0 → luật C 0 | Vinhomes 0 [cột 0; tiêu đề 0] | ứng viên 0 | chỉ nhắc trong mô tả (không tính) 0
+      tin Vinhomes trên dòng qua từng bước: 2 → 2 → 2 → 0 → 0; nhóm luật C trộn Vinhomes/không Vinhomes 0 (tin được giữ không Vinhomes: 0)
+  Hưng Yên: 25,552 → bỏ thuê 25,551 → giá, dt > 0 21,695 → phường và (đường hoặc dự án) 20,869 → giá/m² [0,5; 1.500] 20,851 → luật C 9,660 | Vinhomes 669 [cột 669; tiêu đề 0] | ứng viên 848 | chỉ nhắc trong mô tả (không tính) 1,128
+      tin Vinhomes trên dòng qua từng bước: 2,278 → 2,278 → 1,411 → 1,382 → 1,379; nhóm luật C trộn Vinhomes/không Vinhomes 269 (tin được giữ không Vinhomes: 139)
+  Hải Phòng: 8,793 → bỏ thuê 8,792 → giá, dt > 0 7,374 → phường và (đường hoặc dự án) 6,416 → giá/m² [0,5; 1.500] 6,413 → luật C 3,234 | Vinhomes 4 [cột 3; tiêu đề 1] | ứng viên 263 | chỉ nhắc trong mô tả (không tính) 155
+      tin Vinhomes trên dòng qua từng bước: 123 → 123 → 91 → 6 → 6; nhóm luật C trộn Vinhomes/không Vinhomes 2 (tin được giữ không Vinhomes: 2)
+  Hồ Chí Minh: 279,948 → bỏ thuê 279,894 → giá, dt > 0 265,005 → phường và (đường hoặc dự án) 180,725 → giá/m² [0,5; 1.500] 180,648 → luật C 70,300 | Vinhomes 6,056 [cột 6,040; tiêu đề 16] | ứng viên 4,523 | chỉ nhắc trong mô tả (không tính) 668
+      tin Vinhomes trên dòng qua từng bước: 21,006 → 21,006 → 20,380 → 13,046 → 13,040; nhóm luật C trộn Vinhomes/không Vinhomes 64 (tin được giữ không Vinhomes: 25)
+  Khánh Hòa: 15,660 → bỏ thuê 15,657 → giá, dt > 0 14,247 → phường và (đường hoặc dự án) 11,906 → giá/m² [0,5; 1.500] 11,901 → luật C 4,113 | Vinhomes 0 [cột 0; tiêu đề 0] | ứng viên 103 | chỉ nhắc trong mô tả (không tính) 1
+      tin Vinhomes trên dòng qua từng bước: 0 → 0 → 0 → 0 → 0; nhóm luật C trộn Vinhomes/không Vinhomes 0 (tin được giữ không Vinhomes: 0)
+  Kiên Giang: 1,012 → bỏ thuê 1,012 → giá, dt > 0 828 → phường và (đường hoặc dự án) 813 → giá/m² [0,5; 1.500] 813 → luật C 395 | Vinhomes 0 [cột 0; tiêu đề 0] | ứng viên 0 | chỉ nhắc trong mô tả (không tính) 2
+      tin Vinhomes trên dòng qua từng bước: 0 → 0 → 0 → 0 → 0; nhóm luật C trộn Vinhomes/không Vinhomes 0 (tin được giữ không Vinhomes: 0)
+  Long An: 5,575 → bỏ thuê 5,574 → giá, dt > 0 5,055 → phường và (đường hoặc dự án) 4,744 → giá/m² [0,5; 1.500] 4,743 → luật C 1,450 | Vinhomes 4 [cột 3; tiêu đề 1] | ứng viên 0 | chỉ nhắc trong mô tả (không tính) 4
+      tin Vinhomes trên dòng qua từng bước: 9 → 9 → 5 → 5 → 5; nhóm luật C trộn Vinhomes/không Vinhomes 0 (tin được giữ không Vinhomes: 0)
+  Nghệ An: 1,120 → bỏ thuê 1,120 → giá, dt > 0 724 → phường và (đường hoặc dự án) 538 → giá/m² [0,5; 1.500] 538 → luật C 373 | Vinhomes 0 [cột 0; tiêu đề 0] | ứng viên 55 | chỉ nhắc trong mô tả (không tính) 2
+      tin Vinhomes trên dòng qua từng bước: 2 → 2 → 1 → 0 → 0; nhóm luật C trộn Vinhomes/không Vinhomes 0 (tin được giữ không Vinhomes: 0)
+  Ninh Thuận: 337 → bỏ thuê 337 → giá, dt > 0 281 → phường và (đường hoặc dự án) 155 → giá/m² [0,5; 1.500] 155 → luật C 102 | Vinhomes 0 [cột 0; tiêu đề 0] | ứng viên 8 | chỉ nhắc trong mô tả (không tính) 0
+      tin Vinhomes trên dòng qua từng bước: 0 → 0 → 0 → 0 → 0; nhóm luật C trộn Vinhomes/không Vinhomes 0 (tin được giữ không Vinhomes: 0)
+  Phú Thọ: 353 → bỏ thuê 353 → giá, dt > 0 292 → phường và (đường hoặc dự án) 266 → giá/m² [0,5; 1.500] 266 → luật C 152 | Vinhomes 0 [cột 0; tiêu đề 0] | ứng viên 3 | chỉ nhắc trong mô tả (không tính) 0
+      tin Vinhomes trên dòng qua từng bước: 0 → 0 → 0 → 0 → 0; nhóm luật C trộn Vinhomes/không Vinhomes 0 (tin được giữ không Vinhomes: 0)
+  Phú Yên: 44 → bỏ thuê 44 → giá, dt > 0 27 → phường và (đường hoặc dự án) 23 → giá/m² [0,5; 1.500] 23 → luật C 17 | Vinhomes 0 [cột 0; tiêu đề 0] | ứng viên 3 | chỉ nhắc trong mô tả (không tính) 0
+      tin Vinhomes trên dòng qua từng bước: 0 → 0 → 0 → 0 → 0; nhóm luật C trộn Vinhomes/không Vinhomes 0 (tin được giữ không Vinhomes: 0)
+  Quảng Nam: 9 → bỏ thuê 9 → giá, dt > 0 8 → phường và (đường hoặc dự án) 5 → giá/m² [0,5; 1.500] 5 → luật C 3 | Vinhomes 0 [cột 0; tiêu đề 0] | ứng viên 0 | chỉ nhắc trong mô tả (không tính) 0
+      tin Vinhomes trên dòng qua từng bước: 0 → 0 → 0 → 0 → 0; nhóm luật C trộn Vinhomes/không Vinhomes 0 (tin được giữ không Vinhomes: 0)
+  Quảng Ngãi: 3 → bỏ thuê 3 → giá, dt > 0 1 → phường và (đường hoặc dự án) 0 → giá/m² [0,5; 1.500] 0 → luật C 0 | Vinhomes 0 [cột 0; tiêu đề 0] | ứng viên 0 | chỉ nhắc trong mô tả (không tính) 0
+      tin Vinhomes trên dòng qua từng bước: 0 → 0 → 0 → 0 → 0; nhóm luật C trộn Vinhomes/không Vinhomes 0 (tin được giữ không Vinhomes: 0)
+  Quảng Ninh: 6,111 → bỏ thuê 6,111 → giá, dt > 0 4,974 → phường và (đường hoặc dự án) 4,259 → giá/m² [0,5; 1.500] 4,259 → luật C 2,259 | Vinhomes 0 [cột 0; tiêu đề 0] | ứng viên 943 | chỉ nhắc trong mô tả (không tính) 0
+      tin Vinhomes trên dòng qua từng bước: 1 → 1 → 0 → 0 → 0; nhóm luật C trộn Vinhomes/không Vinhomes 0 (tin được giữ không Vinhomes: 0)
+  Thanh Hóa: 1,837 → bỏ thuê 1,837 → giá, dt > 0 1,403 → phường và (đường hoặc dự án) 1,251 → giá/m² [0,5; 1.500] 1,250 → luật C 809 | Vinhomes 233 [cột 212; tiêu đề 21] | ứng viên 0 | chỉ nhắc trong mô tả (không tính) 224
+      tin Vinhomes trên dòng qua từng bước: 498 → 498 → 372 → 290 → 290; nhóm luật C trộn Vinhomes/không Vinhomes 11 (tin được giữ không Vinhomes: 6)
+  Thái Nguyên: 3,579 → bỏ thuê 3,579 → giá, dt > 0 2,941 → phường và (đường hoặc dự án) 2,836 → giá/m² [0,5; 1.500] 2,833 → luật C 1,216 | Vinhomes 0 [cột 0; tiêu đề 0] | ứng viên 10 | chỉ nhắc trong mô tả (không tính) 0
+      tin Vinhomes trên dòng qua từng bước: 0 → 0 → 0 → 0 → 0; nhóm luật C trộn Vinhomes/không Vinhomes 0 (tin được giữ không Vinhomes: 0)
+  Tiền Giang: 94 → bỏ thuê 94 → giá, dt > 0 91 → phường và (đường hoặc dự án) 36 → giá/m² [0,5; 1.500] 36 → luật C 22 | Vinhomes 0 [cột 0; tiêu đề 0] | ứng viên 0 | chỉ nhắc trong mô tả (không tính) 0
+      tin Vinhomes trên dòng qua từng bước: 0 → 0 → 0 → 0 → 0; nhóm luật C trộn Vinhomes/không Vinhomes 0 (tin được giữ không Vinhomes: 0)
+  Tây Ninh: 75 → bỏ thuê 75 → giá, dt > 0 68 → phường và (đường hoặc dự án) 68 → giá/m² [0,5; 1.500] 68 → luật C 53 | Vinhomes 0 [cột 0; tiêu đề 0] | ứng viên 53 | chỉ nhắc trong mô tả (không tính) 0
+      tin Vinhomes trên dòng qua từng bước: 0 → 0 → 0 → 0 → 0; nhóm luật C trộn Vinhomes/không Vinhomes 0 (tin được giữ không Vinhomes: 0)
+  Vĩnh Long: 2 → bỏ thuê 2 → giá, dt > 0 1 → phường và (đường hoặc dự án) 0 → giá/m² [0,5; 1.500] 0 → luật C 0 | Vinhomes 0 [cột 0; tiêu đề 0] | ứng viên 0 | chỉ nhắc trong mô tả (không tính) 0
+      tin Vinhomes trên dòng qua từng bước: 1 → 1 → 0 → 0 → 0; nhóm luật C trộn Vinhomes/không Vinhomes 0 (tin được giữ không Vinhomes: 0)
+  Đà Nẵng: 30,730 → bỏ thuê 30,729 → giá, dt > 0 22,999 → phường và (đường hoặc dự án) 19,707 → giá/m² [0,5; 1.500] 19,690 → luật C 9,510 | Vinhomes 0 [cột 0; tiêu đề 0] | ứng viên 551 | chỉ nhắc trong mô tả (không tính) 10
+      tin Vinhomes trên dòng qua từng bước: 5 → 5 → 2 → 0 → 0; nhóm luật C trộn Vinhomes/không Vinhomes 0 (tin được giữ không Vinhomes: 0)
+  Đồng Nai: 3,428 → bỏ thuê 3,428 → giá, dt > 0 3,144 → phường và (đường hoặc dự án) 2,433 → giá/m² [0,5; 1.500] 2,433 → luật C 881 | Vinhomes 0 [cột 0; tiêu đề 0] | ứng viên 276 | chỉ nhắc trong mô tả (không tính) 0
+      tin Vinhomes trên dòng qua từng bước: 0 → 0 → 0 → 0 → 0; nhóm luật C trộn Vinhomes/không Vinhomes 0 (tin được giữ không Vinhomes: 0)
+  Kiểm khớp phép đo 25/11: Hà Nội 11,024 (25/11: 11,024) → KHỚP
+  Kiểm khớp phép đo 25/11: Hồ Chí Minh 6,056 (25/11: 6,056) → KHỚP
+
+=== Hai cấp tên (bản nháp) ===
+  Loại gán (tin Vinhomes, không tính ứng viên): phân khu 9,017; cấp đại đô thị, chưa rõ phân khu 6,757; đứng riêng 2,126; tiêu đề: cấp đại đô thị 89; tiêu đề: không xác định đại đô thị 45; tiêu đề: phân khu 18
+  Tin Vinhomes ghi ở cấp đại đô thị (chưa rõ phân khu): 6,829 (37.8%); trong đó văn bản nhắc đúng một phân khu của đại đô thị đó: 1,284 (chỉ đo, chưa áp)
+    Vinhomes Central Park: 1,282 tin chưa rõ phân khu; văn bản nhắc đúng một phân khu 633
+    Vinhomes Global Gate (Cổ Loa): 193 tin chưa rõ phân khu; văn bản nhắc đúng một phân khu 9
+    Vinhomes Golden River: 748 tin chưa rõ phân khu; văn bản nhắc đúng một phân khu 84
+    Vinhomes Grand Park: 740 tin chưa rõ phân khu; văn bản nhắc đúng một phân khu 227
+    Vinhomes Ocean Park: 1,691 tin chưa rõ phân khu; văn bản nhắc đúng một phân khu 90
+    Vinhomes Ocean Park 2: 608 tin chưa rõ phân khu; văn bản nhắc đúng một phân khu 24
+    Vinhomes Ocean Park 3: 59 tin chưa rõ phân khu; văn bản nhắc đúng một phân khu 0
+    Vinhomes Riverside: 8 tin chưa rõ phân khu; văn bản nhắc đúng một phân khu 2
+    Vinhomes Smart City: 866 tin chưa rõ phân khu; văn bản nhắc đúng một phân khu 86
+    Vinhomes Times City: 634 tin chưa rõ phân khu; văn bản nhắc đúng một phân khu 129
+
+  Tin Vinhomes có tỉnh khác tỉnh phổ biến của đại đô thị: 1: Vinhomes Sky Park (Bắc Giang) ghi Hà Nội 1
+
+=== Số đếm theo tỉnh (sau phễu và luật C) ===
+  [Vinhomes (cột + tiêu đề), có đại đô thị] Hà Nội: 10,995 tin, 17 đại đô thị, 33 phân khu (24 phân khu ≥ 30 tin) | phòng ngủ 91%, phòng tắm 88%, hướng 72%, số tầng tòa 0%, có quận 100% | quảng cáo 9.8% | 2025-06 → 2026-03 | VÀO MÔ HÌNH
+  [Vinhomes (cột + tiêu đề), có đại đô thị] Hồ Chí Minh: 6,055 tin, 4 đại đô thị, 11 phân khu (10 phân khu ≥ 30 tin) | phòng ngủ 93%, phòng tắm 90%, hướng 52%, số tầng tòa 0%, có quận 100% | quảng cáo 22.1% | 2025-06 → 2026-03 | VÀO MÔ HÌNH
+  [Vinhomes (cột + tiêu đề), có đại đô thị] Hưng Yên: 669 tin, 2 đại đô thị, 4 phân khu (2 phân khu ≥ 30 tin) | phòng ngủ 83%, phòng tắm 74%, hướng 72%, số tầng tòa 3%, có quận 100% | quảng cáo 43.5% | 2025-06 → 2026-03 | VÀO MÔ HÌNH
+  [Vinhomes (cột + tiêu đề), có đại đô thị] Thanh Hóa: 219 tin, 1 đại đô thị, 1 phân khu (1 phân khu ≥ 30 tin) | phòng ngủ 93%, phòng tắm 83%, hướng 77%, số tầng tòa 0%, có quận 100% | quảng cáo 23.7% | 2025-06 → 2026-03 | chỉ báo số đếm
+  [Vinhomes (cột + tiêu đề), có đại đô thị] Bắc Ninh: 33 tin, 1 đại đô thị, 1 phân khu (1 phân khu ≥ 30 tin) | phòng ngủ 94%, phòng tắm 85%, hướng 58%, số tầng tòa 0%, có quận 100% | quảng cáo 9.1% | 2025-06 → 2026-03 | chỉ báo số đếm
+  [Vinhomes (cột + tiêu đề), có đại đô thị] Bắc Giang: 28 tin, 1 đại đô thị, 1 phân khu (0 phân khu ≥ 30 tin) | phòng ngủ 82%, phòng tắm 79%, hướng 57%, số tầng tòa 0%, có quận 100% | quảng cáo 7.1% | 2025-06 → 2026-03 | chỉ báo số đếm
+  [Vinhomes (cột + tiêu đề), có đại đô thị] Long An: 4 tin, 1 đại đô thị, 1 phân khu (0 phân khu ≥ 30 tin) | phòng ngủ 100%, phòng tắm 50%, hướng 0%, số tầng tòa 0%, có quận 100% | quảng cáo 25.0% | 2025-08 → 2025-08 | chỉ báo số đếm
+  [Vinhomes (cột + tiêu đề), có đại đô thị] Hải Phòng: 3 tin, 3 đại đô thị, 3 phân khu (0 phân khu ≥ 30 tin) | phòng ngủ 33%, phòng tắm 0%, hướng 100%, số tầng tòa 0%, có quận 100% | quảng cáo 66.7% | 2025-06 → 2026-01 | chỉ báo số đếm
+  [Vinhomes (cột + tiêu đề), có đại đô thị] Bà Rịa - Vũng Tàu: 1 tin, 1 đại đô thị, 1 phân khu (0 phân khu ≥ 30 tin) | phòng ngủ 0%, phòng tắm 0%, hướng 0%, số tầng tòa 100%, có quận 100% | quảng cáo 100.0% | 2025-08 → 2025-08 | chỉ báo số đếm
+  [Vinhomes + ứng viên đề xuất thêm] Hà Nội: 11,107 tin, 17 đại đô thị, 33 phân khu (24 phân khu ≥ 30 tin) | phòng ngủ 91%, phòng tắm 88%, hướng 72%, số tầng tòa 0%, có quận 100% | quảng cáo 9.7% | 2025-06 → 2026-03 | VÀO MÔ HÌNH
+  [Vinhomes + ứng viên đề xuất thêm] Hồ Chí Minh: 6,055 tin, 4 đại đô thị, 11 phân khu (10 phân khu ≥ 30 tin) | phòng ngủ 93%, phòng tắm 90%, hướng 52%, số tầng tòa 0%, có quận 100% | quảng cáo 22.1% | 2025-06 → 2026-03 | VÀO MÔ HÌNH
+  [Vinhomes + ứng viên đề xuất thêm] Hưng Yên: 669 tin, 2 đại đô thị, 4 phân khu (2 phân khu ≥ 30 tin) | phòng ngủ 83%, phòng tắm 74%, hướng 72%, số tầng tòa 3%, có quận 100% | quảng cáo 43.5% | 2025-06 → 2026-03 | VÀO MÔ HÌNH
+  [Vinhomes + ứng viên đề xuất thêm] Thanh Hóa: 219 tin, 1 đại đô thị, 1 phân khu (1 phân khu ≥ 30 tin) | phòng ngủ 93%, phòng tắm 83%, hướng 77%, số tầng tòa 0%, có quận 100% | quảng cáo 23.7% | 2025-06 → 2026-03 | chỉ báo số đếm
+  [Vinhomes + ứng viên đề xuất thêm] Bắc Ninh: 33 tin, 1 đại đô thị, 1 phân khu (1 phân khu ≥ 30 tin) | phòng ngủ 94%, phòng tắm 85%, hướng 58%, số tầng tòa 0%, có quận 100% | quảng cáo 9.1% | 2025-06 → 2026-03 | chỉ báo số đếm
+  [Vinhomes + ứng viên đề xuất thêm] Bắc Giang: 28 tin, 1 đại đô thị, 1 phân khu (0 phân khu ≥ 30 tin) | phòng ngủ 82%, phòng tắm 79%, hướng 57%, số tầng tòa 0%, có quận 100% | quảng cáo 7.1% | 2025-06 → 2026-03 | chỉ báo số đếm
+  [Vinhomes + ứng viên đề xuất thêm] Long An: 4 tin, 1 đại đô thị, 1 phân khu (0 phân khu ≥ 30 tin) | phòng ngủ 100%, phòng tắm 50%, hướng 0%, số tầng tòa 0%, có quận 100% | quảng cáo 25.0% | 2025-08 → 2025-08 | chỉ báo số đếm
+  [Vinhomes + ứng viên đề xuất thêm] Hải Phòng: 3 tin, 3 đại đô thị, 3 phân khu (0 phân khu ≥ 30 tin) | phòng ngủ 33%, phòng tắm 0%, hướng 100%, số tầng tòa 0%, có quận 100% | quảng cáo 66.7% | 2025-06 → 2026-01 | chỉ báo số đếm
+  [Vinhomes + ứng viên đề xuất thêm] Bà Rịa - Vũng Tàu: 1 tin, 1 đại đô thị, 1 phân khu (0 phân khu ≥ 30 tin) | phòng ngủ 0%, phòng tắm 0%, hướng 0%, số tầng tòa 100%, có quận 100% | quảng cáo 100.0% | 2025-08 → 2025-08 | chỉ báo số đếm
+
+=== Tỉnh vào mô hình (≥ 300 tin, chưa tính ứng viên): Hà Nội, Hồ Chí Minh, Hưng Yên; tổng 17,719 tin; 23 đại đô thị; 48 phân khu ===
+  Phân khu > 10% tổng số tin (không được rút vào tập khóa): 0: 
+  Phân khu theo cỡ: ≥ 500 tin 15; 100–499 18; 30–99 3; 10–29 3; < 10 9
+  Đại đô thị: Vinhomes Ocean Park (Hà Nội) 4,672 tin / 6 phân khu; Vinhomes Grand Park (Hồ Chí Minh) 3,855 tin / 6 phân khu; Vinhomes Smart City (Hà Nội) 3,231 tin / 9 phân khu; Vinhomes Central Park (Hồ Chí Minh) 1,396 tin / 2 phân khu; Vinhomes Times City (Hà Nội) 901 tin / 2 phân khu; Vinhomes Golden River (Hồ Chí Minh) 749 tin / 2 phân khu; Vinhomes Ocean Park 2 (Hưng Yên) 610 tin / 3 phân khu; Vinhomes Gardenia (Hà Nội) 504 tin / 1 phân khu; Vinhomes Skylake (Hà Nội) 391 tin / 1 phân khu; Vinhomes West Point (Hà Nội) 361 tin / 1 phân khu; Vinhomes Green Bay (Hà Nội) 230 tin / 1 phân khu; Vinhomes Global Gate (Cổ Loa) (Hà Nội) 210 tin / 2 phân khu; Vinhomes Metropolis (Hà Nội) 196 tin / 1 phân khu; Vinhomes Riverside (Hà Nội) 180 tin / 2 phân khu; Vinhomes Nguyễn Chí Thanh (Hà Nội) 66 tin / 1 phân khu; Vinhomes Ocean Park 3 (Hưng Yên) 59 tin / 1 phân khu; Vinhomes Green Paradise (Hồ Chí Minh) 55 tin / 1 phân khu; Vinhomes Wonder Park (Hà Nội) 27 tin / 1 phân khu; Vinhomes Wonder City (Hà Nội) 14 tin / 1 phân khu; Vinhomes Galaxy (Hà Nội) 8 tin / 1 phân khu; Vinhomes Green Villas (Hà Nội) 2 tin / 1 phân khu; Vinhomes Thăng Long (Hà Nội) 1 tin / 1 phân khu; Vinhomes Sky Park (Hà Nội) 1 tin / 1 phân khu
+  Đại đô thị có ≥ 2 phân khu: 9; đứng riêng hoặc chỉ một nhóm: 14
+  Theo tỉnh: Hà Nội 10,995 tin, 33 phân khu, 17 đại đô thị; Hồ Chí Minh 6,055 tin, 11 phân khu, 4 đại đô thị; Hưng Yên 669 tin, 4 phân khu, 2 đại đô thị
+
+  Danh sách phân khu (tỉnh vào mô hình):
+       tinh                    dai_do_thi                                           phan_khu  so_tin  ti_le_tong
+     Hà Nội           Vinhomes Ocean Park           Vinhomes Ocean Park | (chưa rõ phân khu)    1691    0.095434
+Hồ Chí Minh         Vinhomes Central Park         Vinhomes Central Park | (chưa rõ phân khu)    1282    0.072352
+Hồ Chí Minh           Vinhomes Grand Park                  Vinhomes Grand Park | The Beverly    1017    0.057396
+     Hà Nội           Vinhomes Ocean Park                   Vinhomes Ocean Park | The Zurich     965    0.054461
+     Hà Nội           Vinhomes Smart City           Vinhomes Smart City | (chưa rõ phân khu)     866    0.048874
+Hồ Chí Minh           Vinhomes Grand Park                  Vinhomes Grand Park | The Origami     844    0.047632
+Hồ Chí Minh         Vinhomes Golden River         Vinhomes Golden River | (chưa rõ phân khu)     748    0.042215
+Hồ Chí Minh           Vinhomes Grand Park           Vinhomes Grand Park | (chưa rõ phân khu)     740    0.041763
+     Hà Nội           Vinhomes Ocean Park                  Vinhomes Ocean Park | The Beverly     653    0.036853
+     Hà Nội           Vinhomes Times City           Vinhomes Times City | (chưa rõ phân khu)     634    0.035781
+   Hưng Yên         Vinhomes Ocean Park 2         Vinhomes Ocean Park 2 | (chưa rõ phân khu)     608    0.034313
+     Hà Nội           Vinhomes Ocean Park               Vinhomes Ocean Park | The Sapphire 2     594    0.033523
+     Hà Nội           Vinhomes Ocean Park               Vinhomes Ocean Park | The Sapphire 1     546    0.030814
+     Hà Nội           Vinhomes Smart City               Vinhomes Smart City | The Sapphire 2     537    0.030306
+     Hà Nội             Vinhomes Gardenia                                  Vinhomes Gardenia     504    0.028444
+Hồ Chí Minh           Vinhomes Grand Park                Vinhomes Grand Park | Glory Heights     458    0.025848
+     Hà Nội           Vinhomes Smart City      Vinhomes Smart City | The Sapphire (không số)     444    0.025058
+Hồ Chí Minh           Vinhomes Grand Park                  Vinhomes Grand Park | The Rainbow     407    0.022970
+     Hà Nội              Vinhomes Skylake                                   Vinhomes Skylake     391    0.022067
+Hồ Chí Minh           Vinhomes Grand Park                 Vinhomes Grand Park | The Opus One     389    0.021954
+     Hà Nội           Vinhomes West Point                                Vinhomes West Point     361    0.020374
+     Hà Nội           Vinhomes Smart City                   Vinhomes Smart City | The Sakura     361    0.020374
+     Hà Nội           Vinhomes Smart City                    Vinhomes Smart City | The Miami     357    0.020148
+     Hà Nội           Vinhomes Times City                    Vinhomes Times City | Park Hill     267    0.015069
+     Hà Nội           Vinhomes Smart City        Vinhomes Smart City | The Canopy Residences     251    0.014166
+     Hà Nội           Vinhomes Smart City                 Vinhomes Smart City | The Victoria     244    0.013771
+     Hà Nội            Vinhomes Green Bay                                 Vinhomes Green Bay     230    0.012980
+     Hà Nội           Vinhomes Ocean Park                 Vinhomes Ocean Park | The Pavilion     223    0.012585
+     Hà Nội           Vinhomes Metropolis                                Vinhomes Metropolis     196    0.011062
+     Hà Nội Vinhomes Global Gate (Cổ Loa) Vinhomes Global Gate (Cổ Loa) | (chưa rõ phân khu)     193    0.010892
+     Hà Nội            Vinhomes Riverside                      Vinhomes Riverside | Symphony     172    0.009707
+     Hà Nội           Vinhomes Smart City                   Vinhomes Smart City | The Tonkin     170    0.009594
+Hồ Chí Minh         Vinhomes Central Park               Vinhomes Central Park | The Landmark     114    0.006434
+     Hà Nội     Vinhomes Nguyễn Chí Thanh                          Vinhomes Nguyễn Chí Thanh      66    0.003725
+   Hưng Yên         Vinhomes Ocean Park 3         Vinhomes Ocean Park 3 | (chưa rõ phân khu)      59    0.003330
+Hồ Chí Minh       Vinhomes Green Paradise                            Vinhomes Green Paradise      55    0.003104
+     Hà Nội          Vinhomes Wonder Park                               Vinhomes Wonder Park      27    0.001524
+     Hà Nội Vinhomes Global Gate (Cổ Loa)   Vinhomes Global Gate (Cổ Loa) | The Cosmopolitan      17    0.000959
+     Hà Nội          Vinhomes Wonder City                               Vinhomes Wonder City      14    0.000790
+     Hà Nội               Vinhomes Galaxy                                    Vinhomes Galaxy       8    0.000451
+     Hà Nội            Vinhomes Riverside            Vinhomes Riverside | (chưa rõ phân khu)       8    0.000451
+     Hà Nội         Vinhomes Green Villas                              Vinhomes Green Villas       2    0.000113
+     Hà Nội             Vinhomes Sky Park                                  Vinhomes Sky Park       1    0.000056
+     Hà Nội           Vinhomes Thăng Long                                Vinhomes Thăng Long       1    0.000056
+     Hà Nội           Vinhomes Smart City               Vinhomes Smart City | The Sapphire 3       1    0.000056
+   Hưng Yên         Vinhomes Ocean Park 2               Vinhomes Ocean Park 2 | Mega Complex       1    0.000056
+   Hưng Yên         Vinhomes Ocean Park 2                     Vinhomes Ocean Park 2 | Chà Là       1    0.000056
+Hồ Chí Minh         Vinhomes Golden River                   Vinhomes Golden River | The Aqua       1    0.000056
+
+  Tin nhận diện theo tiêu đề: 152; gán đại đô thị được 107; tiêu đề: cấp đại đô thị 89; tiêu đề: không xác định đại đô thị 45; tiêu đề: phân khu 18
+
+=== Ứng viên tên (data/labels/vin/ung_vien_ten.csv): 168 tên; đề xuất thêm 2 (112 tin sau phễu), bỏ 166 (13,785 tin sau phễu) ===
+                     ten_cot                  khop                phan_khu_de_xuat  so_tin_tho  so_tin_sau_pheu   tinh         quan
+park hill premium times city phân khu + đại đô thị Vinhomes Times City | Park Hill         139               98 Hà Nội    Hoàng Mai
+        times city park hill phân khu + đại đô thị Vinhomes Times City | Park Hill        1051               14 Hà Nội Hai Bà Trưng
+
+  Bản đồ tên (data/labels/vin/ban_do_ten.csv): 69 dòng; 35 đại đô thị, 63 phân khu (gồm ứng viên); dòng CẦN DUYỆT trong ghi chú: 5
+
+Đã lưu data/interim/vin/vin_pham_vi_nhap.parquet: 31,949 tin (Vinhomes 18,052, ứng viên 13,897); BẢN NHÁP, chưa là phạm vi chính thức

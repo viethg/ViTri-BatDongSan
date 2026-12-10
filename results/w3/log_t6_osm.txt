@@ -1,0 +1,64 @@
+
+===== 2026-11-17 15:00:54 | T6 chế độ buoc0 | commit 17507efd44e66b3b93299ae6b040dd52a53f6bdd =====
+Điểm: 6,357 | đơn vị có hình học: 2,467
+POI xong (1 giây)
+Chiều dài đường 250 m xong (4 giây)
+Chiều dài đường 500 m xong (12 giây)
+Chiều dài đường 1000 m xong (46 giây)
+Chiều dài đường 2000 m xong (168 giây)
+Công trình xong (173 giây)
+Sử dụng đất xong (211 giây)
+Bước 0, mức đơn vị: 29 cột cũ × 2,467 đơn vị; sai lệch tuyệt đối lớn nhất 0.000e+00; NaN lệch nhau 0
+  3 cột lệch nhiều nhất: {'n_giao_duc_500m': 0.0, 'n_giao_duc_1000m': 0.0, 'n_y_te_500m': 0.0}
+Bước 0, mức tin: 29 cột cũ × 51,511 tin; sai lệch tuyệt đối lớn nhất 0.000e+00; NaN lệch nhau 0
+Đã lưu W3\osm_ban_kinh_p1.parquet: 51,511 tin × 39 cột mới; tỉ lệ thiếu lớn nhất 0.0000
+Tóm tắt 39 cột mới (mức tin):
+                                  mean      min         max
+n_giao_duc_250m                 0.5788   0.0000      7.0000
+n_giao_duc_2000m               22.7792   0.0000     74.4000
+n_y_te_250m                     0.5868   0.0000     11.0000
+n_y_te_2000m                   16.6439   0.0000     59.5000
+n_cho_sieu_thi_250m             2.3525   0.0000     29.0000
+n_cho_sieu_thi_2000m           65.5100   0.0000    222.0000
+n_an_uong_250m                  8.0931   0.0000    107.0000
+n_an_uong_2000m               251.0336   0.0000   1020.0000
+n_tai_chinh_250m                0.9205   0.0000     24.0000
+n_tai_chinh_2000m              43.1519   0.0000    266.5000
+n_du_lich_250m                  4.4510   0.0000     93.0000
+n_du_lich_2000m               121.4114   0.0000    525.0000
+n_giai_tri_250m                 1.2339   0.0000     14.6667
+n_giai_tri_2000m               59.2627   0.0000    146.0000
+n_ton_giao_250m                 0.2567   0.0000      5.2000
+n_ton_giao_2000m               11.1104   0.0000     34.0000
+n_cua_hang_250m                 5.7822   0.0000     76.0000
+n_cua_hang_2000m              165.3278   0.0000    615.5000
+n_poi_250m                     23.3668   0.0000    290.0000
+n_poi_1000m                   262.7777   0.0000   1226.5000
+n_poi_2000m                   759.0754   0.4000   2803.5000
+dai_duong_1000m_km             43.0380   2.7441     69.6787
+dai_duong_2000m_km            137.8083   6.8648    225.9441
+n_cong_trinh_1000m            572.9583   1.0000   4016.0000
+ti_le_phu_cong_trinh_1000m      0.0476   0.0003      0.1744
+n_cong_trinh_2000m           1682.0379  27.0000  10848.0000
+ti_le_phu_cong_trinh_2000m      0.0391   0.0005      0.1086
+ti_le_dat_dan_cu_250m           0.2320   0.0000      1.0000
+ti_le_dat_dan_cu_1000m          0.1771   0.0000      0.9163
+ti_le_dat_dan_cu_2000m          0.1507   0.0000      0.6344
+ti_le_dat_thuong_mai_250m       0.0043   0.0000      0.2504
+ti_le_dat_thuong_mai_1000m      0.0042   0.0000      0.0516
+ti_le_dat_thuong_mai_2000m      0.0036   0.0000      0.0176
+ti_le_dat_cong_nghiep_250m      0.0067   0.0000      0.9370
+ti_le_dat_cong_nghiep_1000m     0.0163   0.0000      0.7582
+ti_le_dat_cong_nghiep_2000m     0.0144   0.0000      0.4353
+ti_le_dat_xanh_250m             0.0078   0.0000      0.1737
+ti_le_dat_xanh_1000m            0.0111   0.0000      0.2317
+ti_le_dat_xanh_2000m            0.0154   0.0000      0.2386
+Bước 0 đạt (213 giây). Điểm dừng 1.
+Ghi chú (17/11/2026): bảng tóm tắt 39 cột mới ở trên tính trên toàn bộ 51.511 tin, gồm cả 8.324 tin của tập kiểm tra cuối (chỉ giá trị đặc trưng OSM, không có giá hay y). Đây là sai sót so với quy ước "không thống kê tập kiểm tra cuối"; không in lại. Chế độ chay chỉ dùng phần CV.
+
+===== 2026-11-17 15:08:16 | T6 chế độ chay | commit 618431629ea1fc5a9f3509d865b5aa8429d32db2 =====
+v6 (OOF đã lưu): R² 0.8410, MdAPE 13.38%
+w3_t6_v6_39: 118 cột, R² 0.8409, MdAPE 13.30% (104 giây) | ΔR² so với v6 -0.0001 [-0.0021; +0.0018]
+Đọc theo luật (điểm 126): không phân biệt được với 0
+Điểm 128: phép chính không qua luật → không chạy hai phép mô tả.
+Số phép thử T6 đã chạy: 1. Điểm dừng 2.

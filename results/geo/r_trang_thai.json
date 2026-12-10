@@ -1,0 +1,20 @@
+{
+ "tong": "xong",
+ "pid": 20864,
+ "lenh_chay_lai": [
+  "src/geo/r0_chay.py"
+ ],
+ "r3_on_dinh": {
+  "trang_thai": "bo_qua_da_co"
+ },
+ "r1_anh_huong": {
+  "trang_thai": "bo_qua_da_co"
+ },
+ "r2_nhieu": {
+  "trang_thai": "xong",
+  "ma_thoat": 0,
+  "giay": 953,
+  "luc": "2026-12-07 00:13:30"
+ },
+ "buoc_loi": []
+}

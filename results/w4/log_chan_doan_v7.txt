@@ -1,0 +1,17 @@
+v7 OOF s42: 43,187 tin; giữ 42,372 tin ở 2,245 đơn vị có ≥ 2 tin (bỏ 815 tin đơn vị một tin)
+do_sau_lo          n 36,323 | số đo          | ρ -0.0165 [-0.0385; +0.0036]
+dien_tich_san      n 17,810 | số đo          | ρ -0.0447 [-0.0710; -0.0208]
+hem_xe_hoi         n 42,372 | tỉ lệ có  10.7% | ρ -0.0203 [-0.0366; -0.0034] | phần dư trong đơn vị trung bình ở tin có cờ: -1.61%
+no_hau             n 42,372 | tỉ lệ có   6.7% | ρ -0.0184 [-0.0319; -0.0041] | phần dư trong đơn vị trung bình ở tin có cờ: -1.49%
+top_hau            n 42,372 | tỉ lệ có   0.0% | ρ -0.0026 [-0.0066; +0.0021] | phần dư trong đơn vị trung bình ở tin có cờ: -3.72%
+lo_goc             n 42,372 | tỉ lệ có  23.7% | ρ +0.0174 [+0.0015; +0.0347] | phần dư trong đơn vị trung bình ở tin có cờ: +0.68%
+so_rieng           n 42,372 | tỉ lệ có   1.8% | ρ -0.0004 [-0.0132; +0.0124] | phần dư trong đơn vị trung bình ở tin có cờ: +0.12%
+chinh_chu          n 42,372 | tỉ lệ có  33.0% | ρ -0.0126 [-0.0236; -0.0011] | phần dư trong đơn vị trung bình ở tin có cờ: -0.38%
+ban_gap            n 42,372 | tỉ lệ có   5.9% | ρ -0.0078 [-0.0224; +0.0072] | phần dư trong đơn vị trung bình ở tin có cờ: -1.51%
+nha_nat_dat_trong  n 42,372 | tỉ lệ có   1.5% | ρ -0.0038 [-0.0150; +0.0080] | phần dư trong đơn vị trung bình ở tin có cờ: -0.31%
+kinh_doanh         n 42,372 | tỉ lệ có  33.4% | ρ -0.0128 [-0.0261; -0.0003] | phần dư trong đơn vị trung bình ở tin có cờ: -0.10%
+view               n 42,372 | tỉ lệ có   4.4% | ρ -0.0019 [-0.0200; +0.0160] | phần dư trong đơn vị trung bình ở tin có cờ: -0.71%
+phap_ly_yeu        n 42,372 | tỉ lệ có   0.1% | ρ -0.0248 [-0.0356; -0.0131] | phần dư trong đơn vị trung bình ở tin có cờ: -30.51%
+thang_may          n 42,372 | tỉ lệ có   2.8% | ρ +0.0212 [+0.0066; +0.0389] | phần dư trong đơn vị trung bình ở tin có cờ: +2.19%
+dong_tien          n 42,372 | tỉ lệ có  17.5% | ρ +0.0038 [-0.0117; +0.0190] | phần dư trong đơn vị trung bình ở tin có cờ: +0.02%
+(180 giây). Dấu ρ > 0: tin có giá trị lớn hơn / có cờ bị v7 đoán THẤP hơn giá rao so với tin cùng đơn vị.

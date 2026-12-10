@@ -1,0 +1,38 @@
+Khung 5078×3198 điểm ảnh (50.8 × 32.0 km), 10 m/điểm ảnh
+Tìm thấy 119 cảnh; chọn 24 cảnh; ô lưới: {'MGRS-48PYC': 22, 'MGRS-48QZD': 20, 'MGRS-49QBU': 10, 'MGRS-48QYD': 11, 'MGRS-49PBT': 17, 'MGRS-48PZC': 12}
+  1/24 S2B_48PYC_20250325_0_L2A: sạch 8.3% khung (13 giây)
+  2/24 S2C_48PYC_20250327_0_L2A: sạch 8.1% khung (25 giây)
+  3/24 S2B_48PYC_20250302_0_L2A: sạch 8.3% khung (37 giây)
+  4/24 S2C_48PYC_20250426_0_L2A: sạch 6.9% khung (48 giây)
+  5/24 S2C_48QZD_20250327_0_L2A: sạch 11.0% khung (66 giây)
+  6/24 S2B_48QZD_20250325_0_L2A: sạch 3.0% khung (79 giây)
+  7/24 S2B_48QZD_20250305_0_L2A: sạch 2.0% khung (89 giây)
+  8/24 S2B_48QZD_20250315_0_L2A: sạch 2.6% khung (100 giây)
+  9/24 S2C_49QBU_20250327_0_L2A: sạch 2.9% khung (111 giây)
+  10/24 S2A_49QBU_20250717_0_L2A: sạch 2.7% khung (120 giây)
+  11/24 S2B_49QBU_20250501_0_L2A: sạch 2.9% khung (131 giây)
+  12/24 S2B_49QBU_20250302_0_L2A: sạch 2.9% khung (140 giây)
+  S2B_48QYD_20250305_0_L2A: quá ít điểm ảnh sạch trong khung (0.5%), bỏ
+  S2B_48QYD_20250424_0_L2A: quá ít điểm ảnh sạch trong khung (0.5%), bỏ
+  S2B_48QYD_20250315_0_L2A: quá ít điểm ảnh sạch trong khung (0.3%), bỏ
+  S2B_48QYD_20250325_0_L2A: quá ít điểm ảnh sạch trong khung (0.8%), bỏ
+  17/24 S2C_49PBT_20250327_0_L2A: sạch 28.2% khung (160 giây)
+  18/24 S2A_49PBT_20250607_0_L2A: sạch 28.0% khung (178 giây)
+  19/24 S2C_49PBT_20250625_0_L2A: sạch 27.0% khung (193 giây)
+  20/24 S2B_49PBT_20250302_0_L2A: sạch 28.1% khung (207 giây)
+  21/24 S2C_48PZC_20250327_0_L2A: sạch 99.4% khung (298 giây)
+  22/24 S2B_48PZC_20250302_0_L2A: sạch 99.2% khung (387 giây)
+  23/24 S2A_48PZC_20250607_0_L2A: sạch 82.6% khung (455 giây)
+  24/24 S2C_48PZC_20250625_0_L2A: sạch 79.8% khung (559 giây)
+  xong kênh blue (589 giây)
+  xong kênh green (617 giây)
+  xong kênh red (638 giây)
+  xong kênh nir (658 giây)
+  xong kênh swir16 (677 giây)
+Đã lưu data_ext\sentinel2\s2_median_2025.tif: 115 MB, 20 cảnh dùng được, 712 giây
+Ô DEM: ['s3://copernicus-dem-30m/Copernicus_DSM_COG_10_N16_00_E108_00_DEM/Copernicus_DSM_COG_10_N16_00_E108_00_DEM.tif', 's3://copernicus-dem-30m/Copernicus_DSM_COG_10_N16_00_E107_00_DEM/Copernicus_DSM_COG_10_N16_00_E107_00_DEM.tif', 's3://copernicus-dem-30m/Copernicus_DSM_COG_10_N15_00_E108_00_DEM/Copernicus_DSM_COG_10_N15_00_E108_00_DEM.tif', 's3://copernicus-dem-30m/Copernicus_DSM_COG_10_N15_00_E107_00_DEM/Copernicus_DSM_COG_10_N15_00_E107_00_DEM.tif']
+Đã lưu data_ext\dem\dem_danang.tif: 44 MB
+Cảnh dùng: 20
+Số quan sát sạch tại 6.349 điểm: trung vị 8, min 2, số điểm có 0 quan sát 0
+Tỉ lệ khung có ≥1 quan sát: 100.0%
+Đã lưu figures/fig_s2_composite.png

@@ -1,0 +1,511 @@
+
+===== g1_trich_pbf 2026-12-06 02:05:19: khung {'hcm': (106.33670070000001, 10.1199458, 107.0476712, 11.1803083), 'hn': (105.2689615, 20.5445154, 106.0400725, 21.4052777)}
+  … 2,000,000 đối tượng có thẻ, 59 s
+  … 4,000,000 đối tượng có thẻ, 106 s
+  … 6,000,000 đối tượng có thẻ, 151 s
+  Đọc pbf xong: 6,446,906 đối tượng có thẻ, 163 s; {'way_thieu_toa_do': 0, 'vung_loi': 42}
+  hcm duong: 68,558 dòng → data/interim/geo_g/hcm_duong.parquet
+  hcm poi: 28,707 dòng → data/interim/geo_g/hcm_poi.parquet
+  hcm nuoc: 6,085 dòng → data/interim/geo_g/hcm_nuoc.parquet
+  hcm cong_trinh: 117,549 dòng → data/interim/geo_g/hcm_cong_trinh.parquet
+  hcm dat: 6,744 dòng → data/interim/geo_g/hcm_dat.parquet
+  hcm dia_danh: 3,818 dòng → data/interim/geo_g/hcm_dia_danh.parquet
+  hcm ranh_cu: 0 dòng → data/interim/geo_g/hcm_ranh_cu.parquet
+  hn duong: 45,563 dòng → data/interim/geo_g/hn_duong.parquet
+  hn poi: 30,741 dòng → data/interim/geo_g/hn_poi.parquet
+  hn nuoc: 12,752 dòng → data/interim/geo_g/hn_nuoc.parquet
+  hn cong_trinh: 246,663 dòng → data/interim/geo_g/hn_cong_trinh.parquet
+  hn dat: 17,584 dòng → data/interim/geo_g/hn_dat.parquet
+  hn dia_danh: 1,935 dòng → data/interim/geo_g/hn_dia_danh.parquet
+  hn ranh_cu: 465 dòng → data/interim/geo_g/hn_ranh_cu.parquet
+g1_trich_pbf xong (166 s)
+
+===== g1_toa_do hcm THỬ quận Phú Nhuận 2026-12-06 02:08:23 =====
+Phần CV (quận Phú Nhuận): 14,768 tin, 257 đơn vị, 11 phường, 1 quận
+Ranh giới phường theo nguồn (phường / tin): kontur 11/14,768; osm_cu 0/0; dia_danh 0/0; khong 0/0
+  phường không có ranh giới (nhiều tin nhất): {}
+OSM: 55,650 way có tên/ref trong thành phố; 29,419 khóa tên; 65 mã ref
+Đơn vị: 257 | khớp tên 255 | không khớp tên 2, trong đó khớp ref 0
+  khớp hình học 0 s; giáp ranh có hình học rỗng: 0
+Gộp hai chiều (0 s): bỏ 15/250 đoạn ở 13 đơn vị; chiều dài 38 km → 34 km; hình rỗng → mức phường 0
+Đường tên dạng số ở mức đường × phường: 3 đơn vị/18 tin; chuyển về mức phường (cụm cách > 500 m): 1 đơn vị/2 tin
+Điểm lấy mẫu: 210 điểm cho 124 đơn vị; điểm/đơn vị trung vị 1
+Theo lý do (đơn vị / tin): exact 69/12,780 (86.5%); giap_ranh 55/932 (6.3%); khong_khop 2/2 (0.0%); lech_xa 130/1,052 (7.1%); so_trung_ten 1/2 (0.0%)
+  lech_xa: 300 m–1 km 86 đơn vị/240 tin; > 1 km 44/812
+muc_toa_do — tin: duong 13,712 (92.8%); tam_phuong 1,056 (7.2%); khong 0 (0.0%) | đơn vị: duong 124 (48.2%); tam_phuong 133 (51.8%); khong 0 (0.0%)
+          quan  so_tin  so_don_vi  pct_tin_duong  pct_tin_tam_phuong  pct_tin_khong  pct_don_vi_duong
+     Phú Nhuận   14768        257          92.85                7.15            0.0             48.25
+(cả thành phố)   14768        257          92.85                7.15            0.0             48.25
+g1_toa_do hcm xong (4 s)
+
+===== g1_osm hcm_thu 2026-12-06 02:08:33 (RAM trống 5.3 GB) =====
+Điểm: 210 của 124 đơn vị + 0 tâm phường không có đơn vị khớp
+Số POI theo nhóm: {'giao_duc': 2286, 'y_te': 1107, 'cho_sieu_thi': 2534, 'an_uong': 5570, 'tai_chinh': 1474, 'du_lich': 1637, 'giai_tri': 3869, 'ton_giao': 1717, 'cua_hang': 6743} | tổng 28,707
+  kc_bien_m: 29 đường
+  kc_song_m: 1,601 đường
+  kc_mat_nuoc_m: 4,455 đường
+  bãi tắm: 1
+  sân bay: ['Sân bay quốc tế Tân Sơn Nhất'] (['SGN'])
+  mật độ đường xong (2 s)
+Công trình dùng được: 117,317/117,549; diện tích nền trung vị 96 m²
+Sử dụng đất (top 8): {'grass': 2496, 'residential': 860, 'industrial': 677, 'commercial': 565, 'forest': 406, 'farmland': 298, 'retail': 232, 'cemetery': 184}
+  sử dụng đất xong (3 s)
+Đơn vị theo cấp đường: {1.0: 2, 2.0: 65, 3.0: 28, 4.0: 7, 5.0: 18, nan: 4}
+Đã lưu: 124 đơn vị × 52 cột; 11 phường; 14,768 tin; dùng đặc trưng mức phường 1,056; không có 0
+Cột bỏ so với Đà Nẵng: không
+Tỉ lệ thiếu lớn nhất: {'cap_duong': 0.0005, 'n_giao_duc_1000m': 0.0, 'n_y_te_500m': 0.0, 'n_y_te_1000m': 0.0, 'n_giao_duc_500m': 0.0}
+g1_osm hcm xong (5 s)
+
+===== g1_toa_do hn THỬ quận Cầu Giấy 2026-12-06 02:08:44 =====
+Phần CV (quận Cầu Giấy): 24,119 tin, 345 đơn vị, 8 phường, 1 quận
+Ranh giới phường theo nguồn (phường / tin): kontur 0/0; osm_cu 8/24,119; dia_danh 0/0; khong 0/0
+  phường không có ranh giới (nhiều tin nhất): {}
+OSM: 40,151 way có tên/ref trong thành phố; 20,536 khóa tên; 131 mã ref
+Đơn vị: 345 | khớp tên 313 | không khớp tên 32, trong đó khớp ref 0
+  khớp hình học 0 s; giáp ranh có hình học rỗng: 0
+Gộp hai chiều (0 s): bỏ 7/159 đoạn ở 5 đơn vị; chiều dài 19 km → 18 km; hình rỗng → mức phường 0
+
+===== g1_osm hn_thu 2026-12-06 02:08:50 (RAM trống 5.3 GB) =====
+
+===== g1_toa_do hn THỬ quận Cầu Giấy 2026-12-06 02:08:55 =====
+Phần CV (quận Cầu Giấy): 24,119 tin, 345 đơn vị, 8 phường, 1 quận
+Ranh giới phường theo nguồn (phường / tin): kontur 0/0; osm_cu 8/24,119; dia_danh 0/0; khong 0/0
+  phường không có ranh giới (nhiều tin nhất): {}
+OSM: 40,151 way có tên/ref trong thành phố; 20,536 khóa tên; 131 mã ref
+Đơn vị: 345 | khớp tên 313 | không khớp tên 32, trong đó khớp ref 0
+  khớp hình học 0 s; giáp ranh có hình học rỗng: 0
+Gộp hai chiều (0 s): bỏ 7/159 đoạn ở 5 đơn vị; chiều dài 19 km → 18 km; hình rỗng → mức phường 0
+
+===== g1_toa_do hn THỬ quận Cầu Giấy 2026-12-06 02:09:07 =====
+Phần CV (quận Cầu Giấy): 24,119 tin, 345 đơn vị, 8 phường, 1 quận
+Ranh giới phường theo nguồn (phường / tin): kontur 0/0; osm_cu 8/24,119; dia_danh 0/0; khong 0/0
+  phường không có ranh giới (nhiều tin nhất): {}
+OSM: 40,151 way có tên/ref trong thành phố; 20,536 khóa tên; 131 mã ref
+Đơn vị: 345 | khớp tên 313 | không khớp tên 32, trong đó khớp ref 0
+  khớp hình học 0 s; giáp ranh có hình học rỗng: 0
+Gộp hai chiều (0 s): bỏ 7/159 đoạn ở 5 đơn vị; chiều dài 19 km → 18 km; hình rỗng → mức phường 0
+Đường tên dạng số ở mức đường × phường: 0 đơn vị/0 tin; chuyển về mức phường (cụm cách > 500 m): 0 đơn vị/0 tin
+Điểm lấy mẫu: 130 điểm cho 99 đơn vị; điểm/đơn vị trung vị 1
+Theo lý do (đơn vị / tin): exact 54/8,705 (36.1%); giap_ranh 45/2,700 (11.2%); khong_khop 32/689 (2.9%); lech_xa 214/12,025 (49.9%)
+  lech_xa: 300 m–1 km 65 đơn vị/5,269 tin; > 1 km 149/6,756
+muc_toa_do — tin: duong 11,405 (47.3%); tam_phuong 12,714 (52.7%); khong 0 (0.0%) | đơn vị: duong 99 (28.7%); tam_phuong 246 (71.3%); khong 0 (0.0%)
+          quan  so_tin  so_don_vi  pct_tin_duong  pct_tin_tam_phuong  pct_tin_khong  pct_don_vi_duong
+      Cầu Giấy   24119        345          47.29               52.71            0.0              28.7
+(cả thành phố)   24119        345          47.29               52.71            0.0              28.7
+g1_toa_do hn xong (4 s)
+
+===== g1_osm hn_thu 2026-12-06 02:09:12 (RAM trống 5.4 GB) =====
+Điểm: 130 của 99 đơn vị + 0 tâm phường không có đơn vị khớp
+Số POI theo nhóm: {'giao_duc': 2974, 'y_te': 823, 'cho_sieu_thi': 1999, 'an_uong': 4394, 'tai_chinh': 1990, 'du_lich': 1736, 'giai_tri': 4921, 'ton_giao': 1328, 'cua_hang': 5975} | tổng 30,741
+  kc_bien_m: không có đối tượng trong khung → bỏ cột
+  kc_song_m: 2,271 đường
+  kc_mat_nuoc_m: 10,481 đường
+  bãi tắm: 4
+  sân bay: ['Sân bay Gia Lâm', 'Sân bay Hòa Lạc'] ([None, None])
+  mật độ đường xong (1 s)
+Công trình dùng được: 246,472/246,663; diện tích nền trung vị 77 m²
+Sử dụng đất (top 8): {'residential': 4721, 'farmland': 3040, 'grass': 2898, 'cemetery': 1241, 'commercial': 1148, 'forest': 876, 'orchard': 775, 'industrial': 575}
+  sử dụng đất xong (3 s)
+Đơn vị theo cấp đường: {2.0: 13, 3.0: 8, 4.0: 11, 5.0: 14, nan: 53}
+Đã lưu: 99 đơn vị × 50 cột; 8 phường; 24,119 tin; dùng đặc trưng mức phường 12,714; không có 0
+Cột bỏ so với Đà Nẵng: ['kc_bien_m', 'kc_bien_m_min']
+Tỉ lệ thiếu lớn nhất: {'mat_do_dan_so': 1.0, 'cap_duong': 0.0357, 'n_giao_duc_500m': 0.0, 'n_y_te_1000m': 0.0, 'n_cho_sieu_thi_500m': 0.0}
+g1_osm hn xong (4 s)
+
+===== g1_toa_do hcm THỬ quận Phú Nhuận 2026-12-06 02:09:59 =====
+Phần CV (quận Phú Nhuận): 14,768 tin, 257 đơn vị, 11 phường, 1 quận
+Ranh giới phường theo nguồn (phường / tin): kontur 11/14,768; osm_cu 0/0; dia_danh 0/0; khong 0/0
+  phường không có ranh giới (nhiều tin nhất): {}
+OSM: 55,650 way có tên/ref trong thành phố; 29,419 khóa tên; 65 mã ref
+Đơn vị: 257 | khớp tên 255 | không khớp tên 2, trong đó khớp ref 0
+  khớp hình học 0 s; giáp ranh có hình học rỗng: 0
+Gộp hai chiều (0 s): bỏ 108/507 đoạn ở 26 đơn vị; chiều dài 65 km → 53 km; hình rỗng → mức phường 0
+Đường tên dạng số ở mức đường × phường: 2 đơn vị/17 tin; chuyển về mức phường (cụm cách > 500 m): 0 đơn vị/0 tin
+Điểm lấy mẫu: 289 điểm cho 139 đơn vị; điểm/đơn vị trung vị 2
+Theo lý do (đơn vị / tin): exact 79/14,141 (95.8%); giap_ranh 60/308 (2.1%); khong_khop 2/2 (0.0%); lech_xa 116/317 (2.1%)
+  lech_xa: 300 m–1 km 78 đơn vị/220 tin; > 1 km 38/97
+muc_toa_do — tin: duong 14,449 (97.8%); tam_phuong 319 (2.2%); khong 0 (0.0%) | đơn vị: duong 139 (54.1%); tam_phuong 118 (45.9%); khong 0 (0.0%)
+          quan  so_tin  so_don_vi  pct_tin_duong  pct_tin_tam_phuong  pct_tin_khong  pct_don_vi_duong
+     Phú Nhuận   14768        257          97.84                2.16            0.0             54.09
+(cả thành phố)   14768        257          97.84                2.16            0.0             54.09
+g1_toa_do hcm xong (4 s)
+
+===== g1_toa_do hn THỬ quận Cầu Giấy 2026-12-06 02:10:04 =====
+Phần CV (quận Cầu Giấy): 24,119 tin, 345 đơn vị, 8 phường, 1 quận
+Ranh giới phường theo nguồn (phường / tin): kontur 0/0; osm_cu 8/24,119; dia_danh 0/0; khong 0/0
+  phường không có ranh giới (nhiều tin nhất): {}
+OSM: 40,151 way có tên/ref trong thành phố; 20,536 khóa tên; 131 mã ref
+Đơn vị: 345 | khớp tên 313 | không khớp tên 32, trong đó khớp ref 0
+  khớp hình học 0 s; giáp ranh có hình học rỗng: 0
+Gộp hai chiều (0 s): bỏ 668/1,164 đoạn ở 65 đơn vị; chiều dài 108 km → 73 km; hình rỗng → mức phường 0
+Đường tên dạng số ở mức đường × phường: 1 đơn vị/64 tin; chuyển về mức phường (cụm cách > 500 m): 0 đơn vị/0 tin
+Điểm lấy mẫu: 366 điểm cho 132 đơn vị; điểm/đơn vị trung vị 2
+Theo lý do (đơn vị / tin): exact 95/20,547 (85.2%); giap_ranh 37/892 (3.7%); khong_khop 32/689 (2.9%); lech_xa 181/1,991 (8.3%)
+  lech_xa: 300 m–1 km 81 đơn vị/1,558 tin; > 1 km 100/433
+muc_toa_do — tin: duong 21,439 (88.9%); tam_phuong 2,680 (11.1%); khong 0 (0.0%) | đơn vị: duong 132 (38.3%); tam_phuong 213 (61.7%); khong 0 (0.0%)
+          quan  so_tin  so_don_vi  pct_tin_duong  pct_tin_tam_phuong  pct_tin_khong  pct_don_vi_duong
+      Cầu Giấy   24119        345          88.89               11.11            0.0             38.26
+(cả thành phố)   24119        345          88.89               11.11            0.0             38.26
+g1_toa_do hn xong (4 s)
+
+===== g1_osm hcm_thu 2026-12-06 02:11:44 (RAM trống 5.3 GB) =====
+Điểm: 289 của 139 đơn vị + 0 tâm phường không có đơn vị khớp
+Số POI theo nhóm: {'giao_duc': 2286, 'y_te': 1107, 'cho_sieu_thi': 2534, 'an_uong': 5570, 'tai_chinh': 1474, 'du_lich': 1637, 'giai_tri': 3869, 'ton_giao': 1717, 'cua_hang': 6743} | tổng 28,707
+  kc_bien_m: 29 đường
+  kc_song_m: 1,601 đường
+  kc_mat_nuoc_m: 4,455 đường
+  bãi tắm: 1
+  sân bay: ['Sân bay quốc tế Tân Sơn Nhất'] (['SGN'])
+  mật độ đường xong (3 s)
+Công trình dùng được: 117,317/117,549; diện tích nền trung vị 96 m²
+Sử dụng đất (top 8): {'grass': 2496, 'residential': 860, 'industrial': 677, 'commercial': 565, 'forest': 406, 'farmland': 298, 'retail': 232, 'cemetery': 184}
+  sử dụng đất xong (4 s)
+Đơn vị theo cấp đường: {1.0: 3, 2.0: 76, 3.0: 33, 4.0: 8, 5.0: 19}
+Đã lưu: 139 đơn vị × 52 cột; 11 phường; 14,768 tin; dùng đặc trưng mức phường 319; không có 0
+Cột bỏ so với Đà Nẵng: không
+Tỉ lệ thiếu lớn nhất: {'n_giao_duc_500m': 0.0, 'n_giao_duc_1000m': 0.0, 'n_y_te_500m': 0.0, 'n_y_te_1000m': 0.0, 'n_cho_sieu_thi_500m': 0.0}
+g1_osm hcm xong (6 s)
+[g0 02:15:11] ===== geo_g runner bắt đầu, pid 32004 =====
+g1_trich_pbf: đủ file, bỏ qua
+[g0 02:15:13] trich_pbf: xong sau 1 s (lần 1)
+
+===== g1_toa_do hcm 2026-12-06 02:15:14 =====
+Phần CV: 256,354 tin, 6,740 đơn vị, 272 phường, 22 quận
+Ranh giới phường theo nguồn (phường / tin): kontur 269/256,217; osm_cu 0/0; dia_danh 0/0; khong 3/137
+  phường không có ranh giới (nhiều tin nhất): {'8|Rạch Ông': 93, '8|Hưng Phú': 36, '8|Xóm Củi': 8}
+OSM: 55,650 way có tên/ref trong thành phố; 29,419 khóa tên; 65 mã ref
+Đơn vị: 6,740 | khớp tên 6,003 | không khớp tên 737, trong đó khớp ref 10
+  khớp hình học 1 s; giáp ranh có hình học rỗng: 0
+Gộp hai chiều (4 s): bỏ 4,495/14,476 đoạn ở 758 đơn vị; chiều dài 3,042 km → 2,488 km; hình rỗng → mức phường 0
+Đường tên dạng số ở mức đường × phường: 1083 đơn vị/20,811 tin; chuyển về mức phường (cụm cách > 500 m): 191 đơn vị/4,132 tin
+Điểm lấy mẫu: 10,746 điểm cho 3,503 đơn vị; điểm/đơn vị trung vị 2
+Theo lý do (đơn vị / tin): exact 2,768/228,278 (89.0%); giap_ranh 726/5,017 (2.0%); khong_khop 727/8,736 (3.4%); khong_ranh_phuong 19/137 (0.1%); lech_xa 2,300/9,853 (3.8%); ref 9/201 (0.1%); so_trung_ten 191/4,132 (1.6%)
+  lech_xa: 300 m–1 km 998 đơn vị/4,381 tin; > 1 km 1302/5,472
+muc_toa_do — tin: duong 233,496 (91.1%); tam_phuong 22,721 (8.9%); khong 137 (0.1%) | đơn vị: duong 3,503 (52.0%); tam_phuong 3,218 (47.7%); khong 19 (0.3%)
+          quan  so_tin  so_don_vi  pct_tin_duong  pct_tin_tam_phuong  pct_tin_khong  pct_don_vi_duong
+             1   14362        300          97.58                2.42           0.00             66.67
+            10    9842        168          97.63                2.37           0.00             56.55
+            11    3191        130          91.48                8.52           0.00             56.92
+            12   16780        503          80.03               19.97           0.00             36.78
+             3   11824        204          96.63                3.37           0.00             49.51
+             4    2538         92          98.82                1.18           0.00             82.61
+             5    2860        150          97.27                2.73           0.00             73.33
+             6    4996        236          93.15                6.85           0.00             64.83
+             7   17579        421          94.49                5.51           0.00             58.43
+             8    5314        187          85.81               11.61           2.58             47.06
+    Bình Chánh    4447        366          74.63               25.37           0.00             31.15
+    Bình Thạnh   23048        263          98.38                1.62           0.00             48.29
+      Bình Tân   20761        634          77.10               22.90           0.00             49.37
+       Cần Giờ    1055         48          85.59               14.41           0.00             58.33
+        Củ Chi    3126        353          75.53               24.47           0.00             47.31
+        Gò Vấp   27797        288          91.22                8.78           0.00             43.40
+       Hóc Môn    3539        335          74.17               25.83           0.00             40.60
+        Nhà Bè    7724         43          98.46                1.54           0.00             55.81
+     Phú Nhuận   14768        257          97.84                2.16           0.00             54.09
+       Thủ Đức   12091        631          79.58               20.42           0.00             58.32
+      Tân Bình   26910        533          96.27                3.73           0.00             56.66
+       Tân Phú   21802        598          92.46                7.54           0.00             55.52
+(cả thành phố)  256354       6740          91.08                8.86           0.05             51.97
+g1_toa_do hcm xong (14 s)
+[g0 02:15:28] toa_do_hcm: xong sau 15 s (lần 1)
+
+===== g1_osm hcm 2026-12-06 02:15:29 (RAM trống 5.8 GB) =====
+Điểm: 10,746 của 3,503 đơn vị + 0 tâm phường không có đơn vị khớp
+Số POI theo nhóm: {'giao_duc': 2286, 'y_te': 1107, 'cho_sieu_thi': 2534, 'an_uong': 5570, 'tai_chinh': 1474, 'du_lich': 1637, 'giai_tri': 3869, 'ton_giao': 1717, 'cua_hang': 6743} | tổng 28,707
+  kc_bien_m: 29 đường
+  kc_song_m: 1,601 đường
+  kc_mat_nuoc_m: 4,455 đường
+  bãi tắm: 1
+  sân bay: ['Sân bay quốc tế Tân Sơn Nhất'] (['SGN'])
+  mật độ đường xong (37 s)
+Công trình dùng được: 117,317/117,549; diện tích nền trung vị 96 m²
+Sử dụng đất (top 8): {'grass': 2496, 'residential': 860, 'industrial': 677, 'commercial': 565, 'forest': 406, 'farmland': 298, 'retail': 232, 'cemetery': 184}
+  sử dụng đất xong (41 s)
+Đơn vị theo cấp đường: {1.0: 60, 2.0: 2110, 3.0: 654, 4.0: 387, 5.0: 278, 6.0: 14}
+Đã lưu: 3,503 đơn vị × 52 cột; 269 phường; 256,354 tin; dùng đặc trưng mức phường 22,721; không có 137
+Cột bỏ so với Đà Nẵng: không
+Tỉ lệ thiếu lớn nhất: {'dt_cong_trinh_tv_500m': 0.0073, 'n_giao_duc_1000m': 0.0005, 'n_y_te_500m': 0.0005, 'n_y_te_1000m': 0.0005, 'n_giao_duc_500m': 0.0005}
+g1_osm hcm xong (49 s)
+[g0 02:16:19] osm_hcm: xong sau 51 s (lần 1)
+[g0 02:16:21] kiem_hcm: LỖI (mã 1) sau 3 s (lần 1)
+
+===== g1_toa_do hn 2026-12-06 02:16:23 =====
+Phần CV: 227,281 tin, 4,953 đơn vị, 494 phường, 30 quận
+[g0 02:16:27] toa_do_hn: LỖI (mã 1) sau 5 s (lần 1)
+[g0 02:16:27] hn: G1 hỏng → bỏ G2 của hn
+
+===== g2_mo_hinh hcm 2026-12-06 02:16:29, pid 28316 =====
+hcm: 256,354 tin phần CV; 6,504 nhóm đơn vị; 272 phường; muc_toa_do {'duong': 233496, 'tam_phuong': 22721, 'khong': 137}; bộ nhớ 1.0 GB
+  bậc: L0: 21 cột; K1: 21 cột + mức giá khu vực; K2: 23 cột; K3: 74 cột; K5: 77 cột + mức giá khu vực
+g1_kiem hcm: 30 đơn vị — sai theo luật 2; ngoài phường (nới 300 m) 0; đường gần nhất khác tên (đường cùng tên > 50 m) 2; xa tâm phường > 2r 1; nguồn ranh giới {'kontur': 30}
+
+===== g1_toa_do hn THỬ quận Cầu Giấy 2026-12-06 02:16:54 =====
+Phần CV (quận Cầu Giấy): 24,119 tin, 345 đơn vị, 8 phường, 1 quận
+Ranh giới phường theo nguồn (phường / tin): kontur 0/0; osm_cu 8/24,119; dia_danh 0/0; khong 0/0
+  phường không có ranh giới (nhiều tin nhất): {}
+OSM: 40,151 way có tên/ref trong thành phố; 20,536 khóa tên; 131 mã ref
+  hcm_S1_L0_p100: R² 0.5591, MdAPE 25.08% (28 s; tổng 30 s; RAM trống 4.9 GB)
+    đối chiếu geo_d hcm_L0_p100.parquet: R² 0.5591; lệch dự báo lớn nhất 0.00e+00
+Đơn vị: 345 | khớp tên 313 | không khớp tên 32, trong đó khớp ref 0
+  khớp hình học 0 s; giáp ranh có hình học rỗng: 0
+Gộp hai chiều (0 s): bỏ 668/1,164 đoạn ở 65 đơn vị; chiều dài 108 km → 73 km; hình rỗng → mức phường 0
+Đường tên dạng số ở mức đường × phường: 1 đơn vị/64 tin; chuyển về mức phường (cụm cách > 500 m): 0 đơn vị/0 tin
+Điểm lấy mẫu: 366 điểm cho 132 đơn vị; điểm/đơn vị trung vị 2
+Theo lý do (đơn vị / tin): exact 95/20,547 (85.2%); giap_ranh 37/892 (3.7%); khong_khop 32/689 (2.9%); lech_xa 181/1,991 (8.3%)
+  lech_xa: 300 m–1 km 81 đơn vị/1,558 tin; > 1 km 100/433
+muc_toa_do — tin: duong 21,439 (88.9%); tam_phuong 2,680 (11.1%); khong 0 (0.0%) | đơn vị: duong 132 (38.3%); tam_phuong 213 (61.7%); khong 0 (0.0%)
+          quan  so_tin  so_don_vi  pct_tin_duong  pct_tin_tam_phuong  pct_tin_khong  pct_don_vi_duong
+      Cầu Giấy   24119        345          88.89               11.11            0.0             38.26
+(cả thành phố)   24119        345          88.89               11.11            0.0             38.26
+g1_toa_do hn xong (6 s)
+[g0 02:17:15] ===== geo_g runner bắt đầu, pid 22236 =====
+g1_trich_pbf: đủ file, bỏ qua
+[g0 02:17:16] trich_pbf: xong sau 2 s (lần 1)
+[g0 02:17:16] toa_do_hcm: đã có data/interim/geo_g/hcm_tin_xy.parquet, bỏ qua
+[g0 02:17:16] osm_hcm: đã có data/interim/geo_g/hcm_tin_osm.parquet, bỏ qua
+[g0 02:17:16] kiem_hcm: đã có results/geo/g1_kiem_30_hcm.csv, bỏ qua
+
+===== g1_toa_do hn 2026-12-06 02:17:18 =====
+Phần CV: 227,281 tin, 4,953 đơn vị, 494 phường, 30 quận
+Ranh giới phường theo nguồn (phường / tin): kontur 229/178,586; osm_cu 196/44,312; dia_danh 12/1,138; khong 57/3,245
+  phường không có ranh giới (nhiều tin nhất): {'Quốc Oai|Phú Cát': 899, 'Đống Đa|Phương Liên - Trung Tự': 722, 'Quốc Oai|Hòa Thạch': 286, 'Quốc Oai|Phú Mãn': 256, 'Quốc Oai|Đông Xuân': 114, 'Quốc Oai|Sài Sơn': 114, 'Quốc Oai|Đông Yên': 90, 'Quốc Oai|Hưng Đạo': 68, 'Thanh Trì|Đại áng': 67, 'Thanh Oai|Bình Minh': 67, 'Thanh Oai|Cao Viên': 55, 'Mỹ Đức|Đại Nghĩa': 43}
+OSM: 40,151 way có tên/ref trong thành phố; 20,536 khóa tên; 131 mã ref
+Đơn vị: 4,953 | khớp tên 3,997 | không khớp tên 956, trong đó khớp ref 242
+  khớp hình học 2 s; giáp ranh có hình học rỗng: 1
+Gộp hai chiều (6 s): bỏ 4,714/11,783 đoạn ở 739 đơn vị; chiều dài 2,063 km → 1,641 km; hình rỗng → mức phường 1
+Đường tên dạng số ở mức đường × phường: 13 đơn vị/272 tin; chuyển về mức phường (cụm cách > 500 m): 2 đơn vị/48 tin
+Điểm lấy mẫu: 7,425 điểm cho 2,089 đơn vị; điểm/đơn vị trung vị 2
+Theo lý do (đơn vị / tin): exact 1,396/178,184 (78.4%); giap_ranh 566/11,578 (5.1%); hinh_rong 1/2 (0.0%); khong_khop 633/10,908 (4.8%); khong_ranh_phuong 212/3,245 (1.4%); lech_xa 2,016/21,794 (9.6%); ref 127/1,522 (0.7%); so_trung_ten 2/48 (0.0%)
+  lech_xa: 300 m–1 km 797 đơn vị/9,323 tin; > 1 km 1219/12,471
+muc_toa_do — tin: duong 191,284 (84.2%); tam_phuong 32,752 (14.4%); khong 3,245 (1.4%) | đơn vị: duong 2,089 (42.2%); tam_phuong 2,652 (53.5%); khong 212 (4.3%)
+          quan  so_tin  so_don_vi  pct_tin_duong  pct_tin_tam_phuong  pct_tin_khong  pct_don_vi_duong
+         Ba Vì     473         45          17.97               82.03           0.00             26.67
+       Ba Đình   12355        262          94.36                5.64           0.00             51.91
+   Bắc Từ Liêm    9773        150          95.03                4.97           0.00             55.33
+     Chương Mỹ    1365        119          27.77               72.23           0.00             21.01
+      Cầu Giấy   24119        345          88.89               11.11           0.00             38.26
+       Gia Lâm    4251        138          75.09               24.91           0.00             33.33
+  Hai Bà Trưng   14268        366          95.00                5.00           0.00             54.64
+      Hoài Đức    5639         97          52.00               47.85           0.16             26.80
+     Hoàn Kiếm    2772        456          91.56                8.44           0.00             68.20
+     Hoàng Mai   16130        256          91.92                8.08           0.00             45.31
+       Hà Đông   21915        397          79.47               20.53           0.00             45.59
+     Long Biên   22917        259          90.10                9.90           0.00             49.42
+       Mê Linh     733         59          43.66               56.34           0.00             25.42
+        Mỹ Đức     189         27          17.46               31.22          51.32             18.52
+   Nam Từ Liêm   15802        203          91.32                8.68           0.00             48.28
+     Phú Xuyên      95         34          54.74               42.11           3.16             41.18
+      Phúc Thọ     169         31          36.09               63.91           0.00             38.71
+      Quốc Oai    1992         94           1.61                2.06          96.34              4.26
+       Sóc Sơn    1322        119          26.02               73.98           0.00             24.37
+       Sơn Tây    1742         57          23.42               76.58           0.00             42.11
+     Thanh Oai     620         57           5.32               36.94          57.74              3.51
+     Thanh Trì    5294        157          74.42               24.31           1.27             33.76
+    Thanh Xuân   16583        241          91.30                8.70           0.00             43.98
+    Thường Tín     564         83          46.28               53.72           0.00             37.35
+    Thạch Thất    1383         94          50.04               49.96           0.00             30.85
+        Tây Hồ   15569         95          94.33                5.67           0.00             57.89
+    Đan Phượng    1098         57          37.07               62.93           0.00             35.09
+      Đông Anh    6810        241          48.25               51.75           0.00             21.99
+       Đống Đa   21217        382          90.49                6.10           3.40             37.17
+       Ứng Hòa     122         32           1.64               40.98          57.38              3.12
+(cả thành phố)  227281       4953          84.16               14.41           1.43             42.18
+g1_toa_do hn xong (18 s)
+[g0 02:17:36] toa_do_hn: xong sau 20 s (lần 1)
+
+===== g1_osm hn 2026-12-06 02:17:38 (RAM trống 5.7 GB) =====
+Điểm: 7,425 của 2,089 đơn vị + 83 tâm phường không có đơn vị khớp
+Số POI theo nhóm: {'giao_duc': 2974, 'y_te': 823, 'cho_sieu_thi': 1999, 'an_uong': 4394, 'tai_chinh': 1990, 'du_lich': 1736, 'giai_tri': 4921, 'ton_giao': 1328, 'cua_hang': 5975} | tổng 30,741
+  kc_bien_m: không có đối tượng trong khung → bỏ cột
+  kc_song_m: 2,271 đường
+  kc_mat_nuoc_m: 10,481 đường
+  bãi tắm: 4
+  sân bay: không có node/way IATA HAN → điểm mốc cố định (21.2212, 105.8042)
+  mật độ đường xong (25 s)
+Công trình dùng được: 246,472/246,663; diện tích nền trung vị 77 m²
+Sử dụng đất (top 8): {'residential': 4721, 'farmland': 3040, 'grass': 2898, 'cemetery': 1241, 'commercial': 1148, 'forest': 876, 'orchard': 775, 'industrial': 575}
+  sử dụng đất xong (35 s)
+Đơn vị theo cấp đường: {1.0: 44, 2.0: 732, 3.0: 526, 4.0: 318, 5.0: 320, 6.0: 148, nan: 84}
+Đã lưu: 2,089 đơn vị × 50 cột; 437 phường; 227,281 tin; dùng đặc trưng mức phường 32,752; không có 3,245
+Cột bỏ so với Đà Nẵng: ['kc_bien_m', 'kc_bien_m_min']
+Tỉ lệ thiếu lớn nhất: {'mat_do_dan_so': 0.2143, 'cap_duong': 0.0303, 'so_diem': 0.0302, 'chieu_dai_don_vi_m': 0.0302, 'dt_cong_trinh_tv_500m': 0.0276}
+g1_osm hn xong (43 s)
+[g0 02:18:21] osm_hn: xong sau 45 s (lần 1)
+g1_kiem hn: 30 đơn vị — sai theo luật 3; ngoài phường (nới 300 m) 0; đường gần nhất khác tên (đường cùng tên > 50 m) 1; xa tâm phường > 2r 2; nguồn ranh giới {'kontur': 24, 'osm_cu': 6}
+[g0 02:18:24] kiem_hn: xong sau 3 s (lần 1)
+
+===== g2_mo_hinh hcm 2026-12-06 02:18:27, pid 27096 =====
+hcm: 256,354 tin phần CV; 6,504 nhóm đơn vị; 272 phường; muc_toa_do {'duong': 233496, 'tam_phuong': 22721, 'khong': 137}; bộ nhớ 1.0 GB
+  bậc: L0: 21 cột; K1: 21 cột + mức giá khu vực; K2: 23 cột; K3: 74 cột; K5: 77 cột + mức giá khu vực
+  hcm_S1_L0_p100: đã có, bỏ qua
+  hcm_S1_K1_p100: R² 0.7766, MdAPE 17.28% (54 s; tổng 56 s; RAM trống 5.0 GB)
+    đối chiếu geo_d hcm_K1_p100.parquet: R² 0.7766; lệch dự báo lớn nhất 0.00e+00
+  hcm_S1_K2_p100: R² 0.7755, MdAPE 17.48% (40 s; tổng 96 s; RAM trống 5.0 GB)
+  hcm_S1_K3_p100: R² 0.7800, MdAPE 17.26% (92 s; tổng 188 s; RAM trống 4.8 GB)
+  hcm_S1_K5_p100: R² 0.7827, MdAPE 17.00% (105 s; tổng 292 s; RAM trống 5.1 GB)
+  hcm_S1_L0_p002: R² 0.4395, MdAPE 27.54% (17 s; tổng 309 s; RAM trống 5.1 GB)
+    đối chiếu geo_d hcm_L0_p002.parquet: R² 0.4395; lệch dự báo lớn nhất 0.00e+00
+  hcm_S1_K1_p002: R² 0.5989, MdAPE 23.88% (18 s; tổng 328 s; RAM trống 5.3 GB)
+    đối chiếu geo_d hcm_K1_p002.parquet: R² 0.5989; lệch dự báo lớn nhất 0.00e+00
+  hcm_S1_K2_p002: R² 0.6246, MdAPE 23.49% (15 s; tổng 342 s; RAM trống 5.3 GB)
+  hcm_S1_K3_p002: R² 0.6286, MdAPE 23.65% (17 s; tổng 359 s; RAM trống 5.3 GB)
+  hcm_S1_K5_p002: R² 0.6438, MdAPE 23.21% (17 s; tổng 376 s; RAM trống 5.3 GB)
+  hcm_S2_L0_p100: R² 0.5486, MdAPE 25.34% (41 s; tổng 417 s; RAM trống 5.2 GB)
+  hcm_S2_K1_p100: R² 0.7284, MdAPE 18.89% (70 s; tổng 487 s; RAM trống 5.2 GB)
+  hcm_S2_K2_p100: R² 0.7543, MdAPE 18.31% (45 s; tổng 532 s; RAM trống 5.2 GB)
+  hcm_S2_K3_p100: R² 0.7641, MdAPE 18.08% (111 s; tổng 644 s; RAM trống 5.1 GB)
+  hcm_S2_K5_p100: R² 0.7732, MdAPE 17.53% (117 s; tổng 761 s; RAM trống 5.0 GB)
+  hcm_S1_L0_p025: R² 0.5424, MdAPE 25.40% (18 s; tổng 778 s; RAM trống 5.2 GB)
+  hcm_S1_K1_p025: R² 0.7373, MdAPE 18.67% (25 s; tổng 803 s; RAM trống 5.3 GB)
+  hcm_S1_K2_p025: R² 0.7538, MdAPE 18.43% (21 s; tổng 824 s; RAM trống 5.2 GB)
+  hcm_S1_K3_p025: R² 0.7598, MdAPE 18.34% (46 s; tổng 870 s; RAM trống 5.0 GB)
+  hcm_S1_K5_p025: R² 0.7571, MdAPE 18.28% (54 s; tổng 924 s; RAM trống 5.0 GB)
+  hcm_S1_L0_p010: R² 0.5189, MdAPE 25.46% (16 s; tổng 940 s; RAM trống 5.1 GB)
+  hcm_S1_K1_p010: R² 0.7192, MdAPE 19.53% (20 s; tổng 960 s; RAM trống 5.1 GB)
+  hcm_S1_K2_p010: R² 0.7211, MdAPE 19.32% (17 s; tổng 976 s; RAM trống 5.1 GB)
+  hcm_S1_K3_p010: R² 0.7315, MdAPE 19.53% (29 s; tổng 1006 s; RAM trống 4.7 GB)
+  hcm_S1_K5_p010: R² 0.7436, MdAPE 19.01% (31 s; tổng 1037 s; RAM trống 5.2 GB)
+g2_mo_hinh hcm xong: 0 ô lỗi (1037 s)
+[g0 02:35:44] mo_hinh_hcm: xong sau 1040 s (lần 1)
+
+===== g2_mo_hinh hn 2026-12-06 02:35:48, pid 23316 =====
+hn: 227,281 tin phần CV; 4,576 nhóm đơn vị; 494 phường; muc_toa_do {'duong': 191284, 'tam_phuong': 32752, 'khong': 3245}; bộ nhớ 0.8 GB
+  bậc: L0: 21 cột; K1: 21 cột + mức giá khu vực; K2: 23 cột; K3: 72 cột; K5: 75 cột + mức giá khu vực
+  hn_S1_L0_p100: R² 0.5469, MdAPE 22.49% (35 s; tổng 38 s; RAM trống 5.1 GB)
+    đối chiếu geo_d hn_L0_p100.parquet: R² 0.5469; lệch dự báo lớn nhất 0.00e+00
+  hn_S1_K1_p100: R² 0.7455, MdAPE 18.07% (61 s; tổng 99 s; RAM trống 4.9 GB)
+    đối chiếu geo_d hn_K1_p100.parquet: R² 0.7455; lệch dự báo lớn nhất 8.88e-16
+  hn_S1_K2_p100: R² 0.7574, MdAPE 17.56% (50 s; tổng 150 s; RAM trống 4.7 GB)
+  hn_S1_K3_p100: R² 0.7573, MdAPE 17.50% (119 s; tổng 268 s; RAM trống 4.7 GB)
+  hn_S1_K5_p100: R² 0.7611, MdAPE 17.31% (124 s; tổng 392 s; RAM trống 4.6 GB)
+  hn_S1_L0_p002: R² 0.4250, MdAPE 25.63% (17 s; tổng 410 s; RAM trống 4.9 GB)
+    đối chiếu geo_d hn_L0_p002.parquet: R² 0.4250; lệch dự báo lớn nhất 0.00e+00
+  hn_S1_K1_p002: R² 0.4006, MdAPE 26.33% (18 s; tổng 428 s; RAM trống 4.9 GB)
+    đối chiếu geo_d hn_K1_p002.parquet: R² 0.4006; lệch dự báo lớn nhất 0.00e+00
+  hn_S1_K2_p002: R² 0.5383, MdAPE 23.18% (19 s; tổng 447 s; RAM trống 4.8 GB)
+  hn_S1_K3_p002: R² 0.5746, MdAPE 23.47% (20 s; tổng 467 s; RAM trống 4.8 GB)
+  hn_S1_K5_p002: R² 0.5775, MdAPE 23.60% (20 s; tổng 487 s; RAM trống 4.7 GB)
+  hn_S2_L0_p100: R² 0.5445, MdAPE 22.57% (41 s; tổng 528 s; RAM trống 4.7 GB)
+  hn_S2_K1_p100: R² 0.7207, MdAPE 19.38% (84 s; tổng 612 s; RAM trống 4.6 GB)
+  hn_S2_K2_p100: R² 0.7371, MdAPE 18.06% (47 s; tổng 660 s; RAM trống 4.6 GB)
+  hn_S2_K3_p100: R² 0.7345, MdAPE 18.21% (111 s; tổng 771 s; RAM trống 4.4 GB)
+  hn_S2_K5_p100: R² 0.7459, MdAPE 17.91% (117 s; tổng 888 s; RAM trống 4.1 GB)
+  hn_S1_L0_p025: R² 0.5277, MdAPE 22.85% (16 s; tổng 905 s; RAM trống 4.3 GB)
+  hn_S1_K1_p025: R² 0.7124, MdAPE 19.62% (27 s; tổng 932 s; RAM trống 4.2 GB)
+  hn_S1_K2_p025: R² 0.7385, MdAPE 18.25% (20 s; tổng 952 s; RAM trống 4.2 GB)
+  hn_S1_K3_p025: R² 0.7348, MdAPE 18.47% (42 s; tổng 994 s; RAM trống 4.2 GB)
+  hn_S1_K5_p025: R² 0.7371, MdAPE 18.54% (54 s; tổng 1048 s; RAM trống 4.1 GB)
+  hn_S1_L0_p010: R² 0.5066, MdAPE 23.14% (17 s; tổng 1065 s; RAM trống 4.6 GB)
+  hn_S1_K1_p010: R² 0.6806, MdAPE 20.64% (22 s; tổng 1087 s; RAM trống 4.4 GB)
+  hn_S1_K2_p010: R² 0.7111, MdAPE 19.17% (16 s; tổng 1103 s; RAM trống 4.3 GB)
+  hn_S1_K3_p010: R² 0.7030, MdAPE 19.34% (31 s; tổng 1134 s; RAM trống 4.5 GB)
+  hn_S1_K5_p010: R² 0.7097, MdAPE 19.23% (31 s; tổng 1165 s; RAM trống 4.4 GB)
+g2_mo_hinh hn xong: 0 ô lỗi (1165 s)
+[g0 02:55:13] mo_hinh_hn: xong sau 1169 s (lần 1)
+  hcm S1 100% tat_ca: R² L0/K1/K2/K3/K5 0.559 / 0.777 / 0.775 / 0.780 / 0.783; K5−K1 +0.0062 [+0.0036; +0.0091], MdAPE -0.28 điểm %
+  hcm S1 100% duong: R² L0/K1/K2/K3/K5 0.551 / 0.767 / 0.766 / 0.770 / 0.774; K5−K1 +0.0067 [+0.0037; +0.0100], MdAPE -0.31 điểm %
+  hcm S3 25% tat_ca: R² L0/K1/K2/K3/K5 0.542 / 0.737 / 0.754 / 0.760 / 0.757; K5−K1 +0.0198 [+0.0061; +0.0347], MdAPE -0.40 điểm %
+  hcm S3 25% duong: R² L0/K1/K2/K3/K5 0.532 / 0.724 / 0.743 / 0.749 / 0.745; K5−K1 +0.0216 [+0.0056; +0.0386], MdAPE -0.37 điểm %
+  hcm S3 10% tat_ca: R² L0/K1/K2/K3/K5 0.519 / 0.719 / 0.721 / 0.731 / 0.744; K5−K1 +0.0244 [+0.0164; +0.0322], MdAPE -0.52 điểm %
+  hcm S3 10% duong: R² L0/K1/K2/K3/K5 0.508 / 0.707 / 0.710 / 0.719 / 0.733; K5−K1 +0.0259 [+0.0171; +0.0345], MdAPE -0.49 điểm %
+  hcm S3 2% tat_ca: R² L0/K1/K2/K3/K5 0.440 / 0.599 / 0.625 / 0.629 / 0.644; K5−K1 +0.0449 [+0.0222; +0.0680], MdAPE -0.67 điểm %
+  hcm S3 2% duong: R² L0/K1/K2/K3/K5 0.424 / 0.583 / 0.615 / 0.616 / 0.632; K5−K1 +0.0492 [+0.0232; +0.0753], MdAPE -0.61 điểm %
+  hcm S2 100% tat_ca: R² L0/K1/K2/K3/K5 0.549 / 0.728 / 0.754 / 0.764 / 0.773; K5−K1 +0.0448 [+0.0302; +0.0621], MdAPE -1.36 điểm %
+  hcm S2 100% duong: R² L0/K1/K2/K3/K5 0.541 / 0.719 / 0.746 / 0.756 / 0.765; K5−K1 +0.0457 [+0.0302; +0.0645], MdAPE -1.39 điểm %
+  PHÉP CHÍNH hcm seed 42 tat_ca: K5−K1 100% +0.0062, 2% +0.0449; hiệu +0.0388 [+0.0164; +0.0611]; hiệu ΔMdAPE -0.39 điểm % [-0.99; +0.32]
+  PHÉP CHÍNH hcm seed 42 duong: K5−K1 100% +0.0067, 2% +0.0492; hiệu +0.0425 [+0.0173; +0.0678]; hiệu ΔMdAPE -0.29 điểm % [-0.95; +0.41]
+  PHÉP CHÍNH hcm S2 tat_ca: K3 − K1 +0.0357 [+0.0194; +0.0547]
+  PHÉP CHÍNH hcm S2 duong: K3 − K1 +0.0369 [+0.0195; +0.0577]
+  hn S1 100% tat_ca: R² L0/K1/K2/K3/K5 0.547 / 0.746 / 0.757 / 0.757 / 0.761; K5−K1 +0.0156 [+0.0079; +0.0256], MdAPE -0.76 điểm %
+  hn S1 100% duong: R² L0/K1/K2/K3/K5 0.423 / 0.628 / 0.649 / 0.650 / 0.654; K5−K1 +0.0257 [+0.0131; +0.0428], MdAPE -0.83 điểm %
+  hn S3 25% tat_ca: R² L0/K1/K2/K3/K5 0.528 / 0.712 / 0.738 / 0.735 / 0.737; K5−K1 +0.0247 [+0.0167; +0.0341], MdAPE -1.08 điểm %
+  hn S3 25% duong: R² L0/K1/K2/K3/K5 0.399 / 0.593 / 0.633 / 0.630 / 0.628; K5−K1 +0.0352 [+0.0235; +0.0500], MdAPE -1.10 điểm %
+  hn S3 10% tat_ca: R² L0/K1/K2/K3/K5 0.507 / 0.681 / 0.711 / 0.703 / 0.710; K5−K1 +0.0291 [+0.0113; +0.0433], MdAPE -1.41 điểm %
+  hn S3 10% duong: R² L0/K1/K2/K3/K5 0.378 / 0.554 / 0.608 / 0.601 / 0.607; K5−K1 +0.0533 [+0.0398; +0.0695], MdAPE -1.43 điểm %
+  hn S3 2% tat_ca: R² L0/K1/K2/K3/K5 0.425 / 0.401 / 0.538 / 0.575 / 0.577; K5−K1 +0.1769 [+0.1319; +0.2228], MdAPE -2.73 điểm %
+  hn S3 2% duong: R² L0/K1/K2/K3/K5 0.310 / 0.282 / 0.478 / 0.475 / 0.470; K5−K1 +0.1882 [+0.1347; +0.2501], MdAPE -2.53 điểm %
+  hn S2 100% tat_ca: R² L0/K1/K2/K3/K5 0.545 / 0.721 / 0.737 / 0.734 / 0.746; K5−K1 +0.0252 [+0.0082; +0.0416], MdAPE -1.48 điểm %
+  hn S2 100% duong: R² L0/K1/K2/K3/K5 0.419 / 0.594 / 0.634 / 0.634 / 0.642; K5−K1 +0.0475 [+0.0308; +0.0673], MdAPE -1.63 điểm %
+  PHÉP CHÍNH hn seed 42 tat_ca: K5−K1 100% +0.0156, 2% +0.1769; hiệu +0.1613 [+0.1127; +0.2082]; hiệu ΔMdAPE -1.97 điểm % [-3.18; -0.72]
+  PHÉP CHÍNH hn seed 42 duong: K5−K1 100% +0.0257, 2% +0.1882; hiệu +0.1625 [+0.1023; +0.2252]; hiệu ΔMdAPE -1.70 điểm % [-2.94; -0.39]
+  PHÉP CHÍNH hn S2 tat_ca: K3 − K1 +0.0138 [-0.0127; +0.0337]
+  PHÉP CHÍNH hn S2 duong: K3 − K1 +0.0401 [+0.0219; +0.0604]
+Đã ghi results/geo/g2_bang.csv (20 dòng), results/geo/g2_phep_chinh.csv (8 dòng)
+Đã vẽ hình figures/fig_geo_g_thua_bon_bo.png
+[g0 03:09:11] tong_hop: xong sau 838 s (lần 1)
+
+===== g2_mo_hinh hcm ĐUÔI 2026-12-06 03:09:17, pid 17992 =====
+hcm: 256,354 tin phần CV; 6,504 nhóm đơn vị; 272 phường; muc_toa_do {'duong': 233496, 'tam_phuong': 22721, 'khong': 137}; bộ nhớ 1.0 GB
+  bậc: L0: 21 cột; K1: 21 cột + mức giá khu vực; K2: 23 cột; K3: 74 cột; K5: 77 cột + mức giá khu vực
+  hcm_S1_K1_p100_s43: R² 0.7770, MdAPE 17.30% (66 s; tổng 70 s; RAM trống 4.8 GB)
+    đối chiếu geo_d hcm_K1_p100_s43.parquet: R² 0.7770; lệch dự báo lớn nhất 8.88e-16
+  hcm_S1_K5_p100_s43: R² 0.7826, MdAPE 17.13% (115 s; tổng 185 s; RAM trống 4.7 GB)
+  hcm_S1_K1_p002_s43: R² 0.5525, MdAPE 25.24% (17 s; tổng 203 s; RAM trống 5.0 GB)
+    đối chiếu geo_d hcm_K1_p002_s43.parquet: R² 0.5525; lệch dự báo lớn nhất 0.00e+00
+  hcm_S1_K5_p002_s43: R² 0.6524, MdAPE 23.13% (17 s; tổng 220 s; RAM trống 4.9 GB)
+  hcm_S1_K1_p100_s44: R² 0.7753, MdAPE 17.27% (67 s; tổng 286 s; RAM trống 4.9 GB)
+    đối chiếu geo_d hcm_K1_p100_s44.parquet: R² 0.7753; lệch dự báo lớn nhất 8.88e-16
+  hcm_S1_K5_p100_s44: R² 0.7835, MdAPE 17.01% (117 s; tổng 404 s; RAM trống 4.7 GB)
+  hcm_S1_K1_p002_s44: R² 0.6034, MdAPE 24.52% (17 s; tổng 421 s; RAM trống 4.9 GB)
+    đối chiếu geo_d hcm_K1_p002_s44.parquet: R² 0.6034; lệch dự báo lớn nhất 0.00e+00
+  hcm_S1_K5_p002_s44: R² 0.6418, MdAPE 23.34% (16 s; tổng 437 s; RAM trống 4.9 GB)
+g2_mo_hinh hcm xong: 0 ô lỗi (437 s)
+[g0 03:16:34] duoi_hcm: xong sau 443 s (lần 1)
+
+===== g2_mo_hinh hn ĐUÔI 2026-12-06 03:16:38, pid 18384 =====
+hn: 227,281 tin phần CV; 4,576 nhóm đơn vị; 494 phường; muc_toa_do {'duong': 191284, 'tam_phuong': 32752, 'khong': 3245}; bộ nhớ 0.9 GB
+  bậc: L0: 21 cột; K1: 21 cột + mức giá khu vực; K2: 23 cột; K3: 72 cột; K5: 75 cột + mức giá khu vực
+  hn_S1_K1_p100_s43: R² 0.7411, MdAPE 18.19% (58 s; tổng 60 s; RAM trống 5.0 GB)
+    đối chiếu geo_d hn_K1_p100_s43.parquet: R² 0.7411; lệch dự báo lớn nhất 8.88e-16
+  hn_S1_K5_p100_s43: R² 0.7590, MdAPE 17.37% (104 s; tổng 164 s; RAM trống 4.9 GB)
+  hn_S1_K1_p002_s43: R² 0.4070, MdAPE 28.21% (17 s; tổng 181 s; RAM trống 5.0 GB)
+    đối chiếu geo_d hn_K1_p002_s43.parquet: R² 0.4070; lệch dự báo lớn nhất 0.00e+00
+  hn_S1_K5_p002_s43: R² 0.5819, MdAPE 22.93% (18 s; tổng 199 s; RAM trống 5.0 GB)
+  hn_S1_K1_p100_s44: R² 0.7403, MdAPE 18.13% (57 s; tổng 256 s; RAM trống 5.0 GB)
+    đối chiếu geo_d hn_K1_p100_s44.parquet: R² 0.7403; lệch dự báo lớn nhất 8.88e-16
+  hn_S1_K5_p100_s44: R² 0.7571, MdAPE 17.45% (97 s; tổng 353 s; RAM trống 4.9 GB)
+  hn_S1_K1_p002_s44: R² 0.4566, MdAPE 25.81% (13 s; tổng 365 s; RAM trống 5.0 GB)
+    đối chiếu geo_d hn_K1_p002_s44.parquet: R² 0.4566; lệch dự báo lớn nhất 0.00e+00
+  hn_S1_K5_p002_s44: R² 0.5720, MdAPE 23.36% (13 s; tổng 379 s; RAM trống 5.1 GB)
+g2_mo_hinh hn xong: 0 ô lỗi (379 s)
+[g0 03:22:57] duoi_hn: xong sau 382 s (lần 1)
+  hcm S1 100% tat_ca: R² L0/K1/K2/K3/K5 0.559 / 0.777 / 0.775 / 0.780 / 0.783; K5−K1 +0.0062 [+0.0036; +0.0091], MdAPE -0.28 điểm %
+  hcm S1 100% duong: R² L0/K1/K2/K3/K5 0.551 / 0.767 / 0.766 / 0.770 / 0.774; K5−K1 +0.0067 [+0.0037; +0.0100], MdAPE -0.31 điểm %
+  hcm S3 25% tat_ca: R² L0/K1/K2/K3/K5 0.542 / 0.737 / 0.754 / 0.760 / 0.757; K5−K1 +0.0198 [+0.0061; +0.0347], MdAPE -0.40 điểm %
+  hcm S3 25% duong: R² L0/K1/K2/K3/K5 0.532 / 0.724 / 0.743 / 0.749 / 0.745; K5−K1 +0.0216 [+0.0056; +0.0386], MdAPE -0.37 điểm %
+  hcm S3 10% tat_ca: R² L0/K1/K2/K3/K5 0.519 / 0.719 / 0.721 / 0.731 / 0.744; K5−K1 +0.0244 [+0.0164; +0.0322], MdAPE -0.52 điểm %
+  hcm S3 10% duong: R² L0/K1/K2/K3/K5 0.508 / 0.707 / 0.710 / 0.719 / 0.733; K5−K1 +0.0259 [+0.0171; +0.0345], MdAPE -0.49 điểm %
+  hcm S3 2% tat_ca: R² L0/K1/K2/K3/K5 0.440 / 0.599 / 0.625 / 0.629 / 0.644; K5−K1 +0.0449 [+0.0222; +0.0680], MdAPE -0.67 điểm %
+  hcm S3 2% duong: R² L0/K1/K2/K3/K5 0.424 / 0.583 / 0.615 / 0.616 / 0.632; K5−K1 +0.0492 [+0.0232; +0.0753], MdAPE -0.61 điểm %
+  hcm S2 100% tat_ca: R² L0/K1/K2/K3/K5 0.549 / 0.728 / 0.754 / 0.764 / 0.773; K5−K1 +0.0448 [+0.0302; +0.0621], MdAPE -1.36 điểm %
+  hcm S2 100% duong: R² L0/K1/K2/K3/K5 0.541 / 0.719 / 0.746 / 0.756 / 0.765; K5−K1 +0.0457 [+0.0302; +0.0645], MdAPE -1.39 điểm %
+  PHÉP CHÍNH hcm seed 42 tat_ca: K5−K1 100% +0.0062, 2% +0.0449; hiệu +0.0388 [+0.0164; +0.0611]; hiệu ΔMdAPE -0.39 điểm % [-0.99; +0.32]
+  PHÉP CHÍNH hcm seed 42 duong: K5−K1 100% +0.0067, 2% +0.0492; hiệu +0.0425 [+0.0173; +0.0678]; hiệu ΔMdAPE -0.29 điểm % [-0.95; +0.41]
+  PHÉP CHÍNH hcm seed 43 tat_ca: K5−K1 100% +0.0056, 2% +0.0999; hiệu +0.0943 [+0.0641; +0.1257]; hiệu ΔMdAPE -1.94 điểm % [-2.96; -1.01]
+  PHÉP CHÍNH hcm seed 43 duong: K5−K1 100% +0.0061, 2% +0.1096; hiệu +0.1035 [+0.0689; +0.1393]; hiệu ΔMdAPE -2.01 điểm % [-3.10; -0.99]
+  PHÉP CHÍNH hcm seed 44 tat_ca: K5−K1 100% +0.0082, 2% +0.0384; hiệu +0.0302 [+0.0122; +0.0499]; hiệu ΔMdAPE -0.92 điểm % [-1.59; -0.19]
+  PHÉP CHÍNH hcm seed 44 duong: K5−K1 100% +0.0088, 2% +0.0463; hiệu +0.0375 [+0.0180; +0.0599]; hiệu ΔMdAPE -0.98 điểm % [-1.72; -0.24]
+  PHÉP CHÍNH hcm S2 tat_ca: K3 − K1 +0.0357 [+0.0194; +0.0547]
+  PHÉP CHÍNH hcm S2 duong: K3 − K1 +0.0369 [+0.0195; +0.0577]
+  hn S1 100% tat_ca: R² L0/K1/K2/K3/K5 0.547 / 0.746 / 0.757 / 0.757 / 0.761; K5−K1 +0.0156 [+0.0079; +0.0256], MdAPE -0.76 điểm %
+  hn S1 100% duong: R² L0/K1/K2/K3/K5 0.423 / 0.628 / 0.649 / 0.650 / 0.654; K5−K1 +0.0257 [+0.0131; +0.0428], MdAPE -0.83 điểm %
+  hn S3 25% tat_ca: R² L0/K1/K2/K3/K5 0.528 / 0.712 / 0.738 / 0.735 / 0.737; K5−K1 +0.0247 [+0.0167; +0.0341], MdAPE -1.08 điểm %
+  hn S3 25% duong: R² L0/K1/K2/K3/K5 0.399 / 0.593 / 0.633 / 0.630 / 0.628; K5−K1 +0.0352 [+0.0235; +0.0500], MdAPE -1.10 điểm %
+  hn S3 10% tat_ca: R² L0/K1/K2/K3/K5 0.507 / 0.681 / 0.711 / 0.703 / 0.710; K5−K1 +0.0291 [+0.0113; +0.0433], MdAPE -1.41 điểm %
+  hn S3 10% duong: R² L0/K1/K2/K3/K5 0.378 / 0.554 / 0.608 / 0.601 / 0.607; K5−K1 +0.0533 [+0.0398; +0.0695], MdAPE -1.43 điểm %
+  hn S3 2% tat_ca: R² L0/K1/K2/K3/K5 0.425 / 0.401 / 0.538 / 0.575 / 0.577; K5−K1 +0.1769 [+0.1319; +0.2228], MdAPE -2.73 điểm %
+  hn S3 2% duong: R² L0/K1/K2/K3/K5 0.310 / 0.282 / 0.478 / 0.475 / 0.470; K5−K1 +0.1882 [+0.1347; +0.2501], MdAPE -2.53 điểm %
+  hn S2 100% tat_ca: R² L0/K1/K2/K3/K5 0.545 / 0.721 / 0.737 / 0.734 / 0.746; K5−K1 +0.0252 [+0.0082; +0.0416], MdAPE -1.48 điểm %
+  hn S2 100% duong: R² L0/K1/K2/K3/K5 0.419 / 0.594 / 0.634 / 0.634 / 0.642; K5−K1 +0.0475 [+0.0308; +0.0673], MdAPE -1.63 điểm %
+  PHÉP CHÍNH hn seed 42 tat_ca: K5−K1 100% +0.0156, 2% +0.1769; hiệu +0.1613 [+0.1127; +0.2082]; hiệu ΔMdAPE -1.97 điểm % [-3.18; -0.72]
+  PHÉP CHÍNH hn seed 42 duong: K5−K1 100% +0.0257, 2% +0.1882; hiệu +0.1625 [+0.1023; +0.2252]; hiệu ΔMdAPE -1.70 điểm % [-2.94; -0.39]
+  PHÉP CHÍNH hn seed 43 tat_ca: K5−K1 100% +0.0178, 2% +0.1749; hiệu +0.1571 [+0.1091; +0.1990]; hiệu ΔMdAPE -4.45 điểm % [-5.80; -3.12]
+  PHÉP CHÍNH hn seed 43 duong: K5−K1 100% +0.0240, 2% +0.1956; hiệu +0.1716 [+0.1253; +0.2212]; hiệu ΔMdAPE -3.95 điểm % [-5.30; -2.66]
+  PHÉP CHÍNH hn seed 44 tat_ca: K5−K1 100% +0.0168, 2% +0.1154; hiệu +0.0986 [+0.0513; +0.1388]; hiệu ΔMdAPE -1.77 điểm % [-3.01; -0.64]
+  PHÉP CHÍNH hn seed 44 duong: K5−K1 100% +0.0261, 2% +0.1081; hiệu +0.0820 [+0.0384; +0.1261]; hiệu ΔMdAPE -1.32 điểm % [-2.61; -0.11]
+  PHÉP CHÍNH hn S2 tat_ca: K3 − K1 +0.0138 [-0.0127; +0.0337]
+  PHÉP CHÍNH hn S2 duong: K3 − K1 +0.0401 [+0.0219; +0.0604]
+Đã ghi results/geo/g2_bang.csv (20 dòng), results/geo/g2_phep_chinh.csv (16 dòng)
+Đã vẽ hình figures/fig_geo_g_thua_bon_bo.png
+[g0 03:35:59] tong_hop_duoi: xong sau 782 s (lần 1)
+[g0 03:35:59] ===== geo_g runner kết thúc; bước lỗi: không có =====

@@ -1,0 +1,16 @@
+
+===== geo_f F2 CHẠY THỬ bắt đầu 2026-12-06 02:06:34, pid 31364, n_jobs 2 =====
+Thành phố HF có đặc trưng: []
+dn S2: nạp 43,187 tin CV, fold fold_phuong; có ln_gia_nn 32,211
+  dn_K1__S2: R² -0.0984, MdAPE 46.27% (1 s; tổng 1 s)
+  dn_L0nn__S2: R² 0.1593, MdAPE 38.51% (0 s; tổng 2 s)
+  dn_K1nn__S2: R² -0.0245, MdAPE 43.30% (0 s; tổng 2 s)
+Chạy thử xong.
+
+===== geo_f F2 CHẠY THỬ bắt đầu 2026-12-06 02:06:49, pid 6472, n_jobs 2 =====
+Thành phố HF có đặc trưng: []
+dn S2: nạp 43,187 tin CV, fold fold_phuong; có ln_gia_nn 32,211
+  dn_K1__S2: R² -0.0984, MdAPE 46.27% (1 s; tổng 1 s)
+  dn_L0nn__S2: R² 0.1593, MdAPE 38.51% (0 s; tổng 1 s)
+  dn_K1nn__S2: R² -0.0245, MdAPE 43.30% (0 s; tổng 2 s)
+Chạy thử xong.

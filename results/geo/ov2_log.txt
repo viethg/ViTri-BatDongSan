@@ -1,0 +1,28 @@
+
+===== ov2 ['osm'] ['i', 'ii', 'iii'] s43=False 2026-12-09 13:37:01 | pid 16988 =====
+RAM trống 0.82 GB < 1.5 GB, chờ 3 phút
+osm: 53 cột tính lại so với cột load_p1: lệch lớn nhất 0.00e+00
+osm_i: R² 0.8286 | MdAPE 14.06% | 75 cột | 32 giây | RAM trống 3.8 GB
+osm_ii: R² 0.7853 | MdAPE 16.65% | 75 cột | 32 giây | RAM trống 2.5 GB
+osm_iii: R² 0.8102 | MdAPE 15.89% | 81 cột | 255 giây | RAM trống 3.3 GB
+xong
+
+===== ov2 ['gop05', 'gop08', 'ov05'] ['i', 'ii', 'iii'] s43=False 2026-12-09 13:46:10 | pid 27836 =====
+gop05_i: R² 0.8298 | MdAPE 13.98% | 75 cột | 35 giây | RAM trống 2.9 GB
+gop05_ii: R² 0.7809 | MdAPE 16.83% | 75 cột | 31 giây | RAM trống 3.7 GB
+gop05_iii: R² 0.8046 | MdAPE 16.23% | 81 cột | 240 giây | RAM trống 3.5 GB
+gop08_i: R² 0.8309 | MdAPE 13.95% | 75 cột | 28 giây | RAM trống 3.5 GB
+gop08_ii: R² 0.7877 | MdAPE 16.54% | 75 cột | 27 giây | RAM trống 3.5 GB
+gop08_iii: R² 0.8090 | MdAPE 15.88% | 81 cột | 232 giây | RAM trống 2.4 GB
+ov05_i: R² 0.8299 | MdAPE 13.97% | 75 cột | 27 giây | RAM trống 2.4 GB
+ov05_ii: R² 0.7843 | MdAPE 17.00% | 75 cột | 28 giây | RAM trống 2.4 GB
+ov05_iii: R² 0.8079 | MdAPE 16.11% | 81 cột | 214 giây | RAM trống 2.9 GB
+xong
+
+===== ov2 ['osm', 'gop05', 'gop08', 'ov05'] ['i'] s43=True 2026-12-09 14:00:40 | pid 26168 =====
+osm: 53 cột tính lại so với cột load_p1: lệch lớn nhất 0.00e+00
+osm_i_s43: R² 0.8301 | MdAPE 14.22% | 75 cột | 27 giây | RAM trống 3.4 GB
+gop05_i_s43: R² 0.8300 | MdAPE 14.18% | 75 cột | 36 giây | RAM trống 2.9 GB
+gop08_i_s43: R² 0.8298 | MdAPE 14.12% | 75 cột | 30 giây | RAM trống 2.8 GB
+ov05_i_s43: R² 0.8298 | MdAPE 14.17% | 75 cột | 30 giây | RAM trống 2.4 GB
+xong

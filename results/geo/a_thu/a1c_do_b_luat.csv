@@ -1,0 +1,8 @@
+﻿luat,dieu_kien,gia_tri,dat,nhan
+G2,≥ 200 đơn vị nhận dạng và ≥ 2.000 tin KIET (gộp),375 đơn vị; 5607 tin KIET,True,bộ phân loại chưa đạt; số mô tả
+V1,"hệ số KIET của M1 âm, KTC không chứa 0, ở cả Đất và Nhà",Đất -36.9% [-40.1; -33.6]; Nhà -37.3% [-39.5; -35.0],True,bộ phân loại chưa đạt; số mô tả
+V2,"hẻm hẹp nhất khác nhóm ≥ 4,5 m (KTC hiệu không chứa 0)","<1,7 m + 1,7–3 m − ≥4,5 m: β -0.2535 [-0.2980; -0.2090] (= -22.4% [-25.8; -18.9])",True,bộ phân loại chưa đạt; số mô tả
+V3,"Wald (vững theo cụm): mức chênh như nhau ở các quận đủ điều kiện, p < 0,05","5 quận; χ² 16.55, p = 0.0024",True,bộ phân loại chưa đạt; số mô tả
+V4,M3 chạy được; nhóm sâu nhất khác nhóm gần nhất (KTC không chứa 0),50–100 m + 100–150 m + 150–200 m + ≥200 m: -1.3% [-9.6; +7.6],False,bộ phân loại chưa đạt; số mô tả
+V5,"R1, R4, R6, R8 cùng dấu với bản chính, lệch ≤ ½ độ lớn (Đất và Nhà)",R1 Đất β -0.461 đạt; R4 Đất β -0.467 đạt; R6 Đất β -0.412 đạt; R8 Đất β -0.437 đạt; R4 Nhà β -0.490 đạt; R6 Nhà β -0.530 đạt; R8 Nhà β -0.432 đạt,True,bộ phân loại chưa đạt; số mô tả
+V6,"hai ước tính lại trọng số cùng dấu với KIET của M1 gộp, lệch ≤ ½ độ lớn",M1 gộp β -0.4572; theo quận -0.4690; theo mức giá đơn vị -0.4553,True,bộ phân loại chưa đạt; số mô tả

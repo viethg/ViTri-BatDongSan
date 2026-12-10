@@ -1,0 +1,13 @@
+  co_mat_tien bản 2 đọc thừa: h671493
+  co_mat_tien bản 2 đọc thừa: h307227
+  co_mat_tien bản 2 đọc thừa: h1354901
+  co_mat_tien bản 2 đọc thừa: h1324893
+  co_mat_tien bản 2 đọc thừa: h928478
+  co_mat_tien bản 2 đọc thừa: h897386
+  co_khu_do_thi bản 2 đọc thừa: h1238756
+  co_khu_do_thi bản 2 đọc thừa: h270871
+           co                ban  n_regex_1  n_nhan_1  precision  recall                               ket_luan
+  co_mat_tien      bản 1 (mô tả)         27        13      0.481     1.0                                       
+  co_mat_tien bản 2 (quyết định)         19        13      0.684     1.0 không đạt hoặc không chấm được → BỎ cờ
+co_khu_do_thi      bản 1 (mô tả)          9         1      0.111     1.0                                       
+co_khu_do_thi bản 2 (quyết định)          3         1      0.333     1.0 không đạt hoặc không chấm được → BỎ cờ

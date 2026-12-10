@@ -1,0 +1,87 @@
+=== 1. Thống kê nền (phần CV) ===
+  Chung: n 43,187 | giá/m² trung bình 108,23, trung vị 86,00 triệu đồng/m² (nhỏ nhất 0,50, lớn nhất 1.428,6) | phương sai ln(giá/m²) 0,5235
+  Nhà (Nhà + Biệt thự/Nhà liền kề): n 18,476 | giá/m² trung bình 124,27, trung vị 100,00 triệu đồng/m² (nhỏ nhất 1,00, lớn nhất 1.428,6) | phương sai ln(giá/m²) 0,3537
+  Đất: n 23,881 | giá/m² trung bình 95,51, trung vị 72,86 triệu đồng/m² (nhỏ nhất 0,50, lớn nhất 1.222,2) | phương sai ln(giá/m²) 0,6096
+  Shophouse: n 830 | giá/m² trung bình 117,40, trung vị 95,14 triệu đồng/m² (nhỏ nhất 14,00, lớn nhất 1.004,1) | phương sai ln(giá/m²) 0,2621
+Phương sai ln(giá/m²), chia N: 0.523459; chia N − 1: 0.523471
+  v3: R² 0.823240 | 1 − R² 0.176760 | MSE 0.092526 | (1 − R²) × phương sai 0.092526 | (1 − R²) × 0,52 0.091915
+  v4: R² 0.835653 | 1 − R² 0.164347 | MSE 0.086029 | (1 − R²) × phương sai 0.086029 | (1 − R²) × 0,52 0.085461
+  v6: R² 0.840974 | 1 − R² 0.159026 | MSE 0.083243 | (1 − R²) × phương sai 0.083243 | (1 − R²) × 0,52 0.082693
+
+=== 2. Số cột v0–v6 (W2/features.py) ===
+  v0: 2 cột | thêm 2: ln_area, loai
+  v1: 9 cột + 4 cột mức giá khu vực | thêm 7: la_dat, mt_tren_can_dt_g, ln_road_g, floor_count_goc, bedroom_count_goc, bathroom_count_goc, thang_idx
+  v2: 24 cột + 4 cột mức giá khu vực | thêm 20: mt_tren_can_dt, ln_road, floor_count, bedroom_count, bathroom_count, co_kiet, co_mat_tien, co_lo_goc, co_2_mat_tien, co_cap4, co_so, co_oto, co_kinh_doanh, co_gan_bien, co_noi_that, co_dang_thue, co_khu_do_thi, co_can_gap, co_toa_can_ho, huong | bỏ 5: mt_tren_can_dt_g, ln_road_g, floor_count_goc, bedroom_count_goc, bathroom_count_goc
+  v3: 26 cột + 4 cột mức giá khu vực | thêm 2: x, y_utm
+  v4: 79 cột + 4 cột mức giá khu vực | thêm 53: n_giao_duc_500m, n_giao_duc_1000m, n_y_te_500m, n_y_te_1000m, n_cho_sieu_thi_500m, n_cho_sieu_thi_1000m, …
+  v5: 134 cột + 4 cột mức giá khu vực | thêm 55: s2_ndvi_150m, s2_ndvi_500m, s2_ndvi_1500m, s2_ndbi_150m, s2_ndbi_500m, s2_ndbi_1500m, …
+  v6: 79 cột + 4 cột mức giá khu vực | thêm 0:  | bỏ 55: s2_ndvi_150m, s2_ndvi_500m, s2_ndvi_1500m, s2_ndbi_150m, s2_ndbi_500m, s2_ndbi_1500m, s2_mndwi_150m, s2_mndwi_500m, s2_mndwi_1500m, s2_do_sang_150m, s2_do_sang_500m, s2_do_sang_1500m, s2_ti_le_xay_dung_150m, s2_ti_le_xay_dung_500m, s2_ti_le_xay_dung_1500m, s2_ti_le_nuoc_150m, s2_ti_le_nuoc_500m, s2_ti_le_nuoc_1500m, s2_ndvi_dolech_500m, do_cao_m, do_cao_tb_500m, do_cao_so_voi_1500m, do_doc_tb_500m, pc00_tb, pc01_tb, pc02_tb, pc03_tb, pc04_tb, pc05_tb, pc06_tb, pc07_tb, pc08_tb, pc09_tb, pc10_tb, pc11_tb, pc12_tb, pc13_tb, pc14_tb, pc15_tb, pc16_tb, pc17_tb, pc18_tb, pc19_tb, pc20_tb, pc21_tb, pc22_tb, pc23_tb, pc24_tb, pc25_tb, pc26_tb, pc27_tb, pc28_tb, pc29_tb, pc30_tb, pc31_tb
+  v6 cùng danh sách cột với v4: True; co_toa_can_ho có trong: ['v2', 'v3', 'v4', 'v5', 'v6']
+  tham số v6: {'n_estimators': 2000, 'learning_rate': 0.01, 'num_leaves': 63, 'min_child_samples': 30, 'subsample': 0.7, 'subsample_freq': 1, 'colsample_bytree': 0.8, 'reg_lambda': 1.0, 'random_state': 42, 'n_jobs': 8, 'verbose': -1}
+  registry v0: R² 0.052322 | ghi chú: 2 cột
+  registry v1: R² 0.725987 | ghi chú: 9 cột + 4 cột mức giá khu vực
+  registry v2: R² 0.790839 | ghi chú: 24 cột + 4 cột mức giá khu vực
+  registry v3: R² 0.823240 | ghi chú: 26 cột + 4 cột mức giá khu vực
+  registry v4: R² 0.835653 | ghi chú: 79 cột + 4 cột mức giá khu vực
+  registry v5: R² 0.834546 | ghi chú: 134 cột + 4 cột mức giá khu vực
+  registry v6: R² 0.840974 | ghi chú: {"n_estimators": 2000, "learning_rate": 0.01, "num_leaves": 
+
+=== 3. Xác nhận từ code ===
+  Cột có biến đổi log trong v6: ln_area, ln_road; mt_tren_can_dt = mặt tiền / √diện tích (không log). y = ln(giá / diện tích / 1e6).
+  fold 0, tập học (ngoài fold trong): n 34,567 | te_unit = te_phuong ở 100.00% tin | n_unit_train = 0 ở 100.00% tin | te_phuong khác te_quan ở 100.00% tin
+  fold 0, tập kiểm tra: n 8,620 | te_unit = te_phuong ở 100.00% tin | n_unit_train = 0 ở 100.00% tin | te_phuong khác te_quan ở 100.00% tin
+  mu (trung bình y tập học fold 0) = 4.445344
+
+=== 4. Tin có |ln giá rao − ln giá v6| > ln 5 ===
+  Số tin: 87 (báo cáo ghi 87) | rao > 5 × dự đoán: 35 | rao < dự đoán / 5: 52
+  Theo loại hình: {'Đất': 58, 'Nhà': 26, 'Biệt thự/Nhà liền kề': 2, 'Shophouse': 1} | số đơn vị: 79
+  Đã lưu CỤC BỘ W3/cache/t11_lech_lon_ln5.csv (không vào git; tiêu đề không ghi vào nhật ký này)
+
+=== 5. Cột OSM và phổ + địa hình trên phần CV ===
+  Số cột: OSM 53, phổ + địa hình 23 | cột có giá trị thiếu: dt_cong_trinh_tv_500m 0,37%
+  Tin dùng đặc trưng mức phường (dac_trung_muc_phuong = 1): 6,185 (14.32%)
+  ti_le_phu_cong_trinh_250m: nhỏ nhất 0, trung vị 0.02396, lớn nhất 0.389, bằng 0 ở 4,08% tin
+  ti_le_phu_cong_trinh_500m: nhỏ nhất 0, trung vị 0.02862, lớn nhất 0.2682, bằng 0 ở 0,37% tin
+  ti_le_dat_xanh_500m: nhỏ nhất 0, trung vị 0.001504, lớn nhất 0.1736, bằng 0 ở 30,19% tin
+  cap_duong: nhỏ nhất 1, trung vị 2, lớn nhất 6, bằng 0 ở 0,00% tin
+  do_cao_m: nhỏ nhất 0.5468, trung vị 7.558, lớn nhất 261.6, bằng 0 ở 0,00% tin
+  do_doc_tb_500m: nhỏ nhất 0.01104, trung vị 0.0374, lớn nhất 0.3448, bằng 0 ở 0,00% tin
+  mat_do_dan_so: nhỏ nhất 13.82, trung vị 4602, lớn nhất 2.404e+04, bằng 0 ở 0,00% tin
+  cap_duong, phân bố trên tin phần CV: {1.0: 156, 2.0: 22424, 2.2861649391617846: 409, 2.3797559224694904: 57, 2.394431554524362: 314, 2.420649398029916: 478, 2.446069469835466: 55, 2.4508058696175126: 310, 2.4813295920569827: 449, 2.4951849974657883: 388, 2.517589388696655: 169, 2.5244648318042815: 110, 2.590909090909091: 11, 2.627083333333333: 342, 2.6492890995260665: 6, 2.6816220880069026: 69, 2.7483974358974357: 56, 2.7908787541713016: 55, 2.827182718271827: 51, 2.8296943231441047: 61, 2.855109961190168: 105, 2.879194630872483: 128, 2.9395973154362416: 62, 2.9765484064942873: 57, 3.0: 5914, 3.03236797274276: 92, 3.037914691943128: 78, 3.1564625850340136: 19, 3.1701631701631703: 22, 3.19295154185022: 276, 3.206442166910688: 69, 3.230769230769231: 112, 3.276143790849673: 27, 3.3992431409649955: 901, 3.433333333333333: 201, 3.5860655737704916: 39, 3.7757437070938216: 5, 3.8693548387096772: 41, 4.0: 4831, 4.072: 60, 4.11340206185567: 31, 4.329896907216495: 6, 4.4: 85, 5.0: 2346, 5.627450980392157: 4, 6.0: 1706}
+  pois.json: 6,872 đối tượng; theo loại OSM: {'node': 5250, 'way': 1596, 'relation': 26}
+  aeroway=aerodrome: 2 đối tượng; iata: ['DAD', nan]
+  Trường (amenity=school, dùng cho kc_truong_m): 195; nhóm giáo dục: 268
+  Nhóm chợ/siêu thị (dùng cho kc_cho_m): 518, trong đó shop=convenience 409, amenity=marketplace 54
+  amenity, 8 giá trị nhiều nhất (tất cả đều vào n_poi_500m): {'cafe': 1082, 'restaurant': 755, 'atm': 333, 'school': 195, 'place_of_worship': 135, 'parking': 98, 'fuel': 96, 'fast_food': 96}
+  osm_named_highways_danang.json: 8,660 way, mọi way có tên: True; highway: {'residential': 5269, 'service': 707, 'tertiary': 672, 'primary': 606, 'secondary': 577, 'trunk': 413, 'motorway': 206, 'unclassified': 109, 'construction': 27, 'living_street': 20, 'track': 9, 'footway': 9}
+  wards_danang_47.gpkg: 47 phường; population = 0 ở 0 phường; tổng population 1,122,893
+  buildings.json: 54,894 đối tượng; theo loại OSM: {'way': 54894}
+  landuse.json: 1,656 đối tượng; theo loại OSM: {'way': 1656}
+  water.json: 693 đối tượng; theo loại OSM: {'way': 693}
+
+=== 6. v6: MdAPE và độ lệch có dấu trung vị theo 10 nhóm giá/m² dự đoán ===
+  Nhóm đơn vị (đơn vị lấy mẫu lại) trong phần CV: 2,973; đơn vị: 3,060
+  (kiểm: 10 nhóm giá rao tính lại khớp W3/eval/hinh_w3_9.csv)
+  Theo giá dự đoán:
+    nhóm  1 (1,7–41,2 triệu đồng/m², n 4,319): MdAPE 14,5% [12,9; 16,8] | độ lệch trung vị 1,4% [−0,7; 3,9]
+    nhóm  2 (41,2–52,8 triệu đồng/m², n 4,319): MdAPE 11,5% [10,6; 12,5] | độ lệch trung vị 0,4% [−1,1; 1,8]
+    nhóm  3 (52,8–63,3 triệu đồng/m², n 4,318): MdAPE 11,2% [10,4; 12,0] | độ lệch trung vị 0,4% [−1,1; 1,9]
+    nhóm  4 (63,3–75,1 triệu đồng/m², n 4,319): MdAPE 12,2% [11,1; 13,4] | độ lệch trung vị 0,4% [−1,0; 1,6]
+    nhóm  5 (75,1–87,8 triệu đồng/m², n 4,319): MdAPE 12,2% [11,4; 12,9] | độ lệch trung vị 0,2% [−0,9; 1,4]
+    nhóm  6 (87,8–102,6 triệu đồng/m², n 4,318): MdAPE 13,4% [12,5; 14,1] | độ lệch trung vị 0,3% [−0,9; 1,9]
+    nhóm  7 (102,6–120,3 triệu đồng/m², n 4,319): MdAPE 15,1% [14,1; 16,1] | độ lệch trung vị −1,0% [−2,6; 0,9]
+    nhóm  8 (120,3–143,8 triệu đồng/m², n 4,318): MdAPE 14,8% [13,8; 15,9] | độ lệch trung vị −1,4% [−3,0; 0,5]
+    nhóm  9 (143,8–181,1 triệu đồng/m², n 4,319): MdAPE 15,6% [14,2; 16,9] | độ lệch trung vị −3,6% [−5,5; −1,7]
+    nhóm 10 (181,1–538,0 triệu đồng/m², n 4,319): MdAPE 14,9% [13,6; 16,4] | độ lệch trung vị −5,1% [−7,2; −2,1]
+  Theo giá rao:
+    nhóm  1 (0,5–38,6 triệu đồng/m², n 4,320): MdAPE 19,7% [16,8; 23,0] | độ lệch trung vị 13,5% [10,5; 17,8]
+    nhóm  2 (38,6–51,0 triệu đồng/m², n 4,355): MdAPE 11,5% [10,5; 12,7] | độ lệch trung vị 6,9% [4,7; 9,0]
+    nhóm  3 (51,0–62,0 triệu đồng/m², n 4,291): MdAPE 10,9% [10,0; 11,8] | độ lệch trung vị 3,3% [1,8; 4,9]
+    nhóm  4 (62,0–73,5 triệu đồng/m², n 4,322): MdAPE 11,8% [10,9; 12,6] | độ lệch trung vị 2,1% [0,4; 3,9]
+    nhóm  5 (73,5–86,0 triệu đồng/m², n 4,322): MdAPE 12,5% [11,5; 13,4] | độ lệch trung vị 3,5% [1,9; 5,2]
+    nhóm  6 (86,0–101,9 triệu đồng/m², n 4,302): MdAPE 12,1% [11,4; 13,0] | độ lệch trung vị 1,1% [−0,3; 2,6]
+    nhóm  7 (101,9–124,1 triệu đồng/m², n 4,319): MdAPE 11,9% [11,2; 12,7] | độ lệch trung vị −2,6% [−4,0; −1,3]
+    nhóm  8 (124,1–153,2 triệu đồng/m², n 4,318): MdAPE 12,9% [12,0; 13,9] | độ lệch trung vị −5,8% [−7,5; −4,2]
+    nhóm  9 (153,2–206,1 triệu đồng/m², n 4,319): MdAPE 14,2% [13,2; 15,3] | độ lệch trung vị −10,3% [−12,3; −8,5]
+    nhóm 10 (206,1–1.428,6 triệu đồng/m², n 4,319): MdAPE 21,9% [19,1; 24,1] | độ lệch trung vị −20,9% [−23,6; −18,0]
+Xong T11.

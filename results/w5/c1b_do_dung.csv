@@ -1,0 +1,43 @@
+﻿nguon,cot,nhom,n_cham,n_thieu_tin,n_doc_gan,precision,n_nhan_gan,recall,khop,nham_lan
+regex,tang_so,ngau_nhien,45,0,4,0.5,3,0.667,0.956,31.0→20.0:1; None→35.0:1
+regex,tang_so,lam_giau,83,0,16,0.5,12,0.667,0.855,None→1.0:4; None→7.0:2; 12.0→None:2; None→3.0:1; 24.0→None:1; None→20.0:1
+regex,tang_so,tat_ca,128,0,20,0.5,15,0.667,0.891,None→1.0:4; None→7.0:2; 12.0→None:2; None→3.0:1; 24.0→None:1; None→20.0:1
+regex,tang_nhom,ngau_nhien,45,0,6,0.667,6,0.667,0.911,khong_ro→cao:1; trung→khong_ro:1; khong_ro→trung:1; cao→khong_ro:1
+regex,tang_nhom,lam_giau,83,0,20,0.95,26,0.731,0.904,cao→khong_ro:3; thap→khong_ro:2; trung→khong_ro:2; khong_ro→thap:1
+regex,tang_nhom,tat_ca,128,0,26,0.885,32,0.719,0.906,cao→khong_ro:4; trung→khong_ro:3; thap→khong_ro:2; khong_ro→thap:1; khong_ro→cao:1; khong_ro→trung:1
+regex,view,ngau_nhien,45,0,6,0.667,7,0.571,0.911,khong_ro→cong_vien:1; noi_khu→khong_ro:1; noi_khu→cong_vien:1; mat_nuoc→khong_ro:1
+regex,view,lam_giau,83,0,28,0.929,38,0.684,0.843,mat_nuoc→khong_ro:5; thanh_pho→khong_ro:4; noi_khu→khong_ro:2; khong_ro→thanh_pho:1; noi_khu→cong_vien:1
+regex,view,tat_ca,128,0,34,0.882,45,0.667,0.867,mat_nuoc→khong_ro:6; thanh_pho→khong_ro:4; noi_khu→khong_ro:3; noi_khu→cong_vien:2; khong_ro→cong_vien:1; khong_ro→thanh_pho:1
+regex,can_goc,ngau_nhien,45,0,4,1.0,6,0.667,0.956,co→khong_ro:2
+regex,can_goc,lam_giau,83,0,21,0.952,23,0.87,0.952,co→khong_ro:3; khong_ro→co:1
+regex,can_goc,tat_ca,128,0,25,0.96,29,0.828,0.953,co→khong_ro:5; khong_ro→co:1
+regex,loai_can,ngau_nhien,45,0,2,0.5,1,1.0,0.978,thuong→duplex:1
+regex,loai_can,lam_giau,83,0,21,0.524,12,0.917,0.88,thuong→shophouse:7; thuong→penthouse:1; penthouse→duplex:1; thuong→studio:1
+regex,loai_can,tat_ca,128,0,23,0.522,13,0.923,0.914,thuong→shophouse:7; thuong→penthouse:1; penthouse→duplex:1; thuong→duplex:1; thuong→studio:1
+regex,noi_that,ngau_nhien,45,0,31,0.935,34,0.853,0.889,co_ban→khong_ro:2; day_du→khong_ro:1; cao_cap→day_du:1; co_ban→day_du:1
+regex,noi_that,lam_giau,83,0,33,0.939,44,0.705,0.843,co_ban→khong_ro:6; tho→khong_ro:2; day_du→khong_ro:2; cao_cap→day_du:1; cao_cap→khong_ro:1; co_ban→day_du:1
+regex,noi_that,tat_ca,128,0,64,0.938,78,0.769,0.859,co_ban→khong_ro:8; day_du→khong_ro:3; tho→khong_ro:2; cao_cap→day_du:2; co_ban→day_du:2; cao_cap→khong_ro:1
+regex,so_hong,ngau_nhien,45,0,19,0.947,21,0.857,0.911,co_so→khong_ro:2; hdmb→khong_ro:1; khong_ro→co_so:1
+regex,so_hong,lam_giau,83,0,39,0.949,46,0.804,0.867,hdmb→khong_ro:5; co_so→khong_ro:3; khong_ro→co_so:2; cho_so→khong_ro:1
+regex,so_hong,tat_ca,128,0,58,0.948,67,0.821,0.883,hdmb→khong_ro:6; co_so→khong_ro:5; khong_ro→co_so:3; cho_so→khong_ro:1
+regex,nguoi_dang,ngau_nhien,50,0,20,0.95,30,0.633,0.76,ban_lai→khong_ro:7; chu_dau_tu→khong_ro:4; khong_ro→chu_dau_tu:1
+regex,nguoi_dang,lam_giau,100,0,47,0.894,67,0.627,0.72,ban_lai→khong_ro:13; chu_dau_tu→khong_ro:10; khong_ro→chu_dau_tu:2; chu_dau_tu→ban_lai:1; khong_ro→ban_lai:1; ban_lai→chu_dau_tu:1
+regex,nguoi_dang,tat_ca,150,0,67,0.91,97,0.629,0.733,ban_lai→khong_ro:20; chu_dau_tu→khong_ro:14; khong_ro→chu_dau_tu:3; chu_dau_tu→ban_lai:1; khong_ro→ban_lai:1; ban_lai→chu_dau_tu:1
+regex,uu_dai,ngau_nhien,50,0,7,0.857,8,0.75,0.94,co→khong:2; khong→co:1
+regex,uu_dai,lam_giau,100,0,27,0.963,29,0.897,0.96,co→khong:3; khong→co:1
+regex,uu_dai,tat_ca,150,0,34,0.941,37,0.865,0.953,co→khong:5; khong→co:2
+regex,chiet_khau_pct,ngau_nhien,50,0,2,1.0,2,1.0,1.0,
+regex,chiet_khau_pct,lam_giau,100,0,15,0.933,19,0.737,0.95,17.3→None:2; 9.0→2.0:1; 14.0→None:1; 26.0→None:1
+regex,chiet_khau_pct,tat_ca,150,0,17,0.941,21,0.762,0.967,17.3→None:2; 9.0→2.0:1; 14.0→None:1; 26.0→None:1
+regex,loai_hinh,ngau_nhien,50,0,1,0.0,0,,0.98,thuong_mai→tap_the:1
+regex,loai_hinh,lam_giau,100,0,11,0.818,10,0.9,0.97,thuong_mai→condotel_50nam:1; condotel_50nam→thuong_mai:1; thuong_mai→tap_the:1
+regex,loai_hinh,tat_ca,150,0,12,0.75,10,0.9,0.973,thuong_mai→tap_the:2; thuong_mai→condotel_50nam:1; condotel_50nam→thuong_mai:1
+regex,tinh_trang,ngau_nhien,50,0,5,1.0,18,0.278,0.74,da_ban_giao→khong_ro:11; dang_xay→khong_ro:2
+regex,tinh_trang,lam_giau,100,0,26,0.962,41,0.61,0.84,da_ban_giao→khong_ro:12; dang_xay→khong_ro:3; da_ban_giao→dang_xay:1
+regex,tinh_trang,tat_ca,150,0,31,0.968,59,0.508,0.807,da_ban_giao→khong_ro:23; dang_xay→khong_ro:5; da_ban_giao→dang_xay:1
+regex,nam_ban_giao,ngau_nhien,50,0,1,1.0,3,0.333,0.96,2026.0→None:1; 2025.0→None:1
+regex,nam_ban_giao,lam_giau,100,0,7,0.857,16,0.375,0.9,2025.0→None:3; 2026.0→None:3; 2027.0→None:2; 2025.0→2021.0:1; 2023.0→None:1
+regex,nam_ban_giao,tat_ca,150,0,8,0.875,19,0.368,0.92,2025.0→None:4; 2026.0→None:4; 2027.0→None:2; 2025.0→2021.0:1; 2023.0→None:1
+regex,nhieu_can,ngau_nhien,50,0,5,0.6,5,0.6,0.92,khong→co:2; co→khong:2
+regex,nhieu_can,lam_giau,100,0,20,0.55,17,0.647,0.85,khong→co:9; co→khong:6
+regex,nhieu_can,tat_ca,150,0,25,0.56,22,0.636,0.873,khong→co:11; co→khong:8

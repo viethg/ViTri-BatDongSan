@@ -1,0 +1,39 @@
+bảng thô 8,130 dòng; giữ loại 'Đất ở…' 2,622 (loại: {'Đất ở': 2543, 'Đất ở đô thị': 79})
+bỏ dòng không có VT1 (HCM: dòng chỉ còn giá cũ, không có trong QĐ 79): 0; còn 2,622
+bảng theo (quận, đường): 2,071; nhiều đoạn 291; quận trong bảng: ['Ba Vì', 'Ba Đình', 'Bắc Từ Liêm', 'Chương Mỹ', 'Cầu Giấy', 'Gia Lâm', 'Hai Bà Trưng', 'Hoài Đức', 'Hoàn Kiếm', 'Hoàng Mai', 'Hà Đông', 'Long Biên', 'Mê Linh', 'Mỹ Đức', 'Nam Từ Liêm', 'Phú Xuyên', 'Phúc Thọ', 'Quốc Oai', 'Sóc Sơn', 'Sơn Tây', 'Thanh Oai', 'Thanh Trì', 'Thanh Xuân', 'Thường Tín', 'Thạch Thất', 'Tây Hồ', 'Đan Phượng', 'Đông Anh', 'Đống Đa', 'Ứng Hòa']
+tin CV 227,281; quận trong tin không có trong bảng: []
+              n_don_vi  pct_don_vi_khop     n_tin  pct_tin_khop  pct_tin_gan_dung  pct_tin_nhieu_doan
+Cầu Giấy         345.0             81.2   24119.0          96.2               0.5                11.4
+Long Biên        259.0             67.2   22917.0          91.7               0.1                38.3
+Hà Đông          397.0             69.5   21915.0          86.9               0.9                14.8
+Đống Đa          382.0             90.1   21217.0          97.5               0.0                15.2
+Thanh Xuân       241.0             92.5   16583.0          99.5               0.0                11.6
+Hoàng Mai        256.0             24.6   16130.0          31.8               1.4                 2.5
+Nam Từ Liêm      203.0             79.3   15802.0          95.0               0.0                13.9
+Tây Hồ            95.0             87.4   15569.0          99.0               0.0                29.6
+Hai Bà Trưng     366.0             90.4   14268.0          98.3               0.6                26.1
+Ba Đình          262.0             93.5   12355.0          99.1               0.0                45.2
+Bắc Từ Liêm      150.0             80.7    9773.0          81.6               0.0                21.0
+Đông Anh         241.0             37.8    6810.0          57.0               2.1                 4.1
+Hoài Đức          97.0             23.7    5639.0          43.1               2.8                13.2
+Thanh Trì        157.0             38.2    5294.0          56.4               2.6                23.4
+Gia Lâm          138.0             20.3    4251.0          32.3               1.2                 7.1
+Hoàn Kiếm        456.0             89.5    2772.0          94.8               0.5                11.3
+Quốc Oai          94.0             24.5    1992.0          22.9               4.7                 9.7
+Sơn Tây           57.0             45.6    1742.0          38.2               7.5                24.8
+Thạch Thất        94.0             27.7    1383.0          25.2               0.7                25.2
+Chương Mỹ        119.0             37.8    1365.0          54.7               1.8                21.2
+Sóc Sơn          119.0             23.5    1322.0          21.4               0.5                16.5
+Đan Phượng        57.0              7.0    1098.0           3.3               0.0                 3.3
+Mê Linh           59.0             18.6     733.0           8.2               1.4                 4.4
+Thanh Oai         57.0             19.3     620.0          12.4               0.0                12.4
+Thường Tín        83.0              0.0     564.0           0.0               0.0                 0.0
+Ba Vì             45.0             44.4     473.0          19.2               0.0                19.2
+Mỹ Đức            27.0              0.0     189.0           0.0               0.0                 0.0
+Phúc Thọ          31.0             38.7     169.0          36.1               0.0                36.1
+Ứng Hòa           32.0             18.8     122.0          16.4               2.5                 4.9
+Phú Xuyên         34.0              0.0      95.0           0.0               0.0                 0.0
+TOÀN BỘ         4953.0             63.1  227281.0          82.0               0.6                19.0
+kiểu khớp (tin): {'chinh_xac': 184944, 'khong': 40903, 'gan_dung': 1434}
+30 tên không khớp nhiều tin nhất = 7.4% tin
+tương quan y với ln_gia_nn trên tin khớp: 0.523; tin CV có giá 186,378/227,281 (82.0%)

@@ -1,0 +1,10 @@
+
+===== runner geo_r bắt đầu 2026-12-06 23:52:55 (pid 20064) =====
+r3_on_dinh: đã có đầu ra, bỏ qua
+r1_anh_huong: đã có đầu ra, bỏ qua
+
+===== runner geo_r bắt đầu 2026-12-06 23:57:37 (pid 20864) =====
+r3_on_dinh: đã có đầu ra, bỏ qua
+r1_anh_huong: đã có đầu ra, bỏ qua
+r2_nhieu: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 953, 'luc': '2026-12-07 00:13:30'}
+===== runner geo_r kết thúc 2026-12-07 00:13:30; bước lỗi: không =====

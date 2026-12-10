@@ -1,0 +1,51 @@
+{
+ "nhom_dat": [
+  "G",
+  "E",
+  "C"
+ ],
+ "cot": [
+  "G1__n_poi_50m",
+  "G2__n_poi_100m",
+  "G3__dai_lon_200m_km",
+  "G3__dai_vua_200m_km",
+  "G3__dai_nho_200m_km",
+  "G4__entropy_poi_300m",
+  "G4__n_loai_poi_300m",
+  "E2__cong_nghiep_kc_m",
+  "E2__cong_nghiep_trong_300m",
+  "E3__nghia_trang_kc_m",
+  "E3__nghia_trang_trong_300m",
+  "E4__cao_toc_trunk_kc_m",
+  "E4__cao_toc_trunk_trong_100m",
+  "E5__kenh_rach_kc_m",
+  "E5__kenh_rach_trong_100m",
+  "E6__song_ho_kc_m",
+  "E6__song_ho_trong_200m",
+  "E7__cong_vien_xanh_kc_m",
+  "E7__cong_vien_xanh_trong_300m",
+  "E8__chua_nha_tho_kc_m",
+  "E8__chua_nha_tho_trong_100m",
+  "C1__closeness_500m",
+  "C4__mat_do_giao_lo_300m",
+  "C5__mat_do_ngo_cut_300m"
+ ],
+ "m_holm": 7,
+ "luc": "2026-12-06 23:34:24",
+ "chua_kip": [],
+ "seed44": {
+  "phep": "(B,E++) − (B,E+) seed 44",
+  "dR2": 0.004895236755945498,
+  "dR2_lo": 0.003479666874735807,
+  "dR2_hi": 0.006400827774412745,
+  "p_R2": 0.0,
+  "dMdAPE": -0.7213518116802007,
+  "dMdAPE_lo": -1.077649592481428,
+  "dMdAPE_hi": -0.3930357510427031,
+  "p_MdAPE": 0.0,
+  "dPPE10": 0.6964656964656939,
+  "dPPE10_lo": 0.19559573453719636,
+  "dPPE10_hi": 1.1842153934398258,
+  "p_PPE10": 0.006
+ }
+}

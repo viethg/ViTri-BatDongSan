@@ -1,0 +1,7 @@
+2026-11-29 16:28 | nguồn https://download.geofabrik.de/asia/vietnam/vietnam-261128.osm.pbf (dữ liệu 28/11/2026; tải 29/11/2026) | md5 71d560aa2fc71e87908af6272b571be6 (Geofabrik công bố 71d560aa2fc71e87908af6272b571be6)
+Đọc PBF xong (691 s)
+  data/external/osm_vin/pbf_pois.json: 44,442 phần tử, 10.1 MB, md5 bc5f42a0b41cf5f14992bcd16bc6ebfd
+  data/external/osm_vin/pbf_water.json: 10,415 phần tử, 14.0 MB, md5 ba8165eedee76166eb522b3672245ed9
+  data/external/osm_vin/pbf_landuse.json: 5,450 phần tử, 3.9 MB, md5 4ceebd2e2402bba51826d8e23b8f3008
+  data/external/osm_vin/pbf_highways.json: 96,634 phần tử, 43.0 MB, md5 24a568a85c27c703398f4fb308174ede
+  data/external/osm_vin/pbf_buildings.json: 48,730 phần tử, 17.8 MB, md5 e04a0431d06fcb88b384abf58e3ebb5f

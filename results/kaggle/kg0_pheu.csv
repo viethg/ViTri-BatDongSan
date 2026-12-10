@@ -1,0 +1,12 @@
+﻿buoc,con_lai,bi_loai,ly_do
+0. Toàn bộ file,236226,0,
+1. TP. HCM (Province),72442,163784,Province khác tp-ho-chi-minh
+2. Có tọa độ,21698,50744,thiếu Latitude/Longitude
+3. Tọa độ trong TP. HCM cũ (đa giác Kontur 2023),11198,10500,"tọa độ hỏng, đảo, hoặc ngoài ranh TP. HCM cũ (Bình Dương, BR-VT…)"
+4. Loại hình Đất hoặc Nhà riêng,10979,219,"kho xưởng, căn hộ, nhà trọ, văn phòng, khách sạn"
+5. Tin bán,10943,36,tiêu đề 'cho thuê'/'cần thuê' không có chữ 'bán'
+6. Giá > 0 và diện tích > 0,10943,0,giá hoặc diện tích thiếu/≤ 0
+"7. Giá/m² trong [0,5; 1.500] triệu",10878,65,giá/m² ngoài ngưỡng tuyệt đối (PROTOCOL 1.2)
+8. Khử trùng lặp theo Listing ID,10878,0,"trùng Listing ID, giữ bản cập nhật mới nhất"
+"9. Khử trùng lặp (tọa độ 5 chữ số, diện tích, giá)",10473,405,"cùng tọa độ làm tròn, diện tích, giá; giữ tin mới nhất"
+10. Có phường trong Location,10473,0,Location không có Phường/Xã

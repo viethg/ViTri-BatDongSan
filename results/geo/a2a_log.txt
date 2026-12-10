@@ -1,0 +1,9 @@
+===== 2026-12-05 22:54 | A2(a) vector vị trí | thử=False =====
+Tin: 51,511; thiếu tọa độ: 0; điểm tọa độ duy nhất: 2,326
+Kinh độ 107.9680–108.2807, vĩ độ 15.9324–16.1518
+geoclip: (2326, 512); độ lệch chuẩn theo chiều: trung vị 0.0048, số chiều gần hằng (sd < 1e-6): 0
+  GeoCLIP 2 giây
+  SatCLIP hp: le_type sphericalharmonics, L 40, pe_type siren, embed_dim 256
+satclip: (2326, 256); độ lệch chuẩn theo chiều: trung vị 0.0381, số chiều gần hằng (sd < 1e-6): 0
+  SatCLIP 3 giây
+Xong A2(a).

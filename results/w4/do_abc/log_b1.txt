@@ -1,0 +1,29 @@
+===== phép B1 (điểm 413, 420) | commit 8ba83f2919ae8b6161cd8de0abcb9e7c3b233747+sua_chua_commit | người dùng kiểm 30 tin: đồng ý 29/30 =====
+Kiểm: lớp và cờ mt_kem_so của bộ phân loại hiện tại trùng file khóa lúc rút mẫu (195/195).
+kiem_tay_30.csv đã có câu trả lời của người dùng: KHÔNG ghi đè (cùng 30 tin, cùng thứ tự).
+Đã ghi results/w6/do_abc/kiem_tay_30.csv: 30 tin (nhãn MT 10, KIET 10, KHONG_RO 10); không có cột kết quả bộ phân loại.
+
+=== Chấm bộ phân loại (C2.2 bước 4; mẫu chính 150 tin, 50 mỗi lớp dự đoán) ===
+  Độ đúng lớp MT: 43/50 = 86.0% [Wilson 73.8; 93.0] | ngưỡng ≥ 90% → KHÔNG ĐẠT
+  Độ đúng lớp KIET: 36/50 = 72.0% [Wilson 58.3; 82.5] | ngưỡng ≥ 90% → KHÔNG ĐẠT
+  Trong 50 tin bộ phân loại gán KHONG_RO: nhãn MT: 24/50 = 48.0% [Wilson 34.8; 61.5]
+  Trong 50 tin bộ phân loại gán KHONG_RO: nhãn KIET: 2/50 = 4.0% [Wilson 1.1; 13.5]
+  Trong 50 tin bộ phân loại gán KHONG_RO: nhãn KHONG_RO: 24/50 = 48.0% [Wilson 34.8; 61.5]
+  Độ rộng hẻm lệch ≤ 0,5 m (tin KIET có cả hai giá trị): 16/16 = 100.0% [Wilson 80.6; 100.0] | ngưỡng ≥ 80% → ĐẠT
+  Độ sâu lệch ≤ max(5 m; 20%): 2/2 = 100.0% [Wilson 34.2; 100.0] | dưới 15 tin có cả hai giá trị: chỉ mô tả, không áp ngưỡng
+
+Nhóm A (MT + mt_kem_so): 50 tin (mẫu chính 5, A_them 45); nhóm B (mẫu chính): 45 tin
+  p_A: độ đúng MT của nhóm A (mặt tiền + số): 25/50 = 50.0% [Wilson 36.6; 63.4]
+  p_B: độ đúng MT của nhóm B: 42/45 = 93.3% [Wilson 82.1; 97.7]
+  Ước có trọng số 0,196 × p_A + 0,804 × p_B = 84.8%
+  Luật điểm 67: p_A = 50.0% → bản chính của B2 dùng cột `vi_tri_r8` (nhóm A xếp vào KHONG_RO); bản `vi_tri` thành R8
+
+Ma trận nhầm lẫn (mẫu chính 150 tin; hàng = bộ phân loại, cột = nhãn):
+nhan_doc_mu   KHONG_RO  KIET  MT
+bo_phan_loai                    
+KHONG_RO            24     2  24
+KIET                 5    36   9
+MT                   6     1  43
+45 tin A_them (đều được bộ phân loại gán MT): MT 24, KHONG_RO 19, KIET 2
+
+KẾT LUẬN (người dùng kiểm 30 tin: đồng ý 29/30): bộ phân loại KHÔNG ĐẠT ngưỡng C2.2 (MT 86%, KIET 72%; ngưỡng 90% mỗi lớp). Theo đặc tả mục 2: không sửa regex; B2 chạy như phép mô tả, nhãn 'bộ phân loại chưa đạt'; dừng, không chạy B3, B4. Hệ số R7 = 1 / (p_MT + p_KIET − 1) = 1.724.

@@ -1,0 +1,64 @@
+
+===== 2026-11-26 22:20:08 | xuất dữ liệu PoC =====
+md5 nd_v8_lightgbm.txt: khớp
+md5 nd_v8_ridge.parquet: khớp
+md5 nd_v8_dac_trung.parquet: khớp
+md5 nd_du_doan.parquet: khớp
+  đã ghi poc/data/mo_hinh_v8.txt
+  đã ghi poc/data/ridge_v8.parquet
+  đã ghi poc/data/schema.json
+load_p1: 51,511 tin; phần CV 43,187; tập khóa 8,324
+C1 PCA: học trên 43,187 × 768 (1.0 giây); bộ giải thực dùng: covariance_eigh; tổng tỉ lệ phương sai 0.6407
+  đã ghi poc/data/pca_van_ban.pkl
+  đã ghi poc/data/muc_gia_khu_vuc.json
+C2: 7 quận, 47 phường, 3,060 đơn vị (unit_cv) có tin học
+  đã ghi poc/data/don_vi_khop.parquet (3,986 dòng)
+  đã ghi poc/data/osm_don_vi.parquet (2,467 dòng)
+  đã ghi poc/data/osm_phuong.parquet (47 dòng)
+  đã ghi poc/data/xy_don_vi.parquet (2,467 dòng)
+  đã ghi poc/data/xy_phuong.parquet (47 dòng)
+  xy_muc_phuong trùng dac_trung_muc_phuong: 51,511/51,511
+  đã ghi poc/data/danh_sach_chon.parquet (3,986 dòng)
+C7 v8 U0 90%: q -0.374780 / +0.401895; độ dao động 8.9e-16 / 8.9e-16
+C7 v8 U0 80%: q -0.268381 / +0.283464; độ dao động 0.0e+00 / 8.9e-16
+C7 v8 T0 90%: q -0.320215 / +0.321708; độ dao động 0.0e+00 / 8.9e-16
+C7 v8 T0 80%: q -0.223481 / +0.227443; độ dao động 0.0e+00 / 8.9e-16
+  đã ghi poc/data/khoang.json
+  đã ghi poc/data/phan_vi_cv.csv (28 dòng)
+                loai            cot     n      p005        p995
+Biệt thự/Nhà liền kề           area  1185 56.840000 1459.440000
+Biệt thự/Nhà liền kề frontage_width   919  4.000000   38.525000
+Biệt thự/Nhà liền kề     road_width   724  3.307500   53.850000
+Biệt thự/Nhà liền kề    floor_count   967  1.000000    7.000000
+Biệt thự/Nhà liền kề  bedroom_count   955  1.000000   21.150000
+Biệt thự/Nhà liền kề bathroom_count   815  1.070000   24.650000
+Biệt thự/Nhà liền kề              y  1185  3.181759    5.906482
+                 Nhà           area 17291 31.000000  602.750000
+                 Nhà frontage_width 14266  3.000000   24.000000
+                 Nhà     road_width  9632  2.000000   45.000000
+                 Nhà    floor_count 14945  1.000000   12.000000
+                 Nhà  bedroom_count 12901  1.000000   18.500000
+                 Nhà bathroom_count 11715  1.000000   19.000000
+                 Nhà              y 17291  2.980410    6.195404
+           Shophouse           area   830 45.000000  383.000000
+           Shophouse frontage_width   575  4.044000   30.000000
+           Shophouse     road_width   462  5.000000   60.000000
+           Shophouse    floor_count   656  1.000000    7.000000
+           Shophouse  bedroom_count   353  1.000000   14.240000
+           Shophouse bathroom_count   359  1.000000   12.000000
+           Shophouse              y   830  3.394549    6.049244
+                 Đất           area 23881 52.000000 2500.000000
+                 Đất frontage_width 21241  4.000000   50.000000
+                 Đất     road_width 17787  2.500000   48.000000
+                 Đất    floor_count  1646  1.000000   14.000000
+                 Đất  bedroom_count   161  1.000000   12.400000
+                 Đất bathroom_count   107  1.000000   19.820000
+                 Đất              y 23881  1.565454    5.991465
+  đã ghi poc/data/theo_phuong.csv (47 dòng)
+  đã ghi poc/data/chi_so_v8.csv (7 dòng)
+C10 SHAP tập khóa: 468 giây; |tổng SHAP − dự đoán đã lưu| lớn nhất 5.0e-14
+  đã ghi poc/data/tap_khoa_tra.parquet (8,324 dòng)
+  đã ghi poc/data/phuong.geojson (47 dòng)
+  phường trong bản đồ mà không có trong theo_phuong: []
+  mô hình nhúng: snapshot 4ab46e46ba5902328ba0742e489e75f787932f2b
+MANIFEST_POC.csv: 34 dòng. Xong.

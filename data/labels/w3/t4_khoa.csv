@@ -1,0 +1,81 @@
+﻿ma_the,unit_id,tang,ly_do,n_cum_xa,n_tin_cv,N_don_vi,N_tin
+the_01,pham ngoc mau|An Khê,A,exact,1,9,1563,34728
+the_02,nguyen huu tho|Hòa Thuận Tây,B,exact,2,110,7,348
+the_03,tan thai 10|Mân Thái,A,exact,1,2,1563,34728
+the_04,nguyen tat thanh|Thanh Bình,A,exact,1,60,1563,34728
+the_05,ly trien|Thanh Khê Đông,C,giap_ranh,1,6,340,1545
+the_06,nguyen hien le|Hòa Xuân,A,exact,1,38,1563,34728
+the_07,an trung dong 7|An Hải Nam,A,exact,1,16,1563,34728
+the_08,luu trong lu|Hòa Cường Bắc,C,giap_ranh,1,1,340,1545
+the_09,ly thanh tong|An Hải Bắc,A,exact,1,74,1563,34728
+the_10,phuoc truong 6|Phước Mỹ,A,exact,1,5,1563,34728
+the_11,le quy don|Bình Thuận,A,exact,1,3,1563,34728
+the_12,tien son 17|Hòa Cường Nam,A,exact,1,4,1563,34728
+the_13,nguyen huu than|An Khê,A,exact,1,6,1563,34728
+the_14,chu huy man|Thọ Quang,C,giap_ranh,1,3,340,1545
+the_15,hoang sa|Thọ Quang,B,exact,2,112,7,348
+the_16,bau mac 4|Hòa Khánh Bắc,A,exact,1,11,1563,34728
+the_17,nguyen huu tho|Hòa Cường Bắc,A,exact,1,62,1563,34728
+the_18,my da tay 3|Khuê Mỹ,A,exact,1,5,1563,34728
+the_19,le quang dao|Mỹ An,A,exact,1,117,1563,34728
+the_20,co man lan 3|Hòa Xuân,A,exact,1,3,1563,34728
+the_21,nguyen trai|Hải Châu,A,exact,1,2,1563,34728
+the_22,602|Hòa Ninh,D,ref,1,47,15,381
+the_23,quoc lo 1a|Hòa Hiệp Bắc,D,ref,1,1,15,381
+the_24,dt 602|Hòa Sơn,D,ref,1,10,15,381
+the_25,an thuong 24|An Hải Nam,C,giap_ranh,1,1,340,1545
+the_26,phuoc truong 17|Mân Thái,C,giap_ranh,1,1,340,1545
+the_27,bau mac 7|Hòa Khánh Bắc,A,exact,1,17,1563,34728
+the_28,ba bang nhan|Hòa Hải,A,exact,1,50,1563,34728
+the_29,ha khe|Thanh Khê Đông,C,giap_ranh,1,1,340,1545
+the_30,tran anh tong|Hòa Minh,A,exact,1,51,1563,34728
+the_31,bau gia thuong 3|Hòa Thọ Đông,A,exact,1,6,1563,34728
+the_32,truong son|Hòa Thọ Tây,A,exact,1,34,1563,34728
+the_33,my khe 4|An Hải Nam,C,giap_ranh,1,3,340,1545
+the_34,605|Hòa Tiến,D,ref,1,77,15,381
+the_35,luu dinh chat|Hòa Quý,A,exact,1,1,1563,34728
+the_36,pham dinh ho|Thanh Khê Tây,C,giap_ranh,1,7,340,1545
+the_37,602|Hòa Sơn,D,ref,1,16,15,381
+the_38,ong ich khiem|Phước Ninh,A,exact,1,10,1563,34728
+the_39,quy my|Hòa Cường Nam,A,exact,1,12,1563,34728
+the_40,my an 1|Mỹ An,A,exact,1,7,1563,34728
+the_41,dt 605|Hòa Châu,D,ref,1,12,15,381
+the_42,hoa my 4|Hòa Khánh Nam,C,giap_ranh,1,1,340,1545
+the_43,le duc tho|Thọ Quang,A,exact,1,55,1563,34728
+the_44,dang dung|Hòa Khánh Nam,A,exact,1,5,1563,34728
+the_45,nguyen viet xuan|Hòa Minh,A,exact,1,16,1563,34728
+the_46,tran cao van|Thanh Bình,B,exact,2,2,7,348
+the_47,le huu trac|Phước Mỹ,A,exact,1,47,1563,34728
+the_48,trinh hoai duc|Khuê Trung,A,exact,1,5,1563,34728
+the_49,da son|Hòa Khánh Nam,B,exact,2,58,7,348
+the_50,vu trong phung|Hòa Cường Nam,A,exact,1,27,1563,34728
+the_51,cach mang thang tam|Hòa Xuân,C,giap_ranh,2,1,340,1545
+the_52,man quang 6|Mân Thái,C,giap_ranh,1,3,340,1545
+the_53,bau hac 4|Thạc Gián,A,exact,1,2,1563,34728
+the_54,pham quang anh|An Hải Nam,A,exact,1,37,1563,34728
+the_55,nguyen trung truc|An Hải Bắc,A,exact,1,15,1563,34728
+the_56,dinh le|Mân Thái,A,exact,1,1,1563,34728
+the_57,pham nhu tang|Chính Gián,C,giap_ranh,1,1,340,1545
+the_58,dt 602|Hòa Ninh,D,ref,1,71,15,381
+the_59,truong chinh|Hòa Thọ Đông,B,exact,2,4,7,348
+the_60,dung si thanh khe|Hòa Minh,B,exact,2,31,7,348
+the_61,bui trang chuoc|Hòa Xuân,A,exact,1,52,1563,34728
+the_62,phuoc truong 9|Phước Mỹ,A,exact,1,17,1563,34728
+the_63,601|Hòa Bắc,D,ref,1,20,15,381
+the_64,duong tu minh|Phước Mỹ,A,exact,1,33,1563,34728
+the_65,quoc lo 1a|An Khê,D,ref,1,1,15,381
+the_66,the lu|An Hải Bắc,A,exact,1,49,1563,34728
+the_67,mai di|Hòa Cường Bắc,A,exact,1,19,1563,34728
+the_68,le thanh nghi|Hòa Cường Bắc,A,exact,1,88,1563,34728
+the_69,phan chau trinh|Phước Ninh,A,exact,1,28,1563,34728
+the_70,nguyen cong hoan|Hòa Minh,C,giap_ranh,1,1,340,1545
+the_71,yersin|Khuê Mỹ,A,exact,1,9,1563,34728
+the_72,hoang hoa tham|Chính Gián,A,exact,1,13,1563,34728
+the_73,tran xuan le|An Khê,B,exact,2,31,7,348
+the_74,khue my dong 7|Khuê Mỹ,A,exact,1,26,1563,34728
+the_75,hoang van thai|Hòa Sơn,A,exact,1,16,1563,34728
+the_76,nguyen tuan|Nại Hiên Đông,C,giap_ranh,1,1,340,1545
+the_77,phuoc ly 7|Hòa Minh,A,exact,1,4,1563,34728
+the_78,nguyen duc thuan|Hòa Hải,C,giap_ranh,1,1,340,1545
+the_79,dt 605|Hòa Tiến,D,ref,1,53,15,381
+the_80,da man dong 4|Khuê Mỹ,A,exact,1,13,1563,34728

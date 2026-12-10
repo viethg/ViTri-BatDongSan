@@ -1,0 +1,32 @@
+
+===== runner geo_w bắt đầu 2026-12-08 00:38:42 (pid 7764) =====
+w1_huong: đã có đầu ra, bỏ qua
+w9_sau_B: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 2, 'luc': '2026-12-08 00:38:43'}
+w2a_tai_dem: tiến trình khác đang chạy cùng script → chờ 1 phút
+w2a_tai_dem: tiến trình khác đang chạy cùng script → chờ 1 phút
+w2a_tai_dem: tiến trình khác đang chạy cùng script → chờ 1 phút
+w2a_tai_dem: tiến trình khác đang chạy cùng script → chờ 1 phút
+w2a_tai_dem: tiến trình khác đang chạy cùng script → chờ 1 phút
+w2a_tai_dem: tiến trình khác đang chạy cùng script → chờ 1 phút
+w2a_tai_dem: tiến trình khác đang chạy cùng script → chờ 1 phút
+w2a_tai_dem: đã xong (tiến trình khác)
+w2_dia_hinh: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 119, 'luc': '2026-12-08 00:47:43'}
+w9_sau_A: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 3, 'luc': '2026-12-08 00:47:46'}
+w2b_ngap: {'trang_thai': 'qua_han_bo_qua', 'ma_thoat': None, 'giay': 1200, 'luc': '2026-12-08 01:07:47'}
+w3_dien: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 170, 'luc': '2026-12-08 01:10:37'}
+w4_metro: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 7, 'luc': '2026-12-08 01:10:44'}
+w9_tong_hop: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 3, 'luc': '2026-12-08 01:10:47'}
+===== runner geo_w kết thúc 2026-12-08 01:10:47; bước lỗi: ['w2b_ngap'] =====
+
+===== runner geo_w bắt đầu 2026-12-08 01:11:05 (pid 10048) =====
+w1_huong: đã có đầu ra, bỏ qua
+w9_sau_B: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 2, 'luc': '2026-12-08 01:11:07'}
+w2a_tai_dem: đã có đầu ra, bỏ qua
+w2_dia_hinh: đã có đầu ra, bỏ qua
+w9_sau_A: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 2, 'luc': '2026-12-08 01:11:09'}
+w2b_ngap: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 26, 'luc': '2026-12-08 01:11:35'}
+w3_dien: đã có đầu ra, bỏ qua
+w4_metro: đã có đầu ra, bỏ qua
+w2c_dia_hinh_kiem: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 46, 'luc': '2026-12-08 01:12:21'}
+w9_tong_hop: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 2, 'luc': '2026-12-08 01:12:23'}
+===== runner geo_w kết thúc 2026-12-08 01:12:23; bước lỗi: không =====

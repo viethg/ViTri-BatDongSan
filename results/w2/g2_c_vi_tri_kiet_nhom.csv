@@ -1,0 +1,12 @@
+﻿nhom,loai_nhom,so_tin
+"dưới 1,7 m",độ rộng,12
+"1,7 đến dưới 3 m",độ rộng,490
+"3 đến dưới 4,5 m",độ rộng,1563
+"từ 4,5 m",độ rộng,2177
+thiếu,độ rộng,2233
+dưới 50 m,độ sâu,221
+50 đến dưới 100 m,độ sâu,111
+100 đến dưới 150 m,độ sâu,33
+150 đến dưới 200 m,độ sâu,22
+từ 200 m,độ sâu,18
+không ghi,độ sâu,6070

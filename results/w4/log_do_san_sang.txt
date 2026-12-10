@@ -1,0 +1,66 @@
+===== 1a. Chung cư Đà Nẵng =====
+Phễu chung cư (cùng quy tắc p1_build_scope, bước 2 đổi thành chỉ giữ chung cư):
+   0. Toàn bộ Đà Nẵng                             185,973 | nhà đất cùng bước: 185,973
+   1. Loại tin cho thuê                           185,968 | nhà đất cùng bước: 185,968
+   2. Chỉ giữ căn hộ chung cư                      30,729 | nhà đất cùng bước: 155,239
+   3. Giá > 0 và diện tích > 0                     22,999 | nhà đất cùng bước: 144,876
+   4. Đủ tên đường và phường                       14,698 | nhà đất cùng bước: 100,934
+   5. Giá/m² trong [0,5; 1.500]                    14,684 | nhà đất cùng bước: 100,866
+   6. Diện tích sàn (chỉ áp cho nhà): không áp     14,684 | nhà đất cùng bước: 100,664
+   7. Khử trùng lặp quy tắc A                       7,468 | nhà đất cùng bước: 51,511
+   Phương án bước 4 nới (đủ phường và (đường hoặc tên dự án)): sau bước 4 19,707; sau bước 5 19,690; sau khử trùng 10,116
+   Sau bước 3: thiếu tên đường 6,936; thiếu phường 2,885; thiếu đường nhưng có tên dự án 6,153
+   Bước 5 loại: dưới 0.5 3, trên 1500 11
+Tỉ lệ có giá trị (%; số: > 0):
+                   chung_cu_sau_khu_trung  nha_dat_phan_CV
+name                               100.00           100.00
+description                        100.00           100.00
+district_name                      100.00           100.00
+ward_name                          100.00           100.00
+street_name                        100.00           100.00
+project_name                        83.97             4.88
+price                              100.00           100.00
+area                               100.00           100.00
+floor_count                          0.40            14.46
+frontage_width                       0.64            76.24
+house_depth                          0.31             0.70
+road_width                           0.09            29.65
+bedroom_count                       91.47            29.52
+bathroom_count                      84.60            27.88
+house_direction                     53.11            57.73
+balcony_direction                   50.60            11.90
+published_at                       100.00           100.00
+Giá/m² (triệu đồng/m²), phân vị:
+      chung_cu  nha_dat_CV
+0.01      26.1         8.1
+0.05      37.5        28.1
+0.25      56.0        56.4
+0.50      68.0        86.0
+0.75      81.1       137.2
+0.95     118.9       263.2
+0.99     206.9       387.7
+   chung cư: trung bình 72.6; độ lệch thang gốc 7.86, thang log -0.74; diện tích trung vị 67 m² (p5 35, p95 112)
+Tên dự án (sau khử trùng lặp): 6,271/7,468 tin (84.0%); 75 tên gốc → 73 tên chuẩn hóa
+   mức tập trung: 10 dự án lớn nhất 61.7% số tin có tên dự án; dự án ≥ 10 tin 44 (chứa 98.5% tin); dự án 1 tin 10; tin/dự án trung vị 17
+   dự án có tin ở ≥ 2 phường: 3/73 (chứa 1.4% tin có tên dự án)
+   khớp OSM (tên trong 4 lớp đã tải: 5,034 tên): ĐÚNG 8/73 dự án (11.0%), theo tin 16.0%; LỎNG thêm 33 dự án, theo tin 54.2%
+   văn bản có tầng của căn (vd 'tầng 12', 'tầng cao'): 44.7%
+   văn bản có view (biển/sông/thành phố): 72.9%
+   văn bản có sổ hồng/sổ đỏ/lâu dài: 47.7%
+   văn bản có số căn hộ/mã căn (vd 'căn 12a05'): 5.4%
+
+===== 1b. Hà Nội, TP. HCM (nhà đất và chung cư) =====
+Hà Nội | nha_dat: sau bước 2 836,895; bước 3 778,152; có tên đường 72.5%, có phường 89.3%, có tên dự án 10.8%; bước 4 515,162; bước 5 514,567; sau khử trùng 268,868; giá/m² trung vị 242.6
+Hà Nội | chung_cu: sau bước 2 303,576; bước 3 257,633; có tên đường 58.8%, có phường 81.2%, có tên dự án 84.8%; bước 4 140,322; bước 5 140,267; sau khử trùng 75,099; giá/m² trung vị 82.8; thiếu đường nhưng có dự án 89,925; 964 dự án, 10 lớn nhất 12.5%
+   hành chính: {'so_quan': 31, 'so_cap_quan_phuong': 552, 'so_ten_phuong': 495, 'tin_thieu_quan': 0.0, 'tin_thieu_phuong': 0.1274, 'cap_chi_co_06_08_2025': 14, 'cap_chi_co_01_03_2026': 9, 'tin_phuong_trung_ten_quan': 0.0146, 'ten_phuong_lap_o_nhieu_quan': 27}
+   quận/huyện (40 tên nhiều tin nhất): ['Hà Đông', 'Cầu Giấy', 'Nam Từ Liêm', 'Long Biên', 'Hoàng Mai', 'Đống Đa', 'Thanh Xuân', 'Tây Hồ', 'Bắc Từ Liêm', 'Hai Bà Trưng', 'Gia Lâm', 'Ba Đình', 'Hoài Đức', 'Đông Anh', 'Thanh Trì', 'Quốc Oai', 'Thạch Thất', 'Sơn Tây', 'Chương Mỹ', 'Đan Phượng', 'Sóc Sơn', 'Mê Linh', 'Hoàn Kiếm', 'Ba Vì', 'Thường Tín', 'Thanh Oai', 'Mỹ Đức', 'Phúc Thọ', 'Ứng Hòa', 'Phú Xuyên', '(trống)']
+Hồ Chí Minh | nha_dat: sau bước 2 1,077,497; bước 3 1,013,963; có tên đường 67.7%, có phường 87.9%, có tên dự án 4.9%; bước 4 633,543; bước 5 632,922; sau khử trùng 306,313; giá/m² trung vị 132.4
+Hồ Chí Minh | chung_cu: sau bước 2 279,894; bước 3 265,005; có tên đường 46.6%, có phường 69.7%, có tên dự án 86.6%; bước 4 117,022; bước 5 116,982; sau khử trùng 45,576; giá/m² trung vị 63.9; thiếu đường nhưng có dự án 114,093; 843 dự án, 10 lớn nhất 12.2%
+   hành chính: {'so_quan': 23, 'so_cap_quan_phuong': 297, 'so_ten_phuong': 176, 'tin_thieu_quan': 0.0616, 'tin_thieu_phuong': 0.1569, 'cap_chi_co_06_08_2025': 0, 'cap_chi_co_01_03_2026': 0, 'tin_phuong_trung_ten_quan': 0.2087, 'ten_phuong_lap_o_nhieu_quan': 21}
+   quận/huyện (40 tên nhiều tin nhất): ['Thủ Đức', '7', 'Bình Thạnh', 'Gò Vấp', 'Tân Bình', '(trống)', 'Tân Phú', 'Bình Tân', '12', 'Phú Nhuận', '1', '3', '8', 'Nhà Bè', '10', 'Bình Chánh', '6', 'Củ Chi', '4', 'Hóc Môn', '5', '11', 'Cần Giờ']
+Đà Nẵng | nha_dat: sau bước 2 155,239; bước 3 144,876; có tên đường 73.3%, có phường 92.0%, có tên dự án 8.3%; bước 4 100,934; bước 5 100,866; sau khử trùng 51,638; giá/m² trung vị 88.0
+Đà Nẵng | chung_cu: sau bước 2 30,729; bước 3 22,999; có tên đường 69.8%, có phường 87.5%, có tên dự án 84.4%; bước 4 14,698; bước 5 14,684; sau khử trùng 7,468; giá/m² trung vị 67.0; thiếu đường nhưng có dự án 6,153; 104 dự án, 10 lớn nhất 50.5%
+   hành chính: {'so_quan': 8, 'so_cap_quan_phuong': 55, 'so_ten_phuong': 48, 'tin_thieu_quan': 0.0, 'tin_thieu_phuong': 0.0903, 'cap_chi_co_06_08_2025': 0, 'cap_chi_co_01_03_2026': 0, 'tin_phuong_trung_ten_quan': 0.0053, 'ten_phuong_lap_o_nhieu_quan': 1}
+   quận/huyện (40 tên nhiều tin nhất): ['Ngũ Hành Sơn', 'Sơn Trà', 'Cẩm Lệ', 'Liên Chiểu', 'Hải Châu', 'Thanh Khê', 'Hòa Vang', 'Hoàng Sa']
+
+Đã lưu W4/eval/do_san_sang.json, do_san_sang_ty_le_co.csv, log_do_san_sang.txt

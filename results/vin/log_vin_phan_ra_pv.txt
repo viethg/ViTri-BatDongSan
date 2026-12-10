@@ -1,0 +1,9 @@
+(A) mọi tin phần CV: n 16,378, 18 đại đô thị, 36 phân khu, phương sai y 0.1725 | đã trừ: giữa đại đô thị 71.2% [44.1; 80.7], giữa phân khu trong đại đô thị 1.1% [0.0; 2.8], trong phân khu 27.6% [18.2; 54.7] | thô: 71.3 / 1.2 / 27.6%
+(B) tin rõ phân khu: n 9,549, 14 đại đô thị, 26 phân khu, phương sai y 0.1142 | đã trừ: giữa đại đô thị 72.1% [41.0; 83.0], giữa phân khu trong đại đô thị 2.3% [0.0; 5.6], trong phân khu 25.6% [15.4; 58.4] | thô: 72.1 / 2.4 / 25.6%
+(A) Hà Nội: n 10,212, 13 đại đô thị, 24 phân khu, phương sai y 0.0923 | đã trừ: giữa đại đô thị 62.1% [14.7; 73.9], giữa phân khu trong đại đô thị 1.3% [0.0; 3.3], trong phân khu 36.6% [25.1; 85.1] | thô: 62.2 / 1.3 / 36.5%
+(A) Hồ Chí Minh: n 5,497, 3 đại đô thị, 8 phân khu, phương sai y 0.2956 | đã trừ: giữa đại đô thị 83.6% [0.0; 87.6], giữa phân khu trong đại đô thị 1.2% [0.0; 15.0], trong phân khu 15.2% [11.4; 100.0] | thô: 83.6 / 1.3 / 15.2%
+(A) Hưng Yên: n 669, 2 đại đô thị, 4 phân khu, phương sai y 0.2817 | đã trừ: giữa đại đô thị -0.1% [-0.1; 0.0], giữa phân khu trong đại đô thị -0.3% [-0.3; 0.0], trong phân khu 100.4% [100.0; 100.4] | thô: 0.0 / 0.0 / 99.9%
+(B) Hà Nội: n 6,820, 11 đại đô thị, 19 phân khu, phương sai y 0.0984 | đã trừ: giữa đại đô thị 67.5% [22.8; 80.2], giữa phân khu trong đại đô thị 0.8% [0.0; 2.1], trong phân khu 31.6% [19.3; 77.2] | thô: 67.6 / 0.9 / 31.6%
+(B) Hồ Chí Minh: n 2,727, 2 đại đô thị, 5 phân khu, phương sai y 0.0331 | đã trừ: giữa đại đô thị 3.8% [nan; nan], giữa phân khu trong đại đô thị 22.0% [nan; nan], trong phân khu 74.3% [nan; nan] | thô: 3.8 / 22.0 / 74.2%
+
+So ước đoán (tập A, bản đã trừ): giữa đại đô thị 71.2% vs 35–55% → NGOÀI khoảng; giữa phân khu 1.1% vs 10–25% → NGOÀI khoảng; trong phân khu 27.6% vs 30–50% → NGOÀI khoảng

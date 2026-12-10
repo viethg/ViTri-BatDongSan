@@ -1,0 +1,39 @@
+[17:37:58] ===== T2 chế độ trich | commit b965b88 | torch 2.12.0+cpu | luồng CPU 8 =====
+[17:38:02] 25 khối × 256 điểm; đã có 0, còn 25
+[17:42:03] Khối 1/25 (điểm 0–255) xong; còn 24 khối, ước còn 93 phút
+[17:45:06] Khối 2/25 (điểm 256–511) xong; còn 23 khối, ước còn 80 phút
+[17:48:47] Khối 3/25 (điểm 512–767) xong; còn 22 khối, ước còn 78 phút
+[17:52:42] Khối 4/25 (điểm 768–1023) xong; còn 21 khối, ước còn 76 phút
+[17:55:46] Khối 5/25 (điểm 1024–1279) xong; còn 20 khối, ước còn 70 phút
+[17:58:59] Khối 6/25 (điểm 1280–1535) xong; còn 19 khối, ước còn 66 phút
+[18:01:57] Khối 7/25 (điểm 1536–1791) xong; còn 18 khối, ước còn 61 phút
+[18:04:57] Khối 8/25 (điểm 1792–2047) xong; còn 17 khối, ước còn 57 phút
+[18:08:22] Khối 9/25 (điểm 2048–2303) xong; còn 16 khối, ước còn 54 phút
+[18:11:06] Khối 10/25 (điểm 2304–2559) xong; còn 15 khối, ước còn 49 phút
+[18:13:55] Khối 11/25 (điểm 2560–2815) xong; còn 14 khối, ước còn 45 phút
+[18:16:38] Khối 12/25 (điểm 2816–3071) xong; còn 13 khối, ước còn 42 phút
+[18:21:15] Khối 13/25 (điểm 3072–3327) xong; còn 12 khối, ước còn 40 phút
+[18:26:56] Khối 14/25 (điểm 3328–3583) xong; còn 11 khối, ước còn 38 phút
+[19:04:40] Khối 15/25 (điểm 3584–3839) xong; còn 10 khối, ước còn 58 phút
+[19:08:02] Khối 16/25 (điểm 3840–4095) xong; còn 9 khối, ước còn 51 phút
+[19:11:20] Khối 17/25 (điểm 4096–4351) xong; còn 8 khối, ước còn 44 phút
+[19:14:40] Khối 18/25 (điểm 4352–4607) xong; còn 7 khối, ước còn 38 phút
+[19:18:03] Khối 19/25 (điểm 4608–4863) xong; còn 6 khối, ước còn 32 phút
+[19:21:29] Khối 20/25 (điểm 4864–5119) xong; còn 5 khối, ước còn 26 phút
+[19:24:55] Khối 21/25 (điểm 5120–5375) xong; còn 4 khối, ước còn 20 phút
+[19:28:15] Khối 22/25 (điểm 5376–5631) xong; còn 3 khối, ước còn 15 phút
+[19:31:33] Khối 23/25 (điểm 5632–5887) xong; còn 2 khối, ước còn 10 phút
+[19:34:48] Khối 24/25 (điểm 5888–6143) xong; còn 1 khối, ước còn 5 phút
+[19:37:36] Khối 25/25 (điểm 6144–6356) xong; còn 0 khối, ước còn 0 phút
+[19:37:37] Kiểm: 6,357 điểm × 1024 chiều, đủ 6,357; hàng trùng hệt nhau: 492 (điểm khác nhau có thể cùng cửa sổ nếu sát nhau)
+[19:37:37] Đã lưu W3/cache/emb_dinov3_224.npy, md5 155fd4c63dd8e62a4101926871da2f2d
+[19:37:38] PCA DINOv3 khớp trên 6,357 điểm; trên điểm phần CV, 32 chiều giữ 80.5% phương sai, 8 chiều đầu 57.4%. Đã lưu W3/sat_dinov3_p1.parquet (51511, 34)
+[19:37:40] Hình láng giềng: 6 quận [np.str_('Cẩm Lệ'), np.str_('Hải Châu'), np.str_('Liên Chiểu'), np.str_('Ngũ Hành Sơn'), np.str_('Sơn Trà'), np.str_('Thanh Khê')]; đơn vị gốc ['truong son|Hòa Thọ Tây', 'phan chau trinh|Bình Thuận', 'phan van dinh|Hòa Khánh Bắc', 'nguyen thuc tu|Hòa Hải', 'phuoc truong 15|Phước Mỹ', 'ly trien|An Khê']
+[19:37:48] Hình: figures/fig_w3_t2_lang_gieng.png, figures/fig_w3_t2_tuong_quan.png. XONG. Điểm dừng 2.
+[19:39:13] ===== T2 chế độ trich | commit cba4863 | torch 2.12.0+cpu | luồng CPU 8 =====
+[19:39:17] 25 khối × 256 điểm; đã có 25, còn 0
+[19:39:18] Kiểm: 6,357 điểm × 1024 chiều, đủ 6,357; hàng trùng hệt nhau: 492 (điểm khác nhau có thể cùng cửa sổ nếu sát nhau)
+[19:39:18] Đã lưu W3/cache/emb_dinov3_224.npy, md5 155fd4c63dd8e62a4101926871da2f2d
+[19:39:19] PCA DINOv3 khớp trên 6,357 điểm; trên điểm phần CV, 32 chiều giữ 80.5% phương sai, 8 chiều đầu 57.4%. Đã lưu W3/sat_dinov3_p1.parquet (51511, 34)
+[19:39:21] Hình láng giềng: 6 quận [np.str_('Cẩm Lệ'), np.str_('Hải Châu'), np.str_('Liên Chiểu'), np.str_('Ngũ Hành Sơn'), np.str_('Sơn Trà'), np.str_('Thanh Khê')]; đơn vị gốc ['truong son|Hòa Thọ Tây', 'phan chau trinh|Bình Thuận', 'phan van dinh|Hòa Khánh Bắc', 'nguyen thuc tu|Hòa Hải', 'phuoc truong 15|Phước Mỹ', 'ly trien|An Khê']
+[19:39:30] Hình: figures/fig_w3_t2_lang_gieng.png, figures/fig_w3_t2_tuong_quan.png. XONG. Điểm dừng 2.

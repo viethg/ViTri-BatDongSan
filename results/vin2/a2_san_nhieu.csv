@@ -1,0 +1,7 @@
+﻿ban,loai,so_nhom,so_tin,co_nhom_tb,co_nhom_max,ty_le_lech_0,trung_vi_lech_log,trung_vi_lech_pct,p75_pct,p90_pct
+chat,tat_ca,65,136,2.0923,3,11.7647,0.0116,1.1678,3.1097,5.6118
+chat,cung_nhom_tai_san,10,21,2.1,3,4.7619,0.0145,1.4599,2.9158,5.6118
+chat,khac_nhom_tai_san,55,115,2.0909,3,13.0435,0.0115,1.1615,3.3174,4.8068
+long,tat_ca,1144,4239,3.7054,51,9.2239,0.0286,2.899,7.3761,14.4087
+long,cung_nhom_tai_san,26,52,2.0,2,3.8462,0.0006,0.064,1.5038,4.143
+long,khac_nhom_tai_san,1118,4187,3.7451,51,9.2907,0.0289,2.9356,7.4172,14.5479

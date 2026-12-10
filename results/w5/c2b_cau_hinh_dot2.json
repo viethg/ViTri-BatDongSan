@@ -1,0 +1,356 @@
+{
+ "phien_ban": "khóa 05/12 — tab code theo giao việc 20261205_w5_c2b mục 1, decision_log điểm 437 (điều phối đối chiếu sau khi chạy)",
+ "da_khoa": true,
+ "seed": 42,
+ "n_boot": 2000,
+ "alpha": 0.05,
+ "nguong_khong_hieu_ung_pct": 1.0,
+ "min_du_an_bien_doi": 5,
+ "bien_du_an": {
+  "duong_dan": "results/w5/c2a_bien_du_an.csv",
+  "md5": "7516df1e0fb46ebce151e1346bbcbd2b",
+  "ghi_chu": "sau sửa khớp tên dự án không dấu (điểm 437); danh sách loại hình results/w5/c2a_loai_hinh_du_an.csv md5 88cb185d74b4349419586befd689de06"
+ },
+ "nguon": {
+  "cap_tin": "regex (data/processed/w5/dac_diem_regex.parquet, md5 kiểm trong do_dot1_lib)",
+  "llm": "không dùng"
+ },
+ "cho_dieu_phoi_dien": {
+  "B5_cach_do": "i",
+  "P_n_min": 5,
+  "ghi_chu": "điểm 437: B5 cách (i) đại đô thị; P1 dự án ≥ 5 tin"
+ },
+ "gia_thuyet": [
+  {
+   "ma": "A6",
+   "loai": "quyet_dinh",
+   "chieu": "-",
+   "ten": "diện tích gấp đôi → giá/m² (2^β − 1), không phòng ngủ",
+   "trong": {
+    "bien": [
+     "log_dt"
+    ],
+    "bo": [
+     "dt",
+     "pn"
+    ]
+   },
+   "dai_luong": "log_dt",
+   "nhan": 0.6931471805599453
+  },
+  {
+   "ma": "A8",
+   "loai": "quyet_dinh",
+   "chieu": "+",
+   "ten": "nội thất đầy đủ + cao cấp so với thô + cơ bản (không rõ: cờ riêng)",
+   "trong": {
+    "bien": [
+     "nt_tot",
+     "nt_kr"
+    ],
+    "bo": []
+   },
+   "dai_luong": "nt_tot"
+  },
+  {
+   "ma": "A9",
+   "loai": "quyet_dinh",
+   "chieu": "+",
+   "ten": "có sổ so với HĐMB + chờ sổ (không rõ: cờ riêng)",
+   "trong": {
+    "bien": [
+     "so_co",
+     "so_kr"
+    ],
+    "bo": []
+   },
+   "dai_luong": "so_co"
+  },
+  {
+   "ma": "A10",
+   "loai": "quyet_dinh",
+   "chieu": "±",
+   "ten": "chủ đầu tư đăng so với bán lại, bỏ quang_cao (không rõ: cờ riêng)",
+   "trong": {
+    "bien": [
+     "nd_cdt",
+     "nd_kr"
+    ],
+    "bo": [
+     "qc"
+    ]
+   },
+   "dai_luong": "nd_cdt"
+  },
+  {
+   "ma": "B3",
+   "loai": "quyet_dinh",
+   "chieu": "+",
+   "ten": "chủ đầu tư lớn (không V) so với vừa/nhỏ, mẫu B3 ∪ V, cùng mô hình với V",
+   "giua": {
+    "bien": [
+     "cdt_lon_tru_V",
+     "la_V"
+    ],
+    "mau_du_an": "dự án có chủ đầu tư rõ (B3) hoặc V",
+    "n_min": 20
+   },
+   "dai_luong": "cdt_lon_tru_V"
+  },
+  {
+   "ma": "B5",
+   "loai": "quyet_dinh",
+   "chieu": "+",
+   "ten": "khu lớn — cách (i) đại đô thị (khu ≥ 3 dự án)",
+   "giua": {
+    "bien": [
+     "dai_do_thi"
+    ],
+    "mau_du_an": "tất cả dự án",
+    "n_min": 20
+   },
+   "dai_luong": "dai_do_thi"
+  },
+  {
+   "ma": "D1",
+   "loai": "quyet_dinh",
+   "chieu": "+",
+   "ten": "V so với mọi dự án khác",
+   "giua": {
+    "bien": [
+     "la_V"
+    ],
+    "mau_du_an": "tất cả dự án",
+    "n_min": 20
+   },
+   "dai_luong": "la_V"
+  },
+  {
+   "ma": "P1",
+   "loai": "quyet_dinh",
+   "chieu": "-",
+   "ten": "nhà ở xã hội, dự án ≥ 5 tin",
+   "giua": {
+    "bien": [
+     "noxh"
+    ],
+    "mau_du_an": "tất cả dự án",
+    "n_min": 5
+   },
+   "dai_luong": "noxh"
+  }
+ ],
+ "phep_phu": [
+  {
+   "ma": "A11",
+   "loai": "phu",
+   "chieu": "+",
+   "ten": "có ưu đãi",
+   "trong": {
+    "bien": [
+     "ud"
+    ],
+    "bo": []
+   },
+   "dai_luong": "ud"
+  },
+  {
+   "ma": "P6",
+   "loai": "phu",
+   "chieu": "-",
+   "ten": "đang xây so với đã bàn giao (không rõ: cờ riêng)",
+   "trong": {
+    "bien": [
+     "tt_xay",
+     "tt_kr"
+    ],
+    "bo": []
+   },
+   "dai_luong": "tt_xay"
+  },
+  {
+   "ma": "A6",
+   "loai": "phu",
+   "chieu": "-",
+   "ten": "diện tích gấp đôi, có phòng ngủ",
+   "trong": {
+    "bien": [
+     "log_dt"
+    ],
+    "bo": [
+     "dt"
+    ]
+   },
+   "dai_luong": "log_dt",
+   "nhan": 0.6931471805599453
+  },
+  {
+   "ma": "A10",
+   "loai": "phu",
+   "chieu": "±",
+   "ten": "chủ đầu tư so với bán lại, có quang_cao",
+   "trong": {
+    "bien": [
+     "nd_cdt",
+     "nd_kr"
+    ],
+    "bo": []
+   },
+   "dai_luong": "nd_cdt"
+  },
+  {
+   "ma": "B5",
+   "loai": "phu",
+   "chieu": "+",
+   "ten": "(ii) diện tích vùng OSM gấp đôi",
+   "giua": {
+    "bien": [
+     "log_dt_vung"
+    ],
+    "mau_du_an": "dự án tọa độ chính xác, có vùng khớp > 0",
+    "n_min": 20
+   },
+   "dai_luong": "log_dt_vung",
+   "nhan": 0.6931471805599453
+  },
+  {
+   "ma": "D1",
+   "loai": "phu",
+   "chieu": "+",
+   "ten": "V so với vừa/nhỏ, mẫu B3 ∪ V, cùng mô hình với cdt_lon",
+   "giua": {
+    "bien": [
+     "cdt_lon_tru_V",
+     "la_V"
+    ],
+    "mau_du_an": "dự án có chủ đầu tư rõ (B3) hoặc V",
+    "n_min": 20
+   },
+   "dai_luong": "la_V"
+  },
+  {
+   "ma": "CHUNG",
+   "loai": "phu",
+   "chieu": "+",
+   "ten": "đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): B3",
+   "giua": {
+    "bien": [
+     "cdt_lon_tru_V",
+     "cdt_kr",
+     "la_V",
+     "dai_do_thi",
+     "noxh",
+     "nam50"
+    ],
+    "mau_du_an": "tất cả dự án",
+    "n_min": 20
+   },
+   "dai_luong": "cdt_lon_tru_V"
+  },
+  {
+   "ma": "CHUNG",
+   "loai": "phu",
+   "chieu": "+",
+   "ten": "đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): D1",
+   "giua": {
+    "bien": [
+     "cdt_lon_tru_V",
+     "cdt_kr",
+     "la_V",
+     "dai_do_thi",
+     "noxh",
+     "nam50"
+    ],
+    "mau_du_an": "tất cả dự án",
+    "n_min": 20
+   },
+   "dai_luong": "la_V"
+  },
+  {
+   "ma": "CHUNG",
+   "loai": "phu",
+   "chieu": "+",
+   "ten": "đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): B5(i)",
+   "giua": {
+    "bien": [
+     "cdt_lon_tru_V",
+     "cdt_kr",
+     "la_V",
+     "dai_do_thi",
+     "noxh",
+     "nam50"
+    ],
+    "mau_du_an": "tất cả dự án",
+    "n_min": 20
+   },
+   "dai_luong": "dai_do_thi"
+  },
+  {
+   "ma": "CHUNG",
+   "loai": "phu",
+   "chieu": "-",
+   "ten": "đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): P1",
+   "giua": {
+    "bien": [
+     "cdt_lon_tru_V",
+     "cdt_kr",
+     "la_V",
+     "dai_do_thi",
+     "noxh",
+     "nam50"
+    ],
+    "mau_du_an": "tất cả dự án",
+    "n_min": 20
+   },
+   "dai_luong": "noxh"
+  },
+  {
+   "ma": "CHUNG",
+   "loai": "phu",
+   "chieu": "-",
+   "ten": "đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): P5",
+   "giua": {
+    "bien": [
+     "cdt_lon_tru_V",
+     "cdt_kr",
+     "la_V",
+     "dai_do_thi",
+     "noxh",
+     "nam50"
+    ],
+    "mau_du_an": "tất cả dự án",
+    "n_min": 20
+   },
+   "dai_luong": "nam50"
+  },
+  {
+   "ma": "P5",
+   "loai": "phu",
+   "chieu": "-",
+   "ten": "cấp tin trong dự án: cờ officetel / condotel / 50 năm (regex)",
+   "trong": {
+    "bien": [
+     "nam50_tin"
+    ],
+    "bo": []
+   },
+   "dai_luong": "nam50_tin"
+  },
+  {
+   "ma": "P3",
+   "loai": "phu",
+   "chieu": "±",
+   "ten": "cấp tin so trong phường: tin tập thể (có hoặc không dự án) so với tin cùng phường, FE phường + tỉnh × tháng",
+   "trong": {
+    "bien": [
+     "tt_tin"
+    ],
+    "bo": [],
+    "mau": "phuong"
+   },
+   "dai_luong": "tt_tin"
+  }
+ ],
+ "tinh_chinh": "chung",
+ "ghi_chu": "Holm m = 8 (điểm 437); đại lượng quyết định đọc ở dòng 'chung'; p hai phía bootstrap; KTC hạng i mức 1 − α/(m − i + 1); luật mục 3.3. Chiều '±' (A10; P3 phụ): xác nhận khi KTC sau hiệu chỉnh không chứa 0 (ghi chiều), không thấy hiệu ứng khi KTC trong [−1%; +1%]. Đủ dữ liệu: cấp căn = số dự án (P3: số phường) có cả hai nhóm ≥ min_du_an_bien_doi; giữa dự án = min(số dự án biến 1, biến 0) ≥ min_du_an_bien_doi (biến liên tục: số dự án)."
+}

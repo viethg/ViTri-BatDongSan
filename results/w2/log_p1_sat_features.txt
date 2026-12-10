@@ -1,0 +1,15 @@
+Ảnh (6, 3198, 5078); điểm lấy mẫu 6,357; đơn vị 2,467
+Chỉ số: 23 cột; điểm trùng bản cũ 6,349/6,357; giá trị trùng bản cũ: True
+Gieo bộ nhớ đệm từ W2/sat/emb_ssl4eo_224.npy: 5,941 điểm
+Embedding: trúng bộ nhớ đệm 6,349, điểm mới phải tính 8, tính lại để kiểm 8
+  chạy encoder cho 16 điểm: 1 giây
+  kiểm điểm cũ #551: khớp bộ nhớ đệm True; sai lệch tuyệt đối lớn nhất 0.00e+00
+  kiểm điểm cũ #572: khớp bộ nhớ đệm True; sai lệch tuyệt đối lớn nhất 0.00e+00
+  kiểm điểm cũ #2753: khớp bộ nhớ đệm True; sai lệch tuyệt đối lớn nhất 0.00e+00
+  kiểm điểm cũ #2790: khớp bộ nhớ đệm True; sai lệch tuyệt đối lớn nhất 0.00e+00
+  kiểm điểm cũ #4158: khớp bộ nhớ đệm True; sai lệch tuyệt đối lớn nhất 0.00e+00
+  kiểm điểm cũ #4433: khớp bộ nhớ đệm True; sai lệch tuyệt đối lớn nhất 0.00e+00
+  kiểm điểm cũ #4915: khớp bộ nhớ đệm True; sai lệch tuyệt đối lớn nhất 0.00e+00
+  kiểm điểm cũ #5457: khớp bộ nhớ đệm True; sai lệch tuyệt đối lớn nhất 0.00e+00
+PCA khớp trên 6,357 điểm lấy mẫu (mọi đơn vị có hình học của df_scope_p1); 32 chiều giữ 92.1% phương sai; 8 chiều đầu 76.6%
+Đã lưu W2/sat/listing_sat_p1.parquet: (51511, 74); 23 cột chỉ số + 48 cột embedding; tin dùng mức phường 7,795; thiếu lớn nhất 0.00%

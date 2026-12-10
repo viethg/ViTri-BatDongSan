@@ -1,0 +1,89 @@
+{
+ "bat_dau": "2026-12-07 03:53:20",
+ "lanh_tho": {
+  "daklak+phuyen": {
+   "trang_thai": "xong",
+   "dem_m": 1000.0,
+   "nut": 45995,
+   "canh": 58396,
+   "cap": -1,
+   "giay": 3,
+   "kc_nut_trung_vi_m": 49.61286208805056
+  },
+  "dongnai+binhphuoc": {
+   "trang_thai": "xong",
+   "dem_m": 1000.0,
+   "nut": 179960,
+   "canh": 203016,
+   "cap": -1,
+   "giay": 6,
+   "kc_nut_trung_vi_m": 50.939074514177435
+  },
+  "haiphong+haiduong": {
+   "trang_thai": "xong",
+   "dem_m": 1000.0,
+   "nut": 53636,
+   "canh": 64256,
+   "cap": -1,
+   "giay": 2,
+   "kc_nut_trung_vi_m": 31.396717051457042
+  },
+  "hanoi": {
+   "trang_thai": "xong",
+   "dem_m": 500.0,
+   "nut": 173493,
+   "canh": 217160,
+   "cap": -1,
+   "giay": 15,
+   "kc_nut_trung_vi_m": 19.439339085930555
+  },
+  "hochiminh+binhduong+bariavungtau": {
+   "trang_thai": "xong",
+   "dem_m": 175.0,
+   "nut": 153574,
+   "canh": 167137,
+   "cap": 694166456,
+   "giay": 1893,
+   "kc_nut_trung_vi_m": 35.742357994244905
+  },
+  "khanhhoa+ninhthuan": {
+   "trang_thai": "xong",
+   "dem_m": 1000.0,
+   "nut": 52255,
+   "canh": 64291,
+   "cap": 236208460,
+   "giay": 497,
+   "kc_nut_trung_vi_m": 43.51923031362442
+  },
+  "lamdong+daknong+binhthuan": {
+   "trang_thai": "xong",
+   "dem_m": 1000.0,
+   "nut": 89272,
+   "canh": 100675,
+   "cap": 403496788,
+   "giay": 968,
+   "kc_nut_trung_vi_m": 61.20090583891348
+  },
+  "quangninh": {
+   "trang_thai": "xong",
+   "dem_m": 1000.0,
+   "nut": 36375,
+   "canh": 45345,
+   "cap": 164427551,
+   "giay": 333,
+   "kc_nut_trung_vi_m": 34.295184653195236
+  },
+  "tayninh+longan": {
+   "trang_thai": "xong",
+   "dem_m": 1000.0,
+   "nut": 115889,
+   "canh": 128970,
+   "cap": 523831327,
+   "giay": 1325,
+   "kc_nut_trung_vi_m": 47.95043280421335
+  }
+ },
+ "trang_thai": "xong",
+ "giay": 5050,
+ "ti_le_thieu": 0.0
+}

@@ -1,0 +1,217 @@
+20 nhóm có >1 loại hình, chọn ngẫu nhiên (seed 42) trong 1,277 nhóm. [GIỮ] = tin còn trong df_scope.
+========================================================================================================================
+NHÓM 1 | 4 tin | loại: {'Đất': 2, 'Nhà': 2} | số cặp (giá, diện tích): 1 | cùng mô tả chuẩn hóa: False | cùng (đường, phường, giá, diện tích): True
+  [bỏ ] r135746 | Đất | Diệp Minh Châu / Hòa Xuân | 6.500 tỷ | 100.0 m² | 2026-01-20
+         Bán đất có dãy trọ 5 phòng - MT Diệp Minh Châu, Hòa Xuân. 100m² (ngang 5m) | Đông Bắc | 7,5m. Thu nhập 9,5 triệu/tháng cho thuê. Phòng sạch, thoáng mu
+  [bỏ ] r139480 | Nhà | Diệp Minh Châu / Hòa Xuân | 6.500 tỷ | 100.0 m² | 2026-01-20
+         Cần bán dãy trọ 5 phòng mặt tiền đường Diệp Minh Châu thuộc Hoà xuân, Tp Đa nẵng. - Hiện trạng: có 5 phòng đang cho thuê 9tr5/1 tháng , phòng sạch sẽ 
+  [bỏ ] r144605 | Đất | Diệp Minh Châu / Hòa Xuân | 6.500 tỷ | 100.0 m² | 2026-01-23
+         Bán đất có dãy trọ 5 phòng - MT Diệp Minh Châu, Hòa Xuân. 100m² (ngang 5m) | Đông Bắc | 7,5m. Thu nhập 9,5 triệu/tháng cho thuê. Phòng sạch, thoáng mu
+  [GIỮ] r159337 | Nhà | Diệp Minh Châu / Hòa Xuân | 6.500 tỷ | 100.0 m² | 2026-02-25
+         Cần bán dãy trọ 5 phòng mặt tiền đường Diệp Minh Châu thuộc Hoà xuân, Tp Đa nẵng. - Hiện trạng: có 5 phòng đang cho thuê 9tr5/1 tháng , phòng sạch sẽ 
+========================================================================================================================
+NHÓM 2 | 3 tin | loại: {'Đất': 2, 'Nhà': 1} | số cặp (giá, diện tích): 1 | cùng mô tả chuẩn hóa: False | cùng (đường, phường, giá, diện tích): True
+  [bỏ ] r120052 | Nhà | Nguyễn Hữu Hào / Khuê Mỹ | 8.900 tỷ | 90.0 m² | 2025-12-30
+         Bán gấp nhà nam việt á, mặt tiền Nguyễn Hữu Hào. - Diện tích 4.5* 20= 90m2 -Nhà hai tầng có hai phòng ngủ rộng lớn - Full nội thất xịn, Có phòng khách
+  [bỏ ] r149440 | Đất | Nguyễn Hữu Hào / Khuê Mỹ | 8.900 tỷ | 90.0 m² | 2026-01-05
+         Bán 2 tầng đường Nguyễn Hữu Hào - Nam Việt Á , Ngũ Hành Sơn. - Diện tích 4.5m * 20m = 90m2 - Nhà thiết kế mới phong cách châu âu - Có sân gara ô tô - 
+  [GIỮ] r152480 | Đất | Nguyễn Hữu Hào / Khuê Mỹ | 8.900 tỷ | 90.0 m² | 2026-02-09
+         Bán 2 tầng đường Nguyễn Hữu Hào - Nam Việt Á , Ngũ Hành Sơn. - Diện tích 4.5m * 20m = 90m2 - Nhà thiết kế mới phong cách châu âu - Có sân gara ô tô - 
+========================================================================================================================
+NHÓM 3 | 3 tin | loại: {'Nhà': 2, 'Đất': 1} | số cặp (giá, diện tích): 1 | cùng mô tả chuẩn hóa: False | cùng (đường, phường, giá, diện tích): True
+  [bỏ ] r52310 | Nhà | Đặng Chất / Hòa Khánh Bắc | 5.300 tỷ | 200.0 m² | 2025-08-11
+         Siêu phẩm đầu tư - mặt tiền đường 7m5. Nhà cấp 4 - đất đẹp - vị trí kinh doanh tốt. Gần chợ Thanh Vinh, sát KCN Hòa Khánh, dân cư đông đúc. Thông tin 
+  [bỏ ] r48486 | Nhà | Đặng Chất / Hòa Khánh Bắc | 5.300 tỷ | 200.0 m² | 2025-08-15
+         Siêu phẩm đầu tư - mặt tiền đường 7m5. Nhà cấp 4 - đất đẹp - vị trí kinh doanh tốt. Gần chợ Thanh Vinh, sát KCN Hòa Khánh, dân cư đông đúc. Thông tin 
+  [GIỮ] r40116 | Đất | Đặng Chất / Hòa Khánh Bắc | 5.300 tỷ | 200.0 m² | 2025-08-29
+         BÁN ĐẤT MẶT TIỀN ĐƯỜNG ĐẶNG CHẤT VỊ TRÍ ĐẸP ĐẦU TƯ SINH LỜI Vị trí: Mặt tiền đường 7m5, có vỉa hè rộng rãi. Gần KCN Hoà Khánh, chợ, khu dân cư đông đú
+========================================================================================================================
+NHÓM 4 | 3 tin | loại: {'Biệt thự/Nhà liền kề': 2, 'Đất': 1} | số cặp (giá, diện tích): 1 | cùng mô tả chuẩn hóa: False | cùng (đường, phường, giá, diện tích): True
+  [bỏ ] r160802 | Đất | Nguyễn Cao Luyện / Phước Mỹ | 52.000 tỷ | 300.0 m² | 2026-02-27
+         Mặt tiền Nguyễn Cao Luyện, sát biển Mỹ Khê. ----- - Trục thông Hồ Nghinh. Sát biển Mỹ Khê. - Diện tích: 300m2 (ngang 12m). Giá bán: 52 tỷ. ----- Liên 
+  [bỏ ] r184677 | Biệt thự/Nhà liền kề | Nguyễn Cao Luyện / Phước Mỹ | 52.000 tỷ | 300.0 m² | 2026-03-21
+         BÁN BIỆT THỰ 300M2 PHỐ BIỂN NGUYỄN CAO LUYỆN CÁCH BIỂN MỸ KHÊ 150M Vị trí đắc địa đường Nguyễn Cao Luyện, song song Phạm Văn Đồng ngay trung tâm phố b
+  [GIỮ] r180952 | Biệt thự/Nhà liền kề | Nguyễn Cao Luyện / Phước Mỹ | 52.000 tỷ | 300.0 m² | 2026-03-21
+         BÁN BIỆT THỰ 300M2 PHỐ BIỂN NGUYỄN CAO LUYỆN CÁCH BIỂN MỸ KHÊ 150M Vị trí đắc địa đường Nguyễn Cao Luyện, song song Phạm Văn Đồng ngay trung tâm phố b
+========================================================================================================================
+NHÓM 5 | 5 tin | loại: {'Đất': 4, 'Nhà': 1} | số cặp (giá, diện tích): 1 | cùng mô tả chuẩn hóa: False | cùng (đường, phường, giá, diện tích): True
+  [bỏ ] r82016 | Nhà | Hoàng Công Chất / Khuê Mỹ | 6.800 tỷ | 90.0 m² | 2025-10-01
+         HOÀNG CÔNG CHẤT SÁT BIỂN, 3 PHÚT RA BÃI TẮM SƠN THUỶ VỊ TRÍ VÀNG NGŨ HÀNH SƠN Vị trí: Đường Hoàng Công Chất Khuê Mỹ Ngũ Hành Sơn Ra ngay Minh Mạng, Tr
+  [bỏ ] r108419 | Đất | Hoàng Công Chất / Khuê Mỹ | 6.800 tỷ | 90.0 m² | 2025-11-21
+         CHÍNH CHỦ BÁN LÔ ĐƯỜNG HOÀNG CÔNG CHẤT NGAY BÃI TẮM SƠN THUỶ GIÁ RẺ NHẤT THỊ TRƯỜNG Đường 5,5m Diện tích 90m2 Hướng tây bắc Vị trí cách bãi tắm 300m, 
+  [bỏ ] r98458 | Đất | Hoàng Công Chất / Khuê Mỹ | 6.800 tỷ | 90.0 m² | 2025-11-22
+         - Bán lô Hoàng Công Chất sát Nguyễn Cơ Thạch lên nhà số 17, lô sạch đẹp đường thông nhìn ra Minh Mạng giá bán 6t8 rẻ nhất thị trường hiện tại. Gần TTH
+  [bỏ ] r161865 | Đất | Hoàng Công Chất / Khuê Mỹ | 6.800 tỷ | 90.0 m² | 2026-03-16
+         Giảm 400 triệu bán nhanh lô Hoàng Công Chất sạch đẹp 500m ra bãi tắm Sơn Thuỷ. Diện tích 90m2 (4,5x20m). Hướng Nam. Sạch đẹp không cống trụ. Thông thẳ
+  [GIỮ] r172392 | Đất | Hoàng Công Chất / Khuê Mỹ | 6.800 tỷ | 90.0 m² | 2026-03-17
+         GIẢM 400 TRIỆU BÁN NHANH LÔ HOÀNG CÔNG CHẤT SẠCH ĐẸP 500m RA BÃI TẮM SƠN THUỶ Diện tích 90m2 ( 4,5x20 ) Hướng Nam Sạch đẹp không cống trụ Thông thẳng 
+========================================================================================================================
+NHÓM 6 | 5 tin | loại: {'Nhà': 3, 'Shophouse': 1, 'Biệt thự/Nhà liền kề': 1} | số cặp (giá, diện tích): 1 | cùng mô tả chuẩn hóa: False | cùng (đường, phường, giá, diện tích): True
+  [bỏ ] r157636 | Nhà | Tiên Sơn / Hòa Cường Bắc | 12.000 tỷ | 110.0 m² | 2026-02-01
+         TRUNG TÂM HẢI CHÂU ĐÀ NẴNG NHÀ 3 MẶT THOÁNG HIẾM CÓ DÒNG TIỀN 16 TRIỆU/THÁNG Tài sản lõi trung tâm Đà Nẵng Giữ tiền an toàn Khai thác ngay dòng tiền C
+  [bỏ ] r158733 | Shophouse | Tiên Sơn / Hòa Cường Bắc | 12.000 tỷ | 110.0 m² | 2026-02-01
+         NHÀ 3 MẶT THOÁNG TRUNG TÂM HẢI CHÂU CÓ SẴN DÒNG TIỀN 16TR/THÁNG Liên hệ Văn Thanh [phone_number] Giữa lõi Đà Nẵng mà có nhà ngang 6,5m 110m quá hiếm! 
+  [bỏ ] r151156 | Biệt thự/Nhà liền kề | Tiên Sơn / Hòa Cường Bắc | 12.000 tỷ | 110.0 m² | 2026-02-01
+         NHÀ 3 MẶT THOÁNG TRUNG TÂM HẢI CHÂU CÓ SẴN DÒNG TIỀN 16TR/THÁNG Liên hệ Văn Thanh [phone_number] Giữa lõi Đà Nẵng mà có nhà ngang 6,5m 110m quá hiếm! 
+  [bỏ ] r157279 | Nhà | Tiên Sơn / Hòa Cường Bắc | 12.000 tỷ | 110.0 m² | 2026-02-04
+         Nhà 3 mặt thoáng trung tâm Hải Châu có sẵn dòng tiền 16tr/tháng. Liên hệ Văn Thanh [phone_number] Giữa lõi Đà Nẵng mà có nhà ngang 6,5m. DTCN 110m2 qu
+  [GIỮ] r155395 | Nhà | Tiên Sơn / Hòa Cường Bắc | 12.000 tỷ | 110.0 m² | 2026-02-05
+         Nhà 3 mặt thoáng trung tâm Hải Châu có sẵn dòng tiền 16tr/tháng. Liên hệ Văn Thanh [phone_number] Giữa lõi Đà Nẵng mà có nhà ngang 6,5m. DTCN 110m2 qu
+========================================================================================================================
+NHÓM 7 | 5 tin | loại: {'Đất': 4, 'Nhà': 1} | số cặp (giá, diện tích): 2 | cùng mô tả chuẩn hóa: False | cùng (đường, phường, giá, diện tích): False
+  [bỏ ] r5282 | Nhà | Lê Văn Hiến / Hòa Hải | 5.600 tỷ | 178.0 m² | 2025-06-22
+         Bán đất diện tích lớn 178m² kèm 5 phòng trọ, kiệt ô tô Cách đường Lê Văn Hiến chỉ 30m Giá đầu tư cực tốt! Thông tin nổi bật: Diện tích: 178m² mặt tiền
+  [bỏ ] r12506 | Đất | Lê Văn Hiến / Hòa Hải | 5.600 tỷ | 178.0 m² | 2025-06-28
+         Bán đất diện tích lớn 178m² kèm 5 phòng trọ, kiệt ô tô cách đường Lê Văn Hiến chỉ 30m. Giá đầu tư cực tốt! Thông tin nổi bật: Diện tích: 178m² mặt tiề
+  [bỏ ] r23007 | Đất | Lê Văn Hiến / Hòa Hải | 5.600 tỷ | 178.0 m² | 2025-07-07
+         BÁN ĐẤT TẶNG DÃY NHÀ TRỌ THU NHẬP 12 TRIỆU/ THÁNG - DT 178M2- TT NGŨ HÀNH SƠN- HƠN 5 TỶ - DT 178m2, ngang 5m, đường 5m m + Chủ xác định bán đất tặng d
+  [bỏ ] r33656 | Đất | Lê Văn Hiến / Hòa Hải | 5.600 tỷ | 178.0 m² | 2025-07-07
+         BÁN ĐẤT TẶNG DÃY NHÀ TRỌ THU NHẬP 12 TRIỆU/ THÁNG - DT 178M2- TT NGŨ HÀNH SƠN- HƠN 5 TỶ - DT 178m2, ngang 5m, đường 5m m + Chủ xác định bán đất tặng d
+  [GIỮ] r45809 | Đất | Lê Văn Hiến / Hòa Hải | 6.000 tỷ | 178.0 m² | 2025-08-20
+         Bán đất diện tích lớn 178m² kèm 5 phòng trọ, kiệt ô tô cách đường Lê Văn Hiến chỉ 30m. Giá đầu tư cực tốt! Thông tin nổi bật: Diện tích: 178m² mặt tiề
+========================================================================================================================
+NHÓM 8 | 3 tin | loại: {'Biệt thự/Nhà liền kề': 2, 'Shophouse': 1} | số cặp (giá, diện tích): 1 | cùng mô tả chuẩn hóa: False | cùng (đường, phường, giá, diện tích): True
+  [bỏ ] r7923 | Shophouse | Hoàng Sa / Thọ Quang | 45.000 tỷ | 143.0 m² | 2025-06-01
+         Diện tích đất: 143m² Mặt tiền 6.5m Vuông vức Lô góc 3 mặt thoáng Công trình: 5 tầng 5 căn hộ lớn 7 WC riêng Hồ bơi Thang máy cao cấp Kết cấu hoàn chỉn
+  [bỏ ] r27480 | Biệt thự/Nhà liền kề | Hoàng Sa / Thọ Quang | 45.000 tỷ | 143.0 m² | 2025-07-22
+         VILLA 4 TẦNG 3MT ĐƯỜNG BIỂN HOÀNG SA , VÕ NGUYÊN GIÁP - CÓ HỒ BƠI - VIEW BIỂN - VIEW NÚI SƠN TRÀ CỰC ĐẸP - SẴN HĐ THUÊ 50TR/TH - CHỈ 45 TỶ. Diện tích 
+  [GIỮ] r17251 | Biệt thự/Nhà liền kề | Hoàng Sa / Thọ Quang | 45.000 tỷ | 143.0 m² | 2025-07-22
+         VILLA 4 TẦNG 3MT ĐƯỜNG BIỂN HOÀNG SA , VÕ NGUYÊN GIÁP - CÓ HỒ BƠI - VIEW BIỂN - VIEW NÚI SƠN TRÀ CỰC ĐẸP - SẴN HĐ THUÊ 50TR/TH - CHỈ 45 TỶ. Diện tích 
+========================================================================================================================
+NHÓM 9 | 3 tin | loại: {'Nhà': 2, 'Đất': 1} | số cặp (giá, diện tích): 1 | cùng mô tả chuẩn hóa: False | cùng (đường, phường, giá, diện tích): True
+  [bỏ ] r61329 | Nhà | Lê Hữu Trác / Phước Mỹ | 8.900 tỷ | 123.0 m² | 2025-09-09
+         Hàng Hiếm - Bán nhà C4 123m2 Sơn Trà - Kiệt oto Lê Hữu Trác - Chỉ 8 tỷ x. Hiện trạng nhà c4, chủ xác định bán đất, dt 123m2, ngang 4,1m nở hậu, kiệt o
+  [bỏ ] r65385 | Nhà | Lê Hữu Trác / Phước Mỹ | 8.900 tỷ | 123.0 m² | 2025-09-29
+         Hàng hiếm - bán nhà C4 123m2 Sơn Trà - kiệt ô tô Lê Hữu Trác - chỉ 8 tỷ x. Hiện trạng nhà c4, chủ xác định bán đất, DT 123m2, ngang 4,1m nở hậu, kiệt 
+  [GIỮ] r144379 | Đất | Lê Hữu Trác / Phước Mỹ | 8.900 tỷ | 123.0 m² | 2026-01-13
+         Vừa rẻ vừa hiếm chỉ 8,9 tỷ - Lê Hữu Trác, Sơn Trà 123m2 (mặt tiền 4,2m) - bán đất tặng nhà C4. Kiệt 5m trải nhựa, ô tô tránh nhau thoải mái. Thông thẳ
+========================================================================================================================
+NHÓM 10 | 4 tin | loại: {'Nhà': 2, 'Đất': 2} | số cặp (giá, diện tích): 1 | cùng mô tả chuẩn hóa: False | cùng (đường, phường, giá, diện tích): True
+  [bỏ ] r48431 | Nhà | Lê Đức Thọ / Thọ Quang | 14.500 tỷ | 109.0 m² | 2025-08-22
+         Bán nhà mặt tiền Lê Đức Thọ Sơn Trà, Đà Nẵng. Vị trí vàng: Chỉ 2 phút đi bộ ra biển và công viên nơi lý tưởng cho sinh hoạt, tập thể dục, dạo mát. - D
+  [bỏ ] r71054 | Nhà | Lê Đức Thọ / Thọ Quang | 14.500 tỷ | 109.0 m² | 2025-09-24
+         Nhà mặt tiền, khu kinh doanh sầm uất. Gần biển, gần Chùa Linh Ứng. Thích hợp cho kinh doanh và nghỉ dưỡng. DT 109m2. LH [phone_number]
+  [bỏ ] r81458 | Đất | Lê Đức Thọ / Thọ Quang | 14.500 tỷ | 109.0 m² | 2025-10-15
+         Bán đất mặt đường Lê Đức Thọ, Gần dự án toà căn hộ 25 tầng Hiyori 2 đang khởi công, Sơn Trà, Đà Nẵng. - Diện tích 109m² (5x21,8). Hướng Đông Bắc. - MT
+  [GIỮ] r119519 | Đất | Lê Đức Thọ / Thọ Quang | 14.500 tỷ | 109.0 m² | 2025-12-08
+         Bán đất mặt đường Lê Đức Thọ, gần dự án toà căn hộ 25 tầng Hiyori 2 đang khởi công, Sơn Trà, Đà Nẵng. - Diện tích 109m² (5x21,8m). Hướng Đông Bắc. - M
+========================================================================================================================
+NHÓM 11 | 3 tin | loại: {'Đất': 2, 'Nhà': 1} | số cặp (giá, diện tích): 1 | cùng mô tả chuẩn hóa: False | cùng (đường, phường, giá, diện tích): True
+  [bỏ ] r76146 | Nhà | Nguyễn Khoa Chiêm / Hòa Thọ Đông | 6.350 tỷ | 110.0 m² | 2025-10-18
+         DÒNG TIỀN THU NHẬP 20 TR/THÁNG 110M- 2.5 TẦNG - MẶT TIỀN 5M5- SÁT LÊ ĐẠI HÀNH. Đường Nguyễn Khoa Chiêm, Phường Cẩm Lệ, Đà Nẵng Mô tả: + Diện tích 110,
+  [bỏ ] r103245 | Đất | Nguyễn Khoa Chiêm / Hòa Thọ Đông | 6.350 tỷ | 110.0 m² | 2025-11-27
+         Bán dãy trọ Nguyễn Khoa Chiêm, Cẩm Lệ, Đà Nẵng. DT: 110m2, ngang 5m, vuông vức. Vị trí đẹp: Sát Lê Đại Hành, gần TT hành chính Cẩm Lệ, khu dân cư đông
+  [GIỮ] r100388 | Đất | Nguyễn Khoa Chiêm / Hòa Thọ Đông | 6.350 tỷ | 110.0 m² | 2025-11-27
+         Bán dãy trọ Nguyễn Khoa Chiêm, Cẩm Lệ, Đà Nẵng. DT: 110m2, ngang 5m, vuông vức. Vị trí đẹp: Sát Lê Đại Hành, gần TT hành chính Cẩm Lệ, khu dân cư đông
+========================================================================================================================
+NHÓM 12 | 4 tin | loại: {'Đất': 3, 'Nhà': 1} | số cặp (giá, diện tích): 1 | cùng mô tả chuẩn hóa: False | cùng (đường, phường, giá, diện tích): True
+  [bỏ ] r20323 | Đất | Nguyễn Thi / Hòa Cường Nam | 5.950 tỷ | 70.0 m² | 2025-07-15
+         Lô đất Hòa Cường Nam, kèm tặng nhà mê lửng đang cho thuê 7 triệu, 3PN, 2 PN dưới. Vị trí đường 5,5m lề 3m Nguyễn Thi. Giá chào bán 5 tỷ 950. Hướng TB.
+  [bỏ ] r18034 | Đất | Nguyễn Thi / Hòa Cường Nam | 5.950 tỷ | 70.0 m² | 2025-07-15
+         Cần bán lô đất tặng kèm căn nhà cấp 4 đường Nguyễn Thi- Hoà Cường- Hải Châu - Diện tích: 70m2 - Đang cho thuê 7 triệu, 3pn, 2 pn dưới Vị trí đường 5,5
+  [bỏ ] r25531 | Đất | Nguyễn Thi / Hòa Cường Nam | 5.950 tỷ | 70.0 m² | 2025-07-16
+         Cần bán lô đất tặng kèm căn nhà cấp 4 đường Nguyễn Thi- Hoà Cường- Hải Châu - Diện tích: 70m2 - Đang cho thuê 7 triệu, 3pn, 2 pn dưới Vị trí đường 5,5
+  [GIỮ] r27070 | Nhà | Nguyễn Thi / Hòa Cường Nam | 5.950 tỷ | 70.0 m² | 2025-07-16
+         Cần bán nhà mt đường Nguyễn Thi, P. Hòa Cường Nam. Q. Hải Châu. Vị trí ngay trung tâm tp, gần sông Hàn, gần Lotte, gần chợ, trường học,... khu dân cư 
+========================================================================================================================
+NHÓM 13 | 15 tin | loại: {'Biệt thự/Nhà liền kề': 9, 'Nhà': 6} | số cặp (giá, diện tích): 1 | cùng mô tả chuẩn hóa: False | cùng (đường, phường, giá, diện tích): True
+  [bỏ ] r4010 | Nhà | Hóa Sơn 6 / Hòa Cường Nam | 14.900 tỷ | 104.0 m² | 2025-06-04
+         Cực hiếm! 2 mặt tiền villa hồ bơi, khách Hàn thuê 50 triệu/ tháng, Hoá Sơn 6 Hải Châu, chỉ 14.9 tỷ. - Vị trí: Đường Hóa Sơn 6 trung tâm Hòa Cường Nam,
+  [bỏ ] r13320 | Biệt thự/Nhà liền kề | Hóa Sơn 6 / Hòa Cường Nam | 14.900 tỷ | 104.0 m² | 2025-06-18
+         BIỆT THỰ GÓC 2 MẶT TIỀN VIP HÒA CƯỜNG, HẢI CHÂU CÓ HỒ BƠI, SÁT SÔNG, KHU DÂN TRÍ CAO Vị trí : Góc 2 mặt tiền Đường Hoá Sơn 3 giao Hoá Sơn 6, sát bờ sô
+  [bỏ ] r7643 | Nhà | Hóa Sơn 6 / Hòa Cường Nam | 14.900 tỷ | 104.0 m² | 2025-06-19
+         Cực hiếm! 2 mặt tiền villa hồ bơi, khách Hàn thuê 50 triệu/ tháng, Hoá Sơn 6 Hải Châu, chỉ 14.9 tỷ. - Diện tích: 104m2 ngang 7.5m - Vị trí: Đường Hóa 
+  [bỏ ] r15531 | Nhà | Hóa Sơn 6 / Hòa Cường Nam | 14.900 tỷ | 104.0 m² | 2025-07-01
+         Biệt thự 2 mặt tiền đường Hoá Sơn 6 - Hoá Sơn 3, Hải Châu, Đà Nẵng. - Diện tích: 104m2 (ngang 10m). - Hướng Tây Bắc. - Công năng: 3 Phòng ngủ, 4 toile
+  [bỏ ] r22436 | Nhà | Hóa Sơn 6 / Hòa Cường Nam | 14.900 tỷ | 104.0 m² | 2025-07-02
+         Biệt thự 2 mặt tiền đường Hoá Sơn 6 - Hoá Sơn 3, Hải Châu, Đà Nẵng. - Diện tích: 104m2 (ngang 10m). - Hướng Tây Bắc. - Công năng: 3 Phòng ngủ, 4 toile
+  [bỏ ] r56075 | Biệt thự/Nhà liền kề | Hóa Sơn 6 / Hòa Cường Nam | 14.900 tỷ | 104.0 m² | 2025-08-06
+         Biệt thự góc 2 mặt tiền ngang 7.5m - hồ bơi riêng - vài bước ra sông Hàn. - Vị trí vàng: Góc 2 mặt tiền Hóa Sơn - cách đại lộ Thăng Long vài bước chân
+  [bỏ ] r49754 | Biệt thự/Nhà liền kề | Hóa Sơn 6 / Hòa Cường Nam | 14.900 tỷ | 104.0 m² | 2025-08-06
+         Biệt thự góc 2 mặt tiền ngang 7.5m - hồ bơi riêng - vài bước ra sông Hàn. - Vị trí vàng: Góc 2 mặt tiền Hóa Sơn - cách đại lộ Thăng Long vài bước chân
+  [bỏ ] r66702 | Biệt thự/Nhà liền kề | Hóa Sơn 6 / Hòa Cường Nam | 14.900 tỷ | 104.0 m² | 2025-09-03
+         BIỆT THỰ GÓC 2 MẶT TIỀN SIÊU VIP TRÁI TIM HÒA CƯỜNG, HẢI CHÂU CÓ HỒ BƠI, SÁT SÔNG, KHU DÂN TRÍ CAO Bạn đang tìm một căn biệt thự đẳng cấp giữa lòng th
+  [bỏ ] r60271 | Biệt thự/Nhà liền kề | Hóa Sơn 6 / Hòa Cường Nam | 14.900 tỷ | 104.0 m² | 2025-09-03
+         BIỆT THỰ GÓC 2 MẶT TIỀN SIÊU VIP TRÁI TIM HÒA CƯỜNG, HẢI CHÂU CÓ HỒ BƠI, SÁT SÔNG, KHU DÂN TRÍ CAO Bạn đang tìm một căn biệt thự đẳng cấp giữa lòng th
+  [bỏ ] r86846 | Nhà | Hóa Sơn 6 / Hòa Cường Nam | 14.900 tỷ | 104.0 m² | 2025-10-29
+         SIÊU PHẨM VILLA MINI TROPICAL 2 MẶT TIỀN TRUNG TÂM HẢI CHÂU DÒNG TIỀN 80TR/THÁNG Chi tiết căn nhà: Diện tích: 104m | 2 tầng, thiết kế 3PN 4WC khép kín
+  [bỏ ] r85711 | Biệt thự/Nhà liền kề | Hóa Sơn 6 / Hòa Cường Nam | 14.900 tỷ | 104.0 m² | 2025-10-30
+         Bán căn biệt thự siêu xinh Villa mini thiết kế theo phong cách Tropical - căn Góc 2 mặt tiền có hồ bơi xịn sò. Nội thất sang trọng mới tinh. Doanh thu
+  [bỏ ] r108486 | Nhà | Hóa Sơn 6 / Hòa Cường Nam | 14.900 tỷ | 104.0 m² | 2025-11-04
+         SIÊU PHẨM VILLA MINI TROPICAL 2 MẶT TIỀN TRUNG TÂM HẢI CHÂU DÒNG TIỀN 80TR/THÁNG Chi tiết căn nhà: Diện tích: 104m | 2 tầng, thiết kế 3PN 4WC khép kín
+  [bỏ ] r102776 | Biệt thự/Nhà liền kề | Hóa Sơn 6 / Hòa Cường Nam | 14.900 tỷ | 104.0 m² | 2025-11-04
+         Nhà biệt thự liền kề tọa lạc tại Hóa Sơn 6, Phường Hòa Cường Nam, Hải Châu, Đà Nẵng, với diện tích 104m2, 2 tầng, thiết kế hiện đại và đầy đủ nội thất
+  [bỏ ] r101314 | Biệt thự/Nhà liền kề | Hóa Sơn 6 / Hòa Cường Nam | 14.900 tỷ | 104.0 m² | 2025-11-26
+         + Xây dựng 2 tầng , 3 phòng ngủ, 4 phòng vệ sinh khép kín. Hồ bơi sân vườn mát mẻ. Vị trí trung tâm Hải châu, Gần sông Cầu Đỏ gần siêu thị Lotte, bên 
+  [GIỮ] r113292 | Biệt thự/Nhà liền kề | Hóa Sơn 6 / Hòa Cường Nam | 14.900 tỷ | 104.0 m² | 2025-11-26
+         + Xây dựng 2 tầng , 3 phòng ngủ, 4 phòng vệ sinh khép kín. Hồ bơi sân vườn mát mẻ. Vị trí trung tâm Hải châu, Gần sông Cầu Đỏ gần siêu thị Lotte, bên 
+========================================================================================================================
+NHÓM 14 | 2 tin | loại: {'Nhà': 1, 'Đất': 1} | số cặp (giá, diện tích): 1 | cùng mô tả chuẩn hóa: False | cùng (đường, phường, giá, diện tích): True
+  [bỏ ] r174636 | Nhà | Cẩm Nam / Hòa Xuân | 5.200 tỷ | 95.0 m² | 2026-03-15
+         Cơ hội định cư và đầu tư hiếm có tại tại Hoà Xuân. Chủ cần bán căn nhà c4 tại địa chỉ 53 Cẩm Nam 12. - Khu dân cư đông đúc, dân trí cao, an ninh đảm b
+  [GIỮ] r168000 | Đất | Cẩm Nam / Hòa Xuân | 5.200 tỷ | 95.0 m² | 2026-03-16
+         Bán đất tặng nhà cấp 4 mặt tiền đường Cẩm Nam 12 - P. Hoà Xuân Gần trường học các cấp , công viên , siêu thị , .. . Đường quy hoạch 7,5m - vỉa hè 4m D
+========================================================================================================================
+NHÓM 15 | 2 tin | loại: {'Nhà': 1, 'Đất': 1} | số cặp (giá, diện tích): 1 | cùng mô tả chuẩn hóa: False | cùng (đường, phường, giá, diện tích): True
+  [bỏ ] r1704 | Nhà | An Mỹ 7 / An Hải Nam | 5.500 tỷ | 59.0 m² | 2025-06-22
+         Bán đất tặng nhà 2 tầng An Mỹ 7 - Gần Cầu Rồng Cách sông Hàn 200m Diện tích : 59m2 Ngang : 4,2 m Thiết kế nhà 2 tầng , các định bán đất tặng nhà Giá :
+  [GIỮ] r28940 | Đất | An Mỹ 7 / An Hải Nam | 5.500 tỷ | 59.0 m² | 2025-07-11
+         Đất đẹp nằm ở Đường An Mỹ 7, Phường An Hải Nam, Sơn Trà, Đà Nẵng. Diện tích 59m2, giá chỉ 5,5 tỷ. + Mặt tiền 4.2m, đường rộng 3.75m. + Pháp lý đầy đủ.
+========================================================================================================================
+NHÓM 16 | 7 tin | loại: {'Đất': 5, 'Nhà': 2} | số cặp (giá, diện tích): 1 | cùng mô tả chuẩn hóa: False | cùng (đường, phường, giá, diện tích): True
+  [bỏ ] r84286 | Đất | Nguyễn Văn Thoại / Phước Mỹ | 30.000 tỷ | 104.0 m² | 2025-10-20
+         Chào bán lô đất mặt tiền Đường NGUYỄN VĂN THOẠI - Vị trí siêu đẹp ngang 10m kinh doanh miễn bàn... - DT : 104m2 - Giá bán : 30 tỷ Call : [phone_number
+  [bỏ ] r92564 | Đất | Nguyễn Văn Thoại / Phước Mỹ | 30.000 tỷ | 104.0 m² | 2025-10-20
+         Chào bán lô đất mặt tiền đường Nguyễn Văn Thoại. - Vị trí siêu đẹp ngang 10m kinh doanh miễn bàn... - DT: 104m2. - Giá bán: 30 tỷ. Call: Sang Anh.
+  [bỏ ] r134198 | Nhà | Nguyễn Văn Thoại / Phước Mỹ | 30.000 tỷ | 104.0 m² | 2025-12-23
+         - Diện tích: 104m2 (mặt tiền kinh doanh ngang 10.5m) - Vị trí đẹp, mặt tiền khu phố biển sầm uất. Cách biển Mỹ Khê & cách khu phố Tây An Thượng vài ph
+  [bỏ ] r118779 | Nhà | Nguyễn Văn Thoại / Phước Mỹ | 30.000 tỷ | 104.0 m² | 2025-12-23
+         - Diện tích: 104m2 (mặt tiền kinh doanh ngang 10.5m). - Vị trí đẹp, mặt tiền khu phố biển sầm uất. Cách biển Mỹ Khê & cách khu phố Tây An Thượng vài p
+  [bỏ ] r136169 | Đất | Nguyễn Văn Thoại / Phước Mỹ | 30.000 tỷ | 104.0 m² | 2026-01-07
+         Diện tích : 104m2 ngang 10.5m kẹp đường kiệt 4m trãi nhựa . Tuyến đường 10m5 Vị trí tuyến đường huyết mạch thông ra bãi tắm Mỹ Khê , nơi tập trung khá
+  [bỏ ] r141587 | Đất | Nguyễn Văn Thoại / Phước Mỹ | 30.000 tỷ | 104.0 m² | 2026-01-07
+         Diện tích : 104m2 ngang 10.5m kẹp đường kiệt 4m trãi nhựa . Tuyến đường 10m5 Vị trí tuyến đường huyết mạch thông ra bãi tắm Mỹ Khê , nơi tập trung khá
+  [GIỮ] r154826 | Đất | Nguyễn Văn Thoại / Phước Mỹ | 30.000 tỷ | 104.0 m² | 2026-02-25
+         Diện tích : 104m2 ngang 10.5m kẹp đường kiệt 4m trãi nhựa . Tuyến đường 10m5 Vị trí tuyến đường huyết mạch thông ra bãi tắm Mỹ Khê , nơi tập trung khá
+========================================================================================================================
+NHÓM 17 | 9 tin | loại: {'Biệt thự/Nhà liền kề': 7, 'Nhà': 2} | số cặp (giá, diện tích): 1 | cùng mô tả chuẩn hóa: False | cùng (đường, phường, giá, diện tích): True
+  [bỏ ] r147295 | Nhà | Nguyễn Thị Sáu / Hòa Xuân | 16.500 tỷ | 300.0 m² | 2026-01-19
+         Bán biệt thự sân vườn 3 tầng: Đường Nguyễn Thị Sáu - Hòa Xuân. * Diện tích: 300m2 (Ngang 12m). * Kết cấu: Biệt thự 3 tầng mới xây, thiết kế hiện đại v
+  [bỏ ] r142077 | Biệt thự/Nhà liền kề | Nguyễn Thị Sáu / Hòa Xuân | 16.500 tỷ | 300.0 m² | 2026-01-25
+         BIỆT THỰ CAO CẤP HÒA XUÂN Hướng: Tây Bắc Thông tin chi tiết: Diện tích đất: 300 m² Pháp lý: Sổ đỏ đầy đủ mua bán đến công chứng Giá bán: 16,5 tỷ (thươ
+  [bỏ ] r146942 | Biệt thự/Nhà liền kề | Nguyễn Thị Sáu / Hòa Xuân | 16.500 tỷ | 300.0 m² | 2026-01-29
+         Bán biệt thự sân vườn gần sông Hòa Xuân ở là mê - 300m2 chỉ với 16,x tỷ còn thương lượng. Full nội thất cao cấp Dọn vào ở ngay - Liên hệ em Thiện hỗ t
+  [bỏ ] r144133 | Biệt thự/Nhà liền kề | Nguyễn Thị Sáu / Hòa Xuân | 16.500 tỷ | 300.0 m² | 2026-01-29
+         Bán biệt thự sân vườn gần sông Hòa Xuân ở là mê - 300m2 chỉ với 16,x tỷ còn thương lượng. Full nội thất cao cấp Dọn vào ở ngay - Liên hệ [phone_number
+  [bỏ ] r161336 | Biệt thự/Nhà liền kề | Nguyễn Thị Sáu / Hòa Xuân | 16.500 tỷ | 300.0 m² | 2026-02-22
+         Biệt thự cao cấp Hòa Xuân. Hướng: Tây Bắc. Thông tin chi tiết: Diện tích đất: 300 m². Pháp lý: Sổ đỏ đầy đủ mua bán đến công chứng. Giá bán: 16,5 tỷ (
+  [bỏ ] r161393 | Nhà | Nguyễn Thị Sáu / Hòa Xuân | 16.500 tỷ | 300.0 m² | 2026-02-23
+         144. NCC Bán căn nhà Villa đường 7m5 Nguyễn thị sáu, hoà xuân nhà đẹp không gian rộng ở cực sướng Diện tích: 300 m Nhà gồm 3 phòng ngủ, 3 wc Phòng khá
+  [bỏ ] r154300 | Biệt thự/Nhà liền kề | Nguyễn Thị Sáu / Hòa Xuân | 16.500 tỷ | 300.0 m² | 2026-02-26
+         Biệt thự cao cấp Hòa Xuân. Hướng: Tây Bắc. Thông tin chi tiết: Diện tích đất: 300 m². Pháp lý: Sổ đỏ đầy đủ mua bán đến công chứng. Giá bán: 16,5 tỷ (
+  [bỏ ] r159450 | Biệt thự/Nhà liền kề | Nguyễn Thị Sáu / Hòa Xuân | 16.500 tỷ | 300.0 m² | 2026-02-27
+         Biệt thự nghỉ dưỡng smart home Nguyễn Thị Sáu, Hòa Xuân - sân vườn, hồ cá koi & DT cho thuê 40 triệu/ tháng. - Giá bán 16.5 tỷ. - Đầy đủ công năng & n
+  [GIỮ] r161043 | Biệt thự/Nhà liền kề | Nguyễn Thị Sáu / Hòa Xuân | 16.500 tỷ | 300.0 m² | 2026-02-27
+         Biệt thự nghỉ dưỡng smart home Nguyễn Thị Sáu, Hòa Xuân - sân vườn, hồ cá koi & DT cho thuê 40 triệu/ tháng. - Giá bán 16.5 tỷ. - Đầy đủ công năng & n
+========================================================================================================================
+NHÓM 18 | 3 tin | loại: {'Đất': 2, 'Nhà': 1} | số cặp (giá, diện tích): 1 | cùng mô tả chuẩn hóa: False | cùng (đường, phường, giá, diện tích): True
+  [bỏ ] r105118 | Nhà | Lý Triện / Thanh Khê Đông | 6.850 tỷ | 81.0 m² | 2025-11-14
+         Nhà mặt phố Lý Triện, Phường Thanh Khê Đông, Thanh Khê, Đà Nẵng với diện tích 81m2, giá 6,85 tỷ VND. - Nhà được thiết kế hiện đại, nội thất đầy đủ. - 
+  [bỏ ] r110070 | Đất | Lý Triện / Thanh Khê Đông | 6.850 tỷ | 81.0 m² | 2025-11-14
+         BÁN ĐẤT ĐƯỜNG 7M5 LÝ TRIỆN TRUNG TÂM THANH KHÊ ĐÀ NẴNG Khu dân trí cao sát trục lớn Huỳnh Ngọc Huệ Gần tượng đài Mẹ Nhu, thông ra Điện Biên Phủ, vị tr
+  [GIỮ] r98851 | Đất | Lý Triện / Thanh Khê Đông | 6.850 tỷ | 81.0 m² | 2025-11-14
+         BÁN ĐẤT ĐƯỜNG 7M5 LÝ TRIỆN TRUNG TÂM THANH KHÊ ĐÀ NẴNG Khu dân trí cao sát trục lớn Huỳnh Ngọc Huệ Gần tượng đài Mẹ Nhu, thông ra Điện Biên Phủ, vị tr
+========================================================================================================================
+NHÓM 19 | 2 tin | loại: {'Nhà': 1, 'Đất': 1} | số cặp (giá, diện tích): 1 | cùng mô tả chuẩn hóa: False | cùng (đường, phường, giá, diện tích): True
+  [bỏ ] r116552 | Nhà | Trần Hưng Đạo / An Hải Bắc | 80.000 tỷ | 250.0 m² | 2025-12-30
+         LÀM VIỆC TRỰC CHÍNH CHỦ - LÔ ĐẤT CỰC.. CỰC HIẾM - VIEW TRỰC DIỆN SÔNG HÀN ĐOẠN ĐẸP NHẤT MẶT TIỀN TRẦN HƯNG ĐẠO, AN HẢI BẮC, SƠN TRÀ, ĐÀ NẴNG. LH : [ph
+  [GIỮ] r148608 | Đất | Trần Hưng Đạo / An Hải Bắc | 80.000 tỷ | 250.0 m² | 2026-01-06
+         -LÔ ĐÔI MẶT TIỀN 10M DT 250M2 MẶT TIỀN ĐƯỜNG TRẦN HƯNG ĐẠO TRỤC DIỆN SÔNG HÀN, VIEW NGẮM PHÁO HOA - PHÙ HỢP KINH DOANH, NHÀ HÀNG , KHÁCH SẠN , CĂN HỘ 
+========================================================================================================================
+NHÓM 20 | 3 tin | loại: {'Biệt thự/Nhà liền kề': 2, 'Nhà': 1} | số cặp (giá, diện tích): 1 | cùng mô tả chuẩn hóa: False | cùng (đường, phường, giá, diện tích): True
+  [bỏ ] r95787 | Biệt thự/Nhà liền kề | Khuê Mỹ Đông 1 / Khuê Mỹ | 43.000 tỷ | 306.0 m² | 2025-10-16
+         Vị trí: Phường Khuê Mỹ, Quận Ngũ Hành Sơn, TP. Đà Nẵng. Diện tích đất: 306 m2. Kết cấu: Nhà 4 tầng, thiết kế hiện đại, xây kiên cố, công năng đầy đủ p
+  [bỏ ] r88007 | Biệt thự/Nhà liền kề | Khuê Mỹ Đông 1 / Khuê Mỹ | 43.000 tỷ | 306.0 m² | 2025-10-16
+         Vị trí: Phường Khuê Mỹ, Quận Ngũ Hành Sơn, TP. Đà Nẵng. Diện tích đất: 306 m2. Kết cấu: Nhà 4 tầng, thiết kế hiện đại, xây kiên cố, công năng đầy đủ p
+  [GIỮ] r121609 | Nhà | Khuê Mỹ Đông 1 / Khuê Mỹ | 43.000 tỷ | 306.0 m² | 2025-12-08
+         ĐẦU TƯ HIẾM LÔ ĐẤT 306M + TÒA CĂN HỘ 3 TẦNG KHUÊ MỸ ĐÔNG ĐÀ NẴNG Vị trí VÀNG Cách biển vài phút đi bộ Dòng tiền 60TR/THÁNG Vị trí đắc địa: Nằm ngay tr

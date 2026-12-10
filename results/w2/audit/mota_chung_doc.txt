@@ -1,0 +1,58 @@
+
+[M01] 2 tin cùng mô tả chuẩn hóa | diện tích [359.5] | đường ['Trần Hữu Tước', 'Đỗ Thế Chấp'] | giá (tỷ) [95.0, 96.0]
+   mô tả: Góc 2 mặt tiền Vip Đỗ Thế Chấp - Trần Hữu Tước. Vị trí trung tâm khu phố khách sạn được xây cao tầng. DT: 359.5m2 | ngang 20.55m diện tích hiếm có, lý tưởng xây tòa nhà, khách sạn, căn hộ cao cấp. Hiện trạng mặt bằng trống, sẵn sàng triển khai dự án. Cách biển
+   - Đất | Trần Hữu Tước / Phước Mỹ | 95 tỷ | 359.5 m² | 2025-07-19 | Siêu góc đường 10,5m và 7,5m cách biển chỉ 100m. Quy hoạch xây dựng 15 tầng
+   - Đất | Đỗ Thế Chấp / Phước Mỹ | 96 tỷ | 359.5 m² | 2025-07-19 | Góc 2 mặt tiền Vip Đỗ Thế Chấp - Trần Hữu Tước
+
+[M02] 6 tin cùng mô tả chuẩn hóa | diện tích [94.0, 94.5, 95.0] | đường ['Tân Thái', 'Tân Thái 1'] | giá (tỷ) [11.2]
+   mô tả: Bán lô đất Biển đường 7m5, quận Sơn Trà sát Biển - Diện tích: 94,5m2(4,5x21m), Hướng Tây - Đường 7m5 vỉa hè 4m - Vị trí: ngay khu Biển Mân Thái, tuyến đường thông Nguyễn Huy Chương và Trương Định, ra bãi biển Mân Thái tầm chỉ hơn 300m. - Vị trí đẹp thích hợp m
+   - Đất | Tân Thái 1 / Mân Thái | 11.2 tỷ | 94 m² | 2025-11-11 | Bán lô đất biển đường 7m5 - cách biển Mân Thái tầm 300m
+   - Đất | Tân Thái 1 / Mân Thái | 11.2 tỷ | 94 m² | 2025-11-11 | Bán lô đất biển đường 7m5 - cách biển Mân Thái tầm 300m
+   - Đất | Tân Thái / Mân Thái | 11.2 tỷ | 95 m² | 2025-11-11 | CẦN TIỀN BÁN NHANH GIA TỐT LÔ ĐẤT ĐẸP TÂN THÁI,BIỂN MÂN THÁI, ĐÀ NẴNG.
+   - Đất | Tân Thái / Mân Thái | 11.2 tỷ | 95 m² | 2025-11-12 | Cần tiền bán nhanh gia tốt lô đất đẹp tân thái,biển mân thái, đà nẵng.
+   - Đất | Tân Thái 1 / Mân Thái | 11.2 tỷ | 94.5 m² | 2025-11-12 | Đất biển tân thái đẹp đường 7,5 giá tốt
+   - Đất | Tân Thái 1 / Mân Thái | 11.2 tỷ | 94.5 m² | 2025-11-12 | ĐẤT BIỂN TÂN THÁI ĐẸP ĐƯỜNG 7,5 GIÁ TỐT
+
+[M03] 2 tin cùng mô tả chuẩn hóa | diện tích [83.0] | đường ['Phạm Khiêm Ích', 'Phạm Kiêm Ích'] | giá (tỷ) [7.5]
+   mô tả: SIÊU PHẨM! BÁN ĐẤT PHẠM KHIÊM ÍCH - KẸP CỐNG ĐỐI DIỆN CÔNG VIÊN - 82.5m2 - GIÁ HƠN 7 TỶ Ngũ Hành Sơn Đà Nẵng Diện tích: 82,5m (5m x 16,5m) Đường 5m, kẹp cống thoáng hông Đối diện công viên view xanh mát vĩnh viễn Hướng Đông Nam mát mẻ Sổ đỏ chính chủ xây dựng 
+   - Đất | Phạm Khiêm Ích / Khuê Mỹ | 7.5 tỷ | 83 m² | 2026-03-05 | Siêu phẩm! bán đất phạm khiêm ích - kẹp cống đối diện công viên - 82.5m2 - giá hơn 7 tỷ
+   - Đất | Phạm Kiêm Ích / Khuê Mỹ | 7.5 tỷ | 83 m² | 2026-03-24 | SIÊU PHẨM! BÁN ĐẤT PHẠM KHIÊM ÍCH - KẸP CỐNG ĐỐI DIỆN CÔNG VIÊN - 82.5m2 - GIÁ HƠN 7 TỶ
+
+[M04] 2 tin cùng mô tả chuẩn hóa | diện tích [90.0] | đường ['An Thượng 21', 'Đỗ Bá'] | giá (tỷ) [26.5]
+   mô tả: Sở hữu tòa căn hộ mới ngay trung tâm phố Tây An Thượng, sát Châu Thị Vĩnh Tế Đỗ Bá, khu khách quốc tế đông đúc bậc nhất Đà Nẵng. - Diện tích: 90m², mặt tiền 4.5m, sở hữu 2 mặt thoáng. - Kết cấu: Tòa nhà 8 tầng hiện đại, mới xây song và đi vào hoạt động + Khai 
+   - Nhà | Đỗ Bá / Mỹ An | 26.5 tỷ | 90 m² | 2026-03-28 | Tòa căn hộ 8 tầng mới keng - phố tây an thượng - 14 phòng - dòng tiền 190tr/tháng
+   - Nhà | An Thượng 21 / Mỹ An | 26.5 tỷ | 90 m² | 2026-03-29 | 8 tầng mới keng - mặt phố tây an thượng - 14 phòng - dòng tiền 190 triệu/ tháng
+
+[M05] 2 tin cùng mô tả chuẩn hóa | diện tích [119.0] | đường ['Phước Trường 3', 'Phước Tường 3'] | giá (tỷ) [13.8]
+   mô tả: Bán lô đất đẹp mặt tiền đường Phước Trường 3, sát Biển, P Phước Mỹ, Sơn Trà. - Diện tích: 119m2 (5x23,8m) đường 5m5, vỉa hè 3m, hướng chính đông. - Vi trí đẹp, cách biển chỉ 150m, nằm giữa 4 tuyến đường biển sầm uất: Phạm Văn Đồng, Võ Nguyên Giáp, Vương Thừa V
+   - Đất | Phước Tường 3 / Phước Mỹ | 13.8 tỷ | 119 m² | 2025-08-04 | Bán lô đất đường Phước Trường 3, sát Biển, P Phước Mỹ, Sơn Trà. - Diện tích: 119m2 (5x23,8
+   - Đất | Phước Trường 3 / Phước Mỹ | 13.8 tỷ | 119 m² | 2025-08-04 | Bán lô đất đường Phước Trường 3, sát Biển, P Phước Mỹ, Sơn Trà. - Diện tích: 119m2 (5x23,8
+
+[M06] 2 tin cùng mô tả chuẩn hóa | diện tích [180.0, 190.0] | đường ['An Thượng 26', 'An Thượng 28'] | giá (tỷ) [45.0]
+   mô tả: Nằm ngay khu Phố Tây An Thượng- đối lưng với trục đường biển đẹp nhất Nguyễn Văn Thoại. Cách biển Mỹ Khê chỉ vài phút đi bộ. --------------- Thông tin chi tiết: + Diện tích khủng: 190m² ngang 9m đất đẹp, nở hậu, vuông vức + Vị trí siêu tiềm năng vài bước ra bi
+   - Đất | An Thượng 28 / Mỹ An | 45 tỷ | 180 m² | 2025-07-18 | Bán nhanh 2 lô sau lưng NGUYỄN VĂN THOẠI- trên tuyến đường AN THƯỢNG 26- Dt 190m2 siêu hot
+   - Đất | An Thượng 26 / Mỹ An | 45 tỷ | 190 m² | 2025-07-18 | Bán nhanh 2 lô sau lưng Nguyễn Văn Thoại - trên tuyến đường An Thượng 26 - DT 190m2 siêu h
+
+[M07] 2 tin cùng mô tả chuẩn hóa | diện tích [302.0] | đường ['Nguyễn Thức Tự', 'Nguyễn Thức Đường'] | giá (tỷ) [22.8]
+   mô tả: Bán 3 lô liền kề đường 10m5 Nguyễn Thức Đường, ngay Marriott resort giá rẻ. Diện tích: 302m² (15x20,1m) hướng Bắc. Đường 10.5m, vỉa hè 5m. Vị trí đẹp sát ngay Marriott Resort và gần bãi tắm Non Nước, trục thông ra Trường Sa sông Cổ Cò. Phù hợp đầu tư sinh lời,
+   - Đất | Nguyễn Thức Tự / Hòa Hải | 22.8 tỷ | 302 m² | 2025-11-15 | Bán 3 lô đất biển đường 10.5m Nguyễn Thức Đường, sát đường Trường Sa, vị trí đẹp
+   - Đất | Nguyễn Thức Đường / Hòa Hải | 22.8 tỷ | 302 m² | 2025-11-15 | Bán 3 lô đất biển đường 10.5m Nguyễn Thức Đường, sát đường Trường Sa, vị trí đẹp
+
+[M08] 2 tin cùng mô tả chuẩn hóa | diện tích [85.5] | đường ['Nguyễn Hành', 'Nguyễn Nhàn'] | giá (tỷ) [4.5]
+   mô tả: Bán lô đất đẹp, nở hậu kiệt ô tô gần chợ, chỉ vài bước chân ra đường chính Nguyễn Nhàn. Diện tích: 85,5m2 ngang 5m nở hậu. Kiệt 5m ô tô chạy vô tư. Gần chợ Hoà Cầm, thuế Cẩm Lệ, công an, bệnh viện, trường học, VNVC.
+   - Nhà | Nguyễn Hành / Hòa An | 4.5 tỷ | 85.5 m² | 2026-03-16 | Bán nhà đường Nguyễn Nhàn, Cẩm Lệ, Đà Nẵng giá 4,5 tỷ, đường rộng đẹp
+   - Nhà | Nguyễn Nhàn / Hòa An | 4.5 tỷ | 85.5 m² | 2026-03-19 | Bán nhà đường Nguyễn Nhàn, Cẩm Lệ, Đà Nẵng giá 4,5 tỷ, đường rộng đẹp
+
+[M09] 2 tin cùng mô tả chuẩn hóa | diện tích [90.0] | đường ['Bình Minh', 'Bình Minh 2'] | giá (tỷ) [11.5]
+   mô tả: Lô đất đẹp diện tích đất: 90m2 mặt tiền 4,5m. Phù hợp xây căn hộ, kinh doanh, song song đường 2/9, cách phố đi bộ Bạch Đằng chỉ vài trăm mét. Giá bán 11 tỷ 5 TL.
+   - Đất | Bình Minh / Bình Thuận | 11.5 tỷ | 90 m² | 2025-08-21 | Bán lô đất Bình Minh 2 TTTP Hải Châu, khu vực kinh doanh sầm uất - cách cầu rồng vài trăm 
+   - Đất | Bình Minh 2 / Bình Thuận | 11.5 tỷ | 90 m² | 2025-08-23 | Bán lô đất Bình Minh 2 TTTP Hải Châu, khu vực kinh doanh sầm uất - cách cầu rồng vài trăm 
+
+[M10] 6 tin cùng mô tả chuẩn hóa | diện tích [125.0] | đường ['Hoàng Văn Thái', 'Thái Văn Lung'] | giá (tỷ) [8.25]
+   mô tả: Bán đất đường 7m5 đường Thái Văn Lung,Hòa Xuân,Cẩm Lệ - Diện tích : 125m² ( Ngang 5m ) - Hướng Tây Nam - Gần cầu Hòa Xuân - Giá bán : 8 tỷ 250 triệu ( Thương Lượng) Liên hệ số ĐT màu vàng bên dưới (alo-zalo) Xin cảm ơn
+   - Đất | Hoàng Văn Thái / Hòa Xuân | 8.25 tỷ | 125 m² | 2025-12-28 | Bán 125m2 đất đường 7m5 đường Thái Văn Lung, Hòa Xuân, Cẩm Lệ
+   - Đất | Thái Văn Lung / Hòa Xuân | 8.25 tỷ | 125 m² | 2025-12-28 | Bán 125m2 đất đường 7m5 đường Thái Văn Lung, Hòa Xuân, Cẩm Lệ
+   - Đất | Hoàng Văn Thái / Hòa Xuân | 8.25 tỷ | 125 m² | 2026-01-01 | Bán 125m2 đất đường 7m5 đường Thái Văn Lung, Hòa Xuân, Cẩm Lệ
+   - Đất | Thái Văn Lung / Hòa Xuân | 8.25 tỷ | 125 m² | 2026-01-01 | Bán 125m2 đất đường 7m5 đường Thái Văn Lung, Hòa Xuân, Cẩm Lệ
+   - Đất | Thái Văn Lung / Hòa Xuân | 8.25 tỷ | 125 m² | 2026-01-02 | Bán đất đường 7m5 đường Thái Văn Lung,Hòa Xuân,Cẩm Lệ
+   - Đất | Thái Văn Lung / Hòa Xuân | 8.25 tỷ | 125 m² | 2026-01-03 | CẦN BÁN LÔ ĐẤT THÁI VĂN LUNG - 125M2 - HÒA XUÂN - CẨM LỆ

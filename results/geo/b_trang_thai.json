@@ -1,0 +1,46 @@
+{
+ "buoc": {
+  "b2_mau_homedy": {
+   "tt": "xong",
+   "n": 15
+  },
+  "b2_mau_meeyland": {
+   "tt": "xong",
+   "n": 15
+  },
+  "b1_doc_qd59": {
+   "tt": "da_co",
+   "ra": "data/external/bang_gia_dat/qd59_dong_tho.parquet"
+  },
+  "b1_doc_qd45": {
+   "tt": "da_co",
+   "ra": "data/external/bang_gia_dat/qd45_dong_tho.parquet"
+  },
+  "b1_noi_qd59": {
+   "tt": "da_co",
+   "ra": "results/geo/b1_don_vi.csv"
+  },
+  "b1_noi_qd45": {
+   "tt": "da_co",
+   "ra": "results/geo/b1_don_vi_qd45.csv"
+  },
+  "b2_mau": {
+   "tt": "da_co",
+   "ra": "results/geo/b2_mau_tin.csv"
+  },
+  "b2_kiem_toa": {
+   "tt": "da_co",
+   "ra": "results/geo/b2_kiem_toa_tom_tat.csv"
+  },
+  "b1_so_hai_bang": {
+   "tt": "da_co",
+   "ra": "results/geo/b1_so_qd45_qd59.csv"
+  }
+ },
+ "cap_nhat": "2026-12-05T22:05:52",
+ "tong": "xong",
+ "pid": 31424,
+ "lenh_chay_lai": [
+  "src/geo/b_chay.py"
+ ]
+}

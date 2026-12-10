@@ -1,0 +1,4 @@
+﻿quy_tac,con_lai,bi_bo,nhom_ge2,nhom_lon_nhat,nhom_tron_loai,nhom_bac_cau
+"A hiện tại: mô tả chuẩn hóa ≥50 ký tự HOẶC (đường, phường, giá, diện tích); đường kiểu số chỉ gộp theo mô tả",50537,48383,23803,58,1277,662
+"B như A, khóa thuộc tính thêm loại hình",51768,47152,23954,58,81,663
+"C không bắc cầu: (mô tả chuẩn hóa VÀ giá, diện tích) HOẶC (đường, phường, giá, diện tích); đường kiểu số như A",51240,47680,23709,58,1274,0

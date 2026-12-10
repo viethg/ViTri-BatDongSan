@@ -1,0 +1,71 @@
+Số tin: 50,537
+Cột gốc frontage_width: có giá trị 38,511; ngoài [1, 100] → bỏ 17; ví dụ [np.float64(415.0), np.float64(533.0), np.float64(595.0), np.float64(9080000.0)]
+Cột gốc road_width: có giá trị 14,808; ngoài [1, 60] → bỏ 36; ví dụ [np.float64(375.0), np.float64(840.0), np.float64(5000.0), np.float64(7500.0)]
+Cột gốc floor_count: có giá trị 7,258; ngoài [1, 15] → bỏ 5; ví dụ [np.float64(16.0), np.float64(17.0), np.float64(18.0), np.float64(69.0)]
+Cột gốc bedroom_count: có giá trị 14,989; ngoài [1, 30] → bỏ 11; ví dụ [np.float64(35.0), np.float64(36.0), np.float64(42.0), np.float64(45.0)]
+Cột gốc bathroom_count: có giá trị 14,154; ngoài [1, 30] → bỏ 13; ví dụ [np.float64(36.0), np.float64(37.0), np.float64(42.0), np.float64(45.0)]
+
+Độ phủ (%) và độ khớp regex với cột gốc (mét lệch ≤ 0,25; đếm khớp đúng):
+    đặc_trưng nhóm     n  gốc  regex  hợp_nhất  n_cả_hai  khớp
+     Mặt tiền  Nhà 22514 71.9   61.7      82.1     11592  93.2
+     Mặt tiền  Đất 28023 79.6   73.7      89.0     18002  93.3
+Độ rộng đường  Nhà 22514 18.5   48.1      56.9      2169  91.3
+Độ rộng đường  Đất 28023 37.9   63.3      74.8      7387  91.4
+      Số tầng  Nhà 22514 32.0   81.5      86.3      6127  88.7
+      Số tầng  Đất 28023  0.2    6.8       6.9        16  75.0
+    Phòng ngủ  Nhà 22514 66.4   51.9      74.5      9856  88.8
+    Phòng ngủ  Đất 28023  0.1    0.6       0.7         2 100.0
+Phòng vệ sinh  Nhà 22514 62.7   34.5      67.5      6670  88.7
+Phòng vệ sinh  Đất 28023  0.1    0.4       0.5         1 100.0
+
+10 ví dụ lệch lớn (độ rộng đường, nhà và đất):
+  gốc 10.0 | regex 5.0 | Chủ gởi bán lô đất kiệt ô tô 5m, đường trải nhựa Dũng Sĩ Thanh Khê - Đ
+  gốc 10.5 | regex 7.5 | Cần bán lô góc 2 MT Hồ Quý Ly và đường 7.5m.Đà Nẵng
+  gốc 33.0 | regex 4.0 | Siêu vip! Bán đất lô góc 215m2 - 58,99 tỷ - MT Nguyễn Văn Linh - Q. Hả
+  gốc 10.5 | regex 5.5 | Bán góc 2 mặt tiền lớn Lý Nhật Quang & đường 5m5 gần sông đẹp. Giá 16 
+  gốc 15.0 | regex 3.0 | 200m2 Góc 2 mặt tiền Nguyễn Văn Thoại chỉ 19x tr/m2 siêu hiếm cách biể
+  gốc 6.0 | regex 20.0 | Mặt tiền 6m vàng Liên Chiểu sát biển, sát Mikazuki tiềm năng tăng giá 
+  gốc 5.5 | regex 3.5 | Đất biển đối lưng bãi tắm cách bờ biển chỉ 50m-DT 118m2 ngang 8,3m-xây
+  gốc 15.0 | regex 27.0 | TRƯỜNG SA - NGAY BÃI TẮM TÂN TRÀ - ĐỐI DIỆN CỔNG DỰ ÁN MBLAND
+  gốc 5.0 | regex 2.0 | Nhà 2,5 tầng, sát đường Thanh Thủy, trung tâm Hải Cháu Đà Nẵng, cạnh T
+  gốc 15.0 | regex 6.0 | Lô đất 775m2 Hoàng Sa - vị trí vip mặt tiền Hoàng Sa - Đà Nẵng
+
+10 ví dụ lệch (số tầng):
+  gốc 3.0 | regex 2.0 | Trần Văn Dư, TT Ngũ Hành Sơn, bán lô góc nhà 2 tầng 1 tum mới
+  gốc 1.0 | regex 1.5 | Hàng hiếm khu An Thượng, đi bộ tắm biển, xung quanh tòa căn hộ mới xây
+  gốc 1.0 | regex 1.5 | Chính chủ cần bán nhà mt đường 10m Mỹ Đa Đông 5 Khuê Mỹ ngũ hành sơn
+  gốc 1.0 | regex 2.0 | Shophouse khối đế Sun Symphony - được chiết khấu lên đến 22%
+  gốc 1.0 | regex 1.5 | Đất mặt tiền Thái Thị Bôi, dt đất 80m2 có sẵn nhà cấp 4
+  gốc 2.0 | regex 2.5 | Bán đất tặng nhà 2,5 tầng mặt tiền trần quang khải, q.sơn trà, sát lô 
+  gốc 5.0 | regex 4.0 | Siêu phẩm căn hộ biển mỹ khê - đoạn đẹp nhất tô hiến thành - ngay góc 
+  gốc 3.0 | regex 2.5 | Nhà mới 2.5 tầng Nguyễn Thiện Kế, 5PN 85m2, nhỉnh 9 tỷ
+  gốc 3.0 | regex 2.5 | Chủ cần bán nhà 2.5 tầng kiệt ô tô Thi Sách - Hoà Thuận Tây - Hải Châu
+  gốc 2.0 | regex 1.5 | Cần bán nhà gác lửng đúc, Nguyễn Công Trứ, Sơn Trà
+
+Đối chiếu LLM cũ: 389 tin của checkpoint thuộc df_scope mới
+  Mặt tiền       Nhà: n=194 | phủ LLM 64.4%, regex 62.9%, gốc+LLM 83.0%, gốc+regex 82.5% | regex khớp LLM 98.3% (n=121)
+  Mặt tiền       Đất: n=195 | phủ LLM 73.3%, regex 71.8%, gốc+LLM 90.3%, gốc+regex 89.2% | regex khớp LLM 96.4% (n=139)
+  Độ rộng đường  Nhà: n=194 | phủ LLM 48.5%, regex 47.4%, gốc+LLM 58.8%, gốc+regex 58.2% | regex khớp LLM 100.0% (n=90)
+  Độ rộng đường  Đất: n=195 | phủ LLM 62.1%, regex 63.1%, gốc+LLM 75.4%, gốc+regex 75.9% | regex khớp LLM 99.2% (n=118)
+  Số tầng        Nhà: n=194 | phủ LLM 77.8%, regex 77.3%, gốc+LLM 82.5%, gốc+regex 82.5% | regex khớp LLM 97.2% (n=144)
+  Phòng ngủ      Nhà: n=194 | phủ LLM 58.2%, regex 51.0%, gốc+LLM 79.4%, gốc+regex 75.3% | regex khớp LLM 92.6% (n=95)
+  Phòng vệ sinh  Nhà: n=194 | phủ LLM 34.5%, regex 30.4%, gốc+LLM 69.6%, gốc+regex 69.1% | regex khớp LLM 88.1% (n=59)
+  Lô góc: LLM=1 73, regex=1 50, cả hai=1 44
+  Nhà cấp 4: LLM=1 24, regex=1 21, cả hai=1 20
+
+Tỉ lệ cờ (%): {'co_kiet': (np.float64(27.5), np.float64(15.9)), 'co_mat_tien': (np.float64(55.0), np.float64(59.2)), 'co_lo_goc': (np.float64(8.8), np.float64(15.9)), 'co_2_mat_tien': (np.float64(14.8), np.float64(19.6)), 'co_cap4': (np.float64(7.0), np.float64(3.6)), 'co_so': (np.float64(19.2), np.float64(21.7)), 'co_oto': (np.float64(23.9), np.float64(13.3)), 'co_kinh_doanh': (np.float64(35.6), np.float64(32.8)), 'co_gan_bien': (np.float64(33.9), np.float64(39.4)), 'co_noi_that': (np.float64(28.6), np.float64(0.4)), 'co_dang_thue': (np.float64(28.7), np.float64(9.0)), 'co_khu_do_thi': (np.float64(14.3), np.float64(17.3)), 'co_can_gap': (np.float64(8.7), np.float64(8.8))} (nhà, đất)
+Chênh log(giá/m²) trung bình khi cờ=1 so với cờ=0 (chưa kiểm soát vị trí):
+  co_kiet: nhà -0.367 | đất -0.181
+  co_mat_tien: nhà +0.187 | đất +0.292
+  co_lo_goc: nhà +0.245 | đất +0.302
+  co_2_mat_tien: nhà +0.135 | đất +0.312
+  co_cap4: nhà -0.378 | đất +0.085
+  co_so: nhà -0.017 | đất -0.136
+  co_oto: nhà -0.293 | đất -0.320
+  co_kinh_doanh: nhà +0.210 | đất +0.147
+  co_gan_bien: nhà +0.246 | đất +0.407
+  co_noi_that: nhà +0.007 | đất +0.006
+  co_dang_thue: nhà +0.317 | đất +0.405
+  co_khu_do_thi: nhà -0.267 | đất -0.391
+  co_can_gap: nhà -0.112 | đất -0.168
+Đã lưu W2/tab_features.parquet: (50537, 40)

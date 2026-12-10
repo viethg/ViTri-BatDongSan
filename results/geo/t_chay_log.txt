@@ -1,0 +1,18 @@
+
+===== runner geo_t bắt đầu 2026-12-07 00:21:57 (pid 21280) =====
+t0a_o: đã có đầu ra, bỏ qua
+Ô tải: ['319', '315', '317', '311', '313'] (9.52 GB)
+t0c_loc_319: đã có đầu ra, bỏ qua
+t0b_tai: khởi động tải nền
+t0c_loc_315: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 39, 'lan': 1, 'luc': '2026-12-07 00:22:36'}
+t0c_loc_317: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 324, 'lan': 1, 'luc': '2026-12-07 00:28:00'}
+chờ: tải xong ô 311 (00:28)
+t0c_loc_311: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 1752, 'lan': 1, 'luc': '2026-12-07 00:58:13'}
+t0c_loc_313: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 254, 'lan': 1, 'luc': '2026-12-07 01:02:27'}
+t1a_duong: đã có đầu ra, bỏ qua
+t1_dac_trung: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 92, 'lan': 1, 'luc': '2026-12-07 01:03:59'}
+t2_danh_gia: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 966, 'lan': 1, 'luc': '2026-12-07 01:20:06'}
+t9_cham: {'trang_thai': 'loi', 'ma_thoat': 1, 'giay': 14657, 'lan': 1, 'luc': '2026-12-07 05:24:22'}
+t9_cham: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 10, 'lan': 2, 'luc': '2026-12-07 05:27:32'}
+t8_tong_hop: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 1, 'lan': 1, 'luc': '2026-12-07 05:27:33'}
+===== runner geo_t kết thúc 2026-12-07 05:27:33; bước lỗi/chưa kịp: không =====

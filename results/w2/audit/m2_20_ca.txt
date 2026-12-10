@@ -1,0 +1,82 @@
+20 ca mặt tiền ngẫu nhiên (seed 42) trong 181 ca; ngữ cảnh = 30 ký tự trước và sau đoạn khớp.
+
+ 1. r18989 | Đất | hiện tại 6.2 → so sánh nan | gốc nan | vào mô hình True
+    khớp: «ngang: 6m2»
+    …m5 lề 4m diện tích đất 100m2. ngang: 6m2. vỉa hè 4m lô đất vị trí siêu…
+
+ 2. r35401 | Đất | hiện tại 7.2 → so sánh 7.0 | gốc 7.2 | vào mô hình False
+    khớp: «ngang 7m2»
+    …bán lô đất siêu đẹp ngang 7m2 kiệt oto chế lan viên cách võ…
+
+ 3. r155953 | Đất | hiện tại 10.2 → so sánh nan | gốc 10.0 | vào mô hình False
+    khớp: «ngang 10m2»
+    …bán đất dt 223m2 - ngang 10m2 - tặng bản thiết kế 6 tầng đư…
+
+ 4. r76812 | Đất | hiện tại 4.2 → so sánh nan | gốc 4.2 | vào mô hình False
+    khớp: «ngang 4m2»
+    … - thanh khê - diện tích 52m2 ngang 4m2 vuông vắn . đất mt 40 thanh t…
+
+ 5. r148144 | Đất | hiện tại 14.0 → so sánh nan | gốc 13.8 | vào mô hình False
+    khớp: «ngang 13.8m2»
+    …ê 800m. - diện tích: 532.4m2 (ngang 13.8m2 nở hậu 24m) đất full thổ cư. …
+
+ 6. r12618 | Nhà | hiện tại 4.2 → so sánh nan | gốc 4.2 | vào mô hình False
+    khớp: «mặt tiền: 4m2»
+    …ăn thoại . + diện tích 112m2, mặt tiền: 4m2 nở hậu: 4m3. + hiện trạng: nh…
+
+ 7. r22640 | Nhà | hiện tại 6.2 → so sánh nan | gốc 6.2 | vào mô hình False
+    khớp: «ngang 6m2»
+    …c nhất đà nẵng. - dt: 135,5m2 ngang 6m2. - nhà 4 tầng hiện đang cho t…
+
+ 8. r56536 | Nhà | hiện tại nan → so sánh 5.0 | gốc 5.0 | vào mô hình False
+    khớp: «»
+    ……
+
+ 9. r108448 | Nhà | hiện tại 7.2 → so sánh nan | gốc 7.2 | vào mô hình False
+    khớp: «ngang 7m2»
+    …ng thị loan. - diện tích 92m2 ngang 7m2. - hướng đông bắc. - giá 5, x…
+
+10. r112857 | Nhà | hiện tại 8.75 → so sánh nan | gốc 8.55 | vào mô hình False
+    khớp: «ngang 8,55m2»
+    …nh sơn. diện tích đất: 139m2 (ngang 8,55m2 nở hậu). đường rộng 33m vỉa h…
+
+11. r90128 | Đất | hiện tại 8.5 → so sánh nan | gốc 8.3 | vào mô hình False
+    khớp: «ngang 8,3m2»
+    …ệt trung nghĩa 4. - dt: 67m2 (ngang 8,3m2). - phù hợp đầu tư, xây nhà đ…
+
+12. r162670 | Đất | hiện tại 7.75 → so sánh nan | gốc 7.5 | vào mô hình False
+    khớp: «ngang 7.55m2»
+    …. vị trí kinh doanh, s= 155m2 ngang 7.55m2 giá: 15.7 tỷ . góc 2 mặt tiền…
+
+13. r57581 | Nhà | hiện tại 74.2 → so sánh nan | gốc 3.4 | vào mô hình False
+    khớp: «mặt tiền 74m2»
+    …, kiệt nhựa 5m, cách 1 nhà ra mặt tiền 74m2 chỉ nhỉnh 6tỷ . hàng hiếm phạ…
+
+14. r144111 | Nhà | hiện tại 5.2 → so sánh nan | gốc 5.2 | vào mô hình False
+    khớp: «ngang 5m2»
+    …chính 60m. diện tích: 50.3m2. ngang 5m2 hướng tây bắc công năng: nhà …
+
+15. r38043 | Đất | hiện tại 10.2 → so sánh nan | gốc nan | vào mô hình True
+    khớp: «ngang 10m2»
+    …đà nẵng. - diện tích: 220 m2 (ngang 10m2). - hướng: bắc. - thích hợp x…
+
+16. r12965 | Đất | hiện tại 8.2 → so sánh nan | gốc 8.0 | vào mô hình False
+    khớp: «ngang 8m2»
+    …hi công tổng diện tích : 125m ngang 8m2 hướng : bắc và tây giá bán th…
+
+17. r44490 | Đất | hiện tại 4.7 → so sánh nan | gốc 4.5 | vào mô hình False
+    khớp: «ngang 4.5m2»
+    … trung tâm. diện tích: 88,2m2 ngang 4.5m2. đối diện là toà căn hộ cho t…
+
+18. r118874 | Nhà | hiện tại 7.2 → so sánh 6.8 | gốc 6.8 | vào mô hình False
+    khớp: «ngang 7m2»
+    … nhà 2 tầng - điện biên phủ - ngang 7m2 - nở hậu - chỉ 3 tỷ x . nhà đ…
+
+19. r93276 | Đất | hiện tại 12.2 → so sánh nan | gốc 12.0 | vào mô hình False
+    khớp: «ngang 12m2»
+    …iên chiểu. - diện tích 148m2, ngang 12m2. - mt đường 5m5, lề 3m. - đan…
+
+20. r47088 | Nhà | hiện tại 5.2 → so sánh nan | gốc 5.0 | vào mô hình False
+    khớp: «ngang 5m2»
+    …a kinh doanh.. diện tích 95m2 ngang 5m2 đường 48m2 hai làn oto giá ch…
+

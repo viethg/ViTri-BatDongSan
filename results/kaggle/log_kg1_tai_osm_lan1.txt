@@ -1,0 +1,7 @@
+duong 00: HTTP 502, thử lại sau 120 s
+data\external\osm_kaggle\duong_00.json: 3,883 phần tử, 4.0 MB, 41 s, md5 dddce2b5966e06501c05962541af3851
+data\external\osm_kaggle\duong_01.json: 960 phần tử, 0.9 MB, 38 s, md5 756f8ea57335518ce48909c2a0b41779
+data\external\osm_kaggle\duong_10.json: 39,078 phần tử, 24.8 MB, 40 s, md5 7c08b0b514bf551ba3f61eae78ec0cee
+duong 11: HTTP 502, thử lại sau 120 s
+duong 11: HTTP 502, thử lại sau 240 s
+duong 11: HTTP 502, thử lại sau 360 s

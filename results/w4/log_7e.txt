@@ -1,0 +1,31 @@
+===== 2026-11-25 19:43 | 7e (điểm 346) =====
+Thẻ dạng <...> trong văn bản đã che: {'<số>': 412969, '<đv>': 64325}
+15 cột điều chế (regex trùng phép đo phần dư); tỉ lệ có giá trị: do_sau_lo 86%, dien_tich_san 42%
+fold 0: điểm Ridge xong (129 giây)
+Ước xong lúc 20:10
+fold 1: điểm Ridge xong (125 giây)
+fold 2: điểm Ridge xong (129 giây)
+fold 3: điểm Ridge xong (127 giây)
+fold 4: điểm Ridge xong (124 giây)
+R² ngoài fold của riêng điểm Ridge, alpha 1: 0.7364
+R² ngoài fold của riêng điểm Ridge, alpha 3: 0.7346
+R² ngoài fold của riêng điểm Ridge, alpha 10: 0.7066
+Kiểm mốc v7: lệch lớn nhất so với OOF đã lưu 0.00e+00 (117 giây)
+7e: R² 0.8648 (133 giây)
+7e-txt: R² 0.8642 (123 giây)
+7e-dc: R² 0.8474 (134 giây)
+
+=== Phép so với v7 (KTC 95%, bootstrap theo cặp 1.000 lần theo nhóm đơn vị) ===
+7e      (QĐ) R² 0.8469 → 0.8648 | ΔR² +0.0179 [+0.0134; +0.0233] | ΔMdAPE -0.61 [-0.82; -0.42] | ΔMAE -1.41 [-1.82; -1.03] | ΔPPE10 +1.60 [+1.05; +2.13] | ΔPPE20 +2.24 [+1.65; +2.78] → GIỮ → v8 (ỨNG VIÊN)
+7e-txt  (PT) R² 0.8469 → 0.8642 | ΔR² +0.0173 [+0.0130; +0.0225] | ΔMdAPE -0.60 [-0.80; -0.40] | ΔMAE -1.32 [-1.71; -0.96] | ΔPPE10 +1.42 [+0.86; +1.98] | ΔPPE20 +1.99 [+1.44; +2.54] → có đóng góp
+7e-dc   (PT) R² 0.8469 → 0.8474 | ΔR² +0.0005 [-0.0004; +0.0014] | ΔMdAPE -0.08 [-0.20; +0.03] | ΔMAE -0.08 [-0.15; +0.01] | ΔPPE10 +0.19 [-0.10; +0.48] | ΔPPE20 +0.29 [+0.02; +0.57] → không phân biệt được với 0
+Phần trùng (mô tả): (7e-txt + 7e-dc) − 7e = -0.0001; 7e vượt 0,01: có
+
+=== Phân rã sai số giữa/trong đơn vị (G*) ===
+  v7: 1 − R² 0.1531 = giữa 0.0328 [0.0272; 0.0392] + trong 0.1203; phần giữa 21.4% [18.3; 24.9]
+  7e: 1 − R² 0.1352 = giữa 0.0209 [0.0179; 0.0244] + trong 0.1142; phần giữa 15.5% [13.3; 17.8]
+
+Từ vựng toàn phần CV: 49,598 cụm. 30 cụm dương / 30 âm: results/w6/7e_cum_tu.csv
+Cụm từ có chữ số (phải là 0): 0
+
+Xong (19.8 phút).

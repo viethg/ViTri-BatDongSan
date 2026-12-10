@@ -1,0 +1,24 @@
+{
+ "nhom": "C",
+ "bat_dau": "2026-12-06 23:17:47",
+ "giay_tinh": {
+  "quangninh": 9
+ },
+ "trang_thai": "xong",
+ "giay": 9,
+ "cot": [
+  "C1__closeness_500m",
+  "C2__closeness_1000m",
+  "C3__betweenness_1000m",
+  "C4__mat_do_giao_lo_300m",
+  "C5__mat_do_ngo_cut_300m"
+ ],
+ "ti_le_thieu": {
+  "C1__closeness_500m": 0.0,
+  "C2__closeness_1000m": 0.0,
+  "C3__betweenness_1000m": 0.0,
+  "C4__mat_do_giao_lo_300m": 0.0,
+  "C5__mat_do_ngo_cut_300m": 0.0
+ },
+ "ket_thuc": "2026-12-06 23:17:56"
+}

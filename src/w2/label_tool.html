@@ -1,0 +1,70 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gán nhãn tin đăng</title>
+<style>
+:root{--bg:#fafafa;--fg:#222;--card:#fff;--mut:#666;--bd:#ddd;--acc:#1f6feb}
+@media (prefers-color-scheme:dark){:root{--bg:#161616;--fg:#e8e8e8;--card:#202020;--mut:#999;--bd:#3a3a3a;--acc:#58a6ff}}
+body{background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,sans-serif;margin:0;padding:16px;max-width:1100px;margin:auto}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:14px;margin:10px 0}
+#desc{white-space:pre-wrap;max-height:45vh;overflow:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+label{font-size:13px;color:var(--mut);display:block}
+input,select{width:100%;box-sizing:border-box;padding:6px;border:1px solid var(--bd);border-radius:6px;background:var(--bg);color:var(--fg)}
+button{padding:7px 12px;border-radius:6px;border:1px solid var(--bd);background:var(--card);color:var(--fg);cursor:pointer}
+button.p{background:var(--acc);color:#fff;border-color:var(--acc)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.mut{color:var(--mut);font-size:13px}
+</style></head><body>
+<h2>Gán nhãn tay đặc trưng từ mô tả</h2>
+<div class="card mut">Mở file CSV (bắt buộc có cột <b>id</b> và <b>description</b>; có thêm <b>name</b> thì hiện tiêu đề). Gán nhãn <b>chỉ dựa trên mô tả</b>, không nhìn cột gốc hay LLM để tránh thiên lệch. Để trống = mô tả không nói. Nếu CSV có cột <b>goi_y_*</b> (file <code>label_sample_prefill.csv</code>), form được điền sẵn gợi ý: đọc mô tả, sửa nếu sai rồi lưu; tin chưa bấm lưu thì chưa tính là đã soát. Nhãn tự lưu trong trình duyệt; bấm "Xuất CSV" để lấy file. Phím tắt: Ctrl+Enter lưu và sang tin tiếp.
+<div class="row" style="margin-top:8px"><input type="file" id="f" accept=".csv" style="width:auto"><button id="exp">Xuất CSV</button><span id="st"></span></div></div>
+<div id="main" style="display:none">
+<div class="row"><button id="prev">← Trước</button><span id="pos"></span><button id="next">Sau →</button>
+<button id="nextUn">Tin chưa gán tiếp theo</button></div>
+<div class="card"><b id="title"></b><div class="mut" id="meta"></div><div id="desc"></div></div>
+<div class="card grid" id="form"></div>
+<div class="row"><button class="p" id="save">Lưu và sang tin tiếp</button><span class="mut" id="saved"></span></div>
+</div>
+<script>
+const FIELDS=[
+ ['frontage_m','Mặt tiền (m)','num'],['road_width_m','Độ rộng đường/hẻm trước nhà (m)','num'],
+ ['floor_count','Số tầng (nhà cấp 4 = 1)','num'],['bedroom_count','Số phòng ngủ','num'],['bathroom_count','Số phòng tắm/WC','num'],
+ ['is_corner','Lô góc','bool'],['is_level4','Nhà cấp 4','bool'],
+ ['legal','Pháp lý','sel',['','so_do_so_hong','hop_dong_mua_ban','dang_cho_so','khac','khong_ro']],
+ ['is_rental','Thực ra là tin cho thuê','bool'],['note','Ghi chú','text']];
+const KEY='labels_v1';let rows=[],i=0,L={};
+try{L=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){L={}}
+function store(){try{localStorage.setItem(KEY,JSON.stringify(L))}catch(e){}}
+function parseCSV(t){const out=[];let r=[],f='',q=false;for(let k=0;k<t.length;k++){const c=t[k];
+ if(q){if(c=='"'){if(t[k+1]=='"'){f+='"';k++}else q=false}else f+=c}
+ else if(c=='"')q=true;else if(c==','){r.push(f);f=''}else if(c=='\n'||c=='\r'){if(c=='\r'&&t[k+1]=='\n')k++;r.push(f);f='';if(r.length>1||r[0]!=='')out.push(r);r=[]}else f+=c}
+ if(f!==''||r.length){r.push(f);out.push(r)}const h=out.shift().map(s=>s.replace(/^﻿/,'').trim());
+ return out.map(a=>Object.fromEntries(h.map((x,j)=>[x,a[j]??''])))}
+function esc(s){s=String(s??'');return /[",\n\r]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s}
+document.getElementById('f').onchange=e=>{const fr=new FileReader();fr.onload=()=>{rows=parseCSV(fr.result);
+ if(!rows.length||!('id' in rows[0])||!('description' in rows[0])){alert('CSV cần cột id và description');return}
+ i=0;document.getElementById('main').style.display='';show()};fr.readAsText(e.target.files[0],'utf-8')};
+function form(){const f=document.getElementById('form');f.innerHTML='';const id=rows[i].id,v=L[id]||{};
+ for(const [k,lab,t,opts] of FIELDS){const d=document.createElement('div');let h=`<label>${lab}</label>`;
+  if(t=='bool')h+=`<select data-k="${k}"><option value=""></option><option value="1">Có</option><option value="0">Không</option></select>`;
+  else if(t=='sel')h+=`<select data-k="${k}">${opts.map(o=>`<option value="${o}">${o}</option>`).join('')}</select>`;
+  else h+=`<input data-k="${k}" ${t=='num'?'inputmode="decimal"':''}>`;d.innerHTML=h;f.appendChild(d);
+  d.querySelector('[data-k]').value=v[k]??rows[i]['goi_y_'+k]??''}}
+function show(){const r=rows[i];document.getElementById('title').textContent=r.name||'';
+ document.getElementById('meta').textContent=`id ${r.id}`+(r.property_type_name?` · ${r.property_type_name}`:'');
+ document.getElementById('desc').textContent=r.description;form();
+ const n=rows.filter(x=>L[x.id]).length;document.getElementById('pos').textContent=`${i+1}/${rows.length} · đã gán ${n}`;
+ document.getElementById('saved').textContent=L[r.id]?'(đã có nhãn)':''}
+function save(){const o={};let bad='';document.querySelectorAll('#form [data-k]').forEach(el=>{let x=el.value.trim().replace(',','.');
+ const fd=FIELDS.find(f=>f[0]==el.dataset.k);if(fd[2]=='num'&&x!==''&&isNaN(+x))bad=fd[1];o[el.dataset.k]=x});
+ if(bad){alert('Không phải số: '+bad);return false}o._t=new Date().toISOString();L[rows[i].id]=o;store();return true}
+document.getElementById('save').onclick=()=>{if(save()&&i<rows.length-1)i++;show()};
+document.getElementById('prev').onclick=()=>{if(i>0)i--;show()};
+document.getElementById('next').onclick=()=>{if(i<rows.length-1)i++;show()};
+document.getElementById('nextUn').onclick=()=>{const j=rows.findIndex((x,k)=>k>i&&!L[x.id]);if(j>=0){i=j;show()}};
+document.addEventListener('keydown',e=>{if(e.ctrlKey&&e.key=='Enter')document.getElementById('save').click()});
+document.getElementById('exp').onclick=()=>{const ks=['id',...FIELDS.map(f=>f[0]),'_t'];
+ const ids=rows.length?rows.map(r=>r.id).filter(id=>L[id]):Object.keys(L);
+ const csv='﻿'+ks.join(',')+'\n'+ids.map(id=>[id,...ks.slice(1).map(k=>esc(L[id][k]))].map(esc).join(',')).join('\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='labels.csv';a.click();
+ document.getElementById('st').textContent=`Đã xuất ${ids.length} nhãn`};
+</script></body></html>

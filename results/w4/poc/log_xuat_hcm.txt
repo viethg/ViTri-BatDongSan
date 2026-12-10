@@ -1,0 +1,19 @@
+
+===== 2026-11-26 23:42:34 | xuất dữ liệu PoC TP. HCM =====
+md5 hcm_h8s_lightgbm.txt: khớp
+md5 hcm_h8s_ridge.parquet: khớp
+md5 hcm_h8s_dac_trung.parquet: khớp
+md5 hcm_du_doan.parquet: khớp
+  đã ghi data_hcm/mo_hinh.txt
+  đã ghi data_hcm/ridge.parquet
+  đã ghi data_hcm/schema.json
+df_scope_hcm: 306,567 tin; phần CV 256,354; tập khóa 50,213
+  đã ghi data_hcm/muc_gia_khu_vuc.json
+PCA: 256,354 × 768 (2 giây); bộ giải covariance_eigh; tỉ lệ phương sai 0.6448
+  đã ghi data_hcm/pca_van_ban.pkl
+  đã ghi data_hcm/danh_sach_chon.parquet (10,335 dòng)
+  đã ghi data_hcm/phan_vi_cv.csv (28 dòng)
+  đã ghi data_hcm/theo_phuong.csv (269 dòng)
+  đã ghi data_hcm/chi_so_v8.csv (1 dòng)
+  đã ghi data_hcm/khoang.json
+MANIFEST_POC.csv: 16 dòng; lib_poc.nap('hcm') nạp được. Xong.

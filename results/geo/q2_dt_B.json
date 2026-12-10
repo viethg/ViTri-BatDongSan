@@ -1,0 +1,34 @@
+{
+ "nhom": "B",
+ "bat_dau": "2026-12-06 23:20:50",
+ "giay_tinh": {
+  "daklak+phuyen": 11,
+  "dongnai+binhphuoc": 26,
+  "haiphong+haiduong": 6,
+  "hanoi": 21,
+  "hochiminh+binhduong+bariavungtau": 42,
+  "khanhhoa+ninhthuan": 3,
+  "lamdong+daknong+binhthuan": 17,
+  "quangninh": 5,
+  "tayninh+longan": 11
+ },
+ "trang_thai": "xong",
+ "giay": 156,
+ "cot": [
+  "B1__di_cho_sieu_thi_m",
+  "B2__di_truong_m",
+  "B3__di_benh_vien_m",
+  "B4__di_trung_tam_m",
+  "B6__quanh_co_trung_tam",
+  "B5__n_poi_800m_di"
+ ],
+ "ti_le_thieu": {
+  "B1__di_cho_sieu_thi_m": 0.0018,
+  "B2__di_truong_m": 0.0018,
+  "B3__di_benh_vien_m": 0.0018,
+  "B4__di_trung_tam_m": 0.0116,
+  "B6__quanh_co_trung_tam": 0.0116,
+  "B5__n_poi_800m_di": 0.0
+ },
+ "ket_thuc": "2026-12-06 23:23:25"
+}

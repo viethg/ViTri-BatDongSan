@@ -1,0 +1,17 @@
+c3, phần CV kịch bản chính (9,549 tin): G* giữa phân khu 0.1939 [0.0934; 0.3431] + trong 0.2042; phần giữa 48.7%
+  tỉnh Hà Nội: n 6,820 | MdAPE 8.90% | MdPE -0.27% | PPE10 54.8%
+  tỉnh Hồ Chí Minh: n 2,727 | MdAPE 16.54% | MdPE -1.62% | PPE10 28.3%
+  tỉnh Hưng Yên: n 2 (< 30, chỉ báo n)
+  tin quảng cáo mở bán: n 1,172 | MdAPE 12.35% | MdPE +0.20% | PPE10 42.6%
+  tin thường: n 8,377 | MdAPE 10.57% | MdPE -0.55% | PPE10 47.9%
+  thập phân vị giá đoán 1 (37–52 tr/m²): n 954 | MdAPE 15.44% | MdPE -15.18% | PPE10 28.8%
+  thập phân vị giá đoán 2 (52–59 tr/m²): n 956 | MdAPE 13.60% | MdPE -1.53% | PPE10 37.8%
+  thập phân vị giá đoán 3 (59–64 tr/m²): n 955 | MdAPE 12.21% | MdPE +7.21% | PPE10 44.2%
+  thập phân vị giá đoán 4 (64–68 tr/m²): n 955 | MdAPE 9.72% | MdPE +3.18% | PPE10 50.9%
+  thập phân vị giá đoán 5 (68–71 tr/m²): n 954 | MdAPE 6.95% | MdPE -0.40% | PPE10 66.9%
+  thập phân vị giá đoán 6 (71–76 tr/m²): n 955 | MdAPE 7.82% | MdPE +1.80% | PPE10 60.7%
+  thập phân vị giá đoán 7 (76–81 tr/m²): n 955 | MdAPE 9.33% | MdPE +1.22% | PPE10 53.2%
+  thập phân vị giá đoán 8 (81–92 tr/m²): n 955 | MdAPE 7.67% | MdPE -2.03% | PPE10 59.9%
+  thập phân vị giá đoán 9 (92–116 tr/m²): n 955 | MdAPE 14.29% | MdPE -3.89% | PPE10 35.7%
+  thập phân vị giá đoán 10 (116–163 tr/m²): n 955 | MdAPE 16.07% | MdPE +5.12% | PPE10 34.0%
+Đã lưu figures/fig_vin_thang.png, figures/fig_vin_phuong_sai.png

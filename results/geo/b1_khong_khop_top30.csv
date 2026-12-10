@@ -1,0 +1,31 @@
+﻿pl,key,kieu,diem,gia_vt1,gia_vt2,gia_vt3,gia_vt4,gia_vt5,nhieu_doan,trung_ten,ten_ocr,stt,n_tin
+I,5,khong,0.0,,,,,,False,False,,,661
+I,an thuong,khong,0.6,,,,,,False,False,,,311
+I,nguyen huu tho,mo_ho,0.846,,,,,,False,False,,,303
+I,hai trieu,khong,0.571,,,,,,False,False,,,290
+I,trung nu vuong,khong,0.692,,,,,,False,False,,,261
+I,le huu trac,khong,0.692,,,,,,False,False,,,256
+I,le van hien,mo_ho,0.842,,,,,,False,False,,,229
+I,tran van du,mo_ho,0.842,,,,,,False,False,,,209
+I,to hien thanh,khong,0.3,,,,,,False,False,,,203
+I,chau thi vinh te,khong,0.48,,,,,,False,False,,,191
+I,truong chinh,mo_ho,0.8,,,,,,False,False,,,184
+I,ba huyen thanh quan,khong,0.467,,,,,,False,False,,,164
+I,hoang van thai,mo_ho,0.957,,,,,,False,False,,,162
+I,ton duc thang,khong,0.4,,,,,,False,False,,,162
+I,le duan,khong,0.769,,,,,,False,False,,,150
+I,my khe,khong,0.0,,,,,,False,False,,,147
+I,tran bach dang,khong,0.783,,,,,,False,False,,,142
+I,binh ky,khong,0.19,,,,,,False,False,,,135
+II,14b,khong,0.4,,,,,,False,False,,,133
+I,tran duc thong,khong,0.783,,,,,,False,False,,,132
+I,nguyen tri phuong,mo_ho,0.8,,,,,,False,False,,,130
+I,le thanh nghi,khong,0.762,,,,,,False,False,,,128
+I,con dau 2,khong,0.769,,,,,,False,False,,,125
+I,khai tay,khong,0.364,,,,,,False,False,,,118
+I,luu quang vu,khong,0.632,,,,,,False,False,,,113
+I,khuc hao,khong,0.364,,,,,,False,False,,,104
+I,xuan thieu,khong,0.588,,,,,,False,False,,,103
+I,hoang binh chinh,khong,0.769,,,,,,False,False,,,99
+I,nguyen phuoc lan,mo_ho,0.963,,,,,,False,False,,,98
+I,nguyen dinh,mo_ho,0.9,,,,,,False,False,,,97

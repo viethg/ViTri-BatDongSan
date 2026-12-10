@@ -1,0 +1,26 @@
+{
+ "nhom": "B",
+ "bat_dau": "2026-12-06 23:17:30",
+ "giay_tinh": {
+  "quangninh": 6
+ },
+ "trang_thai": "xong",
+ "giay": 17,
+ "cot": [
+  "B1__di_cho_sieu_thi_m",
+  "B2__di_truong_m",
+  "B3__di_benh_vien_m",
+  "B4__di_trung_tam_m",
+  "B6__quanh_co_trung_tam",
+  "B5__n_poi_800m_di"
+ ],
+ "ti_le_thieu": {
+  "B1__di_cho_sieu_thi_m": 0.0,
+  "B2__di_truong_m": 0.0,
+  "B3__di_benh_vien_m": 0.0,
+  "B4__di_trung_tam_m": 0.0,
+  "B6__quanh_co_trung_tam": 0.0,
+  "B5__n_poi_800m_di": 0.0
+ },
+ "ket_thuc": "2026-12-06 23:17:47"
+}

@@ -1,0 +1,46 @@
+Tin giá < 1 tỷ có từ thuê/tháng, ngưỡng [0.5; 1500]: 15 tin, in 15 (seed 42)
+ 1. r58784 | Nhà | Sơn Trà / Phước Mỹ / Hồ Nghinh | 0.18 tỷ | 180 m² | 1 tr/m² | khớp «ện trạng nhà 2 tầng đang cho spa thuê 20tr/tháng. giá bán 2x tỷ, tính theo đơn»
+    tiêu đề: Nhà đất đường Hồ Nghinh (nối dài sắp quy hoạch đường lớn), khu du lịch bậc nhất biển Mỹ Khê Đà Nẵng
+    mô tả  : Chính chủ định cư nước ngoài cần bán căn nhà tâm huyết đường Hồ Nghinh nối dài, thông Trần Bạch Đằng. DTĐ 212,7m2, ngang 4,98m dài 43m. Hiện trạng nhà 2 tầng đang cho Spa
+ 2. r70114 | Biệt thự/Nhà liền kề | Cẩm Lệ / Hòa Xuân / Nguyễn Phước Lan | 0.074 tỷ | 40 m² | 1.85 tr/m² | khớp «ăng giá trị theo hạ tầng, vừa khai thác cho thuê hấp dẫn nhờ làn sóng chuyên g»
+    tiêu đề: Sun spana tower - 2 toà tháp cao tầng đầu tiên tại kđt sinh thái hoà xuân
+    mô tả  : SPANA TOWER 02 TÒA THÁP BIỂU TƯỢNG ĐẦU TIÊN TẠI KĐT SINH THÁI HÒA XUÂN Chỉ từ 700 triệu vốn ban đầu, bạn đã có thể trở thành chủ nhân căn hộ cao cấp tiên phong tại trung 
+ 3. r238 | Đất | Hòa Vang / Hòa Khương / 14G | 0.89 tỷ | 150 m² | 5.93 tr/m² | khớp «hà vườn, đầu tư homestay sinh thái hoặc cho thuê. pháp lý rõ ràng sổ riêng từn»
+    tiêu đề: Mở bán 12 lô đất nền Hòa Vang ngang 6m - 7m/lô giá 8xxtr - Sẵn sổ
+    mô tả  : Mở bán 12 lô đất nền giá chỉ từ 8xx triệu/lô Hòa Vang Đà Nẵng. Vị trí chiến lược kết nối đa chiều. Sát 2 trục huyết mạch: Nam Kỳ Khởi Nghĩa QL14G. Cách THPT Ông Ích Khiêm
+ 4. r91948 | Đất | Hòa Vang / Hòa Khương / DH8 | 0.9 tỷ | 120 m² | 7.5 tr/m² | khớp « giá cao. phù hợp để an cư, đầu tư hoặc cho thuê dài hạn. số lượng có hạn! liê»
+    tiêu đề: Chính thức mở bán 30 lô đất nền trung tâm Hòa Vang!
+    mô tả  : Giá chỉ từ 900 triệu/lô mức giá cực kỳ cạnh tranh trong khu vực! Vị trí đắc địa: Tọa lạc ngay trung tâm Hòa Vang. Gần khu sinh thái Đồng Xanh Đồng Nghệ. Liền kề khu thươn
+ 5. r25568 | Đất | Hòa Vang / Hòa Phong / Nam Kỳ Khởi Nghĩa | 0.95 tỷ | 140 m² | 6.79 tr/m² | khớp «hợp xây nhà ở, homestay, hoặc khai thác cho thuê dài hạn. tiềm năng tăng giá m»
+    tiêu đề: Cần bán lô mặt tiền Hoà Vang, giá chỉ 9xx tr
+    mô tả  : Cơ hội đầu tư sinh lời và an cư nghỉ dưỡng tại Hòa Vang - Đà Nẵng. Sở hữu lô đất tiềm năng chỉ từ 9XX triệu sổ đỏ riêng từng lô Vị trí sát KCN Công Nghệ Cao, gần các điểm
+ 6. r44279 | Đất | Hòa Vang / Hòa Khương / Nam Kỳ Khởi Nghĩa | 0.89 tỷ | 140 m² | 6.36 tr/m² | khớp «hợp xây nhà ở, homestay, hoặc khai thác cho thuê dài hạn. tiềm năng tăng giá m»
+    tiêu đề: Đất nền Hoà Vang, giá chỉ từ 8xx tr tâm điểm đầu tư mới tại Hoà Vang
+    mô tả  : Cơ hội đầu tư sinh lời và an cư nghỉ dưỡng tại Hòa Vang - Đà Nẵng. Sở hữu lô đất tiềm năng chỉ từ 8XX triệu sổ đỏ riêng từng lô vị trí sát uỷ ban xã Hoà Tiến. Thông tin l
+ 7. r11594 | Đất | Hòa Vang / Hòa Khương / 14G | 0.89 tỷ | 150 m² | 5.93 tr/m² | khớp «hà vườn, đầu tư homestay sinh thái hoặc cho thuê pháp lý rõ ràng sổ riêng từng»
+    tiêu đề: Mở bán 17 lô ĐẤT NỀN HÒA VANG ngang 6m - 7 m/lô giá 8XXTR - Sẵn sổ
+    mô tả  : MỞ BÁN 17 LÔ ĐẤT NỀN GIÁ CHỈ TỪ 8XX TRIỆU/LÔ HÒA VANG ĐÀ NẴNG Vị trí chiến lược Kết nối đa chiều Sát 2 trục huyết mạch: Nam Kỳ Khởi Nghĩa QL14G Cách THPT Ông Ích Khiêm ch
+ 8. r4463 | Đất | Sơn Trà / Phước Mỹ / Hà Bổng | 0.19 tỷ | 123.3 m² | 1.54 tr/m² | khớp «c quốc tế , 2 bước đi bộ ra biển - đang cho thuê đất 20tr/tháng - xây khách sạ»
+    tiêu đề: Bán đất đường Hà Bổng - DT 123.3m2 ngang 5m nở hậu sát Trung tâm tài chính quốc tế - Giá cực tốt
+    mô tả  : Bán lô đất đường Hà Bổng , phố khách sạn du lịch sát biển Mỹ Khê - Đường 7.5m vỉa hè 4m song song Võ Nguên Giáp - DT : 123.3m2 ngang 5m , nở hậu - Hướng Đông , view biển 
+ 9. r159618 | Đất | Hòa Vang / Hòa Sơn / Phạm Phú Tiết | 0.78 tỷ | 106 m² | 7.36 tr/m² | khớp « mặt bằng chung. + thích hợp xây nhà ở, cho thuê hoặc đầu tư chờ tăng giá. + d»
+    tiêu đề: Chính chủ cần bán gấp lô đất giá rẻ hiếm khu Phú Thượng, Hòa Khánh, dt 106m² chỉ 780 triệu
+    mô tả  : Chính chủ cần bán gấp lô đất giá rẻ hiếm còn sót lại tại tổ dân phố Phú Thượng, phường Hòa Khánh, thành phố Đà Nẵng. + Khu dân cư hiện hữu, nhà cửa xây dựng kín, an ninh 
+10. r16172 | Đất | Hòa Vang / Hòa Tiến / 605 | 0.999 tỷ | 103 m² | 9.7 tr/m² | khớp «ân holdings chuyên nhận ký gởi mua bán, cho thuê nhà, đất, căn hộ và khách sạn»
+    tiêu đề: Bán lô đất kiệt ô tô Đ. 605, Hòa Tiến, Hòa Vang, DT 5x20m5, giá chỉ 999 triệu
+    mô tả  : Bán đất kiệt đường ô tô Đ. 605, Xã Hòa Tiến, Huyện Hòa Vang, Tp. Đà Nẵng. - Diện tích: 103 m2. - Ngang: 5 m dài 20.5 m vuông vắn đẹp. - Vị trí gần đường chính Đ. 605, gần
+11. r31105 | Đất | Hòa Vang / Hòa Phong / 14B | 0.999 tỷ | 120 m² | 8.32 tr/m² | khớp «n cư hiện hữu. thích hợp đầu tư, an cư, cho thuê dài hạn. tính thanh khoản cao»
+    tiêu đề: Ra mắt 14 lô đất diện tích 120m2 tại Đường QL 14B, Gần UBND Hòa Vang, Đà Nẵng, giá tốt giai đoạn 1
+    mô tả  : Bán đất thổ cư diện tích 120m2 tại đường 14B, Hòa Phong, Hòa Vang, Đà Nẵng. + Giá bán 999 triệu VND. + Mặt tiền 6m, ngõ vào rộng 6m, thuận tiện cho xe ô tô ra vào. Biển, 
+12. r60389 | Đất | Hòa Vang / Hòa Tiến / ĐT 605 | 0.89 tỷ | 140 m² | 6.36 tr/m² | khớp «số lượng có hạn, thích hợp an cư đầu tư cho thuê lâu dài. liên hệ ngay: zalo c»
+    tiêu đề: Bán 2 lô đất đẹp Solara Thịnh Khương, Hòa Tiến
+    mô tả  : Bán 2 lô đất đẹp Solara Thịnh Khương, Hòa Tiến. Diện tích: 280m² rộng rãi, phù hợp xây biệt thự sân vườn hoặc đầu tư sinh lời. Vị trí trung tâm Hòa Tiến liền kề Nam Kỳ Kh
+13. r88902 | Đất | Hòa Vang / Hòa Phước / Quốc Lộ 1 | 0.7 tỷ | 226 m² | 3.1 tr/m² | khớp «gần kcn trảng nhật: tiềm năng khai thác cho thuê, mở cửa hàng, dịch vụ ăn uống»
+    tiêu đề: Đất đô thị gần MT Trần Phú (đường 33) - Liền Kề KCN Trảng Nhật - Giá chỉ 7xx triệu
+    mô tả  : Đất đô thị gần mặt tiền Trần Phú (đường 33) - kế cận KCN Trảng Nhật. Sở hữu ngay lô đất đẹp gần mặt tiền Trần Phú - tuyến đường trung tâm sầm uất, đặc biệt nằm ngay cạnh 
+14. r12923 | Nhà | Sơn Trà / Phước Mỹ / Phước Trường 8 | 0.156 tỷ | 92.5 m² | 1.69 tr/m² | khớp «gang 5m công năng : 7 phòng studio đang cho thuê vận hành : 32tr/ tháng lúa : »
+    tiêu đề: Sập hầm toà homestay phước trường 8 - sát biển
+    mô tả  : Hàng siêu hiếm siêu ngon gần biển Chào bán toà 5 tầng căn hộ phước trường 8 Dt : 92,5m2 ngang 5m Công năng : 7 phòng studio Đang cho thuê vận hành : 32tr/ tháng Lúa : ib 
+15. r27359 | Đất | Hòa Vang / Hòa Tiến / Quốc Lộ 14B | 0.797 tỷ | 130 m² | 6.13 tr/m² | khớp «g mát phù hợp xây ở, làm kho xưởng hoặc cho thuê. sổ đỏ pháp lý rõ ràng. trả t»
+    tiêu đề: Cơ hội đầu tư sinh lời đất đẹp Hòa Tiến, cạnh QL14B giá dưới 800tr
+    mô tả  : Chỉ 797 triệu/lô diện tích 130m² mặt tiền rộng 8m. Nằm sát QL14B gần cầu Quảng Đà kết nối giao thông thuận tiện. Đường 5m ô tô vào tận đất. Khu dân cư hiện hữu gần trường

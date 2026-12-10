@@ -1,0 +1,4 @@
+
+===== 2026-11-26 20:07 | tập khóa cc | luật che lấy từ src/w4/w4_2b_che.py (1943 ký tự mã) =====
+Tập khóa cc: 1,585 văn bản. Cổng tự động: (a) còn chữ số 0; (b) còn đơn vị rõ 0, đơn vị mơ hồ sau số 0; (c') chuỗi số bằng chữ 0
+Cổng tự động đều bằng 0. Đã lưu văn bản đã che vào cache (không vào git). Không nhúng.

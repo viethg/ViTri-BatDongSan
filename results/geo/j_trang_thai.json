@@ -1,0 +1,44 @@
+{
+ "tong": "xong",
+ "pid": 22236,
+ "lenh_chay_lai": [
+  "src/geo/j0_chay.py"
+ ],
+ "bat_dau": "2026-12-06 09:50:00",
+ "buoc": {
+  "J1": {
+   "trang_thai": "xong",
+   "bat_dau": "2026-12-06 09:50:00",
+   "lan": 1,
+   "loi": null,
+   "pid_con": 28132,
+   "ket_thuc": "2026-12-06 10:16:08"
+  },
+  "J2_hn": {
+   "trang_thai": "xong",
+   "bat_dau": "2026-12-06 10:16:08",
+   "lan": 1,
+   "loi": null,
+   "pid_con": 1772,
+   "ket_thuc": "2026-12-06 10:16:11"
+  },
+  "J2_hcm": {
+   "trang_thai": "xong",
+   "bat_dau": "2026-12-06 10:16:11",
+   "lan": 1,
+   "loi": null,
+   "pid_con": 4636,
+   "ket_thuc": "2026-12-06 10:16:15"
+  },
+  "J9": {
+   "trang_thai": "xong",
+   "bat_dau": "2026-12-06 10:16:15",
+   "lan": 1,
+   "loi": null,
+   "pid_con": 18276,
+   "ket_thuc": "2026-12-06 10:16:17"
+  }
+ },
+ "cap_nhat": "2026-12-06 10:16:17",
+ "buoc_loi": []
+}

@@ -1,0 +1,25 @@
+{
+ "nhom": "G",
+ "bat_dau": "2026-12-06 23:16:51",
+ "trang_thai": "xong",
+ "giay": 10,
+ "cot": [
+  "G1__n_poi_50m",
+  "G2__n_poi_100m",
+  "G3__dai_lon_200m_km",
+  "G3__dai_vua_200m_km",
+  "G3__dai_nho_200m_km",
+  "G4__entropy_poi_300m",
+  "G4__n_loai_poi_300m"
+ ],
+ "ti_le_thieu": {
+  "G1__n_poi_50m": 0.0,
+  "G2__n_poi_100m": 0.0,
+  "G3__dai_lon_200m_km": 0.0,
+  "G3__dai_vua_200m_km": 0.0,
+  "G3__dai_nho_200m_km": 0.0,
+  "G4__entropy_poi_300m": 0.0,
+  "G4__n_loai_poi_300m": 0.0
+ },
+ "ket_thuc": "2026-12-06 23:17:00"
+}

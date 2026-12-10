@@ -1,0 +1,34 @@
+===== 2026-12-05 22:52 | A1(a) | thử=False =====
+Từ vựng 49,598 cụm; 2.000 cụm |hệ số| lớn nhất: |hệ số| 0.187–2.018; dương 905, âm 1095; cụm có chữ số (phải 0): 0
+Khóa: OpenRouter có; DeepSeek có (không in giá trị)
+Vòng 1: còn 2000 cụm, gọi deepseek/deepseek-flash
+  lô: 100/100 cụm, 1876+1633 token, 0.0025 USD, ok
+  lô: 100/100 cụm, 1923+1610 token, 0.0025 USD, ok
+  lô: 100/100 cụm, 1887+1606 token, 0.0025 USD, ok
+  lô: 100/100 cụm, 1905+1607 token, 0.0025 USD, ok
+  lô: 100/100 cụm, 1940+1620 token, 0.0025 USD, ok
+  lô: 100/100 cụm, 1953+1611 token, 0.0025 USD, ok
+  lô: 100/100 cụm, 1945+1613 token, 0.0025 USD, ok
+  lô: 100/100 cụm, 1943+1590 token, 0.0025 USD, ok
+  lô: 100/100 cụm, 1951+1593 token, 0.0025 USD, ok
+  lô: 100/100 cụm, 1940+1620 token, 0.0025 USD, ok
+  lô: 100/100 cụm, 1962+1618 token, 0.0025 USD, ok
+  lô: 100/100 cụm, 1990+1617 token, 0.0025 USD, ok
+  lô: 100/100 cụm, 1953+1592 token, 0.0025 USD, ok
+  lô: 100/100 cụm, 1986+1647 token, 0.0026 USD, ok
+  lô: 100/100 cụm, 1983+1641 token, 0.0026 USD, ok
+  lô: 100/100 cụm, 1981+1607 token, 0.0025 USD, ok
+  lô: 100/100 cụm, 1994+1595 token, 0.0025 USD, ok
+  lô: 100/100 cụm, 2030+1608 token, 0.0025 USD, ok
+  lô: 100/100 cụm, 2002+1623 token, 0.0025 USD, ok
+  lô: 100/100 cụm, 1968+1616 token, 0.0025 USD, ok
+Chi phí LLM cộng dồn: 0.0505 USD; khong_ro: 0
+      nhom  so_cum  tong_abs_he_so  duong  am
+  cau_truc     168       54.391011     86  82
+  dia_danh     748      244.933089    384 364
+      khac     585      166.166357    228 357
+   phap_ly      43       14.009643      9  34
+  tiep_thi     148       40.000188     70  78
+tinh_trang      17        4.242854     12   5
+     vi_mo     291       89.807699    116 175
+Mẫu kiểm: 60 cụm ({'dia_danh': np.int64(15), 'khac': np.int64(13), 'vi_mo': np.int64(9), 'cau_truc': np.int64(7), 'tiep_thi': np.int64(6), 'phap_ly': np.int64(5), 'tinh_trang': np.int64(5)}). Xong A1(a).

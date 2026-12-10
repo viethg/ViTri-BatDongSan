@@ -1,0 +1,134 @@
+Phần CV 43.187 tin; sai số trong: 172.748 dòng (fold ngoài × tin học)
+
+===== Bước 2. Đầu vào của mô hình độ khó =====
+Số lần đăng theo mô tả (84.562 tin gốc trong 43.187 nhóm trùng): 1: 37.187, 2: 5.558, 3: 355, 4: 55, ≥5: 32 | mô tả của tin được giữ < 50 ký tự (gán 1): 20
+Số ô trống (0–6): 0: 4.266, 1: 5.212, 2: 4.504, 3: 14.536, 4: 9.532, 5: 3.774, 6: 1.363
+Z2 ở fold ngoài 0 (trung vị; tỉ lệ trống), tin học so với tin kiểm tra:
+   n_300m               học 98,59 (14,8% trống) | kiểm tra 79,50 (12,4% trống)
+   n_1km                học 832,73 (14,8% trống) | kiểm tra 851,00 (12,4% trống)
+   kc_gan_nhat_m        học 121,75 (14,8% trống) | kiểm tra 89,22 (12,4% trống)
+   do_phan_tan_1km      học 0,39 (16,7% trống) | kiểm tra 0,41 (12,9% trống)
+   n_cung_phuong        học 1.654,80 (0,0% trống) | kiểm tra 1.074,00 (0,0% trống)
+   xy_muc_phuong        học 0,00 (0,0% trống) | kiểm tra 0,00 (0,0% trống)
+   chieu_dai_don_vi_m   học 842,61 (0,0% trống) | kiểm tra 688,49 (0,0% trống)
+Bước 2 xong trong 14,5 giây.
+
+===== Bước 3. Mô hình độ khó và hiệu chuẩn =====
+Kiểm dừng sớm: độ phủ U0 ở mức 90% = 90,66% (phải trong [85%; 95%])
+   U1, fold ngoài 0: c = 0,9887, chặn dưới s = 0,1132, tin kiểm tra bị chặn 126; Spearman(s_chéo, |r_nhom|) tin học 0,281; 1,5 giây
+   U1, fold ngoài 1: c = 0,9469, chặn dưới s = 0,1145, tin kiểm tra bị chặn 22; Spearman(s_chéo, |r_nhom|) tin học 0,282; 1,5 giây
+   U1, fold ngoài 2: c = 0,9477, chặn dưới s = 0,1137, tin kiểm tra bị chặn 66; Spearman(s_chéo, |r_nhom|) tin học 0,265; 1,6 giây
+   U1, fold ngoài 3: c = 0,9539, chặn dưới s = 0,1103, tin kiểm tra bị chặn 32; Spearman(s_chéo, |r_nhom|) tin học 0,281; 1,6 giây
+   U1, fold ngoài 4: c = 0,9736, chặn dưới s = 0,1132, tin kiểm tra bị chặn 28; Spearman(s_chéo, |r_nhom|) tin học 0,271; 1,5 giây
+   U2, fold ngoài 0: c = 0,9887, chặn dưới s = 0,0843, tin kiểm tra bị chặn 54; Spearman(s_chéo, |r_nhom|) tin học 0,315; 5,1 giây
+   U2, fold ngoài 1: c = 0,9469, chặn dưới s = 0,0870, tin kiểm tra bị chặn 71; Spearman(s_chéo, |r_nhom|) tin học 0,336; 2,0 giây
+   U2, fold ngoài 2: c = 0,9477, chặn dưới s = 0,0877, tin kiểm tra bị chặn 128; Spearman(s_chéo, |r_nhom|) tin học 0,310; 2,0 giây
+   U2, fold ngoài 3: c = 0,9539, chặn dưới s = 0,0832, tin kiểm tra bị chặn 55; Spearman(s_chéo, |r_nhom|) tin học 0,336; 2,5 giây
+   U2, fold ngoài 4: c = 0,9736, chặn dưới s = 0,0842, tin kiểm tra bị chặn 46; Spearman(s_chéo, |r_nhom|) tin học 0,323; 2,4 giây
+Phân vị theo fold ngoài (q_dưới; q_trên):
+   T0 mức 90%: f0 -0,333; 0,337 | f1 -0,329; 0,334 | f2 -0,327; 0,331 | f3 -0,331; 0,334 | f4 -0,328; 0,329
+   T0 mức 80%: f0 -0,227; 0,231 | f1 -0,226; 0,229 | f2 -0,226; 0,229 | f3 -0,227; 0,228 | f4 -0,225; 0,225
+   U0 mức 90%: f0 -0,403; 0,470 | f1 -0,416; 0,464 | f2 -0,402; 0,445 | f3 -0,407; 0,468 | f4 -0,415; 0,460
+   U0 mức 80%: f0 -0,286; 0,324 | f1 -0,287; 0,321 | f2 -0,284; 0,313 | f3 -0,285; 0,323 | f4 -0,289; 0,318
+   U1 mức 90%: f0 -2,070; 2,277 | f1 -2,093; 2,292 | f2 -2,098; 2,219 | f3 -2,095; 2,257 | f4 -2,104; 2,264
+   U1 mức 80%: f0 -1,495; 1,658 | f1 -1,505; 1,645 | f2 -1,524; 1,633 | f3 -1,511; 1,621 | f4 -1,536; 1,625
+   U2 mức 90%: f0 -2,055; 2,314 | f1 -2,048; 2,324 | f2 -2,053; 2,239 | f3 -2,062; 2,239 | f4 -2,061; 2,310
+   U2 mức 80%: f0 -1,499; 1,698 | f1 -1,511; 1,699 | f2 -1,531; 1,680 | f3 -1,527; 1,672 | f4 -1,542; 1,710
+
+===== Bước 4. Chỉ số trên 43.187 tin kiểm tra (gộp 5 fold ngoài) =====
+Bootstrap: 1000 lần, lấy mẫu lại 2.973 nhóm đơn vị, seed 42; phân vị hiệu chuẩn giữ cố định
+T0 mức 90%: phủ 83,7% [82,3%; 85,0%] | hụt dưới 7,6% [6,9%; 8,4%] | hụt trên 8,7% [7,6%; 10,0%] | độ rộng trung vị 67,7% [67,7; 67,7] | Winkler 1,3697 [1,2844; 1,4659]
+T0 mức 80%: phủ 70,7% [69,1%; 72,3%] | hụt dưới 13,9% [12,8%; 15,0%] | hụt trên 15,5% [14,1%; 17,0%] | độ rộng trung vị 45,9% [45,9; 45,9] | Winkler 1,0384 [0,9824; 1,0987]
+U0 mức 90%: phủ 90,7% [89,6%; 91,6%] | hụt dưới 4,7% [4,2%; 5,3%] | hụt trên 4,6% [3,9%; 5,5%] | độ rộng trung vị 93,0% [93,0; 93,0] | Winkler 1,3174 [1,2565; 1,3864]
+U0 mức 80%: phủ 81,0% [79,6%; 82,3%] | hụt dưới 9,7% [8,8%; 10,5%] | hụt trên 9,4% [8,2%; 10,7%] | độ rộng trung vị 62,8% [62,8; 62,8] | Winkler 1,0089 [0,9637; 1,0578]
+U1 mức 90%: phủ 90,7% [89,7%; 91,7%] | hụt dưới 4,7% [4,2%; 5,3%] | hụt trên 4,5% [3,8%; 5,5%] | độ rộng trung vị 82,6% [81,5; 83,6] | Winkler 1,2182 [1,1623; 1,2811]
+U1 mức 80%: phủ 81,2% [79,9%; 82,4%] | hụt dưới 9,5% [8,7%; 10,3%] | hụt trên 9,3% [8,3%; 10,5%] | độ rộng trung vị 58,8% [58,1; 59,5] | Winkler 0,9546 [0,9131; 0,9983]
+U2 mức 90%: phủ 90,5% [89,6%; 91,3%] | hụt dưới 4,9% [4,3%; 5,5%] | hụt trên 4,6% [4,0%; 5,4%] | độ rộng trung vị 79,7% [77,5; 81,7] | Winkler 1,1786 [1,1308; 1,2325]
+U2 mức 80%: phủ 80,7% [79,5%; 81,9%] | hụt dưới 9,9% [9,0%; 10,9%] | hụt trên 9,4% [8,4%; 10,5%] | độ rộng trung vị 58,0% [56,5; 59,5] | Winkler 0,9353 [0,8974; 0,9753]
+
+Kiểm ở đường đã có dữ liệu giá (mô tả): phân vị U0 áp lên sai số OOF kịch bản ngẫu nhiên
+   mức 90%: phủ 94,6% [94,1%; 95,1%] | hụt dưới 3,1% | hụt trên 2,3%
+   mức 80%: phủ 88,1% [87,3%; 88,8%] | hụt dưới 6,6% | hụt trên 5,4%
+
+So theo cặp (cùng tin, cùng các lần lấy mẫu lại):
+   T0 − U0, mức 90%, điểm Winkler: 0,0522 [0,0273; 0,0798]
+   T0 − U0, mức 90%, độ phủ (điểm %): -7,00 [-7,49; -6,48]
+   T0 − U0, mức 80%, điểm Winkler: 0,0295 [0,0178; 0,0421]
+   T0 − U0, mức 80%, độ phủ (điểm %): -10,29 [-10,73; -9,85]
+   T0 so với U0, mức 90%, độ rộng trung vị tương đối (mô tả): -27,2% [-27,2%; -27,2%]
+   T0 so với U0, mức 80%, độ rộng trung vị tương đối (mô tả): -26,9% [-26,9%; -26,9%]
+   U1 − U0, mức 90%, điểm Winkler: -0,0993 [-0,1201; -0,0816]
+   U1 − U0, mức 90%, độ phủ (điểm %): 0,05 [-0,43; 0,58]
+   U1 − U0, mức 80%, điểm Winkler: -0,0543 [-0,0648; -0,0451]
+   U1 − U0, mức 80%, độ phủ (điểm %): 0,23 [-0,41; 0,88]
+   U1 so với U0, mức 90%, độ rộng trung vị tương đối (mô tả): -11,2% [-12,4%; -10,2%]
+   U1 so với U0, mức 80%, độ rộng trung vị tương đối (mô tả): -6,4% [-7,5%; -5,3%]
+   U2 − U1, mức 90%, điểm Winkler: -0,0396 [-0,0606; -0,0200]
+   U2 − U1, mức 90%, độ phủ (điểm %): -0,21 [-0,76; 0,35]
+   U2 − U1, mức 80%, điểm Winkler: -0,0192 [-0,0295; -0,0097]
+   U2 − U1, mức 80%, độ phủ (điểm %): -0,47 [-1,17; 0,21]
+   U2 so với U1, mức 90%, độ rộng trung vị tương đối (mô tả): -3,6% [-5,6%; -1,3%]
+   U2 so với U1, mức 80%, độ rộng trung vị tương đối (mô tả): -1,4% [-3,4%; 1,0%]
+
+Tương quan hạng độ khó – sai số (tin kiểm tra) và đường tự định giá:
+   U1: Spearman(s, |r|) 0,279 (n 43.187; theo fold: 0,266, 0,244, 0,308, 0,275, 0,304)
+      25% tin dễ nhất (n 10.796): MdAPE 9,20% [8,70; 9,76]
+      50% tin dễ nhất (n 21.593): MdAPE 10,63% [10,14; 11,07]
+      75% tin dễ nhất (n 32.390): MdAPE 11,85% [11,35; 12,34]
+      100% tin dễ nhất (n 43.187): MdAPE 13,38% [12,89; 13,90]
+   U2: Spearman(s, |r|) 0,330 (n 43.187; theo fold: 0,338, 0,297, 0,357, 0,301, 0,348)
+      25% tin dễ nhất (n 10.796): MdAPE 8,59% [8,11; 9,08]
+      50% tin dễ nhất (n 21.593): MdAPE 10,18% [9,74; 10,64]
+      75% tin dễ nhất (n 32.390): MdAPE 11,66% [11,19; 12,14]
+      100% tin dễ nhất (n 43.187): MdAPE 13,38% [12,89; 13,90]
+   MdAPE 100% số tin 13,3818% so với sổ kết quả 13,3818%: lệch 0,0000 điểm (< 0,05: đạt)
+   Tin kiểm tra có s trùng nhau ở chặn dưới (thứ tự giữa chúng theo thứ tự dòng): U1 32, U2 55
+
+Độ phủ theo nhóm (chỉ báo cáo):
+  5 nhóm lệch cam kết nhiều nhất (mọi biến thể, mọi mức):
+   T0 mức 80%, loại hình = Shophouse: phủ 49,3% [34,0%; 63,6%], lệch -30,7 điểm; hụt dưới 28,3%, hụt trên 22,4% (n 830 tin, 51 đơn vị)
+   T0 mức 90%, loại hình = Shophouse: phủ 62,7% [47,9%; 76,8%], lệch -27,3 điểm; hụt dưới 20,2%, hụt trên 17,1% (n 830 tin, 51 đơn vị)
+   T0 mức 80%, quận = Hòa Vang: phủ 53,3% [47,6%; 59,6%], lệch -26,7 điểm; hụt dưới 22,9%, hụt trên 23,8% (n 1.499 tin, 108 đơn vị)
+   T0 mức 90%, quận = Hòa Vang: phủ 67,9% [62,7%; 73,2%], lệch -22,1 điểm; hụt dưới 16,0%, hụt trên 16,1% (n 1.499 tin, 108 đơn vị)
+   U0 mức 80%, loại hình = Shophouse: phủ 58,3% [42,2%; 73,7%], lệch -21,7 điểm; hụt dưới 23,9%, hụt trên 17,8% (n 830 tin, 51 đơn vị)
+  T0, mức 90%: 5 nhóm lệch nhiều nhất
+   T0 mức 90%, loại hình = Shophouse: phủ 62,7% [47,9%; 76,8%], lệch -27,3 điểm; hụt dưới 20,2%, hụt trên 17,1% (n 830 tin, 51 đơn vị)
+   T0 mức 90%, quận = Hòa Vang: phủ 67,9% [62,7%; 73,2%], lệch -22,1 điểm; hụt dưới 16,0%, hụt trên 16,1% (n 1.499 tin, 108 đơn vị)
+   T0 mức 90%, vị trí = chỉ biết phường: phủ 74,6% [69,4%; 78,8%], lệch -15,4 điểm; hụt dưới 11,6%, hụt trên 13,8% (n 6.185 tin, 1.135 đơn vị)
+   T0 mức 90%, quận = Sơn Trà: phủ 81,4% [78,4%; 84,4%], lệch -8,6 điểm; hụt dưới 7,9%, hụt trên 10,6% (n 10.447 tin, 666 đơn vị)
+   T0 mức 90%, quận = Ngũ Hành Sơn: phủ 83,2% [79,8%; 86,6%], lệch -6,8 điểm; hụt dưới 8,0%, hụt trên 8,8% (n 11.532 tin, 580 đơn vị)
+  U0, mức 90%: 5 nhóm lệch nhiều nhất
+   U0 mức 90%, loại hình = Shophouse: phủ 76,6% [64,1%; 86,0%], lệch -13,4 điểm; hụt dưới 14,2%, hụt trên 9,2% (n 830 tin, 51 đơn vị)
+   U0 mức 90%, quận = Hòa Vang: phủ 78,7% [74,0%; 83,2%], lệch -11,3 điểm; hụt dưới 11,9%, hụt trên 9,4% (n 1.499 tin, 108 đơn vị)
+   U0 mức 90%, vị trí = chỉ biết phường: phủ 84,2% [79,9%; 87,5%], lệch -5,8 điểm; hụt dưới 7,6%, hụt trên 8,3% (n 6.185 tin, 1.135 đơn vị)
+   U0 mức 90%, quận = Cẩm Lệ: phủ 94,9% [92,5%; 96,6%], lệch 4,9 điểm; hụt dưới 2,5%, hụt trên 2,5% (n 4.188 tin, 407 đơn vị)
+   U0 mức 90%, quận = Liên Chiểu: phủ 92,4% [90,0%; 94,3%], lệch 2,4 điểm; hụt dưới 4,3%, hụt trên 3,3% (n 6.875 tin, 520 đơn vị)
+  U1, mức 90%: 5 nhóm lệch nhiều nhất
+   U1 mức 90%, vị trí = chỉ biết phường: phủ 82,6% [78,1%; 86,3%], lệch -7,4 điểm; hụt dưới 8,2%, hụt trên 9,2% (n 6.185 tin, 1.135 đơn vị)
+   U1 mức 90%, quận = Cẩm Lệ: phủ 93,9% [91,1%; 95,8%], lệch 3,9 điểm; hụt dưới 2,7%, hụt trên 3,4% (n 4.188 tin, 407 đơn vị)
+   U1 mức 90%, loại hình = Shophouse: phủ 93,6% [89,1%; 96,3%], lệch 3,6 điểm; hụt dưới 4,2%, hụt trên 2,2% (n 830 tin, 51 đơn vị)
+   U1 mức 90%, vị trí = biết đường: phủ 92,1% [91,2%; 92,9%], lệch 2,1 điểm; hụt dưới 4,2%, hụt trên 3,8% (n 37.002 tin, 1.925 đơn vị)
+   U1 mức 90%, quận = Thanh Khê: phủ 88,0% [86,0%; 89,7%], lệch -2,0 điểm; hụt dưới 6,7%, hụt trên 5,3% (n 3.504 tin, 307 đơn vị)
+  U2, mức 90%: 5 nhóm lệch nhiều nhất
+   U2 mức 90%, quận = Cẩm Lệ: phủ 93,1% [89,9%; 95,2%], lệch 3,1 điểm; hụt dưới 2,9%, hụt trên 4,1% (n 4.188 tin, 407 đơn vị)
+   U2 mức 90%, quận = Hòa Vang: phủ 87,1% [83,7%; 90,8%], lệch -2,9 điểm; hụt dưới 6,5%, hụt trên 6,4% (n 1.499 tin, 108 đơn vị)
+   U2 mức 90%, loại hình = Shophouse: phủ 88,4% [80,2%; 93,5%], lệch -1,6 điểm; hụt dưới 7,3%, hụt trên 4,2% (n 830 tin, 51 đơn vị)
+   U2 mức 90%, quận = Hải Châu: phủ 91,1% [90,0%; 92,2%], lệch 1,1 điểm; hụt dưới 5,3%, hụt trên 3,5% (n 5.142 tin, 472 đơn vị)
+   U2 mức 90%, quận = Liên Chiểu: phủ 90,9% [88,5%; 92,7%], lệch 0,9 điểm; hụt dưới 5,0%, hụt trên 4,2% (n 6.875 tin, 520 đơn vị)
+
+===== Luật đặt trước (đặc tả B1 mục 5) =====
+   L1: 83,7% [82,3%; 85,0%] | ngưỡng ≤ 87,0% và cận trên < 90,0% | ĐẠT
+   L2: mức 90%: 90,7% (lệch 0,7 điểm); mức 80%: 81,0% (lệch 1,0 điểm) | ngưỡng |lệch| ≤ 3 điểm ở cả hai mức | ĐẠT
+   L3 (U1 so với U0): -0,0993 [-0,1201; -0,0816] | ngưỡng cận trên < 0 | ĐẠT
+   L3 (U2 so với U1): -0,0396 [-0,0606; -0,0200] | ngưỡng cận trên < 0 | ĐẠT
+   L4: 10,18% [9,74; 10,64] | ngưỡng ≤ 10,0% | KHÔNG ĐẠT
+   L5: U2 | ngưỡng theo L3 | U2
+
+Tiêu chí dừng sớm / báo (đặc tả B1 mục 6):
+   Độ phủ U0 mức 90% 90,66% trong [85%; 95%]: có
+   Spearman của U2 0,330 ≥ 0,15
+   T0 mức 90%: chính thức 83,7% so với xem nhanh 83,4%: lệch 0,2 điểm
+   T0 mức 80%: chính thức 70,7% so với xem nhanh 70,5%: lệch 0,1 điểm
+
+Lưu W2/eval/oof_g2/b1_khoang.parquet (43.187 dòng, 22 cột).
+Xong trong 1,2 phút. Không đọc tập kiểm tra cuối.

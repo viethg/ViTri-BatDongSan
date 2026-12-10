@@ -1,0 +1,91 @@
+
+===== 2026-12-06 09:50:01 | j1_da_nang | thử=False | pid 28132 | git affab83b5b2418dc960b6ab4429ab3fb801f2c55+sua_chua_commit =====
+  kho (nhom_don_vi): {'so_don_vi': 3060, 'don_vi_khong_toa_do': 0, 'hang_khong_toa_do': 0, 'don_vi_thuoc_nhieu_nhom': 0, 'lech_chuan_tam_lon_nhat_m': 0.0, 'hang_thieu_xy_trong_don_vi_co_tam': 0}
+  kho (phuong): {'so_don_vi': 3060, 'don_vi_khong_toa_do': 0, 'hang_khong_toa_do': 0, 'don_vi_thuoc_nhieu_nhom': 0, 'lech_chuan_tam_lon_nhat_m': 0.0, 'hang_thieu_xy_trong_don_vi_co_tam': 0}
+Kiểm tương đương L3 (S2, fold 0, 8,655 hàng kiểm tra, 81 cột): lệch dự báo lớn nhất 4.44e-16 → dùng OOF cũ a0_L3 làm nền (30 giây)
+
+--- S2 khu chưa có tin (phường chưa thấy) ---
+  mô tả S2: có giá trị 100.0% hàng học, 100.0% hàng kiểm tra; trung vị lag_kc học 0.68 km, kiểm tra 0.59 km; kho ~2453 đơn vị/fold; láng giềng lấy ít nhất 10
+  kiểm rò rỉ S2: 1000 (đơn vị, nhóm) học mẫu → 0 láng giềng cùng nhóm loại trừ; đơn vị kiểm tra trong kho 0; vét cạn: lệch kc lớn nhất 8.9e-16 km, 0 lag khác ở mẫu không có khoảng cách bằng nhau ở biên (phải 0); mẫu có khoảng cách bằng nhau ở biên: 36, trong đó lag khác 31 (chọn đơn vị ngang khoảng cách là tùy ý)
+  j1_J1                        S2     R² 0.8124 MdAPE 15.67% (83 cột, 167 giây)
+    phần dư L0 lồng: 34,532 hàng học, 54 giây → j_du_L0__S2__f0.parquet
+    phần dư L0 lồng: 34,562 hàng học, 50 giây → j_du_L0__S2__f1.parquet
+    phần dư L0 lồng: 34,571 hàng học, 52 giây → j_du_L0__S2__f2.parquet
+    phần dư L0 lồng: 34,571 hàng học, 53 giây → j_du_L0__S2__f3.parquet
+    phần dư L0 lồng: 34,512 hàng học, 51 giây → j_du_L0__S2__f4.parquet
+  j1_J2                        S2     R² 0.8127 MdAPE 15.36% (83 cột, 443 giây)
+  L3: R² 0.8102 [0.7461; 0.8444] | MdAPE 15.89% [15.03; 16.94] | PPE10 33.5%
+  J1: R² 0.8124 [0.7541; 0.8448] | MdAPE 15.67% [14.87; 16.58] | PPE10 33.7%
+  J2: R² 0.8127 [0.7549; 0.8446] | MdAPE 15.36% [14.22; 16.51] | PPE10 34.8%
+  J1 − L3: ΔMdAPE -0.21 [-0.65; +0.14] điểm % (p 0.282) | ΔR² +0.0023 [-0.0038; +0.0121] | ΔPPE10 +0.26 [-0.57; +1.12]
+  J2 − L3: ΔMdAPE -0.53 [-1.18; -0.06] điểm % (p 0.0618) | ΔR² +0.0026 [-0.0029; +0.0113] | ΔPPE10 +1.29 [-0.03; +3.24]
+  (612 giây)
+
+--- S3 độ thưa 2% ---
+  mô tả S3_02: có giá trị 100.0% hàng học, 100.0% hàng kiểm tra; trung vị lag_kc học 4.67 km, kiểm tra 2.19 km; kho ~51 đơn vị/fold; láng giềng lấy ít nhất 10
+  kiểm rò rỉ S3_02: 260 (đơn vị, nhóm) học mẫu → 0 láng giềng cùng nhóm loại trừ; đơn vị kiểm tra trong kho 0; vét cạn: lệch kc lớn nhất 1.8e-15 km, 0 lag khác ở mẫu không có khoảng cách bằng nhau ở biên (phải 0); mẫu có khoảng cách bằng nhau ở biên: 3, trong đó lag khác 3 (chọn đơn vị ngang khoảng cách là tùy ý)
+  j1_J1                        S3_02  R² 0.6202 MdAPE 24.07% (83 cột, 26 giây)
+    phần dư L0 lồng: 1,538 hàng học, 6 giây → j_du_L0__S3_02__f0.parquet
+    phần dư L0 lồng: 1,869 hàng học, 8 giây → j_du_L0__S3_02__f1.parquet
+    phần dư L0 lồng: 1,693 hàng học, 7 giây → j_du_L0__S3_02__f2.parquet
+    phần dư L0 lồng: 915 hàng học, 4 giây → j_du_L0__S3_02__f3.parquet
+    phần dư L0 lồng: 1,865 hàng học, 8 giây → j_du_L0__S3_02__f4.parquet
+  j1_J2                        S3_02  R² 0.6197 MdAPE 23.99% (83 cột, 57 giây)
+  L3: R² 0.6185 [0.5775; 0.6533] | MdAPE 24.05% [22.88; 25.33] | PPE10 22.3%
+  J1: R² 0.6202 [0.5785; 0.6555] | MdAPE 24.07% [22.89; 25.31] | PPE10 22.2%
+  J2: R² 0.6197 [0.5784; 0.6545] | MdAPE 23.99% [22.82; 25.20] | PPE10 22.3%
+  J1 − L3: ΔMdAPE +0.02 [-0.17; +0.22] điểm % (p 0.811) | ΔR² +0.0017 [-0.0015; +0.0045] | ΔPPE10 -0.10 [-0.39; +0.18]
+  J2 − L3: ΔMdAPE -0.06 [-0.25; +0.12] điểm % (p 0.553) | ΔR² +0.0012 [-0.0016; +0.0040] | ΔPPE10 -0.00 [-0.27; +0.28]
+  (84 giây)
+
+--- S3 độ thưa 10% ---
+  mô tả S3_10: có giá trị 100.0% hàng học, 100.0% hàng kiểm tra; trung vị lag_kc học 0.92 km, kiểm tra 0.78 km; kho ~250 đơn vị/fold; láng giềng lấy ít nhất 10
+  kiểm rò rỉ S3_10: 1000 (đơn vị, nhóm) học mẫu → 0 láng giềng cùng nhóm loại trừ; đơn vị kiểm tra trong kho 0; vét cạn: lệch kc lớn nhất 1.8e-15 km, 0 lag khác ở mẫu không có khoảng cách bằng nhau ở biên (phải 0); mẫu có khoảng cách bằng nhau ở biên: 183, trong đó lag khác 136 (chọn đơn vị ngang khoảng cách là tùy ý)
+  j1_J1                        S3_10  R² 0.7536 MdAPE 18.65% (83 cột, 72 giây)
+    phần dư L0 lồng: 3,493 hàng học, 13 giây → j_du_L0__S3_10__f0.parquet
+    phần dư L0 lồng: 4,377 hàng học, 17 giây → j_du_L0__S3_10__f1.parquet
+    phần dư L0 lồng: 4,191 hàng học, 17 giây → j_du_L0__S3_10__f2.parquet
+    phần dư L0 lồng: 3,178 hàng học, 13 giây → j_du_L0__S3_10__f3.parquet
+    phần dư L0 lồng: 4,369 hàng học, 17 giây → j_du_L0__S3_10__f4.parquet
+  j1_J2                        S3_10  R² 0.7523 MdAPE 18.62% (83 cột, 143 giây)
+  L3: R² 0.7538 [0.7229; 0.7793] | MdAPE 18.56% [17.66; 19.45] | PPE10 29.1%
+  J1: R² 0.7536 [0.7246; 0.7782] | MdAPE 18.65% [17.80; 19.46] | PPE10 29.0%
+  J2: R² 0.7523 [0.7220; 0.7782] | MdAPE 18.62% [17.74; 19.47] | PPE10 29.0%
+  J1 − L3: ΔMdAPE +0.08 [-0.24; +0.42] điểm % (p 0.603) | ΔR² -0.0002 [-0.0052; +0.0050] | ΔPPE10 -0.09 [-0.66; +0.45]
+  J2 − L3: ΔMdAPE +0.05 [-0.15; +0.23] điểm % (p 0.596) | ΔR² -0.0015 [-0.0038; +0.0007] | ΔPPE10 -0.10 [-0.47; +0.27]
+  (217 giây)
+
+--- S1 có lịch sử giá (đơn vị chưa thấy) ---
+  mô tả S1: có giá trị 100.0% hàng học, 100.0% hàng kiểm tra; trung vị lag_kc học 0.22 km, kiểm tra 0.22 km; kho ~2461 đơn vị/fold; láng giềng lấy ít nhất 10
+  kiểm rò rỉ S1: 1000 (đơn vị, nhóm) học mẫu → 0 láng giềng cùng nhóm loại trừ; đơn vị kiểm tra trong kho 0; vét cạn: lệch kc lớn nhất 4.4e-16 km, 0 lag khác ở mẫu không có khoảng cách bằng nhau ở biên (phải 0); mẫu có khoảng cách bằng nhau ở biên: 424, trong đó lag khác 414 (chọn đơn vị ngang khoảng cách là tùy ý)
+  j1_J1                        S1     R² 0.8402 MdAPE 13.44% (83 cột, 184 giây)
+    phần dư L0 lồng: 34,567 hàng học, 50 giây → j_du_L0__S1__f0.parquet
+    phần dư L0 lồng: 34,561 hàng học, 50 giây → j_du_L0__S1__f1.parquet
+    phần dư L0 lồng: 34,491 hàng học, 51 giây → j_du_L0__S1__f2.parquet
+    phần dư L0 lồng: 34,565 hàng học, 51 giây → j_du_L0__S1__f3.parquet
+    phần dư L0 lồng: 34,564 hàng học, 51 giây → j_du_L0__S1__f4.parquet
+  j1_J2                        S1     R² 0.8398 MdAPE 13.49% (83 cột, 436 giây)
+  L3: R² 0.8401 [0.8206; 0.8570] | MdAPE 13.39% [12.90; 13.91] | PPE10 39.4%
+  J1: R² 0.8402 [0.8220; 0.8558] | MdAPE 13.44% [12.96; 13.98] | PPE10 39.3%
+  J2: R² 0.8398 [0.8220; 0.8553] | MdAPE 13.49% [12.97; 14.01] | PPE10 39.3%
+  J1 − L3: ΔMdAPE +0.06 [-0.13; +0.26] điểm % (p 0.583) | ΔR² +0.0002 [-0.0031; +0.0041] | ΔPPE10 -0.13 [-0.70; +0.43]
+  J2 − L3: ΔMdAPE +0.10 [-0.10; +0.29] điểm % (p 0.286) | ΔR² -0.0003 [-0.0035; +0.0039] | ΔPPE10 -0.04 [-0.61; +0.57]
+  (622 giây)
+
+=== Holm trên 8 phép (p của Δ MdAPE) ===
+  S2     J1 − L3: ΔMdAPE -0.21 [-0.65; +0.14] p Holm 1 | ΔR² +0.0023 [-0.0038; +0.0121] → không đạt
+  S2     J2 − L3: ΔMdAPE -0.53 [-1.18; -0.06] p Holm 0.495 | ΔR² +0.0026 [-0.0029; +0.0113] → không đạt
+  S3_02  J1 − L3: ΔMdAPE +0.02 [-0.17; +0.22] p Holm 1 | ΔR² +0.0017 [-0.0015; +0.0045] → không đạt
+  S3_02  J2 − L3: ΔMdAPE -0.06 [-0.25; +0.12] p Holm 1 | ΔR² +0.0012 [-0.0016; +0.0040] → không đạt
+  S3_10  J1 − L3: ΔMdAPE +0.08 [-0.24; +0.42] p Holm 1 | ΔR² -0.0002 [-0.0052; +0.0050] → không đạt
+  S3_10  J2 − L3: ΔMdAPE +0.05 [-0.15; +0.23] p Holm 1 | ΔR² -0.0015 [-0.0038; +0.0007] → không đạt
+  S1     J1 − L3: ΔMdAPE +0.06 [-0.13; +0.26] p Holm 1 | ΔR² +0.0002 [-0.0031; +0.0041] → không đạt
+  S1     J2 − L3: ΔMdAPE +0.10 [-0.10; +0.29] p Holm 1 | ΔR² -0.0003 [-0.0035; +0.0039] → không đạt
+Chọn: J2 — ở S2 Δ MdAPE J1 -0.214, J2 -0.526 điểm %; cách nhau 0.312 ≥ 0,1 → chọn biến thể nhỏ hơn: J2; phần 2: False — ở cả S2 và S3 2% không biến thể nào đạt (Δ MdAPE < 0, ΔR² > 0, hai KTC không chứa 0, Holm) → KHÔNG chạy phần 2
+j1_da_nang xong: 0 kịch bản lỗi
+
+===== j2_kiem_chung hn 2026-12-06 10:16:11, pid 1772 =====
+Phần 2 không chạy theo luật điểm 456: ở cả S2 và S3 2% không biến thể nào đạt (Δ MdAPE < 0, ΔR² > 0, hai KTC không chứa 0, Holm) → KHÔNG chạy phần 2
+
+===== j2_kiem_chung hcm 2026-12-06 10:16:14, pid 4636 =====
+Phần 2 không chạy theo luật điểm 456: ở cả S2 và S3 2% không biến thể nào đạt (Δ MdAPE < 0, ΔR² > 0, hai KTC không chứa 0, Holm) → KHÔNG chạy phần 2

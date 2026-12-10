@@ -1,0 +1,69 @@
+﻿hang,cot,gain,ten_de_hieu,ty_le_gain
+1,cap_duong,1099.830030709505,Cấp đường chính của đơn vị (6 = quốc lộ … 1 = đường nhỏ),0.1907714988476565
+2,ln_area,1071.1152504831553,Diện tích (ln m²),0.18579076408873385
+3,gia_doan,242.73189897835255,Giá đoán (ln giá/m²),0.04210316766524901
+4,so_o_trong,217.7265848070383,Số ô trống trong thông tin của tin rao,0.037765859962766275
+5,kc_gan_nhat_m,203.37614792585373,Khoảng cách tới tin có giá gần nhất (m),0.03527669865919994
+6,kc_song_m,180.22299498319626,Khoảng cách tới sông (m),0.03126065839244127
+7,kc_song_m_min,176.2390397489071,Khoảng cách gần nhất tới sông trong các điểm của đơn vị (m),0.03056961969540095
+8,dai_duong_250m_km,163.87109066545963,Chiều dài đường trong 250 m (km),0.028424331679580292
+9,do_phan_tan_1km,130.02165286242962,Độ phân tán giá của các tin trong 1 km,0.022552962645704396
+10,n_giao_duc_1000m,101.2313536554575,Số cơ sở giáo dục trong 1000 m,0.017559128708979268
+11,n_cung_phuong,98.56630711257458,Số tin có giá cùng phường,0.01709686189566398
+12,n_poi_500m_dolech,91.85140083730221,Độ biến thiên dọc đường của số tiện ích (500 m),0.015932124891775423
+13,n_300m,85.60275755822659,Số tin có giá trong 300 m,0.014848263739753065
+14,chieu_dai_don_vi_m,81.619953379035,Độ dài đoạn đường của đơn vị (m),0.014157424699477963
+15,n_giai_tri_1000m,80.15951961278915,Số điểm giải trí trong 1000 m,0.013904104522018618
+16,kc_benh_vien_m,77.83561715483665,Khoảng cách tới bệnh viện (m),0.01350101100511096
+17,n_cong_trinh_250m,77.25030948221684,Số công trình trong 250 m,0.013399486206846738
+18,kc_bien_m,74.8960515409708,Khoảng cách tới biển (m),0.012991127366312288
+19,la_dat,72.2534548342228,Là đất (0/1),0.012532754599139362
+20,n_ton_giao_1000m,69.8364085406065,Số cơ sở tôn giáo trong 1000 m,0.012113504777492018
+21,kc_cho_m_min,62.73094308376312,Khoảng cách gần nhất tới chợ trong các điểm của đơn vị (m),0.010881023160002626
+22,n_1km,62.34890666604042,Số tin có giá trong 1 km,0.010814756866131441
+23,dt_cong_trinh_tv_500m,50.422520875930786,Diện tích công trình trung vị trong 500 m,0.008746060404418301
+24,dai_duong_500m_km,49.990004658699036,Chiều dài đường trong 500 m (km),0.008671038114852349
+25,n_ton_giao_500m,49.63508513569832,Số cơ sở tôn giáo trong 500 m,0.008609475393811294
+26,kc_cho_m,49.5416247099638,Khoảng cách tới chợ (m),0.00859326417480247
+27,n_cong_trinh_500m,48.57861031591892,Số công trình trong 500 m,0.008426224092031413
+28,kc_bien_m_min,48.15008865296841,Khoảng cách gần nhất tới biển trong các điểm của đơn vị (m),0.008351894679624824
+29,n_tai_chinh_500m,45.26961795985699,Số điểm tài chính trong 500 m,0.007852261376143265
+30,kc_truong_m,44.94641833007336,Khoảng cách tới trường học (m),0.007796200643048847
+31,kc_truong_m_min,44.581782042980194,Khoảng cách gần nhất tới trường học trong các điểm của đơn vị (m),0.007732952496443747
+32,ti_le_dat_thuong_mai_500m,41.75906674563885,Tỉ lệ đất thương mại trong 500 m,0.007243337180387471
+33,so_diem,40.0896018743515,Số điểm lấy mẫu của đơn vị,0.006953759421209956
+34,dt_phuong_km2,37.3240362405777,Diện tích phường (km²),0.006474057025034933
+35,ti_le_dat_xanh_500m,36.95416805148125,Tỉ lệ đất cây xanh/nông nghiệp trong 500 m,0.006409901376580345
+36,kc_trung_tam_m,36.48564326763153,Khoảng cách tới trung tâm thành phố (m),0.006328633205347901
+37,kc_san_bay_m,34.52534806728363,Khoảng cách tới sân bay (m),0.00598860934428549
+38,kc_trung_tam_m_min,32.083978950977325,Khoảng cách gần nhất tới trung tâm thành phố trong các điểm của đơn vị (m),0.005565140596793953
+39,ti_le_phu_cong_trinh_250m,32.01653911173344,Tỉ lệ diện tích phủ công trình trong 250 m,0.0055534427899916585
+40,kc_mat_nuoc_m,31.66664907336235,Khoảng cách tới mặt nước (m),0.005492752460406044
+41,mat_do_dan_so,31.236112758517265,Mật độ dân số của phường,0.0054180735956742285
+42,ti_le_phu_cong_trinh_500m,30.852900058031082,Tỉ lệ diện tích phủ công trình trong 500 m,0.005351603269162008
+43,n_cho_sieu_thi_1000m,30.089521884918213,Số chợ/siêu thị trong 1000 m,0.005219191174378252
+44,ti_le_dat_dan_cu_500m,29.76636689901352,Tỉ lệ đất dân cư trong 500 m,0.005163138185007374
+45,n_du_lich_500m,29.412099108099937,Số điểm du lịch trong 500 m,0.005101688510440448
+46,kc_bai_tam_m_min,27.708679869771004,Khoảng cách gần nhất tới bãi tắm trong các điểm của đơn vị (m),0.0048062211816821045
+47,loai,27.56690001487732,Loại hình,0.004781628694962113
+48,n_tai_chinh_1000m,26.578934848308563,Số điểm tài chính trong 1000 m,0.004610260765033876
+49,n_du_lich_1000m,26.184927001595497,Số điểm du lịch trong 1000 m,0.004541917961712986
+50,n_giai_tri_500m,22.769786939024925,Số điểm giải trí trong 500 m,0.003949543348982167
+51,ti_le_phu_cong_trinh_250m_dolech,21.25202304124832,Độ biến thiên dọc đường của tỉ lệ phủ công trình (250 m),0.003686278948492105
+52,n_cua_hang_1000m,21.205436944961548,Số cửa hàng trong 1000 m,0.003678198336792172
+53,kc_bai_tam_m,19.610667020082474,Khoảng cách tới bãi tắm (m),0.003401576822202248
+54,n_giao_duc_500m,19.31305406987667,Số cơ sở giáo dục trong 500 m,0.003349954237801086
+55,n_cho_sieu_thi_500m,19.278805062174797,Số chợ/siêu thị trong 500 m,0.003344013561195705
+56,n_y_te_500m,18.975662171840668,Số cơ sở y tế trong 500 m,0.0032914317786117676
+57,n_an_uong_1000m,15.246328115463257,Số điểm ăn uống trong 1000 m,0.002644558509312356
+58,n_cua_hang_500m,14.94070789217949,Số cửa hàng trong 500 m,0.0025915470198584925
+59,n_poi_500m,14.843809977173805,Tổng số tiện ích trong 500 m,0.0025747395496451882
+60,n_an_uong_500m,13.736538022756577,Số điểm ăn uống trong 500 m,0.0023826772086670287
+61,n_y_te_1000m,11.797739028930664,Số cơ sở y tế trong 1000 m,0.0020463819815055243
+62,ti_le_dat_cong_nghiep_500m,8.697039023041725,Tỉ lệ đất công nghiệp trong 500 m,0.0015085487062868298
+63,nghi_duong_rong,3.214962989091873,Cờ: nghi độ rộng đường ghi sai,0.0005576528109285587
+64,so_lan_dang,2.8498969674110413,Số lần đăng theo mô tả,0.0004943301245226642
+65,nhieu_so_m2,2.7021630108356476,Cờ: tin có nhiều số kiểu m²,0.00046870486649220185
+66,xy_muc_phuong,0.0,"Chỉ biết phường, không biết đường (0/1)",0.0
+67,mat_tien_goc_sau_lt3,0.0,Cờ: mặt tiền gốc ghi nhỏ hơn 3 m (nghi chiều sâu),0.0
+68,dac_trung_muc_phuong,0.0,Đặc trưng OSM lấy ở mức phường (0/1),0.0

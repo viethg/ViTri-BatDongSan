@@ -1,0 +1,183 @@
+[11-27 15:17:40] ===== kiểm hồi quy PoC (điểm 407), commit f1df08c7358a132510e1ed80933734437a71f76f, PID 24400, lần khởi động 1 =====
+[11-27 15:17:40] dn_K1: bắt đầu (lần 1/3); RAM trống 3.02 GB
+[11-27 15:17:44] dn_K1: xong (5 giây); đạt 1/1 mục
+[11-27 15:17:44] dn_K2: bắt đầu (lần 1/3); RAM trống 2.61 GB
+[11-27 15:19:11] dn K2 lô 1/11 xong (86 giây)
+[11-27 15:20:24] dn K2 lô 2/11 xong (74 giây)
+[11-27 15:21:51] dn K2 lô 3/11 xong (87 giây)
+[11-27 15:23:16] dn K2 lô 4/11 xong (85 giây)
+[11-27 15:24:41] dn K2 lô 5/11 xong (85 giây)
+[11-27 15:26:02] dn K2 lô 6/11 xong (81 giây)
+[11-27 15:27:17] dn K2 lô 7/11 xong (75 giây)
+[11-27 15:28:41] dn K2 lô 8/11 xong (84 giây)
+[11-27 15:29:59] dn K2 lô 9/11 xong (78 giây)
+[11-27 15:31:15] dn K2 lô 10/11 xong (76 giây)
+[11-27 15:31:37] dn K2 lô 11/11 xong (22 giây)
+[11-27 15:31:47] dn_K2: xong (843 giây); đạt 46/46 mục
+[11-27 15:31:47] dn_K4: bắt đầu (lần 1/3); RAM trống 2.93 GB
+[11-27 15:31:47] dn_K4: xong (0 giây); đạt 1/1 mục
+[11-27 15:31:47] dn_K0a: bắt đầu (lần 1/3); RAM trống 2.92 GB
+[11-27 15:31:47] dn K0a: 50 tin {'loai': {'Đất': 18, 'Nhà': 18, 'Biệt thự/Nhà liền kề': 9, 'Shophouse': 5}, 'chi_biet_phuong': 19, 'thieu_mat_tien': 13}
+[11-27 15:31:49] dn_K0a lô 1/5 xong (2 giây)
+[11-27 15:31:51] dn_K0a lô 2/5 xong (2 giây)
+[11-27 15:31:53] dn_K0a lô 3/5 xong (2 giây)
+[11-27 15:31:55] dn_K0a lô 4/5 xong (2 giây)
+[11-27 15:31:57] dn_K0a lô 5/5 xong (2 giây)
+[11-27 15:31:57] dn_K0a: xong (10 giây); đạt 1/1 mục
+[11-27 15:31:57] dn_K0b50: bắt đầu (lần 1/3); RAM trống 2.89 GB
+[11-27 15:31:57] dn K0b: 50 tin {'loai': {'Đất': 18, 'Nhà': 18, 'Biệt thự/Nhà liền kề': 9, 'Shophouse': 5}, 'chi_biet_phuong': 19, 'thieu_mat_tien': 13}
+[11-27 15:32:13] nạp mô hình nhúng 15 giây (md5 snapshot khớp)
+[11-27 15:32:17] dn_K0b lô 1/5 xong (19 giây)
+[11-27 15:32:21] dn_K0b lô 2/5 xong (4 giây)
+[11-27 15:32:25] dn_K0b lô 3/5 xong (4 giây)
+[11-27 15:32:28] dn_K0b lô 4/5 xong (4 giây)
+[11-27 15:32:32] dn_K0b lô 5/5 xong (4 giây)
+[11-27 15:32:32] dn_K0b50: xong (35 giây); đạt 3/3 mục
+[11-27 15:32:32] don_dn: bắt đầu (lần 1/3); RAM trống 2.22 GB
+[11-27 15:32:33] don_dn: xong (0 giây); đạt 0/0 mục
+[11-27 15:32:33] dn_TB: bắt đầu (lần 1/3); RAM trống 2.28 GB
+[11-27 15:33:20] dn_TB lô 1/17 xong (47 giây)
+[11-27 15:34:10] dn_TB lô 2/17 xong (50 giây)
+[11-27 15:35:03] dn_TB lô 3/17 xong (53 giây)
+[11-27 15:35:51] dn_TB lô 4/17 xong (48 giây)
+[11-27 15:36:40] dn_TB lô 5/17 xong (49 giây)
+[11-27 15:37:34] dn_TB lô 6/17 xong (54 giây)
+[11-27 15:38:26] dn_TB lô 7/17 xong (53 giây)
+[11-27 15:39:23] dn_TB lô 8/17 xong (57 giây)
+[11-27 15:40:21] dn_TB lô 9/17 xong (58 giây)
+[11-27 15:41:17] dn_TB lô 10/17 xong (55 giây)
+[11-27 15:42:11] dn_TB lô 11/17 xong (55 giây)
+[11-27 15:43:06] dn_TB lô 12/17 xong (55 giây)
+[11-27 15:44:01] dn_TB lô 13/17 xong (56 giây)
+[11-27 15:45:19] dn_TB lô 14/17 xong (77 giây)
+[11-27 15:45:19] NGHỈ: dn_TB lô 15/17: RAM trống 0.91 GB < 1.5 GB; nghỉ 60 giây
+[11-27 15:46:19] NGHỈ: dn_TB lô 15/17: RAM trống 1.28 GB < 1.5 GB; nghỉ 60 giây
+[11-27 15:48:01] dn_TB lô 15/17 xong (42 giây)
+[11-27 15:49:01] dn_TB lô 16/17 xong (60 giây)
+[11-27 15:49:38] dn_TB lô 17/17 xong (37 giây)
+[11-27 15:49:38] dn_TB: xong (1026 giây); đạt 1/1 mục
+[11-27 15:49:38] hcm_K1: bắt đầu (lần 1/3); RAM trống 2.64 GB
+[11-27 15:49:45] hcm_K1: xong (7 giây); đạt 1/1 mục
+[11-27 15:49:45] hcm_K2: bắt đầu (lần 1/3); RAM trống 2.28 GB
+[11-27 15:53:12] hcm K2 lô 1/8 xong (207 giây)
+[11-27 15:56:42] hcm K2 lô 2/8 xong (210 giây)
+[11-27 16:00:06] hcm K2 lô 3/8 xong (204 giây)
+[11-27 16:03:28] hcm K2 lô 4/8 xong (202 giây)
+[11-27 16:04:45] DỪNG THEO YÊU CẦU NGƯỜI DÙNG (chuyển sang kiểm hồi quy rút gọn, điểm 408): dừng giữa bước hcm_K2 (xong lô 4/8); điểm lưu và log giữ nguyên
+[11-27 16:07:25] ===== kiểm hồi quy PoC (RÚT GỌN, điểm 408), commit a633573298c20ebe4bd4c1fb33625cc83cd4eb10, PID 32020, lần khởi động 1 =====
+[11-27 16:07:25] hcm_K4: bắt đầu (lần 1/3); RAM trống 3.03 GB
+[11-27 16:07:29] hcm_K4: xong (5 giây); đạt 1/1 mục
+[11-27 16:07:29] hcm_K0a: bắt đầu (lần 1/3); RAM trống 2.81 GB
+[11-27 16:07:32] hcm_K0a lô 1/5 xong (2 giây)
+[11-27 16:07:34] hcm_K0a lô 2/5 xong (2 giây)
+[11-27 16:07:36] hcm_K0a lô 3/5 xong (2 giây)
+[11-27 16:07:38] hcm_K0a lô 4/5 xong (2 giây)
+[11-27 16:07:39] hcm_K0a lô 5/5 xong (2 giây)
+[11-27 16:07:39] hcm_K0a: xong (10 giây); đạt 1/1 mục
+[11-27 16:07:39] hcm_M5000: bắt đầu (lần 1/3); RAM trống 2.59 GB
+[11-27 16:08:20] hcm_M5000 lô 1/10 xong (41 giây)
+[11-27 16:09:01] hcm_M5000 lô 2/10 xong (41 giây)
+[11-27 16:09:42] hcm_M5000 lô 3/10 xong (41 giây)
+[11-27 16:10:24] hcm_M5000 lô 4/10 xong (41 giây)
+[11-27 16:11:06] hcm_M5000 lô 5/10 xong (42 giây)
+[11-27 16:11:51] hcm_M5000 lô 6/10 xong (45 giây)
+[11-27 16:12:32] hcm_M5000 lô 7/10 xong (41 giây)
+[11-27 16:13:12] hcm_M5000 lô 8/10 xong (40 giây)
+[11-27 16:13:53] hcm_M5000 lô 9/10 xong (40 giây)
+[11-27 16:14:34] hcm_M5000 lô 10/10 xong (41 giây)
+[11-27 16:14:34] hcm_M5000: xong (414 giây); đạt 1/1 mục
+[11-27 16:14:34] hn_K1: bắt đầu (lần 1/3); RAM trống 3.56 GB
+[11-27 16:14:39] hn_K1: xong (5 giây); đạt 1/1 mục
+[11-27 16:14:39] hn_K4: bắt đầu (lần 1/3); RAM trống 2.69 GB
+[11-27 16:14:40] hn_K4: xong (1 giây); đạt 1/1 mục
+[11-27 16:14:40] hn_K0a: bắt đầu (lần 1/3); RAM trống 3.33 GB
+[11-27 16:14:41] hn_K0a lô 1/5 xong (1 giây)
+[11-27 16:14:43] hn_K0a lô 2/5 xong (1 giây)
+[11-27 16:14:44] hn_K0a lô 3/5 xong (1 giây)
+[11-27 16:14:46] hn_K0a lô 4/5 xong (1 giây)
+[11-27 16:14:47] hn_K0a lô 5/5 xong (1 giây)
+[11-27 16:14:47] hn_K0a: xong (7 giây); đạt 1/1 mục
+[11-27 16:14:47] hn_M5000: bắt đầu (lần 1/3); RAM trống 3.27 GB
+[11-27 16:15:19] hn_M5000 lô 1/10 xong (32 giây)
+[11-27 16:15:50] hn_M5000 lô 2/10 xong (32 giây)
+[11-27 16:16:22] hn_M5000 lô 3/10 xong (32 giây)
+[11-27 16:16:54] hn_M5000 lô 4/10 xong (32 giây)
+[11-27 16:17:27] hn_M5000 lô 5/10 xong (33 giây)
+[11-27 16:17:59] hn_M5000 lô 6/10 xong (32 giây)
+[11-27 16:18:31] hn_M5000 lô 7/10 xong (32 giây)
+[11-27 16:19:04] hn_M5000 lô 8/10 xong (33 giây)
+[11-27 16:19:37] hn_M5000 lô 9/10 xong (33 giây)
+[11-27 16:20:16] hn_M5000 lô 10/10 xong (40 giây)
+[11-27 16:20:17] hn_M5000: xong (329 giây); đạt 1/1 mục
+[11-27 16:20:17] ben_dn: bắt đầu (lần 1/3); RAM trống 2.65 GB
+[11-27 16:20:52] dn_ben lô 1/6 xong (36 giây)
+[11-27 16:21:07] dn_ben lô 2/6 xong (15 giây)
+[11-27 16:21:22] dn_ben lô 3/6 xong (14 giây)
+[11-27 16:21:35] dn_ben lô 4/6 xong (13 giây)
+[11-27 16:21:48] dn_ben lô 5/6 xong (13 giây)
+[11-27 16:22:00] dn_ben lô 6/6 xong (12 giây)
+[11-27 16:22:00] ben_dn: xong (104 giây); đạt 1/1 mục
+[11-27 16:22:00] ben_hcm: bắt đầu (lần 1/3); RAM trống 2.56 GB
+[11-27 16:22:14] hcm_ben lô 1/6 xong (14 giây)
+[11-27 16:22:27] hcm_ben lô 2/6 xong (12 giây)
+[11-27 16:22:40] hcm_ben lô 3/6 xong (14 giây)
+[11-27 16:22:54] hcm_ben lô 4/6 xong (14 giây)
+[11-27 16:23:07] hcm_ben lô 5/6 xong (13 giây)
+[11-27 16:23:19] hcm_ben lô 6/6 xong (12 giây)
+[11-27 16:23:19] ben_hcm: xong (78 giây); đạt 1/1 mục
+[11-27 16:23:19] ben_hn: bắt đầu (lần 1/3); RAM trống 2.63 GB
+[11-27 16:23:25] hn_ben lô 1/6 xong (6 giây)
+[11-27 16:23:30] hn_ben lô 2/6 xong (5 giây)
+[11-27 16:23:34] hn_ben lô 3/6 xong (5 giây)
+[11-27 16:23:39] hn_ben lô 4/6 xong (5 giây)
+[11-27 16:23:45] hn_ben lô 5/6 xong (5 giây)
+[11-27 16:23:50] hn_ben lô 6/6 xong (5 giây)
+[11-27 16:23:50] ben_hn: xong (31 giây); đạt 1/1 mục
+[11-27 16:23:50] kiem_khoang: bắt đầu (lần 1/3); RAM trống 2.43 GB
+[11-27 16:24:28] kiem_khoang (đuôi log):
+
+===== 2026-11-27 16:23:53 | kiểm khoảng 90% PoC (điểm 404) =====
+  [ĐẠT] dn một tin | khoang_90 = exp(y + q), giá đoán trong khoảng | giá 79.8, khoảng 54.9–119.3 triệu/m²; lệch 0.0e+00
+  [ĐẠT] hcm hằng số | khoang.json (md5 khớp MANIFEST khi nạp) = khoang_tp.csv | q -0.4585/+0.4531
+  [ĐẠT] hcm một tin | khoang_90 = exp(y + q), giá đoán trong khoảng | giá 154.7, khoảng 97.8–243.4 triệu/m²; lệch 0.0e+00
+  [ĐẠT] hn hằng số | khoang.json (md5 khớp MANIFEST khi nạp) = khoang_tp.csv | q -0.4165/+0.4241
+  [ĐẠT] hn một tin | khoang_90 = exp(y + q), giá đoán trong khoảng | giá 36.3, khoảng 23.9–55.4 triệu/m²; lệch 0.0e+00
+  [ĐẠT] app dn | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 3 giây
+  [ĐẠT] app dn | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app hcm | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 1 giây
+  [ĐẠT] app hcm | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app hn | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 1 giây
+  [ĐẠT] app hn | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app | màn Tra tin tập kiểm tra cuối | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app | màn Giới hạn | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app dn | màn Định giá một tin (bấm Định giá) | 3 giây
+  [ĐẠT] app dn | màn Độ tin cậy theo phường | 
+  [ĐẠT] app hcm | màn Định giá một tin (bấm Định giá) | 1 giây
+  [ĐẠT] app hcm | màn Độ tin cậy theo phường | 
+  [ĐẠT] app hn | màn Định giá một tin (bấm Định giá) | 1 giây
+  [ĐẠT] app hn | màn Độ tin cậy theo phường | 
+  [ĐẠT] app | màn Tra tin tập kiểm tra cuối | 
+  [ĐẠT] app | màn Giới hạn | 
+  [ĐẠT] app dn khoảng | màn Định giá hiện khoảng 90% và câu giải thích | 48.2 – 104.8 triệu | Khoảng 90% theo cách U0: trên tập kiểm tra cuối phủ 93,2% số tin, trên CV 90,7%. Cả hai đều đo trên đoạn đường chưa thấy
+  [ĐẠT] app hcm khoảng | màn Định giá hiện khoảng 90% và câu giải thích | 106.4 – 264.7 triệu | Khoảng 90% lấy từ phân vị phần dư ngoài fold của h8s trên phần CV (khác cách U0 của Đà Nẵng): trên tập kiểm tra cuối phủ
+  [ĐẠT] app hn khoảng | màn Định giá hiện khoảng 90% và câu giải thích | 21.1 – 49.0 triệu | Khoảng 90% lấy từ phân vị phần dư ngoài fold của hn_7e trên phần CV (khác cách U0 của Đà Nẵng): trên tập kiểm tra cuối p
+Kết quả: 16/16 mục đạt (17 giây cho app)
+C:\Users\ADMIN\miniconda3\Lib\site-packages\pyvi\ViTokenizer.py:24: VisibleDeprecationWarning: dtype(): align should be passed as Python or NumPy boolean but got `align=0`. Did you mean to pass a tuple to create a subarray type? (Deprecated NumPy 2.4)
+  model = pickle.load(fin)
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5441.47it/s]
+2026-11-27 16:24:11.447 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-27 16:24:14.007 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-27 16:24:15.418 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-27 16:24:16.914 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-27 16:24:18.087 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-27 16:24:19.362 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-27 16:24:20.408 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-27 16:24:21.871 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-27 16:24:22.758 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-27 16:24:24.214 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-27 16:24:25.555 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+
+[11-27 16:24:28] kiem_khoang: xong (38 giây); đạt 16/16 mục
+[11-27 16:24:28] Xong: 80/80 mục đạt; {'hcm_K4': 'xong', 'hcm_K0a': 'xong', 'hcm_M5000': 'xong', 'hn_K1': 'xong', 'hn_K4': 'xong', 'hn_K0a': 'xong', 'hn_M5000': 'xong', 'ben_dn': 'xong', 'ben_hcm': 'xong', 'ben_hn': 'xong', 'kiem_khoang': 'xong'}

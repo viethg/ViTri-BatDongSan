@@ -1,0 +1,26 @@
+
+===== sim2 mô tả và OSM (Đà Nẵng) 2026-12-09 12:21:17 =====
+Tin: 51,511 → 43,187 (bỏ 8,324 tin tập kiểm tra cuối)
+Che số xong (17 s)
+Tin có điểm đơn vị: 37,002; bị loại (chỉ định vị tới phường hoặc không có điểm): 6,185
+Số tin nói gần (trên 37,002): cho 6,006 (16.2%), truong 6,377 (17.2%), kenh_muong 95 (0.3%), bien 9,540 (25.8%), song 2,654 (7.2%), bien_song 11,316 (30.6%)
+Đối tượng OSM: cho 54, cho_rong 518, truong 268, kenh_muong 132, bien 46, song 59
+
+===== sim2 mô tả và OSM (Đà Nẵng) 2026-12-09 12:22:00 =====
+Tin: 51,511 → 43,187 (bỏ 8,324 tin tập kiểm tra cuối)
+Che số xong (30 s)
+Tin có điểm đơn vị: 37,002; bị loại (chỉ định vị tới phường hoặc không có điểm): 6,185
+Số tin nói gần (trên 37,002): cho 6,006 (16.2%), truong 6,377 (17.2%), kenh_muong 95 (0.3%), bien 9,540 (25.8%), song 2,654 (7.2%), bien_song 11,316 (30.6%)
+Đối tượng OSM: cho 54, cho_rong 518, truong 268, kenh_muong 132, bien 46, song 59
+      loai        osm  nguong_m  n_tin  n_noi_gan  n_don_vi_noi_gan  ti_le_khong_khop  xao_quan  xao_quan_lo  xao_quan_hi  xao_toan_bo   hieu  hieu_lo  hieu_hi  kc_trung_vi_noi_gan_m  kc_trung_vi_khong_noi_m  nguong_nguoc_m  n_osm_gan  ti_le_osm_gan_ma_khong_nhac  nguoc_xao_quan
+       cho        cho       500  37002       6006              1187             33.88     43.53        42.52        44.62        46.47  -9.64   -12.44    -7.04                 304.64                   484.73             200       7807                        73.52           82.34
+       cho   cho_rong       500  37002       6006              1187             15.13     16.30        15.62        17.01        15.41  -1.17    -3.22     0.81                 117.09                   111.90             200      24555                        83.61           84.45
+    truong     truong       500  37002       6377              1271             12.07     14.20        13.52        14.87        13.13  -2.12    -3.50    -0.89                 163.94                   191.89             200      19691                        81.08           82.79
+kenh_muong kenh_muong       500  37002         95                69             70.53     80.27        73.68        87.37        84.97  -9.74   -18.92    -1.07                2136.38                  2319.40             200       2556                        99.53           99.66
+ bien_song  bien_song       500  37002      11316              1151             32.95     40.01        39.36        40.64        47.41  -7.05    -9.13    -5.09                 375.89                   539.10             200       6447                        63.61           66.24
+ bien_song  bien_song      1000  37002      11316              1151              3.37     10.95        10.52        11.36        19.04  -7.59    -9.10    -6.10                 375.89                   539.10            1000      29956                        63.50           66.36
+      bien       bien       500  37002       9540               935             45.23     55.50        54.75        56.33        67.21 -10.27   -12.80    -7.61                 445.10                  1192.63             200       4018                        59.08           66.64
+      bien       bien      1000  37002       9540               935             13.52     27.26        26.64        27.92        44.88 -13.74   -16.45   -11.19                 445.10                  1192.63            1000      20394                        59.55           65.98
+      song       song       500  37002       2654               578             34.55     72.24        70.69        73.70        77.08 -37.68   -41.93   -32.43                 384.88                  1243.40             200       2623                        86.28           92.27
+      song       song      1000  37002       2654               578              9.38     42.33        40.92        43.75        53.75 -32.94   -37.55   -27.79                 384.88                  1243.40            1000      17112                        85.95           91.06
+sim2 xong (77 s)

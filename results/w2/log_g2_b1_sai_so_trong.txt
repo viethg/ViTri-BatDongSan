@@ -1,0 +1,51 @@
+Phần CV: 43.187 tin; fold fold_don_vi_s42: 0: 8.620, 1: 8.626, 2: 8.696, 3: 8.622, 4: 8.623
+
+1. Kiểm tái lập (fold 0, 34.567 tin học, 8.620 tin kiểm tra, 14,0 giây): lệch tuyệt đối lớn nhất 0.000e+00; trung bình 0.000e+00; số tin lệch > 1e-6: 0
+   Đạt (< 1e-6).
+
+2. r_nhom: mỗi cặp fold {k, j}, học trên 3 fold còn lại (mức giá khu vực theo kiểu đơn vị chưa thấy)
+   cặp {0, 1}: học 25.941 tin, đoán 17.246 tin, 12,5 giây
+   cặp {0, 2}: học 25.871 tin, đoán 17.316 tin, 13,1 giây
+   cặp {0, 3}: học 25.945 tin, đoán 17.242 tin, 13,0 giây
+   cặp {0, 4}: học 25.944 tin, đoán 17.243 tin, 13,0 giây
+   cặp {1, 2}: học 25.865 tin, đoán 17.322 tin, 13,6 giây
+   cặp {1, 3}: học 25.939 tin, đoán 17.248 tin, 13,7 giây
+   cặp {1, 4}: học 25.938 tin, đoán 17.249 tin, 13,2 giây
+   cặp {2, 3}: học 25.869 tin, đoán 17.318 tin, 13,7 giây
+   cặp {2, 4}: học 25.868 tin, đoán 17.319 tin, 25,4 giây
+   cặp {3, 4}: học 25.942 tin, đoán 17.245 tin, 14,4 giây
+
+3. r_thuong: trong mỗi T_k, GroupKFold(4, shuffle=True, random_state=42) theo nhóm tài sản (mức giá khu vực theo kiểu ngẫu nhiên)
+   fold ngoài 0, fold trong 0: học 25.930 tin, đoán 8.637 tin, 12,9 giây
+   fold ngoài 0, fold trong 1: học 25.929 tin, đoán 8.638 tin, 13,7 giây
+   fold ngoài 0, fold trong 2: học 25.923 tin, đoán 8.644 tin, 12,5 giây
+   fold ngoài 0, fold trong 3: học 25.919 tin, đoán 8.648 tin, 12,7 giây
+   fold ngoài 1, fold trong 0: học 25.927 tin, đoán 8.634 tin, 17,8 giây
+   fold ngoài 1, fold trong 1: học 25.927 tin, đoán 8.634 tin, 13,3 giây
+   fold ngoài 1, fold trong 2: học 25.891 tin, đoán 8.670 tin, 12,2 giây
+   fold ngoài 1, fold trong 3: học 25.938 tin, đoán 8.623 tin, 12,4 giây
+   fold ngoài 2, fold trong 0: học 25.851 tin, đoán 8.640 tin, 12,2 giây
+   fold ngoài 2, fold trong 1: học 25.880 tin, đoán 8.611 tin, 12,2 giây
+   fold ngoài 2, fold trong 2: học 25.872 tin, đoán 8.619 tin, 12,6 giây
+   fold ngoài 2, fold trong 3: học 25.870 tin, đoán 8.621 tin, 12,2 giây
+   fold ngoài 3, fold trong 0: học 25.916 tin, đoán 8.649 tin, 12,1 giây
+   fold ngoài 3, fold trong 1: học 25.909 tin, đoán 8.656 tin, 12,3 giây
+   fold ngoài 3, fold trong 2: học 25.933 tin, đoán 8.632 tin, 12,4 giây
+   fold ngoài 3, fold trong 3: học 25.937 tin, đoán 8.628 tin, 12,4 giây
+   fold ngoài 4, fold trong 0: học 25.926 tin, đoán 8.638 tin, 16,5 giây
+   fold ngoài 4, fold trong 1: học 25.916 tin, đoán 8.648 tin, 12,0 giây
+   fold ngoài 4, fold trong 2: học 25.917 tin, đoán 8.647 tin, 12,3 giây
+   fold ngoài 4, fold trong 3: học 25.933 tin, đoán 8.631 tin, 12,1 giây
+
+Đủ: 172.748 dòng (fold ngoài × tin học); mỗi dòng đúng một r_nhom và một r_thuong.
+
+Độ lệch chuẩn sai số theo fold ngoài (kỳ vọng: r_thuong hẹp hơn r_nhom; r_nhom hơi rộng hơn sai số ngoài):
+   fold ngoài 0: r_nhom 0,2993 | r_thuong 0,2432 (n 34.567 tin học) | sai số ngoài 0,2771 (n 8.620 tin kiểm tra)
+   fold ngoài 1: r_nhom 0,2940 | r_thuong 0,2404 (n 34.561 tin học) | sai số ngoài 0,2890 (n 8.626 tin kiểm tra)
+   fold ngoài 2: r_nhom 0,2934 | r_thuong 0,2434 (n 34.491 tin học) | sai số ngoài 0,2976 (n 8.696 tin kiểm tra)
+   fold ngoài 3: r_nhom 0,2961 | r_thuong 0,2422 (n 34.565 tin học) | sai số ngoài 0,2817 (n 8.622 tin kiểm tra)
+   fold ngoài 4: r_nhom 0,2935 | r_thuong 0,2384 (n 34.564 tin học) | sai số ngoài 0,2949 (n 8.623 tin kiểm tra)
+   gộp: r_nhom 0,2953 | r_thuong 0,2415 | sai số ngoài 0,2883
+Lưu W2/eval/oof_g2/b1_sai_so_trong.parquet (172.748 dòng).
+
+Xong trong 7,0 phút.

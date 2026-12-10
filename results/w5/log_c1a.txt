@@ -1,0 +1,130 @@
+===== w5 Bước 1a (4): khám phá đợt 1, phần không cần LLM (2026-12-04 15:46) =====
+  đầu vào data/processed/w5/df_cc_b0b.parquet md5 a938b43155983dedacefe74d69b996a4
+  data/processed/w5/dac_diem_regex.parquet md5 82658a3aa2d86b323c9ec2bae1118c2a; results/w5/c1a_vi_tri_du_an.csv md5 f99d7df1d04aa6fc41fe3a3b9e5a7ebf
+  Toàn bộ theo phần (chưa lọc): kham_pha 79,379; kiem_chung 68,026; giu_lai 25,404
+  Tin dùng theo phần: kham_pha 72,101; kiem_chung 0; giu_lai 0 (kiem_chung = 0, giu_lai = 0)
+  Mẫu: 72,101 tin, {'Hà Nội': 369, 'Hồ Chí Minh': 340} dự án, 633 khu
+  Phòng ngủ: {'2': 34739, '3': 23902, '1': 6801, 'thieu': 3965, '4+': 2694}; hướng ban công: {'không ghi': 40378, 'Đông Nam': 11673, 'Đông Bắc': 5094, 'Tây Bắc': 4486, 'Tây Nam': 3937, 'Nam': 2514, 'Đông': 1600, 'Bắc': 1595, 'Tây': 824}
+  Mô hình cấp căn: 29 biến kiểm soát + FE dự án (709); A3 thêm 8 biến hướng (mốc Đông Nam)
+  Bootstrap: 1000 lần, lấy mẫu lại khu trong từng tỉnh (Hà Nội 319 khu, TP. HCM 314 khu)
+
+--- L0: phân rã phương sai y (%), quận → phường → dự án → trong dự án; đã trừ phần ảo do nhóm ít tin ---
+  L0   Hà Nội       giữa quận                                    :   +26.93 [  +21.20;   +36.05] | tin 40,314, dự án 369, khu 319 | {'tho_pct': np.float64(26.95)}
+  L0   Hà Nội       giữa phường trong quận                       :    +8.72 [   +7.44;   +14.67] | tin 40,314, dự án 369, khu 319 | {'tho_pct': np.float64(8.83)}
+  L0   Hà Nội       giữa dự án trong phường                      :   +16.08 [   +8.47;   +17.00] | tin 40,314, dự án 369, khu 319 | {'tho_pct': np.float64(16.39)}
+  L0   Hà Nội       trong dự án                                  :   +48.27 [  +39.09;   +57.96] | tin 40,314, dự án 369, khu 319 | {'tho_pct': np.float64(47.83)}
+       Hà Nội: giữa dự án (gồm quận, phường) = 51.7% (ước đoán 55–75%); trong dự án 48.3% (ước đoán 25–45%)
+  L0   Hồ Chí Minh  giữa quận                                    :   +40.70 [  +28.13;   +58.15] | tin 31,787, dự án 340, khu 314 | {'tho_pct': np.float64(40.71)}
+  L0   Hồ Chí Minh  giữa phường trong quận                       :   +25.19 [  +14.82;   +35.66] | tin 31,787, dự án 340, khu 314 | {'tho_pct': np.float64(25.27)}
+  L0   Hồ Chí Minh  giữa dự án trong phường                      :   +12.06 [   +5.62;   +13.93] | tin 31,787, dự án 340, khu 314 | {'tho_pct': np.float64(12.21)}
+  L0   Hồ Chí Minh  trong dự án                                  :   +22.05 [  +17.66;   +28.75] | tin 31,787, dự án 340, khu 314 | {'tho_pct': np.float64(21.81)}
+       Hồ Chí Minh: giữa dự án (gồm quận, phường) = 78.0% (ước đoán 55–75%); trong dự án 22.0% (ước đoán 25–45%)
+
+--- Mô hình cấp căn (FE dự án + tỉnh × tháng + diện tích ngũ phân vị + phòng ngủ + quảng cáo + log(1 + độ dài mô tả) + số ưu điểm) ---
+  A3: 161 s cho 3003 lần ước
+
+--- A3: hướng ban công (so trong cùng dự án; mốc Đông Nam) ---
+  A3   Hà Nội       (Tây + Tây Nam) so với (Đông Nam + Nam)      :    +1.44 [   +0.34;    +2.50] | tin 40,314, dự án 369, khu 319 | {'so_tin_tay_taynam': 3256, 'so_tin_dongnam_nam': 10488}
+  A3   Hà Nội       Đông so với Đông Nam                         :    +0.74 [   -1.01;    +2.24] | tin 40,314, dự án 369, khu 319 | {'so_tin_nhom': 755, 'so_tin_dong_nam': 8949}
+  A3   Hà Nội       Tây so với Đông Nam                          :    +1.67 [   -0.97;    +3.94] | tin 40,314, dự án 369, khu 319 | {'so_tin_nhom': 436, 'so_tin_dong_nam': 8949}
+  A3   Hà Nội       Nam so với Đông Nam                          :    +0.53 [   -1.34;    +2.34] | tin 40,314, dự án 369, khu 319 | {'so_tin_nhom': 1539, 'so_tin_dong_nam': 8949}
+  A3   Hà Nội       Bắc so với Đông Nam                          :    +2.25 [   +0.92;    +3.70] | tin 40,314, dự án 369, khu 319 | {'so_tin_nhom': 984, 'so_tin_dong_nam': 8949}
+  A3   Hà Nội       Đông Bắc so với Đông Nam                     :    +0.16 [   -0.83;    +1.10] | tin 40,314, dự án 369, khu 319 | {'so_tin_nhom': 3633, 'so_tin_dong_nam': 8949}
+  A3   Hà Nội       Tây Nam so với Đông Nam                      :    +1.50 [   +0.41;    +2.56] | tin 40,314, dự án 369, khu 319 | {'so_tin_nhom': 2820, 'so_tin_dong_nam': 8949}
+  A3   Hà Nội       Tây Bắc so với Đông Nam                      :    +1.14 [   +0.04;    +2.40] | tin 40,314, dự án 369, khu 319 | {'so_tin_nhom': 3103, 'so_tin_dong_nam': 8949}
+  A3   Hà Nội       không ghi so với Đông Nam                    :    +1.00 [   +0.01;    +1.97] | tin 40,314, dự án 369, khu 319 | {'so_tin_nhom': 18095, 'so_tin_dong_nam': 8949}
+  A3   Hồ Chí Minh  (Tây + Tây Nam) so với (Đông Nam + Nam)      :    +1.35 [   -0.46;    +3.39] | tin 31,787, dự án 340, khu 314 | {'so_tin_tay_taynam': 1505, 'so_tin_dongnam_nam': 3699}
+  A3   Hồ Chí Minh  Đông so với Đông Nam                         :    +1.15 [   -1.17;    +4.26] | tin 31,787, dự án 340, khu 314 | {'so_tin_nhom': 845, 'so_tin_dong_nam': 2724}
+  A3   Hồ Chí Minh  Tây so với Đông Nam                          :    +3.61 [   +0.84;    +7.32] | tin 31,787, dự án 340, khu 314 | {'so_tin_nhom': 388, 'so_tin_dong_nam': 2724}
+  A3   Hồ Chí Minh  Nam so với Đông Nam                          :    +0.68 [   -0.86;    +2.94] | tin 31,787, dự án 340, khu 314 | {'so_tin_nhom': 975, 'so_tin_dong_nam': 2724}
+  A3   Hồ Chí Minh  Bắc so với Đông Nam                          :    +1.31 [   -1.69;    +4.86] | tin 31,787, dự án 340, khu 314 | {'so_tin_nhom': 611, 'so_tin_dong_nam': 2724}
+  A3   Hồ Chí Minh  Đông Bắc so với Đông Nam                     :    -0.34 [   -2.76;    +3.40] | tin 31,787, dự án 340, khu 314 | {'so_tin_nhom': 1461, 'so_tin_dong_nam': 2724}
+  A3   Hồ Chí Minh  Tây Nam so với Đông Nam                      :    +0.81 [   -1.21;    +3.27] | tin 31,787, dự án 340, khu 314 | {'so_tin_nhom': 1117, 'so_tin_dong_nam': 2724}
+  A3   Hồ Chí Minh  Tây Bắc so với Đông Nam                      :    +0.12 [   -2.09;    +3.87] | tin 31,787, dự án 340, khu 314 | {'so_tin_nhom': 1383, 'so_tin_dong_nam': 2724}
+  A3   Hồ Chí Minh  không ghi so với Đông Nam                    :    -3.66 [   -4.83;    -1.83] | tin 31,787, dự án 340, khu 314 | {'so_tin_nhom': 22283, 'so_tin_dong_nam': 2724}
+  A3   chung        (Tây + Tây Nam) so với (Đông Nam + Nam)      :    +1.64 [   +0.69;    +2.62] | tin 72,101, dự án 707, khu 633 | {'so_tin_tay_taynam': 4761, 'so_tin_dongnam_nam': 14187}
+  A3   chung        Đông so với Đông Nam                         :    +1.85 [   +0.33;    +3.52] | tin 72,101, dự án 707, khu 633 | {'so_tin_nhom': 1600, 'so_tin_dong_nam': 11673}
+  A3   chung        Tây so với Đông Nam                          :    +3.26 [   +1.40;    +5.09] | tin 72,101, dự án 707, khu 633 | {'so_tin_nhom': 824, 'so_tin_dong_nam': 11673}
+  A3   chung        Nam so với Đông Nam                          :    +1.07 [   -0.20;    +2.48] | tin 72,101, dự án 707, khu 633 | {'so_tin_nhom': 2514, 'so_tin_dong_nam': 11673}
+  A3   chung        Bắc so với Đông Nam                          :    +2.26 [   +0.78;    +3.80] | tin 72,101, dự án 707, khu 633 | {'so_tin_nhom': 1595, 'so_tin_dong_nam': 11673}
+  A3   chung        Đông Bắc so với Đông Nam                     :    +0.27 [   -0.80;    +1.46] | tin 72,101, dự án 707, khu 633 | {'so_tin_nhom': 5094, 'so_tin_dong_nam': 11673}
+  A3   chung        Tây Nam so với Đông Nam                      :    +1.53 [   +0.55;    +2.55] | tin 72,101, dự án 707, khu 633 | {'so_tin_nhom': 3937, 'so_tin_dong_nam': 11673}
+  A3   chung        Tây Bắc so với Đông Nam                      :    +1.31 [   +0.13;    +2.66] | tin 72,101, dự án 707, khu 633 | {'so_tin_nhom': 4486, 'so_tin_dong_nam': 11673}
+  A3   chung        không ghi so với Đông Nam                    :    -0.60 [   -1.42;    +0.32] | tin 72,101, dự án 707, khu 633 | {'so_tin_nhom': 40378, 'so_tin_dong_nam': 11673}
+
+--- Nhóm B: bước 1 = FE dự án từ mô hình cấp căn gộp hai tỉnh, không có biến hướng; bước 2 = hồi quy FE theo đặc trưng vị trí ---
+  Dự án có ≥ 20 tin khám phá: 483 / 709 (Hà Nội 264, TP. HCM 219); trong đó toa_do_chinh_xac = 1: 312
+  Bootstrap hai bước: 116 s cho 1001 lần (ước lại mô hình cấp căn mỗi lần)
+
+  B1   chung        dốc 0–15 km (mỗi km)                         :    -6.12 [   -7.86;    -5.08] | tin 70,769, dự án 483, khu 431
+  B1   chung        dốc > 15 km (mỗi km)                         :    +1.74 [   -0.16;   +15.35] | tin 70,769, dự án 483, khu 431
+  B2   chung        B2: metro_800m                               :    +4.06 [   -4.98;   +13.06] | tin 42,100, dự án 312, khu 289 | {'so_du_an_bien_1': 57, 'so_du_an_bien_0': 255}
+  B8   chung        B8: nuoc_cv_500m                             :    +3.35 [   -2.98;    +8.96] | tin 42,100, dự án 312, khu 289 | {'so_du_an_bien_1': 216, 'so_du_an_bien_0': 96}
+  B9   chung        B9: tien_ich_1km                             :   +43.77 [  +15.73;  +111.87] | tin 42,100, dự án 312, khu 289 | {'so_du_an_bien_1': 310, 'so_du_an_bien_0': 2}
+  B10  chung        B10: kho_chiu_500m                           :    -7.45 [  -12.30;    -3.18] | tin 42,100, dự án 312, khu 289 | {'so_du_an_bien_1': 113, 'so_du_an_bien_0': 199}
+  B9   chung        B9 (mall): mall_1km                          :    +4.86 [   -2.09;   +11.47] | tin 42,100, dự án 312, khu 289 | {'so_du_an_bien_1': 131, 'so_du_an_bien_0': 181}
+  B9   chung        B9 (trường): truong_1km                      :   +43.77 [  +15.73;  +111.87] | tin 42,100, dự án 312, khu 289 | {'so_du_an_bien_1': 310, 'so_du_an_bien_0': 2}
+  B9   chung        B9 (bệnh viện, mô tả): benh_vien_1km         :   -10.10 [  -15.38;    -2.53] | tin 42,100, dự án 312, khu 289 | {'so_du_an_bien_1': 219, 'so_du_an_bien_0': 93}
+  B10  chung        B10 (nghĩa trang): nghia_trang_500m          :    -6.29 [  -12.05;    -1.64] | tin 42,100, dự án 312, khu 289 | {'so_du_an_bien_1': 93, 'so_du_an_bien_0': 219}
+  B10  chung        B10 (khu công nghiệp): kcn_500m              :    -4.47 [  -11.71;    +4.87] | tin 42,100, dự án 312, khu 289 | {'so_du_an_bien_1': 32, 'so_du_an_bien_0': 280}
+  B10  chung        B10 (bãi rác): bai_rac_500m                  :     +nan [    +nan;     +nan] | tin 42,100, dự án 312, khu 289 | {'so_du_an_bien_1': 0, 'so_du_an_bien_0': 312}
+  B10  chung        B10 (đường sắt, mô tả): duong_sat_500m       :    -3.94 [  -14.11;    +3.44] | tin 42,100, dự án 312, khu 289 | {'so_du_an_bien_1': 34, 'so_du_an_bien_0': 278}
+  B10  chung        B10 (cao tốc, mô tả): cao_toc_500m           :    +2.39 [   -2.35;   +10.02] | tin 42,100, dự án 312, khu 289 | {'so_du_an_bien_1': 39, 'so_du_an_bien_0': 273}
+  B2   chung        B2: metro_800m (cả bốn cùng lúc)             :    +4.86 [   -4.23;   +14.07] | tin 42,100, dự án 312, khu 289 | {'so_du_an_bien_1': 57, 'so_du_an_bien_0': 255}
+  B8   chung        B8: nuoc_cv_500m (cả bốn cùng lúc)           :    +3.94 [   -2.28;    +9.70] | tin 42,100, dự án 312, khu 289 | {'so_du_an_bien_1': 216, 'so_du_an_bien_0': 96}
+  B9   chung        B9: tien_ich_1km (cả bốn cùng lúc)           :   +45.36 [  +18.02;  +112.45] | tin 42,100, dự án 312, khu 289 | {'so_du_an_bien_1': 310, 'so_du_an_bien_0': 2}
+  B10  chung        B10: kho_chiu_500m (cả bốn cùng lúc)         :    -7.79 [  -12.60;    -3.33] | tin 42,100, dự án 312, khu 289 | {'so_du_an_bien_1': 113, 'so_du_an_bien_0': 199}
+  B1   Hà Nội       dốc 0–15 km (mỗi km)                         :    -4.17 [   -5.35;    -3.37] | tin 39,693, dự án 264, khu 226
+  B1   Hà Nội       dốc > 15 km (mỗi km)                         :    -1.77 [   -2.25;    +2.52] | tin 39,693, dự án 264, khu 226
+  B2   Hà Nội       B2: metro_800m                               :    +0.17 [   -7.04;    +7.04] | tin 24,742, dự án 175, khu 156 | {'so_du_an_bien_1': 45, 'so_du_an_bien_0': 130}
+  B8   Hà Nội       B8: nuoc_cv_500m                             :    +1.74 [   -4.98;    +8.86] | tin 24,742, dự án 175, khu 156 | {'so_du_an_bien_1': 117, 'so_du_an_bien_0': 58}
+  B9   Hà Nội       B9: tien_ich_1km                             :     +nan [    +nan;     +nan] | tin 24,742, dự án 175, khu 156 | {'so_du_an_bien_1': 175, 'so_du_an_bien_0': 0}
+  B10  Hà Nội       B10: kho_chiu_500m                           :    -6.02 [  -11.55;    -1.09] | tin 24,742, dự án 175, khu 156 | {'so_du_an_bien_1': 93, 'so_du_an_bien_0': 82}
+  B9   Hà Nội       B9 (mall): mall_1km                          :    +7.47 [   +1.09;   +13.58] | tin 24,742, dự án 175, khu 156 | {'so_du_an_bien_1': 86, 'so_du_an_bien_0': 89}
+  B9   Hà Nội       B9 (trường): truong_1km                      :     +nan [    +nan;     +nan] | tin 24,742, dự án 175, khu 156 | {'so_du_an_bien_1': 175, 'so_du_an_bien_0': 0}
+  B9   Hà Nội       B9 (bệnh viện, mô tả): benh_vien_1km         :   -10.93 [  -16.59;    -3.48] | tin 24,742, dự án 175, khu 156 | {'so_du_an_bien_1': 135, 'so_du_an_bien_0': 40}
+  B10  Hà Nội       B10 (nghĩa trang): nghia_trang_500m          :    -4.89 [  -10.95;    -0.32] | tin 24,742, dự án 175, khu 156 | {'so_du_an_bien_1': 84, 'so_du_an_bien_0': 91}
+  B10  Hà Nội       B10 (khu công nghiệp): kcn_500m              :    -3.97 [  -12.70;    +3.80] | tin 24,742, dự án 175, khu 156 | {'so_du_an_bien_1': 20, 'so_du_an_bien_0': 155}
+  B10  Hà Nội       B10 (bãi rác): bai_rac_500m                  :     +nan [    +nan;     +nan] | tin 24,742, dự án 175, khu 156 | {'so_du_an_bien_1': 0, 'so_du_an_bien_0': 175}
+  B10  Hà Nội       B10 (đường sắt, mô tả): duong_sat_500m       :    -0.28 [   -9.20;    +6.83] | tin 24,742, dự án 175, khu 156 | {'so_du_an_bien_1': 25, 'so_du_an_bien_0': 150}
+  B10  Hà Nội       B10 (cao tốc, mô tả): cao_toc_500m           :    +2.97 [   -1.79;   +11.05] | tin 24,742, dự án 175, khu 156 | {'so_du_an_bien_1': 37, 'so_du_an_bien_0': 138}
+  B2   Hà Nội       B2: metro_800m (cả bốn cùng lúc)             :    +1.19 [   -6.61;    +8.11] | tin 24,742, dự án 175, khu 156 | {'so_du_an_bien_1': 45, 'so_du_an_bien_0': 130}
+  B8   Hà Nội       B8: nuoc_cv_500m (cả bốn cùng lúc)           :    +1.86 [   -4.96;    +9.35] | tin 24,742, dự án 175, khu 156 | {'so_du_an_bien_1': 117, 'so_du_an_bien_0': 58}
+  B9   Hà Nội       B9: tien_ich_1km (cả bốn cùng lúc)           :     +nan [    +nan;     +nan] | tin 24,742, dự án 175, khu 156 | {'so_du_an_bien_1': 175, 'so_du_an_bien_0': 0}
+  B10  Hà Nội       B10: kho_chiu_500m (cả bốn cùng lúc)         :    -6.11 [  -11.53;    -1.05] | tin 24,742, dự án 175, khu 156 | {'so_du_an_bien_1': 93, 'so_du_an_bien_0': 82}
+  B1   Hồ Chí Minh  dốc 0–15 km (mỗi km)                         :    -7.55 [  -11.40;    -5.94] | tin 31,076, dự án 219, khu 205
+  B1   Hồ Chí Minh  dốc > 15 km (mỗi km)                         :    +5.91 [   +2.61;   +50.09] | tin 31,076, dự án 219, khu 205
+  B2   Hồ Chí Minh  B2: metro_800m                               :   +18.72 [  -10.66;   +61.67] | tin 17,358, dự án 137, khu 133 | {'so_du_an_bien_1': 12, 'so_du_an_bien_0': 125}
+  B8   Hồ Chí Minh  B8: nuoc_cv_500m                             :    +8.46 [   -2.58;   +19.14] | tin 17,358, dự án 137, khu 133 | {'so_du_an_bien_1': 99, 'so_du_an_bien_0': 38}
+  B9   Hồ Chí Minh  B9: tien_ich_1km                             :   +26.29 [   -0.63;   +92.06] | tin 17,358, dự án 137, khu 133 | {'so_du_an_bien_1': 135, 'so_du_an_bien_0': 2}
+  B10  Hồ Chí Minh  B10: kho_chiu_500m                           :   -11.03 [  -20.97;    +1.34] | tin 17,358, dự án 137, khu 133 | {'so_du_an_bien_1': 20, 'so_du_an_bien_0': 117}
+  B9   Hồ Chí Minh  B9 (mall): mall_1km                          :    -1.97 [  -15.70;   +14.83] | tin 17,358, dự án 137, khu 133 | {'so_du_an_bien_1': 45, 'so_du_an_bien_0': 92}
+  B9   Hồ Chí Minh  B9 (trường): truong_1km                      :   +26.29 [   -0.63;   +92.06] | tin 17,358, dự án 137, khu 133 | {'so_du_an_bien_1': 135, 'so_du_an_bien_0': 2}
+  B9   Hồ Chí Minh  B9 (bệnh viện, mô tả): benh_vien_1km         :    -9.09 [  -18.34;    +5.33] | tin 17,358, dự án 137, khu 133 | {'so_du_an_bien_1': 84, 'so_du_an_bien_0': 53}
+  B10  Hồ Chí Minh  B10 (nghĩa trang): nghia_trang_500m          :   -15.79 [  -29.89;    -1.41] | tin 17,358, dự án 137, khu 133 | {'so_du_an_bien_1': 9, 'so_du_an_bien_0': 128}
+  B10  Hồ Chí Minh  B10 (khu công nghiệp): kcn_500m              :    -3.81 [  -18.80;   +13.74] | tin 17,358, dự án 137, khu 133 | {'so_du_an_bien_1': 12, 'so_du_an_bien_0': 125}
+  B10  Hồ Chí Minh  B10 (bãi rác): bai_rac_500m                  :     +nan [    +nan;     +nan] | tin 17,358, dự án 137, khu 133 | {'so_du_an_bien_1': 0, 'so_du_an_bien_0': 137}
+  B10  Hồ Chí Minh  B10 (đường sắt, mô tả): duong_sat_500m       :   -31.39 [  -43.55;   -15.69] | tin 17,358, dự án 137, khu 133 | {'so_du_an_bien_1': 9, 'so_du_an_bien_0': 128}
+  B10  Hồ Chí Minh  B10 (cao tốc, mô tả): cao_toc_500m           :    -6.59 [  -13.29;   +14.29] | tin 17,358, dự án 137, khu 133 | {'so_du_an_bien_1': 2, 'so_du_an_bien_0': 135}
+  B2   Hồ Chí Minh  B2: metro_800m (cả bốn cùng lúc)             :   +17.47 [  -13.44;   +60.41] | tin 17,358, dự án 137, khu 133 | {'so_du_an_bien_1': 12, 'so_du_an_bien_0': 125}
+  B8   Hồ Chí Minh  B8: nuoc_cv_500m (cả bốn cùng lúc)           :    +7.64 [   -3.45;   +17.23] | tin 17,358, dự án 137, khu 133 | {'so_du_an_bien_1': 99, 'so_du_an_bien_0': 38}
+  B9   Hồ Chí Minh  B9: tien_ich_1km (cả bốn cùng lúc)           :   +25.22 [   -0.05;   +90.97] | tin 17,358, dự án 137, khu 133 | {'so_du_an_bien_1': 135, 'so_du_an_bien_0': 2}
+  B10  Hồ Chí Minh  B10: kho_chiu_500m (cả bốn cùng lúc)         :   -10.99 [  -20.55;    -0.92] | tin 17,358, dự án 137, khu 133 | {'so_du_an_bien_1': 20, 'so_du_an_bien_0': 117}
+
+  Ghi results/w5/c1a_kham_pha_dot1.csv (89 dòng) md5 42fd6f7c4b4b7ce3514e3b8ffe5a0a81; script md5 fcd5394775ecf798dac7823245b116d3; tổng 331 s
+
+--- md5 mọi file ra của Bước 1a (gom lúc 2026-12-04 15:52) ---
+  f99d7df1d04aa6fc41fe3a3b9e5a7ebf  results/w5/c1a_vi_tri_du_an.csv
+  811892cb31839fefb992bd819e68babf  results/w5/c1a_mo_hinh_free.csv
+  42fd6f7c4b4b7ce3514e3b8ffe5a0a81  results/w5/c1a_kham_pha_dot1.csv
+  82658a3aa2d86b323c9ec2bae1118c2a  data/processed/w5/dac_diem_regex.parquet
+  6571a2cf01d1963139ad0a9062209b5e  cache/w5/osm_lop_vi_tri.parquet
+  b40ce1602ee678303735fc78b9e4ffde  results/w5/log_c1a_vi_tri.txt
+  186ec49efdd3f8725932005d630b71ac  results/w5/log_c1a_regex.txt
+  90972353cbc6c1ab20203a91f81feb3a  results/w5/log_c1a_thu_ket_noi.txt
+  d3f9ee2f130591a83dd09ab64d53f4d3  src/w5/c1a_vi_tri.py
+  1d0a987f14530b93875209f5960a0e62  src/w5/regex_dac_diem.py
+  b2de369ce35d93fb18a59ca59ed74c93  src/w5/c1a_regex.py
+  2fca80700b945cbc6cd4bf9c9fa17b0c  src/w5/llm_khach.py
+  8cf8f33630335d921c5f53152c78844f  src/w5/c1a_thu_ket_noi.py
+  fcd5394775ecf798dac7823245b116d3  src/w5/c1a_kham_pha_dot1.py

@@ -1,0 +1,173 @@
+
+===== sim1 SIMEX tiện ích OSM 2026-12-09 12:17:41 (pid 3472) =====
+Điểm tiện ích: 96,480; giữ cố định (sân bay IATA): 10
+Cột đổi theo p (22): n_giao_duc_500m, n_giao_duc_1000m, n_y_te_500m, n_y_te_1000m, n_cho_sieu_thi_500m, n_cho_sieu_thi_1000m, n_an_uong_500m, n_an_uong_1000m, n_tai_chinh_500m, n_tai_chinh_1000m, n_du_lich_500m, n_du_lich_1000m, n_giai_tri_500m, n_giai_tri_1000m, n_ton_giao_500m, n_ton_giao_1000m, n_cua_hang_500m, n_cua_hang_1000m, n_poi_500m, kc_truong_m, kc_benh_vien_m, kc_cho_m
+Cột giữ nguyên (8): x, y_utm, kc_song_m, kc_mat_nuoc_m, kc_trung_tam_m, kc_san_bay_m, dai_duong_250m_km, dai_duong_500m_km; vi mô hẻm: gan_hem, kc_khong_hem_m, kc_duong_lon_m, cap_khong_hem
+KIỂM p = 0 (E): lệch lớn nhất 22 cột so với q1_osm_E: 0
+KIỂM p = 0 (U): lệch lớn nhất 22 cột so với q1_osm_U: 0
+Chỉ số vẽ thưa: 38,480/38,480 tin phát triển có số khối Open Buildings trong 120 m
+Trọng số lệch: 71,982 điểm tiện ích có tin trong 1 km (w từ 0 đến 2 theo hạng, thưa → w lớn); 24,498 điểm w = 1
+[fold 42] p = 0: (B,E+) MdAPE 26.453%, (B,U) 30.630% (11 s)
+ĐIỂM DỪNG 1: (B,E+) 26.453% so với 26,45% của geo_q → lệch 0.003 điểm %; so OOF đã lưu: lệch dự đoán lớn nhất E+ 0.00e+00, U 0.00e+00
+[fold 42] bỏ hết cột tiện ích: (B,E+) 26.678%, (B,U) 30.388%
+[fold 42] ngau_nhien_p10_s42: xóa 9.9% điểm; n_poi_500m trung vị 1 (gốc 1); (B,E+) 26.478%, (B,U) 30.359% (13 s; tổng 51 s)
+[fold 42] ngau_nhien_p10_s43: xóa 10.0% điểm; n_poi_500m trung vị 1 (gốc 1); (B,E+) 26.420%, (B,U) 30.645% (13 s; tổng 64 s)
+[fold 42] ngau_nhien_p10_s44: xóa 10.1% điểm; n_poi_500m trung vị 1 (gốc 1); (B,E+) 26.529%, (B,U) 30.307% (13 s; tổng 77 s)
+[fold 42] lech_p10_s42: xóa 9.9% điểm; n_poi_500m trung vị 1 (gốc 1); (B,E+) 26.486%, (B,U) 30.503% (13 s; tổng 90 s)
+[fold 42] lech_p10_s43: xóa 10.0% điểm; n_poi_500m trung vị 1 (gốc 1); (B,E+) 26.543%, (B,U) 30.542% (13 s; tổng 103 s)
+[fold 42] lech_p10_s44: xóa 10.1% điểm; n_poi_500m trung vị 1 (gốc 1); (B,E+) 26.469%, (B,U) 30.506% (13 s; tổng 117 s)
+[fold 42] ngau_nhien_p20_s42: xóa 19.9% điểm; n_poi_500m trung vị 1 (gốc 1); (B,E+) 26.542%, (B,U) 30.588% (13 s; tổng 129 s)
+[fold 42] ngau_nhien_p20_s43: xóa 20.0% điểm; n_poi_500m trung vị 1 (gốc 1); (B,E+) 26.541%, (B,U) 30.468% (14 s; tổng 143 s)
+[fold 42] ngau_nhien_p20_s44: xóa 20.1% điểm; n_poi_500m trung vị 1 (gốc 1); (B,E+) 26.451%, (B,U) 30.432% (14 s; tổng 157 s)
+[fold 42] lech_p20_s42: xóa 20.0% điểm; n_poi_500m trung vị 1 (gốc 1); (B,E+) 26.423%, (B,U) 30.467% (13 s; tổng 170 s)
+[fold 42] lech_p20_s43: xóa 20.1% điểm; n_poi_500m trung vị 1 (gốc 1); (B,E+) 26.267%, (B,U) 30.335% (13 s; tổng 183 s)
+[fold 42] lech_p20_s44: xóa 20.1% điểm; n_poi_500m trung vị 1 (gốc 1); (B,E+) 26.514%, (B,U) 30.174% (13 s; tổng 196 s)
+[fold 42] ngau_nhien_p40_s42: xóa 39.7% điểm; n_poi_500m trung vị 0 (gốc 1); (B,E+) 26.335%, (B,U) 30.473% (13 s; tổng 209 s)
+[fold 42] ngau_nhien_p40_s43: xóa 39.9% điểm; n_poi_500m trung vị 0 (gốc 1); (B,E+) 26.424%, (B,U) 30.516% (16 s; tổng 225 s)
+[fold 42] ngau_nhien_p40_s44: xóa 39.9% điểm; n_poi_500m trung vị 0 (gốc 1); (B,E+) 26.597%, (B,U) 30.184% (17 s; tổng 242 s)
+[fold 42] lech_p40_s42: xóa 39.9% điểm; n_poi_500m trung vị 0 (gốc 1); (B,E+) 26.613%, (B,U) 30.193% (27 s; tổng 269 s)
+[fold 42] lech_p40_s43: xóa 39.9% điểm; n_poi_500m trung vị 0 (gốc 1); (B,E+) 26.499%, (B,U) 30.319% (37 s; tổng 306 s)
+[fold 42] lech_p40_s44: xóa 40.0% điểm; n_poi_500m trung vị 0 (gốc 1); (B,E+) 26.441%, (B,U) 30.118% (28 s; tổng 334 s)
+[fold 43] p = 0: (B,E+) MdAPE 26.238%, (B,U) 30.049% (18 s)
+[fold 43] bỏ hết cột tiện ích: (B,E+) 26.626%, (B,U) 30.555%
+[fold 43] ngau_nhien_p40_s43: xóa 39.9% điểm; n_poi_500m trung vị 0 (gốc 1); (B,E+) 26.171%, (B,U) 29.997% (19 s; tổng 401 s)
+[fold 43] lech_p40_s43: xóa 39.9% điểm; n_poi_500m trung vị 0 (gốc 1); (B,E+) 26.177%, (B,U) 29.987% (20 s; tổng 420 s)
+sim1 chạy mô hình xong (420 s)
+
+===== sim1 tổng hợp =====
+Δ_OSM theo p (gộp):
+fold_seed       kieu   p  n_lan_xoa  MdAPE_Ep  d_OSM  d_OSM_lo  d_OSM_hi  dR2_OSM
+       42 ngau_nhien 0.0          1    26.453 -0.225    -0.579     0.138    0.002
+       42 ngau_nhien 0.1          3    26.476 -0.202    -0.530     0.104    0.002
+       42 ngau_nhien 0.2          3    26.511 -0.167    -0.503     0.138    0.001
+       42 ngau_nhien 0.4          3    26.452 -0.226    -0.524     0.077    0.002
+       42       lech 0.0          1    26.453 -0.225    -0.579     0.138    0.002
+       42       lech 0.1          3    26.499 -0.178    -0.509     0.132    0.002
+       42       lech 0.2          3    26.401 -0.276    -0.574    -0.016    0.001
+       42       lech 0.4          3    26.518 -0.160    -0.429     0.089    0.001
+       43 ngau_nhien 0.0          1    26.238 -0.388    -0.735    -0.053    0.002
+       43 ngau_nhien 0.4          1    26.171 -0.455    -0.790    -0.174    0.002
+       43       lech 0.0          1    26.238 -0.388    -0.735    -0.053    0.002
+       43       lech 0.4          1    26.177 -0.450    -0.733    -0.192    0.001
+So cặp:
+         pham_vi fold_seed                                                    so_sanh  gia_tri     lo    hi     p
+             Gộp        42                          Δ_OSM(40%) − Δ_OSM(0), ngau_nhien   -0.001 -0.223 0.201 0.924
+             Gộp        42                       độ dốc Δ_OSM mỗi 10% xóa, ngau_nhien   -0.001 -0.056 0.051 0.932
+             Gộp        42 ngoại suy Δ_OSM tại p = −50% (bậc 1; minh họa), ngau_nhien   -0.201 -0.719 0.320 0.462
+             Gộp        42 ngoại suy Δ_OSM tại p = −50% (bậc 2; minh họa), ngau_nhien   -0.808 -2.562 1.332 0.506
+             Gộp        42                                Δ_OSM(40%) − Δ_OSM(0), lech    0.065 -0.212 0.297 0.706
+             Gộp        42                             độ dốc Δ_OSM mỗi 10% xóa, lech    0.011 -0.053 0.067 0.780
+             Gộp        42       ngoại suy Δ_OSM tại p = −50% (bậc 1; minh họa), lech   -0.285 -0.873 0.316 0.400
+             Gộp        42       ngoại suy Δ_OSM tại p = −50% (bậc 2; minh họa), lech    0.313 -1.342 2.507 0.604
+             Gộp        42                                 lệch − ngẫu nhiên, p = 10%    0.024 -0.129 0.182 0.792
+             Gộp        42                                 lệch − ngẫu nhiên, p = 20%   -0.110 -0.243 0.013 0.090
+             Gộp        42                                 lệch − ngẫu nhiên, p = 40%    0.066 -0.117 0.238 0.514
+             Gộp        43                          Δ_OSM(40%) − Δ_OSM(0), ngau_nhien   -0.067 -0.306 0.146 0.492
+             Gộp        43                                Δ_OSM(40%) − Δ_OSM(0), lech   -0.062 -0.335 0.203 0.586
+             Gộp        43                                 lệch − ngẫu nhiên, p = 40%    0.006 -0.210 0.235 0.940
+      TP. HCM cũ        42                          Δ_OSM(40%) − Δ_OSM(0), ngau_nhien   -0.326 -0.671 0.055 0.122
+      TP. HCM cũ        42                       độ dốc Δ_OSM mỗi 10% xóa, ngau_nhien   -0.074 -0.150 0.016 0.124
+      TP. HCM cũ        42 ngoại suy Δ_OSM tại p = −50% (bậc 1; minh họa), ngau_nhien    0.714 -0.031 1.233 0.070
+      TP. HCM cũ        42 ngoại suy Δ_OSM tại p = −50% (bậc 2; minh họa), ngau_nhien    2.360 -0.279 5.173 0.078
+      TP. HCM cũ        42                                Δ_OSM(40%) − Δ_OSM(0), lech   -0.156 -0.555 0.162 0.358
+      TP. HCM cũ        42                             độ dốc Δ_OSM mỗi 10% xóa, lech   -0.022 -0.106 0.049 0.570
+      TP. HCM cũ        42       ngoại suy Δ_OSM tại p = −50% (bậc 1; minh họa), lech    0.377 -0.295 0.964 0.268
+      TP. HCM cũ        42       ngoại suy Δ_OSM tại p = −50% (bậc 2; minh họa), lech    3.388  0.576 6.907 0.014
+      TP. HCM cũ        42                                 lệch − ngẫu nhiên, p = 10%   -0.102 -0.282 0.066 0.228
+      TP. HCM cũ        42                                 lệch − ngẫu nhiên, p = 20%   -0.000 -0.230 0.171 0.786
+      TP. HCM cũ        42                                 lệch − ngẫu nhiên, p = 40%    0.170 -0.125 0.340 0.336
+Ngoài TP. HCM cũ        42                          Δ_OSM(40%) − Δ_OSM(0), ngau_nhien    0.029 -0.212 0.302 0.816
+Ngoài TP. HCM cũ        42                       độ dốc Δ_OSM mỗi 10% xóa, ngau_nhien    0.014 -0.046 0.080 0.702
+Ngoài TP. HCM cũ        42 ngoại suy Δ_OSM tại p = −50% (bậc 1; minh họa), ngau_nhien   -0.475 -1.127 0.142 0.128
+Ngoài TP. HCM cũ        42 ngoại suy Δ_OSM tại p = −50% (bậc 2; minh họa), ngau_nhien   -0.812 -3.247 1.434 0.478
+Ngoài TP. HCM cũ        42                                Δ_OSM(40%) − Δ_OSM(0), lech   -0.017 -0.292 0.304 0.962
+Ngoài TP. HCM cũ        42                             độ dốc Δ_OSM mỗi 10% xóa, lech   -0.008 -0.072 0.068 0.992
+Ngoài TP. HCM cũ        42       ngoại suy Δ_OSM tại p = −50% (bậc 1; minh họa), lech   -0.363 -1.141 0.244 0.240
+Ngoài TP. HCM cũ        42       ngoại suy Δ_OSM tại p = −50% (bậc 2; minh họa), lech    0.207 -2.017 2.432 0.854
+Ngoài TP. HCM cũ        42                                 lệch − ngẫu nhiên, p = 10%    0.062 -0.117 0.258 0.572
+Ngoài TP. HCM cũ        42                                 lệch − ngẫu nhiên, p = 20%   -0.165 -0.350 0.018 0.064
+Ngoài TP. HCM cũ        42                                 lệch − ngẫu nhiên, p = 40%   -0.047 -0.234 0.202 0.836
+Số phụ E+ − U (gộp):
+fold_seed       kieu   p  MdAPE_U_p  MdAPE_Ep_p  Ep_tru_U_cung_p  Ep_tru_U_lo  Ep_tru_U_hi  giam_so_U_goc  con_giu_pct  con_giu_lo  con_giu_hi  U_p_tru_U_bo_poi
+       42 ngau_nhien 0.0     30.630      26.453           -4.177       -4.886       -3.541          4.177      100.000     100.000     100.000             0.242
+       42 ngau_nhien 0.1     30.437      26.476           -3.961       -4.589       -3.391          4.154       99.459      95.516     104.452             0.049
+       42 ngau_nhien 0.2     30.496      26.511           -3.985       -4.711       -3.416          4.119       98.611      94.833     104.281             0.108
+       42 ngau_nhien 0.4     30.391      26.452           -3.939       -4.547       -3.344          4.178      100.026      95.206     105.662             0.003
+       42       lech 0.0     30.630      26.453           -4.177       -4.886       -3.541          4.177      100.000     100.000     100.000             0.242
+       42       lech 0.1     30.517      26.499           -4.018       -4.664       -3.424          4.131       98.893      94.890     104.294             0.129
+       42       lech 0.2     30.325      26.401           -3.924       -4.592       -3.321          4.229      101.238      96.988     107.412            -0.062
+       42       lech 0.4     30.210      26.518           -3.692       -4.264       -3.124          4.112       98.451      92.878     105.213            -0.178
+       43 ngau_nhien 0.0     30.049      26.238           -3.811       -4.413       -3.190          3.811      100.000     100.000     100.000            -0.506
+       43 ngau_nhien 0.4     29.997      26.171           -3.826       -4.469       -3.266          3.878      101.769      96.219     108.521            -0.558
+       43       lech 0.0     30.049      26.238           -3.811       -4.413       -3.190          3.811      100.000     100.000     100.000            -0.506
+       43       lech 0.4     29.987      26.177           -3.810       -4.463       -3.182          3.873      101.615      94.710     109.426            -0.568
+sim1 tổng hợp xong
+
+===== sim1 tổng hợp =====
+Δ_OSM theo p (gộp):
+fold_seed       kieu   p  n_lan_xoa  MdAPE_Ep  d_OSM  d_OSM_lo  d_OSM_hi  dR2_OSM
+       42 ngau_nhien 0.0          1    26.453 -0.225    -0.579     0.138    0.002
+       42 ngau_nhien 0.1          3    26.476 -0.202    -0.530     0.104    0.002
+       42 ngau_nhien 0.2          3    26.511 -0.167    -0.503     0.138    0.001
+       42 ngau_nhien 0.4          3    26.452 -0.226    -0.524     0.077    0.002
+       42       lech 0.0          1    26.453 -0.225    -0.579     0.138    0.002
+       42       lech 0.1          3    26.499 -0.178    -0.509     0.132    0.002
+       42       lech 0.2          3    26.401 -0.276    -0.574    -0.016    0.001
+       42       lech 0.4          3    26.518 -0.160    -0.429     0.089    0.001
+       43 ngau_nhien 0.0          1    26.238 -0.388    -0.735    -0.053    0.002
+       43 ngau_nhien 0.4          1    26.171 -0.455    -0.790    -0.174    0.002
+       43       lech 0.0          1    26.238 -0.388    -0.735    -0.053    0.002
+       43       lech 0.4          1    26.177 -0.450    -0.733    -0.192    0.001
+So cặp:
+         pham_vi fold_seed                                                    so_sanh  gia_tri     lo    hi     p
+             Gộp        42                          Δ_OSM(40%) − Δ_OSM(0), ngau_nhien   -0.001 -0.223 0.201 0.924
+             Gộp        42                       độ dốc Δ_OSM mỗi 10% xóa, ngau_nhien   -0.001 -0.056 0.051 0.932
+             Gộp        42 ngoại suy Δ_OSM tại p = −50% (bậc 1; minh họa), ngau_nhien   -0.201 -0.719 0.320 0.462
+             Gộp        42 ngoại suy Δ_OSM tại p = −50% (bậc 2; minh họa), ngau_nhien   -0.808 -2.562 1.332 0.506
+             Gộp        42                                Δ_OSM(40%) − Δ_OSM(0), lech    0.065 -0.212 0.297 0.706
+             Gộp        42                             độ dốc Δ_OSM mỗi 10% xóa, lech    0.011 -0.053 0.067 0.780
+             Gộp        42       ngoại suy Δ_OSM tại p = −50% (bậc 1; minh họa), lech   -0.285 -0.873 0.316 0.400
+             Gộp        42       ngoại suy Δ_OSM tại p = −50% (bậc 2; minh họa), lech    0.313 -1.342 2.507 0.604
+             Gộp        42                                 lệch − ngẫu nhiên, p = 10%    0.024 -0.129 0.182 0.792
+             Gộp        42                                 lệch − ngẫu nhiên, p = 20%   -0.110 -0.243 0.013 0.090
+             Gộp        42                                 lệch − ngẫu nhiên, p = 40%    0.066 -0.117 0.238 0.514
+             Gộp        43                          Δ_OSM(40%) − Δ_OSM(0), ngau_nhien   -0.067 -0.306 0.146 0.492
+             Gộp        43                                Δ_OSM(40%) − Δ_OSM(0), lech   -0.062 -0.335 0.203 0.586
+             Gộp        43                                 lệch − ngẫu nhiên, p = 40%    0.006 -0.210 0.235 0.940
+      TP. HCM cũ        42                          Δ_OSM(40%) − Δ_OSM(0), ngau_nhien   -0.326 -0.671 0.055 0.122
+      TP. HCM cũ        42                       độ dốc Δ_OSM mỗi 10% xóa, ngau_nhien   -0.074 -0.150 0.016 0.124
+      TP. HCM cũ        42 ngoại suy Δ_OSM tại p = −50% (bậc 1; minh họa), ngau_nhien    0.714 -0.031 1.233 0.070
+      TP. HCM cũ        42 ngoại suy Δ_OSM tại p = −50% (bậc 2; minh họa), ngau_nhien    2.360 -0.279 5.173 0.078
+      TP. HCM cũ        42                                Δ_OSM(40%) − Δ_OSM(0), lech   -0.156 -0.555 0.162 0.358
+      TP. HCM cũ        42                             độ dốc Δ_OSM mỗi 10% xóa, lech   -0.022 -0.106 0.049 0.570
+      TP. HCM cũ        42       ngoại suy Δ_OSM tại p = −50% (bậc 1; minh họa), lech    0.377 -0.295 0.964 0.268
+      TP. HCM cũ        42       ngoại suy Δ_OSM tại p = −50% (bậc 2; minh họa), lech    3.388  0.576 6.907 0.014
+      TP. HCM cũ        42                                 lệch − ngẫu nhiên, p = 10%   -0.102 -0.282 0.066 0.228
+      TP. HCM cũ        42                                 lệch − ngẫu nhiên, p = 20%   -0.000 -0.230 0.171 0.786
+      TP. HCM cũ        42                                 lệch − ngẫu nhiên, p = 40%    0.170 -0.125 0.340 0.336
+Ngoài TP. HCM cũ        42                          Δ_OSM(40%) − Δ_OSM(0), ngau_nhien    0.029 -0.212 0.302 0.816
+Ngoài TP. HCM cũ        42                       độ dốc Δ_OSM mỗi 10% xóa, ngau_nhien    0.014 -0.046 0.080 0.702
+Ngoài TP. HCM cũ        42 ngoại suy Δ_OSM tại p = −50% (bậc 1; minh họa), ngau_nhien   -0.475 -1.127 0.142 0.128
+Ngoài TP. HCM cũ        42 ngoại suy Δ_OSM tại p = −50% (bậc 2; minh họa), ngau_nhien   -0.812 -3.247 1.434 0.478
+Ngoài TP. HCM cũ        42                                Δ_OSM(40%) − Δ_OSM(0), lech   -0.017 -0.292 0.304 0.962
+Ngoài TP. HCM cũ        42                             độ dốc Δ_OSM mỗi 10% xóa, lech   -0.008 -0.072 0.068 0.992
+Ngoài TP. HCM cũ        42       ngoại suy Δ_OSM tại p = −50% (bậc 1; minh họa), lech   -0.363 -1.141 0.244 0.240
+Ngoài TP. HCM cũ        42       ngoại suy Δ_OSM tại p = −50% (bậc 2; minh họa), lech    0.207 -2.017 2.432 0.854
+Ngoài TP. HCM cũ        42                                 lệch − ngẫu nhiên, p = 10%    0.062 -0.117 0.258 0.572
+Ngoài TP. HCM cũ        42                                 lệch − ngẫu nhiên, p = 20%   -0.165 -0.350 0.018 0.064
+Ngoài TP. HCM cũ        42                                 lệch − ngẫu nhiên, p = 40%   -0.047 -0.234 0.202 0.836
+Số phụ E+ − U (gộp):
+fold_seed       kieu   p  MdAPE_U_p  MdAPE_Ep_p  Ep_tru_U_cung_p  Ep_tru_U_lo  Ep_tru_U_hi  giam_so_U_goc  con_giu_pct  con_giu_lo  con_giu_hi  U_p_tru_U_bo_poi
+       42 ngau_nhien 0.0     30.630      26.453           -4.177       -4.886       -3.541          4.177      100.000     100.000     100.000             0.242
+       42 ngau_nhien 0.1     30.437      26.476           -3.961       -4.589       -3.391          4.154       99.459      95.516     104.452             0.049
+       42 ngau_nhien 0.2     30.496      26.511           -3.985       -4.711       -3.416          4.119       98.611      94.833     104.281             0.108
+       42 ngau_nhien 0.4     30.391      26.452           -3.939       -4.547       -3.344          4.178      100.026      95.206     105.662             0.003
+       42       lech 0.0     30.630      26.453           -4.177       -4.886       -3.541          4.177      100.000     100.000     100.000             0.242
+       42       lech 0.1     30.517      26.499           -4.018       -4.664       -3.424          4.131       98.893      94.890     104.294             0.129
+       42       lech 0.2     30.325      26.401           -3.924       -4.592       -3.321          4.229      101.238      96.988     107.412            -0.062
+       42       lech 0.4     30.210      26.518           -3.692       -4.264       -3.124          4.112       98.451      92.878     105.213            -0.178
+       43 ngau_nhien 0.0     30.049      26.238           -3.811       -4.413       -3.190          3.811      100.000     100.000     100.000            -0.506
+       43 ngau_nhien 0.4     29.997      26.171           -3.826       -4.469       -3.266          3.878      101.769      96.219     108.521            -0.558
+       43       lech 0.0     30.049      26.238           -3.811       -4.413       -3.190          3.811      100.000     100.000     100.000            -0.506
+       43       lech 0.4     29.987      26.177           -3.810       -4.463       -3.182          3.873      101.615      94.710     109.426            -0.568
+sim1 tổng hợp xong

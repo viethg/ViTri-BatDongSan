@@ -1,0 +1,18 @@
+===== 2026-12-06 02:04 | H2a chọn cụm lồng | thử=True | git affab83b5b2418dc960b6ab4429ab3fb801f2c55+sua_chua_commit =====
+===== 2026-12-06 02:04 | H2a chọn cụm lồng | thử=True | git affab83b5b2418dc960b6ab4429ab3fb801f2c55+sua_chua_commit =====
+  S1 fold 0: 4,000 tin học, từ vựng 6,479, |hệ số| cụm thứ 200 = 0.264 (2 giây)
+  S2 fold 0: 4,000 tin học, từ vựng 6,399, |hệ số| cụm thứ 200 = 0.250 (2 giây)
+  S1 fold 0: 192/200 cụm đã có nhãn (thuộc 2.000 cụm của a1), 8 cụm mới
+  S2 fold 0: 186/200 cụm đã có nhãn (thuộc 2.000 cụm của a1), 14 cụm mới
+Hợp các fold: 284 cụm khác nhau; 20 cụm mới cần gán nhãn
+Prompt: chép nguyên văn từ a1a_cum_tu.py (2364 ký tự, md5 100e2beb)
+Khóa: DeepSeek có; OpenRouter có (không in giá trị)
+Vòng 1: còn 20 cụm, gọi deepseek/deepseek-flash
+  lô: 20/20 cụm, 1351+327 token, 0.0008 USD, ok
+Nhãn cụm mới: {'llm_moi': 20}; nhóm: {'khac': 11, 'vi_mo': 4, 'tiep_thi': 3, 'cau_truc': 2}; chi phí LLM 0.0008 USD; lỗi None
+Số cụm mỗi nhóm theo fold:
+nhom           cau_truc  dia_danh  khac  phap_ly  tiep_thi  tinh_trang  vi_mo
+kich_ban fold                                                                
+S1       0           20        58    65        6         9           2     40
+S2       0           23        57    57        2        12           2     47
+Xong H2a.

@@ -1,0 +1,36 @@
+
+===== 2026-12-01 14:40:09 | xuất mức nền khu vực (điểm 423) | ['dn'] =====
+
+--- dn (data) ---
+tap_khoa_tra: 8,324 tin; |hằng số + Σ SHAP − dự đoán| lớn nhất 4.9e-14
+phần CV 43,187 tin; tập khóa 8,324 tin; hằng số SHAP 4.449247
+|f̄ − hằng số − Σ φ̄| lớn nhất: 2.6e-14
+đã ghi data/muc_nen_khu_vuc.parquet (258 dòng; md5 7b91e6a1028da08ceaf27f66c82f7840), data/muc_nen_thang.parquet (2,229 dòng; md5 b88b099dcc85a464f2224c5fcc9ac2bc)
+cấp dùng khi định giá (theo tin phần CV): phuong_loai 90.4%; phuong_nhom 4.6%; quan_nhom 5.0%
+thời gian 2 giây
+
+===== 2026-12-01 14:40:18 | xuất mức nền khu vực (điểm 423) | ['dn', 'hcm', 'hn'] =====
+
+--- dn (data) ---
+tap_khoa_tra: 8,324 tin; |hằng số + Σ SHAP − dự đoán| lớn nhất 4.9e-14
+phần CV 43,187 tin; tập khóa 8,324 tin; hằng số SHAP 4.449247
+|f̄ − hằng số − Σ φ̄| lớn nhất: 2.6e-14
+đã ghi data/muc_nen_khu_vuc.parquet (258 dòng; md5 7b91e6a1028da08ceaf27f66c82f7840), data/muc_nen_thang.parquet (2,229 dòng; md5 b88b099dcc85a464f2224c5fcc9ac2bc)
+cấp dùng khi định giá (theo tin phần CV): phuong_loai 90.4%; phuong_nhom 4.6%; quan_nhom 5.0%
+thời gian 1 giây
+
+--- hcm (data_hcm) ---
+SHAP tập khóa: 50,213 tin; |tổng SHAP − dự đoán đã lưu| lớn nhất 7.8e-14
+phần CV 256,354 tin; tập khóa 50,213 tin; hằng số SHAP 4.819330
+|f̄ − hằng số − Σ φ̄| lớn nhất: 3.9e-14
+đã ghi data_hcm/muc_nen_khu_vuc.parquet (1,461 dòng; md5 3505c5f5f34bd13ec4d6f6d17304d51a), data_hcm/muc_nen_thang.parquet (11,347 dòng; md5 cd4fc0a28d6886bf101194b2d0c698b9)
+cấp dùng khi định giá (theo tin phần CV): không đủ 0.1%; phuong_loai 91.7%; phuong_nhom 2.9%; quan_nhom 5.3%
+thời gian 826 giây
+
+--- hn (data_hn) ---
+SHAP tập khóa: 41,458 tin; |tổng SHAP − dự đoán đã lưu| lớn nhất 7.3e-14
+phần CV 227,281 tin; tập khóa 41,458 tin; hằng số SHAP 5.411090
+|f̄ − hằng số − Σ φ̄| lớn nhất: 5.0e-14
+đã ghi data_hn/muc_nen_khu_vuc.parquet (2,181 dòng; md5 fc21967651383501627c98836b398c46), data_hn/muc_nen_thang.parquet (14,564 dòng; md5 e75836125eef425f51ca6e099379e4b1)
+cấp dùng khi định giá (theo tin phần CV): không đủ 0.6%; phuong_loai 83.4%; phuong_nhom 6.1%; quan_nhom 10.0%
+thời gian 632 giây

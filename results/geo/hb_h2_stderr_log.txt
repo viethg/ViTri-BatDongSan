@@ -1,0 +1,6 @@
+C:\Users\ADMIN\Desktop\New folder\src/geo\hb_lib.py:134: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  res = sm.OLS(yd, Z[:, keep]).fit(cov_type="cluster", cov_kwds={"groups": cl})
+C:\Users\ADMIN\Desktop\New folder\src/geo\hb_lib.py:134: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  res = sm.OLS(yd, Z[:, keep]).fit(cov_type="cluster", cov_kwds={"groups": cl})
+C:\Users\ADMIN\Desktop\New folder\src/geo\hb_lib.py:134: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  res = sm.OLS(yd, Z[:, keep]).fit(cov_type="cluster", cov_kwds={"groups": cl})

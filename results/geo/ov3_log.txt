@@ -1,0 +1,27 @@
+
+===== ov3 s43=False 2026-12-09 13:45:49 =====
+Mốc i (S1, OSM đứng riêng (K3 − L0)): Δ OSM tính lại -14.72 | geo_n -14.72 | lệch 0.00 → ĐẠT | OOF đã lưu: Δ -14.72; MdAPE tính lại − đã lưu +0.000
+Mốc ii (S2, OSM đứng riêng (K3 − L0)): Δ OSM tính lại -14.23 | geo_n -14.23 | lệch 0.00 → ĐẠT | OOF đã lưu: Δ -14.23; MdAPE tính lại − đã lưu +0.000
+Mốc iii (S2, thêm OSM sau tọa độ (L3 − L2)): Δ OSM tính lại -3.42 | geo_n -3.42 | lệch 0.00 → ĐẠT | OOF đã lưu: Δ -3.42; MdAPE tính lại − đã lưu +0.000
+đã ghi results/geo/ov_d2_bang.csv (9 dòng)
+
+===== ov3 s43=False 2026-12-09 14:02:55 =====
+Mốc i (S1, OSM đứng riêng (K3 − L0)): Δ OSM tính lại -14.72 | geo_n -14.72 | lệch 0.00 → ĐẠT | OOF đã lưu: Δ -14.72; MdAPE tính lại − đã lưu +0.000
+  i OSM ∪ Overture (độ tin ≥ 0,5): Δ -14.81 | Δ − Δ(OSM) -0.09 [-0.25; +0.05] → không phân biệt được với 0
+  i OSM ∪ Overture (độ tin ≥ 0,8): Δ -14.84 | Δ − Δ(OSM) -0.12 [-0.28; +0.01] → không phân biệt được với 0
+  i Overture thay OSM ở 7 nhóm (≥ 0,5): Δ -14.82 | Δ − Δ(OSM) -0.10 [-0.28; +0.03] → không phân biệt được với 0
+Mốc ii (S2, OSM đứng riêng (K3 − L0)): Δ OSM tính lại -14.23 | geo_n -14.23 | lệch 0.00 → ĐẠT | OOF đã lưu: Δ -14.23; MdAPE tính lại − đã lưu +0.000
+  ii OSM ∪ Overture (độ tin ≥ 0,5): Δ -14.04 | Δ − Δ(OSM) +0.18 [-0.25; +0.57] → không phân biệt được với 0
+  ii OSM ∪ Overture (độ tin ≥ 0,8): Δ -14.34 | Δ − Δ(OSM) -0.11 [-0.46; +0.27] → không phân biệt được với 0
+  ii Overture thay OSM ở 7 nhóm (≥ 0,5): Δ -13.87 | Δ − Δ(OSM) +0.35 [-0.01; +0.70] → không phân biệt được với 0
+Mốc iii (S2, thêm OSM sau tọa độ (L3 − L2)): Δ OSM tính lại -3.42 | geo_n -3.42 | lệch 0.00 → ĐẠT | OOF đã lưu: Δ -3.42; MdAPE tính lại − đã lưu +0.000
+  iii OSM ∪ Overture (độ tin ≥ 0,5): Δ -3.07 | Δ − Δ(OSM) +0.34 [-0.06; +0.79] → không phân biệt được với 0
+  iii OSM ∪ Overture (độ tin ≥ 0,8): Δ -3.43 | Δ − Δ(OSM) -0.01 [-0.28; +0.25] → không phân biệt được với 0
+  iii Overture thay OSM ở 7 nhóm (≥ 0,5): Δ -3.19 | Δ − Δ(OSM) +0.22 [-0.23; +0.74] → không phân biệt được với 0
+đã ghi results/geo/ov_d2_bang.csv (27 dòng)
+
+===== ov3 s43=True 2026-12-09 14:03:10 =====
+  i OSM ∪ Overture (độ tin ≥ 0,5): Δ -14.84 | Δ − Δ(OSM) -0.05 [-0.22; +0.12] → không phân biệt được với 0
+  i OSM ∪ Overture (độ tin ≥ 0,8): Δ -14.90 | Δ − Δ(OSM) -0.10 [-0.25; +0.04] → không phân biệt được với 0
+  i Overture thay OSM ở 7 nhóm (≥ 0,5): Δ -14.85 | Δ − Δ(OSM) -0.05 [-0.24; +0.11] → không phân biệt được với 0
+đã ghi results/geo/ov_d2_bang_s43.csv (7 dòng)

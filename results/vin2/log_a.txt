@@ -1,0 +1,428 @@
+
+===== 2026-12-05 14:42 | src/vin2/a_do_nen.py =====
+c3: 54 cột (15 cột c0 + 39 cột OSM), tham số PARAMS_V4, mức giá khu vực tắt
+df_scope_vin: 18,243 tin; tập kiểm tra cuối V (loại) 1,865; còn lại (phần CV) 16,378
+
+--- A1. Bóc tòa, tầng, mã căn (regex; src/vin2/boc_toa_tang.py) ---
+  16,378 tin, 4 s
+  Tất cả: có tòa 42.7% | có tầng (số) 8.5% (từ chữ 'tầng' 6.5%, từ mã căn 2.0%; 'lầu' 0.3%) | có tầng hoặc nhóm tầng 29.2% | mã căn đầy đủ 2.1% (+ số căn không rõ tòa 0.1%) | có cả tòa và tầng 6.1% | cờ nhiều căn (để trống) 3.0%
+  Theo đại đô thị (≥ 300 tin; đủ bảng: results/vin2/a1_ty_le_dai_do_thi.csv):
+    Vinhomes Ocean Park          n 4,449 | tòa  53.9% | tầng   9.7% | mã căn   4.6% | tòa+tầng   8.7%
+    Vinhomes Grand Park          n 3,466 | tòa  35.7% | tầng  10.1% | mã căn   1.5% | tòa+tầng   7.3%
+    Vinhomes Smart City          n 2,817 | tòa  51.3% | tầng   9.3% | mã căn   2.3% | tòa+tầng   6.3%
+    Vinhomes Central Park        n 1,282 | tòa  52.9% | tầng   4.6% | mã căn   0.4% | tòa+tầng   4.1%
+    Vinhomes Golden River        n   749 | tòa  31.4% | tầng   3.9% | mã căn   0.3% | tòa+tầng   2.4%
+    Vinhomes Times City          n   634 | tòa  47.0% | tầng   7.1% | mã căn   0.2% | tòa+tầng   6.0%
+    Vinhomes Ocean Park 2        n   610 | tòa  14.1% | tầng  11.0% | mã căn   0.0% | tòa+tầng   2.5%
+    Vinhomes Gardenia            n   504 | tòa  22.0% | tầng   5.0% | mã căn   0.8% | tòa+tầng   2.2%
+    Vinhomes Royal City          n   412 | tòa  43.2% | tầng   6.6% | mã căn   1.2% | tòa+tầng   4.1%
+    Vinhomes Skylake             n   391 | tòa  20.2% | tầng   3.8% | mã căn   0.5% | tòa+tầng   1.0%
+    Vinhomes West Point          n   361 | tòa  28.8% | tầng   2.5% | mã căn   0.3% | tòa+tầng   1.1%
+  So tầng với vin_regex_features (đầu vào c3): nguồn kia có 1,236 tin (7.5%); cả hai có 948; trùng số 97.9%; chỉ A1 có 447; chỉ nguồn kia có 288
+  Tin V (phần CV) thuộc phần kham_pha/kiem_chung của w5: 14,243; thuộc giu_lai hoặc không có ở w5: 2,135 (không nối)
+  So tầng với w5 dac_diem_regex (14,243 tin V có dòng): nguồn kia có 899 tin (5.5%); cả hai có 696; trùng số 98.1%; chỉ A1 có 699; chỉ nguồn kia có 203
+  So tầng với w5 dac_diem_llm_tat_ca (5,702 tin V có dòng): nguồn kia có 1,030 tin (6.3%); cả hai có 833; trùng số 97.8%; chỉ A1 có 562; chỉ nguồn kia có 197
+  Mẫu kiểm: results/vin2/a_mau_kiem_toa.csv (40 tin ngẫu nhiên seed 42 trong 7,391 tin có ít nhất một giá trị)
+
+--- A2. Sàn nhiễu giá rao: nhóm 'cùng căn' (≤ 60 ngày) ---
+  [chat |tat_ca            ] 80 nhóm, 168 tin (cỡ TB 2.10, lớn nhất 3); |ln ppm − trung vị nhóm|: trung vị 1.23% | P75 2.92% | P90 6.02% | lệch 0: 11.9% tin
+  [chat |cung_nhom_tai_san ] 12 nhóm, 25 tin (cỡ TB 2.08, lớn nhất 3); |ln ppm − trung vị nhóm|: trung vị 1.50% | P75 3.04% | P90 6.90% | lệch 0: 4.0% tin
+  [chat |khac_nhom_tai_san ] 68 nhóm, 143 tin (cỡ TB 2.10, lớn nhất 3); |ln ppm − trung vị nhóm|: trung vị 1.19% | P75 2.77% | P90 5.69% | lệch 0: 13.3% tin
+  [long |tat_ca            ] 1,150 nhóm, 4,256 tin (cỡ TB 3.70, lớn nhất 51); |ln ppm − trung vị nhóm|: trung vị 2.91% | P75 7.36% | P90 14.40% | lệch 0: 9.2% tin
+  [long |cung_nhom_tai_san ] 26 nhóm, 52 tin (cỡ TB 2.00, lớn nhất 2); |ln ppm − trung vị nhóm|: trung vị 0.06% | P75 1.50% | P90 4.14% | lệch 0: 3.8% tin
+  [long |khac_nhom_tai_san ] 1,124 nhóm, 4,204 tin (cỡ TB 3.74, lớn nhất 51); |ln ppm − trung vị nhóm|: trung vị 2.94% | P75 7.41% | P90 14.53% | lệch 0: 9.3% tin
+  (bản chặt: cùng phân khu + tòa + tầng + |Δ diện tích| ≤ 1 m², hoặc cùng phân khu + mã căn; bản lỏng: bỏ tầng và mã căn; nối bắc cầu)
+
+--- A3. c3 (pipeline src/vin/vin_mo_hinh.py, không đổi tham số) ---
+  c3                           [(i) ts   ] n 16,378 (36 phân khu) | MdAPE 6.43% [5.58; 7.39] | MdPE +0.03% | PPE5 40.6% | PPE10 67.7% | PPE20 90.2% | MAPE 14.58% | R² log 0.7949
+  (ii) học: tin đăng ≤ 31/01/2026: 12,580 tin (kể cả phân khu '(chưa rõ)'); tin 01/02–31/03/2026: 3,798; bỏ phân khu '(chưa rõ)': 1,479; bỏ phân khu chưa có tin ở phần học: 1 (1 phân khu); kiểm tra: 2,318 tin, 21 phân khu
+  c3                           [(ii) tg  ] n  2,318 (21 phân khu) | MdAPE 5.72% [4.94; 6.70] | MdPE +1.22% | PPE5 44.8% | PPE10 73.6% | PPE20 93.9% | MAPE 7.83% | R² log 0.8863
+
+--- A4. Rò rỉ 'cùng căn' ở (i) ---
+  [chặt, fold_ts_s42] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 117/16,378 = 0.71% (trong số tin thuộc nhóm ≥ 2: 69.6%)
+  [lỏng, fold_ts_s42 (mô tả)] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 3,904/16,378 = 23.84% (trong số tin thuộc nhóm ≥ 2: 91.7%)
+  Nhóm gộp (nhóm tài sản ∪ nhóm cùng căn bản chặt): 16,087 nhóm (nhóm tài sản: 16,161); chia 5 fold theo nhóm (p1_lib.greedy_folds, như fold_ts_s42), seed 42
+  Cỡ fold mới: 0: 3,276, 1: 3,276, 2: 3,276, 3: 3,275, 4: 3,275
+  [chặt, fold sửa] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 0/16,378 = 0.00% (trong số tin thuộc nhóm ≥ 2: 0.0%)
+  [lỏng, fold sửa (mô tả)] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 3,913/16,378 = 23.89% (trong số tin thuộc nhóm ≥ 2: 91.9%)
+  c3                           [(i) sửa  ] n 16,378 (36 phân khu) | MdAPE 6.39% [5.55; 7.39] | MdPE -0.00% | PPE5 40.7% | PPE10 67.8% | PPE20 90.1% | MAPE 14.42% | R² log 0.7955
+  MdAPE c3 (i): trước 6.43% → sau sửa 6.39% (-0.04 điểm %)
+
+--- A5. Mốc giá căn so sánh (trung vị ln ppm tin phần học) ---
+  moc_phan_khu                 [(ii) tg  ] n  2,318 (21 phân khu) | MdAPE 6.87% [5.70; 7.95] | MdPE +0.98% | PPE5 39.5% | PPE10 65.6% | PPE20 90.9% | MAPE 9.11% | R² log 0.8603
+  moc_phan_khu                 [(i) sửa  ] n 16,378 (36 phân khu) | MdAPE 8.48% [7.55; 9.62] | MdPE -2.65% | PPE5 31.6% | PPE10 56.8% | PPE20 84.6% | MAPE 17.19% | R² log 0.7402
+  moc_toa                      [(ii) tg  ] n  2,318 (21 phân khu) | MdAPE 6.84% [6.13; 7.98] | MdPE +0.35% | PPE5 37.6% | PPE10 66.4% | PPE20 91.6% | MAPE 9.04% | R² log 0.8596
+  moc_toa                      [(i) sửa  ] n 16,378 (36 phân khu) | MdAPE 8.55% [7.68; 9.63] | MdPE -2.99% | PPE5 31.3% | PPE10 56.6% | PPE20 84.7% | MAPE 17.17% | R² log 0.7395
+
+Bảng chỉ số: results/vin2/a3_a5_chi_so.csv | dự đoán: results/vin2/oof_a/*.parquet
+(lần chạy 2: regex sửa sau soát tổng hợp — bỏ mã tòa có khoảng trắng như 'cao 35', bỏ tầng tiện ích/văn phòng/số tầng của tòa; thêm dòng so trên cùng tập tin (ii))
+
+===== 2026-12-05 14:44 | src/vin2/a_do_nen.py =====
+c3: 54 cột (15 cột c0 + 39 cột OSM), tham số PARAMS_V4, mức giá khu vực tắt
+df_scope_vin: 18,243 tin; tập kiểm tra cuối V (loại) 1,865; còn lại (phần CV) 16,378
+
+--- A1. Bóc tòa, tầng, mã căn (regex; src/vin2/boc_toa_tang.py) ---
+  16,378 tin, 3 s
+  Tất cả: có tòa 42.4% | có tầng (số) 7.0% (từ chữ 'tầng' 4.9%, từ mã căn 2.1%; 'lầu' 0.1%) | có tầng hoặc nhóm tầng 28.0% | mã căn đầy đủ 2.1% (+ số căn không rõ tòa 0.1%) | có cả tòa và tầng 4.9% | cờ nhiều căn (để trống) 3.0%
+  Theo đại đô thị (≥ 300 tin; đủ bảng: results/vin2/a1_ty_le_dai_do_thi.csv):
+    Vinhomes Ocean Park          n 4,449 | tòa  53.8% | tầng   7.7% | mã căn   4.6% | tòa+tầng   6.9%
+    Vinhomes Grand Park          n 3,466 | tòa  35.7% | tầng   7.8% | mã căn   1.5% | tòa+tầng   5.6%
+    Vinhomes Smart City          n 2,817 | tòa  50.8% | tầng   8.7% | mã căn   2.3% | tòa+tầng   5.8%
+    Vinhomes Central Park        n 1,282 | tòa  53.0% | tầng   3.7% | mã căn   0.4% | tòa+tầng   3.2%
+    Vinhomes Golden River        n   749 | tòa  31.1% | tầng   2.9% | mã căn   0.3% | tòa+tầng   1.6%
+    Vinhomes Times City          n   634 | tòa  47.0% | tầng   5.7% | mã căn   0.2% | tòa+tầng   4.6%
+    Vinhomes Ocean Park 2        n   610 | tòa  10.2% | tầng   9.2% | mã căn   0.0% | tòa+tầng   1.6%
+    Vinhomes Gardenia            n   504 | tòa  22.0% | tầng   4.0% | mã căn   0.8% | tòa+tầng   2.2%
+    Vinhomes Royal City          n   412 | tòa  43.2% | tầng   5.3% | mã căn   1.2% | tòa+tầng   3.2%
+    Vinhomes Skylake             n   391 | tòa  19.9% | tầng   3.8% | mã căn   0.5% | tòa+tầng   1.0%
+    Vinhomes West Point          n   361 | tòa  29.1% | tầng   2.5% | mã căn   0.3% | tòa+tầng   1.1%
+  So tầng với vin_regex_features (đầu vào c3): nguồn kia có 1,236 tin (7.5%); cả hai có 749; trùng số 95.3%; chỉ A1 có 398; chỉ nguồn kia có 487
+  Tin V (phần CV) thuộc phần kham_pha/kiem_chung của w5: 14,243; thuộc giu_lai hoặc không có ở w5: 2,135 (không nối)
+  So tầng với w5 dac_diem_regex (14,243 tin V có dòng): nguồn kia có 899 tin (5.5%); cả hai có 672; trùng số 97.5%; chỉ A1 có 475; chỉ nguồn kia có 227
+  So tầng với w5 dac_diem_llm_tat_ca (5,702 tin V có dòng): nguồn kia có 1,030 tin (6.3%); cả hai có 661; trùng số 97.4%; chỉ A1 có 486; chỉ nguồn kia có 369
+  Mẫu kiểm: results/vin2/a_mau_kiem_toa.csv (40 tin ngẫu nhiên seed 42 trong 7,284 tin có ít nhất một giá trị)
+
+--- A2. Sàn nhiễu giá rao: nhóm 'cùng căn' (≤ 60 ngày) ---
+  [chat |tat_ca            ] 65 nhóm, 136 tin (cỡ TB 2.09, lớn nhất 3); |ln ppm − trung vị nhóm|: trung vị 1.17% | P75 3.11% | P90 5.61% | lệch 0: 11.8% tin
+  [chat |cung_nhom_tai_san ] 10 nhóm, 21 tin (cỡ TB 2.10, lớn nhất 3); |ln ppm − trung vị nhóm|: trung vị 1.46% | P75 2.92% | P90 5.61% | lệch 0: 4.8% tin
+  [chat |khac_nhom_tai_san ] 55 nhóm, 115 tin (cỡ TB 2.09, lớn nhất 3); |ln ppm − trung vị nhóm|: trung vị 1.16% | P75 3.32% | P90 4.81% | lệch 0: 13.0% tin
+  [long |tat_ca            ] 1,144 nhóm, 4,239 tin (cỡ TB 3.71, lớn nhất 51); |ln ppm − trung vị nhóm|: trung vị 2.90% | P75 7.38% | P90 14.41% | lệch 0: 9.2% tin
+  [long |cung_nhom_tai_san ] 26 nhóm, 52 tin (cỡ TB 2.00, lớn nhất 2); |ln ppm − trung vị nhóm|: trung vị 0.06% | P75 1.50% | P90 4.14% | lệch 0: 3.8% tin
+  [long |khac_nhom_tai_san ] 1,118 nhóm, 4,187 tin (cỡ TB 3.75, lớn nhất 51); |ln ppm − trung vị nhóm|: trung vị 2.94% | P75 7.42% | P90 14.55% | lệch 0: 9.3% tin
+  (bản chặt: cùng phân khu + tòa + tầng + |Δ diện tích| ≤ 1 m², hoặc cùng phân khu + mã căn; bản lỏng: bỏ tầng và mã căn; nối bắc cầu)
+
+--- A3. c3 (pipeline src/vin/vin_mo_hinh.py, không đổi tham số) ---
+  c3                           [(i) ts   ] n 16,378 (36 phân khu) | MdAPE 6.43% [5.58; 7.39] | MdPE +0.03% | PPE5 40.6% | PPE10 67.7% | PPE20 90.2% | MAPE 14.58% | R² log 0.7949
+  (ii) học: tin đăng ≤ 31/01/2026: 12,580 tin (kể cả phân khu '(chưa rõ)'); tin 01/02–31/03/2026: 3,798; bỏ phân khu '(chưa rõ)': 1,479; bỏ phân khu chưa có tin ở phần học: 1 (1 phân khu); kiểm tra: 2,318 tin, 21 phân khu
+  c3                           [(ii) tg  ] n  2,318 (21 phân khu) | MdAPE 5.72% [4.94; 6.70] | MdPE +1.22% | PPE5 44.8% | PPE10 73.6% | PPE20 93.9% | MAPE 7.83% | R² log 0.8863
+
+--- A4. Rò rỉ 'cùng căn' ở (i) ---
+  [chặt, fold_ts_s42] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 89/16,378 = 0.54% (trong số tin thuộc nhóm ≥ 2: 65.4%)
+  [lỏng, fold_ts_s42 (mô tả)] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 3,887/16,378 = 23.73% (trong số tin thuộc nhóm ≥ 2: 91.7%)
+  Nhóm gộp (nhóm tài sản ∪ nhóm cùng căn bản chặt): 16,101 nhóm (nhóm tài sản: 16,161); chia 5 fold theo nhóm (p1_lib.greedy_folds, như fold_ts_s42), seed 42
+  Cỡ fold mới: 0: 3,276, 1: 3,276, 2: 3,276, 3: 3,275, 4: 3,275
+  [chặt, fold sửa] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 0/16,378 = 0.00% (trong số tin thuộc nhóm ≥ 2: 0.0%)
+  [lỏng, fold sửa (mô tả)] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 3,897/16,378 = 23.79% (trong số tin thuộc nhóm ≥ 2: 91.9%)
+  c3                           [(i) sửa  ] n 16,378 (36 phân khu) | MdAPE 6.41% [5.54; 7.40] | MdPE -0.04% | PPE5 40.8% | PPE10 67.9% | PPE20 90.2% | MAPE 14.53% | R² log 0.7941
+  c3                           [(i) ts∩ii] n  2,318 (21 phân khu) | MdAPE 5.38% [4.63; 6.18] | MdPE +0.10% | PPE5 47.4% | PPE10 75.9% | PPE20 94.5% | MAPE 7.35% | R² log 0.8935
+  c3                           [(i) sửa∩ii] n  2,318 (21 phân khu) | MdAPE 5.34% [4.71; 6.07] | MdPE +0.18% | PPE5 47.7% | PPE10 76.0% | PPE20 94.5% | MAPE 7.30% | R² log 0.8952
+  MdAPE c3 (i): trước 6.43% → sau sửa 6.41% (-0.02 điểm %)
+
+--- A5. Mốc giá căn so sánh (trung vị ln ppm tin phần học) ---
+  moc_phan_khu                 [(ii) tg  ] n  2,318 (21 phân khu) | MdAPE 6.87% [5.70; 7.95] | MdPE +0.98% | PPE5 39.5% | PPE10 65.6% | PPE20 90.9% | MAPE 9.11% | R² log 0.8603
+  moc_phan_khu                 [(i) sửa  ] n 16,378 (36 phân khu) | MdAPE 8.48% [7.52; 9.58] | MdPE -2.66% | PPE5 31.9% | PPE10 56.9% | PPE20 84.6% | MAPE 17.13% | R² log 0.7414
+  moc_phan_khu                 [(i) sửa∩ii] n  2,318 (21 phân khu) | MdAPE 6.63% [5.41; 7.80] | MdPE +0.53% | PPE5 40.3% | PPE10 67.3% | PPE20 91.2% | MAPE 8.81% | R² log 0.8673
+  moc_toa                      [(ii) tg  ] n  2,318 (21 phân khu) | MdAPE 6.84% [6.12; 7.94] | MdPE +0.32% | PPE5 37.7% | PPE10 66.4% | PPE20 91.5% | MAPE 9.04% | R² log 0.8594
+  moc_toa                      [(i) sửa  ] n 16,378 (36 phân khu) | MdAPE 8.54% [7.66; 9.62] | MdPE -2.96% | PPE5 31.4% | PPE10 57.0% | PPE20 84.5% | MAPE 17.14% | R² log 0.7333
+  moc_toa                      [(i) sửa∩ii] n  2,318 (21 phân khu) | MdAPE 6.56% [5.68; 7.55] | MdPE +0.24% | PPE5 39.3% | PPE10 68.3% | PPE20 91.8% | MAPE 8.72% | R² log 0.8690
+
+Bảng chỉ số: results/vin2/a3_a5_chi_so.csv | dự đoán: results/vin2/oof_a/*.parquet
+(lần chạy 3: sửa lỗi mốc theo tòa — tin không có tòa bị coi là tòa 'nan'; thêm mẫu phụ kiểm tầng/mã căn)
+
+===== 2026-12-05 14:45 | src/vin2/a_do_nen.py =====
+c3: 54 cột (15 cột c0 + 39 cột OSM), tham số PARAMS_V4, mức giá khu vực tắt
+df_scope_vin: 18,243 tin; tập kiểm tra cuối V (loại) 1,865; còn lại (phần CV) 16,378
+
+--- A1. Bóc tòa, tầng, mã căn (regex; src/vin2/boc_toa_tang.py) ---
+  16,378 tin, 3 s
+  Tất cả: có tòa 42.4% | có tầng (số) 7.0% (từ chữ 'tầng' 4.9%, từ mã căn 2.1%; 'lầu' 0.1%) | có tầng hoặc nhóm tầng 28.0% | mã căn đầy đủ 2.1% (+ số căn không rõ tòa 0.1%) | có cả tòa và tầng 4.9% | cờ nhiều căn (để trống) 3.0%
+  Theo đại đô thị (≥ 300 tin; đủ bảng: results/vin2/a1_ty_le_dai_do_thi.csv):
+    Vinhomes Ocean Park          n 4,449 | tòa  53.8% | tầng   7.7% | mã căn   4.6% | tòa+tầng   6.9%
+    Vinhomes Grand Park          n 3,466 | tòa  35.7% | tầng   7.8% | mã căn   1.5% | tòa+tầng   5.6%
+    Vinhomes Smart City          n 2,817 | tòa  50.8% | tầng   8.7% | mã căn   2.3% | tòa+tầng   5.8%
+    Vinhomes Central Park        n 1,282 | tòa  53.0% | tầng   3.7% | mã căn   0.4% | tòa+tầng   3.2%
+    Vinhomes Golden River        n   749 | tòa  31.1% | tầng   2.9% | mã căn   0.3% | tòa+tầng   1.6%
+    Vinhomes Times City          n   634 | tòa  47.0% | tầng   5.7% | mã căn   0.2% | tòa+tầng   4.6%
+    Vinhomes Ocean Park 2        n   610 | tòa  10.2% | tầng   9.2% | mã căn   0.0% | tòa+tầng   1.6%
+    Vinhomes Gardenia            n   504 | tòa  22.0% | tầng   4.0% | mã căn   0.8% | tòa+tầng   2.2%
+    Vinhomes Royal City          n   412 | tòa  43.2% | tầng   5.3% | mã căn   1.2% | tòa+tầng   3.2%
+    Vinhomes Skylake             n   391 | tòa  19.9% | tầng   3.8% | mã căn   0.5% | tòa+tầng   1.0%
+    Vinhomes West Point          n   361 | tòa  29.1% | tầng   2.5% | mã căn   0.3% | tòa+tầng   1.1%
+  So tầng với vin_regex_features (đầu vào c3): nguồn kia có 1,236 tin (7.5%); cả hai có 749; trùng số 95.3%; chỉ A1 có 398; chỉ nguồn kia có 487
+  Tin V (phần CV) thuộc phần kham_pha/kiem_chung của w5: 14,243; thuộc giu_lai hoặc không có ở w5: 2,135 (không nối)
+  So tầng với w5 dac_diem_regex (14,243 tin V có dòng): nguồn kia có 899 tin (5.5%); cả hai có 672; trùng số 97.5%; chỉ A1 có 475; chỉ nguồn kia có 227
+  So tầng với w5 dac_diem_llm_tat_ca (5,702 tin V có dòng): nguồn kia có 1,030 tin (6.3%); cả hai có 661; trùng số 97.4%; chỉ A1 có 486; chỉ nguồn kia có 369
+  Mẫu kiểm: results/vin2/a_mau_kiem_toa.csv (40 tin ngẫu nhiên seed 42 trong 7,284 tin có ít nhất một giá trị); mẫu phụ results/vin2/a_mau_kiem_tang.csv (20 tin có tầng + 20 tin có mã căn)
+
+--- A2. Sàn nhiễu giá rao: nhóm 'cùng căn' (≤ 60 ngày) ---
+  [chat |tat_ca            ] 65 nhóm, 136 tin (cỡ TB 2.09, lớn nhất 3); |ln ppm − trung vị nhóm|: trung vị 1.17% | P75 3.11% | P90 5.61% | lệch 0: 11.8% tin
+  [chat |cung_nhom_tai_san ] 10 nhóm, 21 tin (cỡ TB 2.10, lớn nhất 3); |ln ppm − trung vị nhóm|: trung vị 1.46% | P75 2.92% | P90 5.61% | lệch 0: 4.8% tin
+  [chat |khac_nhom_tai_san ] 55 nhóm, 115 tin (cỡ TB 2.09, lớn nhất 3); |ln ppm − trung vị nhóm|: trung vị 1.16% | P75 3.32% | P90 4.81% | lệch 0: 13.0% tin
+  [long |tat_ca            ] 1,144 nhóm, 4,239 tin (cỡ TB 3.71, lớn nhất 51); |ln ppm − trung vị nhóm|: trung vị 2.90% | P75 7.38% | P90 14.41% | lệch 0: 9.2% tin
+  [long |cung_nhom_tai_san ] 26 nhóm, 52 tin (cỡ TB 2.00, lớn nhất 2); |ln ppm − trung vị nhóm|: trung vị 0.06% | P75 1.50% | P90 4.14% | lệch 0: 3.8% tin
+  [long |khac_nhom_tai_san ] 1,118 nhóm, 4,187 tin (cỡ TB 3.75, lớn nhất 51); |ln ppm − trung vị nhóm|: trung vị 2.94% | P75 7.42% | P90 14.55% | lệch 0: 9.3% tin
+  (bản chặt: cùng phân khu + tòa + tầng + |Δ diện tích| ≤ 1 m², hoặc cùng phân khu + mã căn; bản lỏng: bỏ tầng và mã căn; nối bắc cầu)
+
+--- A3. c3 (pipeline src/vin/vin_mo_hinh.py, không đổi tham số) ---
+  c3                           [(i) ts   ] n 16,378 (36 phân khu) | MdAPE 6.43% [5.58; 7.39] | MdPE +0.03% | PPE5 40.6% | PPE10 67.7% | PPE20 90.2% | MAPE 14.58% | R² log 0.7949
+  (ii) học: tin đăng ≤ 31/01/2026: 12,580 tin (kể cả phân khu '(chưa rõ)'); tin 01/02–31/03/2026: 3,798; bỏ phân khu '(chưa rõ)': 1,479; bỏ phân khu chưa có tin ở phần học: 1 (1 phân khu); kiểm tra: 2,318 tin, 21 phân khu
+  c3                           [(ii) tg  ] n  2,318 (21 phân khu) | MdAPE 5.72% [4.94; 6.70] | MdPE +1.22% | PPE5 44.8% | PPE10 73.6% | PPE20 93.9% | MAPE 7.83% | R² log 0.8863
+
+--- A4. Rò rỉ 'cùng căn' ở (i) ---
+  [chặt, fold_ts_s42] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 89/16,378 = 0.54% (trong số tin thuộc nhóm ≥ 2: 65.4%)
+  [lỏng, fold_ts_s42 (mô tả)] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 3,887/16,378 = 23.73% (trong số tin thuộc nhóm ≥ 2: 91.7%)
+  Nhóm gộp (nhóm tài sản ∪ nhóm cùng căn bản chặt): 16,101 nhóm (nhóm tài sản: 16,161); chia 5 fold theo nhóm (p1_lib.greedy_folds, như fold_ts_s42), seed 42
+  Cỡ fold mới: 0: 3,276, 1: 3,276, 2: 3,276, 3: 3,275, 4: 3,275
+  [chặt, fold sửa] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 0/16,378 = 0.00% (trong số tin thuộc nhóm ≥ 2: 0.0%)
+  [lỏng, fold sửa (mô tả)] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 3,897/16,378 = 23.79% (trong số tin thuộc nhóm ≥ 2: 91.9%)
+  c3                           [(i) sửa  ] n 16,378 (36 phân khu) | MdAPE 6.41% [5.54; 7.40] | MdPE -0.04% | PPE5 40.8% | PPE10 67.9% | PPE20 90.2% | MAPE 14.53% | R² log 0.7941
+  c3                           [(i) ts∩ii] n  2,318 (21 phân khu) | MdAPE 5.38% [4.63; 6.18] | MdPE +0.10% | PPE5 47.4% | PPE10 75.9% | PPE20 94.5% | MAPE 7.35% | R² log 0.8935
+  c3                           [(i) sửa∩ii] n  2,318 (21 phân khu) | MdAPE 5.34% [4.71; 6.07] | MdPE +0.18% | PPE5 47.7% | PPE10 76.0% | PPE20 94.5% | MAPE 7.30% | R² log 0.8952
+  MdAPE c3 (i): trước 6.43% → sau sửa 6.41% (-0.02 điểm %)
+
+--- A5. Mốc giá căn so sánh (trung vị ln ppm tin phần học) ---
+  moc_phan_khu                 [(ii) tg  ] n  2,318 (21 phân khu) | MdAPE 6.87% [5.70; 7.95] | MdPE +0.98% | PPE5 39.5% | PPE10 65.6% | PPE20 90.9% | MAPE 9.11% | R² log 0.8603
+  moc_phan_khu                 [(i) sửa  ] n 16,378 (36 phân khu) | MdAPE 8.48% [7.52; 9.58] | MdPE -2.66% | PPE5 31.9% | PPE10 56.9% | PPE20 84.6% | MAPE 17.13% | R² log 0.7414
+  moc_phan_khu                 [(i) sửa∩ii] n  2,318 (21 phân khu) | MdAPE 6.63% [5.41; 7.80] | MdPE +0.53% | PPE5 40.3% | PPE10 67.3% | PPE20 91.2% | MAPE 8.81% | R² log 0.8673
+  moc_toa                      [(ii) tg  ] n  2,318 (21 phân khu) | MdAPE 6.83% [5.98; 7.84] | MdPE +1.45% | PPE5 39.1% | PPE10 64.6% | PPE20 91.3% | MAPE 9.18% | R² log 0.8605
+  moc_toa                      [(i) sửa  ] n 16,378 (36 phân khu) | MdAPE 8.47% [7.59; 9.57] | MdPE -2.15% | PPE5 32.2% | PPE10 56.9% | PPE20 84.7% | MAPE 17.13% | R² log 0.7364
+  moc_toa                      [(i) sửa∩ii] n  2,318 (21 phân khu) | MdAPE 6.62% [5.70; 7.65] | MdPE +1.13% | PPE5 40.1% | PPE10 66.6% | PPE20 91.2% | MAPE 8.87% | R² log 0.8682
+
+Bảng chỉ số: results/vin2/a3_a5_chi_so.csv | dự đoán: results/vin2/oof_a/*.parquet
+(lần chạy 4: che thêm số tiền trong đoạn trích của file mẫu; số đo không đổi)
+
+===== 2026-12-05 14:46 | src/vin2/a_do_nen.py =====
+c3: 54 cột (15 cột c0 + 39 cột OSM), tham số PARAMS_V4, mức giá khu vực tắt
+df_scope_vin: 18,243 tin; tập kiểm tra cuối V (loại) 1,865; còn lại (phần CV) 16,378
+
+--- A1. Bóc tòa, tầng, mã căn (regex; src/vin2/boc_toa_tang.py) ---
+  16,378 tin, 4 s
+  Tất cả: có tòa 42.4% | có tầng (số) 7.0% (từ chữ 'tầng' 4.9%, từ mã căn 2.1%; 'lầu' 0.1%) | có tầng hoặc nhóm tầng 28.0% | mã căn đầy đủ 2.1% (+ số căn không rõ tòa 0.1%) | có cả tòa và tầng 4.9% | cờ nhiều căn (để trống) 3.0%
+  Theo đại đô thị (≥ 300 tin; đủ bảng: results/vin2/a1_ty_le_dai_do_thi.csv):
+    Vinhomes Ocean Park          n 4,449 | tòa  53.8% | tầng   7.7% | mã căn   4.6% | tòa+tầng   6.9%
+    Vinhomes Grand Park          n 3,466 | tòa  35.7% | tầng   7.8% | mã căn   1.5% | tòa+tầng   5.6%
+    Vinhomes Smart City          n 2,817 | tòa  50.8% | tầng   8.7% | mã căn   2.3% | tòa+tầng   5.8%
+    Vinhomes Central Park        n 1,282 | tòa  53.0% | tầng   3.7% | mã căn   0.4% | tòa+tầng   3.2%
+    Vinhomes Golden River        n   749 | tòa  31.1% | tầng   2.9% | mã căn   0.3% | tòa+tầng   1.6%
+    Vinhomes Times City          n   634 | tòa  47.0% | tầng   5.7% | mã căn   0.2% | tòa+tầng   4.6%
+    Vinhomes Ocean Park 2        n   610 | tòa  10.2% | tầng   9.2% | mã căn   0.0% | tòa+tầng   1.6%
+    Vinhomes Gardenia            n   504 | tòa  22.0% | tầng   4.0% | mã căn   0.8% | tòa+tầng   2.2%
+    Vinhomes Royal City          n   412 | tòa  43.2% | tầng   5.3% | mã căn   1.2% | tòa+tầng   3.2%
+    Vinhomes Skylake             n   391 | tòa  19.9% | tầng   3.8% | mã căn   0.5% | tòa+tầng   1.0%
+    Vinhomes West Point          n   361 | tòa  29.1% | tầng   2.5% | mã căn   0.3% | tòa+tầng   1.1%
+  So tầng với vin_regex_features (đầu vào c3): nguồn kia có 1,236 tin (7.5%); cả hai có 749; trùng số 95.3%; chỉ A1 có 398; chỉ nguồn kia có 487
+  Tin V (phần CV) thuộc phần kham_pha/kiem_chung của w5: 14,243; thuộc giu_lai hoặc không có ở w5: 2,135 (không nối)
+  So tầng với w5 dac_diem_regex (14,243 tin V có dòng): nguồn kia có 899 tin (5.5%); cả hai có 672; trùng số 97.5%; chỉ A1 có 475; chỉ nguồn kia có 227
+  So tầng với w5 dac_diem_llm_tat_ca (5,702 tin V có dòng): nguồn kia có 1,030 tin (6.3%); cả hai có 661; trùng số 97.4%; chỉ A1 có 486; chỉ nguồn kia có 369
+  Mẫu kiểm: results/vin2/a_mau_kiem_toa.csv (40 tin ngẫu nhiên seed 42 trong 7,284 tin có ít nhất một giá trị); mẫu phụ results/vin2/a_mau_kiem_tang.csv (20 tin có tầng + 20 tin có mã căn)
+
+--- A2. Sàn nhiễu giá rao: nhóm 'cùng căn' (≤ 60 ngày) ---
+  [chat |tat_ca            ] 65 nhóm, 136 tin (cỡ TB 2.09, lớn nhất 3); |ln ppm − trung vị nhóm|: trung vị 1.17% | P75 3.11% | P90 5.61% | lệch 0: 11.8% tin
+  [chat |cung_nhom_tai_san ] 10 nhóm, 21 tin (cỡ TB 2.10, lớn nhất 3); |ln ppm − trung vị nhóm|: trung vị 1.46% | P75 2.92% | P90 5.61% | lệch 0: 4.8% tin
+  [chat |khac_nhom_tai_san ] 55 nhóm, 115 tin (cỡ TB 2.09, lớn nhất 3); |ln ppm − trung vị nhóm|: trung vị 1.16% | P75 3.32% | P90 4.81% | lệch 0: 13.0% tin
+  [long |tat_ca            ] 1,144 nhóm, 4,239 tin (cỡ TB 3.71, lớn nhất 51); |ln ppm − trung vị nhóm|: trung vị 2.90% | P75 7.38% | P90 14.41% | lệch 0: 9.2% tin
+  [long |cung_nhom_tai_san ] 26 nhóm, 52 tin (cỡ TB 2.00, lớn nhất 2); |ln ppm − trung vị nhóm|: trung vị 0.06% | P75 1.50% | P90 4.14% | lệch 0: 3.8% tin
+  [long |khac_nhom_tai_san ] 1,118 nhóm, 4,187 tin (cỡ TB 3.75, lớn nhất 51); |ln ppm − trung vị nhóm|: trung vị 2.94% | P75 7.42% | P90 14.55% | lệch 0: 9.3% tin
+  (bản chặt: cùng phân khu + tòa + tầng + |Δ diện tích| ≤ 1 m², hoặc cùng phân khu + mã căn; bản lỏng: bỏ tầng và mã căn; nối bắc cầu)
+
+--- A3. c3 (pipeline src/vin/vin_mo_hinh.py, không đổi tham số) ---
+  c3                           [(i) ts   ] n 16,378 (36 phân khu) | MdAPE 6.43% [5.58; 7.39] | MdPE +0.03% | PPE5 40.6% | PPE10 67.7% | PPE20 90.2% | MAPE 14.58% | R² log 0.7949
+  (ii) học: tin đăng ≤ 31/01/2026: 12,580 tin (kể cả phân khu '(chưa rõ)'); tin 01/02–31/03/2026: 3,798; bỏ phân khu '(chưa rõ)': 1,479; bỏ phân khu chưa có tin ở phần học: 1 (1 phân khu); kiểm tra: 2,318 tin, 21 phân khu
+  c3                           [(ii) tg  ] n  2,318 (21 phân khu) | MdAPE 5.72% [4.94; 6.70] | MdPE +1.22% | PPE5 44.8% | PPE10 73.6% | PPE20 93.9% | MAPE 7.83% | R² log 0.8863
+
+--- A4. Rò rỉ 'cùng căn' ở (i) ---
+  [chặt, fold_ts_s42] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 89/16,378 = 0.54% (trong số tin thuộc nhóm ≥ 2: 65.4%)
+  [lỏng, fold_ts_s42 (mô tả)] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 3,887/16,378 = 23.73% (trong số tin thuộc nhóm ≥ 2: 91.7%)
+  Nhóm gộp (nhóm tài sản ∪ nhóm cùng căn bản chặt): 16,101 nhóm (nhóm tài sản: 16,161); chia 5 fold theo nhóm (p1_lib.greedy_folds, như fold_ts_s42), seed 42
+  Cỡ fold mới: 0: 3,276, 1: 3,276, 2: 3,276, 3: 3,275, 4: 3,275
+  [chặt, fold sửa] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 0/16,378 = 0.00% (trong số tin thuộc nhóm ≥ 2: 0.0%)
+  [lỏng, fold sửa (mô tả)] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 3,897/16,378 = 23.79% (trong số tin thuộc nhóm ≥ 2: 91.9%)
+  c3                           [(i) sửa  ] n 16,378 (36 phân khu) | MdAPE 6.41% [5.54; 7.40] | MdPE -0.04% | PPE5 40.8% | PPE10 67.9% | PPE20 90.2% | MAPE 14.53% | R² log 0.7941
+  c3                           [(i) ts∩ii] n  2,318 (21 phân khu) | MdAPE 5.38% [4.63; 6.18] | MdPE +0.10% | PPE5 47.4% | PPE10 75.9% | PPE20 94.5% | MAPE 7.35% | R² log 0.8935
+  c3                           [(i) sửa∩ii] n  2,318 (21 phân khu) | MdAPE 5.34% [4.71; 6.07] | MdPE +0.18% | PPE5 47.7% | PPE10 76.0% | PPE20 94.5% | MAPE 7.30% | R² log 0.8952
+  MdAPE c3 (i): trước 6.43% → sau sửa 6.41% (-0.02 điểm %)
+
+--- A5. Mốc giá căn so sánh (trung vị ln ppm tin phần học) ---
+  moc_phan_khu                 [(ii) tg  ] n  2,318 (21 phân khu) | MdAPE 6.87% [5.70; 7.95] | MdPE +0.98% | PPE5 39.5% | PPE10 65.6% | PPE20 90.9% | MAPE 9.11% | R² log 0.8603
+  moc_phan_khu                 [(i) sửa  ] n 16,378 (36 phân khu) | MdAPE 8.48% [7.52; 9.58] | MdPE -2.66% | PPE5 31.9% | PPE10 56.9% | PPE20 84.6% | MAPE 17.13% | R² log 0.7414
+  moc_phan_khu                 [(i) sửa∩ii] n  2,318 (21 phân khu) | MdAPE 6.63% [5.41; 7.80] | MdPE +0.53% | PPE5 40.3% | PPE10 67.3% | PPE20 91.2% | MAPE 8.81% | R² log 0.8673
+  moc_toa                      [(ii) tg  ] n  2,318 (21 phân khu) | MdAPE 6.83% [5.98; 7.84] | MdPE +1.45% | PPE5 39.1% | PPE10 64.6% | PPE20 91.3% | MAPE 9.18% | R² log 0.8605
+  moc_toa                      [(i) sửa  ] n 16,378 (36 phân khu) | MdAPE 8.47% [7.59; 9.57] | MdPE -2.15% | PPE5 32.2% | PPE10 56.9% | PPE20 84.7% | MAPE 17.13% | R² log 0.7364
+  moc_toa                      [(i) sửa∩ii] n  2,318 (21 phân khu) | MdAPE 6.62% [5.70; 7.65] | MdPE +1.13% | PPE5 40.1% | PPE10 66.6% | PPE20 91.2% | MAPE 8.87% | R² log 0.8682
+
+Bảng chỉ số: results/vin2/a3_a5_chi_so.csv | dự đoán: results/vin2/oof_a/*.parquet
+(lần chạy 5: sửa mẫu che số tiền — lần 4 thiếu ranh giới từ, che nhầm chữ sau số; số đo không đổi)
+
+===== 2026-12-05 14:47 | src/vin2/a_do_nen.py =====
+c3: 54 cột (15 cột c0 + 39 cột OSM), tham số PARAMS_V4, mức giá khu vực tắt
+df_scope_vin: 18,243 tin; tập kiểm tra cuối V (loại) 1,865; còn lại (phần CV) 16,378
+
+--- A1. Bóc tòa, tầng, mã căn (regex; src/vin2/boc_toa_tang.py) ---
+  16,378 tin, 3 s
+  Tất cả: có tòa 42.4% | có tầng (số) 7.0% (từ chữ 'tầng' 4.9%, từ mã căn 2.1%; 'lầu' 0.1%) | có tầng hoặc nhóm tầng 28.0% | mã căn đầy đủ 2.1% (+ số căn không rõ tòa 0.1%) | có cả tòa và tầng 4.9% | cờ nhiều căn (để trống) 3.0%
+  Theo đại đô thị (≥ 300 tin; đủ bảng: results/vin2/a1_ty_le_dai_do_thi.csv):
+    Vinhomes Ocean Park          n 4,449 | tòa  53.8% | tầng   7.7% | mã căn   4.6% | tòa+tầng   6.9%
+    Vinhomes Grand Park          n 3,466 | tòa  35.7% | tầng   7.8% | mã căn   1.5% | tòa+tầng   5.6%
+    Vinhomes Smart City          n 2,817 | tòa  50.8% | tầng   8.7% | mã căn   2.3% | tòa+tầng   5.8%
+    Vinhomes Central Park        n 1,282 | tòa  53.0% | tầng   3.7% | mã căn   0.4% | tòa+tầng   3.2%
+    Vinhomes Golden River        n   749 | tòa  31.1% | tầng   2.9% | mã căn   0.3% | tòa+tầng   1.6%
+    Vinhomes Times City          n   634 | tòa  47.0% | tầng   5.7% | mã căn   0.2% | tòa+tầng   4.6%
+    Vinhomes Ocean Park 2        n   610 | tòa  10.2% | tầng   9.2% | mã căn   0.0% | tòa+tầng   1.6%
+    Vinhomes Gardenia            n   504 | tòa  22.0% | tầng   4.0% | mã căn   0.8% | tòa+tầng   2.2%
+    Vinhomes Royal City          n   412 | tòa  43.2% | tầng   5.3% | mã căn   1.2% | tòa+tầng   3.2%
+    Vinhomes Skylake             n   391 | tòa  19.9% | tầng   3.8% | mã căn   0.5% | tòa+tầng   1.0%
+    Vinhomes West Point          n   361 | tòa  29.1% | tầng   2.5% | mã căn   0.3% | tòa+tầng   1.1%
+  So tầng với vin_regex_features (đầu vào c3): nguồn kia có 1,236 tin (7.5%); cả hai có 749; trùng số 95.3%; chỉ A1 có 398; chỉ nguồn kia có 487
+  Tin V (phần CV) thuộc phần kham_pha/kiem_chung của w5: 14,243; thuộc giu_lai hoặc không có ở w5: 2,135 (không nối)
+  So tầng với w5 dac_diem_regex (14,243 tin V có dòng): nguồn kia có 899 tin (5.5%); cả hai có 672; trùng số 97.5%; chỉ A1 có 475; chỉ nguồn kia có 227
+  So tầng với w5 dac_diem_llm_tat_ca (5,702 tin V có dòng): nguồn kia có 1,030 tin (6.3%); cả hai có 661; trùng số 97.4%; chỉ A1 có 486; chỉ nguồn kia có 369
+  Mẫu kiểm: results/vin2/a_mau_kiem_toa.csv (40 tin ngẫu nhiên seed 42 trong 7,284 tin có ít nhất một giá trị); mẫu phụ results/vin2/a_mau_kiem_tang.csv (20 tin có tầng + 20 tin có mã căn)
+
+--- A2. Sàn nhiễu giá rao: nhóm 'cùng căn' (≤ 60 ngày) ---
+  [chat |tat_ca            ] 65 nhóm, 136 tin (cỡ TB 2.09, lớn nhất 3); |ln ppm − trung vị nhóm|: trung vị 1.17% | P75 3.11% | P90 5.61% | lệch 0: 11.8% tin
+  [chat |cung_nhom_tai_san ] 10 nhóm, 21 tin (cỡ TB 2.10, lớn nhất 3); |ln ppm − trung vị nhóm|: trung vị 1.46% | P75 2.92% | P90 5.61% | lệch 0: 4.8% tin
+  [chat |khac_nhom_tai_san ] 55 nhóm, 115 tin (cỡ TB 2.09, lớn nhất 3); |ln ppm − trung vị nhóm|: trung vị 1.16% | P75 3.32% | P90 4.81% | lệch 0: 13.0% tin
+  [long |tat_ca            ] 1,144 nhóm, 4,239 tin (cỡ TB 3.71, lớn nhất 51); |ln ppm − trung vị nhóm|: trung vị 2.90% | P75 7.38% | P90 14.41% | lệch 0: 9.2% tin
+  [long |cung_nhom_tai_san ] 26 nhóm, 52 tin (cỡ TB 2.00, lớn nhất 2); |ln ppm − trung vị nhóm|: trung vị 0.06% | P75 1.50% | P90 4.14% | lệch 0: 3.8% tin
+  [long |khac_nhom_tai_san ] 1,118 nhóm, 4,187 tin (cỡ TB 3.75, lớn nhất 51); |ln ppm − trung vị nhóm|: trung vị 2.94% | P75 7.42% | P90 14.55% | lệch 0: 9.3% tin
+  (bản chặt: cùng phân khu + tòa + tầng + |Δ diện tích| ≤ 1 m², hoặc cùng phân khu + mã căn; bản lỏng: bỏ tầng và mã căn; nối bắc cầu)
+
+--- A3. c3 (pipeline src/vin/vin_mo_hinh.py, không đổi tham số) ---
+  c3                           [(i) ts   ] n 16,378 (36 phân khu) | MdAPE 6.43% [5.58; 7.39] | MdPE +0.03% | PPE5 40.6% | PPE10 67.7% | PPE20 90.2% | MAPE 14.58% | R² log 0.7949
+  (ii) học: tin đăng ≤ 31/01/2026: 12,580 tin (kể cả phân khu '(chưa rõ)'); tin 01/02–31/03/2026: 3,798; bỏ phân khu '(chưa rõ)': 1,479; bỏ phân khu chưa có tin ở phần học: 1 (1 phân khu); kiểm tra: 2,318 tin, 21 phân khu
+  c3                           [(ii) tg  ] n  2,318 (21 phân khu) | MdAPE 5.72% [4.94; 6.70] | MdPE +1.22% | PPE5 44.8% | PPE10 73.6% | PPE20 93.9% | MAPE 7.83% | R² log 0.8863
+
+--- A4. Rò rỉ 'cùng căn' ở (i) ---
+  [chặt, fold_ts_s42] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 89/16,378 = 0.54% (trong số tin thuộc nhóm ≥ 2: 65.4%)
+  [lỏng, fold_ts_s42 (mô tả)] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 3,887/16,378 = 23.73% (trong số tin thuộc nhóm ≥ 2: 91.7%)
+  Nhóm gộp (nhóm tài sản ∪ nhóm cùng căn bản chặt): 16,101 nhóm (nhóm tài sản: 16,161); chia 5 fold theo nhóm (p1_lib.greedy_folds, như fold_ts_s42), seed 42
+  Cỡ fold mới: 0: 3,276, 1: 3,276, 2: 3,276, 3: 3,275, 4: 3,275
+  [chặt, fold sửa] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 0/16,378 = 0.00% (trong số tin thuộc nhóm ≥ 2: 0.0%)
+  [lỏng, fold sửa (mô tả)] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 3,897/16,378 = 23.79% (trong số tin thuộc nhóm ≥ 2: 91.9%)
+  c3                           [(i) sửa  ] n 16,378 (36 phân khu) | MdAPE 6.41% [5.54; 7.40] | MdPE -0.04% | PPE5 40.8% | PPE10 67.9% | PPE20 90.2% | MAPE 14.53% | R² log 0.7941
+  c3                           [(i) ts∩ii] n  2,318 (21 phân khu) | MdAPE 5.38% [4.63; 6.18] | MdPE +0.10% | PPE5 47.4% | PPE10 75.9% | PPE20 94.5% | MAPE 7.35% | R² log 0.8935
+  c3                           [(i) sửa∩ii] n  2,318 (21 phân khu) | MdAPE 5.34% [4.71; 6.07] | MdPE +0.18% | PPE5 47.7% | PPE10 76.0% | PPE20 94.5% | MAPE 7.30% | R² log 0.8952
+  MdAPE c3 (i): trước 6.43% → sau sửa 6.41% (-0.02 điểm %)
+
+--- A5. Mốc giá căn so sánh (trung vị ln ppm tin phần học) ---
+  moc_phan_khu                 [(ii) tg  ] n  2,318 (21 phân khu) | MdAPE 6.87% [5.70; 7.95] | MdPE +0.98% | PPE5 39.5% | PPE10 65.6% | PPE20 90.9% | MAPE 9.11% | R² log 0.8603
+  moc_phan_khu                 [(i) sửa  ] n 16,378 (36 phân khu) | MdAPE 8.48% [7.52; 9.58] | MdPE -2.66% | PPE5 31.9% | PPE10 56.9% | PPE20 84.6% | MAPE 17.13% | R² log 0.7414
+  moc_phan_khu                 [(i) sửa∩ii] n  2,318 (21 phân khu) | MdAPE 6.63% [5.41; 7.80] | MdPE +0.53% | PPE5 40.3% | PPE10 67.3% | PPE20 91.2% | MAPE 8.81% | R² log 0.8673
+  moc_toa                      [(ii) tg  ] n  2,318 (21 phân khu) | MdAPE 6.83% [5.98; 7.84] | MdPE +1.45% | PPE5 39.1% | PPE10 64.6% | PPE20 91.3% | MAPE 9.18% | R² log 0.8605
+  moc_toa                      [(i) sửa  ] n 16,378 (36 phân khu) | MdAPE 8.47% [7.59; 9.57] | MdPE -2.15% | PPE5 32.2% | PPE10 56.9% | PPE20 84.7% | MAPE 17.13% | R² log 0.7364
+  moc_toa                      [(i) sửa∩ii] n  2,318 (21 phân khu) | MdAPE 6.62% [5.70; 7.65] | MdPE +1.13% | PPE5 40.1% | PPE10 66.6% | PPE20 91.2% | MAPE 8.87% | R² log 0.8682
+
+Bảng chỉ số: results/vin2/a3_a5_chi_so.csv | dự đoán: results/vin2/oof_a/*.parquet
+
+===== 2026-12-05 14:47 | src/vin2/a_do_nen.py =====
+c3: 54 cột (15 cột c0 + 39 cột OSM), tham số PARAMS_V4, mức giá khu vực tắt
+df_scope_vin: 18,243 tin; tập kiểm tra cuối V (loại) 1,865; còn lại (phần CV) 16,378
+
+--- A1. Bóc tòa, tầng, mã căn (regex; src/vin2/boc_toa_tang.py) ---
+  16,378 tin, 3 s
+  Tất cả: có tòa 42.4% | có tầng (số) 7.0% (từ chữ 'tầng' 4.9%, từ mã căn 2.1%; 'lầu' 0.1%) | có tầng hoặc nhóm tầng 28.0% | mã căn đầy đủ 2.1% (+ số căn không rõ tòa 0.1%) | có cả tòa và tầng 4.9% | cờ nhiều căn (để trống) 3.0%
+  Theo đại đô thị (≥ 300 tin; đủ bảng: results/vin2/a1_ty_le_dai_do_thi.csv):
+    Vinhomes Ocean Park          n 4,449 | tòa  53.8% | tầng   7.7% | mã căn   4.6% | tòa+tầng   6.9%
+    Vinhomes Grand Park          n 3,466 | tòa  35.7% | tầng   7.8% | mã căn   1.5% | tòa+tầng   5.6%
+    Vinhomes Smart City          n 2,817 | tòa  50.8% | tầng   8.7% | mã căn   2.3% | tòa+tầng   5.8%
+    Vinhomes Central Park        n 1,282 | tòa  53.0% | tầng   3.7% | mã căn   0.4% | tòa+tầng   3.2%
+    Vinhomes Golden River        n   749 | tòa  31.1% | tầng   2.9% | mã căn   0.3% | tòa+tầng   1.6%
+    Vinhomes Times City          n   634 | tòa  47.0% | tầng   5.7% | mã căn   0.2% | tòa+tầng   4.6%
+    Vinhomes Ocean Park 2        n   610 | tòa  10.2% | tầng   9.2% | mã căn   0.0% | tòa+tầng   1.6%
+    Vinhomes Gardenia            n   504 | tòa  22.0% | tầng   4.0% | mã căn   0.8% | tòa+tầng   2.2%
+    Vinhomes Royal City          n   412 | tòa  43.2% | tầng   5.3% | mã căn   1.2% | tòa+tầng   3.2%
+    Vinhomes Skylake             n   391 | tòa  19.9% | tầng   3.8% | mã căn   0.5% | tòa+tầng   1.0%
+    Vinhomes West Point          n   361 | tòa  29.1% | tầng   2.5% | mã căn   0.3% | tòa+tầng   1.1%
+  So tầng với vin_regex_features (đầu vào c3): nguồn kia có 1,236 tin (7.5%); cả hai có 749; trùng số 95.3%; chỉ A1 có 398; chỉ nguồn kia có 487
+  Tin V (phần CV) thuộc phần kham_pha/kiem_chung của w5: 14,243; thuộc giu_lai hoặc không có ở w5: 2,135 (không nối)
+  So tầng với w5 dac_diem_regex (14,243 tin V có dòng): nguồn kia có 899 tin (5.5%); cả hai có 672; trùng số 97.5%; chỉ A1 có 475; chỉ nguồn kia có 227
+  So tầng với w5 dac_diem_llm_tat_ca (5,702 tin V có dòng): nguồn kia có 1,030 tin (6.3%); cả hai có 661; trùng số 97.4%; chỉ A1 có 486; chỉ nguồn kia có 369
+  Mẫu kiểm: results/vin2/a_mau_kiem_toa.csv (40 tin ngẫu nhiên seed 42 trong 7,284 tin có ít nhất một giá trị); mẫu phụ results/vin2/a_mau_kiem_tang.csv (20 tin có tầng + 20 tin có mã căn)
+
+--- A2. Sàn nhiễu giá rao: nhóm 'cùng căn' (≤ 60 ngày) ---
+  [chat |tat_ca            ] 65 nhóm, 136 tin (cỡ TB 2.09, lớn nhất 3); |ln ppm − trung vị nhóm|: trung vị 1.17% | P75 3.11% | P90 5.61% | lệch 0: 11.8% tin
+  [chat |cung_nhom_tai_san ] 10 nhóm, 21 tin (cỡ TB 2.10, lớn nhất 3); |ln ppm − trung vị nhóm|: trung vị 1.46% | P75 2.92% | P90 5.61% | lệch 0: 4.8% tin
+  [chat |khac_nhom_tai_san ] 55 nhóm, 115 tin (cỡ TB 2.09, lớn nhất 3); |ln ppm − trung vị nhóm|: trung vị 1.16% | P75 3.32% | P90 4.81% | lệch 0: 13.0% tin
+  [long |tat_ca            ] 1,144 nhóm, 4,239 tin (cỡ TB 3.71, lớn nhất 51); |ln ppm − trung vị nhóm|: trung vị 2.90% | P75 7.38% | P90 14.41% | lệch 0: 9.2% tin
+  [long |cung_nhom_tai_san ] 26 nhóm, 52 tin (cỡ TB 2.00, lớn nhất 2); |ln ppm − trung vị nhóm|: trung vị 0.06% | P75 1.50% | P90 4.14% | lệch 0: 3.8% tin
+  [long |khac_nhom_tai_san ] 1,118 nhóm, 4,187 tin (cỡ TB 3.75, lớn nhất 51); |ln ppm − trung vị nhóm|: trung vị 2.94% | P75 7.42% | P90 14.55% | lệch 0: 9.3% tin
+  (bản chặt: cùng phân khu + tòa + tầng + |Δ diện tích| ≤ 1 m², hoặc cùng phân khu + mã căn; bản lỏng: bỏ tầng và mã căn; nối bắc cầu)
+
+--- A3. c3 (pipeline src/vin/vin_mo_hinh.py, không đổi tham số) ---
+  c3                           [(i) ts   ] n 16,378 (36 phân khu) | MdAPE 6.43% [5.58; 7.39] | MdPE +0.03% | PPE5 40.6% | PPE10 67.7% | PPE20 90.2% | MAPE 14.58% | R² log 0.7949
+  (ii) học: tin đăng ≤ 31/01/2026: 12,580 tin (kể cả phân khu '(chưa rõ)'); tin 01/02–31/03/2026: 3,798; bỏ phân khu '(chưa rõ)': 1,479; bỏ phân khu chưa có tin ở phần học: 1 (1 phân khu); kiểm tra: 2,318 tin, 21 phân khu
+  c3                           [(ii) tg  ] n  2,318 (21 phân khu) | MdAPE 5.72% [4.94; 6.70] | MdPE +1.22% | PPE5 44.8% | PPE10 73.6% | PPE20 93.9% | MAPE 7.83% | R² log 0.8863
+
+--- A4. Rò rỉ 'cùng căn' ở (i) ---
+  [chặt, fold_ts_s42] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 89/16,378 = 0.54% (trong số tin thuộc nhóm ≥ 2: 65.4%)
+  [lỏng, fold_ts_s42 (mô tả)] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 3,887/16,378 = 23.73% (trong số tin thuộc nhóm ≥ 2: 91.7%)
+  Nhóm gộp (nhóm tài sản ∪ nhóm cùng căn bản chặt): 16,101 nhóm (nhóm tài sản: 16,161); chia 5 fold theo nhóm (p1_lib.greedy_folds, như fold_ts_s42), seed 42
+  Cỡ fold mới: 0: 3,276, 1: 3,276, 2: 3,276, 3: 3,275, 4: 3,275
+  [chặt, fold sửa] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 0/16,378 = 0.00% (trong số tin thuộc nhóm ≥ 2: 0.0%)
+  [lỏng, fold sửa (mô tả)] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 3,897/16,378 = 23.79% (trong số tin thuộc nhóm ≥ 2: 91.9%)
+  c3                           [(i) sửa  ] n 16,378 (36 phân khu) | MdAPE 6.41% [5.54; 7.40] | MdPE -0.04% | PPE5 40.8% | PPE10 67.9% | PPE20 90.2% | MAPE 14.53% | R² log 0.7941
+  c3                           [(i) ts∩ii] n  2,318 (21 phân khu) | MdAPE 5.38% [4.63; 6.18] | MdPE +0.10% | PPE5 47.4% | PPE10 75.9% | PPE20 94.5% | MAPE 7.35% | R² log 0.8935
+  c3                           [(i) sửa∩ii] n  2,318 (21 phân khu) | MdAPE 5.34% [4.71; 6.07] | MdPE +0.18% | PPE5 47.7% | PPE10 76.0% | PPE20 94.5% | MAPE 7.30% | R² log 0.8952
+  MdAPE c3 (i): trước 6.43% → sau sửa 6.41% (-0.02 điểm %)
+
+--- A5. Mốc giá căn so sánh (trung vị ln ppm tin phần học) ---
+  moc_phan_khu                 [(ii) tg  ] n  2,318 (21 phân khu) | MdAPE 6.87% [5.70; 7.95] | MdPE +0.98% | PPE5 39.5% | PPE10 65.6% | PPE20 90.9% | MAPE 9.11% | R² log 0.8603
+  moc_phan_khu                 [(i) sửa  ] n 16,378 (36 phân khu) | MdAPE 8.48% [7.52; 9.58] | MdPE -2.66% | PPE5 31.9% | PPE10 56.9% | PPE20 84.6% | MAPE 17.13% | R² log 0.7414
+  moc_phan_khu                 [(i) sửa∩ii] n  2,318 (21 phân khu) | MdAPE 6.63% [5.41; 7.80] | MdPE +0.53% | PPE5 40.3% | PPE10 67.3% | PPE20 91.2% | MAPE 8.81% | R² log 0.8673
+  moc_toa                      [(ii) tg  ] n  2,318 (21 phân khu) | MdAPE 6.83% [5.98; 7.84] | MdPE +1.45% | PPE5 39.1% | PPE10 64.6% | PPE20 91.3% | MAPE 9.18% | R² log 0.8605
+  moc_toa                      [(i) sửa  ] n 16,378 (36 phân khu) | MdAPE 8.47% [7.59; 9.57] | MdPE -2.15% | PPE5 32.2% | PPE10 56.9% | PPE20 84.7% | MAPE 17.13% | R² log 0.7364
+  moc_toa                      [(i) sửa∩ii] n  2,318 (21 phân khu) | MdAPE 6.62% [5.70; 7.65] | MdPE +1.13% | PPE5 40.1% | PPE10 66.6% | PPE20 91.2% | MAPE 8.87% | R² log 0.8682
+
+Bảng chỉ số: results/vin2/a3_a5_chi_so.csv | dự đoán: results/vin2/oof_a/*.parquet
+(lần chạy 6: lần 4–5 mẫu che số tiền có ký tự điều khiển thay cho ranh giới từ; sửa; số đo không đổi)
+
+===== 2026-12-05 14:48 | src/vin2/a_do_nen.py =====
+c3: 54 cột (15 cột c0 + 39 cột OSM), tham số PARAMS_V4, mức giá khu vực tắt
+df_scope_vin: 18,243 tin; tập kiểm tra cuối V (loại) 1,865; còn lại (phần CV) 16,378
+
+--- A1. Bóc tòa, tầng, mã căn (regex; src/vin2/boc_toa_tang.py) ---
+  16,378 tin, 3 s
+  Tất cả: có tòa 42.4% | có tầng (số) 7.0% (từ chữ 'tầng' 4.9%, từ mã căn 2.1%; 'lầu' 0.1%) | có tầng hoặc nhóm tầng 28.0% | mã căn đầy đủ 2.1% (+ số căn không rõ tòa 0.1%) | có cả tòa và tầng 4.9% | cờ nhiều căn (để trống) 3.0%
+  Theo đại đô thị (≥ 300 tin; đủ bảng: results/vin2/a1_ty_le_dai_do_thi.csv):
+    Vinhomes Ocean Park          n 4,449 | tòa  53.8% | tầng   7.7% | mã căn   4.6% | tòa+tầng   6.9%
+    Vinhomes Grand Park          n 3,466 | tòa  35.7% | tầng   7.8% | mã căn   1.5% | tòa+tầng   5.6%
+    Vinhomes Smart City          n 2,817 | tòa  50.8% | tầng   8.7% | mã căn   2.3% | tòa+tầng   5.8%
+    Vinhomes Central Park        n 1,282 | tòa  53.0% | tầng   3.7% | mã căn   0.4% | tòa+tầng   3.2%
+    Vinhomes Golden River        n   749 | tòa  31.1% | tầng   2.9% | mã căn   0.3% | tòa+tầng   1.6%
+    Vinhomes Times City          n   634 | tòa  47.0% | tầng   5.7% | mã căn   0.2% | tòa+tầng   4.6%
+    Vinhomes Ocean Park 2        n   610 | tòa  10.2% | tầng   9.2% | mã căn   0.0% | tòa+tầng   1.6%
+    Vinhomes Gardenia            n   504 | tòa  22.0% | tầng   4.0% | mã căn   0.8% | tòa+tầng   2.2%
+    Vinhomes Royal City          n   412 | tòa  43.2% | tầng   5.3% | mã căn   1.2% | tòa+tầng   3.2%
+    Vinhomes Skylake             n   391 | tòa  19.9% | tầng   3.8% | mã căn   0.5% | tòa+tầng   1.0%
+    Vinhomes West Point          n   361 | tòa  29.1% | tầng   2.5% | mã căn   0.3% | tòa+tầng   1.1%
+  So tầng với vin_regex_features (đầu vào c3): nguồn kia có 1,236 tin (7.5%); cả hai có 749; trùng số 95.3%; chỉ A1 có 398; chỉ nguồn kia có 487
+  Tin V (phần CV) thuộc phần kham_pha/kiem_chung của w5: 14,243; thuộc giu_lai hoặc không có ở w5: 2,135 (không nối)
+  So tầng với w5 dac_diem_regex (14,243 tin V có dòng): nguồn kia có 899 tin (5.5%); cả hai có 672; trùng số 97.5%; chỉ A1 có 475; chỉ nguồn kia có 227
+  So tầng với w5 dac_diem_llm_tat_ca (5,702 tin V có dòng): nguồn kia có 1,030 tin (6.3%); cả hai có 661; trùng số 97.4%; chỉ A1 có 486; chỉ nguồn kia có 369
+  Mẫu kiểm: results/vin2/a_mau_kiem_toa.csv (40 tin ngẫu nhiên seed 42 trong 7,284 tin có ít nhất một giá trị); mẫu phụ results/vin2/a_mau_kiem_tang.csv (20 tin có tầng + 20 tin có mã căn)
+
+--- A2. Sàn nhiễu giá rao: nhóm 'cùng căn' (≤ 60 ngày) ---
+  [chat |tat_ca            ] 65 nhóm, 136 tin (cỡ TB 2.09, lớn nhất 3); |ln ppm − trung vị nhóm|: trung vị 1.17% | P75 3.11% | P90 5.61% | lệch 0: 11.8% tin
+  [chat |cung_nhom_tai_san ] 10 nhóm, 21 tin (cỡ TB 2.10, lớn nhất 3); |ln ppm − trung vị nhóm|: trung vị 1.46% | P75 2.92% | P90 5.61% | lệch 0: 4.8% tin
+  [chat |khac_nhom_tai_san ] 55 nhóm, 115 tin (cỡ TB 2.09, lớn nhất 3); |ln ppm − trung vị nhóm|: trung vị 1.16% | P75 3.32% | P90 4.81% | lệch 0: 13.0% tin
+  [long |tat_ca            ] 1,144 nhóm, 4,239 tin (cỡ TB 3.71, lớn nhất 51); |ln ppm − trung vị nhóm|: trung vị 2.90% | P75 7.38% | P90 14.41% | lệch 0: 9.2% tin
+  [long |cung_nhom_tai_san ] 26 nhóm, 52 tin (cỡ TB 2.00, lớn nhất 2); |ln ppm − trung vị nhóm|: trung vị 0.06% | P75 1.50% | P90 4.14% | lệch 0: 3.8% tin
+  [long |khac_nhom_tai_san ] 1,118 nhóm, 4,187 tin (cỡ TB 3.75, lớn nhất 51); |ln ppm − trung vị nhóm|: trung vị 2.94% | P75 7.42% | P90 14.55% | lệch 0: 9.3% tin
+  (bản chặt: cùng phân khu + tòa + tầng + |Δ diện tích| ≤ 1 m², hoặc cùng phân khu + mã căn; bản lỏng: bỏ tầng và mã căn; nối bắc cầu)
+
+--- A3. c3 (pipeline src/vin/vin_mo_hinh.py, không đổi tham số) ---
+  c3                           [(i) ts   ] n 16,378 (36 phân khu) | MdAPE 6.43% [5.58; 7.39] | MdPE +0.03% | PPE5 40.6% | PPE10 67.7% | PPE20 90.2% | MAPE 14.58% | R² log 0.7949
+  (ii) học: tin đăng ≤ 31/01/2026: 12,580 tin (kể cả phân khu '(chưa rõ)'); tin 01/02–31/03/2026: 3,798; bỏ phân khu '(chưa rõ)': 1,479; bỏ phân khu chưa có tin ở phần học: 1 (1 phân khu); kiểm tra: 2,318 tin, 21 phân khu
+  c3                           [(ii) tg  ] n  2,318 (21 phân khu) | MdAPE 5.72% [4.94; 6.70] | MdPE +1.22% | PPE5 44.8% | PPE10 73.6% | PPE20 93.9% | MAPE 7.83% | R² log 0.8863
+
+--- A4. Rò rỉ 'cùng căn' ở (i) ---
+  [chặt, fold_ts_s42] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 89/16,378 = 0.54% (trong số tin thuộc nhóm ≥ 2: 65.4%)
+  [lỏng, fold_ts_s42 (mô tả)] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 3,887/16,378 = 23.73% (trong số tin thuộc nhóm ≥ 2: 91.7%)
+  Nhóm gộp (nhóm tài sản ∪ nhóm cùng căn bản chặt): 16,101 nhóm (nhóm tài sản: 16,161); chia 5 fold theo nhóm (p1_lib.greedy_folds, như fold_ts_s42), seed 42
+  Cỡ fold mới: 0: 3,276, 1: 3,276, 2: 3,276, 3: 3,275, 4: 3,275
+  [chặt, fold sửa] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 0/16,378 = 0.00% (trong số tin thuộc nhóm ≥ 2: 0.0%)
+  [lỏng, fold sửa (mô tả)] tin kiểm tra có tin 'cùng căn' ở phần học cùng fold: 3,897/16,378 = 23.79% (trong số tin thuộc nhóm ≥ 2: 91.9%)
+  c3                           [(i) sửa  ] n 16,378 (36 phân khu) | MdAPE 6.41% [5.54; 7.40] | MdPE -0.04% | PPE5 40.8% | PPE10 67.9% | PPE20 90.2% | MAPE 14.53% | R² log 0.7941
+  c3                           [(i) ts∩ii] n  2,318 (21 phân khu) | MdAPE 5.38% [4.63; 6.18] | MdPE +0.10% | PPE5 47.4% | PPE10 75.9% | PPE20 94.5% | MAPE 7.35% | R² log 0.8935
+  c3                           [(i) sửa∩ii] n  2,318 (21 phân khu) | MdAPE 5.34% [4.71; 6.07] | MdPE +0.18% | PPE5 47.7% | PPE10 76.0% | PPE20 94.5% | MAPE 7.30% | R² log 0.8952
+  MdAPE c3 (i): trước 6.43% → sau sửa 6.41% (-0.02 điểm %)
+
+--- A5. Mốc giá căn so sánh (trung vị ln ppm tin phần học) ---
+  moc_phan_khu                 [(ii) tg  ] n  2,318 (21 phân khu) | MdAPE 6.87% [5.70; 7.95] | MdPE +0.98% | PPE5 39.5% | PPE10 65.6% | PPE20 90.9% | MAPE 9.11% | R² log 0.8603
+  moc_phan_khu                 [(i) sửa  ] n 16,378 (36 phân khu) | MdAPE 8.48% [7.52; 9.58] | MdPE -2.66% | PPE5 31.9% | PPE10 56.9% | PPE20 84.6% | MAPE 17.13% | R² log 0.7414
+  moc_phan_khu                 [(i) sửa∩ii] n  2,318 (21 phân khu) | MdAPE 6.63% [5.41; 7.80] | MdPE +0.53% | PPE5 40.3% | PPE10 67.3% | PPE20 91.2% | MAPE 8.81% | R² log 0.8673
+  moc_toa                      [(ii) tg  ] n  2,318 (21 phân khu) | MdAPE 6.83% [5.98; 7.84] | MdPE +1.45% | PPE5 39.1% | PPE10 64.6% | PPE20 91.3% | MAPE 9.18% | R² log 0.8605
+  moc_toa                      [(i) sửa  ] n 16,378 (36 phân khu) | MdAPE 8.47% [7.59; 9.57] | MdPE -2.15% | PPE5 32.2% | PPE10 56.9% | PPE20 84.7% | MAPE 17.13% | R² log 0.7364
+  moc_toa                      [(i) sửa∩ii] n  2,318 (21 phân khu) | MdAPE 6.62% [5.70; 7.65] | MdPE +1.13% | PPE5 40.1% | PPE10 66.6% | PPE20 91.2% | MAPE 8.87% | R² log 0.8682
+
+Bảng chỉ số: results/vin2/a3_a5_chi_so.csv | dự đoán: results/vin2/oof_a/*.parquet

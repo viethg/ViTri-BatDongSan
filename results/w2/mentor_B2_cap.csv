@@ -1,0 +1,9 @@
+﻿nguon_mat_tien,nhom,cap,n,r,vif_cap
+cột gốc,Nhà,ln diện tích – ln mặt tiền,16194,0.637,1.683
+cột gốc,Nhà,ln diện tích – mặt tiền/√diện tích,16194,0.003,1.0
+cột gốc,Đất,ln diện tích – ln mặt tiền,22317,0.849,3.575
+cột gốc,Đất,ln diện tích – mặt tiền/√diện tích,22317,0.178,1.033
+hợp nhất gốc + regex,Nhà,ln diện tích – ln mặt tiền,18484,0.669,1.808
+hợp nhất gốc + regex,Nhà,ln diện tích – mặt tiền/√diện tích,18484,0.012,1.0
+hợp nhất gốc + regex,Đất,ln diện tích – ln mặt tiền,24949,0.847,3.541
+hợp nhất gốc + regex,Đất,ln diện tích – mặt tiền/√diện tích,24949,0.309,1.106

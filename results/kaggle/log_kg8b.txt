@@ -1,0 +1,35 @@
+Độ tản R_u (trung vị khoảng cách tới tâm đơn vị), theo tin: trung vị 228 m, p75 645 m; R_u = 0: 10.4% tin
+Medoid: khoảng cách medoid → tâm đơn vị, theo tin: trung vị 78 m, p75 195 m
+Kiểm: OSM tính lại ở U và EX (seed 42) trùng kg5 (28 s)
+seed 42 xong (57 s)
+seed 43 xong (84 s)
+seed 44 xong (109 s)
+seed 45 xong (134 s)
+seed 46 xong (158 s)
+
+Hiệu R² theo seed (KTC 95% bootstrap theo đơn vị):
+phep  E_xáo − U_medoid  K6 họ B  U_medoid − U
+seed                                         
+42             -0.0001   0.0107        0.0107
+43             -0.0013   0.0135        0.0148
+44              0.0073   0.0127        0.0054
+45              0.0002   0.0069        0.0067
+46              0.0048   0.0124        0.0076
+ seed             phep                  so_sanh     dR2      lo     hi
+   42          K6 họ B        (B,E_xáo) − (B,U)  0.0107  0.0020 0.0185
+   42     U_medoid − U     (B,U_medoid) − (B,U)  0.0107  0.0037 0.0168
+   42 E_xáo − U_medoid (B,E_xáo) − (B,U_medoid) -0.0001 -0.0051 0.0053
+   43          K6 họ B        (B,E_xáo) − (B,U)  0.0135  0.0046 0.0234
+   43     U_medoid − U     (B,U_medoid) − (B,U)  0.0148  0.0071 0.0227
+   43 E_xáo − U_medoid (B,E_xáo) − (B,U_medoid) -0.0013 -0.0057 0.0039
+   44          K6 họ B        (B,E_xáo) − (B,U)  0.0127  0.0029 0.0233
+   44     U_medoid − U     (B,U_medoid) − (B,U)  0.0054 -0.0032 0.0142
+   44 E_xáo − U_medoid (B,E_xáo) − (B,U_medoid)  0.0073  0.0008 0.0145
+   45          K6 họ B        (B,E_xáo) − (B,U)  0.0069 -0.0011 0.0163
+   45     U_medoid − U     (B,U_medoid) − (B,U)  0.0067  0.0003 0.0130
+   45 E_xáo − U_medoid (B,E_xáo) − (B,U_medoid)  0.0002 -0.0052 0.0065
+   46          K6 họ B        (B,E_xáo) − (B,U)  0.0124  0.0034 0.0215
+   46     U_medoid − U     (B,U_medoid) − (B,U)  0.0076 -0.0015 0.0163
+   46 E_xáo − U_medoid (B,E_xáo) − (B,U_medoid)  0.0048 -0.0024 0.0124
+Trung bình 5 seed: {'E_xáo − U_medoid': 0.0022, 'K6 họ B': 0.0112, 'U_medoid − U': 0.009}
+Kiểm: K6 họ B ở seed 42 = +0.0107, khớp NK6. Tổng thời gian 158 s

@@ -1,0 +1,6 @@
+Phần CV: 43.187 tin; fold fold_don_vi_s42: 0: 8.620, 1: 8.626, 2: 8.696, 3: 8.622, 4: 8.623
+
+1. Kiểm tái lập (fold 0, 34.567 tin học, 8.620 tin kiểm tra, 12,3 giây): lệch tuyệt đối lớn nhất 0.000e+00; trung bình 0.000e+00; số tin lệch > 1e-6: 0
+   Đạt (< 1e-6).
+
+Xong (chỉ kiểm tái lập) trong 12,7 giây.

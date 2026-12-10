@@ -1,0 +1,111 @@
+{
+ "goc": {
+  "trang_thai": "bo_qua_da_co",
+  "luc": "2026-12-05 21:49:24"
+ },
+ "R0_s42": {
+  "trang_thai": "bo_qua_da_co",
+  "luc": "2026-12-05 21:49:24"
+ },
+ "tong": "xong",
+ "pid": 20692,
+ "lenh_chay_lai": [
+  "src/geo/c0_chay.py"
+ ],
+ "R10_s42": {
+  "trang_thai": "xong",
+  "giay": 58,
+  "luc": "2026-12-05 21:50:22"
+ },
+ "R10_s43": {
+  "trang_thai": "xong",
+  "giay": 41,
+  "luc": "2026-12-05 21:51:03"
+ },
+ "R10_s44": {
+  "trang_thai": "xong",
+  "giay": 40,
+  "luc": "2026-12-05 21:51:43"
+ },
+ "R25_s42": {
+  "trang_thai": "xong",
+  "giay": 38,
+  "luc": "2026-12-05 21:52:22"
+ },
+ "R25_s43": {
+  "trang_thai": "xong",
+  "giay": 39,
+  "luc": "2026-12-05 21:53:01"
+ },
+ "R25_s44": {
+  "trang_thai": "xong",
+  "giay": 41,
+  "luc": "2026-12-05 21:53:42"
+ },
+ "R50_s42": {
+  "trang_thai": "xong",
+  "giay": 40,
+  "luc": "2026-12-05 21:54:22"
+ },
+ "R50_s43": {
+  "trang_thai": "xong",
+  "giay": 43,
+  "luc": "2026-12-05 21:55:05"
+ },
+ "R50_s44": {
+  "trang_thai": "xong",
+  "giay": 56,
+  "luc": "2026-12-05 21:56:01"
+ },
+ "R100_s42": {
+  "trang_thai": "xong",
+  "giay": 40,
+  "luc": "2026-12-05 21:56:41"
+ },
+ "R100_s43": {
+  "trang_thai": "xong",
+  "giay": 60,
+  "luc": "2026-12-05 21:57:41"
+ },
+ "R100_s44": {
+  "trang_thai": "xong",
+  "giay": 44,
+  "luc": "2026-12-05 21:58:26"
+ },
+ "R200_s42": {
+  "trang_thai": "xong",
+  "giay": 41,
+  "luc": "2026-12-05 21:59:06"
+ },
+ "R200_s43": {
+  "trang_thai": "xong",
+  "giay": 43,
+  "luc": "2026-12-05 21:59:49"
+ },
+ "R200_s44": {
+  "trang_thai": "xong",
+  "giay": 42,
+  "luc": "2026-12-05 22:00:31"
+ },
+ "R500_s42": {
+  "trang_thai": "xong",
+  "giay": 49,
+  "luc": "2026-12-05 22:01:21"
+ },
+ "R500_s43": {
+  "trang_thai": "xong",
+  "giay": 41,
+  "luc": "2026-12-05 22:02:02"
+ },
+ "R500_s44": {
+  "trang_thai": "xong",
+  "giay": 40,
+  "luc": "2026-12-05 22:02:42"
+ },
+ "tong_hop": {
+  "trang_thai": "xong",
+  "ghi_chu": "lần đầu lỗi set_ticks(dict_keys); đã sửa, chạy tay src/geo/c2_tong_hop.py",
+  "luc": "2026-12-05 22:05:10"
+ },
+ "buoc_loi": []
+}

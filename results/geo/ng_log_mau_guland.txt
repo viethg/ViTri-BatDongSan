@@ -1,0 +1,3 @@
+DN the_doc 62 the_co_toa 36 ghi_mau 30 duong ['/mua-ban-dat-tho-cu-duong-dang-vu-hy-quan-son-tra-da-nang', '/mua-ban-khach-san-duong-nguyen-van-thoai-quan-son-tra-da-nang']
+HCM the_doc 98 the_co_toa 36 ghi_mau 30 duong ['/mua-ban-nha-mat-pho-mat-tien-duong-bach-ma-quan-10-tp-ho-chi-minh', '/mua-ban-nha-mat-pho-mat-tien-duong-ta-quang-buu-quan-8-tp-ho-chi-minh']
+HN the_doc 92 the_co_toa 29 ghi_mau 29 duong ['/mua-ban-dat-tho-cu-duong-hoang-liet-quan-hoang-mai-ha-noi', '/mua-ban-nha-mat-pho-mat-tien-duong-thach-ban-quan-long-bien-ha-noi']

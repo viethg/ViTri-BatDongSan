@@ -1,0 +1,133 @@
+
+[T01] 4 tin | loại {'Đất': 2, 'Nhà': 2} | cặp (giá, diện tích) 1 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 4 | tổ hợp (loại, giá, diện tích, đường): 2 (in 2)
+  GIỮ r159337 | Nhà | Diệp Minh Châu / Hòa Xuân | 6.5 tỷ | 100 m² | 2026-02-25 | Cần bán dãy trọ 5 phòng mặt tiền đường Diệp Minh Châu thuộc Hoà xuân, Tp Đa nẵng. - Hiện trạng: có 5
+      r144605 | Đất | Diệp Minh Châu / Hòa Xuân | 6.5 tỷ | 100 m² | 2026-01-23 | Bán đất có dãy trọ 5 phòng - MT Diệp Minh Châu, Hòa Xuân. 100m² (ngang 5m) | Đông Bắc | 7,5m. Thu nh
+
+[T02] 3 tin | loại {'Đất': 2, 'Nhà': 1} | cặp (giá, diện tích) 1 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 3 | tổ hợp (loại, giá, diện tích, đường): 2 (in 2)
+  GIỮ r152480 | Đất | Nguyễn Hữu Hào / Khuê Mỹ | 8.9 tỷ | 90 m² | 2026-02-09 | Bán 2 tầng đường Nguyễn Hữu Hào - Nam Việt Á , Ngũ Hành Sơn. - Diện tích 4.5m * 20m = 90m2 - Nhà thi
+      r120052 | Nhà | Nguyễn Hữu Hào / Khuê Mỹ | 8.9 tỷ | 90 m² | 2025-12-30 | Bán gấp nhà nam việt á, mặt tiền Nguyễn Hữu Hào. - Diện tích 4.5* 20= 90m2 -Nhà hai tầng có hai phòn
+
+[T03] 3 tin | loại {'Nhà': 2, 'Đất': 1} | cặp (giá, diện tích) 1 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 2 | tổ hợp (loại, giá, diện tích, đường): 2 (in 2)
+  GIỮ r40116 | Đất | Đặng Chất / Hòa Khánh Bắc | 5.3 tỷ | 200 m² | 2025-08-29 | BÁN ĐẤT MẶT TIỀN ĐƯỜNG ĐẶNG CHẤT VỊ TRÍ ĐẸP ĐẦU TƯ SINH LỜI Vị trí: Mặt tiền đường 7m5, có vỉa hè rộ
+      r48486 | Nhà | Đặng Chất / Hòa Khánh Bắc | 5.3 tỷ | 200 m² | 2025-08-15 | Siêu phẩm đầu tư - mặt tiền đường 7m5. Nhà cấp 4 - đất đẹp - vị trí kinh doanh tốt. Gần chợ Thanh Vi
+
+[T04] 3 tin | loại {'Biệt thự/Nhà liền kề': 2, 'Đất': 1} | cặp (giá, diện tích) 1 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 2 | tổ hợp (loại, giá, diện tích, đường): 2 (in 2)
+  GIỮ r180952 | Biệt thự/Nhà liền kề | Nguyễn Cao Luyện / Phước Mỹ | 52 tỷ | 300 m² | 2026-03-21 | BÁN BIỆT THỰ 300M2 PHỐ BIỂN NGUYỄN CAO LUYỆN CÁCH BIỂN MỸ KHÊ 150M Vị trí đắc địa đường Nguyễn Cao L
+      r160802 | Đất | Nguyễn Cao Luyện / Phước Mỹ | 52 tỷ | 300 m² | 2026-02-27 | Mặt tiền Nguyễn Cao Luyện, sát biển Mỹ Khê. ----- - Trục thông Hồ Nghinh. Sát biển Mỹ Khê. - Diện tí
+
+[T05] 5 tin | loại {'Đất': 4, 'Nhà': 1} | cặp (giá, diện tích) 1 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 5 | tổ hợp (loại, giá, diện tích, đường): 2 (in 2)
+  GIỮ r172392 | Đất | Hoàng Công Chất / Khuê Mỹ | 6.8 tỷ | 90 m² | 2026-03-17 | GIẢM 400 TRIỆU BÁN NHANH LÔ HOÀNG CÔNG CHẤT SẠCH ĐẸP 500m RA BÃI TẮM SƠN THUỶ Diện tích 90m2 ( 4,5x2
+      r82016 | Nhà | Hoàng Công Chất / Khuê Mỹ | 6.8 tỷ | 90 m² | 2025-10-01 | HOÀNG CÔNG CHẤT SÁT BIỂN, 3 PHÚT RA BÃI TẮM SƠN THUỶ VỊ TRÍ VÀNG NGŨ HÀNH SƠN Vị trí: Đường Hoàng Cô
+
+[T06] 5 tin | loại {'Nhà': 3, 'Shophouse': 1, 'Biệt thự/Nhà liền kề': 1} | cặp (giá, diện tích) 1 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 4 | tổ hợp (loại, giá, diện tích, đường): 3 (in 3)
+  GIỮ r155395 | Nhà | Tiên Sơn / Hòa Cường Bắc | 12 tỷ | 110 m² | 2026-02-05 | Nhà 3 mặt thoáng trung tâm Hải Châu có sẵn dòng tiền 16tr/tháng. Liên hệ Văn Thanh [phone_number] Gi
+      r158733 | Shophouse | Tiên Sơn / Hòa Cường Bắc | 12 tỷ | 110 m² | 2026-02-01 | NHÀ 3 MẶT THOÁNG TRUNG TÂM HẢI CHÂU CÓ SẴN DÒNG TIỀN 16TR/THÁNG Liên hệ Văn Thanh [phone_number] Giữ
+      r151156 | Biệt thự/Nhà liền kề | Tiên Sơn / Hòa Cường Bắc | 12 tỷ | 110 m² | 2026-02-01 | NHÀ 3 MẶT THOÁNG TRUNG TÂM HẢI CHÂU CÓ SẴN DÒNG TIỀN 16TR/THÁNG Liên hệ Văn Thanh [phone_number] Giữ
+
+[T07] 5 tin | loại {'Đất': 4, 'Nhà': 1} | cặp (giá, diện tích) 2 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 3 | tổ hợp (loại, giá, diện tích, đường): 3 (in 3)
+  GIỮ r45809 | Đất | Lê Văn Hiến / Hòa Hải | 6 tỷ | 178 m² | 2025-08-20 | Bán đất diện tích lớn 178m² kèm 5 phòng trọ, kiệt ô tô cách đường Lê Văn Hiến chỉ 30m. Giá đầu tư cự
+      r5282 | Nhà | Lê Văn Hiến / Hòa Hải | 5.6 tỷ | 178 m² | 2025-06-22 | Bán đất diện tích lớn 178m² kèm 5 phòng trọ, kiệt ô tô Cách đường Lê Văn Hiến chỉ 30m Giá đầu tư cực
+      r33656 | Đất | Lê Văn Hiến / Hòa Hải | 5.6 tỷ | 178 m² | 2025-07-07 | BÁN ĐẤT TẶNG DÃY NHÀ TRỌ THU NHẬP 12 TRIỆU/ THÁNG - DT 178M2- TT NGŨ HÀNH SƠN- HƠN 5 TỶ - DT 178m2, 
+
+[T08] 3 tin | loại {'Biệt thự/Nhà liền kề': 2, 'Shophouse': 1} | cặp (giá, diện tích) 1 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 3 | tổ hợp (loại, giá, diện tích, đường): 2 (in 2)
+  GIỮ r17251 | Biệt thự/Nhà liền kề | Hoàng Sa / Thọ Quang | 45 tỷ | 143 m² | 2025-07-22 | VILLA 4 TẦNG 3MT ĐƯỜNG BIỂN HOÀNG SA , VÕ NGUYÊN GIÁP - CÓ HỒ BƠI - VIEW BIỂN - VIEW NÚI SƠN TRÀ CỰC
+      r7923 | Shophouse | Hoàng Sa / Thọ Quang | 45 tỷ | 143 m² | 2025-06-01 | Diện tích đất: 143m² Mặt tiền 6.5m Vuông vức Lô góc 3 mặt thoáng Công trình: 5 tầng 5 căn hộ lớn 7 W
+
+[T09] 3 tin | loại {'Nhà': 2, 'Đất': 1} | cặp (giá, diện tích) 1 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 3 | tổ hợp (loại, giá, diện tích, đường): 2 (in 2)
+  GIỮ r144379 | Đất | Lê Hữu Trác / Phước Mỹ | 8.9 tỷ | 123 m² | 2026-01-13 | Vừa rẻ vừa hiếm chỉ 8,9 tỷ - Lê Hữu Trác, Sơn Trà 123m2 (mặt tiền 4,2m) - bán đất tặng nhà C4. Kiệt 
+      r65385 | Nhà | Lê Hữu Trác / Phước Mỹ | 8.9 tỷ | 123 m² | 2025-09-29 | Hàng hiếm - bán nhà C4 123m2 Sơn Trà - kiệt ô tô Lê Hữu Trác - chỉ 8 tỷ x. Hiện trạng nhà c4, chủ xá
+
+[T10] 4 tin | loại {'Nhà': 2, 'Đất': 2} | cặp (giá, diện tích) 1 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 4 | tổ hợp (loại, giá, diện tích, đường): 2 (in 2)
+  GIỮ r119519 | Đất | Lê Đức Thọ / Thọ Quang | 14.5 tỷ | 109 m² | 2025-12-08 | Bán đất mặt đường Lê Đức Thọ, gần dự án toà căn hộ 25 tầng Hiyori 2 đang khởi công, Sơn Trà, Đà Nẵng
+      r71054 | Nhà | Lê Đức Thọ / Thọ Quang | 14.5 tỷ | 109 m² | 2025-09-24 | Nhà mặt tiền, khu kinh doanh sầm uất. Gần biển, gần Chùa Linh Ứng. Thích hợp cho kinh doanh và nghỉ 
+
+[T11] 3 tin | loại {'Đất': 2, 'Nhà': 1} | cặp (giá, diện tích) 1 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 2 | tổ hợp (loại, giá, diện tích, đường): 2 (in 2)
+  GIỮ r100388 | Đất | Nguyễn Khoa Chiêm / Hòa Thọ Đông | 6.35 tỷ | 110 m² | 2025-11-27 | Bán dãy trọ Nguyễn Khoa Chiêm, Cẩm Lệ, Đà Nẵng. DT: 110m2, ngang 5m, vuông vức. Vị trí đẹp: Sát Lê Đ
+      r76146 | Nhà | Nguyễn Khoa Chiêm / Hòa Thọ Đông | 6.35 tỷ | 110 m² | 2025-10-18 | DÒNG TIỀN THU NHẬP 20 TR/THÁNG 110M- 2.5 TẦNG - MẶT TIỀN 5M5- SÁT LÊ ĐẠI HÀNH. Đường Nguyễn Khoa Chi
+
+[T12] 4 tin | loại {'Đất': 3, 'Nhà': 1} | cặp (giá, diện tích) 1 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 4 | tổ hợp (loại, giá, diện tích, đường): 2 (in 2)
+  GIỮ r27070 | Nhà | Nguyễn Thi / Hòa Cường Nam | 5.95 tỷ | 70 m² | 2025-07-16 | Cần bán nhà mt đường Nguyễn Thi, P. Hòa Cường Nam. Q. Hải Châu. Vị trí ngay trung tâm tp, gần sông H
+      r25531 | Đất | Nguyễn Thi / Hòa Cường Nam | 5.95 tỷ | 70 m² | 2025-07-16 | Cần bán lô đất tặng kèm căn nhà cấp 4 đường Nguyễn Thi- Hoà Cường- Hải Châu - Diện tích: 70m2 - Đang
+
+[T13] 15 tin | loại {'Biệt thự/Nhà liền kề': 9, 'Nhà': 6} | cặp (giá, diện tích) 1 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 13 | tổ hợp (loại, giá, diện tích, đường): 2 (in 2)
+  GIỮ r113292 | Biệt thự/Nhà liền kề | Hóa Sơn 6 / Hòa Cường Nam | 14.9 tỷ | 104 m² | 2025-11-26 | + Xây dựng 2 tầng , 3 phòng ngủ, 4 phòng vệ sinh khép kín. Hồ bơi sân vườn mát mẻ. Vị trí trung tâm 
+      r108486 | Nhà | Hóa Sơn 6 / Hòa Cường Nam | 14.9 tỷ | 104 m² | 2025-11-04 | SIÊU PHẨM VILLA MINI TROPICAL 2 MẶT TIỀN TRUNG TÂM HẢI CHÂU DÒNG TIỀN 80TR/THÁNG Chi tiết căn nhà: D
+
+[T14] 2 tin | loại {'Nhà': 1, 'Đất': 1} | cặp (giá, diện tích) 1 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 2 | tổ hợp (loại, giá, diện tích, đường): 2 (in 2)
+  GIỮ r168000 | Đất | Cẩm Nam / Hòa Xuân | 5.2 tỷ | 95 m² | 2026-03-16 | Bán đất tặng nhà cấp 4 mặt tiền đường Cẩm Nam 12 - P. Hoà Xuân Gần trường học các cấp , công viên , 
+      r174636 | Nhà | Cẩm Nam / Hòa Xuân | 5.2 tỷ | 95 m² | 2026-03-15 | Cơ hội định cư và đầu tư hiếm có tại tại Hoà Xuân. Chủ cần bán căn nhà c4 tại địa chỉ 53 Cẩm Nam 12.
+
+[T15] 2 tin | loại {'Nhà': 1, 'Đất': 1} | cặp (giá, diện tích) 1 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 2 | tổ hợp (loại, giá, diện tích, đường): 2 (in 2)
+  GIỮ r28940 | Đất | An Mỹ 7 / An Hải Nam | 5.5 tỷ | 59 m² | 2025-07-11 | Đất đẹp nằm ở Đường An Mỹ 7, Phường An Hải Nam, Sơn Trà, Đà Nẵng. Diện tích 59m2, giá chỉ 5,5 tỷ. + 
+      r1704 | Nhà | An Mỹ 7 / An Hải Nam | 5.5 tỷ | 59 m² | 2025-06-22 | Bán đất tặng nhà 2 tầng An Mỹ 7 - Gần Cầu Rồng Cách sông Hàn 200m Diện tích : 59m2 Ngang : 4,2 m Thi
+
+[T16] 7 tin | loại {'Đất': 5, 'Nhà': 2} | cặp (giá, diện tích) 1 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 5 | tổ hợp (loại, giá, diện tích, đường): 2 (in 2)
+  GIỮ r154826 | Đất | Nguyễn Văn Thoại / Phước Mỹ | 30 tỷ | 104 m² | 2026-02-25 | Diện tích : 104m2 ngang 10.5m kẹp đường kiệt 4m trãi nhựa . Tuyến đường 10m5 Vị trí tuyến đường huyế
+      r118779 | Nhà | Nguyễn Văn Thoại / Phước Mỹ | 30 tỷ | 104 m² | 2025-12-23 | - Diện tích: 104m2 (mặt tiền kinh doanh ngang 10.5m). - Vị trí đẹp, mặt tiền khu phố biển sầm uất. C
+
+[T17] 9 tin | loại {'Biệt thự/Nhà liền kề': 7, 'Nhà': 2} | cặp (giá, diện tích) 1 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 7 | tổ hợp (loại, giá, diện tích, đường): 2 (in 2)
+  GIỮ r161043 | Biệt thự/Nhà liền kề | Nguyễn Thị Sáu / Hòa Xuân | 16.5 tỷ | 300 m² | 2026-02-27 | Biệt thự nghỉ dưỡng smart home Nguyễn Thị Sáu, Hòa Xuân - sân vườn, hồ cá koi & DT cho thuê 40 triệu
+      r161393 | Nhà | Nguyễn Thị Sáu / Hòa Xuân | 16.5 tỷ | 300 m² | 2026-02-23 | 144. NCC Bán căn nhà Villa đường 7m5 Nguyễn thị sáu, hoà xuân nhà đẹp không gian rộng ở cực sướng Di
+
+[T18] 3 tin | loại {'Đất': 2, 'Nhà': 1} | cặp (giá, diện tích) 1 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 2 | tổ hợp (loại, giá, diện tích, đường): 2 (in 2)
+  GIỮ r98851 | Đất | Lý Triện / Thanh Khê Đông | 6.85 tỷ | 81 m² | 2025-11-14 | BÁN ĐẤT ĐƯỜNG 7M5 LÝ TRIỆN TRUNG TÂM THANH KHÊ ĐÀ NẴNG Khu dân trí cao sát trục lớn Huỳnh Ngọc Huệ G
+      r105118 | Nhà | Lý Triện / Thanh Khê Đông | 6.85 tỷ | 81 m² | 2025-11-14 | Nhà mặt phố Lý Triện, Phường Thanh Khê Đông, Thanh Khê, Đà Nẵng với diện tích 81m2, giá 6,85 tỷ VND.
+
+[T19] 2 tin | loại {'Nhà': 1, 'Đất': 1} | cặp (giá, diện tích) 1 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 2 | tổ hợp (loại, giá, diện tích, đường): 2 (in 2)
+  GIỮ r148608 | Đất | Trần Hưng Đạo / An Hải Bắc | 80 tỷ | 250 m² | 2026-01-06 | -LÔ ĐÔI MẶT TIỀN 10M DT 250M2 MẶT TIỀN ĐƯỜNG TRẦN HƯNG ĐẠO TRỤC DIỆN SÔNG HÀN, VIEW NGẮM PHÁO HOA - 
+      r116552 | Nhà | Trần Hưng Đạo / An Hải Bắc | 80 tỷ | 250 m² | 2025-12-30 | LÀM VIỆC TRỰC CHÍNH CHỦ - LÔ ĐẤT CỰC.. CỰC HIẾM - VIEW TRỰC DIỆN SÔNG HÀN ĐOẠN ĐẸP NHẤT MẶT TIỀN TRẦ
+
+[T20] 3 tin | loại {'Biệt thự/Nhà liền kề': 2, 'Nhà': 1} | cặp (giá, diện tích) 1 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 2 | tổ hợp (loại, giá, diện tích, đường): 2 (in 2)
+  GIỮ r121609 | Nhà | Khuê Mỹ Đông 1 / Khuê Mỹ | 43 tỷ | 306 m² | 2025-12-08 | ĐẦU TƯ HIẾM LÔ ĐẤT 306M + TÒA CĂN HỘ 3 TẦNG KHUÊ MỸ ĐÔNG ĐÀ NẴNG Vị trí VÀNG Cách biển vài phút đi b
+      r88007 | Biệt thự/Nhà liền kề | Khuê Mỹ Đông 1 / Khuê Mỹ | 43 tỷ | 306 m² | 2025-10-16 | Vị trí: Phường Khuê Mỹ, Quận Ngũ Hành Sơn, TP. Đà Nẵng. Diện tích đất: 306 m2. Kết cấu: Nhà 4 tầng, 
+
+[B01] 54 tin | loại {'Đất': 48, 'Nhà': 5, 'Biệt thự/Nhà liền kề': 1} | cặp (giá, diện tích) 2 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 40 | tổ hợp (loại, giá, diện tích, đường): 5 (in 5)
+  GIỮ r174576 | Đất | Diên Hồng / Hòa Xuân | 7.5 tỷ | 100 m² | 2026-03-30 | Bán đất đường Diên Hồng, Phường Hòa Xuân, Quận Cẩm Lệ Đà Nẵng - Diện tích: 100m2 - Ngang: 5 x 20m - 
+      r32376 | Nhà | Diên Hồng / Hòa Xuân | 7 tỷ | 100 m² | 2025-07-09 | Bán nhà 2 tầng mặt tiền đường diên hồng hoà xuân DT: 100m2 ngang 5m hướng tây nam Nhà 3 phòng ngủ 3 
+      r15718 | Biệt thự/Nhà liền kề | Diên Hồng / Hòa Xuân | 7 tỷ | 100 m² | 2025-07-22 | Bán nhà 2 tầng Diên Hồng B1.65 Nam Tri Phương, Hoà Xuân, Đà Nẵng. Hướng: Tây Nam. Diện tích: 100m2. 
+      r116349 | Nhà | Diên Hồng / Hòa Xuân | 7.5 tỷ | 100 m² | 2025-12-01 | BÁN NHÀ CẤP 4 MẶT TIỀN DIÊN HỒNG HOÀ XUÂN 100M KINH DOANH ĐỈNH Vị trí: Mặt tiền đường Diên Hồng, khu
+      r118753 | Đất | Diên Hồng / Hòa Xuân | 7 tỷ | 100 m² | 2025-12-10 | - Cần bán đất đường Diên Hồng, Hòa Xuân - Vị trí đẹp, hướng Đông Bắc gần Lê Quãng Chí - Khu vực dân 
+
+[B02] 48 tin | loại {'Đất': 41, 'Nhà': 7} | cặp (giá, diện tích) 3 | đường 1 | phường 2 | mô tả chuẩn hóa khác nhau 31 | tổ hợp (loại, giá, diện tích, đường): 4 (in 4)
+  GIỮ r185254 | Đất | Nguyễn Tất Thành / Xuân Hà | 15.5 tỷ | 125 m² | 2026-03-23 | ĐẤT 2 MẶT TIỀN NGUYỄN TẤT THÀNH VIEW -BIỂN - SAU CÓ KIỆT 5M - GIÁ TỐT Diện tích: 125 m² Mặt tiền Ngu
+      r120386 | Đất | Nguyễn Tất Thành / Xuân Hà | 15.85 tỷ | 125 m² | 2025-12-25 | Đất mặt tiền đường Nguyễn Tất Thành, Thanh Khê, gần bãi tắm Hà Khê, vị trí xây cao tầng. - Diện tích
+      r148390 | Nhà | Nguyễn Tất Thành / Xuân Hà | 15.9 tỷ | 125 m² | 2026-01-12 | Cần bán nhà view biển Nguyễn Tất Thành.Đà Nẵng. Vị Trí: Gần Bãi Tắm Thanh Khê Diện Tích: 5 x 25 = 12
+      r181364 | Nhà | Nguyễn Tất Thành / Xuân Hà | 15.5 tỷ | 125 m² | 2026-03-19 | Bán nhà 2 tầng 2 mặt tiền trước sau đường Nguyễn Tất Thành, phường Thanh Khê, Đà Nẵng. + Dt: 125m2 (
+
+[B03] 41 tin | loại {'Đất': 41} | cặp (giá, diện tích) 3 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 32 | tổ hợp (loại, giá, diện tích, đường): 3 (in 3)
+  GIỮ r180991 | Đất | Bùi Trang Chước / Hòa Xuân | 7.3 tỷ | 100 m² | 2026-03-25 | Nằm ở vị trí thuận lợi, Đường Bùi Trang Chước, Phường Hòa Xuân, Đà Nẵng - Quận Cẩm Lệ, Đà Nẵng là mả
+      r102854 | Đất | Bùi Trang Chước / Hòa Xuân | 6.8 tỷ | 100 m² | 2025-11-05 | BÁN ĐẤT ĐƯỜNG BÙI TRANG CHƯỚC [ĐƯỜNG 10M5] HÒA XUÂN Khu B1.25 Đường 10m5 thông, vị trí đẹp, dân cư đ
+      r171836 | Đất | Bùi Trang Chước / Hòa Xuân | 7.2 tỷ | 100 m² | 2026-03-13 | Chính chủ cần bán lô đất đẹp MT Bùi Trang Chước - Gần Ngã Tư Mai Chí Thọ - Giá bán có thương lượng t
+
+[B04] 39 tin | loại {'Đất': 39} | cặp (giá, diện tích) 2 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 34 | tổ hợp (loại, giá, diện tích, đường): 2 (in 2)
+  GIỮ r181075 | Đất | An Đồn 5 / An Hải Bắc | 32.5 tỷ | 234 m² | 2026-03-10 | Bán cặp đất đường An Đồn 5, phường An Hải Bắc, Sơn Trà, Đà Nẵng. - Vị trí sát Phạm Văn Đồng và Công 
+      r124067 | Đất | An Đồn 5 / An Hải Bắc | 32.29 tỷ | 234 m² | 2025-12-29 | Bán cặp đất An Đồn 5 khu du lịch biển Mỹ Khê. Vị trí: Đường An Đồn 5, An Hải Bắc, Sơn Trà. Sát trục 
+
+[B05] 39 tin | loại {'Đất': 39} | cặp (giá, diện tích) 2 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 34 | tổ hợp (loại, giá, diện tích, đường): 2 (in 2)
+  GIỮ r181360 | Đất | Trần Hưng Đạo / An Hải Bắc | 50 tỷ | 250 m² | 2026-03-27 | RẺ NHẤT - DUY NHẤT CẶP ĐẤT MẶT TIỀN TRẦN HƯNG ĐẠO - VIEW SÔNG HÀN - TRUNG TÂM ĐÀ NẴNG - 200Tr/m2 - L
+      r93501 | Đất | Trần Hưng Đạo / An Hải Bắc | 49.9 tỷ | 250 m² | 2025-10-03 | Mặt tiền đường Trần Hưng Đạo view sông Hàn. ---- Mặt tiền sông Hàn, đối diện đài bắn pháo hoa. Diện 
+
+[B06] 38 tin | loại {'Nhà': 38} | cặp (giá, diện tích) 2 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 33 | tổ hợp (loại, giá, diện tích, đường): 2 (in 2)
+  GIỮ r182918 | Nhà | Trương Chí Cương / Hòa Cường Nam | 15.8 tỷ | 97 m² | 2026-03-16 | Chín Chủ gửi bán gấp nhà 3 tầng góc 2 mặt tiền - trung tâm Hòa Cường Nam - Đà Nẵng! - Vị trí đắc địa
+      r153320 | Nhà | Trương Chí Cương / Hòa Cường Nam | 15.5 tỷ | 97 m² | 2026-02-07 | - VỊ TRÍ . Góc 2 mặt tiền ngay sát đường 2/9. Tuyến chính kết nối lưu thông rất thuận tiện. . Ngay g
+
+[B07] 37 tin | loại {'Shophouse': 29, 'Biệt thự/Nhà liền kề': 7, 'Nhà': 1} | cặp (giá, diện tích) 4 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 21 | tổ hợp (loại, giá, diện tích, đường): 6 (in 6)
+  GIỮ r137881 | Shophouse | Trần Hưng Đạo / Nại Hiên Đông | 16 tỷ | 108 m² | 2026-01-08 | Giỏ hàng đẹp nhất các căn shophouse 3 tầng - 5 tầng, villa, căn hộ duplex mặt tiền Trần Hưng Đạo - v
+      r25001 | Biệt thự/Nhà liền kề | Trần Hưng Đạo / Nại Hiên Đông | 9.7 tỷ | 80 m² | 2025-07-28 | Số lượng cực kì giới hạn chỉ 56 căn shophouse khối đế tại 3 tòa căn hộ. Độc quyền căn shop khối đế s
+      r69339 | Shophouse | Trần Hưng Đạo / Nại Hiên Đông | 9.7 tỷ | 108 m² | 2025-09-08 | Số lượng cực kì giới hạn chỉ 56 căn shophouse khối đế tại 3 tòa căn hộ. Độc quyền căn shop khối đế S
+      r74185 | Shophouse | Trần Hưng Đạo / Nại Hiên Đông | 9.7 tỷ | 80 m² | 2025-09-09 | Số lượng cực kì giới hạn chỉ 56 căn shophouse khối đế tại 3 tòa căn hộ. Độc quyền căn shop khối đế S
+      r71832 | Nhà | Trần Hưng Đạo / Nại Hiên Đông | 9 tỷ | 108 m² | 2025-09-10 | Số lượng cực kì giới hạn chỉ 56 căn shophouse khối đế tại 3 tòa căn hộ. Độc quyền căn shop khối đế S
+      r79483 | Biệt thự/Nhà liền kề | Trần Hưng Đạo / Nại Hiên Đông | 16 tỷ | 108 m² | 2025-10-11 | Giỏ hàng đẹp nhất các căn shophouse 3 tầng - 5 tầng mặt tiền Trần Hưng Đạo - view sông Hàn - cạnh 5 
+
+[B08] 36 tin | loại {'Đất': 36} | cặp (giá, diện tích) 2 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 29 | tổ hợp (loại, giá, diện tích, đường): 2 (in 2)
+  GIỮ r173409 | Đất | Lê Bôi / Mân Thái | 27.5 tỷ | 167 m² | 2026-03-06 | Quỹ đất biển Lê Bôi sản phẩm giữ tài sản hiếm Mặt tiền đường Lê Bôi, cách biển chỉ 100m khu vực tập 
+      r65330 | Đất | Lê Bôi / Mân Thái | 21 tỷ | 167 m² | 2025-09-12 | BÁN ĐẤT + TÒA NHÀ HỖN HỢP LÊ BÔI ĐÀ NẴNG 167m² Ngang 10m Cách biển 100m Doanh thu 200tr/tháng Quy mô
+
+[B09] 33 tin | loại {'Đất': 33} | cặp (giá, diện tích) 2 | đường 1 | phường 1 | mô tả chuẩn hóa khác nhau 27 | tổ hợp (loại, giá, diện tích, đường): 2 (in 2)
+  GIỮ r132008 | Đất | Tân Phú 1 / Mân Thái | 9.8 tỷ | 98.7 m² | 2025-12-09 | Đất nền đang được chào bán tại vị trí đắc địa Tân Phú 1, Phường Mân Thái, Sơn Trà, Đà Nẵng với diện 
+      r16444 | Đất | Tân Phú 1 / Mân Thái | 9.8 tỷ | 98 m² | 2025-07-10 | Đường Tân Phú 1, Sơn Trà, Đà Nẵng - Diện tích: 98,7 m2 - Mặt tiền: 5m - Đường: 5m5, lề 3m Đặc điểm: 
+
+[B10] 33 tin | loại {'Đất': 33} | cặp (giá, diện tích) 3 | đường 1 | phường 2 | mô tả chuẩn hóa khác nhau 27 | tổ hợp (loại, giá, diện tích, đường): 3 (in 3)
+  GIỮ r176943 | Đất | Đinh Đạt / Phước Mỹ | 16.5 tỷ | 91 m² | 2026-03-18 | Lô đất Vip giá ngon đường Đinh Đạt Diện tích : 91m2 ngang 5m Đường 7m5 vỉa hè 4m Khu vip tập trung n
+      r137792 | Đất | Đinh Đạt / Mân Thái | 15.5 tỷ | 90 m² | 2026-01-19 | Vị trí: Đường Đinh Đạt, Sơn Trà, Đà Nẵng (Khu vực tập trung nhiều khách du lịch). Diện tích: 91m2 (N
+      r157583 | Đất | Đinh Đạt / Phước Mỹ | 15.5 tỷ | 91 m² | 2026-02-14 | Lô đất mặt tiền đường Đinh Đạt, khu vực sát biển Phạm Văn Đồng, vị trí đẹp, giá trị cao. ------ Thôn

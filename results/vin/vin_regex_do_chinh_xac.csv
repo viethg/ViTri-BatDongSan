@@ -1,0 +1,18 @@
+﻿dac_trung,nhan_1,regex_1,TP,precision,recall,ket_luan
+tang_so,2,1,1,1.0,0.5,GIỮ
+tang_nhom,10,10,9,0.9,0.9,GIỮ
+view_bien,0,0,0,,,BỎ (không đo được: nhãn và regex đều 0)
+view_song,2,4,2,0.5,1.0,"BỎ (precision < 0,8; chưa sửa)"
+view_tp,2,0,0,,0.0,BỎ (regex không bắt tin nào)
+view_ho,6,6,3,0.5,0.5,"BỎ (precision < 0,8; chưa sửa)"
+ph_so,13,8,8,1.0,0.6153846153846154,GIỮ
+ph_lau_dai,3,5,3,0.6,1.0,"BỎ (precision < 0,8; chưa sửa)"
+ph_50nam,0,1,0,0.0,,"BỎ (precision < 0,8; chưa sửa)"
+ph_hdmb,5,5,5,1.0,1.0,GIỮ
+nt_day_du,17,13,12,0.9230769230769231,0.7058823529411765,GIỮ
+nt_co_ban,15,8,7,0.875,0.4666666666666667,GIỮ
+can_goc,7,2,2,1.0,0.2857142857142857,GIỮ
+studio,3,6,3,0.5,1.0,"BỎ (precision < 0,8; chưa sửa)"
+duplex,0,1,0,0.0,,"BỎ (precision < 0,8; chưa sửa)"
+condotel,0,0,0,,,BỎ (không đo được: nhãn và regex đều 0)
+cho_thue,1,1,1,1.0,1.0,GIỮ

@@ -1,0 +1,7 @@
+﻿luat,con_so,nguong,ket_qua
+K1 (U3 so với U2),"hiệu Winkler 90% -0,0262 [-0,0457; -0,0128]",cận trên < 0,ĐẠT
+K1 (U4 so với U3),"hiệu Winkler 90% -0,0007 [-0,0051; 0,0033]",cận trên < 0,KHÔNG ĐẠT
+K2,"K1(U3) đạt; U3 giảm 0,0262 (2,22%) so với U2 1,1786","K1(U3) đạt và giảm ≥ 3% (≥ 0,0354 so với U2 = 1,1786)",KHÔNG ĐẠT
+K3,chuỗi U0 → U1 → U2 (L3 của B1 đạt cả hai) → U3 (có ích) → U4 (không có ích),"dừng ở bước đầu tiên không có ích, lấy biến thể ngay trước",biến thể được chọn: U3
+K4 (U3 so với U2),"giảm 2,22%",giảm > 15% là nghi rò rỉ,không xảy ra
+K4 (U4 so với U3),"giảm 0,06%",giảm > 15% là nghi rò rỉ,không xảy ra

@@ -1,0 +1,52 @@
+Tọa độ tự động (điểm 265–271). df_scope_cc 9,449 tin; 85 dự án có tên; tin không có dự án: 599
+Nguồn (a): tin có đơn vị đường × phường 6,841, mức phường 2,608
+  Bậc 1: 18 dự án | 2,803 tin (29.7%); phần CV 2,713 tin
+  Bậc 2: 28 dự án | 4,404 tin (46.6%); phần CV 3,695 tin
+  Bậc 3: 39 dự án | 2,242 tin (23.7%); phần CV 1,440 tin
+  Bậc 2 bị loại vì mơ hồ (xuống bậc 3): 5 dự án: meridian, sam towers hay p a tower, star tower, sun symphony residence, vista residence
+  Khoảng cách (b) − (a), bậc 1: trung vị 499 m, p90 5171 m, lớn nhất 5171 m (tin mà (a) chỉ ở mức phường: 1,398)
+  Khoảng cách (b) − (a), bậc 2: trung vị 764 m, p90 1317 m, lớn nhất 14001 m (tin mà (a) chỉ ở mức phường: 740)
+  Khoảng cách (b) − (a), bậc 1 + 2: trung vị 610 m, p90 1563 m
+
+Dự án bậc 1 và 2 (lớn nhất trước):
+                                  du_an  n_tin  bac        la         lo                                                                                                                                            chi_tiet
+                         masteri rivera    747    1 16.033083 108.228095                                                                                                                          OSM: Masteri Rivera Danang
+                        fpt plaza 1 3 4    413    1 15.982275 108.261151                                                                                                          OSM: FPT Plaza 3; FPT Plaza 4; FPT Plaza 1
+                            legend city    355    1 16.061844 108.233058                                                                                                                        OSM: Dự án The Legend Danang
+                       mia center point    278    1 16.071266 108.154297                                                                                                                               OSM: Mia Center Point
+                           times square    234    1 16.069468 108.244580 OSM: FUTA Residence - Tower B; FUTA Residence - Tower A; Times Square Đà Nẵng - Tòa CT2; Dự án Đà Nẵng Times Square; Times Square Đà Nẵng - Tòa CT1
+                            fpt plaza 2    146    1 15.982889 108.259842                                                                                                                                    OSM: FPT Plaza 2
+                         wyndham soleil    114    1 16.071283 108.244432                                                                                                                          OSM: Wyndham Soleil Danang
+              novotel premier han river    111    1 16.077370 108.223564                                                                                                                                        OSM: Novotel
+                    hiyori garden tower     86    1 16.061263 108.235620                                                                                                                            OSM: Hiyori Garden Tower
+  hoang anh gia lai lake view residence     70    1 16.062588 108.210201                                                                                                                     OSM: Chung cư Hoàng Anh Gia Lai
+altara suites alphanam luxury apartment     63    1 16.077744 108.245137                                                                                                                                  OSM: Altara Suites
+  muong thanh son tra muong thanh grand     62    1 16.053395 108.246850                                                                                                                   OSM: Chung cư Mường Thanh Sơn Trà
+                                  azura     53    1 16.071706 108.229390                                                                                                                                          OSM: Azura
+                             golden bay     31    1 16.098062 108.224380                                                                                                                OSM: Wyndham Danang Golden Bay Hotel
+                  nobu hotel residences     27    1 16.063341 108.245628                                                                                                                             OSM: Dự án Nobu Đà Nẵng
+                               downtown     10    1 16.041222 108.227212                                                                                                                               OSM: Da Nang Downtown
+                           ocean villas      2    1 15.975884 108.279859                                                                                              OSM: Ocean Villas B3; Ocean Villas B5; Ocean Villas B4
+                    4 nguyen tri phuong      1    1 16.037447 108.211918                                                                                                                OSM: chung cư số 4 nguyễn tri phương
+                            spana tower    722    2 16.023388 108.224090                                                                                              giao lộ Cầu Hòa Xuân × Đường Nguyễn Phước Lan (87 tin)
+                         peninsula muse    591    2 16.088437 108.228832                                                                                          giao lộ Đường Lê Văn Duyệt × Đường Trần Hưng Đạo (285 tin)
+                        newtown diamond    573    2 16.000522 108.267352                                                                                                         giao lộ Đường Trường Sa × Non Nước (45 tin)
+                         sun cora tower    558    2 16.023357 108.224053                                                                                              giao lộ Đường Nguyễn Phước Lan × Cầu Hòa Xuân (74 tin)
+                         capital square    451    2 16.072421 108.228870                                                                                                giao lộ Đường Trần Hưng Đạo × Cầu Sông Hàn (212 tin)
+                    sun cosmo residence    263    2 16.050880 108.233496                                                                                               giao lộ Đường Trần Thị Lý × Cầu Trần Thị Lý (213 tin)
+                                filmore    211    2 16.049923 108.226488                                                                                                giao lộ Đường Trần Thị Lý × Cầu Trần Thị Lý (39 tin)
+                    sun ponte residence    187    2 16.050880 108.233496                                                                                                giao lộ Đường Trần Thị Lý × Cầu Trần Thị Lý (68 tin)
+                          regal complex    133    2 15.988489 108.260201                                                                                              giao lộ Đào Duy Tùng × Đường Trần Quốc Vượng (114 tin)
+                         landmark tower    101    2 16.049923 108.226488                                                                                                giao lộ Cầu Trần Thị Lý × Đường Trần Thị Lý (43 tin)
+                               fpt city     77    2 15.983259 108.256192                                                                                          giao lộ Đường Võ Chí Công × Đường Hoàng Minh Thắng (9 tin)
+                               monarchy     71    2 16.050880 108.233496                                                                                                giao lộ Cầu Trần Thị Lý × Đường Trần Thị Lý (20 tin)
+                    sun solar residence     67    2 16.071913 108.225000                                                                                                     giao lộ Cầu Sông Hàn × Đường Bạch Đằng (26 tin)
+                   m landmark residence     57    2 16.071913 108.225000                                                                                                     giao lộ Đường Bạch Đằng × Cầu Sông Hàn (29 tin)
+                    sun costa residence     55    2 16.080738 108.243662                                                                                              giao lộ Đường Vương Thừa Vũ × Đường Hồ Nghinh (36 tin)
+                     son tra ocean view     52    2 16.072776 108.230767                                                                                               giao lộ Đường Ngô Quyền × Đường Phạm Văn Đồng (3 tin)
+                                  plaza     41    2 16.079010 108.223037                                                                                                   giao lộ Đường Trần Phú × Đường Nguyễn Du (13 tin)
+                               hb tower     37    2 16.103893 108.256008                                                                                               giao lộ Đường Lê Đức Thọ × Đường Ngô Cao Lãng (5 tin)
+                         poet residence     28    2 16.040916 108.248920                                                                                          giao lộ Đường Hồ Xuân Hương × Đường Võ Nguyên Giáp (6 tin)
+                          harmony tower     25    2 16.071538 108.239881                                                                                                   giao lộ Đường Morrison × Đường Chính Hữu (10 tin)
+                       hoa xuan mo rong     25    2 16.023388 108.224090                                                                                               giao lộ Cầu Hòa Xuân × Đường Nguyễn Phước Lan (4 tin)
+             indochina riverside towers     23    2 16.071913 108.225000                                                                                                      giao lộ Đường Bạch Đằng × Cầu Sông Hàn (8 tin)

@@ -1,0 +1,7 @@
+Phần CV chung cư: 7,848 tin, 140 nhóm dự án; phương sai y 0.1720; cột c0 6, c1 15
+
+=== Chung cư, fold_du_an_s42 (dự án chưa thấy) ===
+  c0: R² -0.1086 [-0.3581; 0.0265] | MdAPE 26.52% | RMSE log 0.4367
+  c1: R² -0.0494 [-0.2830; 0.0768] | MdAPE 24.64% | RMSE log 0.4249 | ΔR² +0.0592 [-0.0063; +0.1324] → không phân biệt được với 0 → không giữ
+  c2: R² 0.0906 [-0.1258; 0.2014] | MdAPE 19.96% | RMSE log 0.3955 | ΔR² +0.1400 [-0.0558; +0.3499] → không phân biệt được với 0 → không giữ
+Nhà đất (đơn vị chưa thấy, s42): v0 R² 0.0523, MdAPE 41.40%; v1 R² 0.7260, MdAPE 20.59%; v2 R² 0.7908, MdAPE 17.16%

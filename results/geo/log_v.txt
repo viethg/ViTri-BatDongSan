@@ -1,0 +1,29 @@
+
+===== 2026-12-07 18:57 | geo_v ảnh 0,6 m ở S2 | thử=False | git 203ca3099faa6a0637126646e36389e46dccf015 =====
+Phần CV: 43,187 tin, 2,973 nhóm đơn vị, 47 phường. 32 cột ảnh 0,6 m: thiếu 0.00% tin, 0.00% nhóm đơn vị.
+  fold_phuong_s43: khớp h1_fold_phuong.csv (47 phường); số tin mỗi fold {0: 10113, 1: 7696, 2: 6952, 3: 9516, 4: 8910}
+  fold_phuong_s44: khớp h1_fold_phuong.csv (47 phường); số tin mỗi fold {0: 8331, 1: 8489, 2: 9610, 3: 9196, 4: 7561}
+
+--- S2 khu chưa có tin (phường chưa thấy) (seed 42, n_jobs 6) --- OOF nền a0_L3__S2.parquet: 43,187 dòng, khớp từng dòng với phần CV: True
+  v_L3a                        S2     R² 0.8051 MdAPE 15.66% (113 cột, 112 giây)
+  v_L3_kiem                    S2     R² 0.8102 MdAPE 15.89% (81 cột, 81 giây)
+  Kiểm đường code: L3 chạy lại so với OOF nền đã lưu: lệch lớn nhất 0.00e+00 (ln giá/m²)
+
+--- S2 khu chưa có tin, lần chia phường 43 (seed 43, n_jobs 2) --- OOF nền h1_L3__S2_s43.parquet: 43,187 dòng, khớp từng dòng với phần CV: True
+  v_L3a                        S2_s43 R² 0.7640 MdAPE 17.22% (113 cột, 170 giây)
+  v_L3_kiem                    S2_s43 R² 0.7718 MdAPE 17.36% (81 cột, 94 giây)
+  Kiểm đường code: L3 chạy lại so với OOF nền đã lưu: lệch lớn nhất 0.00e+00 (ln giá/m²)
+
+--- S2 khu chưa có tin, lần chia phường 44 (seed 44, n_jobs 2) --- OOF nền h1_L3__S2_s44.parquet: 43,187 dòng, khớp từng dòng với phần CV: True
+  v_L3a                        S2_s44 R² 0.8018 MdAPE 16.12% (113 cột, 180 giây)
+  v_L3_kiem                    S2_s44 R² 0.8057 MdAPE 16.09% (81 cột, 123 giây)
+  Kiểm đường code: L3 chạy lại so với OOF nền đã lưu: lệch lớn nhất 0.00e+00 (ln giá/m²)
+
+Xong phần mô hình (761 giây).
+  seed 42 (S2): n 43,187, 47 phường | MdAPE 15.89% → 15.66% | ΔMdAPE -0.23 [-0.76; +0.44] điểm % (p 0.44) | ΔPPE10 +0.38 [-0.86; +1.47] | ΔR² -0.0051 [-0.0238; +0.0055] | Δ tiền (hiệu hai trung vị) -24 [-69; +55] triệu/căn; quy đổi ΔMdAPE × 9,640 = -22 [-73; +42] triệu/căn
+  seed 43 (S2_s43): n 43,187, 47 phường | MdAPE 17.36% → 17.22% | ΔMdAPE -0.14 [-0.67; +0.58] điểm % (p 0.65) | ΔPPE10 -0.21 [-1.15; +0.77] | ΔR² -0.0078 [-0.0360; +0.0073] | Δ tiền (hiệu hai trung vị) +3 [-40; +51] triệu/căn; quy đổi ΔMdAPE × 9,640 = -13 [-65; +56] triệu/căn
+  seed 44 (S2_s44): n 43,187, 47 phường | MdAPE 16.09% → 16.12% | ΔMdAPE +0.03 [-0.32; +0.51] điểm % (p 0.88) | ΔPPE10 -0.12 [-1.05; +0.71] | ΔR² -0.0040 [-0.0152; +0.0027] | Δ tiền (hiệu hai trung vị) +20 [-19; +62] triệu/căn; quy đổi ΔMdAPE × 9,640 = +3 [-31; +49] triệu/căn
+
+Luật 'to': không qua luật gốc → nhãn ô: không khác 0 hoặc không lặp lại. Lý do: KTC chứa 0; không lặp lại ở seed 43 (-0.14 [-0.67; +0.58]); không lặp lại ở seed 44 (+0.03 [-0.32; +0.51]). (Nếu seed 43, 44 chỉ cần cùng dấu: không khác 0 hoặc không lặp lại.)
+So với ước đoán điểm 484 (Δ MdAPE −0,6 … +0,4, ước điểm −0,1, KTC chứa 0): Δ đo -0.23 → trong khoảng; KTC [-0.76; +0.44] chứa 0; nửa bề rộng KTC 0.60 điểm %.
+Xong geo_v (767 giây). Bảng: C:\Users\ADMIN\Desktop\New folder\results\geo\v_bang.csv

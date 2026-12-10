@@ -1,0 +1,28 @@
+{
+ "tong": "xong",
+ "pid": 30004,
+ "lenh_chay_lai": [
+  "src/geo/i0_chay.py"
+ ],
+ "bat_dau": "2026-12-06 09:01:18",
+ "buoc_loi": [],
+ "buoc": {
+  "du_lieu": {
+   "trang_thai": "bo_qua_da_co",
+   "luc": "2026-12-06 09:01:18"
+  },
+  "mo_hinh": {
+   "trang_thai": "xong",
+   "giay": 137,
+   "lan": 1,
+   "luc": "2026-12-06 09:03:34"
+  },
+  "tong_hop": {
+   "trang_thai": "xong",
+   "giay": 159,
+   "lan": 1,
+   "luc": "2026-12-06 09:06:13"
+  }
+ },
+ "ket_thuc": "2026-12-06 09:06:13"
+}

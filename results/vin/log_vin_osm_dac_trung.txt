@@ -1,0 +1,61 @@
+Điểm: 46 phân khu có tọa độ (bỏ 2 không tọa độ)
+  lớp pois: 1 file, 44,442 phần tử (sau bỏ trùng)
+  POI theo nhóm: {'giao_duc': 3911, 'y_te': 1366, 'cho_sieu_thi': 3418, 'an_uong': 8283, 'tai_chinh': 2989, 'du_lich': 2407, 'giai_tri': 7346, 'ton_giao': 1274, 'cua_hang': 9935}
+  lớp water: 1 file, 10,415 phần tử (sau bỏ trùng)
+  sông/kênh 2110, mặt nước 8288
+  mốc: {'bt': (10.7725707, 106.6980174), 'hk': (21.028799, 105.8523708), 'SGN': (10.8181226, 106.6557437), 'HAN': (21.2193208, 105.8022579)}
+  ga metro: 64 (ii); đang chạy (i): 34: An Phú, Ba Son, Bình Thái, Bến Thành, Bến xe Suối Tiên, Chùa Hà, Cát Linh, Công viên Văn Thánh, Cầu Diễn, Cầu Giấy, Hà Đông, Khu Công Nghệ Cao, La Khê, La Thành, Láng, Lê Đức Thọ, Minh Khai, Nhà Hát Thành Phố, Nhổn, Phùng Khoang, Phú Diễn, Phước Long, Rạch Chiếc, Thái Hà, Thượng Đình, Thảo Điền, Thủ Đức, Tân Cảng, Vành Đai 3, Văn Khê, Văn Quán, Yên Nghĩa, Đại học Quốc gia, Đại học Quốc gia
+  ga bị loại ở (i): An Đào, Cửu Yên, Dương Xá, Ga Hà Nội, Giải Phóng, Global Gate, Hoàng Liệt, Hà Huy Tập, Kiên Thành, Linh Quy, Lê Cao, Lê Đức Thọ, Lĩnh Nam, Ngô Gia Tự, Ngọc Hồi, Phù Đổng, Phú Thị, Quốc lộ 1A, S2.07, S2.32, Thanh Trì, Thường Tín, Thượng Phúc, Thượng Đình, Toàn Thắng, Tổ Ga, Việt Hùng, Xuân Lê, Yên Phú, Yên Viên
+  lớp highways: 1 file, 96,634 phần tử (sau bỏ trùng)
+  lớp buildings: 1 file, 48,730 phần tử (sau bỏ trùng)
+  công trình dùng được 48,687
+  lớp landuse: 1 file, 5,450 phần tử (sau bỏ trùng)
+Đã lưu data/interim/vin/vin_osm_pk.parquet: 46 phân khu × 39 cột (+ kc_metro_m_ii)
+                                                    kc_trung_tam_m  kc_san_bay_m  kc_metro_m  kc_metro_m_ii  kc_song_m  n_poi_500m  n_cong_trinh_500m  cap_duong
+phan_khu                                                                                                                                                        
+Vinhomes Central Park | (chưa rõ phân khu)                  3545.0        7707.0       506.0          506.0      504.0         152                528        2.0
+Vinhomes Central Park | The Landmark                        3562.0        7702.0       484.0          484.0      511.0         150                546        2.0
+Vinhomes Gardenia                                           9484.0       20705.0       569.0          569.0      297.0          58                525        4.0
+Vinhomes Global Gate (Cổ Loa) | (chưa rõ phân khu)          6826.0       15773.0      7788.0         4355.0      701.0          11                558        3.0
+Vinhomes Global Gate (Cổ Loa) | The Cosmopolitan            7231.0       15358.0      8126.0         4678.0     1070.0          15                533        1.0
+Vinhomes Golden River | (chưa rõ phân khu)                  2011.0        7050.0       497.0          497.0      249.0          54                 80        2.0
+Vinhomes Golden River | The Aqua                            2152.0        6999.0       651.0          651.0       94.0          80                189        2.0
+Vinhomes Grand Park | The Beverly                          18033.0       21003.0      5200.0         5200.0      905.0          38                 22        2.0
+Vinhomes Grand Park | The Origami                          17473.0       20624.0      5530.0         5530.0      440.0          59                 11        2.0
+Vinhomes Grand Park | (chưa rõ phân khu)                   17345.0       20421.0      5245.0         5245.0      320.0          75                 24        2.0
+Vinhomes Grand Park | Glory Heights                        17345.0       20421.0      5245.0         5245.0      320.0          75                 24        2.0
+Vinhomes Grand Park | The Rainbow                          16650.0       19691.0      4722.0         4722.0      123.0          73                 19        2.0
+Vinhomes Grand Park | The Opus One                         17790.0       20765.0      5116.0         5116.0      660.0          42                 30        2.0
+Vinhomes Green Bay                                          7470.0       24285.0      1882.0         1882.0     1056.0          38                226        1.0
+Vinhomes Green Paradise                                    49218.0       55901.0     49071.0        49071.0     1942.0           4                  0        3.0
+Vinhomes Green Villas                                      10086.0       24629.0      3579.0         3579.0      259.0          14                127        1.0
+Vinhomes Metropolis                                         3882.0       20822.0      1251.0         1251.0     1083.0         136                179        5.0
+Vinhomes Nguyễn Chí Thanh                                   4539.0       21679.0       861.0          861.0      883.0         113                209        1.0
+Vinhomes Ocean Park | (chưa rõ phân khu)                   10538.0       29171.0     12929.0         1105.0     1134.0         215                376        2.0
+Vinhomes Ocean Park | The Zurich                            9492.0       28429.0     11873.0          620.0      393.0          80                 40        2.0
+Vinhomes Ocean Park | The Beverly                           9735.0       28412.0     12167.0          341.0      463.0          61                100        2.0
+Vinhomes Ocean Park | The Sapphire 2                       10172.0       29108.0     12508.0         1062.0      609.0         188                 93        2.0
+Vinhomes Ocean Park | The Sapphire 1                       10057.0       28770.0     12459.0          683.0      802.0         165                103        2.0
+Vinhomes Ocean Park | The Pavilion                         10120.0       28236.0     12630.0          562.0      807.0          91                125        2.0
+Vinhomes Ocean Park 2 | (chưa rõ phân khu)                 16174.0       35616.0     18057.0         1784.0      710.0          68                 90        2.0
+Vinhomes Ocean Park 2 | Chà Là                             16854.0       36229.0     18735.0         2017.0      265.0          73                 57        2.0
+Vinhomes Ocean Park 2 | Mega Complex                       15767.0       34801.0     17794.0          686.0      461.0          84                 60        2.0
+Vinhomes Ocean Park 3 | (chưa rõ phân khu)                 14887.0       33889.0     16958.0         1059.0      493.0          43                  3        2.0
+Vinhomes Riverside | Symphony                               7139.0       22292.0      9657.0         2700.0      825.0          13                326        4.0
+Vinhomes Riverside | (chưa rõ phân khu)                     6550.0       22293.0      9082.0         2585.0      220.0           9                478        2.0
+Vinhomes Royal City                                         4839.0       24029.0       436.0          436.0      253.0         336                180        2.0
+Vinhomes Skylake                                            7396.0       22161.0      1844.0         1844.0      149.0          73                453        5.0
+Vinhomes Smart City | (chưa rõ phân khu)                   11457.0       24719.0      4645.0         4645.0     1111.0          39                 26        1.0
+Vinhomes Smart City | The Sapphire 2                       11457.0       24719.0      4645.0         4645.0     1111.0          39                 26        1.0
+Vinhomes Smart City | The Sapphire (không số)              11457.0       24719.0      4645.0         4645.0     1111.0          39                 26        1.0
+Vinhomes Smart City | The Sakura                           12385.0       24879.0      4915.0         4915.0      908.0         107                122        2.0
+Vinhomes Smart City | The Miami                            11457.0       24719.0      4645.0         4645.0     1111.0          39                 26        1.0
+Vinhomes Smart City | The Canopy Residences                12286.0       25529.0      4596.0         4596.0      193.0          31                 23        2.0
+Vinhomes Smart City | The Victoria                         12506.0       25132.0      5166.0         5166.0      719.0          63                127        2.0
+Vinhomes Smart City | The Tonkin                           12273.0       25387.0      4740.0         4740.0      338.0          40                 29        2.0
+Vinhomes Smart City | The Sapphire 3                       11457.0       24719.0      4645.0         4645.0     1111.0          39                 26        1.0
+Vinhomes Thăng Long                                        14235.0       25950.0      6067.0         6067.0      131.0           7                  3        2.0
+Vinhomes Times City | (chưa rõ phân khu)                    4129.0       25794.0      5302.0         2620.0      573.0         245                 87        2.0
+Vinhomes Times City | Park Hill                             4379.0       26068.0      5400.0         2583.0      515.0         200                 70        2.0
+Vinhomes West Point                                         7209.0       23063.0      2698.0         2698.0      311.0          25                210        3.0
+Vinhomes Wonder City                                       16398.0       16245.0      5589.0         5589.0      848.0           0                  0        5.0

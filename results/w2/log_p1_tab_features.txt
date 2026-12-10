@@ -1,0 +1,31 @@
+df_scope_p1: 51,511 tin
+Quy tắc ×10 (regex mới): mặt tiền 4 tin, độ rộng đường 1 tin
+Mặt tiền: cột gốc bị loại vì chiều sâu < 3 m: 35 tin; trong đó chuyển sang regex hợp lệ: 11, thành trống: 24
+Mặt tiền: giá trị regex bị loại vì chiều sâu < 3 m: 0 tin
+Đã lưu W2/tab_features_p1.parquet: (51511, 44)
+co_toa_can_ho: nhà 1,924/22,860 (8.42%); đất 0
+nghi_duong_rong: 283 tin; theo nguồn độ rộng đường: {'regex': 163, 'goc': 120}
+nghi_can_ho: 402 tin; theo loại hình: {'Đất': 325, 'Nhà': 56, 'Shophouse': 20, 'Biệt thự/Nhà liền kề': 1}
+
+Tỉ lệ có giá trị (%):
+     dac_trung nhom     n  goc  regex  hop_nhat  nguon_goc  nguon_regex
+frontage_width  Nhà 22860 71.9   61.6      81.9       71.8         10.1
+frontage_width  Đất 28651 79.7   73.2      89.0       79.7          9.3
+    road_width  Nhà 22860 18.4   47.6      56.4       18.4         38.0
+    road_width  Đất 28651 38.0   62.8      74.6       38.0         36.6
+   floor_count  Nhà 22860 31.7   81.3      86.1       31.7         54.3
+   floor_count  Đất 28651  0.2    6.7       6.8        0.2          6.7
+ bedroom_count  Nhà 22860 66.0   51.6      74.1       66.0          8.1
+ bedroom_count  Đất 28651  0.1    0.6       0.7        0.1          0.6
+bathroom_count  Nhà 22860 62.3   34.1      67.1       62.3          4.8
+bathroom_count  Đất 28651  0.1    0.4       0.5        0.1          0.3
+
+Tin chung với W2/tab_features.parquet: 50,389
+     dac_trung  tin_chung  doi  ly_do_m2  ly_do_khoảng cách  ly_do_chiều sâu < 3 m  ly_do_khác  thanh_trong  tu_trong
+frontage_width      50389   84      11.0               38.0                   35.0         0.0         60.0       0.0
+    road_width      50389   93      30.0               63.0                    0.0         0.0         76.0       0.0
+   floor_count      50389    0       0.0                0.0                    0.0         0.0          0.0       0.0
+ bedroom_count      50389    0       0.0                0.0                    0.0         0.0          0.0       0.0
+bathroom_count      50389    0       0.0                0.0                    0.0         0.0          0.0       0.0
+Danh sách từng giá trị đổi: W2/eval/p1_tab_doi_tung_tin.csv (177 dòng)
+10 tin nghi_can_ho để đọc: W2/audit/p1_nghi_can_ho_doc.txt (trong 325 tin phần CV)

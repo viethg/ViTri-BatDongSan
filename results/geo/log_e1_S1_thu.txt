@@ -1,0 +1,11 @@
+
+===== 2026-12-05 22:18 | S1 (fold_don_vi_s42, mức học 100%) | thử=True | pid 17668 =====
+L0: thử 1 fold, R² 0.2497 (0 giây)
+L0nn: thử 1 fold, R² 0.3744 (1 giây)
+K1: thử 1 fold, R² 0.5777 (2 giây)
+K2: thử 1 fold, R² 0.5823 (0 giây)
+K3: thử 1 fold, R² 0.5915 (1 giây)
+K5: thử 1 fold, R² 0.5880 (1 giây)
+K5nn: thử 1 fold, R² 0.5877 (2 giây)
+L0nn45: thử 1 fold, R² 0.2811 (0 giây)
+Xong S1 (0.1 phút)

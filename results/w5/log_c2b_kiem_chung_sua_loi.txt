@@ -1,0 +1,52 @@
+===== w5 đợt 2 — SỬA LỖI buoc2, PHÂN TÍCH SAU (điểm 439), phần kiem_chung (2026-12-05 12:24) =====
+  cấu hình md5 d413f66cc8a7063dbb1a26b6db73059e; script md5 d331033416408829ba632ad9c885ee20; do_dot2_lib md5 9bfd10098345eedd592a41d7f6ca8a25; do_dot1_lib md5 28cbad80ead53ba3002b0cb164517c27; kết luận đã khóa md5 9bb124f0447dc865fbd0b8d7f99cb66c
+  Mẫu: 61,974 tin, 645 dự án; 2000 lần bootstrap theo khu, seed 42; 1 tiến trình
+  bước 1 xong 156 s
+  bước 2: 6 đặc tả xong; tổng 177 s
+
+--- 8 giả thuyết quyết định, Holm tính lại (dòng chung) ---
+  A6   - | -3.181 [-5.281; -1.045] | p 0.004 hạng 3 p_Holm 0.024 KTC hc [-5.865; -0.443] | bỏ 0.00% | đã khóa (hạng không đổi) → xác nhận
+  A8   + | -0.241 [-1.056; 0.572] | p 0.5857 hạng 8 p_Holm 0.8396 KTC hc [-1.056; 0.572] | bỏ 0.00% | đã khóa (hạng không đổi) → không đủ dữ liệu
+  A9   + | -1.627 [-4.198; 1.378] | p 0.2909 hạng 7 p_Holm 0.8396 KTC hc [-4.374; 1.832] | bỏ 0.00% | đã khóa (hạng không đổi) → không đủ dữ liệu
+  A10  ± | 1.261 [-0.62; 3.295] | p 0.2329 hạng 6 p_Holm 0.8396 KTC hc [-1.0; 3.8] | bỏ 0.00% | đã khóa (hạng không đổi) → không đủ dữ liệu
+  B3   + | 21.802 [-13.433; 70.991] | p 0.1679 hạng 4 p_Holm 0.8396 KTC hc [-37.343; 99.639] | bỏ 0.00% | chạy lại (sửa lỗi) → không đủ dữ liệu
+  B5   + | 11.248 [-5.189; 23.702] | p 0.1799 hạng 5 p_Holm 0.8396 KTC hc [-9.737; 27.939] | bỏ 0.00% | chạy lại (sửa lỗi) → không đủ dữ liệu
+  D1   + | 43.208 [25.668; 89.355] | p 0.001 hạng 1 p_Holm 0.0081 KTC hc [21.855; 141.525] | bỏ 0.90% | chạy lại (sửa lỗi) → xác nhận
+  P1   - | -27.021 [-42.42; -13.866] | p 0.002 hạng 2 p_Holm 0.014 KTC hc [-47.713; -5.709] | bỏ 0.00% | chạy lại (sửa lỗi) → xác nhận
+
+--- Chi tiết giữa dự án (kể cả phụ), từng tỉnh ---
+  B3     Hà Nội       chủ đầu tư lớn (không V) so với vừa/nhỏ, mẫu B3 ∪ V, cùng mô h: 19.925 [-33.679; 2975.708] | bỏ 0 lần (0.00%) | dự án 41, biến = 1 / 0: 10 / 31
+  B3     Hồ Chí Minh  chủ đầu tư lớn (không V) so với vừa/nhỏ, mẫu B3 ∪ V, cùng mô h: 33.797 [-89.46; 1888.294] | bỏ 0 lần (0.00%) | dự án 25, biến = 1 / 0: 16 / 9
+  B3     chung        chủ đầu tư lớn (không V) so với vừa/nhỏ, mẫu B3 ∪ V, cùng mô h: 21.802 [-13.433; 70.991] | bỏ 0 lần (0.00%) | dự án 66, biến = 1 / 0: 26 / 40
+  B5     Hà Nội       khu lớn — cách (i) đại đô thị (khu ≥ 3 dự án)                 : 3.036 [-17.26; 15.8] | bỏ 2 lần (0.10%) | dự án 254, biến = 1 / 0: 47 / 207
+  B5     Hồ Chí Minh  khu lớn — cách (i) đại đô thị (khu ≥ 3 dự án)                 : 14.318 [-12.067; 42.379] | bỏ 0 lần (0.00%) | dự án 193, biến = 1 / 0: 33 / 160
+  B5     chung        khu lớn — cách (i) đại đô thị (khu ≥ 3 dự án)                 : 11.248 [-5.189; 23.702] | bỏ 0 lần (0.00%) | dự án 447, biến = 1 / 0: 80 / 367
+  D1     Hà Nội       V so với mọi dự án khác                                       : 26.221 [14.396; 53.599] | bỏ 38 lần (1.90%) | dự án 254, biến = 1 / 0: 12 / 242
+  D1     Hồ Chí Minh  V so với mọi dự án khác                                       : 101.638 [71.394; 172.92] | bỏ 750 lần (37.50%) | dự án 193, biến = 1 / 0: 2 / 191 | không đủ dữ liệu
+  D1     chung        V so với mọi dự án khác                                       : 43.208 [25.668; 89.355] | bỏ 18 lần (0.90%) | dự án 447, biến = 1 / 0: 14 / 433
+  P1     Hà Nội       nhà ở xã hội, dự án ≥ 5 tin                                   : -24.714 [-44.666; -8.823] | bỏ 0 lần (0.00%) | dự án 300, biến = 1 / 0: 9 / 291
+  P1     Hồ Chí Minh  nhà ở xã hội, dự án ≥ 5 tin                                   : -36.015 [-63.25; 32.824] | bỏ 108 lần (5.40%) | dự án 240, biến = 1 / 0: 3 / 237 | không đủ dữ liệu
+  P1     chung        nhà ở xã hội, dự án ≥ 5 tin                                   : -27.021 [-42.42; -13.866] | bỏ 0 lần (0.00%) | dự án 540, biến = 1 / 0: 12 / 528
+  B5     Hà Nội       (ii) diện tích vùng OSM gấp đôi                               : -0.12 [-1.424; 1.758] | bỏ 0 lần (0.00%) | dự án 112
+  B5     Hồ Chí Minh  (ii) diện tích vùng OSM gấp đôi                               : 3.85 [-0.264; 7.837] | bỏ 0 lần (0.00%) | dự án 130
+  B5     chung        (ii) diện tích vùng OSM gấp đôi                               : 1.563 [-0.257; 3.915] | bỏ 0 lần (0.00%) | dự án 242
+  D1     Hà Nội       V so với vừa/nhỏ, mẫu B3 ∪ V, cùng mô hình với cdt_lon        : 23.088 [-7.033; 75.195] | bỏ 38 lần (1.90%) | dự án 41, biến = 1 / 0: 12 / 29
+  D1     Hồ Chí Minh  V so với vừa/nhỏ, mẫu B3 ∪ V, cùng mô hình với cdt_lon        : 69.799 [15.186; 2146.634] | bỏ 750 lần (37.50%) | dự án 25, biến = 1 / 0: 2 / 23 | không đủ dữ liệu
+  D1     chung        V so với vừa/nhỏ, mẫu B3 ∪ V, cùng mô hình với cdt_lon        : 34.116 [-1.682; 80.629] | bỏ 18 lần (0.90%) | dự án 66, biến = 1 / 0: 14 / 52
+  CHUNG  Hà Nội       đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): B3   : 20.055 [-2.611; 44.565] | bỏ 0 lần (0.00%) | dự án 254, biến = 1 / 0: 10 / 244
+  CHUNG  Hồ Chí Minh  đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): B3   : 12.554 [-24.031; 70.249] | bỏ 0 lần (0.00%) | dự án 193, biến = 1 / 0: 16 / 177
+  CHUNG  chung        đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): B3   : 21.497 [7.147; 40.346] | bỏ 0 lần (0.00%) | dự án 447, biến = 1 / 0: 26 / 421
+  CHUNG  Hà Nội       đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): D1   : 34.328 [19.776; 55.598] | bỏ 38 lần (1.90%) | dự án 254, biến = 1 / 0: 12 / 242
+  CHUNG  Hồ Chí Minh  đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): D1   : 84.712 [26.642; 227.992] | bỏ 750 lần (37.50%) | dự án 193, biến = 1 / 0: 2 / 191 | không đủ dữ liệu
+  CHUNG  chung        đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): D1   : 43.125 [22.562; 84.085] | bỏ 18 lần (0.90%) | dự án 447, biến = 1 / 0: 14 / 433
+  CHUNG  Hà Nội       đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): B5(i): -4.76 [-17.191; 11.406] | bỏ 2 lần (0.10%) | dự án 254, biến = 1 / 0: 47 / 207
+  CHUNG  Hồ Chí Minh  đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): B5(i): -0.767 [-23.174; 24.825] | bỏ 0 lần (0.00%) | dự án 193, biến = 1 / 0: 33 / 160
+  CHUNG  chung        đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): B5(i): -1.699 [-12.999; 12.001] | bỏ 0 lần (0.00%) | dự án 447, biến = 1 / 0: 80 / 367
+  CHUNG  Hà Nội       đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): P1   : -23.19 [-43.393; -6.759] | bỏ 0 lần (0.00%) | dự án 254, biến = 1 / 0: 8 / 246
+  CHUNG  Hồ Chí Minh  đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): P1   : -26.642 [-35.975; -11.582] | bỏ 693 lần (34.65%) | dự án 193, biến = 1 / 0: 1 / 192 | không đủ dữ liệu
+  CHUNG  chung        đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): P1   : -22.74 [-40.302; -8.784] | bỏ 0 lần (0.00%) | dự án 447, biến = 1 / 0: 9 / 438
+  CHUNG  Hà Nội       đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): P5   : nan [nan; nan] | bỏ 2000 lần (100.00%) | dự án 254, biến = 1 / 0: 0 / 254 | không đủ dữ liệu
+  CHUNG  Hồ Chí Minh  đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): P5   : -34.084 [-43.569; -21.894] | bỏ 731 lần (36.55%) | dự án 193, biến = 1 / 0: 1 / 192 | không đủ dữ liệu
+  CHUNG  chung        đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): P5   : -35.788 [-43.466; -25.63] | bỏ 731 lần (36.55%) | dự án 447, biến = 1 / 0: 1 / 446 | không đủ dữ liệu
+
+  Ghi results/w5/c2b_ket_luan_kiem_chung_sua_loi.csv md5 80658b7d112cb94730cfea4236e4d6f2; results/w5/c2b_chi_tiet_kiem_chung_sua_loi.csv md5 a32fbd44cb0ae5e99275735fdcba08d3; tổng 177 s

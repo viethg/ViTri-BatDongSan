@@ -1,0 +1,14 @@
+2026-12-05 15:15:26 [onehousing] BẮT ĐẦU thư mục C:\Users\ADMIN\Desktop\New folder\data\raw\vin2\onehousing\20261205_thu | thử=30 | đã có 0 tin
+2026-12-05 15:15:26 [onehousing] tổng căn hộ hiển thị 1238 → 62 trang
+2026-12-05 15:15:26 [onehousing] trang 1/62: 20 mục, 9 tin V
+2026-12-05 15:15:33 [onehousing] trang 2/62: 20 mục, 14 tin V
+2026-12-05 15:15:41 [onehousing] trang 3/62: 20 mục, 10 tin V
+2026-12-05 15:15:41 [onehousing] hàng đợi chi tiết: 30 tin V (đã ghi 0)
+2026-12-05 15:19:21 [onehousing] XONG: 30 tin; đếm bỏ qua {'khong_V': 27}; lượt tải phiên này 33
+2026-12-05 15:28:43 [onehousing] BẮT ĐẦU thư mục C:\Users\ADMIN\Desktop\New folder\data\raw\vin2\onehousing\20261205_thu | thử=40 | đã có 30 tin
+2026-12-05 15:28:43 [onehousing] trang 4/62: 20 mục, 10 tin V
+2026-12-05 15:28:43 [onehousing] hàng đợi chi tiết: 40 tin V (đã ghi 30)
+2026-12-05 15:29:11 [onehousing] BẮT ĐẦU thư mục C:\Users\ADMIN\Desktop\New folder\data\raw\vin2\onehousing\20261205_thu | thử=40 | đã có 34 tin
+2026-12-05 15:29:12 [onehousing] trang 5/62: 20 mục, 15 tin V
+2026-12-05 15:29:12 [onehousing] hàng đợi chi tiết: 40 tin V (đã ghi 34)
+2026-12-05 15:29:53 [onehousing] XONG: 40 tin; đếm bỏ qua {'khong_V': 42}; lượt tải phiên này 7

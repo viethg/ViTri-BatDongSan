@@ -1,0 +1,13 @@
+
+===== 2026-12-05 22:21 | S1 (fold_don_vi_s42, mức học 100%) | thử=False | pid 16336 =====
+L0: R² 0.4452 | MdAPE 28.79% (7 giây)
+L0nn: R² 0.6228 | MdAPE 21.49% (14 giây)
+K1: R² 0.7886 | MdAPE 17.47% (23 giây)
+K2: R² 0.8217 | MdAPE 14.80% (17 giây)
+K3: R² 0.8286 | MdAPE 14.06% (38 giây)
+K5: R² 0.8345 | MdAPE 13.90% (59 giây)
+K5nn: R² 0.8388 | MdAPE 13.69% (63 giây)
+L0nn45: R² 0.4899 | MdAPE 26.00% (13 giây)
+Kiểm L0 so với results/w2/oof_p1/w4_2a_L0__fold_don_vi_s42.parquet: lệch lớn nhất 0.00e+00; R² cũ 0.4452 / mới 0.4452
+Kiểm K1 so với results/w2/oof_p1/w4_2a_K1__fold_don_vi_s42.parquet: lệch lớn nhất 0.00e+00; R² cũ 0.7886 / mới 0.7886
+Xong S1 (3.9 phút)

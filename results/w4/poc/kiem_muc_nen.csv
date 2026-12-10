@@ -1,0 +1,4 @@
+﻿tp,n,n_khong_du,lech_lon_nhat,dat,cap
+dn,200,0,5.551115123125783e-17,True,"{'phuong_loai': 183, 'quan_nhom': 10, 'phuong_nhom': 7}"
+hcm,200,0,2.7755575615628914e-17,True,"{'phuong_loai': 183, 'phuong_nhom': 9, 'quan_nhom': 8}"
+hn,200,0,1.3877787807814457e-17,True,"{'phuong_loai': 175, 'quan_nhom': 21, 'phuong_nhom': 4}"

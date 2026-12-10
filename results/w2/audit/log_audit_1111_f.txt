@@ -1,0 +1,58 @@
+Dựng lại phễu khớp df_scope (50.537 tin). Sau bước 4: 100,934 tin.
+
+====================================================================================================
+1a. PHÂN BỐ GIÁ/m² Ở HAI ĐUÔI (tin sau bước 4, trước khử trùng lặp; triệu đ/m²)
+====================================================================================================
+     khoang  so_tin  Đất  Nhà  Biệt thự/Nhà liền kề  Shophouse
+       <0,5      40   25   13                     1          1
+      0,5–1      23   23    0                     0          0
+        1–2      54   51    2                     1          0
+        2–3      20   20    0                     0          0
+        3–5      99   98    1                     0          0
+    600–800      22    1   21                     0          0
+  800–1.000      17    1   15                     1          0
+1.000–1.500      18    5   12                     0          1
+     >1.500      28   11   16                     1          0
+1b. Tin để đọc: W2/audit/nguong_doc.txt
+   ngưỡng [1; 1500]: cắt 91 → sau khử trùng lặp 51,621 (+1,084)
+   ngưỡng [2; 1500]: cắt 145 → sau khử trùng lặp 51,587 (+1,050)
+   ngưỡng [3; 1500]: cắt 165 → sau khử trùng lặp 51,573 (+1,036)
+   ngưỡng [0.5; 1500]: cắt 68 → sau khử trùng lặp 51,638 (+1,101)
+   ngưỡng [1; 1000]: cắt 108 → sau khử trùng lặp 51,607 (+1,070)
+
+====================================================================================================
+1c–d. VỚI NGƯỠNG ĐỀ XUẤT [0.5; 1500] triệu/m²
+====================================================================================================
+c. Tin giá < 1 tỷ có '/tháng', '/th', 'tr/tháng' hoặc 'cho thuê': 15 (trên 100,866 tin sau bước 5 mới); giá < 1 tỷ nói chung: 443; theo loại: {'Đất': 12, 'Nhà': 2, 'Biệt thự/Nhà liền kề': 1}
+d. Sau khử trùng lặp (quy tắc A): 51,638 (+1,101 so với df_scope); tin mới (không có trong df_scope): 1,113; tin của df_scope không còn: 12
+               tin thêm  df_scope  % thêm
+district_name                            
+Hòa Vang            410      1359    30.2
+Ngũ Hành Sơn        276     13445     2.1
+Sơn Trà             223     12394     1.8
+Liên Chiểu          121      8024     1.5
+Hải Châu             54      6146     0.9
+Cẩm Lệ               21      4993     0.4
+Thanh Khê             8      4176     0.2
+   tin thêm theo loại: {'Đất': 631, 'Nhà': 429, 'Biệt thự/Nhà liền kề': 30, 'Shophouse': 23}; dưới p1 cũ / trên p99 cũ: 612 / 501
+
+====================================================================================================
+2. MÔ TẢ DÙNG CHUNG CHO NHIỀU LÔ (df_scope_nodedup)
+====================================================================================================
+Mô tả chuẩn hóa (≥50 ký tự) ở ≥2 tin: 10,121 mô tả. Trong đó diện tích lệch >10% hoặc khác đường: 359 mô tả, 823 tin (diện tích lệch >10%: 41 mô tả; khác đường: 324 mô tả)
+Bỏ liên kết qua các mô tả này: còn 50,900 tin (+363 so với 50.537), tức 363 tin df_scope bị mất vì các nhóm này
+Đọc 10 nhóm: W2/audit/mota_chung_doc.txt
+
+====================================================================================================
+3. GỘP NHẦM LÔ TIÊU CHUẨN: NHÓM (đường, phường, giá, diện tích) ≥ 3 TIN
+====================================================================================================
+Nhóm khóa thuộc tính ≥3 tin: 8,074 nhóm, 39,800 tin. Nghi nhiều lô: 758 nhóm, 5,123 tin (mặt tiền lệch >20%: 560; số tầng khác: 202; vừa đất trống vừa nhà…tầng: 30)
+Tin bị bỏ (không còn trong df_scope) thuộc các nhóm nghi: 4,388 = 9.07% của 48.383 tin bước 6 bỏ
+Nếu không nối qua khóa thuộc tính ở các nhóm nghi (giữ liên kết mô tả): còn 54,180 (+3,643)
+Đọc 10 nhóm: W2/audit/nhieu_lo_doc.txt
+
+====================================================================================================
+4. ĐỘ RỘNG ĐƯỜNG ≥ 20 m NGUỒN CỘT GỐC, MÔ TẢ CÓ KIỆT/HẺM/NGÕ
+====================================================================================================
+Số tin: 117; phân bố giá trị: {'count': 117.0, 'mean': 33.4, 'std': 9.0, 'min': 20.0, '25%': 30.0, '50%': 33.0, '75%': 34.0, 'max': 60.0}
+Đọc 20 ca: W2/audit/duong20_goc_doc.txt

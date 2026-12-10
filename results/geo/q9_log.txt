@@ -1,0 +1,12 @@
+
+===== q9 tổng hợp 2026-12-06 23:35:07 =====
+q_bang.csv: 84 dòng
+Đã vẽ figures/fig_geo_q_tinh.png
+CV seed 44 (mô tả): U MdAPE 30.10, E+ MdAPE 26.27, E++ MdAPE 25.54
+Đã vẽ figures/fig_geo_q_pipeline.png (35 s)
+
+===== q9 tổng hợp 2026-12-06 23:37:17 =====
+q_bang.csv: 84 dòng
+Đã vẽ figures/fig_geo_q_tinh.png
+CV seed 44 (mô tả): U MdAPE 30.10, E+ MdAPE 26.27, E++ MdAPE 25.54
+Đã vẽ figures/fig_geo_q_pipeline.png (1 s)

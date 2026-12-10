@@ -1,0 +1,36 @@
+
+===== 2026-11-26 23:18:29 | xuất dữ liệu PoC Hà Nội =====
+
+===== 2026-11-26 23:18:41 | xuất dữ liệu PoC Hà Nội =====
+md5 hn_7e_lightgbm.txt: khớp
+md5 hn_7e_ridge.parquet: khớp
+md5 hn_7e_dac_trung.parquet: khớp
+md5 hn_du_doan.parquet: khớp
+  đã ghi data_hn/mo_hinh.txt
+  đã ghi data_hn/ridge.parquet
+  đã ghi data_hn/schema.json
+df_scope_hn: 268,739 tin; phần CV 227,281; tập khóa 41,458
+  đã ghi data_hn/muc_gia_khu_vuc.json
+  đã ghi data_hn/danh_sach_chon.parquet (8,247 dòng)
+  đã ghi data_hn/phan_vi_cv.csv (28 dòng)
+  đã ghi data_hn/theo_phuong.csv (399 dòng)
+  đã ghi data_hn/chi_so_v8.csv (1 dòng)
+  đã ghi data_hn/khoang.json
+MANIFEST_POC.csv: 15 dòng; lib_poc.nap('hn') nạp được. Xong.
+
+===== 2026-11-26 23:42:49 | xuất dữ liệu PoC Hà Nội =====
+md5 hn_7e_lightgbm.txt: khớp
+md5 hn_7e_ridge.parquet: khớp
+md5 hn_7e_dac_trung.parquet: khớp
+md5 hn_du_doan.parquet: khớp
+  đã ghi data_hn/mo_hinh.txt
+  đã ghi data_hn/ridge.parquet
+  đã ghi data_hn/schema.json
+df_scope_hn: 268,739 tin; phần CV 227,281; tập khóa 41,458
+  đã ghi data_hn/muc_gia_khu_vuc.json
+  đã ghi data_hn/danh_sach_chon.parquet (8,247 dòng)
+  đã ghi data_hn/phan_vi_cv.csv (28 dòng)
+  đã ghi data_hn/theo_phuong.csv (399 dòng)
+  đã ghi data_hn/chi_so_v8.csv (1 dòng)
+  đã ghi data_hn/khoang.json
+MANIFEST_POC.csv: 15 dòng; lib_poc.nap('hn') nạp được. Xong.

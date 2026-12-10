@@ -1,0 +1,125 @@
+﻿phep,khoi,n,lech_lon_nhat,nguong,dat,ghi_chu
+K0a,dự đoán một tin (vector đã lưu),50,0.0,≤ 1e-6 mọi tin,True,50/50 tin đạt
+K1,mô hình từ file × ma trận đã lưu,8324,0.0,≤ 1e-6,True,
+K2,đặc trưng bảng: frontage_width (hợp nhất),51511,0.0,bằng nhau,True,
+K2,nguồn của frontage_width,51511,0.0,0 tin khác,True,
+K2,đặc trưng bảng: road_width (hợp nhất),51511,0.0,bằng nhau,True,
+K2,nguồn của road_width,51511,0.0,0 tin khác,True,
+K2,đặc trưng bảng: floor_count (hợp nhất),51511,0.0,bằng nhau,True,
+K2,nguồn của floor_count,51511,0.0,0 tin khác,True,
+K2,đặc trưng bảng: bedroom_count (hợp nhất),51511,0.0,bằng nhau,True,
+K2,nguồn của bedroom_count,51511,0.0,0 tin khác,True,
+K2,đặc trưng bảng: bathroom_count (hợp nhất),51511,0.0,bằng nhau,True,
+K2,nguồn của bathroom_count,51511,0.0,0 tin khác,True,
+K2,cờ co_kiet,51511,0.0,bằng nhau,True,
+K2,cờ co_mat_tien,51511,0.0,bằng nhau,True,
+K2,cờ co_lo_goc,51511,0.0,bằng nhau,True,
+K2,cờ co_2_mat_tien,51511,0.0,bằng nhau,True,
+K2,cờ co_cap4,51511,0.0,bằng nhau,True,
+K2,cờ co_so,51511,0.0,bằng nhau,True,
+K2,cờ co_oto,51511,0.0,bằng nhau,True,
+K2,cờ co_kinh_doanh,51511,0.0,bằng nhau,True,
+K2,cờ co_gan_bien,51511,0.0,bằng nhau,True,
+K2,cờ co_noi_that,51511,0.0,bằng nhau,True,
+K2,cờ co_dang_thue,51511,0.0,bằng nhau,True,
+K2,cờ co_khu_do_thi,51511,0.0,bằng nhau,True,
+K2,cờ co_can_gap,51511,0.0,bằng nhau,True,
+K2,cờ co_toa_can_ho,51511,0.0,bằng nhau,True,
+K2,cột ln_area (như load_p1),51511,0.0,bằng nhau,True,
+K2,cột la_dat (như load_p1),51511,0.0,bằng nhau,True,
+K2,cột mt_tren_can_dt (như load_p1),51511,0.0,bằng nhau,True,
+K2,cột ln_road (như load_p1),51511,0.0,bằng nhau,True,
+K2,cột thang_idx (như load_p1),51511,0.0,bằng nhau,True,
+K2,cột loai,51511,0.0,0 tin khác,True,
+K2,cột huong,51511,0.0,0 tin khác,True,
+K2,định vị: số tin bị từ chối,51511,0.0,0,True,
+K2,định vị: unit_id và mức vị trí,51511,0.0,0 tin khác,True,
+K2,định vị: unit_cv,51511,0.0,0 tin khác,True,
+K2,"tọa độ x, y_utm",51511,0.0,bằng nhau,True,
+K2,53 cột OSM,51511,0.0,bằng nhau,True,
+K2,mức giá khu vực te_quan (tập khóa),8324,0.0,≤ 1e-9,True,
+K2,mức giá khu vực te_phuong (tập khóa),8324,0.0,≤ 1e-9,True,
+K2,mức giá khu vực te_unit (tập khóa),8324,0.0,≤ 1e-9,True,
+K2,mức giá khu vực n_unit_train (tập khóa),8324,0.0,≤ 1e-9,True,
+K2,văn bản đã che (so chuỗi),8324,0.0,0 chuỗi khác,True,
+K2,txt_ridge,8324,0.0,≤ 1e-9,True,kiểu float32
+K2,15 cột điều chế dc_*,8324,0.0,bằng nhau,True,
+K2,"PCA văn bản (vector đã lưu, theo lô)",8324,0.0,≤ 1e-6,True,kiểu float32
+K2,ma trận 131 cột ráp theo lô,8324,0.0,≤ 1e-6,True,
+K2,dự đoán từ ma trận ráp theo lô,8324,0.0,≤ 1e-6,True,
+K4,bộ mã hóa học lại × bản đã lưu (tin CV),2000,0.0,0,True,2000 tin có đơn vị đã thấy
+K0b,"tỉ lệ tin |Δ| ≤ 0,001",50,0.0,≥ 99% tin,True,50/50 tin
+K0b,"mọi tin |Δ| ≤ 0,01",50,0.0,"≤ 0,01",True,
+K0b,(tham khảo) lệch vector câu lớn nhất; số tin |Δ| ≤ 1e-6,50,1.1701136827468872e-05,—,True,50/50 tin
+"dn toàn bộ (lần 1, PCA một dòng chưa sửa)",dự đoán một tin (vector câu đã lưu),8324,0.005500236034988504,≤ 1e-6 mọi tin,False,"8,323/8,324 tin đạt; từ chối 0"
+"dn toàn bộ (lần 2, PCA lô 2 dòng)",dự đoán một tin (vector câu đã lưu),8324,0.0,≤ 1e-6 mọi tin,True,"8,324/8,324 tin đạt; từ chối 0"
+"hcm toàn bộ (lần 1, PCA lô 2 dòng)",dự đoán một tin (vector câu đã lưu),50213,0.0035327895689238886,≤ 1e-6 mọi tin,False,"50,202/50,213 tin đạt; từ chối 0"
+dn toàn bộ tập khóa,dự đoán một tin (vector câu đã lưu),8324,0.0,≤ 1e-6 mọi tin,True,"8,324/8,324 tin đạt; từ chối 0"
+hcm xuất,poc/xuat_tp.py,0,0.0,—,True,
+hn xuất,poc/xuat_tp.py,0,0.0,—,True,
+hcm K1,mô hình từ file × ma trận đã lưu,50213,0.0,≤ 1e-6,True,
+hcm K2,đặc trưng bảng: frontage_width (hợp nhất),70213,0.0,bằng nhau,True,
+hcm K2,nguồn của frontage_width,70213,0.0,0 tin khác,True,
+hcm K2,đặc trưng bảng: road_width (hợp nhất),70213,0.0,bằng nhau,True,
+hcm K2,nguồn của road_width,70213,0.0,0 tin khác,True,
+hcm K2,đặc trưng bảng: floor_count (hợp nhất),70213,0.0,bằng nhau,True,
+hcm K2,nguồn của floor_count,70213,0.0,0 tin khác,True,
+hcm K2,đặc trưng bảng: bedroom_count (hợp nhất),70213,0.0,bằng nhau,True,
+hcm K2,nguồn của bedroom_count,70213,0.0,0 tin khác,True,
+hcm K2,đặc trưng bảng: bathroom_count (hợp nhất),70213,0.0,bằng nhau,True,
+hcm K2,nguồn của bathroom_count,70213,0.0,0 tin khác,True,
+hcm K2,14 cờ,70213,0.0,bằng nhau,True,
+hcm K2,định vị: số tin bị từ chối,70213,0.0,0,True,
+hcm K2,"quận, phường, đơn vị (tin CV) so với df_scope",20000,0.0,0 ô khác,True,
+hcm K2,cột bảng và cờ (tập khóa) so với ma trận,50213,0.0,bằng nhau,True,
+hcm K2,"loai, huong (tập khóa)",50213,1.0,0 ô khác,False,
+hcm K2,"mức giá khu vực (4 cột, tập khóa)",50213,0.0,≤ 1e-9,True,
+hcm K2,văn bản đã che (so chuỗi),50213,0.0,0 chuỗi khác,True,
+hcm K2,txt_ridge,50213,0.0,≤ 1e-9,True,
+hcm K2,15 cột điều chế,50213,0.0,bằng nhau,True,
+hcm K2,PCA văn bản (vector đã lưu),50213,0.0,≤ 1e-6,True,
+hcm K2,dự đoán từ ma trận ráp theo lô,50213,0.0,≤ 1e-6,True,
+hcm K4,bộ mã hóa học lại × bản đã lưu (tin CV),2000,0.0,0,True,2000 tin có đơn vị đã thấy
+hcm K0a (50 tin),dự đoán một tin (vector câu đã lưu),50,0.0,≤ 1e-6 mọi tin,True,50/50 tin đạt; từ chối 0
+hcm toàn bộ tập khóa,dự đoán một tin (vector câu đã lưu),50213,0.0,≤ 1e-6 mọi tin,True,"50,213/50,213 tin đạt; từ chối 0"
+hcm K0b (300 tin nhúng lại),"tỉ lệ tin |Δ| ≤ 0,001",300,0.0,≥ 99% tin,True,300/300 tin
+hcm K0b (300 tin nhúng lại),"mọi tin |Δ| ≤ 0,01",300,0.0,"≤ 0,01",True,từ chối 0
+hcm K0b (300 tin nhúng lại),(tham khảo) lệch vector câu lớn nhất; số tin |Δ| ≤ 1e-6,300,0.00012344121932983398,—,True,300/300 tin
+hn K1,mô hình từ file × ma trận đã lưu,41458,0.0,≤ 1e-6,True,
+hn K2,đặc trưng bảng: frontage_width (hợp nhất),61458,0.0,bằng nhau,True,
+hn K2,nguồn của frontage_width,61458,0.0,0 tin khác,True,
+hn K2,đặc trưng bảng: road_width (hợp nhất),61458,0.0,bằng nhau,True,
+hn K2,nguồn của road_width,61458,0.0,0 tin khác,True,
+hn K2,đặc trưng bảng: floor_count (hợp nhất),61458,0.0,bằng nhau,True,
+hn K2,nguồn của floor_count,61458,0.0,0 tin khác,True,
+hn K2,đặc trưng bảng: bedroom_count (hợp nhất),61458,0.0,bằng nhau,True,
+hn K2,nguồn của bedroom_count,61458,0.0,0 tin khác,True,
+hn K2,đặc trưng bảng: bathroom_count (hợp nhất),61458,0.0,bằng nhau,True,
+hn K2,nguồn của bathroom_count,61458,0.0,0 tin khác,True,
+hn K2,14 cờ,61458,0.0,bằng nhau,True,
+hn K2,định vị: số tin bị từ chối,61458,0.0,0,True,
+hn K2,"quận, phường, đơn vị (tin CV) so với df_scope",20000,0.0,0 ô khác,True,
+hn K2,cột bảng và cờ (tập khóa) so với ma trận,41458,0.0,bằng nhau,True,
+hn K2,"loai, huong (tập khóa)",41458,0.0,0 ô khác,True,
+hn K2,"mức giá khu vực (4 cột, tập khóa)",41458,0.0,≤ 1e-9,True,
+hn K2,văn bản đã che (so chuỗi),41458,0.0,0 chuỗi khác,True,
+hn K2,txt_ridge,41458,0.0,≤ 1e-9,True,
+hn K2,15 cột điều chế,41458,0.0,bằng nhau,True,
+hn K2,dự đoán từ ma trận ráp theo lô,41458,0.0,≤ 1e-6,True,
+hn K4,bộ mã hóa học lại × bản đã lưu (tin CV),2000,0.0,0,True,2000 tin có đơn vị đã thấy
+hn K0a (50 tin),dự đoán một tin,50,0.0,≤ 1e-6 mọi tin,True,50/50 tin đạt; từ chối 0
+hn toàn bộ tập khóa,dự đoán một tin,41458,0.0,≤ 1e-6 mọi tin,True,"41,458/41,458 tin đạt; từ chối 0"
+dn K0b (1000 tin nhúng lại),"tỉ lệ tin |Δ| ≤ 0,001",1000,0.0014891926573183945,≥ 99% tin,True,"999/1,000 tin"
+dn K0b (1000 tin nhúng lại),"mọi tin |Δ| ≤ 0,01",1000,0.0014891926573183945,"≤ 0,01",True,từ chối 0
+dn K0b (1000 tin nhúng lại),(tham khảo) lệch vector câu lớn nhất; số tin |Δ| ≤ 1e-6,1000,0.00024552643299102783,—,True,"999/1,000 tin"
+dn độ bền,"300 tin giá trị biên: không sập, có giá hoặc từ chối rõ ràng",300,0.0,0 tin hỏng,True,"có giá 213, từ chối 87, lỗi 0"
+hcm độ bền,"300 tin giá trị biên: không sập, có giá hoặc từ chối rõ ràng",300,0.0,0 tin hỏng,True,"có giá 213, từ chối 87, lỗi 0"
+hn độ bền,"300 tin giá trị biên: không sập, có giá hoặc từ chối rõ ràng",300,0.0,0 tin hỏng,True,"có giá 213, từ chối 87, lỗi 0"
+app dn,màn Định giá một tin (bấm Định giá),1,0.0,0 lỗi,True,3 giây
+app dn,màn Độ tin cậy theo phường,1,0.0,0 lỗi,True,
+app hcm,màn Định giá một tin (bấm Định giá),1,0.0,0 lỗi,True,2 giây
+app hcm,màn Độ tin cậy theo phường,1,0.0,0 lỗi,True,
+app hn,màn Định giá một tin (bấm Định giá),1,0.0,0 lỗi,True,2 giây
+app hn,màn Độ tin cậy theo phường,1,0.0,0 lỗi,True,
+app,màn Tra tin tập kiểm tra cuối,1,0.0,0 lỗi,True,
+app,màn Giới hạn,1,0.0,0 lỗi,True,

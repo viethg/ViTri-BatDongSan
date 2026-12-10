@@ -1,0 +1,10 @@
+[20:46:52] ===== T9 chế độ buoc0 | commit 298f324 =====
+[20:46:54] (a) Tái lập PCA + gộp trên vector DINOv3 Sentinel-2: 32 cột × 51,511 tin; lệch lớn nhất 0.000e+00 → khớp
+[20:46:54] (b) điểm #4917: tâm ô 18_209835_119231 cách điểm 22.4 m (≤ 104 m); đủ 9 file quanh điểm: True
+[20:46:54] (b) điểm #2789: tâm ô 18_209901_119273 cách điểm 51.9 m (≤ 104 m); đủ 9 file quanh điểm: True
+[20:46:54] (b) điểm #4159: tâm ô 18_209874_119210 cách điểm 73.0 m (≤ 104 m); đủ 9 file quanh điểm: True
+[20:46:54] (b) điểm #567: tâm ô 18_209862_119256 cách điểm 93.1 m (≤ 104 m); đủ 9 file quanh điểm: True
+[20:46:54] (b) điểm #2752: tâm ô 18_209893_119202 cách điểm 74.5 m (≤ 104 m); đủ 9 file quanh điểm: True
+[20:46:54] Danh sách ô cần nhúng: 7,869 (khai báo 7.869)
+[20:47:54] (c) 64 ô: 0.70 giây mỗi ảnh; vector (64, 1024), hữu hạn True; ước tổng 7,869 ô: 1.53 giờ
+[20:47:54] Điều kiện điểm 174: ĐẠT → chạy tiếp phần trích

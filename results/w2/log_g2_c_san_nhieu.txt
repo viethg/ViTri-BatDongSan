@@ -1,0 +1,87 @@
+C1: sàn nhiễu của giá rao. Không học mô hình nào. Chỉ phần CV.
+Phần CV 43.187 tin, 3.060 đơn vị, 2.973 nhóm đơn vị, 41.874 nhóm tài sản; R² của v6 s42 trên phần CV 0,8410 (sổ kết quả 0,8410)
+Kiểm: ln(price/area/1e6) của tin gốc so với y: lệch tuyệt đối lớn nhất 0.00e+00; tin được giữ thiếu ngày đăng 0; tháng từ ngày đăng khác thang_idx: 0
+
+===== 1. Khử xu hướng tháng: hiệu ứng cố định đơn vị + biến giả tháng + ln diện tích × nhà/đất + biến giả loại hình =====
+   Tháng (gốc = tháng đầu, τ = 0); τ [sai số chuẩn vững theo cụm nhóm đơn vị]; n tin
+   tháng    n chung               τ chung    n nhà                 τ nhà    n đất                 τ đất
+   06/2025    3.932     0,0000 [0,0000]    1.910     0,0000 [0,0000]    2.022     0,0000 [0,0000]
+   07/2025    5.635     0,0540 [0,0088]    2.396     0,0317 [0,0139]    3.239     0,0722 [0,0105]
+   08/2025    5.229     0,1380 [0,0089]    2.287     0,0921 [0,0140]    2.942     0,1738 [0,0119]
+   09/2025    4.559     0,1798 [0,0090]    1.994     0,1406 [0,0143]    2.565     0,2087 [0,0121]
+   10/2025    4.389     0,2140 [0,0102]    1.986     0,1729 [0,0149]    2.403     0,2426 [0,0125]
+   11/2025    3.833     0,2321 [0,0106]    1.712     0,1746 [0,0163]    2.121     0,2642 [0,0125]
+   12/2025    4.065     0,2474 [0,0097]    1.846     0,1869 [0,0157]    2.219     0,2884 [0,0117]
+   01/2026    2.930     0,2736 [0,0110]    1.210     0,2074 [0,0175]    1.720     0,3137 [0,0137]
+   02/2026    2.581     0,3003 [0,0094]    1.180     0,2553 [0,0159]    1.401     0,3178 [0,0128]
+   03/2026    6.034     0,3113 [0,0088]    2.785     0,2771 [0,0142]    3.249     0,3250 [0,0126]
+
+Bootstrap: 1000 lần, lấy mẫu lại 2.973 nhóm đơn vị, seed 42
+
+===== 2. W: phương sai sai số trong đơn vị của v6 (OOF s42) =====
+   W = 0,06438 [0,05823; 0,07074]  (SS 2.583,6; n 43.187; số đơn vị 3.060; n − J = 40.127)
+   Để so: phương sai toàn phần của sai số 0,08314; đơn vị chỉ 1 tin: 815
+
+===== 3. Phép đo L: tin đăng lại của cùng tài sản → cận dưới =====
+   Tài sản phần CV: 41.863, từ 84.548 tin gốc trước khử trùng lặp; tin gốc thiếu ngày đăng (bỏ): 0
+   Tài sản có từ 2 tin gốc: 20.968; có tin đầu và tin cuối cách nhau ≥ 14 ngày: 8.021
+   Mẫu L: 8.021 tài sản (trong đó đổi giá |ln(giá cuối/giá đầu)| > 0,005: 775; không đổi giá 7.246); số ngày giữa tin đầu và tin cuối: trung vị 44, phân vị 25–75% 24–81; diện tích tin đầu và tin cuối lệch quá 1%: 28
+   Tài sản: nhà 2.909, đất 5.112
+   L chính (khử xu hướng)                                         0,00437 [0,00339; 0,00575]  (8.021 tài sản)
+   L không khử xu hướng                                           0,00155 [0,00064; 0,00297]  (8.021 tài sản)
+   L bỏ |Δ| > ln 1,5 (khử xu hướng)                               0,00343 [0,00319; 0,00365]  (8.014 tài sản)
+   (độ nhạy) L chính, τ riêng nhà/đất                             0,00434 [0,00337; 0,00574]  (8.021 tài sản)
+   (KHÔNG PHẢI CẬN) L chỉ trên tài sản đổi giá, khử xu hướng      0,01429 [0,00504; 0,02934]  (775 tài sản)
+   (mô tả) L chỉ trên tài sản không đổi giá, khử xu hướng         0,00331 [0,00309; 0,00354]  (7.246 tài sản)
+   (bản bỏ lớn: bỏ 7 tài sản có |Δ| > ln 1,5)
+
+===== 4. Phép đo U: cặp 'sinh đôi' khác tài sản trên cùng đường → cận trên =====
+   LƯU Ý: mức 2 và 3 dùng lớp vi_tri của C2.1, chưa được kiểm bằng nhãn đọc tay.
+   Tin có ngày đăng (được ghép): 43.187/43.187
+
+   --- Mức 1 (lỏng): 43.187 tin đủ điều kiện xét → 9.831 cặp, 1.557 đơn vị, 19.662 tin
+      tất cả đầy đủ                        9.831 cặp, 1.557 đơn vị | U_y 0,03643 [0,02987; 0,04437] | U_r 0,03258 [0,02680; 0,03913] | (độ nhạy U_y τ riêng 0,03645)
+      tất cả bỏ cặp |hiệu y*| > ln 5       9.799 cặp, 1.556 đơn vị | U_y 0,02345 [0,02061; 0,02640] | U_r 0,02091 [0,01873; 0,02284] | (độ nhạy U_y τ riêng 0,02347)
+      nhà    đầy đủ                        3.968 cặp, 1.019 đơn vị | U_y 0,04651 [0,03613; 0,05989] | U_r 0,03559 [0,02782; 0,04531] | (độ nhạy U_y τ riêng 0,04643)
+      nhà    bỏ cặp |hiệu y*| > ln 5       3.956 cặp, 1.019 đơn vị | U_y 0,03376 [0,02863; 0,03876] | U_r 0,02543 [0,02230; 0,02825] | (độ nhạy U_y τ riêng 0,03370)
+      đất    đầy đủ                        5.863 cặp, 1.107 đơn vị | U_y 0,02961 [0,02163; 0,03879] | U_r 0,03054 [0,02303; 0,03967] | (độ nhạy U_y τ riêng 0,02969)
+      đất    bỏ cặp |hiệu y*| > ln 5       5.843 cặp, 1.106 đơn vị | U_y 0,01646 [0,01358; 0,01914] | U_r 0,01785 [0,01569; 0,02001] | (độ nhạy U_y τ riêng 0,01654)
+      cặp bị bỏ ở bản lệch quá 5 lần: 32
+      thành phần cặp theo lớp vi_tri (hai tin cùng lớp ở mức ≥ 2): MT 5.131; KIET 1.271; KHONG_RO 3.429; cặp có ít nhất một tin thuộc nhóm A (mặt tiền + số): 1.805
+      (mức 1 không dùng vi_tri; thành phần trên chỉ để mô tả)
+
+   --- Mức 2 (vừa): 40.449 tin đủ điều kiện xét → 6.787 cặp, 1.317 đơn vị, 13.574 tin
+      tất cả đầy đủ                        6.787 cặp, 1.317 đơn vị | U_y 0,02352 [0,01706; 0,03149] | U_r 0,02619 [0,01986; 0,03377] | (độ nhạy U_y τ riêng 0,02354)
+      tất cả bỏ cặp |hiệu y*| > ln 5       6.766 cặp, 1.316 đơn vị | U_y 0,01204 [0,00986; 0,01431] | U_r 0,01482 [0,01290; 0,01689] | (độ nhạy U_y τ riêng 0,01207)
+      nhà    đầy đủ                        2.009 cặp,   703 đơn vị | U_y 0,02012 [0,01075; 0,03400] | U_r 0,02403 [0,01451; 0,03839] | (độ nhạy U_y τ riêng 0,02006)
+      nhà    bỏ cặp |hiệu y*| > ln 5       2.003 cặp,   703 đơn vị | U_y 0,00883 [0,00628; 0,01114] | U_r 0,01261 [0,01015; 0,01538] | (độ nhạy U_y τ riêng 0,00878)
+      đất    đầy đủ                        4.778 cặp, 1.001 đơn vị | U_y 0,02495 [0,01695; 0,03519] | U_r 0,02709 [0,01923; 0,03713] | (độ nhạy U_y τ riêng 0,02500)
+      đất    bỏ cặp |hiệu y*| > ln 5       4.763 cặp, 1.000 đơn vị | U_y 0,01339 [0,01078; 0,01622] | U_r 0,01575 [0,01351; 0,01826] | (độ nhạy U_y τ riêng 0,01345)
+      cặp bị bỏ ở bản lệch quá 5 lần: 21
+      thành phần cặp theo lớp vi_tri (hai tin cùng lớp ở mức ≥ 2): MT 3.790; KIET 794; KHONG_RO 2.203; cặp có ít nhất một tin thuộc nhóm A (mặt tiền + số): 1.161
+
+   --- Mức 3 (chặt): 25.147 tin đủ điều kiện xét → 2.691 cặp, 922 đơn vị, 5.382 tin
+      tất cả đầy đủ                        2.691 cặp,   922 đơn vị | U_y 0,01603 [0,00788; 0,02770] | U_r 0,01719 [0,00896; 0,02875] | (độ nhạy U_y τ riêng 0,01605)
+      tất cả bỏ cặp |hiệu y*| > ln 5       2.682 cặp,   921 đơn vị | U_y 0,00420 [0,00350; 0,00496] | U_r 0,00528 [0,00460; 0,00608] | (độ nhạy U_y τ riêng 0,00421)
+      nhà    đầy đủ                          572 cặp,   356 đơn vị | U_y 0,01739 [0,00295; 0,03691] | U_r 0,01786 [0,00363; 0,03713] | (độ nhạy U_y τ riêng 0,01734)
+      nhà    bỏ cặp |hiệu y*| > ln 5         569 cặp,   356 đơn vị | U_y 0,00288 [0,00209; 0,00376] | U_r 0,00366 [0,00292; 0,00451] | (độ nhạy U_y τ riêng 0,00283)
+      đất    đầy đủ                        2.119 cặp,   737 đơn vị | U_y 0,01567 [0,00684; 0,02959] | U_r 0,01701 [0,00798; 0,03115] | (độ nhạy U_y τ riêng 0,01570)
+      đất    bỏ cặp |hiệu y*| > ln 5       2.113 cặp,   736 đơn vị | U_y 0,00455 [0,00367; 0,00550] | U_r 0,00572 [0,00487; 0,00671] | (độ nhạy U_y τ riêng 0,00459)
+      cặp bị bỏ ở bản lệch quá 5 lần: 9
+      thành phần cặp theo lớp vi_tri (hai tin cùng lớp ở mức ≥ 2): MT 1.600; KIET 202; KHONG_RO 889; cặp có ít nhất một tin thuộc nhóm A (mặt tiền + số): 520
+
+   W tính riêng trên các tin có mặt trong cặp mức 3 (5.382 tin, 922 đơn vị): 0,02768 [0,02077; 0,03669] (W toàn phần CV 0,06438)
+
+===== 5. Bảng kết luận =====
+   W 0,06438 | L chính 0,00437 | L không khử 0,00155 | L bỏ lớn 0,00343
+   Mức 1: U_y 0,03643; U_r 0,03258
+   Mức 2: U_y 0,02352; U_r 0,02619   (dùng vi_tri chưa kiểm)
+   Mức 3: U_y 0,01603; U_r 0,01719   (dùng vi_tri chưa kiểm)
+   Tỉ số L/W 0,0679; U_r(mức 3)/W 0,2670; (U_r mức 3 − L)/W 0,1992
+
+   Luật đặt trước:
+   N1: L/W = 0,0679 | ngưỡng ≥ 0,5 | không thỏa
+   N2: (U_r mức 3 − L)/W = 0,1992 | ngưỡng > 0,6 | không thỏa  (dùng U_r mức 3: vi_tri chưa kiểm)
+   N3 (áp dụng): khoảng [L; U_r mức 3] = [0,00437; 0,01719]; phần W − U_r mức 3 = 0,04719 (dương) = 0,7330 của W  (dùng U_r mức 3: vi_tri chưa kiểm)
+
+Xong trong 14,1 giây. Không học mô hình nào; không đọc tập kiểm tra cuối.

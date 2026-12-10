@@ -1,0 +1,10 @@
+﻿ma,loai,ten,chieu_du_kien,tinh,uoc_luong_pct,ktc95_lo,ktc95_hi,p_bootstrap,hang_holm,p_holm,muc_ktc_hieu_chinh,ktc_hc_lo,ktc_hc_hi,du_du_lieu,ket_luan
+B1,quyet_dinh,"xa trung tâm rẻ dần (dốc 0–15 km, % mỗi km)",-,chung,-6.127,-7.867,-5.087,0.002,2.0,0.016,0.99286,-8.335,-4.706,True,xác nhận
+B2,quyet_dinh,ga metro trong 800 m,+,chung,4.063,-4.976,13.077,0.3437,8.0,0.6354,0.95,-4.976,13.077,True,không đủ dữ liệu
+B8,quyet_dinh,mặt nước / công viên lớn trong 500 m,+,chung,3.335,-2.999,8.938,0.3177,7.0,0.6354,0.975,-3.521,10.048,True,không đủ dữ liệu
+B9,quyet_dinh,trung tâm thương mại trong 1 km (định nghĩa sửa ở điểm 430),+,chung,4.854,-2.103,11.476,0.2098,6.0,0.6294,0.98333,-3.018,13.061,True,không đủ dữ liệu
+B10,quyet_dinh,nghĩa trang / bãi rác / khu công nghiệp trong 500 m,-,chung,-7.441,-12.299,-3.179,0.01,4.0,0.05,0.99,-13.275,-0.136,True,xác nhận
+A1,quyet_dinh,"tầng cao đắt hơn (% mỗi tầng, tuyến tính)",+,chung,0.25,0.139,0.403,0.002,1.0,0.016,0.99375,0.091,0.491,True,xác nhận
+A3,quyet_dinh,"ban công Tây + Tây Nam so với Đông Nam + Nam (như 1a, mọi tin)",-,chung,1.629,0.676,2.617,0.006,3.0,0.036,0.99167,0.383,2.775,True,ngược chiều
+A4,phu,view mặt nước / công viên (LLM; xuống phụ theo luật điểm 432),+,chung,4.579,3.436,5.727,0.002,,,0.95,3.436,5.727,True,(phụ) xác nhận
+A5,quyet_dinh,"căn góc (regex, mọi tin)",+,chung,0.865,0.169,1.65,0.018,5.0,0.0719,0.9875,-0.012,1.911,True,không đủ dữ liệu

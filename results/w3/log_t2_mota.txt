@@ -1,0 +1,11 @@
+
+===== 2026-11-17 19:56:43 | T2 D1, D2 | commit 68bee544672c62461cc9678943b9f82ecff69171 =====
+w3_t2_v4_dv3: 111 cột, R² 0.8334, MdAPE 13.90% (19 giây)
+Kiểm: M1 tính lại -0.0010 [-0.0034; +0.0010] khớp W3/eval/t1_anh.csv
+PCA DINOv3 (1024 chiều): trên 5,087 điểm phần CV, 32 chiều giữ 80.5% phương sai; 8 chiều đầu 57.4%
+PCA ResNet50 SSL4EO (2048 chiều): trên 5,087 điểm phần CV, 32 chiều giữ 92.0% phương sai; 8 chiều đầu 76.5%
+M1 (T1, đặt cạnh): (v4 + 32 PCA ResNet50) − v4: ΔR² -0.0010 [-0.0034; +0.0010] (-2.7% của 0,036) → không phân biệt được với 0
+D1: (v4 + 32 PCA DINOv3) − v4: ΔR² -0.0022 [-0.0060; +0.0004] (-6.2% của 0,036) → không phân biệt được với 0
+D2: (v4 + 32 PCA DINOv3) − (v4 + 32 PCA ResNet50): ΔR² -0.0013 [-0.0035; +0.0008] (-3.5% của 0,036) → không phân biệt được
+Điểm 163: KTC của D1 không nằm trên 0 → không chạy phép so với v6.
+Số phép thử T2 đã chạy: 2. Điểm dừng 3.

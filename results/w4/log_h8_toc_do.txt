@@ -1,0 +1,7 @@
+
+===== 2026-11-26 11:20 | đo tốc độ một lần khớp (điểm 362) =====
+Tin khớp 156,251, tin chấm 48,949; bộ nhớ đầu 1.00 GB
+(1) tách cụm + đếm mọi n-gram 1–3: 92 giây; 1,912,893 cụm, nnz 45,185,048; bộ nhớ 1.90 GB
+TfidfVectorizer cấu hình 7e: khớp (tách cụm + lọc + IDF) 59 giây; áp lên tin chấm 11 giây; bộ nhớ 1.57 GB
+Ridge: khớp 3 giây; dự đoán 0.0 giây; bộ nhớ đỉnh 2.48 GB
+Kiểm: điểm vừa tính khớp điểm h8 đã lưu ở fold trong 0: lệch lớn nhất 0.00e+00

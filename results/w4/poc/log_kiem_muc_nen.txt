@@ -1,0 +1,12 @@
+
+===== 2026-12-01 15:05:16 | kiểm so với khu vực (điểm 423) =====
+dn: 200 tin; không đủ tin 0; |Σ đóng góp − (giá đoán − mức điển hình)| lớn nhất 5.6e-17 → ĐẠT; cấp {'phuong_loai': 183, 'quan_nhom': 10, 'phuong_nhom': 7}
+hcm: 200 tin; không đủ tin 0; |Σ đóng góp − (giá đoán − mức điển hình)| lớn nhất 2.8e-17 → ĐẠT; cấp {'phuong_loai': 183, 'phuong_nhom': 9, 'quan_nhom': 8}
+hn: 200 tin; không đủ tin 0; |Σ đóng góp − (giá đoán − mức điển hình)| lớn nhất 1.4e-17 → ĐẠT; cấp {'phuong_loai': 175, 'quan_nhom': 21, 'phuong_nhom': 4}
+Kết quả: 3/3 đạt
+
+===== 2026-12-02 15:21:57 | kiểm so với khu vực (điểm 423) =====
+dn: 200 tin; không đủ tin 0; |Σ đóng góp − (giá đoán − mức điển hình)| lớn nhất 5.6e-17 → ĐẠT; cấp {'phuong_loai': 183, 'quan_nhom': 10, 'phuong_nhom': 7}
+hcm: 200 tin; không đủ tin 0; |Σ đóng góp − (giá đoán − mức điển hình)| lớn nhất 2.8e-17 → ĐẠT; cấp {'phuong_loai': 183, 'phuong_nhom': 9, 'quan_nhom': 8}
+hn: 200 tin; không đủ tin 0; |Σ đóng góp − (giá đoán − mức điển hình)| lớn nhất 1.4e-17 → ĐẠT; cấp {'phuong_loai': 175, 'quan_nhom': 21, 'phuong_nhom': 4}
+Kết quả: 3/3 đạt

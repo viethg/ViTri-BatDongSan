@@ -1,0 +1,13 @@
+
+===== 2026-11-26 10:55 | a | điểm 359 | commit 7cb173afba49ab41c705f65840cf8f54db5a0786 =====
+  (a) còn chữ số: 0 văn bản (0.000%)
+  (b) đơn vị rõ tỷ/tỉ/triệu/m2/m² (mọi chỗ): 0 văn bản (0.000%)
+  (b) 'tr' ngay sau <số>: 0 văn bản (0.000%)
+  (c) lóng tỏi/củ/k/vuông/lít ngay sau <số>: 17,699 văn bản (6.904%)
+  (mô tả) 'tr' đứng riêng, không sau <số>: 63 văn bản (0.025%)
+    <số> tỏi: 636
+    <số> củ: 183
+    <số> k: 78
+    <số> vuông: 16,853
+    <số> lít: 11
+DỪNG ở mục 1: chữ số/đơn vị rõ 0 văn bản (phải 0); lóng sau <số> 17,699 (6.904%; ngưỡng 0,1%). Ví dụ ở C:\Users\ADMIN\Desktop\New folder\cache\w6\hcm_h8\cong_vi_du.txt

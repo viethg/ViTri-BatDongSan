@@ -1,0 +1,362 @@
+
+===== geo_w phần B (hướng mặt tiền) 2026-12-08 00:33:35 =====
+Phần phát triển: 38,480 tin, 8,271 đơn vị; tin thiếu/vô hạn ở biến kiểm soát vị trí (bị loại): 60
+Biến kiểm soát: 12 cột (+ 8 cột hướng tự khai khi không phải phần B)
+B1: 9,807/38,480 tin có khai hướng (25.5%); 4 cung: {'Nam': 4096, 'Bắc': 3398, 'Đông': 1234, 'Tây': 1079}
+[B1_4cung] Gộp: 7,643 tin, 1,491 đơn vị, 1,114 đơn vị thay đổi bên trong (6,719 tin) — xong (2 s)
+[B1_4cung] TP. HCM cũ: 2,293 tin, 526 đơn vị, 381 đơn vị thay đổi bên trong (1,923 tin) — xong (3 s)
+[B1_4cung] Ngoài TP. HCM cũ: 5,350 tin, 965 đơn vị, 733 đơn vị thay đổi bên trong (4,796 tin) — xong (4 s)
+[B1_4cung] Hướng tự khai, 4 cung:
+        so_sanh   vai          pham_vi  n_tin  n_dv_thay_doi  n_dv_co_ca_hai_muc    pct  pct_lo  pct_hi  p_gia  p_cum
+Tây so với Đông chinh              Gộp   7643           1114                 209  2.283  -2.182   7.099  0.418  0.329
+ Nam so với Bắc   phu              Gộp   7643           1114                 774 -0.470  -3.151   2.125  0.730  0.738
+Tây so với Đông chinh       TP. HCM cũ   2293            381                  47 -0.963  -9.671   8.206  0.842  0.831
+ Nam so với Bắc   phu       TP. HCM cũ   2293            381                 278 -1.737  -6.058   2.478  0.396  0.428
+Tây so với Đông chinh Ngoài TP. HCM cũ   5350            733                 162  3.443  -1.895   8.529  0.270  0.193
+ Nam so với Bắc   phu Ngoài TP. HCM cũ   5350            733                 496  0.028  -3.197   3.282  0.994  0.987
+[B1_8huong] Gộp: 7,643 tin, 1,491 đơn vị, 1,275 đơn vị thay đổi bên trong (7,124 tin) — xong (3 s)
+[B1_8huong] TP. HCM cũ: 2,293 tin, 526 đơn vị, 439 đơn vị thay đổi bên trong (2,071 tin) — xong (4 s)
+[B1_8huong] Ngoài TP. HCM cũ: 5,350 tin, 965 đơn vị, 836 đơn vị thay đổi bên trong (5,053 tin) — xong (6 s)
+[B1_8huong] Hướng tự khai, 8 hướng:
+             so_sanh       vai          pham_vi  n_tin  n_dv_thay_doi  n_dv_co_ca_hai_muc    pct  pct_lo  pct_hi  p_gia  p_cum
+Đông Nam so với Đông tham_khao              Gộp   7643           1275                 181 -0.388  -5.489   4.909  0.874  0.890
+     Nam so với Đông tham_khao              Gộp   7643           1275                 205  1.967  -3.195   7.663  0.458  0.490
+ Tây Nam so với Đông tham_khao              Gộp   7643           1275                 152  1.854  -3.953   7.609  0.510  0.532
+     Tây so với Đông tham_khao              Gộp   7643           1275                 209  2.290  -2.150   7.091  0.416  0.328
+ Tây Bắc so với Đông tham_khao              Gộp   7643           1275                 151  2.249  -3.638   8.346  0.404  0.475
+     Bắc so với Đông tham_khao              Gộp   7643           1275                 180 -0.501  -6.205   5.086  0.852  0.860
+Đông Bắc so với Đông tham_khao              Gộp   7643           1275                 160  3.071  -2.628   9.418  0.282  0.345
+Đông Nam so với Đông tham_khao       TP. HCM cũ   2293            439                  51 -5.080 -12.065   2.932  0.240  0.219
+     Nam so với Đông tham_khao       TP. HCM cũ   2293            439                  56 -7.672 -15.614   1.051  0.072  0.073
+ Tây Nam so với Đông tham_khao       TP. HCM cũ   2293            439                  47 -6.950 -13.517   1.224  0.130  0.090
+     Tây so với Đông tham_khao       TP. HCM cũ   2293            439                  47 -1.013  -9.700   8.192  0.834  0.822
+ Tây Bắc so với Đông tham_khao       TP. HCM cũ   2293            439                  41 -5.996 -12.804   2.362  0.176  0.130
+     Bắc so với Đông tham_khao       TP. HCM cũ   2293            439                  37 -6.948 -16.038   3.219  0.150  0.182
+Đông Bắc so với Đông tham_khao       TP. HCM cũ   2293            439                  41 -2.137 -10.904   7.256  0.658  0.658
+Đông Nam so với Đông tham_khao Ngoài TP. HCM cũ   5350            836                 130  1.879  -4.662   8.458  0.524  0.591
+     Nam so với Đông tham_khao Ngoài TP. HCM cũ   5350            836                 149  5.848  -0.494  12.899  0.038  0.082
+ Tây Nam so với Đông tham_khao Ngoài TP. HCM cũ   5350            836                 105  5.295  -1.900  13.359  0.098  0.159
+     Tây so với Đông tham_khao Ngoài TP. HCM cũ   5350            836                 162  3.468  -1.871   8.572  0.266  0.191
+ Tây Bắc so với Đông tham_khao Ngoài TP. HCM cũ   5350            836                 110  5.424  -2.378  13.460  0.076  0.185
+     Bắc so với Đông tham_khao Ngoài TP. HCM cũ   5350            836                 143  2.524  -3.516   8.883  0.404  0.425
+Đông Bắc so với Đông tham_khao Ngoài TP. HCM cũ   5350            836                 119  5.234  -2.689  13.490  0.078  0.195
+B2: 1,460,193 way đi được bằng xe (16 loại highway; bỏ footway, path, pedestrian, steps, cycleway); giữ 50,717 way trong 40 m quanh tin (20 s)
+B2: loại 8,129 tin cách đường đi được bằng xe gần nhất > 30 m, 0 tin nằm đúng trên đường (không có hướng); còn 30,351 tin
+B2: khoảng cách tới đường (m), phân vị 10/25/50/75/90: {0.1: 2.3, 0.25: 5.4, 0.5: 10.4, 0.75: 17.1, 0.9: 23.3}; tỉ lệ tin cách đường < 3 m: 13.2%
+B2: 4 cung: {'Bắc': 7975, 'Nam': 7901, 'Tây': 7329, 'Đông': 7146}; loại đường gần nhất: {'residential': 20142, 'service': 4657, 'tertiary': 2051, 'secondary': 1045, 'unclassified': 931, 'primary': 511}
+
+===== geo_w phần A: tải Copernicus DEM GLO-30 2026-12-08 00:33:58 =====
+24 ô 1° × 1° phủ tọa độ của 38,480 tin phần phát triển (đệm 0.006°)
+[B2_4cung] Gộp: 26,600 tin, 3,991 đơn vị, 3,249 đơn vị thay đổi bên trong (24,646 tin) — xong (8 s)
+[B2_4cung] TP. HCM cũ: 8,091 tin, 1,394 đơn vị, 1,155 đơn vị thay đổi bên trong (7,468 tin) — xong (10 s)
+[B2_4cung] Ngoài TP. HCM cũ: 18,509 tin, 2,597 đơn vị, 2,094 đơn vị thay đổi bên trong (17,178 tin) — xong (16 s)
+[B2_4cung] Hướng tính tự động từ bản đồ OSM, 4 cung:
+        so_sanh   vai          pham_vi  n_tin  n_dv_thay_doi  n_dv_co_ca_hai_muc    pct  pct_lo  pct_hi  p_gia  p_cum
+Tây so với Đông chinh              Gộp  26600           3249                1530 -0.442  -2.141   1.436  0.652  0.652
+ Nam so với Bắc   phu              Gộp  26600           3249                1541 -1.540  -3.373   0.341  0.100  0.127
+Tây so với Đông chinh       TP. HCM cũ   8091           1155                 563 -0.014  -2.708   3.345  0.992  0.993
+ Nam so với Bắc   phu       TP. HCM cũ   8091           1155                 552 -0.836  -3.854   2.572  0.568  0.616
+Tây so với Đông chinh Ngoài TP. HCM cũ  18509           2094                 967 -0.386  -2.616   2.064  0.734  0.751
+ Nam so với Bắc   phu Ngoài TP. HCM cũ  18509           2094                 989 -1.876  -4.067   0.669  0.072  0.126
+Đối chiếu B1–B2 trên 8,327 tin có khai hướng và có hướng tính từ OSM: trùng cung 47.8% (mốc ngẫu nhiên 25%); ngược cung (lệch 180°) 13.7%
+Bảng chéo (hàng: tự khai; cột: tính từ OSM):
+tinh_tu_OSM  Đông   Nam  Tây   Bắc
+tu_khai                           
+Đông          518   166  136   149
+Nam           745  1579  713   471
+Tây           132   157  495   126
+Bắc           538   405  605  1392
+Tỉ lệ trùng theo khoảng cách tới đường (số tin, tỉ lệ trùng): {'0–3 m': (1460, 0.3459), '3–10 m': (3186, 0.4692), '10–20 m': (2626, 0.5461), '20–30.0001 m': (1055, 0.5213)}
+→ Luật điểm 491: tỉ lệ trùng ≥ 40% → đọc cả B1 và B2
+Đã ghi results/geo/w_B.csv: 33 dòng; số hồi quy đã chạy ở phần B: 9
+Phần B xong (38 s)
+  Copernicus_DSM_COG_10_N09_00_E106_00_DEM: xong (15.1 MB; tổng 0.01 GB)
+  Copernicus_DSM_COG_10_N09_00_E107_00_DEM: khong_ton_tai (0.0 MB; tổng 0.01 GB)
+  Copernicus_DSM_COG_10_N10_00_E105_00_DEM: xong (50.6 MB; tổng 0.06 GB)
+  Copernicus_DSM_COG_10_N10_00_E106_00_DEM: xong (44.5 MB; tổng 0.11 GB)
+  Copernicus_DSM_COG_10_N10_00_E107_00_DEM: xong (21.5 MB; tổng 0.13 GB)
+  Copernicus_DSM_COG_10_N10_00_E108_00_DEM: xong (1.7 MB; tổng 0.13 GB)
+  Copernicus_DSM_COG_10_N11_00_E105_00_DEM: xong (47.3 MB; tổng 0.18 GB)
+  Copernicus_DSM_COG_10_N11_00_E106_00_DEM: xong (47.0 MB; tổng 0.22 GB)
+  Copernicus_DSM_COG_10_N11_00_E107_00_DEM: xong (43.0 MB; tổng 0.26 GB)
+
+===== geo_w tổng hợp 2026-12-08 00:38:43 =====
+Đã ghi results/geo/w_bang.csv: 33 dòng từ ['w_B.csv']; tổng số hồi quy thật đã chạy: 9 (mỗi hồi quy kèm 1.000 lần bootstrap và 500 lần xáo)
+Tỉ lệ trùng cung B1–B2: 47.8%; B1 và B2 cùng dấu: False
+Luật đọc điểm 491 cho từng số chính:
+      ma  n_tin  n_dv_thay_doi    pct  pct_lo  pct_hi  p_gia  pct_hcm  pct_ngoai  dk1_ktc_khong_chua_0  dk2_p_gia_duoi_005  dk3_cung_dau_hai_nhom       ket_luan
+B1_4cung   7643           1114  2.283  -2.182   7.099  0.418   -0.963      3.443                 False               False                  False chưa phát hiện
+B2_4cung  26600           3249 -0.442  -2.141   1.436  0.652   -0.014     -0.386                 False               False                   True chưa phát hiện
+Đã vẽ figures/fig_geo_w_rung.png (2 số chính đã ước)
+  Copernicus_DSM_COG_10_N11_00_E108_00_DEM: xong (38.2 MB; tổng 0.30 GB)
+  Copernicus_DSM_COG_10_N11_00_E109_00_DEM: xong (4.3 MB; tổng 0.31 GB)
+  Copernicus_DSM_COG_10_N12_00_E107_00_DEM: xong (42.8 MB; tổng 0.35 GB)
+  Copernicus_DSM_COG_10_N12_00_E108_00_DEM: xong (42.4 MB; tổng 0.39 GB)
+  Copernicus_DSM_COG_10_N12_00_E109_00_DEM: xong (13.9 MB; tổng 0.40 GB)
+  Copernicus_DSM_COG_10_N13_00_E107_00_DEM: xong (43.8 MB; tổng 0.45 GB)
+  Copernicus_DSM_COG_10_N13_00_E108_00_DEM: xong (43.4 MB; tổng 0.49 GB)
+  Copernicus_DSM_COG_10_N13_00_E109_00_DEM: xong (13.6 MB; tổng 0.50 GB)
+  Copernicus_DSM_COG_10_N20_00_E105_00_DEM: xong (48.3 MB; tổng 0.55 GB)
+  Copernicus_DSM_COG_10_N20_00_E106_00_DEM: xong (32.0 MB; tổng 0.58 GB)
+  Copernicus_DSM_COG_10_N20_00_E107_00_DEM: xong (2.9 MB; tổng 0.58 GB)
+  Copernicus_DSM_COG_10_N21_00_E105_00_DEM: xong (48.3 MB; tổng 0.63 GB)
+  Copernicus_DSM_COG_10_N21_00_E106_00_DEM: xong (48.3 MB; tổng 0.68 GB)
+  Copernicus_DSM_COG_10_N21_00_E107_00_DEM: xong (39.0 MB; tổng 0.71 GB)
+  Copernicus_DSM_COG_10_N21_00_E108_00_DEM: xong (19.7 MB; tổng 0.73 GB)
+Tải DEM: {'xong': 23, 'khong_ton_tai': 1}; tổng 0.73 GB; đủ: True
+
+===== geo_w phần A (địa hình trũng, Copernicus DEM GLO-30) 2026-12-08 00:45:48 =====
+Phần phát triển: 38,480 tin, 8,271 đơn vị; tin thiếu/vô hạn ở biến kiểm soát vị trí (bị loại): 60
+Biến kiểm soát: 12 cột (+ 8 cột hướng tự khai khi không phải phần B)
+  ô N10 E105: 21 tin (1 s)
+  ô N10 E106: 13,554 tin (3 s)
+  ô N10 E107: 3,162 tin (4 s)
+  ô N10 E108: 431 tin (5 s)
+  ô N11 E105: 34 tin (5 s)
+  ô N11 E106: 7,375 tin (7 s)
+  ô N11 E107: 881 tin (8 s)
+  ô N11 E108: 862 tin (9 s)
+  ô N11 E109: 178 tin (9 s)
+  ô N12 E107: 576 tin (10 s)
+  ô N12 E108: 3,448 tin (11 s)
+  ô N12 E109: 1,544 tin (12 s)
+  ô N13 E107: 4 tin (12 s)
+  ô N13 E108: 97 tin (13 s)
+  ô N13 E109: 52 tin (14 s)
+  ô N20 E105: 1,004 tin (14 s)
+  ô N20 E106: 1,454 tin (15 s)
+  ô N20 E107: 438 tin (16 s)
+  ô N21 E105: 2,878 tin (17 s)
+  ô N21 E106: 343 tin (17 s)
+  ô N21 E107: 144 tin (18 s)
+Có độ cao: 38,478/38,480 tin; độ cao (m) phân vị 5/50/95: [2.7, 15.0, 575.5]; số ô lưới trung vị trong 200 m: 135, trong 500 m: 843
+Bán kính 500 m: độ cao trừ trung vị xung quanh (m), phân vị 1/10/25/50/75/90/99: [-11.14, -2.54, -0.85, 0.34, 1.89, 4.02, 11.73]; tỉ lệ tin thấp hơn xung quanh từ 1 m trở lên: 22.8%; chặn bản liên tục ở [-11.73; 11.14] m
+[A_co500] Gộp: 34,595 tin, 4,437 đơn vị, 1,854 đơn vị thay đổi bên trong (24,463 tin) — xong (11 s)
+[A_co500] TP. HCM cũ: 9,405 tin, 1,481 đơn vị, 563 đơn vị thay đổi bên trong (5,548 tin) — xong (14 s)
+[A_co500] Ngoài TP. HCM cũ: 25,190 tin, 2,956 đơn vị, 1,291 đơn vị thay đổi bên trong (18,915 tin) — xong (22 s)
+[A_co500] Thấp hơn xung quanh 500 m từ 1 m trở lên:
+        so_sanh   vai          pham_vi  n_tin  n_dv_thay_doi  n_dv_co_ca_hai_muc    pct  pct_lo  pct_hi  p_gia  p_cum
+có so với không chinh              Gộp  34595           1854                1854 -2.627  -4.601  -0.561  0.000  0.016
+có so với không chinh       TP. HCM cũ   9405            563                 563 -0.073  -4.208   3.632  0.962  0.971
+có so với không chinh Ngoài TP. HCM cũ  25190           1291                1291 -3.221  -5.718  -0.698  0.000  0.010
+[A_lt500] Gộp: 34,595 tin, 4,437 đơn vị, 4,368 đơn vị thay đổi bên trong (34,274 tin) — xong (14 s)
+[A_lt500] TP. HCM cũ: 9,405 tin, 1,481 đơn vị, 1,466 đơn vị thay đổi bên trong (9,347 tin) — xong (19 s)
+[A_lt500] Ngoài TP. HCM cũ: 25,190 tin, 2,956 đơn vị, 2,902 đơn vị thay đổi bên trong (24,927 tin) — xong (28 s)
+[A_lt500] Mỗi 1 m thấp hơn so với xung quanh 500 m (liên tục):
+         so_sanh vai          pham_vi  n_tin  n_dv_thay_doi  n_dv_co_ca_hai_muc    pct  pct_lo  pct_hi  p_gia  p_cum
+mỗi 1 m thấp hơn phu              Gộp  34595           4368                4368 -0.576  -0.897  -0.234  0.000  0.001
+mỗi 1 m thấp hơn phu       TP. HCM cũ   9405           1466                1466 -0.229  -1.182   0.668  0.532  0.641
+mỗi 1 m thấp hơn phu Ngoài TP. HCM cũ  25190           2902                2902 -0.583  -0.924  -0.229  0.000  0.001
+Bán kính 200 m: độ cao trừ trung vị xung quanh (m), phân vị 1/10/25/50/75/90/99: [-6.41, -1.69, -0.68, 0.09, 1.13, 2.55, 7.47]; tỉ lệ tin thấp hơn xung quanh từ 1 m trở lên: 18.5%; chặn bản liên tục ở [-7.47; 6.41] m
+[A_co200] Gộp: 34,595 tin, 4,437 đơn vị, 1,909 đơn vị thay đổi bên trong (24,740 tin) — xong (13 s)
+[A_co200] TP. HCM cũ: 9,405 tin, 1,481 đơn vị, 576 đơn vị thay đổi bên trong (5,480 tin) — xong (16 s)
+[A_co200] Ngoài TP. HCM cũ: 25,190 tin, 2,956 đơn vị, 1,333 đơn vị thay đổi bên trong (19,260 tin) — xong (24 s)
+[A_co200] Thấp hơn xung quanh 200 m từ 1 m trở lên:
+        so_sanh vai          pham_vi  n_tin  n_dv_thay_doi  n_dv_co_ca_hai_muc    pct  pct_lo  pct_hi  p_gia  p_cum
+có so với không phu              Gộp  34595           1909                1909 -1.832  -3.897   0.235  0.030  0.098
+có so với không phu       TP. HCM cũ   9405            576                 576  3.555  -0.457   7.325  0.042  0.072
+có so với không phu Ngoài TP. HCM cũ  25190           1333                1333 -3.006  -5.371  -0.597  0.008  0.014
+[A_lt200] Gộp: 34,595 tin, 4,437 đơn vị, 4,363 đơn vị thay đổi bên trong (34,266 tin) — xong (11 s)
+[A_lt200] TP. HCM cũ: 9,405 tin, 1,481 đơn vị, 1,461 đơn vị thay đổi bên trong (9,337 tin) — xong (14 s)
+[A_lt200] Ngoài TP. HCM cũ: 25,190 tin, 2,956 đơn vị, 2,902 đơn vị thay đổi bên trong (24,929 tin) — xong (22 s)
+[A_lt200] Mỗi 1 m thấp hơn so với xung quanh 200 m (liên tục):
+         so_sanh vai          pham_vi  n_tin  n_dv_thay_doi  n_dv_co_ca_hai_muc    pct  pct_lo  pct_hi  p_gia  p_cum
+mỗi 1 m thấp hơn phu              Gộp  34595           4363                4363 -0.541  -0.997  -0.122   0.00  0.017
+mỗi 1 m thấp hơn phu       TP. HCM cũ   9405           1461                1461  0.147  -0.824   1.083   0.71  0.767
+mỗi 1 m thấp hơn phu Ngoài TP. HCM cũ  25190           2902                2902 -0.608  -1.092  -0.104   0.00  0.013
+Đã ghi results/geo/w_A.csv: 12 dòng; số hồi quy đã chạy ở phần A: 12
+Phần A xong (114 s)
+
+===== geo_w tổng hợp 2026-12-08 00:47:46 =====
+Đã ghi results/geo/w_bang.csv: 45 dòng từ ['w_B.csv', 'w_A.csv']; tổng số hồi quy thật đã chạy: 21 (mỗi hồi quy kèm 1.000 lần bootstrap và 500 lần xáo)
+Tỉ lệ trùng cung B1–B2: 47.8%; B1 và B2 cùng dấu: False
+Luật đọc điểm 491 cho từng số chính:
+      ma  n_tin  n_dv_thay_doi    pct  pct_lo  pct_hi  p_gia  pct_hcm  pct_ngoai  dk1_ktc_khong_chua_0  dk2_p_gia_duoi_005  dk3_cung_dau_hai_nhom       ket_luan
+B1_4cung   7643           1114  2.283  -2.182   7.099  0.418   -0.963      3.443                 False               False                  False chưa phát hiện
+B2_4cung  26600           3249 -0.442  -2.141   1.436  0.652   -0.014     -0.386                 False               False                   True chưa phát hiện
+ A_co500  34595           1854 -2.627  -4.601  -0.561  0.000   -0.073     -3.221                  True                True                   True   có phát hiện
+Đã vẽ figures/fig_geo_w_rung.png (3 số chính đã ước)
+
+===== geo_w phần A (thêm): vùng nước vệ tinh ghi nhận khi lũ, UNOSAT/HDX 2026-12-08 00:47:50 =====
+  tải Satellite Detected Surface Waters Extent in Ho Chi Minh City Area, Vietnam: 24.3 MB; giấy phép: Creative Commons Attribution Share-Alike (CC BY-SA)
+  tải Satellite detected water extents in Red River Delta, Viet Nam as of 25 September 2024: 32.8 MB; giấy phép: Creative Commons Attribution Share-Alike (CC BY-SA)
+  tải Satellite detected water extents in Red River Delta, Viet Nam as of 13 September 2024: 22.3 MB; giấy phép: Creative Commons Attribution Share-Alike (CC BY-SA)
+  tải Satellite detected water extents in north Viet Nam  as of 26 August 2025: 8.1 MB; giấy phép: Creative Commons Attribution Share-Alike (CC BY-SA)
+  tải Satellite detected water extents in Bac Giang and Hai Duong Provinces, Viet Nam as of 10 S: 0.5 MB; giấy phép: Creative Commons Attribution Share-Alike (CC BY-SA)
+5 bộ UNOSAT, tổng 88 MB
+Phần phát triển: 38,480 tin, 8,271 đơn vị; tin thiếu/vô hạn ở biến kiểm soát vị trí (bị loại): 60
+Biến kiểm soát: 12 cột (+ 8 cột hướng tự khai khi không phải phần B)
+  lớp {'bo': 'satellite-detected-surface-waters-extent-in-ho-chi', 'lop': 'RS2_20171218_Analysis_Limit.shp', 'n': 1, 'dung': False}
+  lớp {'bo': 'satellite-detected-surface-waters-extent-in-ho-chi', 'lop': 'RS2_20171218_HCMC_Flood.shp', 'n': 79825, 'dung': True, 'km2': 365.5, 'n_tin_trong_50m': 2574}
+  lớp {'bo': 'satellite-detected-water-extents-in-red-river-delt', 'lop': 'ST1_20240910_AnalysisExtent_BacGiang.shp', 'n': 1, 'dung': False}
+  lớp {'bo': 'satellite-detected-water-extents-in-red-river-delt', 'lop': 'ST1_20240910_FloodExtent_BacGiang.shp', 'n': 1, 'dung': True, 'km2': 56.6, 'n_tin_trong_50m': 0}
+  lớp {'bo': 'satellite-detected-water-extents-in-red-river-delt', 'lop': 'ST1_20240912_AnalysisExtent_RedRiverDelta.shp', 'n': 1, 'dung': False}
+  lớp {'bo': 'satellite-detected-water-extents-in-red-river-delt', 'lop': 'ST1_20240912_FloodExtent_RedRiverDelta.shp', 'n': 1, 'dung': True, 'km2': 1283.4, 'n_tin_trong_50m': 31}
+  lớp {'bo': 'satellite-detected-water-extents-in-red-river-delt', 'lop': 'ST1_20240925_AnalysisExtent_RedRiverDelta.shp', 'n': 1, 'dung': False}
+  lớp {'bo': 'satellite-detected-water-extents-in-red-river-delt', 'lop': 'ST1_20240925_FloodExtent_RedRiverDelta.shp', 'n': 1, 'dung': True, 'km2': 577.0, 'n_tin_trong_50m': 22}
+  lớp {'bo': 'satellite-detected-water-extents-in-red-river-delt', 'lop': 'ST1_20240910_AnalysisExtent_BacGiang.shp', 'n': 1, 'dung': False}
+  lớp {'bo': 'satellite-detected-water-extents-in-red-river-delt', 'lop': 'ST1_20240910_FloodExtent_BacGiang.shp', 'n': 1, 'dung': True, 'km2': 56.6, 'n_tin_trong_50m': 0}
+  lớp {'bo': 'satellite-detected-water-extents-in-red-river-delt', 'lop': 'ST1_20240912_AnalysisExtent_RedRiverDelta.shp', 'n': 1, 'dung': False}
+  lớp {'bo': 'satellite-detected-water-extents-in-red-river-delt', 'lop': 'ST1_20240912_FloodExtent_RedRiverDelta.shp', 'n': 1, 'dung': True, 'km2': 1283.4, 'n_tin_trong_50m': 31}
+  lớp {'bo': 'satellite-detected-water-extents-in-red-river-delt', 'lop': 'ST1_20240925_AnalysisExtent_RedRiverDelta.shp', 'n': 1, 'dung': False}
+  lớp {'bo': 'satellite-detected-water-extents-in-red-river-delt', 'lop': 'ST1_20240925_FloodExtent_RedRiverDelta.shp', 'n': 1, 'dung': True, 'km2': 577.0, 'n_tin_trong_50m': 22}
+  lớp {'bo': 'satellite-detected-water-extents-in-north-viet-nam', 'lop': 'ST1_20250826_AnalysisExtent_VNM.shp', 'n': 1, 'dung': False}
+  lớp {'bo': 'satellite-detected-water-extents-in-north-viet-nam', 'lop': 'ST1_20250826_FloodWater_VNM.shp', 'n': 1, 'dung': True, 'km2': 1157.1, 'n_tin_trong_50m': 4}
+  lớp {'bo': 'water-extents-in-bac-giang-and-hai-duong-provinces', 'lop': 'ST1_20240910_AnalysisExtent_BacGiang.shp', 'n': 1, 'dung': False}
+  lớp {'bo': 'water-extents-in-bac-giang-and-hai-duong-provinces', 'lop': 'ST1_20240910_FloodExtent_BacGiang.shp', 'n': 1, 'dung': True, 'km2': 56.6, 'n_tin_trong_50m': 0}
+Tin nằm trong hoặc cách vùng nước vệ tinh ghi nhận khi lũ ≤ 50 m: 2,615 (6.80%); TP. HCM cũ 1,476, ngoài 1,139
+[A_ngap] Gộp: 34,597 tin, 4,437 đơn vị, 557 đơn vị thay đổi bên trong (6,508 tin) — xong (12 s)
+[A_ngap] TP. HCM cũ: 9,405 tin, 1,481 đơn vị, 362 đơn vị thay đổi bên trong (3,645 tin) — xong (15 s)
+
+===== geo_w phần E (đường dây điện cao thế trong 50 m) 2026-12-08 01:07:52 =====
+Lượt 1: 11,569 way power=line, 102,581 nút cần tọa độ (15 s)
+Lượt 2: có tọa độ 102,581/102,581 nút (138 s)
+Đường dây power=line cả nước: 11,569 way, tổng dài 32,922 km
+Phần phát triển: 38,480 tin, 8,271 đơn vị; tin thiếu/vô hạn ở biến kiểm soát vị trí (bị loại): 60
+Biến kiểm soát: 12 cột (+ 8 cột hướng tự khai khi không phải phần B)
+Tin có đường dây cao thế trong 50 m: 618 (1.61%); trong 100 m: 1,404; trong 200 m: 2,994
+[E_dien50] Gộp: 34,597 tin, 4,437 đơn vị, 278 đơn vị thay đổi bên trong (6,585 tin) — xong (13 s)
+[E_dien50] TP. HCM cũ: 9,405 tin, 1,481 đơn vị, 113 đơn vị thay đổi bên trong (1,803 tin) — xong (16 s)
+[E_dien50] Ngoài TP. HCM cũ: 25,192 tin, 2,956 đơn vị, 165 đơn vị thay đổi bên trong (4,782 tin) — xong (25 s)
+[E_dien50] Đường dây điện cao thế trong 50 m:
+        so_sanh   vai          pham_vi  n_tin  n_dv_thay_doi  n_dv_co_ca_hai_muc    pct  pct_lo  pct_hi  p_gia  p_cum
+có so với không chinh              Gộp  34597            278                 278 -2.048  -9.333   4.850  0.458  0.574
+có so với không chinh       TP. HCM cũ   9405            113                 113  0.680  -9.390  10.971  0.886  0.894
+có so với không chinh Ngoài TP. HCM cũ  25192            165                 165 -6.230 -14.917   3.545  0.100  0.201
+Đã ghi results/geo/w_E.csv: 3 dòng; số hồi quy đã chạy ở phần E: 3
+Phần E xong (164 s)
+
+===== geo_w phần C (ga metro tuyến 1 TP. HCM, 500 m) 2026-12-08 01:10:43 =====
+14 ga metro TP. HCM trong OSM (tuyến 1 có 14 ga): Công viên Văn Thánh, Tân Cảng, Thảo Điền, An Phú, Rạch Chiếc, Phước Long, Bình Thái, Khu Công Nghệ Cao, Đại học Quốc gia, Bến xe Suối Tiên, Thủ Đức, Bến Thành, Nhà Hát Thành Phố, Ba Son
+Phần phát triển: 38,480 tin, 8,271 đơn vị; tin thiếu/vô hạn ở biến kiểm soát vị trí (bị loại): 60
+Biến kiểm soát: 12 cột (+ 8 cột hướng tự khai khi không phải phần B)
+Tin trong 500 m quanh ga: 29; trong 1.000 m: 125 (TP. HCM cũ có 10,473 tin)
+[C_metro500] Gộp: 34,597 tin, 4,437 đơn vị, 4 đơn vị thay đổi bên trong (< 50) → không ước
+[C_metro500] TP. HCM cũ: 9,405 tin, 1,481 đơn vị, 4 đơn vị thay đổi bên trong (< 50) → không ước
+[C_metro500] Ngoài TP. HCM cũ: 25,192 tin, 2,956 đơn vị, 0 đơn vị thay đổi bên trong (< 50) → không ước
+[C_metro500] Trong 500 m quanh ga metro tuyến 1 TP. HCM:
+        so_sanh   vai          pham_vi  n_tin  n_dv_thay_doi  n_dv_co_ca_hai_muc  pct  pct_lo  pct_hi  p_gia  p_cum
+có so với không chinh              Gộp  34597              4                   4  NaN     NaN     NaN    NaN    NaN
+có so với không chinh       TP. HCM cũ   9405              4                   4  NaN     NaN     NaN    NaN    NaN
+có so với không chinh Ngoài TP. HCM cũ  25192              0                   0  NaN     NaN     NaN    NaN    NaN
+Đã ghi results/geo/w_C.csv: 3 dòng; số hồi quy đã chạy ở phần C: 0
+Phần C xong (0 s)
+
+===== geo_w tổng hợp 2026-12-08 01:10:45 =====
+Đã ghi results/geo/w_bang.csv: 51 dòng từ ['w_B.csv', 'w_A.csv', 'w_E.csv', 'w_C.csv']; tổng số hồi quy thật đã chạy: 24 (mỗi hồi quy kèm 1.000 lần bootstrap và 500 lần xáo)
+Tỉ lệ trùng cung B1–B2: 47.8%; B1 và B2 cùng dấu: False
+Luật đọc điểm 491 cho từng số chính:
+        ma  n_tin  n_dv_thay_doi    pct  pct_lo  pct_hi  p_gia  pct_hcm  pct_ngoai  dk1_ktc_khong_chua_0  dk2_p_gia_duoi_005  dk3_cung_dau_hai_nhom                                                      ket_luan
+  B1_4cung   7643           1114  2.283  -2.182   7.099  0.418   -0.963      3.443                 False               False                  False                                                chưa phát hiện
+  B2_4cung  26600           3249 -0.442  -2.141   1.436  0.652   -0.014     -0.386                 False               False                   True                                                chưa phát hiện
+   A_co500  34595           1854 -2.627  -4.601  -0.561  0.000   -0.073     -3.221                  True                True                   True                                                  có phát hiện
+  E_dien50  34597            278 -2.048  -9.333   4.850  0.458    0.680     -6.230                 False               False                  False                                                chưa phát hiện
+C_metro500  34597              4    NaN     NaN     NaN    NaN      NaN        NaN                 False               False                  False không ước (dưới 50 đơn vị thay đổi bên trong), chỉ báo số đếm
+Đã vẽ figures/fig_geo_w_rung.png (4 số chính đã ước)
+
+===== geo_w tổng hợp 2026-12-08 01:11:06 =====
+Đã ghi results/geo/w_bang.csv: 51 dòng từ ['w_B.csv', 'w_A.csv', 'w_E.csv', 'w_C.csv']; tổng số hồi quy thật đã chạy: 24 (mỗi hồi quy kèm 1.000 lần bootstrap và 500 lần xáo)
+Tỉ lệ trùng cung B1–B2: 47.8%; B1 và B2 cùng dấu: False
+Luật đọc điểm 491 cho từng số chính:
+        ma  n_tin  n_dv_thay_doi    pct  pct_lo  pct_hi  p_gia  pct_hcm  pct_ngoai  dk1_ktc_khong_chua_0  dk2_p_gia_duoi_005  dk3_cung_dau_hai_nhom                                                      ket_luan
+  B1_4cung   7643           1114  2.283  -2.182   7.099  0.418   -0.963      3.443                 False               False                  False                                                chưa phát hiện
+  B2_4cung  26600           3249 -0.442  -2.141   1.436  0.652   -0.014     -0.386                 False               False                   True                                                chưa phát hiện
+   A_co500  34595           1854 -2.627  -4.601  -0.561  0.000   -0.073     -3.221                  True                True                   True                                                  có phát hiện
+  E_dien50  34597            278 -2.048  -9.333   4.850  0.458    0.680     -6.230                 False               False                  False                                                chưa phát hiện
+C_metro500  34597              4    NaN     NaN     NaN    NaN      NaN        NaN                 False               False                  False không ước (dưới 50 đơn vị thay đổi bên trong), chỉ báo số đếm
+Đã vẽ figures/fig_geo_w_rung.png (4 số chính đã ước)
+
+===== geo_w tổng hợp 2026-12-08 01:11:08 =====
+Đã ghi results/geo/w_bang.csv: 51 dòng từ ['w_B.csv', 'w_A.csv', 'w_E.csv', 'w_C.csv']; tổng số hồi quy thật đã chạy: 24 (mỗi hồi quy kèm 1.000 lần bootstrap và 500 lần xáo)
+Tỉ lệ trùng cung B1–B2: 47.8%; B1 và B2 cùng dấu: False
+Luật đọc điểm 491 cho từng số chính:
+        ma  n_tin  n_dv_thay_doi    pct  pct_lo  pct_hi  p_gia  pct_hcm  pct_ngoai  dk1_ktc_khong_chua_0  dk2_p_gia_duoi_005  dk3_cung_dau_hai_nhom                                                      ket_luan
+  B1_4cung   7643           1114  2.283  -2.182   7.099  0.418   -0.963      3.443                 False               False                  False                                                chưa phát hiện
+  B2_4cung  26600           3249 -0.442  -2.141   1.436  0.652   -0.014     -0.386                 False               False                   True                                                chưa phát hiện
+   A_co500  34595           1854 -2.627  -4.601  -0.561  0.000   -0.073     -3.221                  True                True                   True                                                  có phát hiện
+  E_dien50  34597            278 -2.048  -9.333   4.850  0.458    0.680     -6.230                 False               False                  False                                                chưa phát hiện
+C_metro500  34597              4    NaN     NaN     NaN    NaN      NaN        NaN                 False               False                  False không ước (dưới 50 đơn vị thay đổi bên trong), chỉ báo số đếm
+Đã vẽ figures/fig_geo_w_rung.png (4 số chính đã ước)
+
+===== geo_w phần A (thêm): vùng nước vệ tinh ghi nhận khi lũ, UNOSAT/HDX 2026-12-08 01:11:13 =====
+5 bộ UNOSAT, tổng 88 MB
+Phần phát triển: 38,480 tin, 8,271 đơn vị; tin thiếu/vô hạn ở biến kiểm soát vị trí (bị loại): 60
+Biến kiểm soát: 12 cột (+ 8 cột hướng tự khai khi không phải phần B)
+Đã có results/geo/w_dt_ngap.parquet, đọc lại cờ (không đọc lại shapefile)
+Tin nằm trong hoặc cách vùng nước vệ tinh ghi nhận khi lũ ≤ 50 m: 2,615 (6.80%); TP. HCM cũ 1,476, ngoài 1,139
+[A_ngap] Gộp: 34,597 tin, 4,437 đơn vị, 557 đơn vị thay đổi bên trong (6,508 tin) — xong (10 s)
+[A_ngap] TP. HCM cũ: 9,405 tin, 1,481 đơn vị, 362 đơn vị thay đổi bên trong (3,645 tin) — xong (14 s)
+[A_ngap] Ngoài TP. HCM cũ: 25,192 tin, 2,956 đơn vị, 195 đơn vị thay đổi bên trong (2,863 tin) — xong (22 s)
+[A_ngap] Trong hoặc cách vùng nước vệ tinh ghi nhận khi lũ ≤ 50 m (UNOSAT):
+        so_sanh vai          pham_vi  n_tin  n_dv_thay_doi  n_dv_co_ca_hai_muc    pct  pct_lo  pct_hi  p_gia  p_cum
+có so với không phu              Gộp  34597            557                 557 -4.083  -9.088   0.818  0.008  0.124
+có so với không phu       TP. HCM cũ   9405            362                 362 -6.561 -12.555   0.364  0.008  0.048
+có so với không phu Ngoài TP. HCM cũ  25192            195                 195 -0.393  -8.072   7.404  0.896  0.919
+Đã ghi results/geo/w_A2.csv: 3 dòng; số hồi quy đã chạy ở phần A2: 3
+Phần A (thêm) xong (22 s)
+
+===== geo_w phần A, kiểm thêm sau khi thấy số (tham khảo) 2026-12-08 01:11:38 =====
+Phần phát triển: 38,480 tin, 8,271 đơn vị; tin thiếu/vô hạn ở biến kiểm soát vị trí (bị loại): 60
+Biến kiểm soát: 12 cột (+ 8 cột hướng tự khai khi không phải phần B)
+đơn vị vùng thấp (độ cao trung vị < 50 m): 28,863 tin; tỉ lệ có cờ 18.9%
+[A_co500_vungthap] Gộp: 25,485 tin, 3,775 đơn vị, 1,461 đơn vị thay đổi bên trong (16,221 tin) — xong (8 s)
+[A_co500_vungthap] TP. HCM cũ: 9,405 tin, 1,481 đơn vị, 563 đơn vị thay đổi bên trong (5,548 tin) — xong (11 s)
+[A_co500_vungthap] Ngoài TP. HCM cũ: 16,080 tin, 2,294 đơn vị, 898 đơn vị thay đổi bên trong (10,673 tin) — xong (16 s)
+[A_co500_vungthap] Thấp hơn xung quanh 500 m từ 1 m trở lên — đơn vị vùng thấp (độ cao trung vị < 50 m):
+        so_sanh       vai          pham_vi  n_tin  n_dv_thay_doi  n_dv_co_ca_hai_muc    pct  pct_lo  pct_hi  p_gia  p_cum
+có so với không tham_khao              Gộp  25485           1461                1461 -1.127  -3.492   1.367  0.280  0.370
+có so với không tham_khao       TP. HCM cũ   9405            563                 563 -0.073  -4.208   3.632  0.962  0.971
+có so với không tham_khao Ngoài TP. HCM cũ  16080            898                 898 -1.495  -4.743   1.435  0.272  0.337
+đơn vị vùng cao (độ cao trung vị ≥ 50 m): 9,615 tin; tỉ lệ có cờ 34.4%
+[A_co500_vungcao] Gộp: 9,110 tin, 662 đơn vị, 393 đơn vị thay đổi bên trong (8,242 tin) — xong (3 s)
+[A_co500_vungcao] TP. HCM cũ: 0 tin, 0 đơn vị, 0 đơn vị thay đổi bên trong (< 50) → không ước
+[A_co500_vungcao] Ngoài TP. HCM cũ: 9,110 tin, 662 đơn vị, 393 đơn vị thay đổi bên trong (8,242 tin) — xong (6 s)
+[A_co500_vungcao] Thấp hơn xung quanh 500 m từ 1 m trở lên — đơn vị vùng cao (độ cao trung vị ≥ 50 m):
+        so_sanh       vai          pham_vi  n_tin  n_dv_thay_doi  n_dv_co_ca_hai_muc    pct  pct_lo  pct_hi  p_gia  p_cum
+có so với không tham_khao              Gộp   9110            393                 393 -4.791  -8.499  -1.035    0.0  0.013
+có so với không tham_khao       TP. HCM cũ      0              0                   0    NaN     NaN     NaN    NaN    NaN
+có so với không tham_khao Ngoài TP. HCM cũ   9110            393                 393 -4.791  -8.499  -1.035    0.0  0.013
+chỉ tin đất: 28,914 tin; tỉ lệ có cờ 24.7%
+[A_co500_dat] Gộp: 26,311 tin, 2,943 đơn vị, 1,365 đơn vị thay đổi bên trong (19,821 tin) — xong (8 s)
+[A_co500_dat] TP. HCM cũ: 4,967 tin, 717 đơn vị, 280 đơn vị thay đổi bên trong (3,010 tin) — xong (9 s)
+[A_co500_dat] Ngoài TP. HCM cũ: 21,344 tin, 2,226 đơn vị, 1,085 đơn vị thay đổi bên trong (16,811 tin) — xong (16 s)
+[A_co500_dat] Thấp hơn xung quanh 500 m từ 1 m trở lên — chỉ tin đất:
+        so_sanh       vai          pham_vi  n_tin  n_dv_thay_doi  n_dv_co_ca_hai_muc    pct  pct_lo  pct_hi  p_gia  p_cum
+có so với không tham_khao              Gộp  26311           1365                1365 -3.073  -5.342  -0.752  0.002  0.013
+có so với không tham_khao       TP. HCM cũ   4967            280                 280 -4.685 -10.293   1.616  0.096  0.129
+có so với không tham_khao Ngoài TP. HCM cũ  21344           1085                1085 -2.863  -5.261  -0.494  0.004  0.031
+chỉ tin nhà: 9,564 tin; tỉ lệ có cờ 17.0%
+[A_co500_nha] Gộp: 6,983 tin, 1,703 đơn vị, 508 đơn vị thay đổi bên trong (3,022 tin) — xong (3 s)
+[A_co500_nha] TP. HCM cũ: 3,953 tin, 835 đơn vị, 278 đơn vị thay đổi bên trong (1,982 tin) — xong (4 s)
+[A_co500_nha] Ngoài TP. HCM cũ: 3,030 tin, 868 đơn vị, 230 đơn vị thay đổi bên trong (1,040 tin) — xong (5 s)
+[A_co500_nha] Thấp hơn xung quanh 500 m từ 1 m trở lên — chỉ tin nhà:
+        so_sanh       vai          pham_vi  n_tin  n_dv_thay_doi  n_dv_co_ca_hai_muc    pct  pct_lo  pct_hi  p_gia  p_cum
+có so với không tham_khao              Gộp   6983            508                 508 -0.583  -4.038   3.520  0.728  0.764
+có so với không tham_khao       TP. HCM cũ   3953            278                 278  3.422  -0.441   7.519  0.042  0.073
+có so với không tham_khao Ngoài TP. HCM cũ   3030            230                 230 -6.297 -13.447   1.252  0.052  0.101
+Đã ghi results/geo/w_A3.csv: 12 dòng; số hồi quy đã chạy ở phần A3: 11
+Kiểm thêm phần A xong (43 s)
+
+===== geo_w tổng hợp 2026-12-08 01:12:22 =====
+Đã ghi results/geo/w_bang.csv: 66 dòng từ ['w_B.csv', 'w_A.csv', 'w_A2.csv', 'w_A3.csv', 'w_E.csv', 'w_C.csv']; tổng số hồi quy thật đã chạy: 38 (mỗi hồi quy kèm 1.000 lần bootstrap và 500 lần xáo)
+Tỉ lệ trùng cung B1–B2: 47.8%; B1 và B2 cùng dấu: False
+Luật đọc điểm 491 cho từng số chính:
+        ma  n_tin  n_dv_thay_doi    pct  pct_lo  pct_hi  p_gia  pct_hcm  pct_ngoai  dk1_ktc_khong_chua_0  dk2_p_gia_duoi_005  dk3_cung_dau_hai_nhom                                                      ket_luan
+  B1_4cung   7643           1114  2.283  -2.182   7.099  0.418   -0.963      3.443                 False               False                  False                                                chưa phát hiện
+  B2_4cung  26600           3249 -0.442  -2.141   1.436  0.652   -0.014     -0.386                 False               False                   True                                                chưa phát hiện
+   A_co500  34595           1854 -2.627  -4.601  -0.561  0.000   -0.073     -3.221                  True                True                   True                                                  có phát hiện
+  E_dien50  34597            278 -2.048  -9.333   4.850  0.458    0.680     -6.230                 False               False                  False                                                chưa phát hiện
+C_metro500  34597              4    NaN     NaN     NaN    NaN      NaN        NaN                 False               False                  False không ước (dưới 50 đơn vị thay đổi bên trong), chỉ báo số đếm
+Đã vẽ figures/fig_geo_w_rung.png (4 số chính đã ước)
+
+===== geo_w tổng hợp 2026-12-08 01:13:18 =====
+Đã ghi results/geo/w_bang.csv: 66 dòng từ ['w_B.csv', 'w_A.csv', 'w_A2.csv', 'w_A3.csv', 'w_E.csv', 'w_C.csv']; tổng số hồi quy thật đã chạy: 38 (mỗi hồi quy kèm 1.000 lần bootstrap và 500 lần xáo)
+Tỉ lệ trùng cung B1–B2: 47.8%; B1 và B2 cùng dấu: False
+Luật đọc điểm 491 cho từng số chính:
+        ma  n_tin  n_dv_thay_doi    pct  pct_lo  pct_hi  p_gia  pct_hcm  pct_ngoai  dk1_ktc_khong_chua_0  dk2_p_gia_duoi_005  dk3_cung_dau_hai_nhom                                                      ket_luan
+  B1_4cung   7643           1114  2.283  -2.182   7.099  0.418   -0.963      3.443                 False               False                  False                                                chưa phát hiện
+  B2_4cung  26600           3249 -0.442  -2.141   1.436  0.652   -0.014     -0.386                 False               False                   True                                                chưa phát hiện
+   A_co500  34595           1854 -2.627  -4.601  -0.561  0.000   -0.073     -3.221                  True                True                   True                                                  có phát hiện
+  E_dien50  34597            278 -2.048  -9.333   4.850  0.458    0.680     -6.230                 False               False                  False                                                chưa phát hiện
+C_metro500  34597              4    NaN     NaN     NaN    NaN      NaN        NaN                 False               False                  False không ước (dưới 50 đơn vị thay đổi bên trong), chỉ báo số đếm
+Đã vẽ figures/fig_geo_w_rung.png (4 số chính đã ước)

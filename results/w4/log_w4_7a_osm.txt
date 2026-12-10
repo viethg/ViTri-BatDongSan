@@ -1,0 +1,43 @@
+Điểm lấy mẫu: 6,357; đơn vị: 2,467
+Kiểm 1: 28 cột POI tính lại theo định nghĩa cũ so với listing_osm_features_p1: lệch lớn nhất 0.00e+00; số ô NaN khác nhau 0
+
+Khử trùng lặp: 9 node trùng tên với way trong 50 m bị bỏ (giữ way). Theo nhóm 7a: giao_duc 0, y_te 0, cho 0, sieu_thi 0, an_uong 0, tai_chinh 0, du_lich 2, giai_tri 1, ton_giao 0, cua_hang 1
+  node 3762853481 ↔ way 372735507: 'Sân vận động Cẩm Lệ', cách 19 m
+  node 5609999944 ↔ way 696949105: 'WinMart+', cách 35 m
+  node 9087727949 ↔ way 982766509: 'Bãi xe', cách 1 m
+  node 9087727950 ↔ way 982766509: 'Bãi xe', cách 13 m
+  node 9087727951 ↔ way 982766509: 'Bãi xe', cách 24 m
+  node 9087727952 ↔ way 984184952: 'Bãi xe', cách 45 m
+  node 9099991286 ↔ way 984184952: 'Bãi xe', cách 1 m
+  node 10054034978 ↔ way 1098017439: 'Mikazuki Đà Nẵng Hotel', cách 8 m
+  node 13202329414 ↔ way 1436381412: 'Hometown Bamboo Prime Villa', cách 3 m
+
+Số đối tượng theo nhóm 7a (sau khử trùng): giao_duc 268, y_te 138, cho 54, sieu_thi 55, an_uong 2045, tai_chinh 416, du_lich 1068, giai_tri 713, ton_giao 135, cua_hang 1304; thuộc ít nhất một nhóm 6129 / 6863
+Đã lưu data/interim/osm_7a_p1.parquet: 51,511 tin × 32 cột POI mới; NaN lớn nhất 0.0000
+  n_cho_500m: trung vị 0.2, p90 1.2
+  n_sieu_thi_500m: trung vị 0.3, p90 2.0
+  n_poi_500m: trung vị 27.5, p90 220.5
+  kc_cho_m: trung vị 645.2, p90 1709.2
+  kc_sieu_thi_m: trung vị 609.0, p90 2046.3
+  so với cũ: n_cho_sieu_thi_500m trung vị 4.0; n_poi_500m cũ trung vị 30.8; kc_cho_m cũ trung vị 232
+
+Hướng nhà: 13 giá trị → 9 giá trị (toàn df_scope_p1). Bảng ánh xạ cũ → mới:
+  Bắc          → Bắc         2,195 tin (1,854 phần CV)
+  Nam          → Nam         2,568 tin (2,138 phần CV)
+  Tây          → Tây         2,811 tin (2,329 phần CV)
+  Tây - Bắc    → Tây Bắc     1,413 tin (1,196 phần CV)   ← đổi
+  Tây Bắc      → Tây Bắc     2,609 tin (2,127 phần CV)
+  Tây - Nam    → Tây Nam     1,343 tin (1,114 phần CV)   ← đổi
+  Tây Nam      → Tây Nam     2,881 tin (2,413 phần CV)
+  thieu        → thieu      21,686 tin (18,255 phần CV)
+  Đông         → Đông        4,331 tin (3,633 phần CV)
+  Đông - Bắc   → Đông Bắc    1,592 tin (1,346 phần CV)   ← đổi
+  Đông Bắc     → Đông Bắc    3,039 tin (2,552 phần CV)
+  Đông - Nam   → Đông Nam    1,777 tin (1,505 phần CV)   ← đổi
+  Đông Nam     → Đông Nam    3,266 tin (2,725 phần CV)
+Kiểm bằng mắt nguyen phuoc tan|Hòa Phát: chợ/siêu thị cũ 2.00 → chợ 0.00, siêu thị 0.00; kc chợ cũ 76 m → mới 1004 m; tổng tiện ích 7.00 → 5.00
+Kiểm bằng mắt bau tram trung|Khuê Trung: chợ/siêu thị cũ 2.00 → chợ 0.00, siêu thị 0.00; kc chợ cũ 91 m → mới 761 m; tổng tiện ích 24.00 → 21.00
+Kiểm bằng mắt phan van thuat|Hòa Khánh Bắc: chợ/siêu thị cũ 0.00 → chợ 0.00, siêu thị 0.00; kc chợ cũ 816 m → mới 816 m; tổng tiện ích 3.00 → 2.00
+Kiểm bằng mắt an thuong 29|Mỹ An: chợ/siêu thị cũ 57.00 → chợ 0.00, siêu thị 3.00; kc chợ cũ 64 m → mới 722 m; tổng tiện ích 676.50 → 645.50
+Kiểm bằng mắt an thuong 37|Mỹ An: chợ/siêu thị cũ 57.00 → chợ 0.00, siêu thị 2.00; kc chợ cũ 43 m → mới 831 m; tổng tiện ích 662.00 → 639.00
+Kiểm bằng mắt an thuong 38|Mỹ An: chợ/siêu thị cũ 56.00 → chợ 0.00, siêu thị 2.00; kc chợ cũ 79 m → mới 814 m; tổng tiện ích 668.00 → 644.00

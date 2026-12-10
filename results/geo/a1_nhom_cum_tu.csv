@@ -1,0 +1,2001 @@
+﻿hang,cum_tu,he_so,so_tin,nhom,mo_hinh_llm
+1,vang,-2.0184813,524,dia_danh,deepseek-flash
+2,vườn,-1.9151219,1325,khac,deepseek-flash
+3,hòa,-1.8879223,7955,dia_danh,deepseek-flash
+4,hoà,-1.746198,5130,dia_danh,deepseek-flash
+5,khương,-1.5936015,340,dia_danh,deepseek-flash
+6,hòa vang,-1.5556582,408,dia_danh,deepseek-flash
+7,biển,1.5495806,19043,vi_mo,deepseek-flash
+8,nhà vườn,-1.4484074,425,cau_truc,deepseek-flash
+9,hoàng sa,1.2702472,335,dia_danh,deepseek-flash
+10,tầng,1.2612752,18740,cau_truc,deepseek-flash
+11,suối,-1.1839706,128,vi_mo,deepseek-flash
+12,kiệt,-1.1730647,7133,vi_mo,deepseek-flash
+13,<số> tầng,1.1604642,15761,cau_truc,deepseek-flash
+14,an thượng,1.1554842,2869,dia_danh,deepseek-flash
+15,đất ở,-1.1485865,941,phap_ly,deepseek-flash
+16,đại hiệp,-1.1349839,34,dia_danh,deepseek-flash
+17,xã,-1.1085346,387,vi_mo,deepseek-flash
+18,đất vườn,-1.0655026,51,cau_truc,deepseek-flash
+19,trọ,-1.03286,1504,cau_truc,deepseek-flash
+20,hòa vang đà,-1.0120858,232,dia_danh,deepseek-flash
+21,hoà tiến,-0.99930066,129,dia_danh,deepseek-flash
+22,<số> đất ở,-0.9813484,454,phap_ly,deepseek-flash
+23,có <số> đất,-0.9610545,141,khac,deepseek-flash
+24,nghinh,0.95266175,1268,dia_danh,deepseek-flash
+25,hồ nghinh,0.9520417,1262,dia_danh,deepseek-flash
+26,quốc lộ,-0.9350649,380,vi_mo,deepseek-flash
+27,tiền nguyễn văn,0.9272251,213,dia_danh,deepseek-flash
+28,phố,0.9268611,9524,vi_mo,deepseek-flash
+29,thượng,0.91357934,4280,dia_danh,deepseek-flash
+30,vang đà nẵng,-0.90734416,284,dia_danh,deepseek-flash
+31,vang đà,-0.8946255,286,dia_danh,deepseek-flash
+32,<số> đất,-0.8887202,2964,khac,deepseek-flash
+33,thôn,-0.8824569,142,vi_mo,deepseek-flash
+34,góc,0.8719346,6385,vi_mo,deepseek-flash
+35,sạn,0.8659048,7262,cau_truc,deepseek-flash
+36,mỹ,0.8587145,8694,dia_danh,deepseek-flash
+37,khách sạn,0.85561174,7249,cau_truc,deepseek-flash
+38,nguyễn văn linh,0.84591806,530,dia_danh,deepseek-flash
+39,tiến,-0.84298617,672,dia_danh,deepseek-flash
+40,hòa bắc,-0.83441406,26,dia_danh,deepseek-flash
+41,văn linh,0.8217755,535,dia_danh,deepseek-flash
+42,phú,-0.8203259,1455,dia_danh,deepseek-flash
+43,hiệp,-0.81495714,763,dia_danh,deepseek-flash
+44,kcn,-0.79706955,344,vi_mo,deepseek-flash
+45,đỗ bá,0.7887074,519,dia_danh,deepseek-flash
+46,mặt tiền,0.7878204,21181,vi_mo,deepseek-flash
+47,hòa tiến,-0.7846603,105,dia_danh,deepseek-flash
+48,quang châu,-0.748585,72,dia_danh,deepseek-flash
+49,lá,-0.7464581,47,khac,deepseek-flash
+50,trồng,-0.74254787,264,khac,deepseek-flash
+51,hải châu,0.733754,3568,dia_danh,deepseek-flash
+52,kho,-0.7293249,526,cau_truc,deepseek-flash
+53,sơn trà,0.7288225,6715,dia_danh,deepseek-flash
+54,lakeside,-0.72368884,497,dia_danh,deepseek-flash
+55,sa,0.7222063,1054,dia_danh,deepseek-flash
+56,hoà khương,-0.71117425,56,dia_danh,deepseek-flash
+57,hà bổng,0.70696396,270,dia_danh,deepseek-flash
+58,hòa khương,-0.7012443,61,dia_danh,deepseek-flash
+59,nền,-0.6941844,1819,cau_truc,deepseek-flash
+60,thanh vinh,-0.68810016,67,dia_danh,deepseek-flash
+61,bà nà,-0.6879748,258,dia_danh,deepseek-flash
+62,nà,-0.6879748,258,dia_danh,deepseek-flash
+63,mt,0.6826569,5307,vi_mo,deepseek-flash
+64,nam,-0.6743742,10127,khac,deepseek-flash
+65,trần bạch,0.67221785,292,dia_danh,deepseek-flash
+66,chiểu,-0.67159367,4123,dia_danh,deepseek-flash
+67,trần bạch đằng,0.6693834,291,dia_danh,deepseek-flash
+68,nhà hàng,0.66688365,3258,cau_truc,deepseek-flash
+69,xã hòa,-0.66514945,246,dia_danh,deepseek-flash
+70,hoà vang,-0.6645339,144,dia_danh,deepseek-flash
+71,đường nhựa,-0.66302174,660,vi_mo,deepseek-flash
+72,quốc lộ <số>,-0.6623031,312,vi_mo,deepseek-flash
+73,hàn,0.6561426,3741,dia_danh,deepseek-flash
+74,hòa ninh,-0.651762,82,dia_danh,deepseek-flash
+75,euro,0.651556,174,dia_danh,deepseek-flash
+76,lộ <số>,-0.65109676,356,vi_mo,deepseek-flash
+77,lô,-0.64974546,17014,cau_truc,deepseek-flash
+78,doanh,0.6494915,15117,vi_mo,deepseek-flash
+79,chỉ từ <số>,-0.64408827,374,tiep_thi,deepseek-flash
+80,phạm văn đồng,0.6439182,1288,dia_danh,deepseek-flash
+81,chỉ từ,-0.64253676,381,tiep_thi,deepseek-flash
+82,hàm nghi,0.64199203,91,dia_danh,deepseek-flash
+83,hải vân,-0.64111274,208,dia_danh,deepseek-flash
+84,cách đường,-0.6410176,1459,vi_mo,deepseek-flash
+85,cư,-0.6375753,12359,vi_mo,deepseek-flash
+86,bắc,-0.63687134,8298,khac,deepseek-flash
+87,đạo,0.6366654,1007,khac,deepseek-flash
+88,làm nhà vườn,-0.63244754,83,cau_truc,deepseek-flash
+89,văn thái,-0.63065124,181,dia_danh,deepseek-flash
+90,liên chiểu,-0.6264063,3993,dia_danh,deepseek-flash
+91,hoà cường,0.62624264,715,dia_danh,deepseek-flash
+92,vân,-0.6257461,1083,dia_danh,deepseek-flash
+93,đt <số>,-0.62460274,74,vi_mo,deepseek-flash
+94,vành,-0.62418514,166,vi_mo,deepseek-flash
+95,thổ,-0.62379223,1627,phap_ly,deepseek-flash
+96,văn đồng,0.6235657,1308,dia_danh,deepseek-flash
+97,giá chỉ,-0.6233677,4819,tiep_thi,deepseek-flash
+98,đinh đạt,0.6222019,98,dia_danh,deepseek-flash
+99,văn thoại,0.6181284,1513,dia_danh,deepseek-flash
+100,phú hòa,-0.6173556,22,dia_danh,deepseek-flash
+101,bổng,0.6139287,275,dia_danh,deepseek-flash
+102,đất trồng,-0.6117347,76,cau_truc,deepseek-flash
+103,đất trồng cây,-0.6117347,76,cau_truc,deepseek-flash
+104,xuân phú,-0.61067057,22,dia_danh,deepseek-flash
+105,hoàng văn thái,-0.6073607,179,dia_danh,deepseek-flash
+106,văn cừ,-0.6052706,50,dia_danh,deepseek-flash
+107,quảng đà,-0.6023623,62,dia_danh,deepseek-flash
+108,nguyễn văn thoại,0.6009172,1509,dia_danh,deepseek-flash
+109,rẻ,-0.5953303,2988,tiep_thi,deepseek-flash
+110,chỉ <số>,-0.5953112,11994,khac,deepseek-flash
+111,cầu quảng,-0.592656,33,dia_danh,deepseek-flash
+112,cầu quảng đà,-0.592656,33,dia_danh,deepseek-flash
+113,nguyễn văn cừ,-0.59128594,46,dia_danh,deepseek-flash
+114,phường hải vân,-0.5891067,119,dia_danh,deepseek-flash
+115,quang đạo,0.5863686,248,dia_danh,deepseek-flash
+116,lê quang đạo,0.5863686,248,dia_danh,deepseek-flash
+117,phong nam,-0.58104175,33,dia_danh,deepseek-flash
+118,an thượng <số>,0.57846296,1121,dia_danh,deepseek-flash
+119,trồng cây,-0.5772143,178,cau_truc,deepseek-flash
+120,cừ,-0.576613,56,dia_danh,deepseek-flash
+121,eco,-0.57650733,105,dia_danh,deepseek-flash
+122,phú <số>,0.57459044,318,dia_danh,deepseek-flash
+123,phan tôn,0.5719712,105,dia_danh,deepseek-flash
+124,vip,0.57086104,1816,tiep_thi,deepseek-flash
+125,kẹp kiệt,0.56872076,517,vi_mo,deepseek-flash
+126,đường hoàng sa,0.56644994,139,dia_danh,deepseek-flash
+127,xưởng,-0.5648012,182,cau_truc,deepseek-flash
+128,làm nhà,-0.5647655,245,khac,deepseek-flash
+129,khách,0.56143266,16917,khac,deepseek-flash
+130,bê tông,-0.56083536,367,vi_mo,deepseek-flash
+131,kinh doanh,0.55973715,14275,vi_mo,deepseek-flash
+132,lệ,-0.5553484,2216,khac,deepseek-flash
+133,bê,-0.5552794,368,khac,deepseek-flash
+134,đai,-0.55351156,180,khac,deepseek-flash
+135,giá chỉ từ,-0.55309,227,tiep_thi,deepseek-flash
+136,liên <số>,-0.55307597,169,tiep_thi,deepseek-flash
+137,phước lý,-0.55125517,162,dia_danh,deepseek-flash
+138,chánh,-0.550896,350,dia_danh,deepseek-flash
+139,vinpearl,-0.5474173,111,dia_danh,deepseek-flash
+140,trần,0.5442261,5206,khac,deepseek-flash
+141,ở,-0.54291433,12387,khac,deepseek-flash
+142,lịch sinh thái,-0.5426236,55,khac,deepseek-flash
+143,kiệt nguyễn,-0.53993344,359,vi_mo,deepseek-flash
+144,hòa cường,0.5398648,800,dia_danh,deepseek-flash
+145,toà,0.53942126,3248,khac,deepseek-flash
+146,kinh,0.5373541,14960,khac,deepseek-flash
+147,ubnd,-0.5370822,676,khac,deepseek-flash
+148,bình kỳ,-0.53704953,131,dia_danh,deepseek-flash
+149,vành đai,-0.5366946,158,vi_mo,deepseek-flash
+150,đỗ,0.53436714,2037,vi_mo,deepseek-flash
+151,loan,-0.5328808,712,khac,deepseek-flash
+152,bằng phẳng,-0.5328502,46,khac,deepseek-flash
+153,đường ô,-0.5291046,479,vi_mo,deepseek-flash
+154,đường ô tô,-0.528122,477,vi_mo,deepseek-flash
+155,sổ,-0.52800715,10924,phap_ly,deepseek-flash
+156,vườn nghỉ dưỡng,-0.52595127,61,cau_truc,deepseek-flash
+157,túy loan,-0.5233414,78,dia_danh,deepseek-flash
+158,vườn nghỉ,-0.5213509,62,cau_truc,deepseek-flash
+159,phan văn,-0.5186412,330,dia_danh,deepseek-flash
+160,cây,-0.5169547,688,khac,deepseek-flash
+161,nối dài,-0.51576823,452,vi_mo,deepseek-flash
+162,từ <số> <đv>,-0.5155622,431,khac,deepseek-flash
+163,tân trà,-0.514445,862,dia_danh,deepseek-flash
+164,sinh thái,-0.5137363,398,khac,deepseek-flash
+165,thoại,0.5120602,3100,dia_danh,deepseek-flash
+166,sạn <số>,0.5119263,571,cau_truc,deepseek-flash
+167,khách sạn <số>,0.5109286,571,cau_truc,deepseek-flash
+168,bà,-0.51082075,555,khac,deepseek-flash
+169,chương lê,-0.50895596,65,dia_danh,deepseek-flash
+170,thổ cư,-0.50894904,1585,phap_ly,deepseek-flash
+171,lộ,-0.5079607,1037,vi_mo,deepseek-flash
+172,chương dương,0.5055804,216,dia_danh,deepseek-flash
+173,quốc hoàn,0.5054183,137,dia_danh,deepseek-flash
+174,trần quốc hoàn,0.5047455,136,dia_danh,deepseek-flash
+175,nguyễn văn,0.5025895,2486,dia_danh,deepseek-flash
+176,rồng,0.49935475,1668,khac,deepseek-flash
+177,từ <số>,-0.4971512,889,khac,deepseek-flash
+178,cuối tuần,-0.4965013,55,khac,deepseek-flash
+179,<số> <đv> đất,-0.49649668,375,khac,deepseek-flash
+180,<đv> đất,-0.49637264,484,khac,deepseek-flash
+181,<số> gần,-0.49335042,3632,khac,deepseek-flash
+182,lâm hoành,0.4924692,87,dia_danh,deepseek-flash
+183,<số> thổ,-0.49168515,89,phap_ly,deepseek-flash
+184,<số> thổ cư,-0.48973963,87,phap_ly,deepseek-flash
+185,dân,-0.48906228,11356,khac,deepseek-flash
+186,cao tốc,-0.48690018,97,vi_mo,deepseek-flash
+187,phẳng,-0.4865376,49,khac,deepseek-flash
+188,túy,-0.48335722,80,dia_danh,deepseek-flash
+189,mỹ khê,0.48280752,5573,dia_danh,deepseek-flash
+190,đường bê tông,-0.4827557,250,vi_mo,deepseek-flash
+191,đường bê,-0.4827557,250,vi_mo,deepseek-flash
+192,phước trường <số>,0.48261276,375,dia_danh,deepseek-flash
+193,charm,-0.48245314,82,dia_danh,deepseek-flash
+194,eco charm,-0.48245314,82,dia_danh,deepseek-flash
+195,núi thần,-0.48147553,55,dia_danh,deepseek-flash
+196,núi thần tài,-0.48147553,55,dia_danh,deepseek-flash
+197,đất kiệt,-0.4812033,938,vi_mo,deepseek-flash
+198,cường,0.47947106,1822,dia_danh,deepseek-flash
+199,đường vành đai,-0.47863364,106,vi_mo,deepseek-flash
+200,đường vành,-0.47863364,106,vi_mo,deepseek-flash
+201,tuý loan,-0.4785774,30,dia_danh,deepseek-flash
+202,nguyên,0.47688127,2117,khac,deepseek-flash
+203,thanh vinh <số>,-0.47520524,48,dia_danh,deepseek-flash
+204,an,0.47462237,13436,khac,deepseek-flash
+205,đông hải,-0.47459054,354,dia_danh,deepseek-flash
+206,tầng hầm,0.47319832,278,cau_truc,deepseek-flash
+207,du lịch sinh,-0.47223756,78,khac,deepseek-flash
+208,lịch sinh,-0.47223756,78,khac,deepseek-flash
+209,dương đình,0.46984977,461,dia_danh,deepseek-flash
+210,đình nghệ,0.46907064,461,dia_danh,deepseek-flash
+211,đất tmdv,-0.46867228,68,cau_truc,deepseek-flash
+212,chỉ,-0.46828884,16914,khac,deepseek-flash
+213,đất rộng,-0.46690336,269,cau_truc,deepseek-flash
+214,sông hàn,0.46667284,2785,dia_danh,deepseek-flash
+215,đất gần,-0.4661928,291,khac,deepseek-flash
+216,tận,-0.46607244,1477,khac,deepseek-flash
+217,vương,0.46466732,1576,khac,deepseek-flash
+218,bán đất,-0.46325535,9050,tiep_thi,deepseek-flash
+219,phạm kiệt,0.46263745,34,dia_danh,deepseek-flash
+220,dương đình nghệ,0.46261895,460,dia_danh,deepseek-flash
+221,lệ trạch,-0.46240404,72,dia_danh,deepseek-flash
+222,cách biển,0.46186242,6536,vi_mo,deepseek-flash
+223,chợ lệ,-0.46059826,71,dia_danh,deepseek-flash
+224,chợ lệ trạch,-0.46059826,71,dia_danh,deepseek-flash
+225,hạ tầng,-0.4598872,2023,khac,deepseek-flash
+226,ngô thì,0.45905083,212,dia_danh,deepseek-flash
+227,cẩm,-0.45814374,2043,khac,deepseek-flash
+228,hà,0.45768362,1701,khac,deepseek-flash
+229,ql,-0.4567442,54,khac,deepseek-flash
+230,phú mỹ,-0.45637998,334,dia_danh,deepseek-flash
+231,cầu rồng,0.45559242,1547,dia_danh,deepseek-flash
+232,tuần,-0.45542842,154,khac,deepseek-flash
+233,đường nguyễn văn,0.45364812,464,dia_danh,deepseek-flash
+234,tiền đường nhựa,-0.4492041,96,vi_mo,deepseek-flash
+235,village,0.4487422,161,dia_danh,deepseek-flash
+236,có <số>,-0.44779226,2148,khac,deepseek-flash
+237,tòa,0.44740364,3905,khac,deepseek-flash
+238,ks,0.446956,354,cau_truc,deepseek-flash
+239,thượng <số>,0.4451241,1198,dia_danh,deepseek-flash
+240,thang,0.44502166,1435,khac,deepseek-flash
+241,lõi,0.44472903,649,khac,deepseek-flash
+242,nhất,0.44420695,6750,khac,deepseek-flash
+243,sơn <số>,-0.4439104,930,dia_danh,deepseek-flash
+244,phường hải,-0.4435393,192,dia_danh,deepseek-flash
+245,gần khu,-0.44210124,775,khac,deepseek-flash
+246,sông cu,-0.4412868,56,dia_danh,deepseek-flash
+247,về trung,-0.440867,165,khac,deepseek-flash
+248,thương hiệu,0.44037142,367,khac,deepseek-flash
+249,mềm,-0.4374094,216,tiep_thi,deepseek-flash
+250,hoành,0.43699983,119,khac,deepseek-flash
+251,view hồ,-0.43696487,106,vi_mo,deepseek-flash
+252,sông cu đê,-0.43501717,55,dia_danh,deepseek-flash
+253,cu đê,-0.43501717,55,dia_danh,deepseek-flash
+254,đường lê quang,0.43488452,108,dia_danh,deepseek-flash
+255,tích lớn,-0.43442914,877,cau_truc,deepseek-flash
+256,ql <số>,-0.43441793,52,khac,deepseek-flash
+257,hoà phước,-0.43404022,34,dia_danh,deepseek-flash
+258,diện tích lớn,-0.43281612,871,cau_truc,deepseek-flash
+259,euro village,0.4326986,109,dia_danh,deepseek-flash
+260,bán khách,0.43260503,220,tiep_thi,deepseek-flash
+261,phạm hùng,-0.43082678,161,dia_danh,deepseek-flash
+262,ngô thì sĩ,0.43037453,121,dia_danh,deepseek-flash
+263,thì sĩ,0.43037453,121,khac,deepseek-flash
+264,sát,-0.42891032,9305,vi_mo,deepseek-flash
+265,nhà vườn nghỉ,-0.42860022,56,cau_truc,deepseek-flash
+266,văn phòng,0.42858893,3375,cau_truc,deepseek-flash
+267,đằng,0.42697826,533,khac,deepseek-flash
+268,xã hoà,-0.4265068,66,dia_danh,deepseek-flash
+269,tuý,-0.42643437,39,dia_danh,deepseek-flash
+270,sập,-0.42629272,233,tinh_trang,deepseek-flash
+271,đất bằng,-0.42579886,20,cau_truc,deepseek-flash
+272,giao thông,-0.42549124,2259,vi_mo,deepseek-flash
+273,cao ráo,-0.42548123,429,vi_mo,deepseek-flash
+274,núi thành,0.42487586,401,dia_danh,deepseek-flash
+275,hợp làm,-0.42366028,501,khac,deepseek-flash
+276,lê quang,0.4235128,321,dia_danh,deepseek-flash
+277,trục chính,-0.42240512,919,vi_mo,deepseek-flash
+278,view biển,0.42224035,599,vi_mo,deepseek-flash
+279,hòa sơn,-0.4220485,132,dia_danh,deepseek-flash
+280,chợ hàn,0.42176586,78,dia_danh,deepseek-flash
+281,thang máy,0.4214695,1233,cau_truc,deepseek-flash
+282,hợp đồng,0.4209956,637,khac,deepseek-flash
+283,chương,0.42065713,510,khac,deepseek-flash
+284,cơ,-0.4201726,4662,khac,deepseek-flash
+285,quang châu hoà,-0.4189638,47,dia_danh,deepseek-flash
+286,âu cơ,-0.41861272,173,dia_danh,deepseek-flash
+287,đê,-0.4183353,60,khac,deepseek-flash
+288,phước trường,0.41802794,418,dia_danh,deepseek-flash
+289,đường hồ nghinh,0.41764477,270,dia_danh,deepseek-flash
+290,tmdv,-0.41655537,121,cau_truc,deepseek-flash
+291,tháng,0.4162813,5547,khac,deepseek-flash
+292,tại kiệt,-0.41627336,167,vi_mo,deepseek-flash
+293,chỉ <số> lô,-0.41546628,110,khac,deepseek-flash
+294,ráo,-0.41538033,439,khac,deepseek-flash
+295,xem đất,-0.4148542,4694,tiep_thi,deepseek-flash
+296,đẳng cấp,0.4148157,1099,tiep_thi,deepseek-flash
+297,đường lê duẩn,0.41467136,59,dia_danh,deepseek-flash
+298,cách,-0.4141901,12808,khac,deepseek-flash
+299,mt nguyễn văn,0.41388738,52,dia_danh,deepseek-flash
+300,quý ngũ,-0.4128841,337,khac,deepseek-flash
+301,quý ngũ hành,-0.4128841,337,khac,deepseek-flash
+302,<số> mặt,0.41230842,9676,vi_mo,deepseek-flash
+303,huy,0.41122523,1815,khac,deepseek-flash
+304,hàng vip,-0.41025236,61,tiep_thi,deepseek-flash
+305,bê tông <số>,-0.40936655,224,vi_mo,deepseek-flash
+306,ở diện,-0.40887454,108,khac,deepseek-flash
+307,ở diện tích,-0.40887454,108,khac,deepseek-flash
+308,phố tây,0.4071944,2608,vi_mo,deepseek-flash
+309,đường đỗ bá,0.4065593,158,dia_danh,deepseek-flash
+310,làng,-0.40655875,1075,vi_mo,deepseek-flash
+311,hoàng văn,-0.40577978,255,dia_danh,deepseek-flash
+312,kho bãi,-0.40539858,69,cau_truc,deepseek-flash
+313,sơn trà đà,0.40404296,2657,dia_danh,deepseek-flash
+314,<số> xã,-0.40341002,125,vi_mo,deepseek-flash
+315,mặt phố,0.40222022,930,vi_mo,deepseek-flash
+316,trong sổ,-0.40214303,47,phap_ly,deepseek-flash
+317,hiệp bắc,-0.40148485,48,dia_danh,deepseek-flash
+318,đường vương thừa,0.40134248,110,dia_danh,deepseek-flash
+319,đường vương,0.40134248,110,dia_danh,deepseek-flash
+320,cách đường nhựa,-0.40118966,36,vi_mo,deepseek-flash
+321,phòng trọ,-0.40114757,636,cau_truc,deepseek-flash
+322,trần phú,0.39956662,99,dia_danh,deepseek-flash
+323,quang,-0.3986478,2098,dia_danh,deepseek-flash
+324,hạ,-0.3982012,2267,khac,deepseek-flash
+325,hoà phú <số>,0.39739665,175,dia_danh,deepseek-flash
+326,đống đa,0.39694417,282,dia_danh,deepseek-flash
+327,dt,-0.3966457,9681,cau_truc,deepseek-flash
+328,mỹ đông,0.39638457,332,dia_danh,deepseek-flash
+329,cu,-0.3963431,70,khac,deepseek-flash
+330,phước lan,0.3959344,338,dia_danh,deepseek-flash
+331,thế chấp,0.39572477,139,phap_ly,deepseek-flash
+332,ngô xuân thu,-0.3936093,45,dia_danh,deepseek-flash
+333,residence,0.39350516,241,dia_danh,deepseek-flash
+334,dt khủng,-0.39342147,174,cau_truc,deepseek-flash
+335,mặt bằng,0.393199,1137,cau_truc,deepseek-flash
+336,tđc,-0.39278603,352,khac,deepseek-flash
+337,ngô xuân,-0.39260805,45,dia_danh,deepseek-flash
+338,khuê mỹ đông,0.39232868,331,dia_danh,deepseek-flash
+339,nguyễn phước lan,0.3914024,337,dia_danh,deepseek-flash
+340,chợ,-0.39137542,9086,vi_mo,deepseek-flash
+341,nhựa,-0.3905995,1111,vi_mo,deepseek-flash
+342,nguyễn minh,-0.3904987,105,dia_danh,deepseek-flash
+343,<số> mặt tiền,0.39018592,8053,vi_mo,deepseek-flash
+344,sang,0.38990167,3533,khac,deepseek-flash
+345,sơn hòa,-0.3895225,84,dia_danh,deepseek-flash
+346,hòa phú,-0.38907656,149,dia_danh,deepseek-flash
+347,quang vũ,-0.38893464,108,dia_danh,deepseek-flash
+348,đất nền,-0.38888028,1737,cau_truc,deepseek-flash
+349,<số> có <số>,-0.38736323,379,khac,deepseek-flash
+350,bạch đằng,0.38680366,518,dia_danh,deepseek-flash
+351,lưu quang vũ,-0.3866518,107,dia_danh,deepseek-flash
+352,phòng khách sạn,0.38657326,186,cau_truc,deepseek-flash
+353,cuối,-0.3864942,282,khac,deepseek-flash
+354,ecocharm,-0.38598117,34,dia_danh,deepseek-flash
+355,tốc,-0.3858144,189,khac,deepseek-flash
+356,giá siêu,-0.38508385,564,tiep_thi,deepseek-flash
+357,sao,0.384452,895,khac,deepseek-flash
+358,chinh,-0.38441455,276,tiep_thi,deepseek-flash
+359,châu,0.38368356,4725,dia_danh,deepseek-flash
+360,tài chính,0.38221666,894,khac,deepseek-flash
+361,nghĩa <số>,-0.38184968,83,khac,deepseek-flash
+362,mân thái,0.38183215,939,dia_danh,deepseek-flash
+363,thương hiệu lớn,0.38161707,60,tiep_thi,deepseek-flash
+364,phước mỹ,0.3814279,628,dia_danh,deepseek-flash
+365,giá cực,-0.38032603,1184,tiep_thi,deepseek-flash
+366,mại dịch,-0.380292,179,khac,deepseek-flash
+367,mại dịch vụ,-0.380292,179,khac,deepseek-flash
+368,dương sơn,-0.37964016,55,dia_danh,deepseek-flash
+369,hiệu lớn,0.378147,61,tiep_thi,deepseek-flash
+370,mt trần hưng,0.37728003,42,dia_danh,deepseek-flash
+371,hecta,-0.37651992,25,khac,deepseek-flash
+372,<số> hecta,-0.37651992,25,khac,deepseek-flash
+373,trà đà nẵng,0.37649286,2678,dia_danh,deepseek-flash
+374,phạm văn,0.37549502,1419,dia_danh,deepseek-flash
+375,phố đi bộ,0.3746819,398,vi_mo,deepseek-flash
+376,dưỡng,-0.37428036,2092,khac,deepseek-flash
+377,khu công,-0.37376586,629,khac,deepseek-flash
+378,tự do,-0.37194934,647,khac,deepseek-flash
+379,bình,-0.3712091,1222,khac,deepseek-flash
+380,vinh,-0.37092227,542,dia_danh,deepseek-flash
+381,về trung tâm,-0.3697486,164,vi_mo,deepseek-flash
+382,trường,-0.36924607,13012,vi_mo,deepseek-flash
+383,ô,-0.36891502,6714,khac,deepseek-flash
+384,hoà xuân mới,-0.36865506,33,dia_danh,deepseek-flash
+385,đôi,0.36837202,577,khac,deepseek-flash
+386,vinh <số>,-0.3676687,136,dia_danh,deepseek-flash
+387,nại nam,0.36704582,61,dia_danh,deepseek-flash
+388,công nghiệp,-0.36647978,400,khac,deepseek-flash
+389,ranh,-0.3659638,25,khac,deepseek-flash
+390,dòng,0.3658072,5993,khac,deepseek-flash
+391,dương tự,0.36580175,70,dia_danh,deepseek-flash
+392,lụt,-0.36562213,378,khac,deepseek-flash
+393,dương,0.36528772,2041,dia_danh,deepseek-flash
+394,căn,0.36460978,16552,khac,deepseek-flash
+395,tân,-0.36415845,1895,khac,deepseek-flash
+396,đa,0.36359808,3416,dia_danh,deepseek-flash
+397,sổ <số>,-0.36298323,146,phap_ly,deepseek-flash
+398,sonata,0.3625126,73,dia_danh,deepseek-flash
+399,xuân thu,-0.36229032,52,dia_danh,deepseek-flash
+400,<số> thôn,-0.36196482,30,vi_mo,deepseek-flash
+401,hợp làm nhà,-0.3615127,81,khac,deepseek-flash
+402,phố đi,0.36149728,405,vi_mo,deepseek-flash
+403,call,0.36115217,2016,tiep_thi,deepseek-flash
+404,trà đà,0.36083856,2693,dia_danh,deepseek-flash
+405,cách <số>,-0.36080557,307,vi_mo,deepseek-flash
+406,toà nhà,0.36062577,436,cau_truc,deepseek-flash
+407,thương mại dịch,-0.36013573,178,khac,deepseek-flash
+408,<số> <đv> <số>,-0.3601046,8264,khac,deepseek-flash
+409,ngô quyền,-0.35926595,535,dia_danh,deepseek-flash
+410,rào,-0.35821205,30,khac,deepseek-flash
+411,hiếm,0.3580663,6304,tiep_thi,deepseek-flash
+412,cặp,0.35802892,2063,cau_truc,deepseek-flash
+413,hòa hiệp bắc,-0.35764942,42,dia_danh,deepseek-flash
+414,xây nhà,-0.35684478,1759,khac,deepseek-flash
+415,thần tài,-0.3563383,69,dia_danh,deepseek-flash
+416,hữu đất,-0.3557357,201,khac,deepseek-flash
+417,cách biển chỉ,0.35560253,1669,vi_mo,deepseek-flash
+418,xe,-0.35535905,5984,vi_mo,deepseek-flash
+419,châu hoà,-0.35521287,81,dia_danh,deepseek-flash
+420,ôtô,-0.3548566,262,vi_mo,deepseek-flash
+421,ngõ,-0.35456425,2126,vi_mo,deepseek-flash
+422,nhà mặt tiền,0.35341328,1642,vi_mo,deepseek-flash
+423,để,-0.35312727,15868,khac,deepseek-flash
+424,nhà mặt,0.35233623,2314,vi_mo,deepseek-flash
+425,resort,-0.3520849,1180,cau_truc,deepseek-flash
+426,tiền đỗ bá,0.35202006,74,dia_danh,deepseek-flash
+427,trường sơn,-0.35141572,55,dia_danh,deepseek-flash
+428,nguyên giáp,0.35114563,1268,dia_danh,deepseek-flash
+429,bàu,-0.35094303,636,dia_danh,deepseek-flash
+430,gami,-0.3509302,61,dia_danh,deepseek-flash
+431,tầng nổi,0.35047585,157,cau_truc,deepseek-flash
+432,tầng <số> có,0.34966266,171,cau_truc,deepseek-flash
+433,khởi nghĩa <số>,-0.3496152,36,dia_danh,deepseek-flash
+434,tiền lê duẩn,0.3495167,23,dia_danh,deepseek-flash
+435,đang có,0.34920102,584,khac,deepseek-flash
+436,thông biển,0.34906486,794,vi_mo,deepseek-flash
+437,nghỉ,-0.34900424,2262,cau_truc,deepseek-flash
+438,lô đất,-0.34898823,10550,cau_truc,deepseek-flash
+439,nối,-0.34844857,3601,vi_mo,deepseek-flash
+440,trần hưng đạo,0.34805378,647,dia_danh,deepseek-flash
+441,hưng đạo,0.34805378,647,dia_danh,deepseek-flash
+442,làm kho,-0.3480465,100,vi_mo,deepseek-flash
+443,hoàng sa view,0.3480032,55,dia_danh,deepseek-flash
+444,thuê,0.34780318,12386,tiep_thi,deepseek-flash
+445,đất đô,-0.347604,21,khac,deepseek-flash
+446,xây cao,0.3472292,576,khac,deepseek-flash
+447,sạch,-0.34704146,3223,khac,deepseek-flash
+448,<số> full thổ,-0.346677,74,phap_ly,deepseek-flash
+449,cây ăn,-0.346665,21,khac,deepseek-flash
+450,văn định,-0.34657103,213,dia_danh,deepseek-flash
+451,phan văn định,-0.34657103,213,dia_danh,deepseek-flash
+452,tiền đường vương,0.34648502,22,dia_danh,deepseek-flash
+453,hoà châu,-0.3464435,49,dia_danh,deepseek-flash
+454,để giữ,-0.34621137,83,khac,deepseek-flash
+455,tháp,0.34620443,534,khac,deepseek-flash
+456,hầm,0.34531257,1069,cau_truc,deepseek-flash
+457,võ nguyên giáp,0.3450209,1266,dia_danh,deepseek-flash
+458,chứng nhanh gọn,-0.34487587,57,phap_ly,deepseek-flash
+459,nguyễn đức,0.3446647,367,dia_danh,deepseek-flash
+460,võ nguyên,0.34443393,1268,dia_danh,deepseek-flash
+461,<số> full,-0.34427485,505,phap_ly,deepseek-flash
+462,ô tô,-0.34346598,6464,vi_mo,deepseek-flash
+463,kiều,-0.34299764,168,dia_danh,deepseek-flash
+464,<số> <số> <đv>,-0.34257036,2248,khac,deepseek-flash
+465,hòa quý ngũ,-0.34221044,214,dia_danh,deepseek-flash
+466,sập hầm,-0.342074,209,tinh_trang,deepseek-flash
+467,tòa nhà,0.34089708,854,cau_truc,deepseek-flash
+468,ngay phố đi,0.34088537,64,vi_mo,deepseek-flash
+469,á,0.34036607,1243,khac,deepseek-flash
+470,chủ để tư,-0.34006295,40,tiep_thi,deepseek-flash
+471,chương lê nắm,-0.34006295,40,dia_danh,deepseek-flash
+472,lê nắm,-0.34006295,40,dia_danh,deepseek-flash
+473,lê nắm chính,-0.34006295,40,dia_danh,deepseek-flash
+474,gọi đàm,0.34005588,117,tiep_thi,deepseek-flash
+475,trần hưng,0.33874327,649,dia_danh,deepseek-flash
+476,<đv> gọi,0.3386325,223,tiep_thi,deepseek-flash
+477,tiền đỗ,0.33847597,116,dia_danh,deepseek-flash
+478,mặt tiền đỗ,0.33847597,116,dia_danh,deepseek-flash
+479,đồi,-0.33831942,31,khac,deepseek-flash
+480,bơi,0.3382697,1085,khac,deepseek-flash
+481,dòng tiền,0.33825102,5773,tiep_thi,deepseek-flash
+482,<đv> <số>,-0.33823547,8391,khac,deepseek-flash
+483,<số> trường,-0.33794618,400,khac,deepseek-flash
+484,hòa thọ,-0.33794335,140,dia_danh,deepseek-flash
+485,minh <số>,0.33772647,451,khac,deepseek-flash
+486,mt hồ nghinh,0.3371253,70,dia_danh,deepseek-flash
+487,trả,-0.33673292,124,khac,deepseek-flash
+488,đãi,-0.33663756,558,khac,deepseek-flash
+489,<đv> nền,-0.33568633,23,khac,deepseek-flash
+490,<số> tầng nổi,0.33532602,154,cau_truc,deepseek-flash
+491,mt hồ,0.33490428,113,dia_danh,deepseek-flash
+492,gần đường,-0.3341476,1262,vi_mo,deepseek-flash
+493,hoan,-0.33405957,170,dia_danh,deepseek-flash
+494,homestay,-0.3339502,2185,cau_truc,deepseek-flash
+495,cánh đồng,-0.3337046,23,khac,deepseek-flash
+496,nghiệp,-0.3332897,1070,khac,deepseek-flash
+497,đống,0.33311296,293,khac,deepseek-flash
+498,cho sinh,-0.33243173,161,khac,deepseek-flash
+499,đường đt <số>,-0.3324186,27,dia_danh,deepseek-flash
+500,đường đt,-0.3324186,27,dia_danh,deepseek-flash
+501,quảng trường,0.33225745,264,dia_danh,deepseek-flash
+502,dragon,-0.33141854,133,dia_danh,deepseek-flash
+503,hòa nhơn,-0.33135223,35,dia_danh,deepseek-flash
+504,bắc nam,-0.33132172,46,dia_danh,deepseek-flash
+505,cầu đỏ,-0.33130544,33,dia_danh,deepseek-flash
+506,sa view,0.33115947,57,khac,deepseek-flash
+507,trung tâm,0.33073163,12944,vi_mo,deepseek-flash
+508,gọi đàm tiến,0.33043665,116,tiep_thi,deepseek-flash
+509,đàm tiến,0.33043665,116,tiep_thi,deepseek-flash
+510,tới đất,-0.33006024,22,khac,deepseek-flash
+511,tiền hoàng,0.32968822,284,dia_danh,deepseek-flash
+512,rộng,-0.3295814,12195,khac,deepseek-flash
+513,bán khách sạn,0.32904333,215,cau_truc,deepseek-flash
+514,lô đẹp,-0.32901752,257,tiep_thi,deepseek-flash
+515,thông trần,-0.32891023,64,dia_danh,deepseek-flash
+516,giáp,-0.32841894,1715,khac,deepseek-flash
+517,nguyễn huy chương,0.3274639,103,dia_danh,deepseek-flash
+518,tại hòa,-0.32744247,203,khac,deepseek-flash
+519,tuyết,0.327408,210,dia_danh,deepseek-flash
+520,quy mô,0.32713127,502,khac,deepseek-flash
+521,hạnh,-0.32674518,380,dia_danh,deepseek-flash
+522,đường đỗ,0.32671797,265,vi_mo,deepseek-flash
+523,đi bộ,0.32636142,2755,vi_mo,deepseek-flash
+524,huy chương,0.3262095,103,dia_danh,deepseek-flash
+525,nghi,0.32608512,1626,dia_danh,deepseek-flash
+526,hồng phước <số>,-0.326068,73,dia_danh,deepseek-flash
+527,<số> kiệt,-0.32575414,1096,vi_mo,deepseek-flash
+528,giá chỉ <số>,-0.3256453,4181,tiep_thi,deepseek-flash
+529,<số> tại,-0.32521918,635,khac,deepseek-flash
+530,thừa vũ,0.32497445,573,dia_danh,deepseek-flash
+531,hải vân đà,-0.32495672,87,dia_danh,deepseek-flash
+532,zalo chương,-0.32459787,36,tiep_thi,deepseek-flash
+533,zalo chương lê,-0.32459787,36,tiep_thi,deepseek-flash
+534,vinpearl đà nẵng,-0.32432267,29,dia_danh,deepseek-flash
+535,vinpearl đà,-0.32432267,29,dia_danh,deepseek-flash
+536,cạnh,-0.32428014,1980,khac,deepseek-flash
+537,tâm tài,0.32422885,434,khac,deepseek-flash
+538,nhà trọ,-0.3237998,287,cau_truc,deepseek-flash
+539,nại nam <số>,0.3233416,45,dia_danh,deepseek-flash
+540,duẩn,0.32308623,209,dia_danh,deepseek-flash
+541,non nước,-0.32271245,462,dia_danh,deepseek-flash
+542,sở hữu đất,-0.32220262,192,phap_ly,deepseek-flash
+543,tầng <số>,0.32215717,6059,cau_truc,deepseek-flash
+544,đoạn đẹp,0.32188022,141,tiep_thi,deepseek-flash
+545,vấn và xem,-0.32151914,167,khac,deepseek-flash
+546,lê duẩn,0.3211335,208,dia_danh,deepseek-flash
+547,tông,-0.3211065,951,khac,deepseek-flash
+548,tại hoàng,0.32080835,91,khac,deepseek-flash
+549,lô góc,0.32067555,4158,vi_mo,deepseek-flash
+550,đường <số> tháng,0.32060164,156,vi_mo,deepseek-flash
+551,<số> làn,0.32056484,304,khac,deepseek-flash
+552,dương lâm,-0.32038695,30,dia_danh,deepseek-flash
+553,kđt,-0.32025242,492,vi_mo,deepseek-flash
+554,sát quốc,-0.32023495,41,vi_mo,deepseek-flash
+555,nghị,0.32020172,461,dia_danh,deepseek-flash
+556,đà sơn,-0.32006067,89,dia_danh,deepseek-flash
+557,khởi nghĩa,-0.31978554,332,dia_danh,deepseek-flash
+558,<số> <đv> gọi,0.31964073,220,khac,deepseek-flash
+559,biển <số>,0.3194994,3343,vi_mo,deepseek-flash
+560,tâm tài chính,0.31949642,432,vi_mo,deepseek-flash
+561,trung tâm tài,0.31926012,433,vi_mo,deepseek-flash
+562,góc <số>,0.3191047,4003,cau_truc,deepseek-flash
+563,trạm,-0.31844124,128,khac,deepseek-flash
+564,mê linh,-0.31824967,261,dia_danh,deepseek-flash
+565,quá,-0.31759447,968,khac,deepseek-flash
+566,<số> mặt bằng,0.31755883,442,khac,deepseek-flash
+567,hồng phước,-0.31747904,116,dia_danh,deepseek-flash
+568,ở gần,-0.31738022,102,vi_mo,deepseek-flash
+569,hoà ninh,-0.31662145,37,dia_danh,deepseek-flash
+570,thích hợp làm,-0.31658876,212,khac,deepseek-flash
+571,pccc,0.31633067,1099,khac,deepseek-flash
+572,bông,-0.3151932,65,dia_danh,deepseek-flash
+573,hoà sơn,-0.315022,65,dia_danh,deepseek-flash
+574,trường <số>,0.3150196,779,vi_mo,deepseek-flash
+575,di chuyển,-0.3148783,2655,khac,deepseek-flash
+576,tận nơi,-0.31461588,471,khac,deepseek-flash
+577,phan tứ,0.31420615,222,dia_danh,deepseek-flash
+578,mt trần,0.3139521,194,vi_mo,deepseek-flash
+579,tên,-0.31377813,2201,khac,deepseek-flash
+580,đang cho thuê,0.31364328,3015,tinh_trang,deepseek-flash
+581,hđ,0.31358165,226,khac,deepseek-flash
+582,sát quốc lộ,-0.31332695,39,vi_mo,deepseek-flash
+583,<số> <đv> nền,-0.31317756,22,khac,deepseek-flash
+584,bar,0.31268895,232,khac,deepseek-flash
+585,con,0.31259108,1095,khac,deepseek-flash
+586,dương khuê,0.31256413,68,dia_danh,deepseek-flash
+587,nam kỳ,-0.31249166,315,dia_danh,deepseek-flash
+588,đường <số> xã,-0.312016,35,vi_mo,deepseek-flash
+589,sân thượng,0.3118133,1133,cau_truc,deepseek-flash
+590,mặt sông,0.3117808,154,vi_mo,deepseek-flash
+591,phẩm,0.31129822,3777,khac,deepseek-flash
+592,sát mặt tiền,-0.3104583,94,vi_mo,deepseek-flash
+593,cư hiện hữu,-0.31027436,1151,phap_ly,deepseek-flash
+594,vang gần,-0.3097032,21,dia_danh,deepseek-flash
+595,quỳnh,0.3096549,363,dia_danh,deepseek-flash
+596,hàng năm,-0.30955684,30,khac,deepseek-flash
+597,tiểu la,0.30931658,224,dia_danh,deepseek-flash
+598,biệt thự vinpearl,-0.30929282,26,cau_truc,deepseek-flash
+599,thự vinpearl,-0.30929282,26,cau_truc,deepseek-flash
+600,quỳnh nga,0.30920678,293,dia_danh,deepseek-flash
+601,tiền hồ nghinh,0.30919513,142,dia_danh,deepseek-flash
+602,thận,-0.30900207,45,khac,deepseek-flash
+603,sở hữu ngay,-0.30855557,575,tiep_thi,deepseek-flash
+604,khánh an,-0.3085074,59,dia_danh,deepseek-flash
+605,tích <số> trong,-0.30821818,36,khac,deepseek-flash
+606,cư hiện,-0.30815443,1174,khac,deepseek-flash
+607,dương tự minh,0.30740356,64,dia_danh,deepseek-flash
+608,tự minh,0.30740356,64,dia_danh,deepseek-flash
+609,<số> phòng trọ,-0.3072808,358,cau_truc,deepseek-flash
+610,phone_number hoàng,-0.3071819,126,tiep_thi,deepseek-flash
+611,khu công nghiệp,-0.3071646,375,vi_mo,deepseek-flash
+612,huyện hòa,-0.3070942,65,dia_danh,deepseek-flash
+613,viêm,0.3069267,171,khac,deepseek-flash
+614,hiến thành,0.30691987,200,dia_danh,deepseek-flash
+615,đức an,0.3068365,245,dia_danh,deepseek-flash
+616,nguyễn trung,-0.30662227,36,dia_danh,deepseek-flash
+617,apec,0.30657482,190,dia_danh,deepseek-flash
+618,mikazuki,-0.3064275,437,dia_danh,deepseek-flash
+619,em học,0.306371,54,khac,deepseek-flash
+620,kế viêm,0.3062787,170,dia_danh,deepseek-flash
+621,chơn,-0.3062166,320,dia_danh,deepseek-flash
+622,tiền hoàng sa,0.30553618,52,dia_danh,deepseek-flash
+623,điện nước,-0.3052178,113,khac,deepseek-flash
+624,xuân mới,-0.30520606,46,khac,deepseek-flash
+625,<số> hòa,-0.30493128,1015,dia_danh,deepseek-flash
+626,phước ninh,0.304921,65,dia_danh,deepseek-flash
+627,nguyễn lương,-0.3040558,472,dia_danh,deepseek-flash
+628,hòa liên,-0.30404082,143,dia_danh,deepseek-flash
+629,chỉ <số> <số>,-0.30375633,577,khac,deepseek-flash
+630,tái định cư,-0.30374458,231,vi_mo,deepseek-flash
+631,dân cư hiện,-0.30343023,1172,vi_mo,deepseek-flash
+632,nguyễn đức an,0.30335268,245,dia_danh,deepseek-flash
+633,bùi,-0.30334368,680,khac,deepseek-flash
+634,cẩm lệ,-0.30323946,1959,dia_danh,deepseek-flash
+635,ngọc,-0.3031988,1390,khac,deepseek-flash
+636,tiền đường hồ,0.3028019,186,dia_danh,deepseek-flash
+637,sát đường,-0.30250943,761,vi_mo,deepseek-flash
+638,biển hoàng,0.30243832,106,dia_danh,deepseek-flash
+639,gọi,0.30242157,2358,tiep_thi,deepseek-flash
+640,hoàn,0.30203384,3877,khac,deepseek-flash
+641,mặt tiền hoàng,0.30168596,281,dia_danh,deepseek-flash
+642,sổ hồng,-0.30144948,4146,phap_ly,deepseek-flash
+643,sàn,0.30143788,1537,cau_truc,deepseek-flash
+644,về,-0.30083543,1755,khac,deepseek-flash
+645,tiền đường hoàng,0.3005175,181,dia_danh,deepseek-flash
+646,hiện đại,0.30044585,3206,tinh_trang,deepseek-flash
+647,tiền vương,0.30021548,29,dia_danh,deepseek-flash
+648,tiền vương thừa,0.30021548,29,dia_danh,deepseek-flash
+649,mặt tiền vương,0.30021548,29,dia_danh,deepseek-flash
+650,lương bằng,-0.30017057,472,dia_danh,deepseek-flash
+651,siêu thị,0.29986334,4174,vi_mo,deepseek-flash
+652,hoàng kế,0.29928648,172,dia_danh,deepseek-flash
+653,sang tên,-0.2989947,1953,phap_ly,deepseek-flash
+654,view sông hàn,0.29883012,272,dia_danh,deepseek-flash
+655,nguyễn thị định,0.29854012,36,dia_danh,deepseek-flash
+656,thị định,0.29854012,36,dia_danh,deepseek-flash
+657,hè <số> hướng,-0.29793346,536,khac,deepseek-flash
+658,hồ sĩ,-0.29783723,38,dia_danh,deepseek-flash
+659,nguyễn lương bằng,-0.2978111,469,dia_danh,deepseek-flash
+660,hỗ trợ vay,-0.29758862,1183,tiep_thi,deepseek-flash
+661,thừa,0.2975239,898,khac,deepseek-flash
+662,tái định,-0.2973356,232,vi_mo,deepseek-flash
+663,nguyễn như,-0.296988,103,dia_danh,deepseek-flash
+664,duy trinh,-0.2964847,253,dia_danh,deepseek-flash
+665,hòa phú <số>,0.29635984,108,dia_danh,deepseek-flash
+666,hòa minh,0.29634523,979,dia_danh,deepseek-flash
+667,sinh,-0.2962556,7333,khac,deepseek-flash
+668,liêm lạc,-0.29609308,45,dia_danh,deepseek-flash
+669,học xem,0.2959157,45,tiep_thi,deepseek-flash
+670,đất vàng,0.29587072,524,tiep_thi,deepseek-flash
+671,đường hà bổng,0.2958115,116,dia_danh,deepseek-flash
+672,doanh thu,0.2953914,1116,khac,deepseek-flash
+673,nguyễn duy trinh,-0.2952266,253,dia_danh,deepseek-flash
+674,đạt,0.2950378,476,khac,deepseek-flash
+675,lưng,-0.2947308,1343,vi_mo,deepseek-flash
+676,du,0.29441863,7000,khac,deepseek-flash
+677,đắc,0.29418012,4057,khac,deepseek-flash
+678,âu,-0.29416707,420,khac,deepseek-flash
+679,nguyễn chí thanh,0.29413646,60,dia_danh,deepseek-flash
+680,khương đà,-0.29413402,20,dia_danh,deepseek-flash
+681,hòa liên <số>,-0.29411268,115,dia_danh,deepseek-flash
+682,golden,-0.29391506,174,dia_danh,deepseek-flash
+683,biển hoàng sa,0.29360652,92,dia_danh,deepseek-flash
+684,townhouse,0.2934117,117,cau_truc,deepseek-flash
+685,hiện hữu,-0.29340526,1364,tinh_trang,deepseek-flash
+686,công viên biển,0.2932148,463,vi_mo,deepseek-flash
+687,<số> kết nối,-0.2931088,208,khac,deepseek-flash
+688,hợp xây khách,0.29309162,900,cau_truc,deepseek-flash
+689,hải,0.29270577,7192,dia_danh,deepseek-flash
+690,gần chợ,-0.29201114,4146,vi_mo,deepseek-flash
+691,lh cường,-0.29188076,139,tiep_thi,deepseek-flash
+692,khánh,-0.2918556,1851,dia_danh,deepseek-flash
+693,của,0.2918449,2891,khac,deepseek-flash
+694,trên,0.2917259,3070,khac,deepseek-flash
+695,đúc đất,-0.29162169,20,khac,deepseek-flash
+696,bán <số> <đv>,0.2914401,12188,tiep_thi,deepseek-flash
+697,hòa quý,-0.2914135,339,dia_danh,deepseek-flash
+698,vườn <số>,-0.29114816,78,cau_truc,deepseek-flash
+699,hồ sỹ,-0.2904191,34,dia_danh,deepseek-flash
+700,tuấn,-0.28981277,392,khac,deepseek-flash
+701,an khê,-0.28932667,238,dia_danh,deepseek-flash
+702,mt hoàng sa,0.28926003,27,dia_danh,deepseek-flash
+703,cư đường,-0.2891705,44,dia_danh,deepseek-flash
+704,hồ xuân,0.28899977,332,dia_danh,deepseek-flash
+705,và xem đất,-0.2889921,249,tiep_thi,deepseek-flash
+706,cách quốc lộ,-0.2889279,69,vi_mo,deepseek-flash
+707,khởi,-0.28844333,559,khac,deepseek-flash
+708,cách mặt tiền,-0.28830454,239,vi_mo,deepseek-flash
+709,hà kỳ,0.2880295,141,dia_danh,deepseek-flash
+710,cấn,-0.2880141,70,khac,deepseek-flash
+711,<số> có,-0.2879075,3100,khac,deepseek-flash
+712,phú mỹ an,-0.28773934,324,dia_danh,deepseek-flash
+713,chuẩn <số>,0.28768787,285,khac,deepseek-flash
+714,tiền biển,0.28722212,221,vi_mo,deepseek-flash
+715,sun,0.28699917,1074,dia_danh,deepseek-flash
+716,<số> thông,-0.28691506,1792,vi_mo,deepseek-flash
+717,đường trần bạch,0.2868029,84,dia_danh,deepseek-flash
+718,cực rẻ,-0.28671384,97,tiep_thi,deepseek-flash
+719,hồng,-0.2866901,4744,khac,deepseek-flash
+720,cương,0.2866825,918,khac,deepseek-flash
+721,tiến đà,-0.2857465,33,dia_danh,deepseek-flash
+722,uất,0.2856207,7364,khac,deepseek-flash
+723,đường <số> hải,0.28555945,68,dia_danh,deepseek-flash
+724,chí thanh,0.28550962,61,dia_danh,deepseek-flash
+725,nguyễn hữu thọ,0.28546008,697,dia_danh,deepseek-flash
+726,gần hồ nghinh,-0.28476164,63,dia_danh,deepseek-flash
+727,nhà hàng <số>,0.28440934,39,khac,deepseek-flash
+728,<số> đêm,-0.28393173,28,khac,deepseek-flash
+729,hồ xuân hương,0.28386223,331,dia_danh,deepseek-flash
+730,hữu thọ,0.28374955,697,dia_danh,deepseek-flash
+731,tích <số> có,-0.28369045,115,khac,deepseek-flash
+732,<số> tầng hầm,0.2835402,171,cau_truc,deepseek-flash
+733,sang anh,0.2834042,187,khac,deepseek-flash
+734,<đv> lô đất,0.28329697,209,khac,deepseek-flash
+735,gần ngay,-0.28329647,559,vi_mo,deepseek-flash
+736,hùng,-0.28326797,685,khac,deepseek-flash
+737,đinh gia,-0.28326058,22,dia_danh,deepseek-flash
+738,xây khách,0.28269836,1493,khac,deepseek-flash
+739,hội an,-0.28267637,484,dia_danh,deepseek-flash
+740,bến xe,-0.28242028,906,vi_mo,deepseek-flash
+741,phạm vấn,0.2820665,129,dia_danh,deepseek-flash
+742,bạn,-0.28205693,624,khac,deepseek-flash
+743,peninsula,-0.28201112,100,dia_danh,deepseek-flash
+744,khánh an <số>,-0.28186733,52,dia_danh,deepseek-flash
+745,kim cương,0.2818024,767,khac,deepseek-flash
+746,dãy,-0.2816465,813,khac,deepseek-flash
+747,hàm,0.28157067,157,khac,deepseek-flash
+748,tích <số> bán,-0.2815024,65,tiep_thi,deepseek-flash
+749,xuân hương,0.28139856,332,dia_danh,deepseek-flash
+750,nhượng,0.28124693,925,tiep_thi,deepseek-flash
+751,sản,0.28119513,5419,khac,deepseek-flash
+752,việt,0.28114602,1408,khac,deepseek-flash
+753,mặt tiền nguyễn,0.28111002,1383,dia_danh,deepseek-flash
+754,cách trục,-0.28072417,158,vi_mo,deepseek-flash
+755,nguyễn đăng giai,0.2806569,84,dia_danh,deepseek-flash
+756,đăng giai,0.2806569,84,dia_danh,deepseek-flash
+757,sát mặt,-0.28047723,117,vi_mo,deepseek-flash
+758,tông <số>,-0.28034455,266,khac,deepseek-flash
+759,vùng,-0.280126,283,khac,deepseek-flash
+760,nghỉ dưỡng,-0.27977622,1959,cau_truc,deepseek-flash
+761,dân cư,-0.27972367,8535,vi_mo,deepseek-flash
+762,<đv> lô,-0.27942237,579,khac,deepseek-flash
+763,đã,-0.27936497,3068,khac,deepseek-flash
+764,gò,-0.27912092,53,khac,deepseek-flash
+765,thời trang,0.2791155,160,khac,deepseek-flash
+766,non,-0.27883348,1458,khac,deepseek-flash
+767,hồ,0.2786014,3951,vi_mo,deepseek-flash
+768,tiền trần,0.2784479,526,dia_danh,deepseek-flash
+769,căn này,0.27823824,94,khac,deepseek-flash
+770,vào <số>,-0.27800524,829,khac,deepseek-flash
+771,<số> trong đó,-0.2778223,82,khac,deepseek-flash
+772,tô,-0.27772975,6760,khac,deepseek-flash
+773,rau,-0.27766022,79,khac,deepseek-flash
+774,hoàng kế viêm,0.27764195,168,dia_danh,deepseek-flash
+775,văn giáp,-0.2775724,44,dia_danh,deepseek-flash
+776,sau có đường,0.27753636,37,vi_mo,deepseek-flash
+777,phong nam hoà,-0.27731493,24,dia_danh,deepseek-flash
+778,tiền nguyễn,0.27660897,1390,dia_danh,deepseek-flash
+779,<số> về,-0.2765485,43,khac,deepseek-flash
+780,đất kiệt đường,-0.2765281,58,vi_mo,deepseek-flash
+781,lh chánh,-0.2765193,40,tiep_thi,deepseek-flash
+782,đỗ thế chấp,0.2762672,70,phap_ly,deepseek-flash
+783,cách mặt,-0.27614325,285,vi_mo,deepseek-flash
+784,cao cấp,0.27598602,4146,khac,deepseek-flash
+785,phạm như,-0.2759243,88,dia_danh,deepseek-flash
+786,khối đế,-0.2758291,318,cau_truc,deepseek-flash
+787,lê đỉnh,-0.27576235,25,dia_danh,deepseek-flash
+788,mt phạm văn,0.2757405,25,dia_danh,deepseek-flash
+789,bán <số> đất,-0.27566937,291,tiep_thi,deepseek-flash
+790,gami eco charm,-0.2754458,52,dia_danh,deepseek-flash
+791,gami eco,-0.2754458,52,dia_danh,deepseek-flash
+792,khách du,0.27538946,1956,khac,deepseek-flash
+793,mặt tiền biển,0.2752603,212,vi_mo,deepseek-flash
+794,<số> cách đường,-0.27520266,355,vi_mo,deepseek-flash
+795,mại tự do,-0.27487618,483,khac,deepseek-flash
+796,đặng vũ hỷ,0.27471578,151,dia_danh,deepseek-flash
+797,vũ hỷ,0.27471578,151,dia_danh,deepseek-flash
+798,hỷ,0.27471578,151,dia_danh,deepseek-flash
+799,<số> chỉ,-0.27470437,1173,khac,deepseek-flash
+800,tô hiến thành,0.2746323,199,dia_danh,deepseek-flash
+801,huyện,-0.27447608,274,khac,deepseek-flash
+802,gần <số>,-0.27443907,1471,vi_mo,deepseek-flash
+803,bán nhà mặt,0.27428466,1272,tiep_thi,deepseek-flash
+804,vân đà nẵng,-0.27428207,99,dia_danh,deepseek-flash
+805,vân đà,-0.27428207,99,dia_danh,deepseek-flash
+806,biển chỉ,0.2742394,2242,vi_mo,deepseek-flash
+807,phí,-0.27416036,1366,khac,deepseek-flash
+808,tại an thượng,0.27415583,64,dia_danh,deepseek-flash
+809,oai,0.2738637,21,khac,deepseek-flash
+810,cắt,-0.27371728,117,tiep_thi,deepseek-flash
+811,đt,-0.27351883,403,khac,deepseek-flash
+812,tượng,0.27349818,609,khac,deepseek-flash
+813,cách quốc,-0.27336556,75,vi_mo,deepseek-flash
+814,khu phố,0.27328217,2624,vi_mo,deepseek-flash
+815,đất cao,-0.27323127,85,khac,deepseek-flash
+816,đất nguyễn,0.2729456,250,dia_danh,deepseek-flash
+817,kỳ khởi nghĩa,-0.27292517,314,dia_danh,deepseek-flash
+818,định cư hoà,-0.27259877,24,dia_danh,deepseek-flash
+819,building,0.27258036,140,khac,deepseek-flash
+820,mặt tiền trần,0.2724428,525,vi_mo,deepseek-flash
+821,hưng,0.27233198,928,dia_danh,deepseek-flash
+822,xây khách sạn,0.27232265,1487,cau_truc,deepseek-flash
+823,quy hoạch,-0.2722669,1948,phap_ly,deepseek-flash
+824,thọ tây,-0.27226126,49,dia_danh,deepseek-flash
+825,địa,0.2718025,6034,khac,deepseek-flash
+826,tại bình kỳ,-0.27179813,23,dia_danh,deepseek-flash
+827,châu hoà xuân,-0.27173468,51,dia_danh,deepseek-flash
+828,khuê,0.2716193,1667,dia_danh,deepseek-flash
+829,sản xuất,-0.27135274,22,khac,deepseek-flash
+830,nam kỳ khởi,-0.2713444,314,dia_danh,deepseek-flash
+831,ninh,-0.2708414,4360,khac,deepseek-flash
+832,sang trọng,0.27061924,1028,khac,deepseek-flash
+833,đa dạng <số>,-0.2705895,29,khac,deepseek-flash
+834,khách du lịch,0.27056903,1950,khac,deepseek-flash
+835,vương thừa vũ,0.27038857,569,dia_danh,deepseek-flash
+836,an cư <số>,0.27011228,103,khac,deepseek-flash
+837,mại tự,-0.2697555,485,khac,deepseek-flash
+838,xã hòa sơn,-0.26964012,28,dia_danh,deepseek-flash
+839,kẹp,0.26944378,1304,cau_truc,deepseek-flash
+840,lê thị,-0.26934847,68,dia_danh,deepseek-flash
+841,ở tại đô,0.26930892,56,khac,deepseek-flash
+842,<số> cách,-0.2689721,2674,vi_mo,deepseek-flash
+843,diện cầu,0.26880187,22,khac,deepseek-flash
+844,kỳ khởi,-0.2687166,314,dia_danh,deepseek-flash
+845,đô thị,-0.2686933,1875,vi_mo,deepseek-flash
+846,em như,0.26862082,57,khac,deepseek-flash
+847,đẳng,0.268578,1613,khac,deepseek-flash
+848,sao biển,0.26852337,64,vi_mo,deepseek-flash
+849,song song,-0.268483,1107,vi_mo,deepseek-flash
+850,đỗ thế,0.26842904,71,dia_danh,deepseek-flash
+851,sẵn sổ,-0.26837325,175,phap_ly,deepseek-flash
+852,vương thừa,0.26832476,570,dia_danh,deepseek-flash
+853,biển đà nẵng,0.2681935,881,dia_danh,deepseek-flash
+854,biển đà,0.2681935,881,dia_danh,deepseek-flash
+855,trợ vay,-0.26798037,1260,tiep_thi,deepseek-flash
+856,gồm <số> tầng,0.2679048,183,cau_truc,deepseek-flash
+857,hà kỳ ngộ,0.26790193,140,dia_danh,deepseek-flash
+858,kỳ ngộ,0.26790193,140,dia_danh,deepseek-flash
+859,tâm linh,-0.26756832,58,khac,deepseek-flash
+860,biển tân trà,-0.26749966,441,dia_danh,deepseek-flash
+861,nam đà,-0.26748914,172,dia_danh,deepseek-flash
+862,nam đà nẵng,-0.26748914,172,dia_danh,deepseek-flash
+863,đêm nghỉ,-0.26747468,28,khac,deepseek-flash
+864,đường hoàng văn,-0.26741993,86,dia_danh,deepseek-flash
+865,tô hiến,0.26718584,200,dia_danh,deepseek-flash
+866,phòng,0.26699597,13300,cau_truc,deepseek-flash
+867,thông,-0.26677504,14753,vi_mo,deepseek-flash
+868,trường chinh,-0.26663703,209,dia_danh,deepseek-flash
+869,thuê <số>,0.26663488,2486,tinh_trang,deepseek-flash
+870,fusion,-0.26646823,61,khac,deepseek-flash
+871,sản phẩm,0.26645827,1791,khac,deepseek-flash
+872,tiền châu thị,0.26642528,38,dia_danh,deepseek-flash
+873,víp,0.2663891,99,khac,deepseek-flash
+874,phường hoà khánh,-0.26633874,86,dia_danh,deepseek-flash
+875,full thổ cư,-0.26625997,116,phap_ly,deepseek-flash
+876,hiếm có,0.26618838,1735,tiep_thi,deepseek-flash
+877,tập,0.26613122,2939,khac,deepseek-flash
+878,hoa để,-0.26601622,48,khac,deepseek-flash
+879,liêm lạc <số>,-0.2659809,41,dia_danh,deepseek-flash
+880,bộ,0.2659464,5060,khac,deepseek-flash
+881,tỵ,-0.265867,27,khac,deepseek-flash
+882,ngộ,0.2657599,156,khac,deepseek-flash
+883,tiến đà nẵng,-0.26573905,32,dia_danh,deepseek-flash
+884,thông tin,0.2655418,6007,khac,deepseek-flash
+885,<số> <số> khu,-0.26533276,149,khac,deepseek-flash
+886,viên biển,0.26530892,483,vi_mo,deepseek-flash
+887,hệ phone_number quang,-0.2652282,59,khac,deepseek-flash
+888,lạc <số>,-0.26519597,44,dia_danh,deepseek-flash
+889,bính,-0.26508847,92,khac,deepseek-flash
+890,huyện hòa vang,-0.26506203,64,dia_danh,deepseek-flash
+891,quỳnh nga để,0.26497066,223,khac,deepseek-flash
+892,đường đống đa,0.26495653,58,dia_danh,deepseek-flash
+893,đường đống,0.26495653,58,dia_danh,deepseek-flash
+894,võ tự,-0.26476565,46,dia_danh,deepseek-flash
+895,nuôi,-0.2646671,41,khac,deepseek-flash
+896,làm,-0.26460576,8881,khac,deepseek-flash
+897,cặp đất,0.2643098,1469,cau_truc,deepseek-flash
+898,vang tp,-0.2642514,34,dia_danh,deepseek-flash
+899,vang tp đà,-0.2642514,34,dia_danh,deepseek-flash
+900,bến,-0.2642089,1200,khac,deepseek-flash
+901,cường đà,0.26417643,125,dia_danh,deepseek-flash
+902,cách trường,0.26410878,533,vi_mo,deepseek-flash
+903,anh em,-0.26397127,81,khac,deepseek-flash
+904,downtown,0.2636852,231,vi_mo,deepseek-flash
+905,cảng,-0.26365295,657,vi_mo,deepseek-flash
+906,tôi,-0.26354378,898,khac,deepseek-flash
+907,<số> phút,-0.26351646,1948,vi_mo,deepseek-flash
+908,dạng <số>,-0.26328006,32,khac,deepseek-flash
+909,xây cao tầng,0.26319814,525,cau_truc,deepseek-flash
+910,tặng nhà cấp,0.26294503,519,cau_truc,deepseek-flash
+911,hữu ngay,-0.26278943,593,tiep_thi,deepseek-flash
+912,kiệt hoàng,-0.2627328,111,dia_danh,deepseek-flash
+913,tại an,0.26271817,94,dia_danh,deepseek-flash
+914,số lượng,-0.26249218,321,khac,deepseek-flash
+915,khương hòa,-0.26234093,32,dia_danh,deepseek-flash
+916,phú sơn,-0.26219332,23,dia_danh,deepseek-flash
+917,gác lửng,-0.26217428,693,cau_truc,deepseek-flash
+918,lê quảng,0.26189876,182,dia_danh,deepseek-flash
+919,cường đà nẵng,0.26178315,124,dia_danh,deepseek-flash
+920,bậc nhất,0.2614534,1240,tiep_thi,deepseek-flash
+921,quả,-0.26142678,321,khac,deepseek-flash
+922,đắc địa,0.2614012,4028,tiep_thi,deepseek-flash
+923,biệt thự euro,0.2610515,40,cau_truc,deepseek-flash
+924,thự euro,0.2610515,40,cau_truc,deepseek-flash
+925,đường hồ,0.26094955,589,dia_danh,deepseek-flash
+926,<số> gọi đàm,0.2609494,65,tiep_thi,deepseek-flash
+927,nẵng mới,-0.26093537,32,dia_danh,deepseek-flash
+928,đà nẵng mới,-0.26093537,32,dia_danh,deepseek-flash
+929,hân,-0.26084408,311,khac,deepseek-flash
+930,lễ tân,0.26035202,88,khac,deepseek-flash
+931,sóng,-0.26020357,324,vi_mo,deepseek-flash
+932,đường dt,-0.26019573,47,vi_mo,deepseek-flash
+933,bằng cho,0.26007453,79,khac,deepseek-flash
+934,mặt bằng cho,0.26007453,79,vi_mo,deepseek-flash
+935,mọi,0.25996915,1168,khac,deepseek-flash
+936,hoà liên,-0.25996,71,dia_danh,deepseek-flash
+937,mát,-0.25979367,5157,khac,deepseek-flash
+938,<số> <đv> lô,-0.2597893,548,khac,deepseek-flash
+939,xuất,-0.25978407,205,khac,deepseek-flash
+940,đường phan tôn,0.2597383,40,dia_danh,deepseek-flash
+941,trường sa,-0.2595646,565,dia_danh,deepseek-flash
+942,chấp,0.25937575,278,khac,deepseek-flash
+943,tòa khách sạn,0.25937137,125,cau_truc,deepseek-flash
+944,đường lê,0.25935096,1536,dia_danh,deepseek-flash
+945,nguyệt,0.25920135,168,khac,deepseek-flash
+946,văn cường,-0.25894463,20,dia_danh,deepseek-flash
+947,phòng <số> tầng,0.25892198,54,cau_truc,deepseek-flash
+948,đh,-0.2588722,1197,khac,deepseek-flash
+949,mô <số>,0.25878343,262,khac,deepseek-flash
+950,quy mô <số>,0.25878343,262,khac,deepseek-flash
+951,lai,-0.25874904,761,khac,deepseek-flash
+952,văn phòng <số>,0.25873604,156,cau_truc,deepseek-flash
+953,công viên sao,0.25845987,56,dia_danh,deepseek-flash
+954,viên sao biển,0.25845987,56,dia_danh,deepseek-flash
+955,viên sao,0.25845987,56,dia_danh,deepseek-flash
+956,hữu đất nền,-0.25840953,98,cau_truc,deepseek-flash
+957,cao sơn <số>,-0.258188,60,dia_danh,deepseek-flash
+958,mỹ đông <số>,0.25794914,245,dia_danh,deepseek-flash
+959,hưu,0.25794563,116,khac,deepseek-flash
+960,hoàng bích,0.25724876,108,dia_danh,deepseek-flash
+961,em nhật,0.25717947,49,khac,deepseek-flash
+962,nguyễn sinh sắc,0.257026,738,dia_danh,deepseek-flash
+963,kè,-0.256979,64,vi_mo,deepseek-flash
+964,<số> <số> dt,0.2568625,115,khac,deepseek-flash
+965,nguyễn sinh,0.25662544,739,dia_danh,deepseek-flash
+966,tôn,0.25655928,877,khac,deepseek-flash
+967,nhơn,-0.25640643,281,dia_danh,deepseek-flash
+968,hoàn công,0.25632793,1096,phap_ly,deepseek-flash
+969,nam thọ,-0.25625923,43,dia_danh,deepseek-flash
+970,trần quốc,0.25554055,203,dia_danh,deepseek-flash
+971,full thổ,-0.25539953,118,phap_ly,deepseek-flash
+972,tận đất,-0.2553333,33,khac,deepseek-flash
+973,phút,-0.25523427,3719,khac,deepseek-flash
+974,trị,0.25502986,2795,khac,deepseek-flash
+975,giặt,0.25460482,858,khac,deepseek-flash
+976,an hải,0.2544536,1119,dia_danh,deepseek-flash
+977,đồng kè,-0.25442773,52,dia_danh,deepseek-flash
+978,ủy ban,-0.25430465,118,vi_mo,deepseek-flash
+979,sạn <số> sao,0.2541696,196,cau_truc,deepseek-flash
+980,<đv> đồng,-0.25401855,372,khac,deepseek-flash
+981,tòa khách,0.25390053,126,cau_truc,deepseek-flash
+982,có đất,-0.2538432,51,khac,deepseek-flash
+983,hoàng để,-0.25363946,23,dia_danh,deepseek-flash
+984,hội nghị,0.25338897,51,khac,deepseek-flash
+985,lịch nổi tiếng,-0.25332448,115,tiep_thi,deepseek-flash
+986,xây trọ,-0.25319245,196,cau_truc,deepseek-flash
+987,hải châu đà,0.25294262,1341,dia_danh,deepseek-flash
+988,winmart,0.25282672,1070,dia_danh,deepseek-flash
+989,giáng,-0.2527833,81,khac,deepseek-flash
+990,đường dương đình,0.25272262,148,dia_danh,deepseek-flash
+991,đất miễn phí,-0.25265035,90,tiep_thi,deepseek-flash
+992,siêu rẻ,-0.25259694,237,tiep_thi,deepseek-flash
+993,tại đường an,0.25243893,46,dia_danh,deepseek-flash
+994,tại trần,0.2524246,157,dia_danh,deepseek-flash
+995,lê đình dương,0.2524184,44,dia_danh,deepseek-flash
+996,viên apec,0.25197554,180,dia_danh,deepseek-flash
+997,cách trung,-0.25192726,317,vi_mo,deepseek-flash
+998,thoại để biết,-0.25178856,110,tiep_thi,deepseek-flash
+999,hiệp bắc liên,-0.25172913,31,dia_danh,deepseek-flash
+1000,gần kcn,-0.25153497,110,vi_mo,deepseek-flash
+1001,du lịch nổi,-0.25145963,120,khac,deepseek-flash
+1002,lịch nổi,-0.25145963,120,khac,deepseek-flash
+1003,trần hữu tước,0.25141856,22,dia_danh,deepseek-flash
+1004,đình dương,0.251214,44,dia_danh,deepseek-flash
+1005,thương mại tự,-0.2507736,484,khac,deepseek-flash
+1006,phương,-0.25073177,893,khac,deepseek-flash
+1007,xe máy,-0.2506971,610,khac,deepseek-flash
+1008,cho thuê,0.2506407,11251,tiep_thi,deepseek-flash
+1009,đang cho,0.25056335,3386,tinh_trang,deepseek-flash
+1010,<số> cách biển,0.250229,1176,vi_mo,deepseek-flash
+1011,sđt phone_number,-0.25015938,111,tiep_thi,deepseek-flash
+1012,tiên sơn,0.2500435,167,dia_danh,deepseek-flash
+1013,tước,0.24998818,22,dia_danh,deepseek-flash
+1014,hữu tước,0.24998818,22,dia_danh,deepseek-flash
+1015,giữ chỗ,-0.2499137,52,tiep_thi,deepseek-flash
+1016,nguyễn công hoan,-0.24973206,70,dia_danh,deepseek-flash
+1017,công hoan,-0.24973206,70,dia_danh,deepseek-flash
+1018,tại bình,-0.24959856,29,dia_danh,deepseek-flash
+1019,khai thác,0.24950704,4296,khac,deepseek-flash
+1020,cần bán nhanh,0.24945824,732,tiep_thi,deepseek-flash
+1021,đình tri,-0.24940331,162,dia_danh,deepseek-flash
+1022,đàm thanh,-0.24926762,38,dia_danh,deepseek-flash
+1023,đặng vũ,0.24921022,161,dia_danh,deepseek-flash
+1024,cho khách,-0.24917719,2972,khac,deepseek-flash
+1025,hoạch,-0.2491363,2072,phap_ly,deepseek-flash
+1026,lượng có hạn,-0.24909158,56,tiep_thi,deepseek-flash
+1027,số lượng có,-0.24909158,56,tiep_thi,deepseek-flash
+1028,<số> đẹp,-0.24908538,294,khac,deepseek-flash
+1029,cổ mân,-0.24901985,44,dia_danh,deepseek-flash
+1030,đường an,0.2489731,758,dia_danh,deepseek-flash
+1031,giá cực tốt,-0.24874872,475,tiep_thi,deepseek-flash
+1032,dương tôn hải,-0.24874698,43,dia_danh,deepseek-flash
+1033,dương tôn,-0.24874698,43,dia_danh,deepseek-flash
+1034,căn hộ mặt,0.24864784,137,cau_truc,deepseek-flash
+1035,hộ mặt,0.24864784,137,cau_truc,deepseek-flash
+1036,ngô thì sỹ,0.24853425,36,dia_danh,deepseek-flash
+1037,thì sỹ,0.24853425,36,dia_danh,deepseek-flash
+1038,tích rộng,-0.24842061,550,cau_truc,deepseek-flash
+1039,kim đồng,-0.24823128,132,dia_danh,deepseek-flash
+1040,trí vip,0.24800535,259,tiep_thi,deepseek-flash
+1041,làm vườn,-0.24794883,20,cau_truc,deepseek-flash
+1042,dự án gami,-0.24792324,48,dia_danh,deepseek-flash
+1043,án gami,-0.24792324,48,dia_danh,deepseek-flash
+1044,mảnh,-0.24787289,316,khac,deepseek-flash
+1045,đoạn,0.2476943,1189,khac,deepseek-flash
+1046,để chọn,-0.2475943,48,khac,deepseek-flash
+1047,<số> đất xây,0.24751405,29,cau_truc,deepseek-flash
+1048,này,0.24727812,3014,khac,deepseek-flash
+1049,diện tích rộng,-0.24724613,549,cau_truc,deepseek-flash
+1050,đất ở lâu,0.24706419,125,khac,deepseek-flash
+1051,kề <số> <số>,0.24699897,46,khac,deepseek-flash
+1052,<số> tháng,0.24684525,1486,khac,deepseek-flash
+1053,bán đất ở,-0.24669622,23,tiep_thi,deepseek-flash
+1054,đường <số> làn,0.24657598,133,vi_mo,deepseek-flash
+1055,giá trị,0.24653673,2629,khac,deepseek-flash
+1056,view cánh,-0.24649945,20,vi_mo,deepseek-flash
+1057,view cánh đồng,-0.24649945,20,vi_mo,deepseek-flash
+1058,sầm uất,0.246324,7328,vi_mo,deepseek-flash
+1059,hoàng văn thụ,0.2463098,59,dia_danh,deepseek-flash
+1060,văn thụ,0.2463098,59,dia_danh,deepseek-flash
+1061,tái,-0.24599123,261,khac,deepseek-flash
+1062,hầm để,0.2457929,79,khac,deepseek-flash
+1063,trương quyền,0.2456501,30,dia_danh,deepseek-flash
+1064,hòa thọ tây,-0.24556406,40,dia_danh,deepseek-flash
+1065,hoàng bích sơn,0.2453302,106,dia_danh,deepseek-flash
+1066,thất,0.24525738,5743,khac,deepseek-flash
+1067,cách trung tâm,-0.24517468,315,vi_mo,deepseek-flash
+1068,nguyễn chí,0.24504463,67,dia_danh,deepseek-flash
+1069,nga để được,0.24504197,123,khac,deepseek-flash
+1070,quốc vượng,-0.2449995,43,dia_danh,deepseek-flash
+1071,nguyễn thành,-0.24494497,173,dia_danh,deepseek-flash
+1072,không cấn,-0.24490854,41,phap_ly,deepseek-flash
+1073,nhất còn,0.2447953,94,khac,deepseek-flash
+1074,tốc bắc,-0.2447546,25,vi_mo,deepseek-flash
+1075,cao tốc bắc,-0.2447546,25,vi_mo,deepseek-flash
+1076,tốc bắc nam,-0.2447546,25,vi_mo,deepseek-flash
+1077,thế lữ,-0.2447439,49,dia_danh,deepseek-flash
+1078,trần đình tri,-0.24474335,161,dia_danh,deepseek-flash
+1079,hoà liên <số>,-0.24464333,58,dia_danh,deepseek-flash
+1080,tầng <số> <số>,-0.24457562,1471,cau_truc,deepseek-flash
+1081,đường <số> ô,-0.24426961,235,vi_mo,deepseek-flash
+1082,minh không,-0.24422541,37,khac,deepseek-flash
+1083,kiệt đường,-0.24420191,290,vi_mo,deepseek-flash
+1084,chdv,-0.24414381,170,cau_truc,deepseek-flash
+1085,tài sản,0.24412319,2257,khac,deepseek-flash
+1086,chính nam,-0.24409848,113,khac,deepseek-flash
+1087,kiệt <số>,-0.24407454,2264,vi_mo,deepseek-flash
+1088,trung gian,0.24403134,170,tiep_thi,deepseek-flash
+1089,cô,0.24394724,317,khac,deepseek-flash
+1090,mới <số>,0.24369814,665,tinh_trang,deepseek-flash
+1091,tiện,-0.24364462,15066,khac,deepseek-flash
+1092,trần quốc vượng,-0.24343622,43,dia_danh,deepseek-flash
+1093,gần hồ,-0.24342403,199,vi_mo,deepseek-flash
+1094,đường nguyễn phạm,-0.2433055,41,dia_danh,deepseek-flash
+1095,<số> đường bê,-0.24307255,54,vi_mo,deepseek-flash
+1096,vượt,-0.24264234,962,khac,deepseek-flash
+1097,học ubnd,-0.24258988,72,khac,deepseek-flash
+1098,góc <số> đường,0.24258977,267,vi_mo,deepseek-flash
+1099,<số> full đất,-0.24212633,50,khac,deepseek-flash
+1100,tam,-0.24210636,63,khac,deepseek-flash
+1101,cao tầng,0.24193598,1467,cau_truc,deepseek-flash
+1102,xem đất miễn,-0.24168074,89,tiep_thi,deepseek-flash
+1103,đường phạm văn,0.24165706,194,dia_danh,deepseek-flash
+1104,học,-0.24151024,8991,khac,deepseek-flash
+1105,kinh nghĩa,0.24146195,116,dia_danh,deepseek-flash
+1106,đà sơn <số>,-0.2414593,61,dia_danh,deepseek-flash
+1107,sinh sắc,0.24135526,742,khac,deepseek-flash
+1108,ngô quang huy,0.24088353,50,dia_danh,deepseek-flash
+1109,ngô quang,0.24088353,50,dia_danh,deepseek-flash
+1110,ninh hòa vang,-0.24080226,33,dia_danh,deepseek-flash
+1111,hòa ninh hòa,-0.24080226,33,dia_danh,deepseek-flash
+1112,đảo xanh,0.24074398,30,dia_danh,deepseek-flash
+1113,<đv> <số> <đv>,-0.2405451,1278,khac,deepseek-flash
+1114,đất lê,0.2401278,92,dia_danh,deepseek-flash
+1115,nguyễn lâm,-0.2399135,40,dia_danh,deepseek-flash
+1116,nại,0.23980764,420,dia_danh,deepseek-flash
+1117,thuê để,-0.23979175,28,tiep_thi,deepseek-flash
+1118,nguyễn hữu cầu,-0.23965801,47,dia_danh,deepseek-flash
+1119,hữu cầu,-0.23965801,47,dia_danh,deepseek-flash
+1120,tuyến,0.23957004,3245,khac,deepseek-flash
+1121,thự euro village,0.23952667,28,dia_danh,deepseek-flash
+1122,trường học ubnd,-0.2394617,70,vi_mo,deepseek-flash
+1123,nhất của,0.23937389,156,khac,deepseek-flash
+1124,tại đô thị,0.23932444,59,vi_mo,deepseek-flash
+1125,tại đô,0.23932444,59,vi_mo,deepseek-flash
+1126,pháo,0.23868112,834,khac,deepseek-flash
+1127,đầu tư ở,-0.2386551,49,tiep_thi,deepseek-flash
+1128,tư ở,-0.2386551,49,tiep_thi,deepseek-flash
+1129,hệ kim ngân,0.23859249,97,dia_danh,deepseek-flash
+1130,townhouse <số>,0.23828366,55,cau_truc,deepseek-flash
+1131,đông kinh nghĩa,0.23815712,116,dia_danh,deepseek-flash
+1132,<đv> gọi ngay,0.23812014,94,tiep_thi,deepseek-flash
+1133,góc <số> mt,-0.23808476,467,vi_mo,deepseek-flash
+1134,<số> sổ,-0.23793447,1138,phap_ly,deepseek-flash
+1135,huyền,0.23787747,79,dia_danh,deepseek-flash
+1136,<số> liên chiểu,-0.23774947,285,dia_danh,deepseek-flash
+1137,<số> sát mặt,-0.23772188,23,vi_mo,deepseek-flash
+1138,kho xưởng,-0.23769061,110,cau_truc,deepseek-flash
+1139,bằng cho thuê,0.23768109,75,tiep_thi,deepseek-flash
+1140,bán tòa,0.23762377,935,tiep_thi,deepseek-flash
+1141,và <số>,0.237556,1426,khac,deepseek-flash
+1142,vang giá,-0.23754372,31,dia_danh,deepseek-flash
+1143,cư cao cấp,0.23753384,273,vi_mo,deepseek-flash
+1144,mình chính,-0.23753154,20,tiep_thi,deepseek-flash
+1145,thuộc,-0.23728983,1060,khac,deepseek-flash
+1146,biên,0.23728661,694,dia_danh,deepseek-flash
+1147,trần huy,0.23712085,224,dia_danh,deepseek-flash
+1148,còn <số> năm,0.23697375,65,khac,deepseek-flash
+1149,khu phước lý,-0.236933,27,dia_danh,deepseek-flash
+1150,lịch bà,-0.23691386,61,dia_danh,deepseek-flash
+1151,lịch bà nà,-0.23691386,61,dia_danh,deepseek-flash
+1152,du lịch bà,-0.23691386,61,dia_danh,deepseek-flash
+1153,gym,0.2368074,303,khac,deepseek-flash
+1154,cư hoà,-0.23672476,46,dia_danh,deepseek-flash
+1155,kiệt nhựa,0.23625658,123,vi_mo,deepseek-flash
+1156,có hạn,-0.23614766,76,khac,deepseek-flash
+1157,sắt,-0.23614587,71,khac,deepseek-flash
+1158,hoàng minh,-0.236004,42,dia_danh,deepseek-flash
+1159,biển tân,-0.23596048,450,dia_danh,deepseek-flash
+1160,ăn,-0.23594378,960,khac,deepseek-flash
+1161,<số> khu,-0.23584892,3695,khac,deepseek-flash
+1162,cánh,-0.23580377,71,khac,deepseek-flash
+1163,<số> đêm nghỉ,-0.23541161,25,khac,deepseek-flash
+1164,nước,-0.23537892,2162,khac,deepseek-flash
+1165,nắm,-0.23532094,1263,khac,deepseek-flash
+1166,nguyễn sáng,0.2353203,43,dia_danh,deepseek-flash
+1167,ngủ hành sơn,0.23530844,65,dia_danh,deepseek-flash
+1168,ngủ hành,0.23530844,65,dia_danh,deepseek-flash
+1169,tiền đường nguyễn,0.23501942,881,dia_danh,deepseek-flash
+1170,để tư,-0.23490193,76,tiep_thi,deepseek-flash
+1171,để tư vấn,-0.23490193,76,tiep_thi,deepseek-flash
+1172,đoạn gần,0.23480053,154,vi_mo,deepseek-flash
+1173,mặt tiền điện,0.23478083,74,vi_mo,deepseek-flash
+1174,tiền điện biên,0.23478083,74,dia_danh,deepseek-flash
+1175,<số> mặt kiệt,-0.23477028,832,vi_mo,deepseek-flash
+1176,tiền <số> ngõ,-0.23467642,443,vi_mo,deepseek-flash
+1177,lh phone_number hoàng,-0.23459081,60,tiep_thi,deepseek-flash
+1178,thành long,-0.23452473,59,dia_danh,deepseek-flash
+1179,nguyễn thành long,-0.23452473,59,dia_danh,deepseek-flash
+1180,lô đất mặt,0.2342714,1474,vi_mo,deepseek-flash
+1181,đức phone_number,0.23422204,34,tiep_thi,deepseek-flash
+1182,đường dt <số>,-0.23397794,46,vi_mo,deepseek-flash
+1183,trước <số>,-0.2339006,516,vi_mo,deepseek-flash
+1184,tay,-0.23382084,1384,khac,deepseek-flash
+1185,ms nguyên,0.2336065,49,khac,deepseek-flash
+1186,duy nhất còn,0.23344073,87,tiep_thi,deepseek-flash
+1187,yên,-0.23339202,1820,khac,deepseek-flash
+1188,tùng,-0.23324576,709,khac,deepseek-flash
+1189,sầm,0.23319565,7353,khac,deepseek-flash
+1190,bao phí,-0.23315464,26,tiep_thi,deepseek-flash
+1191,<số> <đv> khu,-0.23292445,187,khac,deepseek-flash
+1192,nẵng đối diện,0.2327802,96,vi_mo,deepseek-flash
+1193,ngay khu,-0.2327684,1167,vi_mo,deepseek-flash
+1194,ánh,-0.23274845,896,khac,deepseek-flash
+1195,tây cẩm,-0.23250689,32,dia_danh,deepseek-flash
+1196,thọ tây cẩm,-0.23250689,32,dia_danh,deepseek-flash
+1197,tây cẩm lệ,-0.23250689,32,dia_danh,deepseek-flash
+1198,bạn đã,-0.23235157,34,khac,deepseek-flash
+1199,huỳnh bá chánh,-0.23228773,32,dia_danh,deepseek-flash
+1200,bá chánh,-0.23228773,32,dia_danh,deepseek-flash
+1201,lê thanh,0.23222089,338,dia_danh,deepseek-flash
+1202,vị trí vip,0.23220722,253,vi_mo,deepseek-flash
+1203,hồ bơi,0.2321352,927,cau_truc,deepseek-flash
+1204,võ văn,0.23183623,629,dia_danh,deepseek-flash
+1205,lê văn hưu,0.23175634,97,dia_danh,deepseek-flash
+1206,văn hưu,0.23175634,97,dia_danh,deepseek-flash
+1207,hổ,-0.23172157,257,khac,deepseek-flash
+1208,đường trần phú,0.2314392,23,dia_danh,deepseek-flash
+1209,gần biển nguyễn,-0.23140188,350,dia_danh,deepseek-flash
+1210,cầu hoà xuân,0.23126191,95,dia_danh,deepseek-flash
+1211,khê,0.23123112,8025,dia_danh,deepseek-flash
+1212,đưa đón,-0.23119113,139,khac,deepseek-flash
+1213,ngữ,0.23085034,1047,khac,deepseek-flash
+1214,<số> tại đường,-0.23073694,108,khac,deepseek-flash
+1215,<số> an,0.23072992,268,khac,deepseek-flash
+1216,nghệ,0.23069571,1143,khac,deepseek-flash
+1217,<số> trước sau,0.23068032,42,khac,deepseek-flash
+1218,<số> khu đất,-0.23062043,28,khac,deepseek-flash
+1219,cầu hòa xuân,0.23052782,148,dia_danh,deepseek-flash
+1220,phường phước,0.2304772,215,dia_danh,deepseek-flash
+1221,hoà tiến đà,-0.2303808,20,dia_danh,deepseek-flash
+1222,vào,-0.23017433,6942,khac,deepseek-flash
+1223,vị trí chỉ,0.22994058,52,khac,deepseek-flash
+1224,đông kinh,0.22993766,167,khac,deepseek-flash
+1225,alo zalo,0.22985893,168,tiep_thi,deepseek-flash
+1226,<số> <số> pn,0.22965851,85,cau_truc,deepseek-flash
+1227,sỹ,0.22960542,284,khac,deepseek-flash
+1228,cây lâu,-0.2294648,55,khac,deepseek-flash
+1229,hoà khánh,-0.22938175,507,dia_danh,deepseek-flash
+1230,bán công chứng,-0.22913301,185,phap_ly,deepseek-flash
+1231,đại lộ,0.22908527,298,vi_mo,deepseek-flash
+1232,oto,-0.22903335,1000,vi_mo,deepseek-flash
+1233,toán,0.22902113,553,khac,deepseek-flash
+1234,phố khách,-0.228978,53,cau_truc,deepseek-flash
+1235,bách hoá xanh,-0.22881483,21,dia_danh,deepseek-flash
+1236,bách hoá,-0.22881483,21,dia_danh,deepseek-flash
+1237,hoá xanh,-0.22881483,21,dia_danh,deepseek-flash
+1238,chủ bán cặp,-0.22873716,61,tiep_thi,deepseek-flash
+1239,loseby,0.22861259,100,dia_danh,deepseek-flash
+1240,nhất đà,0.22858998,1040,dia_danh,deepseek-flash
+1241,bích sơn,0.228325,115,dia_danh,deepseek-flash
+1242,nhà mới,0.22828771,952,tinh_trang,deepseek-flash
+1243,p phước,0.22808647,48,dia_danh,deepseek-flash
+1244,biển mỹ khê,0.22800128,5276,dia_danh,deepseek-flash
+1245,tuyến đường,0.22779728,1968,vi_mo,deepseek-flash
+1246,tấn,-0.22777592,480,khac,deepseek-flash
+1247,đa phước,0.22776088,104,dia_danh,deepseek-flash
+1248,đảo nổi,-0.22753415,79,khac,deepseek-flash
+1249,như hổ,-0.22747545,124,khac,deepseek-flash
+1250,lê như hổ,-0.22747545,124,dia_danh,deepseek-flash
+1251,đất <số> lô,0.22731006,111,khac,deepseek-flash
+1252,cao,0.22715816,12371,khac,deepseek-flash
+1253,tắm mân thái,0.22698824,161,dia_danh,deepseek-flash
+1254,cấp <số> đường,0.22689453,167,cau_truc,deepseek-flash
+1255,phạm thận duật,-0.22687356,22,dia_danh,deepseek-flash
+1256,phạm thận,-0.22687356,22,dia_danh,deepseek-flash
+1257,thận duật,-0.22687356,22,dia_danh,deepseek-flash
+1258,nga để,0.22657526,227,khac,deepseek-flash
+1259,tết,0.22654474,174,khac,deepseek-flash
+1260,em học xem,0.22653235,40,khac,deepseek-flash
+1261,bãi tắm mân,0.22631234,161,dia_danh,deepseek-flash
+1262,tắm mân,0.22631234,161,dia_danh,deepseek-flash
+1263,hill,-0.22630608,124,khac,deepseek-flash
+1264,đất miễn,-0.22621176,92,khac,deepseek-flash
+1265,thị <số>,-0.22618556,237,khac,deepseek-flash
+1266,tiền khủng,0.22618107,143,tiep_thi,deepseek-flash
+1267,các,0.2261,7086,khac,deepseek-flash
+1268,bậc,0.22586593,1270,khac,deepseek-flash
+1269,an ngũ,0.22579965,643,dia_danh,deepseek-flash
+1270,an ngũ hành,0.22579965,643,dia_danh,deepseek-flash
+1271,cây lâu năm,-0.22562508,54,khac,deepseek-flash
+1272,hoài thanh,0.2254745,121,dia_danh,deepseek-flash
+1273,công nhân,-0.2252914,89,khac,deepseek-flash
+1274,kỵ,-0.22526267,53,khac,deepseek-flash
+1275,phước <số>,-0.22519211,138,khac,deepseek-flash
+1276,hòa xuân,0.22500144,1554,dia_danh,deepseek-flash
+1277,lô liền,0.22496437,825,cau_truc,deepseek-flash
+1278,trạm y,-0.22495636,85,vi_mo,deepseek-flash
+1279,trạm y tế,-0.22495636,85,vi_mo,deepseek-flash
+1280,đường hàm,0.22477324,25,khac,deepseek-flash
+1281,chuyên nhà,0.2246894,1389,tiep_thi,deepseek-flash
+1282,diện bãi tắm,0.22464646,75,khac,deepseek-flash
+1283,cầu hòa,0.22457926,152,dia_danh,deepseek-flash
+1284,thái,-0.22426234,2304,dia_danh,deepseek-flash
+1285,gà,-0.22405727,76,khac,deepseek-flash
+1286,hills,-0.22397058,144,khac,deepseek-flash
+1287,trần sâm,-0.22349663,64,dia_danh,deepseek-flash
+1288,nhà riêng,-0.22337879,749,cau_truc,deepseek-flash
+1289,văn ngọc,-0.22336897,56,dia_danh,deepseek-flash
+1290,ra biển,0.22335285,3087,vi_mo,deepseek-flash
+1291,được <số>,-0.22334805,350,khac,deepseek-flash
+1292,diện tích đa,-0.22300993,67,khac,deepseek-flash
+1293,tích đa,-0.22300993,67,khac,deepseek-flash
+1294,tích đa dạng,-0.22300993,67,khac,deepseek-flash
+1295,lợi nhuận,-0.22296071,465,tiep_thi,deepseek-flash
+1296,<số> điện,-0.22277462,175,khac,deepseek-flash
+1297,tiền đống,0.22273673,30,dia_danh,deepseek-flash
+1298,mặt tiền đống,0.22273673,30,dia_danh,deepseek-flash
+1299,tiền đống đa,0.22273673,30,dia_danh,deepseek-flash
+1300,mt hà,0.2227284,49,vi_mo,deepseek-flash
+1301,homestay nghỉ dưỡng,-0.22261351,26,cau_truc,deepseek-flash
+1302,villas,-0.22258137,132,cau_truc,deepseek-flash
+1303,biệt,-0.22250278,5039,cau_truc,deepseek-flash
+1304,tổ hợp,0.22239622,548,khac,deepseek-flash
+1305,thám,0.22239396,106,khac,deepseek-flash
+1306,dụng đất,-0.22218633,68,phap_ly,deepseek-flash
+1307,sử dụng đất,-0.22218633,68,phap_ly,deepseek-flash
+1308,homestay nghỉ,-0.22204384,27,cau_truc,deepseek-flash
+1309,cầu hoà,0.22200342,96,dia_danh,deepseek-flash
+1310,pingo,0.22194555,189,dia_danh,deepseek-flash
+1311,chờ,-0.22191466,629,khac,deepseek-flash
+1312,đất cách,-0.22178501,98,vi_mo,deepseek-flash
+1313,nhượng khách sạn,0.22174662,31,cau_truc,deepseek-flash
+1314,nhượng khách,0.22174662,31,cau_truc,deepseek-flash
+1315,chuyển nhượng khách,0.22174662,31,cau_truc,deepseek-flash
+1316,căn nhà,-0.22168641,2029,cau_truc,deepseek-flash
+1317,căn nhà <số>,-0.22157519,606,cau_truc,deepseek-flash
+1318,mỹ an,0.22144587,1695,dia_danh,deepseek-flash
+1319,đường phạm hùng,-0.22139314,45,dia_danh,deepseek-flash
+1320,symphony,0.22135873,245,dia_danh,deepseek-flash
+1321,khu vực đang,-0.22110786,437,khac,deepseek-flash
+1322,vực đang,-0.22110786,437,khac,deepseek-flash
+1323,bên dưới,0.22108395,186,khac,deepseek-flash
+1324,cung đường,0.22100838,218,vi_mo,deepseek-flash
+1325,tuân,-0.22099936,114,khac,deepseek-flash
+1326,nẵng đối,0.22085723,104,dia_danh,deepseek-flash
+1327,đà nẵng đối,0.22085723,104,dia_danh,deepseek-flash
+1328,trên lh,-0.22084701,22,tiep_thi,deepseek-flash
+1329,<số> chỉ <số>,-0.2207564,785,khac,deepseek-flash
+1330,<số> <đv> đồng,-0.22075187,367,khac,deepseek-flash
+1331,<đv> mt hoàng,0.22073281,25,vi_mo,deepseek-flash
+1332,xây nhà vườn,-0.22044295,116,cau_truc,deepseek-flash
+1333,bàn giao,0.22012931,402,tiep_thi,deepseek-flash
+1334,phước lý <số>,-0.21985735,58,dia_danh,deepseek-flash
+1335,<số> <đv> call,0.21980749,81,tiep_thi,deepseek-flash
+1336,khu thương,-0.21972053,583,vi_mo,deepseek-flash
+1337,miễn phí xin,-0.21967593,26,tiep_thi,deepseek-flash
+1338,phí xin,-0.21967593,26,tiep_thi,deepseek-flash
+1339,phí xin cảm,-0.21967593,26,tiep_thi,deepseek-flash
+1340,đường lưu quang,-0.21966133,62,dia_danh,deepseek-flash
+1341,bán đất đường,0.21961883,1386,khac,deepseek-flash
+1342,lê thanh nghị,0.21961208,312,dia_danh,deepseek-flash
+1343,hữu khánh,0.21957894,21,dia_danh,deepseek-flash
+1344,khu euro,0.21956024,52,dia_danh,deepseek-flash
+1345,dòng tiền khủng,0.21945205,109,tiep_thi,deepseek-flash
+1346,<đv> x,-0.21944836,588,khac,deepseek-flash
+1347,vỉa hè,0.21943212,6052,vi_mo,deepseek-flash
+1348,hà chương,0.21941492,59,dia_danh,deepseek-flash
+1349,khách bếp,-0.21928862,1742,cau_truc,deepseek-flash
+1350,đưa,-0.21891712,223,khac,deepseek-flash
+1351,khu du,-0.21888603,1442,khac,deepseek-flash
+1352,cấp <số>,-0.21887562,2736,cau_truc,deepseek-flash
+1353,khái đông <số>,-0.21886599,20,dia_danh,deepseek-flash
+1354,tôn hải,-0.21873777,44,dia_danh,deepseek-flash
+1355,phone_number em nhật,0.21871653,30,tiep_thi,deepseek-flash
+1356,bạch,0.21871191,911,khac,deepseek-flash
+1357,hỗ trợ tư,0.21863309,481,tiep_thi,deepseek-flash
+1358,sâm,-0.21858446,96,khac,deepseek-flash
+1359,chuyển nhượng tòa,0.21847971,33,cau_truc,deepseek-flash
+1360,hiyori,0.21844637,51,dia_danh,deepseek-flash
+1361,đăng chơn,-0.21838719,253,dia_danh,deepseek-flash
+1362,trâm chuyên,0.21837758,402,tiep_thi,deepseek-flash
+1363,trâm chuyên nhà,0.21837758,402,tiep_thi,deepseek-flash
+1364,phố khách sạn,-0.21822537,44,cau_truc,deepseek-flash
+1365,sun cosmo residence,0.21820551,63,dia_danh,deepseek-flash
+1366,nhượng tòa,0.21802816,34,cau_truc,deepseek-flash
+1367,quân,-0.21799895,481,khac,deepseek-flash
+1368,<số> ngay,-0.21787584,1429,khac,deepseek-flash
+1369,<số> hạ,-0.21777412,188,khac,deepseek-flash
+1370,thạc,0.21764652,84,khac,deepseek-flash
+1371,đường nhựa <số>,-0.21756375,440,vi_mo,deepseek-flash
+1372,đạo <số>,0.2175541,79,khac,deepseek-flash
+1373,penhouse,0.21736412,61,cau_truc,deepseek-flash
+1374,tiền nguyễn tất,0.21730779,150,dia_danh,deepseek-flash
+1375,đường an thượng,0.21728846,390,dia_danh,deepseek-flash
+1376,phước ninh hải,0.21723275,45,dia_danh,deepseek-flash
+1377,<số> trong,-0.21720989,361,khac,deepseek-flash
+1378,kim,0.21716338,1696,khac,deepseek-flash
+1379,sinh viên,-0.2171592,358,khac,deepseek-flash
+1380,kim ngân để,0.21714027,119,dia_danh,deepseek-flash
+1381,lô liền kề,0.2171315,810,cau_truc,deepseek-flash
+1382,đường thăng long,0.21712631,149,dia_danh,deepseek-flash
+1383,đường thăng,0.21712631,149,dia_danh,deepseek-flash
+1384,thác,0.21699737,4310,khac,deepseek-flash
+1385,nắm chính chủ,-0.21698818,176,tiep_thi,deepseek-flash
+1386,nắm chính,-0.21698818,176,tiep_thi,deepseek-flash
+1387,tiền châu,0.21693319,44,dia_danh,deepseek-flash
+1388,chiêm,-0.21692447,37,khac,deepseek-flash
+1389,tập trung,0.21691038,2010,khac,deepseek-flash
+1390,đất là,-0.2168216,96,khac,deepseek-flash
+1391,lê như,-0.2166487,125,dia_danh,deepseek-flash
+1392,cường bắc,0.21663554,557,dia_danh,deepseek-flash
+1393,và cách,-0.21655676,73,khac,deepseek-flash
+1394,kiệt điện biên,-0.21653381,71,dia_danh,deepseek-flash
+1395,kiệt điện,-0.21653381,71,dia_danh,deepseek-flash
+1396,pháp lý đầy,0.2165335,3697,phap_ly,deepseek-flash
+1397,<số> phone_number,-0.21652532,80,tiep_thi,deepseek-flash
+1398,hệ em đức,0.21642472,28,tiep_thi,deepseek-flash
+1399,tại đà nẵng,0.21633019,900,dia_danh,deepseek-flash
+1400,bùi bỉnh,-0.21611828,71,dia_danh,deepseek-flash
+1401,hòa khương hòa,-0.2160824,22,dia_danh,deepseek-flash
+1402,ngay nguyễn,-0.21603975,178,dia_danh,deepseek-flash
+1403,chủ tự,0.21568424,80,tiep_thi,deepseek-flash
+1404,eco charm đà,-0.21555448,24,dia_danh,deepseek-flash
+1405,charm đà,-0.21555448,24,dia_danh,deepseek-flash
+1406,charm đà nẵng,-0.21555448,24,dia_danh,deepseek-flash
+1407,bùi tấn diên,-0.21552618,56,dia_danh,deepseek-flash
+1408,tấn diên,-0.21552618,56,dia_danh,deepseek-flash
+1409,cặp đất mặt,-0.21545245,266,cau_truc,deepseek-flash
+1410,lưu quang,-0.21543919,174,dia_danh,deepseek-flash
+1411,tl,0.21533056,4435,khac,deepseek-flash
+1412,hồ nghinh <số>,0.21529001,107,dia_danh,deepseek-flash
+1413,nghinh <số>,0.21529001,107,dia_danh,deepseek-flash
+1414,kiệt <số> ô,0.21518551,172,vi_mo,deepseek-flash
+1415,lại,0.21514277,3779,khac,deepseek-flash
+1416,shophouse khối,-0.21511103,233,cau_truc,deepseek-flash
+1417,shophouse khối đế,-0.21511103,233,cau_truc,deepseek-flash
+1418,tiện gần biển,0.21499737,24,vi_mo,deepseek-flash
+1419,đường nguyễn phước,0.21487944,138,dia_danh,deepseek-flash
+1420,kiệt lê,-0.21483943,135,dia_danh,deepseek-flash
+1421,vỉa,0.21476372,6097,vi_mo,deepseek-flash
+1422,tiền điện,0.21474417,84,khac,deepseek-flash
+1423,nghinh nối dài,-0.2146776,26,dia_danh,deepseek-flash
+1424,trịnh,-0.21448669,57,dia_danh,deepseek-flash
+1425,lộc,-0.21440105,1633,khac,deepseek-flash
+1426,dài <số> giá,0.21424198,73,cau_truc,deepseek-flash
+1427,tâm tiện,0.2140337,192,vi_mo,deepseek-flash
+1428,có sổ,-0.21400541,225,phap_ly,deepseek-flash
+1429,đường chính,-0.21399365,1585,vi_mo,deepseek-flash
+1430,mt đỗ,0.21389942,40,vi_mo,deepseek-flash
+1431,khái đông,-0.21386728,21,dia_danh,deepseek-flash
+1432,nội,0.21385784,5936,khac,deepseek-flash
+1433,tiền ngô thì,0.21371834,30,dia_danh,deepseek-flash
+1434,ra đường,-0.2137139,447,vi_mo,deepseek-flash
+1435,tràm,-0.21365485,277,dia_danh,deepseek-flash
+1436,di,-0.21362308,2712,khac,deepseek-flash
+1437,kề,-0.21346669,2526,vi_mo,deepseek-flash
+1438,ninh <số>,-0.21344851,124,khac,deepseek-flash
+1439,trị thương,0.21344277,73,tiep_thi,deepseek-flash
+1440,giá trị thương,0.21344277,73,tiep_thi,deepseek-flash
+1441,kỳ đắc,0.21343099,88,tiep_thi,deepseek-flash
+1442,bớt,-0.21342364,1011,tiep_thi,deepseek-flash
+1443,huỳnh bá,-0.2133148,33,dia_danh,deepseek-flash
+1444,kiệt ô tô,0.21319269,1953,vi_mo,deepseek-flash
+1445,phường an hải,0.21318787,351,dia_danh,deepseek-flash
+1446,mt <số> <số>,-0.21316803,33,vi_mo,deepseek-flash
+1447,đà năng,0.2131205,34,dia_danh,deepseek-flash
+1448,sát võ nguyên,0.21300828,79,dia_danh,deepseek-flash
+1449,nẵng chỉ <số>,-0.21290988,308,khac,deepseek-flash
+1450,rộng thoáng,-0.21290116,505,vi_mo,deepseek-flash
+1451,hd,0.21281128,38,khac,deepseek-flash
+1452,hè <số> thông,-0.2128039,126,vi_mo,deepseek-flash
+1453,chương lê để,-0.21278812,25,dia_danh,deepseek-flash
+1454,lê để được,-0.21278812,25,dia_danh,deepseek-flash
+1455,căn góc,0.21255869,368,vi_mo,deepseek-flash
+1456,võ văn kiệt,0.21250565,576,dia_danh,deepseek-flash
+1457,cực kỳ đắc,0.21245022,87,tiep_thi,deepseek-flash
+1458,nghệ cao,-0.21240212,247,dia_danh,deepseek-flash
+1459,công nghệ cao,-0.21240212,247,dia_danh,deepseek-flash
+1460,biên phủ,0.21235396,563,dia_danh,deepseek-flash
+1461,uyên,-0.21233243,324,khac,deepseek-flash
+1462,gần cảng,-0.21229412,78,vi_mo,deepseek-flash
+1463,<số> tầng đường,0.21228078,1465,cau_truc,deepseek-flash
+1464,thông suốt,0.21226901,139,vi_mo,deepseek-flash
+1465,bao,-0.21225788,1690,khac,deepseek-flash
+1466,hồ nghinh nối,-0.21221949,26,dia_danh,deepseek-flash
+1467,nghinh nối,-0.21221949,26,dia_danh,deepseek-flash
+1468,hầm để xe,0.21219312,75,cau_truc,deepseek-flash
+1469,siêu vip,0.21216823,400,tiep_thi,deepseek-flash
+1470,<số> hầm,0.21212247,185,cau_truc,deepseek-flash
+1471,quang linh,-0.21211524,78,dia_danh,deepseek-flash
+1472,đường ôtô,-0.21205683,35,vi_mo,deepseek-flash
+1473,<số> đất nền,0.21205212,361,cau_truc,deepseek-flash
+1474,lê quảng chí,0.21199265,178,dia_danh,deepseek-flash
+1475,quảng chí,0.21199265,178,dia_danh,deepseek-flash
+1476,trẻ,-0.21196784,690,khac,deepseek-flash
+1477,năm mặt tiền,-0.21196754,31,vi_mo,deepseek-flash
+1478,năm mặt,-0.21196754,31,vi_mo,deepseek-flash
+1479,nước đầy,-0.21194655,63,khac,deepseek-flash
+1480,biển <số> tiện,-0.21186821,34,vi_mo,deepseek-flash
+1481,hòa phong,-0.2117681,45,dia_danh,deepseek-flash
+1482,dt khủng <số>,-0.21161917,146,cau_truc,deepseek-flash
+1483,bán toà,0.21156304,473,cau_truc,deepseek-flash
+1484,phong cách,0.21151887,450,khac,deepseek-flash
+1485,nhà <số> mê,0.21149819,198,cau_truc,deepseek-flash
+1486,tủ lạnh,0.2114264,908,tinh_trang,deepseek-flash
+1487,đầu tư,-0.2113253,12695,tiep_thi,deepseek-flash
+1488,giá đầu tư,-0.21132083,865,tiep_thi,deepseek-flash
+1489,nghĩa thục,0.2112699,114,dia_danh,deepseek-flash
+1490,kinh nghĩa thục,0.2112699,114,dia_danh,deepseek-flash
+1491,suốt,0.21125348,327,vi_mo,deepseek-flash
+1492,đạo view sông,0.21117066,35,vi_mo,deepseek-flash
+1493,kỳ đắc địa,0.21100175,87,tiep_thi,deepseek-flash
+1494,phước mỹ sơn,0.21096839,432,dia_danh,deepseek-flash
+1495,lý thánh,0.21094853,92,dia_danh,deepseek-flash
+1496,lê để,-0.21094629,31,dia_danh,deepseek-flash
+1497,khê <số> cách,-0.21076232,58,vi_mo,deepseek-flash
+1498,máy,0.21075507,2272,khac,deepseek-flash
+1499,tòa văn,0.21046817,121,cau_truc,deepseek-flash
+1500,lô <số> dt,-0.21027894,21,cau_truc,deepseek-flash
+1501,hoà xuân cẩm,0.21018653,126,dia_danh,deepseek-flash
+1502,phủ,0.21013324,650,khac,deepseek-flash
+1503,với nhà,-0.21007337,60,khac,deepseek-flash
+1504,thẳng ra,0.2099967,575,khac,deepseek-flash
+1505,mạnh trinh,0.20998605,104,dia_danh,deepseek-flash
+1506,trà,0.20995182,7694,khac,deepseek-flash
+1507,cho kinh,0.2099012,694,khac,deepseek-flash
+1508,mai đăng chơn,-0.20989987,252,dia_danh,deepseek-flash
+1509,mai đăng,-0.20989987,252,dia_danh,deepseek-flash
+1510,nẵng giá cực,-0.20974602,112,khac,deepseek-flash
+1511,thục,0.20967786,132,khac,deepseek-flash
+1512,đất góc <số>,0.20960967,257,cau_truc,deepseek-flash
+1513,ori,-0.2095406,360,khac,deepseek-flash
+1514,tiền đường đỗ,0.20953596,81,vi_mo,deepseek-flash
+1515,nguyễn trực,0.20951886,59,dia_danh,deepseek-flash
+1516,hướng nam đường,0.20949104,202,vi_mo,deepseek-flash
+1517,tốt cho,-0.20943108,879,khac,deepseek-flash
+1518,cao đà nẵng,-0.20941822,27,khac,deepseek-flash
+1519,cao đà,-0.20941822,27,khac,deepseek-flash
+1520,view đẹp,-0.20938419,296,vi_mo,deepseek-flash
+1521,kiệt ô,0.20935485,1953,vi_mo,deepseek-flash
+1522,hai mặt tiền,0.20935334,320,vi_mo,deepseek-flash
+1523,lô đất nguyễn,0.20923667,66,dia_danh,deepseek-flash
+1524,<đv> call,0.20916845,83,khac,deepseek-flash
+1525,cư đường <số>,-0.20916212,25,vi_mo,deepseek-flash
+1526,mắt <số>,-0.20907009,23,khac,deepseek-flash
+1527,tại trung tâm,0.20905371,433,vi_mo,deepseek-flash
+1528,mua bán công,-0.20901772,116,vi_mo,deepseek-flash
+1529,biển hàng,-0.2088976,31,khac,deepseek-flash
+1530,<đv> <số> pháp,-0.20887496,119,phap_ly,deepseek-flash
+1531,đất ở hoàn,-0.20875289,49,khac,deepseek-flash
+1532,văn hiến,-0.20868091,454,dia_danh,deepseek-flash
+1533,hồ nghinh nguyễn,0.20862636,22,dia_danh,deepseek-flash
+1534,nghinh nguyễn,0.20862636,22,dia_danh,deepseek-flash
+1535,trọ <số>,-0.20855156,336,cau_truc,deepseek-flash
+1536,<số> căn hộ,0.20829412,1242,cau_truc,deepseek-flash
+1537,trí đẹp mặt,-0.20828156,85,vi_mo,deepseek-flash
+1538,mình,-0.20821992,329,khac,deepseek-flash
+1539,mặt tiền <số>,-0.20809354,3839,vi_mo,deepseek-flash
+1540,ninh hải,0.20806497,46,dia_danh,deepseek-flash
+1541,ninh hải châu,0.20806497,46,dia_danh,deepseek-flash
+1542,ngay khu vực,0.20799944,184,vi_mo,deepseek-flash
+1543,ở tại,0.20796634,70,khac,deepseek-flash
+1544,lỗ,-0.20795536,129,tiep_thi,deepseek-flash
+1545,nhà xưởng,-0.20777549,40,cau_truc,deepseek-flash
+1546,biển võ,0.20777363,209,dia_danh,deepseek-flash
+1547,bình minh,0.20752153,75,dia_danh,deepseek-flash
+1548,cho,-0.20749125,19065,khac,deepseek-flash
+1549,<số> <số> đường,-0.20746379,1097,vi_mo,deepseek-flash
+1550,nhỏ hoặc,-0.2074172,114,khac,deepseek-flash
+1551,tôi cần bán,-0.20736481,142,tiep_thi,deepseek-flash
+1552,đấu,-0.20735791,196,khac,deepseek-flash
+1553,giao dịch,0.2073312,2995,tiep_thi,deepseek-flash
+1554,chất,-0.20727786,876,khac,deepseek-flash
+1555,phạm hữu,0.20723401,69,dia_danh,deepseek-flash
+1556,lan,0.20719367,847,khac,deepseek-flash
+1557,kd,0.20710556,449,vi_mo,deepseek-flash
+1558,giáng <số>,-0.20701683,43,dia_danh,deepseek-flash
+1559,ocean,-0.20698345,55,dia_danh,deepseek-flash
+1560,kiệt xe máy,-0.20684788,39,vi_mo,deepseek-flash
+1561,hiệu diện,-0.20677806,21,vi_mo,deepseek-flash
+1562,hiệu diện tích,-0.20677806,21,khac,deepseek-flash
+1563,đường lưu,-0.20673189,98,dia_danh,deepseek-flash
+1564,nhà thờ,-0.20669074,20,khac,deepseek-flash
+1565,cosmo residence,0.20667598,65,dia_danh,deepseek-flash
+1566,<số> ngang <số>,0.20667523,16722,cau_truc,deepseek-flash
+1567,ngân để,0.20665775,132,khac,deepseek-flash
+1568,hộ an thượng,0.20665503,54,dia_danh,deepseek-flash
+1569,call sang,0.20661415,84,tiep_thi,deepseek-flash
+1570,call sang anh,0.20661415,84,tiep_thi,deepseek-flash
+1571,dtsd <số>,0.20646483,622,cau_truc,deepseek-flash
+1572,tích <số> vị,-0.20644939,180,khac,deepseek-flash
+1573,an ngãi,-0.2062454,28,dia_danh,deepseek-flash
+1574,lê đình kỵ,-0.2061903,46,dia_danh,deepseek-flash
+1575,đình kỵ,-0.2061903,46,dia_danh,deepseek-flash
+1576,tích <số> ngang,0.20619029,9640,cau_truc,deepseek-flash
+1577,văn kiệt,0.20616192,577,dia_danh,deepseek-flash
+1578,chợ túy,-0.20608863,41,dia_danh,deepseek-flash
+1579,chợ túy loan,-0.20608863,41,dia_danh,deepseek-flash
+1580,song,-0.20599541,1254,khac,deepseek-flash
+1581,tại vị,0.20581657,300,khac,deepseek-flash
+1582,tại vị trí,0.20581657,300,vi_mo,deepseek-flash
+1583,lệ trạch <số>,-0.20580482,20,dia_danh,deepseek-flash
+1584,đỏ từng,-0.20564602,81,phap_ly,deepseek-flash
+1585,<số> không,-0.20553349,410,khac,deepseek-flash
+1586,tiền trương định,0.20542197,23,dia_danh,deepseek-flash
+1587,chủ bán,-0.2054023,1735,tiep_thi,deepseek-flash
+1588,sa phường,0.205356,42,khac,deepseek-flash
+1589,tiền dương đình,0.20535094,78,dia_danh,deepseek-flash
+1590,ở hoàn toàn,-0.20533071,50,khac,deepseek-flash
+1591,kênh,-0.20529196,163,khac,deepseek-flash
+1592,lê văn quý,0.20528243,53,dia_danh,deepseek-flash
+1593,văn quý,0.20528243,53,dia_danh,deepseek-flash
+1594,nhà trọ cho,-0.20527983,41,cau_truc,deepseek-flash
+1595,nhơn hòa,-0.2052591,64,dia_danh,deepseek-flash
+1596,<số> xây khách,-0.20525798,32,cau_truc,deepseek-flash
+1597,bậc nhất đà,0.20525315,534,khac,deepseek-flash
+1598,biệt thự biển,-0.20520754,121,cau_truc,deepseek-flash
+1599,thuận tiện sinh,-0.205204,110,khac,deepseek-flash
+1600,trí chỉ,0.2050934,58,khac,deepseek-flash
+1601,gần khu du,-0.20502184,83,khac,deepseek-flash
+1602,sa view biển,0.2050167,23,vi_mo,deepseek-flash
+1603,gần chợ lệ,-0.20500793,36,dia_danh,deepseek-flash
+1604,ai có,-0.20500016,46,khac,deepseek-flash
+1605,gặp em học,0.20499578,40,khac,deepseek-flash
+1606,hướng bắc công,-0.20490745,35,khac,deepseek-flash
+1607,ngay trục,-0.20488751,453,vi_mo,deepseek-flash
+1608,nhữ,-0.20486853,74,khac,deepseek-flash
+1609,lý thánh tông,0.20483683,92,dia_danh,deepseek-flash
+1610,tầng <số> hầm,0.20475733,70,cau_truc,deepseek-flash
+1611,tiền trước,0.2047523,429,khac,deepseek-flash
+1612,công viên apec,0.20465553,171,dia_danh,deepseek-flash
+1613,<số> hòa ninh,-0.2046276,28,dia_danh,deepseek-flash
+1614,để vận,-0.2046267,22,khac,deepseek-flash
+1615,để vận hành,-0.2046267,22,khac,deepseek-flash
+1616,gần phố,-0.20462489,159,vi_mo,deepseek-flash
+1617,án gami eco,-0.2045163,44,dia_danh,deepseek-flash
+1618,thự biển,-0.2044149,122,khac,deepseek-flash
+1619,nam hoà,-0.20440187,189,dia_danh,deepseek-flash
+1620,vị trí siêu,0.20436086,835,vi_mo,deepseek-flash
+1621,đường hoàng,0.20435897,793,dia_danh,deepseek-flash
+1622,<số> <số> sổ,0.20432548,136,khac,deepseek-flash
+1623,<số> kiên cố,-0.20429045,124,khac,deepseek-flash
+1624,góc hồ nghinh,0.20428641,26,dia_danh,deepseek-flash
+1625,lĩnh,-0.20426142,150,khac,deepseek-flash
+1626,như xương,-0.20423414,67,dia_danh,deepseek-flash
+1627,phạm như xương,-0.20423414,67,dia_danh,deepseek-flash
+1628,đường minh,0.2042323,165,dia_danh,deepseek-flash
+1629,hệ ngay mr,0.20421271,216,khac,deepseek-flash
+1630,<đv> mt lê,-0.20396897,40,dia_danh,deepseek-flash
+1631,nút giao,-0.20391537,55,vi_mo,deepseek-flash
+1632,tôn thất,0.20389104,122,dia_danh,deepseek-flash
+1633,đường phan tứ,0.2038857,61,dia_danh,deepseek-flash
+1634,monarchy,0.20387046,53,dia_danh,deepseek-flash
+1635,đường lâm hoành,0.20378694,32,dia_danh,deepseek-flash
+1636,ủy,-0.2037501,130,khac,deepseek-flash
+1637,vip <số>,0.20369455,104,khac,deepseek-flash
+1638,đường võ nguyên,0.20368762,270,dia_danh,deepseek-flash
+1639,zalo,-0.20364958,4673,tiep_thi,deepseek-flash
+1640,bá,0.20357446,872,khac,deepseek-flash
+1641,giá bán chính,0.20347553,144,tiep_thi,deepseek-flash
+1642,chị muốn sở,-0.20345756,27,khac,deepseek-flash
+1643,lâm <số>,-0.20323043,27,khac,deepseek-flash
+1644,đất trục chính,-0.20318054,25,vi_mo,deepseek-flash
+1645,đường song hào,0.20314896,42,dia_danh,deepseek-flash
+1646,khí hậu mát,-0.2031253,114,khac,deepseek-flash
+1647,trung lập,-0.2029749,245,dia_danh,deepseek-flash
+1648,lô góc ngã,0.20294917,139,vi_mo,deepseek-flash
+1649,thông diện,-0.20289993,31,vi_mo,deepseek-flash
+1650,gặp mr,-0.20289327,50,tiep_thi,deepseek-flash
+1651,hoạch đường,-0.20288743,26,phap_ly,deepseek-flash
+1652,quy hoạch đường,-0.20288743,26,phap_ly,deepseek-flash
+1653,nhanh đất,-0.20277481,110,tiep_thi,deepseek-flash
+1654,nhập <số> <đv>,-0.20277184,213,khac,deepseek-flash
+1655,hàm trung,-0.20276949,25,khac,deepseek-flash
+1656,đông hải <số>,-0.20262894,136,dia_danh,deepseek-flash
+1657,đinh thị,0.20256872,47,dia_danh,deepseek-flash
+1658,sát trường,-0.20256814,178,vi_mo,deepseek-flash
+1659,nhất khu vực,-0.20251708,725,vi_mo,deepseek-flash
+1660,lh ngay,0.20250939,143,tiep_thi,deepseek-flash
+1661,hậu mát mẻ,-0.202382,113,vi_mo,deepseek-flash
+1662,lan hoà,0.20229505,22,dia_danh,deepseek-flash
+1663,<số> hướng tb,-0.20219809,43,cau_truc,deepseek-flash
+1664,tại mỹ,0.202184,36,dia_danh,deepseek-flash
+1665,toilet tầng,0.20215078,34,cau_truc,deepseek-flash
+1666,nam <số>,0.2020619,345,khac,deepseek-flash
+1667,cho kinh doanh,0.2019978,683,vi_mo,deepseek-flash
+1668,đường bình kỳ,-0.20198217,33,dia_danh,deepseek-flash
+1669,điện biên phủ,0.20191377,562,dia_danh,deepseek-flash
+1670,giá chào bán,0.20186974,341,tiep_thi,deepseek-flash
+1671,dưỡng diện,-0.20182759,42,khac,deepseek-flash
+1672,dưỡng diện tích,-0.20182759,42,khac,deepseek-flash
+1673,quang huy,0.20182736,76,dia_danh,deepseek-flash
+1674,có kiệt,0.2017821,110,vi_mo,deepseek-flash
+1675,lượng có,-0.20172358,86,khac,deepseek-flash
+1676,hè <số> dt,-0.2016789,100,khac,deepseek-flash
+1677,vị trí giao,-0.20165478,39,vi_mo,deepseek-flash
+1678,bùi tấn,-0.20158628,61,dia_danh,deepseek-flash
+1679,thượng ngũ,0.20151162,90,dia_danh,deepseek-flash
+1680,an thượng ngũ,0.20151162,90,dia_danh,deepseek-flash
+1681,thượng ngũ hành,0.20151162,90,dia_danh,deepseek-flash
+1682,kiệt <số> trường,-0.2013473,30,vi_mo,deepseek-flash
+1683,bds trên,-0.20129772,24,khac,deepseek-flash
+1684,phú lộc,0.20108412,149,dia_danh,deepseek-flash
+1685,em đức,0.20097633,50,khac,deepseek-flash
+1686,đồng,0.20097317,3816,khac,deepseek-flash
+1687,dành cho khách,-0.20085645,62,tiep_thi,deepseek-flash
+1688,huy để,0.2008226,214,khac,deepseek-flash
+1689,phí sang,-0.2007666,24,khac,deepseek-flash
+1690,chọn lô,-0.20075148,31,khac,deepseek-flash
+1691,tách,-0.20073324,419,khac,deepseek-flash
+1692,tiền <số> nở,-0.20062253,124,cau_truc,deepseek-flash
+1693,phù hợp cho,-0.20060386,2396,khac,deepseek-flash
+1694,lô nguyễn,0.20051491,97,dia_danh,deepseek-flash
+1695,diện bãi,0.20045614,91,khac,deepseek-flash
+1696,ninh hòa,-0.20045215,52,dia_danh,deepseek-flash
+1697,hoa view,-0.20045106,20,vi_mo,deepseek-flash
+1698,pháo hoa view,-0.20045106,20,vi_mo,deepseek-flash
+1699,nối dài diện,-0.2004345,23,khac,deepseek-flash
+1700,lô đất tặng,0.2004269,100,khac,deepseek-flash
+1701,thông <số>,-0.20036605,305,vi_mo,deepseek-flash
+1702,thanh nghị,0.20035732,316,dia_danh,deepseek-flash
+1703,hữu cơ,-0.2001854,24,khac,deepseek-flash
+1704,trứ,0.2001512,346,khac,deepseek-flash
+1705,lõi phố,0.20011638,126,vi_mo,deepseek-flash
+1706,lên tới <số>,0.20006236,184,khac,deepseek-flash
+1707,thứ,0.20004335,1213,khac,deepseek-flash
+1708,tại thành phố,0.20003004,51,khac,deepseek-flash
+1709,bỉnh,-0.1998375,114,dia_danh,deepseek-flash
+1710,mặt tiền giá,-0.1998163,77,vi_mo,deepseek-flash
+1711,khách quốc tế,0.19963282,247,khac,deepseek-flash
+1712,khách quốc,0.19963282,247,khac,deepseek-flash
+1713,đường thông,-0.1996141,1193,vi_mo,deepseek-flash
+1714,siêu vị trí,0.19939025,79,vi_mo,deepseek-flash
+1715,siêu vị,0.19939025,79,vi_mo,deepseek-flash
+1716,đối diện,0.19927442,2843,vi_mo,deepseek-flash
+1717,doanh đường vào,0.19922382,178,vi_mo,deepseek-flash
+1718,bình kỳ <số>,-0.19905812,39,dia_danh,deepseek-flash
+1719,nguyễn phạm,-0.19902447,67,dia_danh,deepseek-flash
+1720,chuyển nhượng,0.19901568,794,phap_ly,deepseek-flash
+1721,góc ngang,-0.19900727,23,cau_truc,deepseek-flash
+1722,điện nước đầy,-0.19899943,56,tinh_trang,deepseek-flash
+1723,<số> mai đăng,-0.19899811,31,dia_danh,deepseek-flash
+1724,doanh dt <số>,0.19895504,58,khac,deepseek-flash
+1725,hậu mát,-0.19891055,116,cau_truc,deepseek-flash
+1726,tiền đường phan,0.19884658,155,dia_danh,deepseek-flash
+1727,trồng cây lâu,-0.1988432,46,khac,deepseek-flash
+1728,thuê lại,0.1987471,148,tinh_trang,deepseek-flash
+1729,x <số> đường,-0.19843599,279,vi_mo,deepseek-flash
+1730,cho một,-0.19826359,210,khac,deepseek-flash
+1731,thự vinpearl đà,-0.19821005,22,dia_danh,deepseek-flash
+1732,<số> tòa,-0.19817337,606,cau_truc,deepseek-flash
+1733,lên tới,0.19813554,204,khac,deepseek-flash
+1734,lê văn hiến,-0.1981294,445,dia_danh,deepseek-flash
+1735,đại,-0.19798486,6722,khac,deepseek-flash
+1736,đất và,-0.19783223,1775,khac,deepseek-flash
+1737,hòa minh liên,0.19783041,563,dia_danh,deepseek-flash
+1738,thực,-0.19777387,3073,khac,deepseek-flash
+1739,tiền nguyễn sinh,0.19774003,43,dia_danh,deepseek-flash
+1740,huyền ca,0.19771522,26,dia_danh,deepseek-flash
+1741,<số> xã hòa,-0.1976938,104,dia_danh,deepseek-flash
+1742,nẵng downtown,0.19768633,81,dia_danh,deepseek-flash
+1743,đường trần sâm,-0.197645,35,dia_danh,deepseek-flash
+1744,trí kim cương,0.19763225,573,vi_mo,deepseek-flash
+1745,hệ quỳnh,0.19762047,122,dia_danh,deepseek-flash
+1746,liên hệ quỳnh,0.19762047,122,tiep_thi,deepseek-flash
+1747,tiền quốc,-0.19761176,40,dia_danh,deepseek-flash
+1748,ngay làng,-0.19757882,89,vi_mo,deepseek-flash
+1749,hùng vương,0.19756313,132,dia_danh,deepseek-flash
+1750,đàm thanh <số>,-0.19756003,33,dia_danh,deepseek-flash
+1751,mỹ sơn trà,0.19741337,433,dia_danh,deepseek-flash
+1752,phùng,0.19735083,200,dia_danh,deepseek-flash
+1753,mỹ sơn,0.19732183,443,dia_danh,deepseek-flash
+1754,<số> giao thông,-0.19720365,241,vi_mo,deepseek-flash
+1755,điều hòa,0.19717526,830,tinh_trang,deepseek-flash
+1756,futa,0.19712164,83,khac,deepseek-flash
+1757,đường lê như,-0.1971025,65,dia_danh,deepseek-flash
+1758,phan tòng,-0.19697723,83,dia_danh,deepseek-flash
+1759,tòng,-0.19697723,83,dia_danh,deepseek-flash
+1760,kiệt ngô,-0.19685733,69,vi_mo,deepseek-flash
+1761,phút cách,-0.19674622,47,vi_mo,deepseek-flash
+1762,ngay mr,0.19669065,260,khac,deepseek-flash
+1763,thông diện tích,-0.19659059,30,khac,deepseek-flash
+1764,hòa vang giá,-0.19654627,23,dia_danh,deepseek-flash
+1765,căn mặt,0.19654107,47,vi_mo,deepseek-flash
+1766,cách trường học,0.19649369,208,vi_mo,deepseek-flash
+1767,hay xây dựng,0.19648015,69,khac,deepseek-flash
+1768,hút,0.19643442,595,khac,deepseek-flash
+1769,mặt tiền trước,0.19642365,423,vi_mo,deepseek-flash
+1770,tiền nguyễn hữu,0.19640182,113,dia_danh,deepseek-flash
+1771,gần mặt,-0.19639997,69,vi_mo,deepseek-flash
+1772,hệ quỳnh nga,0.19639863,121,dia_danh,deepseek-flash
+1773,sát biển,0.19628692,2507,vi_mo,deepseek-flash
+1774,đông <số> ngũ,0.19627988,80,khac,deepseek-flash
+1775,<số> lòng,0.19627471,52,khac,deepseek-flash
+1776,cửa sổ,0.19627194,143,cau_truc,deepseek-flash
+1777,tòa văn phòng,0.19627118,118,cau_truc,deepseek-flash
+1778,<số> sổ sẵn,-0.19620657,75,phap_ly,deepseek-flash
+1779,trạch <số>,-0.19619653,35,khac,deepseek-flash
+1780,hạn giá,0.19615342,144,khac,deepseek-flash
+1781,đường nguyễn lương,-0.19614998,119,dia_danh,deepseek-flash
+1782,nghĩa chỉ <số>,-0.19604953,29,khac,deepseek-flash
+1783,nghỉ dưỡng diện,-0.19602369,40,khac,deepseek-flash
+1784,kẹp công viên,-0.19599396,49,vi_mo,deepseek-flash
+1785,thuê <số> <đv>,0.19598407,1362,tinh_trang,deepseek-flash
+1786,chọn vị trí,-0.1959775,54,vi_mo,deepseek-flash
+1787,chọn vị,-0.1959775,54,vi_mo,deepseek-flash
+1788,đường nguyễn chí,0.19591248,24,dia_danh,deepseek-flash
+1789,<số> mt,0.19590867,1427,vi_mo,deepseek-flash
+1790,lô đất nền,-0.19588035,160,cau_truc,deepseek-flash
+1791,ngân để xem,0.19587968,113,tiep_thi,deepseek-flash
+1792,tiền trần hưng,0.19585578,153,dia_danh,deepseek-flash
+1793,<số> rẻ,-0.19575244,185,tiep_thi,deepseek-flash
+1794,đất <số> mt,0.19573419,186,vi_mo,deepseek-flash
+1795,cấp,0.195719,8238,cau_truc,deepseek-flash
+1796,tiền trục chính,-0.1955984,41,vi_mo,deepseek-flash
+1797,hộ an,0.19556484,60,dia_danh,deepseek-flash
+1798,<số> hòa cường,0.19553429,80,dia_danh,deepseek-flash
+1799,biển mỹ,0.19548596,5353,dia_danh,deepseek-flash
+1800,làn,0.19542073,386,khac,deepseek-flash
+1801,sổ đỏ từng,-0.19539382,80,phap_ly,deepseek-flash
+1802,tmtd,-0.1953335,22,vi_mo,deepseek-flash
+1803,đất đường phan,-0.1952026,57,dia_danh,deepseek-flash
+1804,trí kim,0.1949924,575,dia_danh,deepseek-flash
+1805,hữu kính,0.19494705,56,dia_danh,deepseek-flash
+1806,phạm hữu kính,0.19494705,56,dia_danh,deepseek-flash
+1807,biển <số> giá,0.19492063,333,vi_mo,deepseek-flash
+1808,trần huy để,0.19491579,154,dia_danh,deepseek-flash
+1809,châu đà,0.19491461,1355,dia_danh,deepseek-flash
+1810,thượng ngang <số>,-0.19483267,23,cau_truc,deepseek-flash
+1811,cho anh em,-0.19482999,23,khac,deepseek-flash
+1812,sạn cao,0.19479662,247,cau_truc,deepseek-flash
+1813,khách sạn cao,0.19479662,247,cau_truc,deepseek-flash
+1814,chủ mặt,0.19475654,82,khac,deepseek-flash
+1815,thánh tông,0.19474518,146,dia_danh,deepseek-flash
+1816,đỏ sổ hồng,0.194716,407,phap_ly,deepseek-flash
+1817,đường đinh đạt,0.1946151,42,dia_danh,deepseek-flash
+1818,khu du lịch,-0.1945889,1431,vi_mo,deepseek-flash
+1819,lập <số>,-0.19455773,266,khac,deepseek-flash
+1820,kỳ <số> <đv>,-0.1945549,22,khac,deepseek-flash
+1821,chi,0.19455113,5866,khac,deepseek-flash
+1822,view trực,0.19453038,391,vi_mo,deepseek-flash
+1823,cách chợ lệ,-0.19451897,29,dia_danh,deepseek-flash
+1824,bán chỉ,-0.1943168,1327,tiep_thi,deepseek-flash
+1825,<số> siêu hiếm,-0.194287,81,tiep_thi,deepseek-flash
+1826,chân bà nà,-0.19426869,21,dia_danh,deepseek-flash
+1827,chân bà,-0.19426869,21,dia_danh,deepseek-flash
+1828,hiện có,-0.19424708,142,khac,deepseek-flash
+1829,nhất <số> lô,-0.19392683,114,khac,deepseek-flash
+1830,vàng,0.19390954,3839,dia_danh,deepseek-flash
+1831,đảo kim cương,-0.1938653,101,dia_danh,deepseek-flash
+1832,đảo kim,-0.1938653,101,dia_danh,deepseek-flash
+1833,đỏ sổ,0.19370627,408,phap_ly,deepseek-flash
+1834,sổ đỏ sổ,0.19370627,408,phap_ly,deepseek-flash
+1835,trí giao,-0.19365884,44,khac,deepseek-flash
+1836,nhà riêng tại,-0.19363771,325,khac,deepseek-flash
+1837,trường học liên,-0.19358802,37,vi_mo,deepseek-flash
+1838,thảo hương,-0.193549,56,dia_danh,deepseek-flash
+1839,tích đất <số>,0.19353306,3870,cau_truc,deepseek-flash
+1840,lô kiệt,-0.19344753,71,vi_mo,deepseek-flash
+1841,bắc tây,-0.19341476,99,khac,deepseek-flash
+1842,sức,0.19336861,317,khac,deepseek-flash
+1843,tìm đất,-0.19334391,42,tiep_thi,deepseek-flash
+1844,đất diện,-0.19331124,739,khac,deepseek-flash
+1845,đường nhựa rộng,-0.19328715,65,vi_mo,deepseek-flash
+1846,<số> nối,-0.19328415,64,khac,deepseek-flash
+1847,lý đầy,0.19316918,3713,khac,deepseek-flash
+1848,mặt tiền châu,0.19316642,42,vi_mo,deepseek-flash
+1849,mân thái đường,0.19310653,20,dia_danh,deepseek-flash
+1850,đất góc,0.19308531,316,vi_mo,deepseek-flash
+1851,nguyễn công sáu,0.19307901,48,dia_danh,deepseek-flash
+1852,trung <số>,-0.19307788,219,khac,deepseek-flash
+1853,sơn,-0.1930412,13514,dia_danh,deepseek-flash
+1854,cổ điển,0.19297406,130,khac,deepseek-flash
+1855,đản,-0.1929633,49,dia_danh,deepseek-flash
+1856,định bán,-0.19290534,192,tiep_thi,deepseek-flash
+1857,căn hộ đường,0.192847,132,cau_truc,deepseek-flash
+1858,<số> <số> phù,0.19278337,122,khac,deepseek-flash
+1859,vườn homestay,-0.19275868,22,cau_truc,deepseek-flash
+1860,kết,-0.19273044,6663,khac,deepseek-flash
+1861,tài,0.19264884,4148,khac,deepseek-flash
+1862,minh quân,-0.1926277,251,dia_danh,deepseek-flash
+1863,tế và,0.19258653,742,khac,deepseek-flash
+1864,đa dạng,-0.19254868,435,khac,deepseek-flash
+1865,mỡ,-0.19254242,30,khac,deepseek-flash
+1866,<đv> <số> lô,0.19253851,138,khac,deepseek-flash
+1867,đường nguyễn an,0.1924812,20,dia_danh,deepseek-flash
+1868,tòa chdv,-0.19247793,27,cau_truc,deepseek-flash
+1869,ở hoàn,-0.19246045,51,khac,deepseek-flash
+1870,cho việc di,-0.19241628,356,khac,deepseek-flash
+1871,điện biên,0.19240768,564,dia_danh,deepseek-flash
+1872,hộ đường,0.19233468,132,khac,deepseek-flash
+1873,riêng,-0.1922978,3034,phap_ly,deepseek-flash
+1874,ra mắt <số>,-0.19228874,22,khac,deepseek-flash
+1875,<số> phút đi,0.19227408,548,vi_mo,deepseek-flash
+1876,hữu ngay lô,-0.19226126,118,tiep_thi,deepseek-flash
+1877,lõi phố tây,0.19208315,114,vi_mo,deepseek-flash
+1878,tại ngô quyền,-0.19192554,21,dia_danh,deepseek-flash
+1879,phone_number chương lê,-0.19190012,28,khac,deepseek-flash
+1880,phone_number chương,-0.19190012,28,khac,deepseek-flash
+1881,nội thất,0.19186918,5598,tinh_trang,deepseek-flash
+1882,đang vận hành,0.19185236,127,tinh_trang,deepseek-flash
+1883,giá rẻ,-0.19184373,1398,tiep_thi,deepseek-flash
+1884,tích <số> m,0.19177611,150,cau_truc,deepseek-flash
+1885,lâu năm,-0.1917546,74,tinh_trang,deepseek-flash
+1886,vào tận đất,-0.19173442,29,vi_mo,deepseek-flash
+1887,lý đầy đủ,0.19167775,3712,phap_ly,deepseek-flash
+1888,vực hiếm,0.19155647,73,tiep_thi,deepseek-flash
+1889,phi bình <số>,-0.19154516,27,khac,deepseek-flash
+1890,đường dương tôn,-0.19147904,30,dia_danh,deepseek-flash
+1891,toà văn phòng,0.19139749,90,cau_truc,deepseek-flash
+1892,tôn đản,-0.1913676,48,dia_danh,deepseek-flash
+1893,an hải đà,0.19130051,105,dia_danh,deepseek-flash
+1894,đẹp đường,0.19128384,1433,khac,deepseek-flash
+1895,trung lập <số>,-0.19122304,243,khac,deepseek-flash
+1896,đất đường nguyễn,0.19117069,395,dia_danh,deepseek-flash
+1897,nhận giá tốt,0.19114101,94,tiep_thi,deepseek-flash
+1898,tích <số> full,-0.19109443,54,cau_truc,deepseek-flash
+1899,giá chào,0.19105087,724,tiep_thi,deepseek-flash
+1900,mt đỗ bá,0.190991,26,dia_danh,deepseek-flash
+1901,bds trên lh,-0.1908844,20,tiep_thi,deepseek-flash
+1902,võ chí công,-0.19087908,462,dia_danh,deepseek-flash
+1903,rộng mặt tiền,-0.1908663,35,vi_mo,deepseek-flash
+1904,võ chí,-0.19065051,463,dia_danh,deepseek-flash
+1905,lý đang,-0.19058728,21,dia_danh,deepseek-flash
+1906,nở,-0.19055963,2896,cau_truc,deepseek-flash
+1907,để dành,-0.19052958,114,khac,deepseek-flash
+1908,<số> lô,-0.19052772,3509,khac,deepseek-flash
+1909,cách tt,-0.19050752,22,vi_mo,deepseek-flash
+1910,hầm <số>,0.19047113,219,cau_truc,deepseek-flash
+1911,minh liên chiểu,0.1904658,754,dia_danh,deepseek-flash
+1912,công nghệ,-0.19045474,335,khac,deepseek-flash
+1913,đa đông <số>,0.1903872,320,dia_danh,deepseek-flash
+1914,hiếm mặt,0.19027486,161,vi_mo,deepseek-flash
+1915,hàm trung <số>,-0.19025788,25,dia_danh,deepseek-flash
+1916,phạm tuân,-0.19021487,65,dia_danh,deepseek-flash
+1917,nguyễn phạm tuân,-0.19021487,65,dia_danh,deepseek-flash
+1918,chậm,-0.19020873,82,khac,deepseek-flash
+1919,bán đất lê,0.19018702,42,dia_danh,deepseek-flash
+1920,an cư đầu,-0.19017108,164,dia_danh,deepseek-flash
+1921,nước đầy đủ,-0.19013236,61,khac,deepseek-flash
+1922,nhất mặt,0.19004488,61,vi_mo,deepseek-flash
+1923,dạng <số> <số>,-0.1899851,25,khac,deepseek-flash
+1924,booking,0.18998475,146,khac,deepseek-flash
+1925,đất đẹp gần,-0.18997073,57,vi_mo,deepseek-flash
+1926,<số> <số> ô,-0.18993178,106,khac,deepseek-flash
+1927,premium,-0.18989494,35,tiep_thi,deepseek-flash
+1928,nghệ cao đà,-0.18980502,22,dia_danh,deepseek-flash
+1929,nhất đà nẵng,0.18971479,1023,dia_danh,deepseek-flash
+1930,tpđn,0.18969959,142,dia_danh,deepseek-flash
+1931,hộ cho,-0.18966901,1909,khac,deepseek-flash
+1932,chỉ cần,0.18964793,437,khac,deepseek-flash
+1933,trí chỉ cách,0.18961751,31,vi_mo,deepseek-flash
+1934,viện <số> bộ,0.18957147,166,khac,deepseek-flash
+1935,<số> bộ công,0.18957147,166,khac,deepseek-flash
+1936,tầng mặt,0.18956995,1886,cau_truc,deepseek-flash
+1937,phone_number tiến,0.1895672,69,tiep_thi,deepseek-flash
+1938,gọi phone_number tiến,0.1895672,69,tiep_thi,deepseek-flash
+1939,toà văn,0.1894908,91,cau_truc,deepseek-flash
+1940,kinh tế,-0.18943465,627,khac,deepseek-flash
+1941,thôi,0.18942612,123,khac,deepseek-flash
+1942,kim thành bđs,0.18934496,44,tiep_thi,deepseek-flash
+1943,kim thành,0.18934496,44,tiep_thi,deepseek-flash
+1944,chí công,-0.18929183,464,dia_danh,deepseek-flash
+1945,võ đức hiếu,-0.1892232,25,dia_danh,deepseek-flash
+1946,núi,-0.18920155,819,vi_mo,deepseek-flash
+1947,<số> hòa xuân,0.18918821,254,dia_danh,deepseek-flash
+1948,thuê làm,0.18915692,158,khac,deepseek-flash
+1949,sông cách,-0.18913925,44,vi_mo,deepseek-flash
+1950,xóm,-0.18912508,403,vi_mo,deepseek-flash
+1951,chỉ <số> sở,-0.18902831,23,khac,deepseek-flash
+1952,xây được,0.18902668,149,khac,deepseek-flash
+1953,công sáu,0.18902604,50,khac,deepseek-flash
+1954,<số> phút cách,-0.18896972,41,vi_mo,deepseek-flash
+1955,rẻ nhất,-0.18895686,1014,tiep_thi,deepseek-flash
+1956,võ đức,-0.18891598,26,dia_danh,deepseek-flash
+1957,thoáng mát,-0.188896,2494,vi_mo,deepseek-flash
+1958,cương ngay,0.18875395,81,dia_danh,deepseek-flash
+1959,kim cương ngay,0.18875395,81,dia_danh,deepseek-flash
+1960,liên hệ huy,0.18872762,92,tiep_thi,deepseek-flash
+1961,hệ huy,0.18872762,92,tiep_thi,deepseek-flash
+1962,an thượng ngang,-0.18866417,30,dia_danh,deepseek-flash
+1963,thượng ngang,-0.18866417,30,dia_danh,deepseek-flash
+1964,<số> <đv> x,-0.18861765,571,khac,deepseek-flash
+1965,khách tây,0.1885774,568,khac,deepseek-flash
+1966,<đv> tlcc liên,0.1885567,69,tiep_thi,deepseek-flash
+1967,kiệt bên,0.18855493,165,vi_mo,deepseek-flash
+1968,đúc,-0.18851131,5284,cau_truc,deepseek-flash
+1969,phẩm diện,-0.18850455,96,khac,deepseek-flash
+1970,phẩm diện tích,-0.18850455,96,cau_truc,deepseek-flash
+1971,trạch,-0.1884977,349,khac,deepseek-flash
+1972,bình để,0.18848585,25,khac,deepseek-flash
+1973,thực tế và,0.18839608,650,khac,deepseek-flash
+1974,đã hoàn,0.18814674,543,khac,deepseek-flash
+1975,đến <số>,-0.18813583,1108,khac,deepseek-flash
+1976,hồ sỹ dương,-0.18808499,20,dia_danh,deepseek-flash
+1977,sỹ dương,-0.18808499,20,dia_danh,deepseek-flash
+1978,view,-0.18792439,3171,vi_mo,deepseek-flash
+1979,vị trí kim,0.18792124,571,vi_mo,deepseek-flash
+1980,euro villa,0.18789577,42,dia_danh,deepseek-flash
+1981,đường lâm,0.18789162,34,dia_danh,deepseek-flash
+1982,đà nẵng chỉ,-0.1878728,527,dia_danh,deepseek-flash
+1983,nguyễn duy,-0.1878571,424,dia_danh,deepseek-flash
+1984,tích <số> thiết,-0.1878484,146,cau_truc,deepseek-flash
+1985,vấn,0.18776752,2951,khac,deepseek-flash
+1986,vip nhất,0.18775468,122,tiep_thi,deepseek-flash
+1987,cầu vượt,-0.18774523,199,vi_mo,deepseek-flash
+1988,đất xây cao,0.18774486,45,cau_truc,deepseek-flash
+1989,sơn hoà,-0.1877126,44,dia_danh,deepseek-flash
+1990,trọ cho,-0.187612,231,cau_truc,deepseek-flash
+1991,đất <số> mặt,0.18760188,1520,vi_mo,deepseek-flash
+1992,đạo đà,0.18758856,24,dia_danh,deepseek-flash
+1993,đạo đà nẵng,0.18758856,24,dia_danh,deepseek-flash
+1994,tiến mới,-0.18758431,25,khac,deepseek-flash
+1995,khu vực hiếm,0.18755715,72,vi_mo,deepseek-flash
+1996,và làm,0.1874558,3222,khac,deepseek-flash
+1997,có tiền,0.18742757,114,khac,deepseek-flash
+1998,bán góc,0.18742612,282,vi_mo,deepseek-flash
+1999,cho lô,-0.18739204,79,khac,deepseek-flash
+2000,vòng,0.18738638,179,khac,deepseek-flash

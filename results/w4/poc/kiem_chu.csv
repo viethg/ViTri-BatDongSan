@@ -1,0 +1,35 @@
+﻿phep,khoi,n,lech_lon_nhat,nguong,dat,ghi_chu
+dn K0a,dự đoán một tin (vector đã lưu),50,0.0,≤ 1e-6 mọi tin,True,50/50 tin đạt
+hcm K0a (50 tin),dự đoán một tin (vector câu đã lưu),50,0.0,≤ 1e-6 mọi tin,True,50/50 tin đạt; từ chối 0
+hn K0a (50 tin),dự đoán một tin,50,0.0,≤ 1e-6 mọi tin,True,50/50 tin đạt; từ chối 0
+tin mẫu dn,số trên màn Định giá = số kỳ vọng của checklist,3,0.0,khớp,True,"70,1 triệu đồng/m² | 7,01 tỷ đồng | 48,2 – 104,8 triệu"
+quét chữ,dn màn Định giá (tin mẫu),86,0.0,"0 chữ cấm, 0 số dấu chấm, 0 lỗi",True,"44 câu/nhãn, 42 ô bảng"
+tin mẫu dn,"có khối So với khu vực: khoảng giá, hoặc câu chưa đủ tin (điểm 423)",1,0.0,có,True,khoảng giá
+tin mẫu dn,"nhập giá rao: số dự đoán không đổi, có câu so giá rao khi có khoảng giá (điểm 423)",3,0.0,khớp,True,"70,1 triệu đồng/m² | 7,01 tỷ đồng | 48,2 – 104,8 triệu"
+quét chữ,"dn màn Định giá (tin mẫu, có giá rao)",87,0.0,"0 chữ cấm, 0 số dấu chấm, 0 lỗi",True,"45 câu/nhãn, 42 ô bảng"
+quét chữ,dn màn Định giá (nhiều cảnh báo),92,0.0,"0 chữ cấm, 0 số dấu chấm, 0 lỗi",True,"50 câu/nhãn, 42 ô bảng"
+quét chữ,dn màn Định giá (mặt tiền khác mô tả),88,0.0,"0 chữ cấm, 0 số dấu chấm, 0 lỗi",True,"46 câu/nhãn, 42 ô bảng"
+quét chữ,dn màn Định giá (Đường khác),18,0.0,"0 chữ cấm, 0 số dấu chấm, 0 lỗi",True,"18 câu/nhãn, 0 ô bảng"
+quét chữ,dn màn Độ tin cậy theo phường,350,0.0,"0 chữ cấm, 0 số dấu chấm, 0 lỗi",True,"14 câu/nhãn, 336 ô bảng"
+tin mẫu hcm,số trên màn Định giá = số kỳ vọng của checklist,3,0.0,khớp,True,"168,3 triệu đồng/m² | 16,83 tỷ đồng | 106,4 – 264,7 triệu"
+quét chữ,hcm màn Định giá (tin mẫu),85,0.0,"0 chữ cấm, 0 số dấu chấm, 0 lỗi",True,"43 câu/nhãn, 42 ô bảng"
+tin mẫu hcm,"có khối So với khu vực: khoảng giá, hoặc câu chưa đủ tin (điểm 423)",1,0.0,có,True,khoảng giá
+tin mẫu hcm,"nhập giá rao: số dự đoán không đổi, có câu so giá rao khi có khoảng giá (điểm 423)",3,0.0,khớp,True,"168,3 triệu đồng/m² | 16,83 tỷ đồng | 106,4 – 264,7 triệu"
+quét chữ,"hcm màn Định giá (tin mẫu, có giá rao)",86,0.0,"0 chữ cấm, 0 số dấu chấm, 0 lỗi",True,"44 câu/nhãn, 42 ô bảng"
+quét chữ,hcm màn Định giá (nhiều cảnh báo),91,0.0,"0 chữ cấm, 0 số dấu chấm, 0 lỗi",True,"49 câu/nhãn, 42 ô bảng"
+quét chữ,hcm màn Định giá (mặt tiền khác mô tả),87,0.0,"0 chữ cấm, 0 số dấu chấm, 0 lỗi",True,"45 câu/nhãn, 42 ô bảng"
+quét chữ,hcm màn Định giá (Đường khác),18,0.0,"0 chữ cấm, 0 số dấu chấm, 0 lỗi",True,"18 câu/nhãn, 0 ô bảng"
+quét chữ,hcm màn Độ tin cậy theo phường,1903,0.0,"0 chữ cấm, 0 số dấu chấm, 0 lỗi",True,"13 câu/nhãn, 1890 ô bảng"
+tin mẫu hn,số trên màn Định giá = số kỳ vọng của checklist,3,0.0,khớp,True,"32,0 triệu đồng/m² | 3,20 tỷ đồng | 21,1 – 49,0 triệu"
+quét chữ,hn màn Định giá (tin mẫu),81,0.0,"0 chữ cấm, 0 số dấu chấm, 0 lỗi",True,"39 câu/nhãn, 42 ô bảng"
+tin mẫu hn,"có khối So với khu vực: khoảng giá, hoặc câu chưa đủ tin (điểm 423)",1,0.0,có,True,chưa đủ tin
+tin mẫu hn,"nhập giá rao: số dự đoán không đổi, có câu so giá rao khi có khoảng giá (điểm 423)",3,0.0,khớp,True,"32,0 triệu đồng/m² | 3,20 tỷ đồng | 21,1 – 49,0 triệu"
+quét chữ,"hn màn Định giá (tin mẫu, có giá rao)",81,0.0,"0 chữ cấm, 0 số dấu chấm, 0 lỗi",True,"39 câu/nhãn, 42 ô bảng"
+khu vực đủ tin hn,có khoảng giá và câu so giá rao (điểm 424),1,0.0,có,True,quận Cầu Giấy
+quét chữ,"hn màn Định giá (khu vực đủ tin, có giá rao)",86,0.0,"0 chữ cấm, 0 số dấu chấm, 0 lỗi",True,"44 câu/nhãn, 42 ô bảng"
+quét chữ,hn màn Định giá (nhiều cảnh báo),86,0.0,"0 chữ cấm, 0 số dấu chấm, 0 lỗi",True,"44 câu/nhãn, 42 ô bảng"
+quét chữ,hn màn Định giá (mặt tiền khác mô tả),82,0.0,"0 chữ cấm, 0 số dấu chấm, 0 lỗi",True,"40 câu/nhãn, 42 ô bảng"
+quét chữ,hn màn Định giá (Đường khác),18,0.0,"0 chữ cấm, 0 số dấu chấm, 0 lỗi",True,"18 câu/nhãn, 0 ô bảng"
+quét chữ,hn màn Độ tin cậy theo phường,2813,0.0,"0 chữ cấm, 0 số dấu chấm, 0 lỗi",True,"13 câu/nhãn, 2800 ô bảng"
+quét chữ,màn Tra tin tập kiểm tra cuối,41,0.0,"0 chữ cấm, 0 số dấu chấm, 0 lỗi",True,"41 câu/nhãn, 0 ô bảng"
+quét chữ,màn Giới hạn,8,0.0,"0 chữ cấm, 0 số dấu chấm, 0 lỗi",True,"8 câu/nhãn, 0 ô bảng"

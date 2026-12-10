@@ -1,0 +1,151 @@
+﻿du_an,tinh,quan_chinh,so_tin,nguon_toa_do,ten_osm_khop,loai_the_osm,so_ung_vien,mo_ho,lat,lon
+vinhomes ocean park,Hà Nội,Gia Lâm,1690,osm_ten,Vinhomes Ocean Park (1),landuse=residential,1,False,20.995645849999995,105.9438052106383
+masteri waterfront,Hà Nội,Gia Lâm,1406,osm_ten,Masteri Waterfront (1),landuse=residential,1,False,20.99423277222222,105.94473005555555
+vinhomes central park,Hồ Chí Minh,Bình Thạnh,1271,osm_ten,Vinhomes Central Park (2),landuse=residential,2,False,10.794872800350879,106.7224381295614
+masteri an phu,Hồ Chí Minh,Thủ Đức,1119,osm_ten,Chung cư Masteri An Phú (1),landuse=residential,1,False,10.803730533333335,106.74741364444445
+beverly vinhomes grand park,Hồ Chí Minh,Thủ Đức,1017,osm_mot_phan,Vinhomes Grand Park (1),landuse=residential,1,False,10.836775543925233,106.8425551308411
+zurich vinhomes ocean park,Hà Nội,Gia Lâm,965,osm_mot_phan,Vinhomes Ocean Park (1),landuse=residential,1,False,20.995645849999995,105.9438052106383
+xa la,Hà Nội,Hà Đông,873,osm_ten,Xa La (1); Khu đô thị Xa La (1),place=neighbourhood,2,False,20.96288564,105.7901527775
+vinhomes smart city,Hà Nội,Nam Từ Liêm,858,osm_ten,Vinhomes Smart City (1),landuse=residential,1,False,21.00310895078125,105.74571800625
+origami vinhomes grand park,Hồ Chí Minh,Thủ Đức,843,osm_mot_phan,Vinhomes Grand Park (1),landuse=residential,1,False,10.836775543925233,106.8425551308411
+lumiere riversides lumiere riverside,Hồ Chí Minh,Thủ Đức,805,tam_phuong_du_an,,,0,False,10.798863225806452,106.74905696666667
+sun feliza suites cau giay,Hà Nội,Cầu Giấy,781,tam_phuong_du_an,,,0,False,21.033264790952384,105.78645536807693
+vinhomes golden river,Hồ Chí Minh,1,747,osm_ten,Vinhomes Golden River (1),landuse=residential,1,False,10.7862417,106.7106664
+masteri west heights,Hà Nội,Nam Từ Liêm,742,osm_ten,Masteri West Heights (1),landuse=residential,1,False,20.997379419999998,105.74013916999999
+vinhomes grand park,Hồ Chí Minh,Thủ Đức,739,osm_ten,Vinhomes Grand Park (1),landuse=residential,1,False,10.836775543925233,106.8425551308411
+goldmark city,Hà Nội,Bắc Từ Liêm,738,osm_ten,Chung Cư Goldmark City (1); Goldmark City (1),landuse=residential,2,False,21.043002483333332,105.76690746666667
+trung hoa nhan chinh,Hà Nội,Cầu Giấy,735,osm_ten,Khu đô thị Trung Hòa – Nhân Chính (1),landuse=residential,1,False,21.006107035135134,105.80243130270269
+d capitale,Hà Nội,Cầu Giấy,671,osm_mot_phan,Vinhomes D'Capitale (1),landuse=residential,1,False,21.005266480952383,105.79506611904762
+a10 a14 nam trung yen,Hà Nội,Cầu Giấy,637,osm_mot_phan,Khu đô thị Nam Trung Yên (1),landuse=residential,1,False,21.01527843448276,105.78839159310346
+vinhomes times city,Hà Nội,Hai Bà Trưng,629,osm_ten,Vinhomes Times City (3),place=neighbourhood,3,False,20.994762642857143,105.86866784285715
+mizuki park,Hồ Chí Minh,Bình Chánh,614,osm_ten,Mizuki Park (1),landuse=residential,1,False,10.71436271147541,106.66388736229509
+dai thanh,Hà Nội,Thanh Trì,605,osm_ten,Khu Chung cư Đại Thanh (1),landuse=residential,1,False,20.9572464,105.8069958
+thanh ha,Hà Nội,Hà Đông,604,osm_ten,Khu đô thị Thanh Hà (1),landuse=residential,1,False,20.930875676086952,105.78245379347825
+sapphire 2 vinhomes ocean park,Hà Nội,Gia Lâm,594,osm_ten,Sapphire 2 Vinhomes Ocean Park (1),landuse=residential,1,False,20.991922797058823,105.94205714411764
+sun avenue,Hồ Chí Minh,Thủ Đức,582,osm_ten,The Sun Avenue (1),landuse=residential,1,False,10.784174,106.7461771
+sunrise city sunrise city view,Hồ Chí Minh,7,573,osm_mot_phan,Chung Cư Sunrise City (1),building=apartments,1,False,10.739568680000001,106.70030707999999
+lumi,Hà Nội,Nam Từ Liêm,559,osm_ten,Lumi Hà Nội (1),landuse=residential,1,False,21.011980960000002,105.73542098
+mhdi linh dam,Hà Nội,Hoàng Mai,559,osm_mot_phan,Linh Đàm (1); Khu đô thị Linh Đàm (1),place=neighbourhood,2,False,20.966108183333333,105.83460606449276
+masteri thao dien,Hồ Chí Minh,Thủ Đức,559,osm_ten,Masteri Thảo Điền (1); Chung cư Masteri Thảo Điền (1),building=apartments,2,False,10.802920118303572,106.74198193928572
+30t nam trung yen,Hà Nội,Cầu Giấy,557,osm_mot_phan,Khu đô thị Nam Trung Yên (1),landuse=residential,1,False,21.01527843448276,105.78839159310346
+eaton park residence,Hồ Chí Minh,Thủ Đức,555,tam_phuong_du_an,,,0,False,10.798863225806452,106.74905696666667
+matrix one,Hà Nội,Nam Từ Liêm,551,osm_ten,The Matrix One (1),building=apartments,1,False,21.009114415789476,105.77424771052632
+sunshine city,Hà Nội,Bắc Từ Liêm,551,osm_mot_phan,S1-S2 Sunshine City (1); S3 Sunshine City (1); S4 Sunshine City (1),building=apartments,4,False,21.085237929545457,105.79189417660427
+lumiere evergreen,Hà Nội,Nam Từ Liêm,546,osm_ten,Lumière Evergreen (1),landuse=residential,1,False,21.002121000000002,105.73898276999998
+sapphire 1 vinhomes ocean park,Hà Nội,Gia Lâm,546,osm_ten,Sapphire 1 Vinhomes Ocean Park (1),landuse=residential,1,False,20.994770633333335,105.94284150555556
+masteri centre point,Hồ Chí Minh,Thủ Đức,545,osm_mot_phan,Masteri Centre Point - Tower A (2); Masteri Centre Point - Tower D (2); Masteri Centre Point - Tower E (2),landuse=residential,9,False,10.842149419230767,106.84062957272728
+sunshine sky city,Hồ Chí Minh,7,544,tam_phuong_du_an,,,0,False,10.726189901428572,106.72637829097222
+phan sapphire 2 vinhomes smart city,Hà Nội,Nam Từ Liêm,537,tam_phuong_du_an,"[mơ hồ osm_mot_phan, trải 4.9 km] Sapphire 2 (1); Vinhomes Smart City (1)",building=apartments,2,True,21.00310895078125,105.74571800625
+viet hung,Hà Nội,Long Biên,535,osm_ten,Khu đô thị Việt Hưng (1),landuse=residential,1,False,21.064546847169815,105.9055079981132
+imperia smart city,Hà Nội,Nam Từ Liêm,530,osm_ten,Imperia Smart City (1),landuse=residential,1,False,21.000030985714286,105.73897490714285
+green star sky garden,Hồ Chí Minh,7,519,osm_ten,Dự án căn hộ Green Star Sky Garden (1),landuse=residential,1,False,10.706884066666667,106.73474543333333
+sunrise riverside nha be,Hồ Chí Minh,Nhà Bè,517,tam_phuong_du_an,,,0,False,10.716979259999999,106.70354242727272
+diamond island dao kim cuong,Hồ Chí Minh,Thủ Đức,512,tam_phuong_du_an,"[mơ hồ osm_mot_phan, trải 10.5 km] Đảo Kim Cương (3); Kim Cương (1)",landuse=residential,4,True,10.787775606666667,106.76526261222222
+masteri lakeside,Hà Nội,Gia Lâm,504,tam_phuong_du_an,,,0,False,21.01026322,105.94648852727272
+eurowindow river park,Hà Nội,Đông Anh,501,osm_ten,Khu đô thị Eurowindow River Park (1),landuse=residential,1,False,21.07904048181818,105.87536316363638
+vinhomes gardenia,Hà Nội,Nam Từ Liêm,500,osm_ten,Vinhomes Gardenia (1),landuse=residential,1,False,21.036099486363636,105.76130359090908
+lavida plus,Hồ Chí Minh,7,490,osm_mot_phan,Chung cư Lavida Plus Quận 7 (1),landuse=residential,1,False,10.727485091666665,106.70151984166665
+victoria village,Hồ Chí Minh,Thủ Đức,485,tam_phuong_du_an,,,0,False,10.77624671818182,106.7560648
+eco green,Hồ Chí Minh,7,476,osm_ten,Chung cư Eco Green Sài Gòn (1),landuse=residential,1,False,10.749191062068963,106.72387643793105
+akari city,Hồ Chí Minh,Bình Tân,475,osm_ten,Khu đô thị Akari City (1),landuse=residential,1,False,10.717521094999999,106.60700617500001
+sunwah pearl,Hồ Chí Minh,Bình Thạnh,475,osm_mot_phan,Sunwah Pearl - Golden House (1); Sunwah Pearl - White House (1); Sunwah Pearl - Sliver House (1),building=yes,4,False,10.788326466666666,106.71798887714286
+khai son city,Hà Nội,Long Biên,474,osm_mot_phan,Khai Sơn City Long Biên (1); Văn phòng dự án Khai Sơn City (1); HH5 Khai Sơn City (1),landuse=residential,3,False,21.060586738461538,105.87923164117647
+melody residences,Hà Nội,Hoàng Mai,469,tam_phuong_du_an,,,0,False,20.964178685,105.83460606449276
+era town,Hồ Chí Minh,7,461,osm_ten,Chung Cư The Era Town (1),landuse=residential,1,False,10.6997482,106.7310563
+hpc landmark 105,Hà Nội,Hà Đông,459,osm_ten,HPC Landmark 105 (1),building=apartments,1,False,20.97585980909091,105.76245817272728
+glory heights vinhomes grand park,Hồ Chí Minh,Thủ Đức,458,osm_mot_phan,Vinhomes Grand Park (1),landuse=residential,1,False,10.836775543925233,106.8425551308411
+imperia garden,Hà Nội,Thanh Xuân,454,osm_ten,Imperia Garden (1),landuse=residential,1,False,20.99750984,105.80269003999999
+vista verde,Hồ Chí Minh,Thủ Đức,453,osm_ten,Chung cư Vista Verde (1),landuse=residential,1,False,10.77624671818182,106.7560648
+thap doi kepler land,Hà Nội,Hà Đông,446,tam_phuong_du_an,,,0,False,20.981338,105.78493775166666
+sapphire vinhomes smart city,Hà Nội,Nam Từ Liêm,444,osm_mot_phan,Vinhomes Smart City (1),landuse=residential,1,False,21.00310895078125,105.74571800625
+wisteria,Hà Nội,Hoài Đức,440,osm_ten,The Wisteria (1),landuse=residential,1,False,21.05611304,105.72831097999999
+pride,Hà Nội,Hà Đông,427,osm_ten,Chung cư The Pride (1),landuse=residential,1,False,20.97204027142857,105.75729658571431
+kim van kim lu,Hà Nội,Hoàng Mai,423,osm_ten,KĐT Kim Văn - Kim Lũ (1),landuse=residential,1,False,20.974116889999998,105.82075963500002
+zenpark,Hà Nội,Gia Lâm,419,tam_phuong_du_an,,,0,False,21.01026322,105.94648852727272
+london,Hà Nội,Gia Lâm,413,tam_phuong_du_an,,,0,False,20.999145754166662,105.94478670948583
+royal city,Hà Nội,Thanh Xuân,412,osm_mot_phan,Vincom Mega Mall Royal City (1); Sảnh B Khu căn hộ R2 Royal City (1); Vinhomes Royal City (1),landuse=residential,3,False,21.00319463125,105.8159117
+jade square,Hà Nội,Bắc Từ Liêm,409,tam_phuong_du_an,,,0,False,21.065208566666666,105.79701837142859
+rainbow vinhomes grand park,Hồ Chí Minh,Thủ Đức,407,osm_mot_phan,Vinhomes Grand Park (1),landuse=residential,1,False,10.836775543925233,106.8425551308411
+empire city thu thiem,Hồ Chí Minh,Thủ Đức,406,tam_phuong_du_an,,,0,False,10.78272174,106.71921882000001
+opera residence,Hồ Chí Minh,Thủ Đức,406,osm_ten,The Opera Residence (1),building=apartments,1,False,10.777405216666665,106.71239498333335
+diamond centery,Hồ Chí Minh,Tân Phú,394,tam_phuong_du_an,,,0,False,10.802794768750001,106.61279097777776
+zei,Hà Nội,Nam Từ Liêm,393,osm_ten,Chung cư The Zei (1); The Zei (1),building=apartments,2,False,21.035172052105263,105.7694937254386
+vinhomes skylake,Hà Nội,Nam Từ Liêm,389,osm_ten,Vinhomes Skylake (1),landuse=residential,1,False,21.020030691304353,105.78158084347824
+opus one vinhomes grand park,Hồ Chí Minh,Thủ Đức,389,osm_mot_phan,The Opus One (1); Vinhomes Grand Park (1),landuse=residential,2,False,10.840247261962617,106.84321447042056
+peak midtown,Hồ Chí Minh,7,388,tam_phuong_du_an,,,0,False,10.726189901428572,106.72637829097222
+kim van kim lu golden silk,Hà Nội,Hoàng Mai,381,osm_mot_phan,Kim Văn (1); Kim Lũ (1); KĐT Kim Văn - Kim Lũ (1),place=neighbourhood,3,False,20.9753447,105.82075963500002
+x2 dai kim,Hà Nội,Hoàng Mai,377,osm_ten,Chung Cư X2 Đại Kim (1),landuse=residential,1,False,20.972896716666664,105.82602051666667
+belleza apartment,Hồ Chí Minh,7,377,tam_phuong_du_an,,,0,False,10.707597013333334,106.73304134588236
+grand marina saigon,Hồ Chí Minh,1,375,tam_phuong_du_an,,,0,False,10.78130232,106.70535307
+eco lake view,Hà Nội,Hoàng Mai,374,osm_ten,Eco Lake View (1),landuse=residential,1,False,20.97357623333333,105.83916737619049
+sky garden 3,Hồ Chí Minh,7,370,osm_ten,Sky Garden 3 (1),landuse=residential,1,False,10.73381313181818,106.70564023181818
+mipec rubik 360,Hà Nội,Cầu Giấy,366,osm_ten,Mipec Rubik 360 (1),landuse=residential,1,False,21.037217920000003,105.78686608999999
+my dinh pearl,Hà Nội,Nam Từ Liêm,361,osm_ten,Mỹ Đình Pearl (1),landuse=residential,1,False,21.006536915625,105.76898220312499
+topaz elite,Hồ Chí Minh,8,360,osm_ten,Chung cư Topaz Elite (2),landuse=residential,2,False,10.740038625,106.67887295833333
+vinhomes west point,Hà Nội,Nam Từ Liêm,359,osm_ten,Vinhomes West Point (1),landuse=residential,1,False,21.01157724375,105.78580790000001
+gold view,Hồ Chí Minh,4,359,osm_ten,Chung Cư The Gold View (1),building=apartments,1,False,10.756199296296298,106.69183133333334
+phan miami vinhomes smart city,Hà Nội,Nam Từ Liêm,357,osm_mot_phan,Vinhomes Smart City (1),landuse=residential,1,False,21.00310895078125,105.74571800625
+eco green city,Hà Nội,Thanh Trì,355,osm_ten,Eco Green City (1),landuse=residential,1,False,20.983280728571426,105.80797704285713
+senique,Hà Nội,Gia Lâm,354,tam_phuong_du_an,,,0,False,20.999145754166662,105.94478670948583
+golden palace me tri,Hà Nội,Nam Từ Liêm,352,osm_mot_phan,Golden Palace (1),building=yes,1,False,21.011600756521737,105.77500548260872
+golden palm le van luong,Hà Nội,Thanh Xuân,351,osm_mot_phan,The Golden Palm (1),building=commercial,1,False,21.00688387222222,105.80742116666666
+mulberry lane,Hà Nội,Hà Đông,351,osm_ten,Mulberry Lane (1),landuse=residential,1,False,20.98665971111111,105.78581080000001
+my dinh plaza,Hà Nội,Nam Từ Liêm,347,osm_ten,Mỹ Đình Plaza (1),building=apartments,1,False,21.03086889230769,105.77575439230768
+bau cat ii,Hồ Chí Minh,Tân Bình,347,tam_phuong,,,0,False,10.782316105017783,106.64669986294457
+phan beverly vinhomes ocean park,Hà Nội,Gia Lâm,342,osm_mot_phan,Vinhomes Ocean Park (1),landuse=residential,1,False,20.995645849999995,105.9438052106383
+diamond alnata,Hồ Chí Minh,Tân Phú,339,osm_ten,Diamond Alnata (1),landuse=residential,1,False,10.803604313333333,106.61541750666667
+infiniti riviera point,Hồ Chí Minh,7,339,osm_mot_phan,Chung Cư Riviera Point (1); Riviera Point (1),landuse=residential,2,False,10.732112864285714,106.72910366785715
+khai hoan prime,Hồ Chí Minh,Nhà Bè,333,tam_phuong,,,0,False,10.672223775124214,106.69979142030788
+gelexia riverside,Hà Nội,Hoàng Mai,332,osm_ten,Gelexia Riverside (1),landuse=residential,1,False,20.974467864705883,105.86931332352941
+marq,Hồ Chí Minh,1,328,tam_phuong_du_an,,,0,False,10.7918178,106.70221996000001
+botanica premier,Hồ Chí Minh,Tân Bình,327,osm_ten,Chung cư Botanica Premier (1); Botanica Premier (1),landuse=residential,2,False,10.811684334210527,106.66954541315789
+q7 saigon riverside,Hồ Chí Minh,7,326,osm_mot_phan,Chung cư Q7 SaiGon Riverside Complex (1),landuse=residential,1,False,10.722196183333333,106.74219545000001
+celadon city,Hồ Chí Minh,Tân Phú,322,osm_mot_phan,Chung Cư Celadon City - Khối Ruby (1); Nhà mẫu Celadon City Gamuda Land (1),landuse=residential,2,False,10.80273939,106.61665835
+gold season,Hà Nội,Thanh Xuân,317,tam_phuong_du_an,,,0,False,20.99813022,105.80669529999999
+hh1 linh dam,Hà Nội,Hoàng Mai,317,osm_mot_phan,Linh Đàm (1); Khu đô thị Linh Đàm (1),place=neighbourhood,2,False,20.966108183333333,105.83460606449276
+iris garden 30 tran huu duc,Hà Nội,Nam Từ Liêm,317,osm_mot_phan,Chung cư Iris Garden (1),landuse=residential,1,False,21.031442639999998,105.76026212
+sunshine riverside,Hà Nội,Tây Hồ,315,osm_ten,Sunshine Riverside (1),landuse=residential,1,False,21.083612266666666,105.81086493333333
+hh3 linh dam,Hà Nội,Hoàng Mai,314,osm_mot_phan,Linh Đàm (1); Khu đô thị Linh Đàm (1),place=neighbourhood,2,False,20.966108183333333,105.83460606449276
+beverly vinhomes ocean park,Hà Nội,Gia Lâm,311,osm_mot_phan,Vinhomes Ocean Park (1),landuse=residential,1,False,20.995645849999995,105.9438052106383
+ecolife capitol,Hà Nội,Nam Từ Liêm,311,osm_ten,Ecolife Capitol (1),building=apartments,1,False,20.993573439130436,105.78635103913041
+one verandah,Hồ Chí Minh,Thủ Đức,311,osm_ten,Toà Nhà One Verandah (1),landuse=residential,1,False,10.776502628571428,106.75066939999999
+kingston residence,Hồ Chí Minh,Phú Nhuận,310,osm_ten,Kingston Residence (1),building=yes,1,False,10.799291029411764,106.67049750588237
+legend tower 109 nguyen tuan,Hà Nội,Thanh Xuân,306,tam_phuong_du_an,,,0,False,21.003324166666665,105.80482897142859
+kosmo tay ho,Hà Nội,Bắc Từ Liêm,305,osm_ten,Kosmo Tây Hồ (1),building=apartments,1,False,21.06796565,105.80188225555555
+roman plaza,Hà Nội,Nam Từ Liêm,303,osm_ten,Roman Plaza (1),landuse=residential,1,False,20.985422399999997,105.77748436666667
+nam thang long ciputra,Hà Nội,Tây Hồ,301,osm_mot_phan,Khu đô thị Nam Thăng Long (1),landuse=residential,1,False,21.07952080410959,105.80075913561643
+emerald ct8 my dinh,Hà Nội,Nam Từ Liêm,300,tam_phuong_du_an,,,0,False,21.020030691304353,105.77554466250001
+galleria residence,Hồ Chí Minh,Thủ Đức,298,tam_phuong_du_an,,,0,False,10.787306650000001,106.73491919444444
+golden westlake,Hà Nội,Tây Hồ,296,osm_ten,Golden Westlake (1),landuse=residential,1,False,21.042350856250003,105.82143704375
+handico complex,Hà Nội,Thanh Xuân,296,osm_ten,Handico Complex (1),building=apartments,1,False,21.003324166666665,105.80234173333334
+river thu thiem,Hồ Chí Minh,Thủ Đức,296,osm_ten,The River - Thu Thiem (1),landuse=residential,1,False,10.78272174,106.71921882000001
+ruby park phuc loi,Hà Nội,Long Biên,295,tam_phuong_du_an,,,0,False,21.040756416666667,105.927493375
+my dinh i,Hà Nội,Nam Từ Liêm,290,tam_phuong_du_an,,,0,False,21.020030691304353,105.77554466250001
+c14 bac ha c14 bo cong an,Hà Nội,Nam Từ Liêm,289,osm_mot_phan,KĐT Bắc Hà (1),landuse=residential,1,False,20.982993399999998,105.7896221
+my dinh song da sudico,Hà Nội,Nam Từ Liêm,287,tam_phuong_du_an,"[mơ hồ osm_mot_phan, trải 4.2 km] Chung cư Sông Đà (1); Tòa nhà Sông Đà (1); Khu đô thị Mỹ Đình Sông Đà (1)",building=apartments,3,True,21.020030691304353,105.77554466250001
+flc complex 36 pham hung,Hà Nội,Nam Từ Liêm,285,osm_mot_phan,FLC Complex (1),building=commercial,1,False,21.027246916666666,105.77822288333333
+imperia signature co loa,Hà Nội,Đông Anh,285,tam_phuong_du_an,,,0,False,21.07904048181818,105.87536316363638
+conic boulevard,Hồ Chí Minh,Bình Chánh,285,tam_phuong,,,0,False,10.714618007552575,106.58488270912748
+golden mansion,Hồ Chí Minh,Phú Nhuận,285,osm_ten,Chung cư Golden Mansion (1),landuse=residential,1,False,10.808896785714285,106.67156787857142
+hh2 linh dam,Hà Nội,Hoàng Mai,283,osm_mot_phan,Linh Đàm (1); Khu đô thị Linh Đàm (1),place=neighbourhood,2,False,20.966108183333333,105.83460606449276
+rose town,Hà Nội,Hoàng Mai,282,osm_ten,Chung cư Rose Town (1),landuse=residential,1,False,20.959441,105.8434045
+sky park residence,Hà Nội,Cầu Giấy,281,osm_ten,Sky Park Residence (1),building=commercial,1,False,21.027072232692305,105.78604464615385
+brg diamond residence,Hà Nội,Thanh Xuân,277,osm_mot_phan,The Diamond Residence (1),building=yes,1,False,21.005332061290325,105.80570013870968
+golden park tower,Hà Nội,Cầu Giấy,277,tam_phuong_du_an,,,0,False,21.022522394251332,105.78926196655172
+d aqua,Hồ Chí Minh,8,277,tam_phuong,,,0,False,10.739203319515074,106.64743713300857
+hado centrosa garden ha do centrosa garden,Hồ Chí Minh,10,277,osm_mot_phan,Hà Đô Centrosa Garden (1),landuse=residential;place=neighbourhood,1,False,10.775855625,106.67860036875001
+tara residence ten khac song ngoc,Hồ Chí Minh,8,276,osm_mot_phan,Chung cư Tara Residence (1),landuse=residential,1,False,10.732481342857142,106.65339884285713
+saigon south residences,Hồ Chí Minh,Nhà Bè,275,osm_ten,Saigon South Residences (1),landuse=residential,1,False,10.720472409090908,106.70354242727272
+90 nguyen tuan,Hà Nội,Thanh Xuân,272,osm_ten,Chung cư 90 Nguyễn Tuân (1),landuse=residential,1,False,20.99606266,105.80557148
+moi dich vong,Hà Nội,Cầu Giấy,270,tam_phuong_du_an,,,0,False,21.035396644444443,105.7937978
+ban co yeu chinh phu,Hà Nội,Thanh Xuân,269,tam_phuong_du_an,"[mơ hồ osm_mot_phan, trải 1.7 km] Khu nhà ở Ban Cơ yếu Chính phủ (1); Chung cư 129 - Ban Cơ yếu Chính Phủ (1)",building=apartments,2,True,21.003324166666665,105.80482897142859
+signature,Hà Nội,Cầu Giấy,268,osm_ten,Hanoi Signature (2),landuse=residential,2,False,21.04169079923077,105.7983235653846
+van khe,Hà Nội,Hà Đông,266,osm_ten,Khu đô thị Văn Khê (1),landuse=residential,1,False,20.97349634848485,105.76382428484848
+dragon hill residence and suites,Hồ Chí Minh,Nhà Bè,266,tam_phuong_du_an,,,0,False,10.716979259999999,106.70354242727272
+saigon pearl,Hồ Chí Minh,Bình Thạnh,264,osm_ten,Saigon Pearl (1),building=apartments,1,False,10.790995276470587,106.7189967235294
+galia yen so,Hà Nội,Hoàng Mai,263,tam_phuong_du_an,,,0,False,20.971574544444444,105.87640883015385
+hateco apollo xuan phuong,Hà Nội,Nam Từ Liêm,262,osm_mot_phan,Hateco Apollo (1),landuse=residential,1,False,21.048157355555556,105.73419332222221
+hung phuc happy residence premier,Hồ Chí Minh,7,262,osm_mot_phan,Hưng Phúc Happy Residence (1),building=apartments,1,False,10.717752023076923,106.72811928461539
+de la sol capitaland quan 4,Hồ Chí Minh,4,259,tam_phuong_du_an,,,0,False,10.755641827142856,106.6915013047619
+hateco hoang mai,Hà Nội,Hoàng Mai,257,osm_ten,Chung cư Hateco Hoàng Mai (1),landuse=residential,1,False,20.96310557272727,105.86446147272727
+moi dai kim dinh cong,Hà Nội,Hoàng Mai,257,tam_phuong_du_an,"[mơ hồ osm_mot_phan, trải 2.1 km] Khu đô thị Định Công (1); Chung cư Đại Kim (1); Khu đô thị mới Đại Kim (1)",landuse=residential,4,True,20.984313458333332,105.83416722

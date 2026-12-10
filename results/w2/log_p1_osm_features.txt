@@ -1,0 +1,33 @@
+Đọc bộ nhớ đệm W2\cache\osm_unit_cache_p1.parquet
+Đơn vị có hình học: 2,467 | trúng bộ nhớ đệm 2,467 | phải tính 0: [] | tính lại để kiểm 20
+Điểm: 35 | đơn vị: 20 | phường: 47
+Số POI theo nhóm: {'giao_duc': 268, 'y_te': 138, 'cho_sieu_thi': 518, 'an_uong': 2045, 'tai_chinh': 416, 'du_lich': 1070, 'giai_tri': 714, 'ton_giao': 135, 'cua_hang': 1305} | tổng 6872
+Đường bờ biển: 46 | sông/kênh: 191 | mặt nước: 456
+Sân bay: ['Sân bay quốc tế Đà Nẵng', 'Sân bay Nước Mặn'] | iata: ['DAD', nan]
+Mốc trung tâm: đường OSM 'Cầu Rồng', số đoạn 3
+Tọa độ mốc trung tâm: POINT (108.22789628199297 16.06117197959774)
+Công trình dùng được: 53,063/54,894; diện tích sàn nền trung vị 55 m²
+Sử dụng đất (top 8): {'grass': 563, 'forest': 396, 'residential': 295, 'farmland': 96, 'cemetery': 50, 'basin': 50, 'industrial': 48, 'construction': 41}
+Đơn vị theo cấp đường (6 = quốc lộ/cao tốc ... 1 = đường nhỏ): {2.0: 13, 3.0: 4, 4.0: 1, 6.0: 2}
+Kiểm bộ nhớ đệm: 20 đơn vị tính lại khớp giá trị đã lưu (sai lệch tuyệt đối lớn nhất 0.00e+00)
+Phường không có đơn vị nào (không có đặc trưng trung bình): []
+Đã lưu: 2,467 đơn vị × 52 đặc trưng; 47 phường; 51,511 tin; dùng đặc trưng mức phường: 7,795
+Tỉ lệ thiếu lớn nhất: {'dt_cong_trinh_tv_500m': 0.0035, 'n_giao_duc_500m': 0.0, 'n_y_te_500m': 0.0, 'n_giao_duc_1000m': 0.0}
+
+Kiểm tra bằng mắt (đường quen thuộc):
+  bach dang|Bình Thuận: cách biển 2616 m, sông 438 m, trung tâm 919 m, sân bay 2984 m, POI 500 m 79, phủ công trình 250 m 0.04, cấp đường 5.0
+  tran phu|Hải Châu: cách biển 2130 m, sông 343 m, trung tâm 1235 m, sân bay 4161 m, POI 500 m 295, phủ công trình 250 m 0.22, cấp đường 5.0
+  nguyen van linh|An Hải Nam: cách biển 2461 m, sông 312 m, trung tâm 393 m, sân bay 3415 m, POI 500 m 176, phủ công trình 250 m 0.03, cấp đường 5.0
+  ton duc thang|Hòa An: cách biển 1923 m, sông 157 m, trung tâm 5684 m, sân bay 3100 m, POI 500 m 52, phủ công trình 250 m 0.03, cấp đường 6.0
+  le duan|Chính Gián: cách biển 1091 m, sông 1809 m, trung tâm 2106 m, sân bay 3129 m, POI 500 m 142, phủ công trình 250 m 0.02, cấp đường 5.0
+
+Mật độ dữ liệu OSM theo quận (trung bình đơn vị):
+              n_poi_500m  n_cong_trinh_500m  ti_le_phu_cong_trinh_500m
+quan                                                                  
+Cẩm Lệ             15.70              48.13                       0.02
+Hòa Vang            3.33             156.44                       0.02
+Hải Châu           99.31             120.58                       0.05
+Liên Chiểu         16.24              24.70                       0.02
+Ngũ Hành Sơn       85.36             147.36                       0.04
+Sơn Trà            89.07             224.99                       0.08
+Thanh Khê          50.54              70.84                       0.03

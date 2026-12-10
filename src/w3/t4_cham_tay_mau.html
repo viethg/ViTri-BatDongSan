@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chấm định vị đơn vị</title>
+<style>
+:root { --bg:#ffffff; --fg:#1d232b; --mu:#5b6573; --bd:#d5dbe3; --pn:#f5f7fa; --ac:#1f4fbf; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:14px/1.45 system-ui, "Segoe UI", Arial, sans-serif; }
+header { padding:10px 16px; border-bottom:1px solid var(--bd); display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+header h1 { font-size:16px; margin:0; }
+#tien_do { color:var(--mu); }
+main { display:flex; gap:16px; padding:12px 16px; flex-wrap:wrap; }
+#ban_do { flex:0 0 auto; }
+svg { width:min(560px, calc(100vw - 32px)); height:auto; border:1px solid var(--bd); background:#fbfbf8; }
+#ben { flex:1 1 360px; min-width:300px; max-width:640px; }
+.ten { font-size:20px; font-weight:600; margin:0 0 2px; }
+.phuong { color:var(--mu); margin-bottom:10px; }
+.khoi { background:var(--pn); border:1px solid var(--bd); border-radius:6px; padding:8px 10px; margin-bottom:10px; }
+.khoi h3 { font-size:13px; margin:0 0 4px; color:var(--mu); font-weight:600; }
+a { color:var(--ac); }
+.nut { display:grid; grid-template-columns:1fr 1fr; gap:6px; margin-bottom:8px; }
+button { font:inherit; padding:8px 10px; border:1px solid var(--bd); border-radius:6px; background:#fff; cursor:pointer; text-align:left; }
+button.chon { outline:3px solid var(--ac); background:#e8efff; }
+button:focus-visible { outline:3px solid var(--ac); }
+.dieu_huong { display:flex; gap:6px; flex-wrap:wrap; }
+input[type=text] { width:100%; font:inherit; padding:6px 8px; border:1px solid var(--bd); border-radius:6px; }
+ul { margin:4px 0 0 18px; padding:0; }
+.chu_giai span { display:inline-block; margin-right:12px; white-space:nowrap; }
+.mau { display:inline-block; width:18px; height:0; vertical-align:middle; margin-right:4px; }
+small { color:var(--mu); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Chấm định vị đơn vị (T4)</h1>
+  <span id="tien_do"></span>
+  <button id="tai">Tải t4_nhan.csv</button>
+  <small>Phím: 1 Đúng · 2 Một phần · 3 Sai · 4 Không chấm được · ← → chuyển thẻ. Kết quả tự lưu trong trình duyệt này.</small>
+</header>
+<main>
+  <div id="ban_do"></div>
+  <div id="ben">
+    <p class="ten" id="ten"></p>
+    <div class="phuong" id="phuong"></div>
+    <div class="khoi">
+      <h3>Kiểm tên đường trên Google Maps (chỉ để xác nhận TÊN đường)</h3>
+      <div id="lien_ket"></div>
+    </div>
+    <div class="khoi">
+      <h3>Tiêu chí</h3>
+      <div><b>Đúng</b>: Google Maps cho thấy đoạn tô đỏ (khoảng 80% chiều dài trở lên) là đường mang tên trên, <b>và</b> theo viền xanh trong thẻ, đoạn tô nằm trong phường hoặc sát viền (phần ngoài viền không xa hơn khoảng 300 m).</div>
+      <div><b>Một phần</b>: đoạn tô có đường mang tên trên nhưng lẫn từ khoảng 20% chiều dài trở lên của đường mang tên khác; hoặc từ khoảng 20% chiều dài nằm ngoài viền xanh và xa hơn khoảng 300 m.</div>
+      <div><b>Sai</b>: đoạn tô không phải đường mang tên trên (Google ghi tên khác, hoặc đường mang tên đó ở chỗ khác).</div>
+      <div><b>Không chấm được</b>: Google Maps không hiện tên đường ở các điểm 1–3.</div>
+      <div><small>Không dùng địa giới phường trên Google (Google theo hệ sau 07/2025, khác hệ 47 phường của tin). Ranh giới chỉ xem trên viền xanh trong thẻ.</small></div>
+    </div>
+    <div class="nut" id="nut"></div>
+    <input type="text" id="ghi_chu" placeholder="Ghi chú (không bắt buộc)">
+    <div class="dieu_huong" style="margin-top:8px">
+      <button id="truoc">← Thẻ trước</button>
+      <button id="sau">Thẻ sau →</button>
+      <button id="chua">Đến thẻ chưa chấm</button>
+    </div>
+    <div class="khoi" style="margin-top:10px">
+      <h3>Tiêu đề tin trên đơn vị này (tối đa 3)</h3>
+      <ul id="tieu_de"></ul>
+    </div>
+    <div class="chu_giai"><small>
+      <span><i class="mau" style="border-top:5px solid #d62728"></i>đoạn đường được gán</span>
+      <span><i class="mau" style="border-top:3px solid #1f4fbf"></i>viền phường ghi trong tin</span>
+      <span><i class="mau" style="border-top:2px dashed #7a7a7a"></i>viền phường khác</span>
+      <span><i class="mau" style="border-top:2px solid #c9c9c9"></i>đường xung quanh (OSM, không ghi tên)</span>
+      <span><i class="mau" style="border-top:2px solid #8fbbe3"></i>sông, biển, hồ</span>
+    </small></div>
+  </div>
+</main>
+<script>
+const DATA = /*DATA*/[];
+const NHAN = [["dung", "1 · Đúng"], ["mot_phan", "2 · Một phần"], ["sai", "3 · Sai"], ["khong_cham_duoc", "4 · Không chấm được"]];
+const KEY = "t4_nhan_v1";
+let st = {};
+try { st = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { st = {}; }
+function luu() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }
+let i = 0;
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function ve() {
+  const d = DATA[i];
+  const pts = d.diem.map((p, k) =>
+    `<circle cx="${p.x}" cy="${p.y}" r="9" fill="#fff" stroke="#111" stroke-width="1.5"/>` +
+    `<text x="${p.x}" y="${p.y + 4}" text-anchor="middle" font-size="11" font-weight="700">${k + 1}</text>`).join("");
+  $("ban_do").innerHTML =
+    `<svg viewBox="0 0 560 560" role="img" aria-label="Bản đồ đơn vị ${esc(d.duong)}">
+      <path d="${d.wt}" fill="none" stroke="#8fbbe3" stroke-width="2"/>
+      <path d="${d.bg}" fill="none" stroke="#c9c9c9" stroke-width="1.6"/>
+      <path d="${d.wk}" fill="none" stroke="#7a7a7a" stroke-width="1.5" stroke-dasharray="6 4"/>
+      <path d="${d.wn}" fill="none" stroke="#1f4fbf" stroke-width="3"/>
+      <path d="${d.seg}" fill="none" stroke="#d62728" stroke-width="5" stroke-opacity="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+      ${pts}
+      <rect x="14" y="526" width="${d.tl.px + 12}" height="24" fill="#fff" fill-opacity="0.85"/>
+      <line x1="20" y1="540" x2="${20 + d.tl.px}" y2="540" stroke="#111" stroke-width="2"/>
+      <text x="20" y="535" font-size="10">${d.tl.m >= 1000 ? (d.tl.m / 1000) + " km" : d.tl.m + " m"}</text>
+    </svg>`;
+  if (!d.wn) $("ban_do").insertAdjacentHTML("beforeend",
+    `<div><small>Không thấy viền xanh vì cả khung nhìn nằm trọn trong phường ${esc(d.phuong)}.</small></div>`);
+  $("ten").textContent = d.duong;
+  $("phuong").textContent = "Phường ghi trong tin: " + d.phuong + " (hệ 47 phường, NQ 1251)";
+  $("lien_ket").innerHTML = d.diem.map((p, k) =>
+    `<a href="https://www.google.com/maps/@${p.lat},${p.lon},18z" target="_blank" rel="noopener">Mở Google Maps tại điểm ${k + 1}</a>`).join(" · ") +
+    `<br><a href="${d.tim}" target="_blank" rel="noopener">Tìm "${esc(d.duong)}, Đà Nẵng" trên Google Maps</a>`;
+  $("tieu_de").innerHTML = d.tieu_de.map(t => `<li>${esc(t)}</li>`).join("");
+  const cur = st[d.ma] || {};
+  $("nut").innerHTML = NHAN.map(([v, t]) => `<button data-v="${v}" class="${cur.nhan === v ? "chon" : ""}">${t}</button>`).join("");
+  document.querySelectorAll("#nut button").forEach(b => b.onclick = () => chon(b.dataset.v));
+  $("ghi_chu").value = cur.ghi_chu || "";
+  const xong = DATA.filter(x => st[x.ma] && st[x.ma].nhan).length;
+  $("tien_do").textContent = `Thẻ ${i + 1}/${DATA.length} (${d.ma}) · đã chấm ${xong}/${DATA.length}`;
+}
+function chon(v) {
+  const d = DATA[i];
+  st[d.ma] = { ...(st[d.ma] || {}), nhan: v, ghi_chu: $("ghi_chu").value, thoi_diem: new Date().toISOString() };
+  luu();
+  if (i < DATA.length - 1) i++;
+  ve();
+}
+$("ghi_chu").addEventListener("input", () => { const d = DATA[i]; st[d.ma] = { ...(st[d.ma] || {}), ghi_chu: $("ghi_chu").value }; luu(); });
+$("truoc").onclick = () => { if (i > 0) { i--; ve(); } };
+$("sau").onclick = () => { if (i < DATA.length - 1) { i++; ve(); } };
+$("chua").onclick = () => { const k = DATA.findIndex(x => !(st[x.ma] && st[x.ma].nhan)); if (k >= 0) { i = k; ve(); } };
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "INPUT") return;
+  if (["1", "2", "3", "4"].includes(e.key)) chon(NHAN[+e.key - 1][0]);
+  else if (e.key === "ArrowLeft") $("truoc").click();
+  else if (e.key === "ArrowRight") $("sau").click();
+});
+$("tai").onclick = () => {
+  const q = s => '"' + String(s ?? "").replace(/"/g, '""') + '"';
+  const rows = [["ma_the", "unit_id", "nhan", "ghi_chu", "thoi_diem"].join(",")].concat(
+    DATA.map(d => { const s = st[d.ma] || {}; return [d.ma, d.unit_id, s.nhan || "", s.ghi_chu || "", s.thoi_diem || ""].map(q).join(","); }));
+  const blob = new Blob(["﻿" + rows.join("\n")], { type: "text/csv;charset=utf-8" });
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "t4_nhan.csv"; a.click();
+};
+ve();
+</script>
+</body>
+</html>

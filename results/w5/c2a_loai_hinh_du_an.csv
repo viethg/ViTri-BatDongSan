@@ -1,0 +1,405 @@
+﻿loai,tinh,ma_du_an,du_an,so_tin,so_tin_khop,ty_le_khop,co,ly_do,tu_khoa_hay_gap
+nam50,Hà Nội,HN0539,reflection west lake,15,9,0.6,1,tỉ lệ tin,thương mại dịch vụ: 10
+nam50,Hà Nội,HN0649,grandeur palace pham hung,2,1,0.5,1,tỉ lệ tin,officetel: 1
+nam50,Hồ Chí Minh,HCM0052,sky center,245,85,0.3469,1,tỉ lệ tin,officetel: 164
+nam50,Hồ Chí Minh,HCM0231,golden king,74,51,0.6892,1,tỉ lệ tin,officetel: 101
+nam50,Hồ Chí Minh,HCM0408,tulip tower,22,7,0.3182,1,tỉ lệ tin,officetel: 11
+nam50,Hồ Chí Minh,HCM0500,venus luxury,6,2,0.3333,1,tỉ lệ tin,officetel: 1; thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0533,royal van phuc van phuc city,3,1,0.3333,1,tỉ lệ tin,sở hữu 50 năm: 1
+nam50,Hồ Chí Minh,HCM0564,viet phu garden,2,1,0.5,1,tỉ lệ tin,thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0625,thu duc central park,1,1,1.0,1,tỉ lệ tin,thương mại dịch vụ: 1; sở hữu 50 năm: 1
+nam50,Hà Nội,HN0001,vinhomes ocean park,1690,1,0.0006,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0002,zurich vinhomes ocean park,965,1,0.001,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0004,vinhomes smart city,858,2,0.0023,0,,thương mại dịch vụ: 2
+nam50,Hà Nội,HN0005,sun feliza suites cau giay,781,8,0.0102,0,,thương mại dịch vụ: 5; officetel: 2; sở hữu 50 năm: 1
+nam50,Hà Nội,HN0006,masteri west heights,742,1,0.0013,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0007,goldmark city,738,1,0.0014,0,,sở hữu 50 năm: 1
+nam50,Hà Nội,HN0008,d capitale,671,33,0.0492,0,,officetel: 18; sở hữu 50 năm: 15; thương mại dịch vụ: 2
+nam50,Hà Nội,HN0010,thanh ha,604,2,0.0033,0,,thương mại dịch vụ: 2
+nam50,Hà Nội,HN0011,sapphire 2 vinhomes ocean park,594,1,0.0017,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0013,30t nam trung yen,557,17,0.0305,0,,thương mại dịch vụ: 17
+nam50,Hà Nội,HN0015,sapphire 1 vinhomes ocean park,546,18,0.033,0,,thương mại dịch vụ: 21
+nam50,Hà Nội,HN0016,phan sapphire 2 vinhomes smart city,537,1,0.0019,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0018,imperia smart city,530,1,0.0019,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0019,masteri lakeside,504,3,0.006,0,,thương mại dịch vụ: 3
+nam50,Hà Nội,HN0020,eurowindow river park,501,1,0.002,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0021,vinhomes gardenia,500,2,0.004,0,,thương mại dịch vụ: 2
+nam50,Hà Nội,HN0022,khai son city,474,16,0.0338,0,,thương mại dịch vụ: 10; officetel: 6
+nam50,Hà Nội,HN0023,melody residences,469,8,0.0171,0,,sở hữu 50 năm: 6; thương mại dịch vụ: 2
+nam50,Hà Nội,HN0024,hpc landmark 105,459,1,0.0022,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0026,thap doi kepler land,446,12,0.0269,0,,thương mại dịch vụ: 15
+nam50,Hà Nội,HN0027,sapphire vinhomes smart city,444,1,0.0023,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0028,wisteria,440,1,0.0023,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0031,zenpark,419,1,0.0024,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0033,jade square,409,8,0.0196,0,,officetel: 4; sở hữu 50 năm: 2; thương mại dịch vụ: 2
+nam50,Hà Nội,HN0037,x2 dai kim,377,51,0.1353,0,,thương mại dịch vụ: 52
+nam50,Hà Nội,HN0041,vinhomes west point,359,7,0.0195,0,,officetel: 7; thương mại dịch vụ: 1; hđmb 50 năm: 1
+nam50,Hà Nội,HN0044,senique,354,6,0.0169,0,,thương mại dịch vụ: 6
+nam50,Hà Nội,HN0050,gelexia riverside,332,1,0.003,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0051,gold season,317,1,0.0032,0,,hđmb 50 năm: 1
+nam50,Hà Nội,HN0053,iris garden 30 tran huu duc,317,1,0.0032,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0057,roman plaza,303,1,0.0033,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0060,golden westlake,296,1,0.0034,0,,sở hữu 50 năm: 1
+nam50,Hà Nội,HN0062,ruby park phuc loi,295,26,0.0881,0,,thương mại dịch vụ: 26
+nam50,Hà Nội,HN0066,flc complex 36 pham hung,285,2,0.007,0,,hđmb 50 năm: 2
+nam50,Hà Nội,HN0067,imperia signature co loa,285,4,0.014,0,,thương mại dịch vụ: 4
+nam50,Hà Nội,HN0071,golden park tower,277,1,0.0036,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0072,90 nguyen tuan,272,5,0.0184,0,,thương mại dịch vụ: 4; sở hữu 50 năm: 1
+nam50,Hà Nội,HN0073,moi dich vong,270,1,0.0037,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0077,galia yen so,263,5,0.019,0,,thương mại dịch vụ: 5
+nam50,Hà Nội,HN0082,sola park imperia smart city giai doan 2,255,1,0.0039,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0083,yen hoa,253,4,0.0158,0,,thương mại dịch vụ: 4
+nam50,Hà Nội,HN0085,goldsilk complex,251,2,0.008,0,,thương mại dịch vụ: 2
+nam50,Hà Nội,HN0087,phan victoria vinhomes smart city,244,1,0.0041,0,,sở hữu 50 năm: 1
+nam50,Hà Nội,HN0089,galaxy tower,241,2,0.0083,0,,thương mại dịch vụ: 2
+nam50,Hà Nội,HN0092,lumiere prime hills,235,3,0.0128,0,,thương mại dịch vụ: 3
+nam50,Hà Nội,HN0094,blue gem tower,231,1,0.0043,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0095,vinhomes green bay,230,7,0.0304,0,,hđmb 50 năm: 6; sở hữu 50 năm: 4
+nam50,Hà Nội,HN0096,hausman,227,1,0.0044,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0098,cau giay center point,223,1,0.0045,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0101,sun me tri,221,13,0.0588,0,,thương mại dịch vụ: 16
+nam50,Hà Nội,HN0108,sky central,210,5,0.0238,0,,thương mại dịch vụ: 5
+nam50,Hà Nội,HN0114,home city trung kinh trung kinh complex,204,1,0.0049,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0118,moi tan tay do,202,2,0.0099,0,,thương mại dịch vụ: 2
+nam50,Hà Nội,HN0119,heritage west lake,201,30,0.1493,0,,officetel: 24; sở hữu 50 năm: 10; thương mại dịch vụ: 5
+nam50,Hà Nội,HN0120,queen,201,2,0.01,0,,thương mại dịch vụ: 2
+nam50,Hà Nội,HN0122,lumiere orient pearl,198,1,0.0051,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0124,greenera southmark,197,1,0.0051,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0132,sunshine garden,188,2,0.0106,0,,thương mại dịch vụ: 2
+nam50,Hà Nội,HN0133,bamboo airways tower,185,1,0.0054,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0137,seasons avenue,181,1,0.0055,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0138,indochina plaza,180,4,0.0222,0,,thương mại dịch vụ: 4
+nam50,Hà Nội,HN0150,moi thanh ha b thanh ha muong thanh,169,2,0.0118,0,,thương mại dịch vụ: 2
+nam50,Hà Nội,HN0153,green park vinh hung,164,2,0.0122,0,,thương mại dịch vụ: 2
+nam50,Hà Nội,HN0156,homeland,161,2,0.0124,0,,thương mại dịch vụ: 2
+nam50,Hà Nội,HN0160,noble crystal tay ho,160,2,0.0125,0,,sở hữu 50 năm: 2
+nam50,Hà Nội,HN0167,lumiere essence peak,154,1,0.0065,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0168,mhd trung van,154,1,0.0065,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0169,matrix premium,151,5,0.0331,0,,thương mại dịch vụ: 6
+nam50,Hà Nội,HN0170,handi resco le van luong,149,2,0.0134,0,,thương mại dịch vụ: 2
+nam50,Hà Nội,HN0172,sails tower,148,1,0.0068,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0174,discovery complex discovery skyline,146,1,0.0068,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0180,nine,143,4,0.028,0,,thương mại dịch vụ: 4
+nam50,Hà Nội,HN0185,grand sunlake,134,4,0.0299,0,,officetel: 4; sở hữu 50 năm: 1; thương mại dịch vụ: 1
+nam50,Hà Nội,HN0187,vimeco ii nguyen chanh,134,11,0.0821,0,,thương mại dịch vụ: 11
+nam50,Hà Nội,HN0188,nine tower,133,5,0.0376,0,,thương mại dịch vụ: 5
+nam50,Hà Nội,HN0189,an binh plaza,132,4,0.0303,0,,hđmb 50 năm: 3; condotel: 1
+nam50,Hà Nội,HN0191,my dinh plaza 2,130,1,0.0077,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0193,king palace,128,2,0.0156,0,,condotel: 2
+nam50,Hà Nội,HN0194,vinaconex 1,128,1,0.0078,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0199,mandarin garden 2,124,2,0.0161,0,,thương mại dịch vụ: 2
+nam50,Hà Nội,HN0205,an binh homeland,119,3,0.0252,0,,thương mại dịch vụ: 4
+nam50,Hà Nội,HN0207,vesta,118,2,0.0169,0,,thương mại dịch vụ: 2
+nam50,Hà Nội,HN0214,nha o xa hoi dong mo,114,1,0.0088,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0215,t t riverview,114,8,0.0702,0,,thương mại dịch vụ: 8
+nam50,Hà Nội,HN0225,197 tran phu,109,2,0.0183,0,,thương mại dịch vụ: 2
+nam50,Hà Nội,HN0226,capital elite,109,9,0.0826,0,,thương mại dịch vụ: 6; sở hữu 50 năm: 4
+nam50,Hà Nội,HN0227,ct3 tay nam linh dam hud3 linh dam,109,1,0.0092,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0229,xuan mai riverside,109,1,0.0092,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0233,long bien central,107,1,0.0093,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0236,thang long capital,104,1,0.0096,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0244,binh vuong tower,99,4,0.0404,0,,thương mại dịch vụ: 4
+nam50,Hà Nội,HN0249,thang long victory,96,3,0.0312,0,,thương mại dịch vụ: 3
+nam50,Hà Nội,HN0250,flc landmark tower,94,2,0.0213,0,,thương mại dịch vụ: 2
+nam50,Hà Nội,HN0251,rivea residences,94,1,0.0106,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0255,nam cuong co nhue moi co nhue,93,1,0.0108,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0257,flc green apartment,92,2,0.0217,0,,hđmb 50 năm: 2
+nam50,Hà Nội,HN0273,noble crystal long bien,83,11,0.1325,0,,thương mại dịch vụ: 11
+nam50,Hà Nội,HN0283,sky 9,79,8,0.1013,0,,thương mại dịch vụ: 8
+nam50,Hà Nội,HN0290,geleximco southern star,77,2,0.026,0,,officetel: 3; sở hữu 50 năm: 1
+nam50,Hà Nội,HN0293,legacy alpha valley,77,1,0.013,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0322,licogi 13 tower,65,1,0.0154,0,,hđmb 50 năm: 1
+nam50,Hà Nội,HN0335,ninety complex,62,3,0.0484,0,,thương mại dịch vụ: 2; hđmb 50 năm: 1
+nam50,Hà Nội,HN0339,tan viet tower,61,8,0.1311,0,,thương mại dịch vụ: 8
+nam50,Hà Nội,HN0342,metropoli5,60,13,0.2167,0,,thương mại dịch vụ: 17
+nam50,Hà Nội,HN0351,ha dinh tower,58,1,0.0172,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0357,173 xuan thuy,56,2,0.0357,0,,thương mại dịch vụ: 2
+nam50,Hà Nội,HN0370,masteri sky quarter,54,2,0.037,0,,thương mại dịch vụ: 2
+nam50,Hà Nội,HN0374,garden,53,1,0.0189,0,,officetel: 1
+nam50,Hà Nội,HN0386,startup tower,50,3,0.06,0,,thương mại dịch vụ: 3
+nam50,Hà Nội,HN0387,hinode royal park kim chung di trach,49,3,0.0612,0,,thương mại dịch vụ: 4; officetel: 1
+nam50,Hà Nội,HN0407,rainbow linh dam,43,2,0.0465,0,,thương mại dịch vụ: 2
+nam50,Hà Nội,HN0426,trinity tower,38,3,0.0789,0,,sở hữu 50 năm: 1; officetel: 1; hđmb 50 năm: 1
+nam50,Hà Nội,HN0441,sunshine center,35,2,0.0571,0,,officetel: 2
+nam50,Hà Nội,HN0445,diamond goldmark city,34,1,0.0294,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0453,qms tower to huu,33,1,0.0303,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0457,yen hoa sunshine g3ab yen hoa,32,6,0.1875,0,,thương mại dịch vụ: 6
+nam50,Hà Nội,HN0468,phung khoang,30,3,0.1,0,,thương mại dịch vụ: 3
+nam50,Hà Nội,HN0482,sun grand city quang an residence,28,1,0.0357,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0485,nhom nha o tay nam me tri,27,1,0.037,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0499,to hop thuy loi tower,24,4,0.1667,0,,thương mại dịch vụ: 4
+nam50,Hà Nội,HN0548,199 ho tung mau,13,1,0.0769,0,,thương mại dịch vụ: 1
+nam50,Hà Nội,HN0552,moi nam an khanh sudico,13,2,0.1538,0,,thương mại dịch vụ: 2
+nam50,Hà Nội,HN0563,25 tan mai,11,3,0.2727,0,,thương mại dịch vụ: 3
+nam50,Hà Nội,HN0576,to hop 108 nguyen trai,10,1,0.1,0,,thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0001,vinhomes central park,1271,46,0.0362,0,,officetel: 53; sở hữu 50 năm: 4; hđmb 50 năm: 1
+nam50,Hồ Chí Minh,HCM0002,masteri an phu,1119,28,0.025,0,,thương mại dịch vụ: 17; sở hữu 50 năm: 15; officetel: 7
+nam50,Hồ Chí Minh,HCM0003,beverly vinhomes grand park,1017,2,0.002,0,,thương mại dịch vụ: 2
+nam50,Hồ Chí Minh,HCM0004,origami vinhomes grand park,843,7,0.0083,0,,thương mại dịch vụ: 6; sở hữu 50 năm: 1
+nam50,Hồ Chí Minh,HCM0005,lumiere riversides lumiere riverside,805,6,0.0075,0,,sở hữu 50 năm: 5; thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0006,vinhomes golden river,747,36,0.0482,0,,officetel: 47; thương mại dịch vụ: 2; sở hữu 50 năm: 1
+nam50,Hồ Chí Minh,HCM0007,vinhomes grand park,739,3,0.0041,0,,thương mại dịch vụ: 4
+nam50,Hồ Chí Minh,HCM0009,sun avenue,582,101,0.1735,0,,officetel: 170; sở hữu 50 năm: 1
+nam50,Hồ Chí Minh,HCM0010,sunrise city sunrise city view,573,48,0.0838,0,,officetel: 81
+nam50,Hồ Chí Minh,HCM0013,green star sky garden,519,3,0.0058,0,,thương mại dịch vụ: 3
+nam50,Hồ Chí Minh,HCM0014,sunrise riverside nha be,517,62,0.1199,0,,officetel: 103; sở hữu 50 năm: 1
+nam50,Hồ Chí Minh,HCM0015,lavida plus,490,145,0.2959,0,,officetel: 300; sở hữu 50 năm: 6; thương mại dịch vụ: 3
+nam50,Hồ Chí Minh,HCM0017,eco green,476,15,0.0315,0,,officetel: 15
+nam50,Hồ Chí Minh,HCM0018,akari city,475,1,0.0021,0,,thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0019,sunwah pearl,475,3,0.0063,0,,officetel: 3
+nam50,Hồ Chí Minh,HCM0020,glory heights vinhomes grand park,458,10,0.0218,0,,thương mại dịch vụ: 10
+nam50,Hồ Chí Minh,HCM0021,rainbow vinhomes grand park,407,4,0.0098,0,,thương mại dịch vụ: 3; officetel: 2
+nam50,Hồ Chí Minh,HCM0023,diamond centery,394,3,0.0076,0,,sở hữu 50 năm: 3
+nam50,Hồ Chí Minh,HCM0025,peak midtown,388,1,0.0026,0,,thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0027,grand marina saigon,375,4,0.0107,0,,officetel: 5
+nam50,Hồ Chí Minh,HCM0028,sky garden 3,370,3,0.0081,0,,thương mại dịch vụ: 3
+nam50,Hồ Chí Minh,HCM0035,botanica premier,327,22,0.0673,0,,officetel: 35
+nam50,Hồ Chí Minh,HCM0036,q7 saigon riverside,326,1,0.0031,0,,officetel: 1
+nam50,Hồ Chí Minh,HCM0038,kingston residence,310,82,0.2645,0,,officetel: 207
+nam50,Hồ Chí Minh,HCM0043,hado centrosa garden ha do centrosa garden,277,1,0.0036,0,,officetel: 1
+nam50,Hồ Chí Minh,HCM0044,saigon south residences,275,1,0.0036,0,,officetel: 2
+nam50,Hồ Chí Minh,HCM0047,de la sol capitaland quan 4,259,22,0.0849,0,,officetel: 22
+nam50,Hồ Chí Minh,HCM0049,midtown phu my hung,255,1,0.0039,0,,thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0053,paris hoang kim,243,18,0.0741,0,,officetel: 17; sở hữu 50 năm: 1
+nam50,Hồ Chí Minh,HCM0057,ascent lakeside,226,8,0.0354,0,,officetel: 7; thương mại dịch vụ: 2
+nam50,Hồ Chí Minh,HCM0060,essensia sky,220,10,0.0455,0,,sở hữu 50 năm: 10; thương mại dịch vụ: 6
+nam50,Hồ Chí Minh,HCM0065,him lam cho lon,213,1,0.0047,0,,condotel: 1
+nam50,Hồ Chí Minh,HCM0066,kingdom 101,212,1,0.0047,0,,officetel: 1
+nam50,Hồ Chí Minh,HCM0067,pegasuite,212,18,0.0849,0,,officetel: 27
+nam50,Hồ Chí Minh,HCM0069,moonlight boulevard,209,7,0.0335,0,,officetel: 9
+nam50,Hồ Chí Minh,HCM0070,lexington residence,208,45,0.2163,0,,officetel: 77
+nam50,Hồ Chí Minh,HCM0074,tresor quan 4,204,35,0.1716,0,,officetel: 52
+nam50,Hồ Chí Minh,HCM0076,global city,203,16,0.0788,0,,sở hữu 50 năm: 9; thương mại dịch vụ: 7; officetel: 3
+nam50,Hồ Chí Minh,HCM0078,d lusso,202,1,0.005,0,,thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0079,scenic valley 1,201,1,0.005,0,,officetel: 1
+nam50,Hồ Chí Minh,HCM0080,saigon royal residence,197,32,0.1624,0,,officetel: 55
+nam50,Hồ Chí Minh,HCM0083,botanica,188,8,0.0426,0,,officetel: 10
+nam50,Hồ Chí Minh,HCM0085,orchard garden,188,25,0.133,0,,officetel: 40
+nam50,Hồ Chí Minh,HCM0091,orchard park view,180,25,0.1389,0,,officetel: 38
+nam50,Hồ Chí Minh,HCM0093,q7 boulevard,177,9,0.0508,0,,officetel: 12
+nam50,Hồ Chí Minh,HCM0094,moonlight park view,174,5,0.0287,0,,sở hữu 50 năm: 3; officetel: 3
+nam50,Hồ Chí Minh,HCM0095,safira khang dien,173,1,0.0058,0,,thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0097,citi grand,166,17,0.1024,0,,officetel: 11; sở hữu 50 năm: 5; thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0102,cosmo city,158,6,0.038,0,,thương mại dịch vụ: 6
+nam50,Hồ Chí Minh,HCM0116,saigon mia mia,151,23,0.1523,0,,officetel: 32; thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0117,gateway thao dien,150,4,0.0267,0,,thương mại dịch vụ: 4
+nam50,Hồ Chí Minh,HCM0118,westgate,149,1,0.0067,0,,thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0124,chanh hung giai viet,143,1,0.007,0,,officetel: 1
+nam50,Hồ Chí Minh,HCM0125,masteri grand view global city,143,1,0.007,0,,sở hữu 50 năm: 1
+nam50,Hồ Chí Minh,HCM0126,manor,142,18,0.1268,0,,officetel: 21
+nam50,Hồ Chí Minh,HCM0127,newton residence,142,13,0.0915,0,,officetel: 19
+nam50,Hồ Chí Minh,HCM0129,thai an apartment,141,1,0.0071,0,,officetel: 1
+nam50,Hồ Chí Minh,HCM0130,prince residence,139,1,0.0072,0,,officetel: 1
+nam50,Hồ Chí Minh,HCM0131,richmond city,139,22,0.1583,0,,officetel: 32; thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0133,terra royal,139,3,0.0216,0,,officetel: 3
+nam50,Hồ Chí Minh,HCM0138,asiana capella,135,3,0.0222,0,,thương mại dịch vụ: 2; officetel: 2
+nam50,Hồ Chí Minh,HCM0139,aurora residences,135,20,0.1481,0,,officetel: 26
+nam50,Hồ Chí Minh,HCM0141,centana thu thiem,135,27,0.2,0,,officetel: 43; sở hữu 50 năm: 3
+nam50,Hồ Chí Minh,HCM0142,la astoria la astoria giai doan 2,135,4,0.0296,0,,officetel: 6
+nam50,Hồ Chí Minh,HCM0146,flora novia,130,1,0.0077,0,,officetel: 2
+nam50,Hồ Chí Minh,HCM0148,sky 9,129,2,0.0155,0,,officetel: 1; thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0151,thao dien green,128,2,0.0156,0,,sở hữu 50 năm: 2
+nam50,Hồ Chí Minh,HCM0152,central premium,127,28,0.2205,0,,officetel: 43; thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0153,icon 56,126,7,0.0556,0,,officetel: 7
+nam50,Hồ Chí Minh,HCM0155,lancaster legacy lancaster nguyen trai,124,12,0.0968,0,,officetel: 19; sở hữu 50 năm: 2
+nam50,Hồ Chí Minh,HCM0159,viva plaza,123,2,0.0163,0,,officetel: 2
+nam50,Hồ Chí Minh,HCM0160,park avenue,122,25,0.2049,0,,officetel: 28; sở hữu 50 năm: 3
+nam50,Hồ Chí Minh,HCM0161,manor tp,121,17,0.1405,0,,officetel: 17
+nam50,Hồ Chí Minh,HCM0164,pegasuite 2,120,11,0.0917,0,,officetel: 19
+nam50,Hồ Chí Minh,HCM0167,richstar,117,2,0.0171,0,,sở hữu 50 năm: 2
+nam50,Hồ Chí Minh,HCM0172,everrich infinity,113,3,0.0265,0,,officetel: 3
+nam50,Hồ Chí Minh,HCM0173,metropole thu thiem,113,1,0.0088,0,,thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0174,grand riverside,112,2,0.0179,0,,officetel: 2
+nam50,Hồ Chí Minh,HCM0175,landmark vinhomes central park,112,14,0.125,0,,officetel: 19
+nam50,Hồ Chí Minh,HCM0176,phu hoang anh,112,1,0.0089,0,,thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0178,mia,109,22,0.2018,0,,officetel: 29
+nam50,Hồ Chí Minh,HCM0179,sunview town,109,1,0.0092,0,,thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0181,lavita charm,107,7,0.0654,0,,officetel: 11
+nam50,Hồ Chí Minh,HCM0183,fiato uptown,106,7,0.066,0,,thương mại dịch vụ: 7
+nam50,Hồ Chí Minh,HCM0187,garden gate,100,14,0.14,0,,officetel: 24; thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0191,homyland riverside homyland 3,95,2,0.0211,0,,officetel: 3
+nam50,Hồ Chí Minh,HCM0198,constrexim copac square,93,1,0.0108,0,,thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0215,samland giai viet,83,1,0.012,0,,officetel: 1
+nam50,Hồ Chí Minh,HCM0216,republic plaza,82,20,0.2439,0,,officetel: 35
+nam50,Hồ Chí Minh,HCM0228,depot metro tham luong,75,1,0.0133,0,,thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0230,urban hill phu my hung,75,1,0.0133,0,,thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0235,everrich i,72,8,0.1111,0,,thương mại dịch vụ: 8
+nam50,Hồ Chí Minh,HCM0237,luxcity,72,10,0.1389,0,,officetel: 13
+nam50,Hồ Chí Minh,HCM0239,linh tay tower,71,3,0.0423,0,,officetel: 6; thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0241,soho residence,71,2,0.0282,0,,officetel: 5
+nam50,Hồ Chí Minh,HCM0251,ehome s phu huu,66,2,0.0303,0,,thương mại dịch vụ: 4
+nam50,Hồ Chí Minh,HCM0255,carillon 3,65,1,0.0154,0,,thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0256,florita,65,11,0.1692,0,,officetel: 18
+nam50,Hồ Chí Minh,HCM0261,hung phat silver star,63,2,0.0317,0,,thương mại dịch vụ: 2; officetel: 1
+nam50,Hồ Chí Minh,HCM0302,ansana by kita,47,5,0.1064,0,,officetel: 5
+nam50,Hồ Chí Minh,HCM0306,berkley thu duc,46,2,0.0435,0,,sở hữu 50 năm: 2
+nam50,Hồ Chí Minh,HCM0312,h2 hoang dieu,44,1,0.0227,0,,officetel: 1
+nam50,Hồ Chí Minh,HCM0318,stown thu duc,43,1,0.0233,0,,condotel: 1
+nam50,Hồ Chí Minh,HCM0322,landmark 81,42,6,0.1429,0,,officetel: 6
+nam50,Hồ Chí Minh,HCM0331,hoang quoc viet,39,4,0.1026,0,,officetel: 10
+nam50,Hồ Chí Minh,HCM0339,cao oc h2 hoang dieu,37,1,0.027,0,,officetel: 1
+nam50,Hồ Chí Minh,HCM0351,phuc yen prosper pho dong ten cu saigon east town,32,5,0.1562,0,,officetel: 5
+nam50,Hồ Chí Minh,HCM0359,st moritz pham van dong,30,5,0.1667,0,,officetel: 5; thương mại dịch vụ: 2
+nam50,Hồ Chí Minh,HCM0365,stown tham luong,29,1,0.0345,0,,thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0389,thu thiem dragon,26,1,0.0385,0,,thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0391,d vela,25,5,0.2,0,,officetel: 10
+nam50,Hồ Chí Minh,HCM0418,peridot building,19,1,0.0526,0,,thương mại dịch vụ: 1
+nam50,Hồ Chí Minh,HCM0423,la cosmo residence,17,2,0.1176,0,,thương mại dịch vụ: 2
+nam50,Hồ Chí Minh,HCM0499,van phuc van phuc city,6,1,0.1667,0,,sở hữu 50 năm: 1
+nam50,Hồ Chí Minh,HCM0514,c t plaza vo van kiet ten khac building 22 vo van kiet ct plaza 22 vo van kiet,4,1,0.25,0,,officetel: 2
+noxh,Hà Nội,HN0214,nha o xa hoi dong mo,114,18,0.1579,1,tên dự án,nhà ở xã hội: 13; noxh: 11
+noxh,Hà Nội,HN0395,thang long green city,46,25,0.5435,1,tỉ lệ tin,nhà ở xã hội: 40; noxh: 19
+noxh,Hà Nội,HN0418,tht new city,40,14,0.35,1,tỉ lệ tin,nhà ở xã hội: 12; noxh: 4
+noxh,Hà Nội,HN0440,nha o xa hoi no1 ha dinh udic eco tower,35,26,0.7429,1,tên + tỉ lệ tin,nhà ở xã hội: 51; noxh: 26
+noxh,Hà Nội,HN0470,van canh hud,30,11,0.3667,1,tỉ lệ tin,nhà ở xã hội: 26; noxh: 15
+noxh,Hà Nội,HN0479,green link city,28,12,0.4286,1,tỉ lệ tin,nhà ở xã hội: 18; noxh: 9
+noxh,Hà Nội,HN0481,nha o xa hoi me linh garden city,28,23,0.8214,1,tên + tỉ lệ tin,nhà ở xã hội: 44; noxh: 18
+noxh,Hà Nội,HN0492,nha o xa hoi udic ecotower ha dinh,25,16,0.64,1,tên + tỉ lệ tin,nhà ở xã hội: 29; noxh: 15
+noxh,Hà Nội,HN0496,nha o xa hoi bo tu lenh tang thiet giap,24,6,0.25,1,tên dự án,nhà ở xã hội: 8
+noxh,Hà Nội,HN0497,nha o xa hoi nhs trung van,24,3,0.125,1,tên dự án,noxh: 3; nhà ở xã hội: 1
+noxh,Hà Nội,HN0572,calyx residence,10,6,0.6,1,tỉ lệ tin,nhà ở xã hội: 10; noxh: 7
+noxh,Hà Nội,HN0583,nha o xa hoi sunrise home ngoc hoi,8,2,0.25,1,tên dự án,nhà ở xã hội: 7; noxh: 1
+noxh,Hà Nội,HN0594,rice city long bien,6,3,0.5,1,tỉ lệ tin,nhà ở xã hội: 7; noxh: 5; nhà xã hội: 1
+noxh,Hà Nội,HN0615,happy land dong anh,4,2,0.5,1,tỉ lệ tin,noxh: 3; nhà ở xã hội: 2
+noxh,Hà Nội,HN0631,kim hoa,3,2,0.6667,1,tỉ lệ tin,noxh: 2; nhà ở xã hội: 1
+noxh,Hà Nội,HN0635,nha o cho cong nhan dong anh,3,1,0.3333,1,tên + tỉ lệ tin,nhà ở xã hội: 2; nhà xã hội: 1
+noxh,Hà Nội,HN0658,nha o xa tan lap cienco 5,2,2,1.0,1,tỉ lệ tin,nhà ở xã hội: 6; noxh: 2
+noxh,Hà Nội,HN0662,tan lap,2,2,1.0,1,tỉ lệ tin,nhà ở xã hội: 3; noxh: 2
+noxh,Hà Nội,HN0696,moi me linh thanh lam dai thinh,1,1,1.0,1,tỉ lệ tin,nhà ở xã hội: 1
+noxh,Hà Nội,HN0698,nha o minh duc,1,1,1.0,1,tỉ lệ tin,nhà ở xã hội: 3; noxh: 1
+noxh,Hà Nội,HN0699,nha o xa hoi him lam thuong thanh,1,1,1.0,1,tên + tỉ lệ tin,nhà ở xã hội: 3; noxh: 1
+noxh,Hà Nội,HN0709,sunrise home thanh tri,1,1,1.0,1,tỉ lệ tin,nhà ở xã hội: 5
+noxh,Hồ Chí Minh,HCM0238,nha o xa hoi le thanh an lac,72,8,0.1111,1,tên dự án,nhà ở xã hội: 9; noxh: 5
+noxh,Hồ Chí Minh,HCM0325,nha o xa hoi ehomes nam,41,3,0.0732,1,tên dự án,noxh: 3; nhà ở xã hội: 1
+noxh,Hồ Chí Minh,HCM0427,nha o xa hoi thoi binh,16,1,0.0625,1,tên dự án,nhà ở xã hội: 2
+noxh,Hồ Chí Minh,HCM0432,thu thiem green house,16,13,0.8125,1,tỉ lệ tin,noxh: 27; nhà ở xã hội: 16
+noxh,Hồ Chí Minh,HCM0460,cavahome vinh loc,11,6,0.5455,1,tỉ lệ tin,noxh: 6; nhà ở xã hội: 3
+noxh,Hồ Chí Minh,HCM0469,le thanh tan kien,10,7,0.7,1,tỉ lệ tin,nhà ở xã hội: 18; noxh: 2
+noxh,Hồ Chí Minh,HCM0475,tan kien residence,9,3,0.3333,1,tỉ lệ tin,nhà ở xã hội: 8; noxh: 1
+noxh,Hồ Chí Minh,HCM0522,vinh loc a,4,4,1.0,1,tỉ lệ tin,noxh: 6; nhà ở xã hội: 3
+noxh,Hồ Chí Minh,HCM0525,an phu dong riverside,3,1,0.3333,1,tỉ lệ tin,nhà ở xã hội: 2
+noxh,Hồ Chí Minh,HCM0538,an phu dong residences,2,1,0.5,1,tỉ lệ tin,nhà ở xã hội: 1
+noxh,Hồ Chí Minh,HCM0588,hqc 35 ho hoc lam,1,1,1.0,1,tỉ lệ tin,noxh: 1
+noxh,Hồ Chí Minh,HCM0631,vinh loc,1,1,1.0,1,tỉ lệ tin,nhà ở xã hội: 2
+noxh,Hà Nội,HN0010,thanh ha,604,3,0.005,0,,nhà ở xã hội: 8
+noxh,Hà Nội,HN0017,viet hung,535,5,0.0093,0,,nhà ở xã hội: 6
+noxh,Hà Nội,HN0023,melody residences,469,3,0.0064,0,,nhà ở xã hội: 3
+noxh,Hà Nội,HN0037,x2 dai kim,377,2,0.0053,0,,noxh: 2; nhà ở xã hội: 1
+noxh,Hà Nội,HN0043,eco green city,355,3,0.0085,0,,nhà ở xã hội: 3
+noxh,Hà Nội,HN0052,hh1 linh dam,317,1,0.0032,0,,nhà ở xã hội: 1
+noxh,Hà Nội,HN0054,hh3 linh dam,314,1,0.0032,0,,nhà ở xã hội: 1
+noxh,Hà Nội,HN0064,c14 bac ha c14 bo cong an,289,1,0.0035,0,,nhà ở xã hội: 1
+noxh,Hà Nội,HN0068,hh2 linh dam,283,1,0.0035,0,,nhà ở xã hội: 1
+noxh,Hà Nội,HN0079,hateco hoang mai,257,1,0.0039,0,,nhà ở xã hội: 1
+noxh,Hà Nội,HN0097,tay nam ho linh dam,226,5,0.0221,0,,nhà ở xã hội: 6; noxh: 2
+noxh,Hà Nội,HN0103,golden land,220,1,0.0045,0,,nhà ở xã hội: 1
+noxh,Hà Nội,HN0109,rice city linh dam,207,3,0.0145,0,,noxh: 3
+noxh,Hà Nội,HN0116,vov me tri,203,1,0.0049,0,,nhà xã hội: 1
+noxh,Hà Nội,HN0124,greenera southmark,197,11,0.0558,0,,noxh: 9; nhà ở xã hội: 2
+noxh,Hà Nội,HN0129,mipec city view,191,1,0.0052,0,,nhà xã hội: 1
+noxh,Hà Nội,HN0150,moi thanh ha b thanh ha muong thanh,169,1,0.0059,0,,nhà ở xã hội: 1
+noxh,Hà Nội,HN0153,green park vinh hung,164,2,0.0122,0,,nhà ở xã hội: 4; noxh: 1
+noxh,Hà Nội,HN0186,hong ha eco city,134,4,0.0299,0,,noxh: 4; nhà ở xã hội: 2
+noxh,Hà Nội,HN0207,vesta,118,7,0.0593,0,,nhà ở xã hội: 7
+noxh,Hà Nội,HN0216,ecohome phuc loi,113,3,0.0265,0,,noxh: 3
+noxh,Hà Nội,HN0227,ct3 tay nam linh dam hud3 linh dam,109,1,0.0092,0,,noxh: 1
+noxh,Hà Nội,HN0283,sky 9,79,1,0.0127,0,,noxh: 1
+noxh,Hà Nội,HN0286,gold tower,78,1,0.0128,0,,noxh: 1; nhà ở xã hội: 1
+noxh,Hà Nội,HN0299,nhs phuong canh residence ten khac nthome phuong canh,75,5,0.0667,0,,nhà ở xã hội: 4; noxh: 1
+noxh,Hà Nội,HN0307,ecohome 2,72,1,0.0139,0,,nhà ở xã hội: 2
+noxh,Hà Nội,HN0314,nha o thach ban,69,1,0.0145,0,,nhà ở xã hội: 1
+noxh,Hà Nội,HN0324,hope residence,64,4,0.0625,0,,nhà xã hội: 4
+noxh,Hà Nội,HN0332,282 nguyen huy tuong,62,1,0.0161,0,,nhà ở xã hội: 1
+noxh,Hà Nội,HN0362,kien hung,56,1,0.0179,0,,nhà ở xã hội: 2
+noxh,Hà Nội,HN0393,rice home song hong hay con goi la rice city song hong,47,1,0.0213,0,,nhà ở xã hội: 1
+noxh,Hà Nội,HN0397,gamuda gardens,45,1,0.0222,0,,nhà ở xã hội: 1
+noxh,Hà Nội,HN0455,nha o hung thinh,32,8,0.25,0,,nhà ở xã hội: 11; noxh: 2
+noxh,Hà Nội,HN0485,nhom nha o tay nam me tri,27,2,0.0741,0,,nhà ở xã hội: 2; noxh: 1
+noxh,Hà Nội,HN0491,newtatco lai xa,25,1,0.04,0,,nhà ở xã hội: 1
+noxh,Hà Nội,HN0524,van canh,19,5,0.2632,0,,nhà ở xã hội: 11; noxh: 8
+noxh,Hà Nội,HN0560,tay nam kim giang,12,1,0.0833,0,,nhà ở xã hội: 2
+noxh,Hà Nội,HN0622,sai dong,4,1,0.25,0,,nhà ở xã hội: 1
+noxh,Hồ Chí Minh,HCM0036,q7 saigon riverside,326,1,0.0031,0,,nhà ở xã hội: 1
+noxh,Hồ Chí Minh,HCM0092,jamona city,177,15,0.0847,0,,noxh: 25; nhà ở xã hội: 1
+noxh,Hồ Chí Minh,HCM0209,vinh loc d gold,87,26,0.2989,0,,noxh: 30; nhà ở xã hội: 8
+noxh,Hồ Chí Minh,HCM0251,ehome s phu huu,66,4,0.0606,0,,nhà ở xã hội: 4; noxh: 2
+noxh,Hồ Chí Minh,HCM0262,hqc plaza,62,11,0.1774,0,,noxh: 10; nhà ở xã hội: 2
+noxh,Hồ Chí Minh,HCM0263,long phung apartment,62,1,0.0161,0,,nhà ở xã hội: 1
+noxh,Hồ Chí Minh,HCM0265,thu thiem sky quan 2,61,1,0.0164,0,,nhà ở xã hội: 1
+noxh,Hồ Chí Minh,HCM0273,bo cong an,56,3,0.0536,0,,nhà ở xã hội: 4
+noxh,Hồ Chí Minh,HCM0278,topaz home,56,14,0.25,0,,nhà ở xã hội: 16; nhà xã hội: 4; noxh: 3
+noxh,Hồ Chí Minh,HCM0282,vinhomes green paradise,55,4,0.0727,0,,nhà ở xã hội: 7
+noxh,Hồ Chí Minh,HCM0283,happy city hanh phuc,54,9,0.1667,0,,nhà ở xã hội: 11; noxh: 3
+noxh,Hồ Chí Minh,HCM0340,felix homes,37,1,0.027,0,,noxh: 1
+noxh,Hồ Chí Minh,HCM0357,imperial place binh tan,31,7,0.2258,0,,noxh: 8; nhà ở xã hội: 3
+noxh,Hồ Chí Minh,HCM0360,zen tower,30,1,0.0333,0,,noxh: 1
+noxh,Hồ Chí Minh,HCM0425,dong hai,16,1,0.0625,0,,nhà ở xã hội: 1
+tap_the,Hà Nội,HN0635,nha o cho cong nhan dong anh,3,1,0.3333,1,tỉ lệ tin,nhà tập thể: 1
+tap_the,Hà Nội,HN0688,him lam thuong thanh,1,1,1.0,1,tỉ lệ tin,nhà tập thể: 1
+tap_the,Hà Nội,HN0005,sun feliza suites cau giay,781,1,0.0013,0,,chung cư cũ: 1
+tap_the,Hà Nội,HN0008,d capitale,671,1,0.0015,0,,nhà tập thể: 1
+tap_the,Hà Nội,HN0013,30t nam trung yen,557,2,0.0036,0,,chung cư cũ: 1; nhà tập thể: 1
+tap_the,Hà Nội,HN0023,melody residences,469,1,0.0021,0,,chung cư cũ: 1
+tap_the,Hà Nội,HN0037,x2 dai kim,377,1,0.0027,0,,nhà tập thể: 1; khu tập thể: 1
+tap_the,Hà Nội,HN0046,golden palm le van luong,351,1,0.0028,0,,chung cư cũ: 1
+tap_the,Hà Nội,HN0062,ruby park phuc loi,295,1,0.0034,0,,chung cư cũ: 1
+tap_the,Hà Nội,HN0064,c14 bac ha c14 bo cong an,289,1,0.0035,0,,khu tập thể: 1
+tap_the,Hà Nội,HN0072,90 nguyen tuan,272,2,0.0074,0,,nhà tập thể: 3
+tap_the,Hà Nội,HN0074,ban co yeu chinh phu,269,2,0.0074,0,,khu tập thể: 2; nhà tập thể: 2
+tap_the,Hà Nội,HN0083,yen hoa,253,1,0.004,0,,khu tập thể: 1
+tap_the,Hà Nội,HN0114,home city trung kinh trung kinh complex,204,1,0.0049,0,,khu tập thể: 2
+tap_the,Hà Nội,HN0119,heritage west lake,201,3,0.0149,0,,chung cư cũ: 3
+tap_the,Hà Nội,HN0120,queen,201,1,0.005,0,,chung cư cũ: 1
+tap_the,Hà Nội,HN0136,my dinh ii,182,1,0.0055,0,,chung cư cũ: 1
+tap_the,Hà Nội,HN0181,bo tong tham muu,139,1,0.0072,0,,nhà tập thể: 2
+tap_the,Hà Nội,HN0209,89 phung hung,116,1,0.0086,0,,khu tập thể: 1
+tap_the,Hà Nội,HN0248,bid residence,96,5,0.0521,0,,chung cư cũ: 10
+tap_the,Hà Nội,HN0253,h9 ct1 starlake,93,1,0.0108,0,,ktt: 1
+tap_the,Hà Nội,HN0261,den lu ii,88,1,0.0114,0,,khu tập thể: 1
+tap_the,Hà Nội,HN0280,phu gia residence so 3 nguyen huy tuong,81,1,0.0123,0,,nhà tập thể: 1
+tap_the,Hà Nội,HN0317,tay nam dai hoc thuong mai,68,1,0.0147,0,,khu tập thể: 1
+tap_the,Hà Nội,HN0319,nha o tai 96 96b nguyen huy tuong,66,1,0.0152,0,,khu tập thể: 1
+tap_the,Hà Nội,HN0331,vien chien luoc va khoa hoc bo cong an song da 7,63,1,0.0159,0,,khu tập thể: 1
+tap_the,Hà Nội,HN0341,brg diamond park plaza 16 lang ha,60,1,0.0167,0,,khu tập thể: 1
+tap_the,Hà Nội,HN0352,thong tan xa,58,1,0.0172,0,,khu tập thể: 1
+tap_the,Hà Nội,HN0371,nha o xay lap dien 1 ha dong pcc1 complex,54,1,0.0185,0,,nhà tập thể: 1
+tap_the,Hà Nội,HN0383,thanh cong tower 57 lang ha eurowindow building,51,1,0.0196,0,,nhà tập thể: 1
+tap_the,Hà Nội,HN0425,moi ha dinh,38,1,0.0263,0,,nhà tập thể: 1
+tap_the,Hà Nội,HN0477,c1 thanh cong,28,1,0.0357,0,,khu tập thể: 1
+tap_the,Hà Nội,HN0563,25 tan mai,11,1,0.0909,0,,chung cư tập thể: 2
+tap_the,Hà Nội,HN0568,rivera park nghia tan,11,3,0.2727,0,,khu tập thể: 2; nhà tập thể: 1
+tap_the,Hà Nội,HN0571,b7 b10 kim lien,10,2,0.2,0,,khu tập thể: 3
+tap_the,Hà Nội,HN0588,to hop so 5 thanh cong,7,1,0.1429,0,,nhà tập thể: 1
+tap_the,Hà Nội,HN0626,van phong 222 doi can,4,1,0.25,0,,nhà tập thể: 2; khu tập thể: 2
+tap_the,Hồ Chí Minh,HCM0082,ngo gia tu,191,1,0.0052,0,,chung cư cũ: 1
+tap_the,Hồ Chí Minh,HCM0126,manor,142,1,0.007,0,,chung cư cũ: 1
+tap_the,Hồ Chí Minh,HCM0161,manor tp,121,1,0.0083,0,,chung cư cũ: 1
+tap_the,Hồ Chí Minh,HCM0223,carillon 2,78,1,0.0128,0,,chung cư cũ: 1
+tap_the,Hồ Chí Minh,HCM0252,m one nam,66,1,0.0152,0,,chung cư cũ: 1
+tap_the,Hồ Chí Minh,HCM0477,bigemco building,8,1,0.125,0,,chung cư cũ: 1
+tdc,Hà Nội,HN0421,tai dinh cu xuan la,39,16,0.4103,1,tên + tỉ lệ tin,tái định cư: 21
+tdc,Hà Nội,HN0516,tai dinh cu c18 xuan la,21,4,0.1905,1,tên dự án,tái định cư: 6
+tdc,Hồ Chí Minh,HCM0171,tai dinh cu binh khanh binh khanh,114,15,0.1316,1,tên dự án,tái định cư: 23
+tdc,Hà Nội,HN0007,goldmark city,738,1,0.0014,0,,tái định cư: 1
+tdc,Hà Nội,HN0012,mhdi linh dam,559,1,0.0018,0,,tái định cư: 1
+tdc,Hà Nội,HN0013,30t nam trung yen,557,6,0.0108,0,,tái định cư: 10
+tdc,Hà Nội,HN0020,eurowindow river park,501,22,0.0439,0,,tái định cư: 25
+tdc,Hà Nội,HN0023,melody residences,469,1,0.0021,0,,tái định cư: 1
+tdc,Hà Nội,HN0037,x2 dai kim,377,8,0.0212,0,,tái định cư: 9
+tdc,Hà Nội,HN0097,tay nam ho linh dam,226,1,0.0044,0,,tái định cư: 1
+tdc,Hà Nội,HN0105,an binh city,219,2,0.0091,0,,tái định cư: 2
+tdc,Hà Nội,HN0184,diamond flower tower,135,2,0.0148,0,,tái định cư: 2
+tdc,Hà Nội,HN0187,vimeco ii nguyen chanh,134,1,0.0075,0,,tái định cư: 1
+tdc,Hà Nội,HN0214,nha o xa hoi dong mo,114,1,0.0088,0,,tái định cư: 1
+tdc,Hà Nội,HN0261,den lu ii,88,1,0.0114,0,,tái định cư: 1
+tdc,Hà Nội,HN0317,tay nam dai hoc thuong mai,68,3,0.0441,0,,tái định cư: 5
+tdc,Hà Nội,HN0318,den lu i,67,1,0.0149,0,,tái định cư: 2
+tdc,Hà Nội,HN0392,ct36 xuan la bo quoc phong,47,1,0.0213,0,,tái định cư: 1
+tdc,Hà Nội,HN0405,an lac my dinh,43,1,0.0233,0,,tái định cư: 1
+tdc,Hà Nội,HN0460,golden armor,31,2,0.0645,0,,tái định cư: 2
+tdc,Hà Nội,HN0477,c1 thanh cong,28,2,0.0714,0,,tái định cư: 2
+tdc,Hà Nội,HN0507,housinco premium,22,1,0.0455,0,,tái định cư: 1
+tdc,Hồ Chí Minh,HCM0150,summer square,128,1,0.0078,0,,tái định cư: 1
+tdc,Hồ Chí Minh,HCM0195,riverside 90,94,20,0.2128,0,,tái định cư: 28
+tdc,Hồ Chí Minh,HCM0228,depot metro tham luong,75,1,0.0133,0,,tái định cư: 1
+tdc,Hồ Chí Minh,HCM0234,1050 chu van an,72,7,0.0972,0,,tái định cư: 11

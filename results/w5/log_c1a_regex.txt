@@ -1,0 +1,37 @@
+===== w5 Bước 1a (2): regex đặc điểm (2026-12-04 15:42) =====
+  đầu vào data/processed/w5/df_cc_b0b.parquet md5 a938b43155983dedacefe74d69b996a4
+  172,809 tin, 26 s
+
+--- Tỉ lệ giá trị theo tỉnh (mọi tin; chưa đo độ đúng, chờ nhãn tay) ---
+  tang_so         Hà Nội      : có giá trị 8,883 (8.7%); trung vị 6; p10–p90 1–25
+  tang_so         Hồ Chí Minh : có giá trị 5,397 (7.7%); trung vị 8; p10–p90 2–25
+  tang_nhom       Hà Nội      : khong_ro 79.2%; trung 14.9%; cao 4.9%; thap 0.9%
+  tang_nhom       Hồ Chí Minh : khong_ro 82.5%; cao 9.2%; trung 5.6%; thap 2.7%
+  view            Hà Nội      : khong_ro 84.6%; mat_nuoc 8.4%; noi_khu 3.6%; thanh_pho 1.8%; cong_vien 1.6%
+  view            Hồ Chí Minh : khong_ro 76.0%; mat_nuoc 12.2%; noi_khu 5.8%; thanh_pho 3.7%; cong_vien 2.3%
+  can_goc         Hà Nội      : khong_ro 84.3%; co 15.7%
+  can_goc         Hồ Chí Minh : khong_ro 87.5%; co 12.5%
+  loai_can        Hà Nội      : thuong 92.7%; studio 2.6%; duplex 2.3%; penthouse 1.2%; shophouse 1.0%; dual_key 0.2%
+  loai_can        Hồ Chí Minh : thuong 90.4%; shophouse 2.9%; duplex 2.7%; penthouse 2.2%; studio 1.7%; dual_key 0.1%
+  noi_that        Hà Nội      : day_du 42.5%; khong_ro 41.5%; cao_cap 8.9%; co_ban 6.8%; tho 0.3%
+  noi_that        Hồ Chí Minh : khong_ro 54.8%; day_du 25.7%; co_ban 9.6%; cao_cap 9.2%; tho 0.7%
+  so_hong         Hà Nội      : khong_ro 51.2%; co_so 46.1%; hdmb 2.2%; cho_so 0.4%
+  so_hong         Hồ Chí Minh : khong_ro 58.1%; co_so 37.7%; hdmb 3.1%; cho_so 1.2%
+  nguoi_dang      Hà Nội      : ban_lai 50.9%; khong_ro 43.1%; chu_dau_tu 6.1%
+  nguoi_dang      Hồ Chí Minh : khong_ro 59.5%; ban_lai 32.3%; chu_dau_tu 8.2%
+  uu_dai          Hà Nội      : khong 92.8%; co 7.2%
+  uu_dai          Hồ Chí Minh : khong 89.3%; co 10.7%
+  chiet_khau_pct  Hà Nội      : có giá trị 2,906 (2.8%); trung vị 12; p10–p90 5–19
+  chiet_khau_pct  Hồ Chí Minh : có giá trị 2,671 (3.8%); trung vị 14; p10–p90 4–23
+  loai_hinh       Hà Nội      : thuong_mai 96.8%; tap_the 2.3%; noxh 0.3%; condotel_50nam 0.2%; tai_dinh_cu 0.2%; mini 0.1%
+  loai_hinh       Hồ Chí Minh : thuong_mai 96.9%; condotel_50nam 2.4%; tap_the 0.4%; noxh 0.3%; tai_dinh_cu 0.1%; mini 0.0%
+  tinh_trang      Hà Nội      : khong_ro 86.2%; da_ban_giao 12.3%; dang_xay 1.4%
+  tinh_trang      Hồ Chí Minh : khong_ro 86.0%; da_ban_giao 12.9%; dang_xay 1.1%
+  nam_ban_giao    Hà Nội      : có giá trị 1,205 (1.2%); trung vị 2026; p10–p90 2018–2027
+  nam_ban_giao    Hồ Chí Minh : có giá trị 468 (0.7%); trung vị 2026; p10–p90 2017–2028
+  so_uu_diem      Hà Nội      : 2 25.6%; 3 25.6%; 1 17.3%; 4 16.1%; 5 6.7%; 0 6.0%; 6 2.1%; 7 0.5%; 8 0.1%; 9 0.0%; 10 0.0%
+  so_uu_diem      Hồ Chí Minh : 2 28.4%; 1 23.4%; 3 21.5%; 4 11.7%; 0 7.7%; 5 4.8%; 6 1.8%; 7 0.4%; 8 0.2%; 9 0.0%; 11 0.0%; 10 0.0%
+  do_dai_mo_ta   Hà Nội      : trung vị 470 ký tự; p10–p90 187–1068; rỗng 1121
+  do_dai_mo_ta   Hồ Chí Minh : trung vị 559 ký tự; p10–p90 211–1211; rỗng 0
+
+  Ghi data/processed/w5/dac_diem_regex.parquet md5 82658a3aa2d86b323c9ec2bae1118c2a; regex_dac_diem.py md5 1d0a987f14530b93875209f5960a0e62

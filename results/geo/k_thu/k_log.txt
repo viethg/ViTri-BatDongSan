@@ -1,0 +1,50 @@
+
+===== k1_tinh dn THỬ 2026-12-06 09:43:38 (lần rút 2, bootstrap 50) =====
+dn: 43187 tin, 7 quận, 2973 nhóm đơn vị; tọa độ theo mức {'duong': 37002, 'tam_phuong': 6185}; không tọa độ 0; vị trí khác nhau 1858
+kiểm tương đương dn: 15/15 số MdAPE khớp (lệch lớn nhất 7.11e-15 điểm %); tham khảo khớp 8/8
+  dn T0 nn n=200: MdAPE H0 38.28 | H1 35.61 | H2 35.73; k trung vị 2.3 [2.2; 2.4], h trung vị 2.2 km; quận có tin hiệu chỉnh 7/7 — 0 s
+  dn T1 nn n=200: MdAPE H0 25.79 | H1 24.09 | H2 22.49; k trung vị 3.8 [3.7; 3.9], h trung vị 0.5 km; quận có tin hiệu chỉnh 7/7 — 0 s
+  dn T2 nn n=200: MdAPE H0 34.20 | H1 31.40 | H2 31.49; k trung vị 2.0 [2.0; 2.1], h trung vị 2.0 km; quận có tin hiệu chỉnh 7/7 — 0 s
+  dn T3 nn n=200: MdAPE H0 26.02 | H1 23.91 | H2 22.01; k trung vị 3.5 [3.0; 3.9], h trung vị 0.8 km; quận có tin hiệu chỉnh 7/7 — 0 s
+  dn T1 nn n=50: MdAPE H0 25.66 | H1 24.24 | H2 24.32; k trung vị 9.8 [2.7; 16.8], h trung vị 0.5 km; quận có tin hiệu chỉnh 6/7 — 0 s
+  dn T1 nn n=100: MdAPE H0 26.23 | H1 23.34 | H2 22.88; k trung vị 4.0 [3.6; 4.4], h trung vị 2.0 km; quận có tin hiệu chỉnh 7/7 — 0 s
+  dn T1 nn n=500: MdAPE H0 25.95 | H1 23.33 | H2 22.03; k trung vị 6.1 [4.2; 8.0], h trung vị 1.0 km; quận có tin hiệu chỉnh 7/7 — 0 s
+  dn T1 nn n=1000: MdAPE H0 25.74 | H1 23.07 | H2 20.83; k trung vị 3.8 [3.6; 4.0], h trung vị 0.5 km; quận có tin hiệu chỉnh 7/7 — 0 s
+  dn T1 pt n=200: LỖI
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\Desktop\New folder\src\geo\k1_tinh.py", line 113, in <module>
+    phan_bo=np.array(json.dumps(pb, ensure_ascii=False)))
+                     ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\miniconda3\Lib\json\__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Users\ADMIN\miniconda3\Lib\json\encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Users\ADMIN\miniconda3\Lib\json\encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Users\ADMIN\miniconda3\Lib\json\encoder.py", line 182, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type int64 is not JSON serializable
+
+k1_tinh dn xong; ô lỗi: [('T1', 'pt', 200)]
+
+===== k1_tinh dn THỬ 2026-12-06 09:43:49 (lần rút 2, bootstrap 50) =====
+dn: 43187 tin, 7 quận, 2973 nhóm đơn vị; tọa độ theo mức {'duong': 37002, 'tam_phuong': 6185}; không tọa độ 0; vị trí khác nhau 1858
+kiểm tương đương dn: 15/15 số MdAPE khớp (lệch lớn nhất 7.11e-15 điểm %); tham khảo khớp 8/8
+  dn T0 nn n=200: đã có, bỏ qua
+  dn T1 nn n=200: đã có, bỏ qua
+  dn T2 nn n=200: đã có, bỏ qua
+  dn T3 nn n=200: đã có, bỏ qua
+  dn T1 nn n=50: đã có, bỏ qua
+  dn T1 nn n=100: đã có, bỏ qua
+  dn T1 nn n=500: đã có, bỏ qua
+  dn T1 nn n=1000: đã có, bỏ qua
+  dn T1 pt n=200: MdAPE H0 26.58 | H1 23.63 | H2 23.05; k trung vị 5.3 [3.8; 6.8], h trung vị 0.8 km; quận có tin hiệu chỉnh 7/7; H1 phân tầng 23.62 vs ngẫu nhiên 24.08 (phần giao) — 0 s
+k1_tinh dn xong; ô lỗi: không có
+
+===== k2_tong_hop THỬ 2026-12-06 09:45:12 =====
+Ghi results/geo/k_thu/k_bang.csv (27), k_hieu.csv (18), k_duong_cong_n.csv (15), k_phan_tang.csv (1), k_tham_so.csv (9)
+Ghi hình results/geo/k_thu/fig_geo_k_duong_cong_thu.png
+Ghi results/geo/k_thu/k9_tom_tat.md; đạt 1/1; số phép 1 chính + 18 phụ
+k2_tong_hop xong

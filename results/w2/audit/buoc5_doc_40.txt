@@ -1,0 +1,124 @@
+
+=== 20 tin DƯỚI p1 (ngẫu nhiên seed 42) ===
+ 1. r93369 | Nhà | Hòa Vang / Hòa Sơn / 602 | 2.4 tỷ | 240 m² | 10.00 tr/m²
+    tiêu đề: Chính chủ cần bán gấp căn nhà kiên cố phường Hòa Khánh, Đà Nẵng 240m2 đất ở đô thị giá chỉ 2.4 tỷ
+    mô tả  : Tôi chính chủ cần bán gấp căn nhà cấp 4 kiên cố có 3 phòng ngủ tại thôn Phú Thượng Phường Hòa Khánh mới - Hòa Sơn cũ, Đà Nẵng. Nhà nằm trên lô đất 240m2 đất ở đô thị 100%. Đường bê tông rộng 5m ô tô v
+ 2. r93711 | Đất | Hòa Vang / Hòa Tiến / 14B | 0.92 tỷ | 140 m² | 6.57 tr/m²
+    tiêu đề: Bán đất đẹp hòa vang giá chỉ 9xx triệu
+    mô tả  : BÁN ĐẤT ĐẸP HÒA VANG GIÁ CHỈ 9XX TRIỆU Vị trí: Nằm ngay trung tâm khu dân cư Hòa Vang, giao thông thuận tiện, gần đường lớn, trường học, chợ và khu hành chính. Diện tích: ~120140m, đất vuông vức, cao 
+ 3. r115918 | Đất | Hòa Vang / Hòa Khương / 14B | 0.795 tỷ | 225 m² | 3.53 tr/m²
+    tiêu đề: HẾT LÀ MẤT - còn DUY NHẤT 3 Đại Hiệp Nam Hoà Khương 7xx CỰC HIẾM
+    mô tả  : Bán lô đất vườn cực đẹp 225m2 rộng rãi, giá chỉ từ 795 triệu! Cách trung tâm Đà Nẵng chỉ 30 phút di chuyển Đường ô tô vào tận nơi, thuận tiện đi lại Khu dân cư hiện hữu, an ninh tốt, môi trường sống t
+ 4. r74908 | Nhà | Liên Chiểu / Hòa Khánh Bắc / Thành Vinh 12 | 3.18 tỷ | 168 m² | 18.93 tr/m²
+    tiêu đề: Bán đất tặng nhà cấp 4 diện tích lớn 168m2, mặt tiền đường Thanh Vinh 12 giá siêu rẻ chỉ nhỉnh 3 tỷ
+    mô tả  : Bán đất tặng nhà cấp 4 kiên cố, có thể lên tầng. Mặt tiền đường Thanh Vinh 12. Đường 5,5m vỉa hè 3m. Hướng: Bắc. Diện tích lớn 168m2, ngang 7m siêu hiếm. Vị trí: Nằm ngay KCM Hoà Khánh, khu đông dân c
+ 5. r48325 | Đất | Hòa Vang / Hòa Sơn / 602 | 0.35 tỷ | 140 m² | 2.50 tr/m²
+    tiêu đề: Bán đất ở xã Hòa Sơn, Huyện Hòa Vang, TP Đà Nẵng 140m2 - Giá 350 triệu thương lượng
+    mô tả  : Cần bán lô đất 140m2 tại xã Hòa Sơn, huyện Hòa Vang, TP đà Nẵng, giá 350 triệu đường 4m bạn xây nhà cấp 4 được. Liên hệ [phone_number]
+ 6. r98333 | Nhà | Liên Chiểu / Hòa Hiệp Bắc / Ngô Xuân Thu | 1.87 tỷ | 133 m² | 14.06 tr/m²
+    tiêu đề: Tôi chính chủ cần bán nhà cấp 4 kiệt Ngô Xuân Thu, Hòa Hiệp Bắc, Liên Chiểu
+    mô tả  : * Quý khách liên hệ Zalo ảnh đại diện, không gọi ạ*. Bán căn nhà cấp bốn tại kiệt Ngô Xuân Thu. DT: 133m2. Công năng: 2PN, PK, bếp. Kiệt ô tô đậu đỗ. Vị trí gần chợ Kim Liên sắp hoạt động. Giá bán: 1 
+ 7. r98417 | Đất | Hòa Vang / Hòa Bắc / ĐT 601 | 4.2 tỷ | 1392 m² | 3.02 tr/m²
+    tiêu đề: Bán nhanh lô đất mặt tiền đường ĐT 601, diện tích 1392m2 có 400m2 đất ở, giá 4 tỷ 200
+    mô tả  : Chào bán lô đất mặt đường ĐT 601, Hoà Bắc, phường Hải Vân mới sổ 1392m2 có 400m2 đất ở diện tích sử dụng 2000m, giá chỉ 4 tỷ 200 tốt nhất thị trường đất đường chính gần khu du lịch Tuấn Anh Glamping.
+ 8. r77541 | Đất | Hòa Vang / Hòa Sơn / Hoàng Văn Thái | 5.4 tỷ | 912 m² | 5.92 tr/m²
+    tiêu đề: Bán 2 lô đất cạnh nhau tại Hoàng Văn Thái, Đà Nẵng
+    mô tả  : 2 lô đất liền kề, 912m2 trong đó 550m2 đất ở. Vị trí cách ngã tư Hoàng Văn Thái và cao tốc 150m. Rất tiềm năng vì gần vị trí ga đường sắt cao tốc Bắc Nam tại Đà Nẵng.
+ 9. r43098 | Đất | Hòa Vang / Hòa Ninh / 602 | 0.25 tỷ | 100 m² | 2.50 tr/m²
+    tiêu đề: Bán gấp đất nền tại đường liên huyện Hòa Sơn - Hòa Nhơn, 250 triệu, 100m2, Đà Nẵng
+    mô tả  : Đất tại đường kiệt đi Hòa Sơn - Hòa Nhơn - Hòa Vang, Đà Nẵng, là một cơ hội đầu tư hấp dẫn với nhiều tiềm năng phát triển. Giá chỉ 250 triệu VND cho 100m2. (5x20m). Đất gần nhà thờ Phú Hạ, đường vào r
+10. r7599 | Nhà | Cẩm Lệ / Hòa Thọ Tây / Cầu Đỏ Túy Loan | 2.1 tỷ | 103 m² | 20.39 tr/m²
+    tiêu đề: Cần bán dãy trọ 4 phòng gác lững kiên cố gần chợ Hoà Thọ Tây - Cẩm Lệ
+    mô tả  : Cần bán dãy trọ kiên cố 4 phòng đang hoạt động thu nhập 6 - 8 triệu/ tháng. - Phòng trọ kiên cố có gác lững. - Tại tổ 9 phường Hòa Thọ Tây - Quận Cẩm Lệ. - DT ngang 5m dài 21m, CN 103m2. - Hướng đông 
+11. r127470 | Nhà | Ngũ Hành Sơn / Hòa Quý / Mai Đăng Chơn | 3.65 tỷ | 150 m² | 24.33 tr/m²
+    tiêu đề: Bán lô đất tặng nhà cấp 4, kiệt mai đăng chơn, diện tích lớn, full thổ cư, ngũ hành sơn, đà nẵng
+    mô tả  : - Lô đất tặng nhà cấp 4, diện tích lớn gần 150 m2, full thổ cư ( ngang 5m ) nở hậu. - Đường ô tô tải tránh nhau, quy hoạch lên đường 7,5m có vỉa hè, thuộc hộ khẩu Hòa Quý. - Ngay trong khu tái định cư
+12. r49491 | Nhà | Liên Chiểu / Hòa Khánh Bắc / Đặng Chiêm | 6.7 tỷ | 294 m² | 22.79 tr/m²
+    tiêu đề: (Siêu khủng) 294m tặng dãy trọ ngang 14m Đặng Chiêm | đường 5m5 ngay Liên Chiểu
+    mô tả  : (siêu khủng) 294m tặng dãy trọ ngang 14m Đặng Chiêm | Đường 5m5 Ngay Liên Chiểu. + Lô Khủng: 294M (ngang 14 x 21m). + Đường: 5m5 lề 2m5. Hiện có 2 dãy trọ cũ thu nhập 20tr/tháng. Khu dân cư đông đúc. 
+13. r176059 | Đất | Ngũ Hành Sơn / Hòa Quý / Lưu Quang Vũ | 0.00295 tỷ | 100 m² | 0.03 tr/m²
+    tiêu đề: CẦN BÁN GẤP LÔ ĐẤT 100m2 ĐƯỜNG QH 7m LƯU QUANG VŨ SÁT CÔNG VIÊN GIÁ CHỈ 2ty950
+    mô tả  : SỐC LÔ ĐƯỜNG QH 7M LƯU QUANG VŨ SÁT CÔNG VIÊN- 100m2 GIÁ CHỈ 2ty950 -Gần làng đại học gần chợ Khái Tây Hoà Quý khu dân cư đông, sát tiện ích Kiệt thông ~7m xe tải né nhau, cực hiếm 100m² vuông vức dễ 
+14. r65225 | Đất | Hòa Vang / Hòa Bắc / ĐT 601 | 1.75 tỷ | 330 m² | 5.30 tr/m²
+    tiêu đề: Bán BĐS 330m có 150m đất ở, nằm ngay bên cạnh khu du lịch nổi tiếng và cách sông CUDE chỉ 100m.
+    mô tả  : Cần bán gấp lô đất thổ cư chính chủ, diện tích 330m (150m đất ở), giá chỉ 1 tỷ 750 triệu! Vị trí: Tại Hoà Bắc-Phường Hải Vân-Đà Nẵng Lô đất hình chữ L, mặt tiền 12m, chiều dài 27m, đường trước nhà 5m 
+15. r32285 | Đất | Liên Chiểu / Hòa Minh / Hòa Minh 10 | 0.01279 tỷ | 200 m² | 0.06 tr/m²
+    tiêu đề: CẶP ĐẤT ĐẸP HIẾM KHU E KIM LONG CITY Đường Hòa Phú 27, Gần Nguyễn Sinh Sắc giá 12 ty790 Tl
+    mô tả  : CẶP ĐẤT ĐẸP HIẾM KHU E KIM LONG CITY Vị trí: Đường Hòa Phú 27, Liên Chiểu trung tâm phát triển mới phía Tây Đà Nẵng Thông tin chi tiết: Diện tích: 10x20 = 200m Hướng: Tây Nam sạch đẹp, mát mẻ Đường: 7
+16. r119005 | Đất | Hòa Vang / Hòa Khương / 14B | 1.17 tỷ | 184 m² | 6.36 tr/m²
+    tiêu đề: Siêu phẩm 2 lô liền kề - trục chính Đông Phú - cách QL 14B chỉ 500m
+    mô tả  : Chỉ 2 lô liền kề - mặt tiền trục chính Đông Phú 2. - Vị trí vàng kinh doanh - đầu tư lâu dài - Mặt tiền trục chính Đông Phú 2, khu dân cư đông đúc, buôn bán sầm uất. Thông tin nổi bật: - Mặt tiền đườn
+17. r118333 | Đất | Hòa Vang / Hòa Phong / Vành Đai | 7.5 tỷ | 1312 m² | 5.72 tr/m²
+    tiêu đề: Nhà vườn hòa phong Khương Mỹ 1312 có 200 Ont
+    mô tả  : #nhà_vườn_hoà_phong. Thôn Khương Mỹ,hòa phong hòa vang đà nẵng. Diện tích 1312m có 200m đât ở Mặt tiền đường 24m bê tông đôi 6m Hai xe tránh nhau cách đường vành đai 1km. Thuận tiện đi chuyển. Trên đấ
+18. r175629 | Đất | Hòa Vang / Hòa Khương / Quốc Lộ 14B | 0.86 tỷ | 165 m² | 5.21 tr/m²
+    tiêu đề: BÁN ĐẤT GẦN HÒA KHƯƠNG GIÁ CHỈ 860 TRIỆU
+    mô tả  : BÁN ĐẤT GẦN HÒA KHƯƠNG GIÁ CHỈ 860 TRIỆU Vị trí: Gần Hòa Khương Đà Nẵng, khu dân cư hiện hữu, yên tĩnh, thích hợp an cư lâu dài. Diện tích: 165m² Loại đất: Full đất ở (thổ cư 100%) Pháp lý: Sổ hồng ch
+19. r39018 | Nhà | Liên Chiểu / Hòa Minh / Tô Hiệu | 3.32 tỷ | 161 m² | 20.62 tr/m²
+    tiêu đề: Bán dãy trọ thu nhập ổn định kiệt Tô Hiệu 161m2 mà giá hơn 3tỷ
+    mô tả  : Rẻ quá khách ơi chỉ hơn 3tỷ. Cần bán dãi trọ 7 phòng kiệt Tô Hiệu DT khủng - cách kiệt oto 10m. - Với DT 161m2 ngang 5m. Thu nhập 11tr/tháng. - Tính ra chưa tới 20tr/1m tìm đâu ra nữa chời chời. - Giá
+20. r11972 | Shophouse | Liên Chiểu / Hòa Hiệp Nam / 5 | 4.9 tỷ | 350 m² | 14.00 tr/m²
+    tiêu đề: Bán Shophouse 4 tầng The Lumia Da Nang
+    mô tả  : THE LUMIA DA NANG - THÀNH PHỐ ÁNH SÁNG BÊN BẾN CẢNG PHỒN HOA Vị trí đắc địa trung tâm Liên Chiểu - Sát cảng, trực vịnh, kế sân bay Liền kề khu công nghệ cao như KCN Liên Chiểu, KCN Hòa Khánh Hệ tiện í
+
+=== 20 tin TRÊN p99 (ngẫu nhiên seed 42) ===
+ 1. r175545 | Đất | Hải Châu / Bình Thuận / 2/9 | 300 tỷ | 750 m² | 400.00 tr/m²
+    tiêu đề: Bán lô liền kề đường 2 Tháng 9 đối diện công chứng Nguyễn Hải Sâm giá 300 tỷ
+    mô tả  : Tổng diện tích 750m2 ngang 25m, có thể xây toà nhà 7 tầng trên đất. Giá chào bán 300 tỷ có thương lương. Liên hệ chỉ làm việc với khách thiện chí, miễn tiếp môi giới.
+ 2. r133777 | Nhà | Sơn Trà / Phước Mỹ / Hồ Nghinh | 130 tỷ | 252 m² | 515.87 tr/m²
+    tiêu đề: Bán khách sạn 3* dòng tiền đường Hồ Nghinh ngay trung tâm tài chính giá đầu tư chỉ 1XX tỷ
+    mô tả  : Căn khách sạn đáng đầu tư nhất trong năm 2025! Sở hữu vị trí chiến lược trục đường 10m5 Hồ Nghinh ngay trung tâm tài chính Trục đường du lịch, ẩm thực chính của biển Mỹ Khê Khách sạn đạt chuẩn 3* gồm 
+ 3. r143819 | Đất | Ngũ Hành Sơn / Mỹ An / Đỗ Bá | 74 tỷ | 180 m² | 411.11 tr/m²
+    tiêu đề: Hàng hiếm cặp Đỗ Bá diện tích 180m2 ra biển Mỹ Khê chỉ 150M sẵn dòng tiền 80tr/th
+    mô tả  : Du lịch biển Mỹ Khê - khu phố tây An Thượng đang vào mùa cao điểm Lượt khách du lịch quốc tế đến Đà Nẵng 2025 vượt đỉnh 2019 là 160% Giá thuê căn hộ - khách sạn tăng 50-70% so với cùng kỳ năm ngoái Em
+ 4. r112368 | Đất | Hải Châu / Hải Châu / Lê Duẩn | 115 tỷ | 327 m² | 351.68 tr/m²
+    tiêu đề: Bán đất mặt tiền đường Lê Duẩn, tuyến phố thời trang sầm uất
+    mô tả  : Bán đất mặt tiền đường Lê Duẩn, tuyến phố thời trang sầm uất. --- - Diện tích đất: 327m2 mặt tiền rộng 12m. - Hiện trạng có nhà 6 tầng đang cho thuê mặt bằng phía dưới 120 triệu/tháng. - Giá bán: 115 
+ 5. r82312 | Nhà | Thanh Khê / Chính Gián / Lê Duẩn | 17.5 tỷ | 40 m² | 437.50 tr/m²
+    tiêu đề: Bán nhà mặt tiền Lê Duẩn Đà Năng nhà 3 tầng vuông vắn 4x10 = 40m đang cho thuê cả nhà 35 triệu 1 th
+    mô tả  : Bán nhà mặt tiền Lê Duẩn Đà Năng nhà 3 tầng vuông vắn 4x10 = 40m đoạn Hoàng Hoa Thám tới Ông Ích Khiêm gần ngã 4 Hoàng Hoa Thám , nhà xây kiên cố Lh : [phone_number]
+ 6. r138112 | Đất | Ngũ Hành Sơn / Mỹ An / Đỗ Bá | 75 tỷ | 180 m² | 416.67 tr/m²
+    tiêu đề: Cặp đất liền kề đường 10m5 Đỗ Bá, Mỹ An, Ngũ Hành Sơn, Đà nẵng, khu phố Tây An Thượng, sát bãi tắm
+    mô tả  : Cặp đất liền kề đường 10m5 Đỗ Bá, Mỹ An, Ngũ Hành Sơn, Đà nẵng, khu phố Tây An Thượng, sát bãi tắm Mỹ Khê. Hướng Bắc. Diện tích 180m2 (ngang 9m). Vị trí nằm giữa Trần Bạch Đằng và Lê Quang Đạo, khu ki
+ 7. r138398 | Đất | Ngũ Hành Sơn / Mỹ An / Đỗ Bá | 75 tỷ | 180 m² | 416.67 tr/m²
+    tiêu đề: Chính chủ cần bán cặp đất xây cao tầng Đỗ Bá, sát biển Võ Nguyên Giáp, Ngũ Hành Sơn, Đà Nẵng
+    mô tả  : 34. Chuyển nhượng cặp đất biển lõi phố Tây An Thượng. Vị trí: Trục đường 10m5 thẳng ra biển, trung tâm khu du lịch sôi động nhất Đà Nẵng. Diện tích: 180m2 (ngang 9m). Công năng: Phù hợp xây khách sạn,
+ 8. r115630 | Nhà | Ngũ Hành Sơn / Mỹ An / Trần Bạch Đằng | 43 tỷ | 90 m² | 477.78 tr/m²
+    tiêu đề: Bán Toà Căn Hộ Phố Tây An Thượng Đường Trần Bạch Đằng - Dòng tiền 120tr/th Giá 43 tỷ Tl [phone_number]
+    mô tả  : BÁN TÒA CĂN HỘ VIP TRẦN BẠCH ĐẰNG, NGAY PHỐ ĐI BỘ Diện tích: 90m2, ngang 5m Thiết kế 7 tầng và tầng lửng, gồm 12 phòng căn hộ. Đang vận hành 120tr/tháng. Tầng 1 cho spa thuê Thang máy, pccc, hoàn công
+ 9. r75032 | Nhà | Sơn Trà / Phước Mỹ / Nguyễn Văn Thoại | 90 tỷ | 198 m² | 454.55 tr/m²
+    tiêu đề: Sản phẩm limited: Mặt tiền Nguyễn Văn Thoại - Sơn Trà
+    mô tả  : - Diện tích 198m2. (Đang cho thuê 120 tr/tháng). - Diện tích đất: 198m2. Ngang: 9.1m. Nở hậu nhẹ. - Hiện trạng: Gồm nhà hàng 3 tầng trên đất. Thiết kế rất đẹp. - Vị trí: Chỉ cách biển từ 300 - 350m. -
+10. r20661 | Nhà | Ngũ Hành Sơn / Mỹ An / Phan Liêm | 140 tỷ | 180 m² | 777.78 tr/m²
+    tiêu đề: Bán tòa khách sạn 15 tầng - siêu phẩm đầu tư ngay trái tim khu An Thượng - Ngũ Hành Sơn - Đà Nẵng
+    mô tả  : Bán tòa khách sạn 15 tầng - siêu phẩm đầu tư ngay trái tim khu An Thượng - Ngũ Hành Sơn - Đà Nẵng. Thu ổn định 1,1 tỷ/tháng cách biển Mỹ Khê chỉ 300m. Vị trí kim cương: Toạ lạc mặt tiền đường 7,5m tại
+11. r170315 | Đất | Sơn Trà / Phước Mỹ / Nguyễn Văn Thoại | 210 tỷ | 448 m² | 468.75 tr/m²
+    tiêu đề: Cần bán đất 3 mặt tiền Nguyễn Văn Thoại, đà Nẵng, 448m², ngang 16.5m, gần biển mỹ khê, 210 tỷ
+    mô tả  : Bán lô đất 3 mặt tiền đường Nguyễn Văn Thoại, Sơn Trà, Đà Nẵng. Vị trí đẹp trên trục du lịch huyết mạch, gần biển Mỹ Khê, khu kinh doanh khách sạn, nhà hàng sôi động quanh năm. Diện tích 448 m2. Mặt t
+12. r84246 | Nhà | Hải Châu / Hòa Thuận Tây / Nguyễn Hữu Thọ | 260 tỷ | 306 m² | 849.67 tr/m²
+    tiêu đề: Chuyển nhượng khách sạn 13 tầng mặt tiền Nguyễn Hữu Thọ, 82 phòng kinh doanh tốt Đà Nẵng
+    mô tả  : Chủ chuyển nhượng tòa khách sạn 13 tầng, trung tâm TP Đà Nẵng. Vị trí: Khu vực trung tâm sầm uất, tuyến đường kinh doanh du lịch trọng điểm. Quy mô: Diện tích đất: Hơn 306m2. 13 tầng nổi + 1 tầng hầm 
+13. r155711 | Đất | Sơn Trà / Phước Mỹ / Hà Bổng | 114.8 tỷ | 328 m² | 350.00 tr/m²
+    tiêu đề: 2MT 328m2 Hà Bổng - tuyến mật độ khách sạn cao nhất Việt Nam - bên hông trung tâm tài chính QTe
+    mô tả  : Bán đất 2MT Hà Bổng - Phước Mỹ - Đà Nẵng: - Diện tích lớn 328m2, ngang 10.8m thuận tiện xây dựng và kinh doanh. Xây dựng 12tầng. - Lô đất 2 mặt tiền, bên cạnh là kiệt. Hướng Đông mát mẻ. - Là tuyến đư
+14. r101662 | Đất | Sơn Trà / Phước Mỹ / Hồ Nghinh | 52 tỷ | 144 m² | 361.11 tr/m²
+    tiêu đề: Lô góc 2 mặt tiền Hồ Nghinh và Nguyễn Công Sáu gần bãi tắm du lịch Phạm Văn Đồng
+    mô tả  : * Nhà 2 tầng góc 2 mặt tiền Hồ Nghinh và Nguyễn Công Sáu. -------------------- - Vị trí: Ngay sát biển Phạm Văn Đồng, gần đường lớn Phạm Văn Đồng và Võ Nguyên Giáp. - Diện tích: 144m2. - Hướng Đông và
+15. r62287 | Đất | Hải Châu / Hòa Cường Bắc / 2/9 | 34 tỷ | 90.4 m² | 376.11 tr/m²
+    tiêu đề: Bán đất vàng: Mặt tiền đường 2/9 - trung tâm Hải Châu, Đà Nẵng
+    mô tả  : Bán đất vàng: Mặt tiền đường 2/9 - trung tâm Hải Châu, Đà Nẵng - 34 tỷ: Vị trí độc tôn: Lô đất sạch đẹp, nằm ngay trung tâm quận Hải Châu, giao với đường Bình Minh 6. Chỉ vài bước chân là đến Cầu Rồng
+16. r130963 | Biệt thự/Nhà liền kề | Sơn Trà / Thọ Quang / Hoàng Sa | 52 tỷ | 142 m² | 366.20 tr/m²
+    tiêu đề: Bán villa 3 mặt tiền trực diện biển Mỹ Khê, đường vàng Võ Nguyên Giáp, Đà Nẵng
+    mô tả  : Chính chủ cần bán villa 3 mặt tiền trực diện biển Mỹ Khê Đà Nẵng, đường Võ Nguyên Giáp nối dài. Thông tin: - Diện tích: 142m2, diện tích sàn 496m2. - Kết cấu: 4 tầng, 7 phòng ngủ, nội thất cao cấp, có
+17. r147300 | Đất | Ngũ Hành Sơn / Mỹ An / Ngô Thì Sĩ | 69 tỷ | 165 m² | 418.18 tr/m²
+    tiêu đề: Siêu phẩm khách sạn 7 tầng vip góc 2 mặt tiền phố tây an thượng cách biển chỉ 500m
+    mô tả  : SIÊU PHẨM KHÁCH SẠN 7 TẦNG VIP GÓC 2 MẶT TIỀN PHỐ TÂY AN THƯỢNG CÁCH BIỂN CHỈ 500M ***Thông tin chi tiết: - Diện tích đất: 165.1m - Kết cấu: 7 tầng nổi - Công năng: 1 mặt bằng kinh doanh, 17 phòng căn
+18. r183135 | Đất | Ngũ Hành Sơn / Mỹ An / Nguyễn Văn Thoại | 224 tỷ | 448 m² | 500.00 tr/m²
+    tiêu đề: Chuyển nhượng 448m2 đất 2 mặt tiền rộng 16m Đường Nguyễn Văn Thoại, cách biển 150m Xây được 16 tầng
+    mô tả  : Chuyển nhượng 448m2 đất 2 mặt tiền rộng 16m đường Nguyễn Văn Thoại, cách biển 150m. Diện tích 448 m². Ngang 16m, thế đất đẹp, nở hậu 19m. 100% đất ở tại đô thị Xây được 16 tầng Ba mặt tiền thoáng, có 
+19. r71233 | Nhà | Ngũ Hành Sơn / Mỹ An / An Thượng 2 | 41 tỷ | 90 m² | 455.56 tr/m²
+    tiêu đề: 90m2, dòng tiền 160tr/th, vị trí đẹp phố Tây An Thượng, mặt tiền An Thượng 2 chỉ 41 tỷ.
+    mô tả  : 90m2, dòng tiền 160tr/th, vị trí đẹp phố Tây An Thượng, mặt tiền An Thượng 2 chỉ 41 tỷ. Gọi ngay: [phone_number] Trâm chuyên nhà phố.
+20. r27959 | Nhà | Ngũ Hành Sơn / Mỹ An / Trần Bạch Đằng | 125 tỷ | 234 m² | 534.19 tr/m²
+    tiêu đề: [GỌI BI [phone_number]] Khách sạn góc 2 mặt tiền Trần Bạch Đằng và Ngô Thì Sĩ - Giá tốt
+    mô tả  : Khách sạn góc 2 mặt tiền Trần Bạch Đằng và Ngô Thì Sĩ - Giá tốt - Tọa lạc ngay góc đường Trần Bạch Đằng và Ngô Thì Sĩ. - Cách biển Mỹ Khê chỉ vài bước chân. - Nằm trong khu Phố Tây An Thượng. - Được x

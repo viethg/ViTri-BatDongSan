@@ -1,0 +1,28 @@
+﻿nhom,a,c,cap,n,pearson,spearman,chenh,pearson_cat_1_99,n_cat,lech_a,lech_c,so_gia_tri_a,so_gia_tri_c
+Nhà,ln_area,ln_front,ln(diện tích) – ln(mặt tiền),16194,0.637,0.597,-0.04,0.658,15647,1.04,4.35,1313,450
+Nhà,ln_area,ln_road,ln(diện tích) – ln(độ rộng đường),4180,0.427,0.561,0.133,0.476,4056,1.06,1.5,725,74
+Nhà,ln_area,floor_count,ln(diện tích) – số tầng,7212,0.106,0.141,0.035,0.109,7000,1.11,10.86,949,16
+Nhà,ln_area,bedroom_count,ln(diện tích) – số phòng ngủ,14956,0.246,0.277,0.031,0.221,14540,1.23,6.26,1171,34
+Nhà,ln_area,bathroom_count,ln(diện tích) – số phòng tắm,14122,0.257,0.25,-0.007,0.23,13727,1.21,5.9,1150,36
+Nhà,ln_area,ln_ppm,ln(diện tích) – ln(giá/m²),22514,0.04,0.05,0.01,0.045,21639,1.11,0.15,1494,10219
+Nhà,ln_front,ln_road,ln(mặt tiền) – ln(độ rộng đường),3738,0.315,0.36,0.045,0.317,3652,1.52,1.29,240,73
+Nhà,ln_front,floor_count,ln(mặt tiền) – số tầng,5649,0.113,0.098,-0.016,0.067,5485,1.62,2.03,289,15
+Nhà,ln_front,bedroom_count,ln(mặt tiền) – số phòng ngủ,11961,0.172,0.172,-0.0,0.174,11621,6.02,6.02,384,31
+Nhà,ln_front,bathroom_count,ln(mặt tiền) – số phòng tắm,11469,0.186,0.177,-0.009,0.19,11144,6.18,5.58,377,32
+Nhà,ln_front,ln_ppm,ln(mặt tiền) – ln(giá/m²),16194,0.119,0.094,-0.025,0.097,15563,4.35,0.15,450,8246
+Nhà,ln_road,floor_count,ln(độ rộng đường) – số tầng,3674,0.237,0.281,0.044,0.238,3600,1.57,1.0,72,8
+Nhà,ln_road,bedroom_count,ln(độ rộng đường) – số phòng ngủ,3727,0.134,0.294,0.16,0.177,3655,1.67,3.93,71,28
+Nhà,ln_road,bathroom_count,ln(độ rộng đường) – số phòng tắm,3588,0.162,0.329,0.167,0.204,3518,1.67,3.81,70,29
+Nhà,ln_road,ln_ppm,ln(độ rộng đường) – ln(giá/m²),4180,0.311,0.38,0.069,0.312,4050,1.5,0.14,74,2881
+Nhà,floor_count,bedroom_count,số tầng – số phòng ngủ,6081,0.557,0.635,0.079,0.577,5987,1.59,5.0,10,33
+Nhà,floor_count,bathroom_count,số tầng – số phòng tắm,5753,0.59,0.711,0.12,0.629,5660,1.64,4.81,10,35
+Nhà,floor_count,ln_ppm,số tầng – ln(giá/m²),7212,0.471,0.5,0.029,0.503,7025,10.86,0.24,16,4460
+Nhà,bedroom_count,bathroom_count,số phòng ngủ – số phòng tắm,13889,0.94,0.785,-0.155,0.872,13763,6.5,5.91,33,36
+Nhà,bedroom_count,ln_ppm,số phòng ngủ – ln(giá/m²),14956,0.182,0.266,0.084,0.245,14531,6.26,0.13,34,7496
+Nhà,bathroom_count,ln_ppm,số phòng tắm – ln(giá/m²),14122,0.227,0.33,0.103,0.299,13719,5.9,0.13,36,7176
+Đất,ln_area,ln_front,ln(diện tích) – ln(mặt tiền),22317,0.849,0.8,-0.048,0.833,21796,1.83,1.49,1757,500
+Đất,ln_area,ln_road,ln(diện tích) – ln(độ rộng đường),10628,0.369,0.349,-0.019,0.331,10282,1.92,1.48,1331,96
+Đất,ln_area,ln_ppm,ln(diện tích) – ln(giá/m²),28023,0.131,0.177,0.046,0.191,26994,1.91,-0.31,1962,12736
+Đất,ln_front,ln_road,ln(mặt tiền) – ln(độ rộng đường),9835,0.302,0.261,-0.041,0.265,9561,1.49,1.49,369,91
+Đất,ln_front,ln_ppm,ln(mặt tiền) – ln(giá/m²),22317,0.222,0.257,0.036,0.255,21575,1.49,-0.34,500,10798
+Đất,ln_road,ln_ppm,ln(độ rộng đường) – ln(giá/m²),10628,0.271,0.311,0.04,0.277,10246,1.48,-0.42,96,6097

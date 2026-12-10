@@ -1,0 +1,96 @@
+{
+ "tong": "xong",
+ "pid": 10556,
+ "lenh_chay_lai": [
+  "src/geo/e0_chay.py"
+ ],
+ "buoc": {
+  "e1_dac_trung": {
+   "tt": "da_co"
+  },
+  "e1_cham_S1": {
+   "tt": "xong",
+   "ma": 0,
+   "phut": 4.0
+  },
+  "e1_cham_S2": {
+   "tt": "xong",
+   "ma": 0,
+   "phut": 3.3
+  },
+  "e1_cham_S3_10": {
+   "tt": "xong",
+   "ma": 0,
+   "phut": 1.0
+  },
+  "e1_cham_S3_02": {
+   "tt": "xong",
+   "ma": 0,
+   "phut": 0.7
+  },
+  "e1_cham_V8": {
+   "tt": "xong",
+   "ma": 0,
+   "phut": 10.1
+  },
+  "e1_tong_hop": {
+   "tt": "xong",
+   "ma": 0,
+   "phut": 1.9
+  },
+  "e2_ti_le": {
+   "tt": "da_co"
+  },
+  "duoi_cham_S1_s43": {
+   "tt": "xong",
+   "ma": 0,
+   "phut": 3.1
+  },
+  "duoi_cham_S3_10_s43": {
+   "tt": "xong",
+   "ma": 0,
+   "phut": 1.1
+  },
+  "duoi_cham_S3_02_s43": {
+   "tt": "xong",
+   "ma": 0,
+   "phut": 1.0
+  },
+  "duoi_cham_V8_s43": {
+   "tt": "xong",
+   "ma": 0,
+   "phut": 10.3
+  },
+  "duoi_tong_hop_s43": {
+   "tt": "xong",
+   "ma": 0,
+   "phut": 1.4
+  },
+  "duoi_cham_S1_s44": {
+   "tt": "xong",
+   "ma": 0,
+   "phut": 3.2
+  },
+  "duoi_cham_S3_10_s44": {
+   "tt": "xong",
+   "ma": 0,
+   "phut": 1.7
+  },
+  "duoi_cham_S3_02_s44": {
+   "tt": "xong",
+   "ma": 0,
+   "phut": 1.2
+  },
+  "duoi_cham_V8_s44": {
+   "tt": "xong",
+   "ma": 0,
+   "phut": 10.5
+  },
+  "duoi_tong_hop_s44": {
+   "tt": "xong",
+   "ma": 0,
+   "phut": 1.5
+  }
+ },
+ "cap_nhat": "2026-12-05T23:17:52"
+}

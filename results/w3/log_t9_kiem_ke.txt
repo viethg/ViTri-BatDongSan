@@ -1,0 +1,21 @@
+
+===== 2026-11-17 20:14:33 | T9 kiểm kê | commit a03d2df25c633967bc1dd2617b6e59c61f83a191 =====
+Manifest: 82,064 dòng; tên file trùng 0; mức thu phóng [np.int64(18)]
+File thực có: 82,064; có trong manifest 82,064; ngoài manifest 0; dòng manifest thiếu file 0
+Tâm ô (manifest so với tính từ chỉ số ô): sai lệch lớn nhất 0.000 m, trung vị 0.000 m
+Khung ô (manifest so với tính từ chỉ số ô): sai lệch lớn nhất 0.000 m
+Tâm ô trong manifest so với trung điểm khung của chính manifest: sai lệch lớn nhất 0.000 m
+  đã mở 20,000 file (190 giây)
+  đã mở 40,000 file (384 giây)
+  đã mở 60,000 file (582 giây)
+  đã mở 80,000 file (727 giây)
+Mở 82,064 file trong 736 giây: không mở được 0; định dạng {'JPEG': 82064}; kích thước {'(256, 256)': 82064}; chế độ màu {'RGB': 82064}
+Ô trắng toàn phần (mọi điểm ảnh ≥ 250): 5; ô đen toàn phần (≤ 5): 0; ô gần như một màu (độ lệch chuẩn < 1): 6
+Dung lượng: 0.86 GB; mỗi file 0.7–34.2 KB, trung vị 10.3 KB
+Thông tin ngày chụp: EXIF 0 thẻ; info JPEG ['jfif', 'jfif_version', 'jfif_unit', 'jfif_density']; cột manifest ['file_name', 'z', 'x', 'y', 'min_lon', 'min_lat', 'max_lon', 'max_lat', 'center_lon', 'center_lat'] (không có cột ngày)
+Tổng số điểm lấy mẫu: 6,357 (đủ toàn bộ; mọi thống kê dưới đây chỉ trên phần CV)
+Độ phủ, ô chứa điểm: điểm phần CV 5,087/5,087; đơn vị phần CV có ≥ 1 điểm 1,925/1,925, mọi điểm 1,925; tin phần CV mức đường × phường 37,002/37,002; tin mức phường có phường được phủ 6,185/6,185; tổng tin phần CV có đặc trưng ảnh 43,187/43,187 = 100.0%
+Độ phủ, 3×3 ô quanh điểm (khoảng 440 m): điểm phần CV 5,087/5,087; đơn vị phần CV có ≥ 1 điểm 1,925/1,925, mọi điểm 1,925; tin phần CV mức đường × phường 37,002/37,002; tin mức phường có phường được phủ 6,185/6,185; tổng tin phần CV có đặc trưng ảnh 43,187/43,187 = 100.0%
+Độ phủ, 5×5 ô (khoảng 730 m): điểm phần CV 5,087/5,087; đơn vị phần CV có ≥ 1 điểm 1,925/1,925, mọi điểm 1,925; tin phần CV mức đường × phường 37,002/37,002; tin mức phường có phường được phủ 6,185/6,185; tổng tin phần CV có đặc trưng ảnh 43,187/43,187 = 100.0%
+Độ phủ, 7×7 ô (khoảng 1,03 km): điểm phần CV 5,086/5,087; đơn vị phần CV có ≥ 1 điểm 1,925/1,925, mọi điểm 1,924; tin phần CV mức đường × phường 37,002/37,002; tin mức phường có phường được phủ 6,185/6,185; tổng tin phần CV có đặc trưng ảnh 43,187/43,187 = 100.0%
+Xong bước 1.

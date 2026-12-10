@@ -1,0 +1,44 @@
+
+===== 2026-11-27 09:25 | hn_pca, hn_pca_7e (PT mô tả, điểm 403) | commit 312434704e7f438f4893748a281b2472a4855c8b =====
+Phần CV Hà Nội: 227,281 tin; 4,576 nhóm đơn vị; 494 phường; phương sai y 0.4773; cột H2 22
+  fold 0: PCA giữ 64.3% phương sai (bộ giải covariance_eigh; 5 giây)
+  fold 1: PCA giữ 64.3% phương sai (bộ giải covariance_eigh; 3 giây)
+  fold 2: PCA giữ 64.4% phương sai (bộ giải covariance_eigh; 3 giây)
+  fold 3: PCA giữ 64.4% phương sai (bộ giải covariance_eigh; 3 giây)
+  fold 4: PCA giữ 64.3% phương sai (bộ giải covariance_eigh; 3 giây)
+Kho đếm: 225,963 cụm (≥ 20 văn bản); loại 10 cụm lóng giá (207 giây)
+  hn_nen (kiểm) + hn_pca fold 0: xong (63 giây)
+  hn_nen (kiểm) + hn_pca fold 1: xong (123 giây)
+  hn_nen (kiểm) + hn_pca fold 2: xong (175 giây)
+  hn_nen (kiểm) + hn_pca fold 3: xong (229 giây)
+  hn_nen (kiểm) + hn_pca fold 4: xong (286 giây)
+Kiểm hn_nen chạy lại khớp OOF đã lưu: lệch lớn nhất 0.00e+00
+  hn_pca_7e fold 0: xong (120 giây)
+  hn_pca_7e fold 1: xong (233 giây)
+  hn_pca_7e fold 2: xong (339 giây)
+  hn_pca_7e fold 3: xong (449 giây)
+  hn_pca_7e fold 4: xong (572 giây)
+hn_nen: R² 0.7508 | MdAPE 17.72%
+hn_7e: R² 0.8142 | MdAPE 14.82%
+hn_pca: R² 0.7754 | MdAPE 16.67%
+hn_pca_7e: R² 0.8191 | MdAPE 14.57%
+hn_pca − hn_nen: R² 0.7508 → 0.7754 | ΔR² +0.0247 [+0.0198; +0.0321] | ΔMdAPE -1.05 [-1.26; -0.88] | ΔMAE -4.15 [-5.40; -3.30] | ΔPPE10 +1.66 [+1.37; +1.97] | ΔPPE20 +2.63 [+2.22; +3.11] | ước đoán ghi trước +0,010 đến +0,030
+hn_pca_7e − hn_pca: R² 0.7754 → 0.8191 | ΔR² +0.0437 [+0.0362; +0.0525] | ΔMdAPE -2.10 [-2.37; -1.87] | ΔMAE -7.72 [-8.69; -6.90] | ΔPPE10 +4.23 [+3.84; +4.64] | ΔPPE20 +5.88 [+5.33; +6.48] | ước đoán ghi trước +0,035 đến +0,055
+hn_pca_7e − hn_7e: R² 0.8142 → 0.8191 | ΔR² +0.0050 [+0.0038; +0.0066] | ΔMdAPE -0.25 [-0.35; -0.18] | ΔMAE -0.78 [-1.11; -0.54] | ΔPPE10 +0.52 [+0.33; +0.74] | ΔPPE20 +0.74 [+0.53; +1.02] | ước đoán ghi trước 0 đến +0,005
+  hn_nen: giữa 0.0457 [0.0360; 0.0584] | trong 0.2035 [0.1931; 0.2155] | phần giữa 18.3%
+  hn_7e: giữa 0.0240 [0.0194; 0.0304] | trong 0.1618 [0.1533; 0.1712] | phần giữa 12.9%
+  hn_pca: giữa 0.0364 [0.0288; 0.0466] | trong 0.1882 [0.1781; 0.1999] | phần giữa 16.2%
+  hn_pca_7e: giữa 0.0216 [0.0177; 0.0274] | trong 0.1592 [0.1507; 0.1688] | phần giữa 12.0%
+  hn_7e − hn_nen: Δgiữa -0.0217 [-0.0290; -0.0158] | Δtrong -0.0417 [-0.0454; -0.0382]
+  hn_pca − hn_nen: Δgiữa -0.0093 [-0.0148; -0.0057] | Δtrong -0.0154 [-0.0170; -0.0138]
+  hn_pca_7e − hn_nen: Δgiữa -0.0241 [-0.0324; -0.0176] | Δtrong -0.0443 [-0.0481; -0.0407]
+  hn_pca_7e − hn_pca: Δgiữa -0.0148 [-0.0202; -0.0104] | Δtrong -0.0289 [-0.0318; -0.0262]
+  hn_pca_7e − hn_7e: Δgiữa -0.0024 [-0.0036; -0.0014] | Δtrong -0.0026 [-0.0031; -0.0020]
+hn_pca − hn_nen > 0,02 → phép giả: xáo vector câu giữa các tin (seed 42), hn_nen + PCA của vector đã xáo.
+  hn_pca-giả fold 0: xong (28 giây)
+  hn_pca-giả fold 1: xong (62 giây)
+  hn_pca-giả fold 2: xong (95 giây)
+  hn_pca-giả fold 3: xong (125 giây)
+  hn_pca-giả fold 4: xong (154 giây)
+hn_pca-giả − hn_nen: R² 0.7508 → 0.7479 | ΔR² -0.0029 [-0.0040; -0.0018] → KHÔNG đạt
+Kết thúc 09:49

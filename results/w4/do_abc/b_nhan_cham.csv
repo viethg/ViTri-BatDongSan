@@ -1,0 +1,10 @@
+﻿muc,k,n,ti_le_pct,wilson_lo_pct,wilson_hi_pct,nguong_pct,ket_qua,ghi_chu,trang_thai
+Độ đúng lớp MT,43,50,86.0,73.81380617631021,93.04916661082956,90.0,KHÔNG ĐẠT,,người dùng kiểm 30 tin: đồng ý 29/30
+Độ đúng lớp KIET,36,50,72.0,58.33487619095526,82.52582940118572,90.0,KHÔNG ĐẠT,,người dùng kiểm 30 tin: đồng ý 29/30
+Trong 50 tin bộ phân loại gán KHONG_RO: nhãn MT,24,50,48.0,34.79713519089993,61.488255209814525,,,,người dùng kiểm 30 tin: đồng ý 29/30
+Trong 50 tin bộ phân loại gán KHONG_RO: nhãn KIET,2,50,4.0,1.1038884228173513,13.460090793615148,,,,người dùng kiểm 30 tin: đồng ý 29/30
+Trong 50 tin bộ phân loại gán KHONG_RO: nhãn KHONG_RO,24,50,48.0,34.79713519089993,61.488255209814525,,,,người dùng kiểm 30 tin: đồng ý 29/30
+"Độ rộng hẻm lệch ≤ 0,5 m (tin KIET có cả hai giá trị)",16,16,100.0,80.6392317002595,100.0,80.0,ĐẠT,,người dùng kiểm 30 tin: đồng ý 29/30
+Độ sâu lệch ≤ max(5 m; 20%),2,2,100.0,34.23802239546494,100.0,,,"dưới 15 tin có cả hai giá trị: chỉ mô tả, không áp ngưỡng",người dùng kiểm 30 tin: đồng ý 29/30
+p_A: độ đúng MT của nhóm A (mặt tiền + số),25,50,50.0,36.64451421899842,63.35548578100158,,,,người dùng kiểm 30 tin: đồng ý 29/30
+p_B: độ đúng MT của nhóm B,42,45,93.33333333333333,82.14339791946774,97.70679675793814,,,,người dùng kiểm 30 tin: đồng ý 29/30

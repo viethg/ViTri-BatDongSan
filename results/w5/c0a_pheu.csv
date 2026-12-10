@@ -1,0 +1,13 @@
+﻿tinh,buoc,truoc,sau,loai,ly_do
+Hà Nội,0 căn hộ chung cư toàn tỉnh,303589,303589,0,
+Hà Nội,1 bỏ tin thuê,303589,303576,13,tiêu đề bắt đầu bằng cho thuê/cần thuê/thuê và không có bán/sang nhượng/chuyển nhượng (L.is_rent)
+Hà Nội,2 giá > 0 và diện tích > 0,303576,257633,45943,"giá hoặc diện tích trống, không đọc được số, hoặc ≤ 0"
+Hà Nội,3 có phường và (đường hoặc tên dự án),257633,203613,54020,"thiếu phường, hoặc thiếu cả đường lẫn tên dự án"
+Hà Nội,"4 giá/m² trong [0,5; 1.500] triệu",203613,203526,87,"giá/m² ngoài khoảng (nhập sai đơn vị, giá thỏa thuận ...)"
+Hà Nội,5 khử trùng lặp luật C,203526,102509,101017,cùng nhóm luật C (tiêu đề+giá+dt; mô tả ≥ 50 ký tự + dt hai cách làm tròn; đơn vị/dự án+giá+dt): giữ tin đăng sau cùng
+Hồ Chí Minh,0 căn hộ chung cư toàn tỉnh,279948,279948,0,
+Hồ Chí Minh,1 bỏ tin thuê,279948,279894,54,tiêu đề bắt đầu bằng cho thuê/cần thuê/thuê và không có bán/sang nhượng/chuyển nhượng (L.is_rent)
+Hồ Chí Minh,2 giá > 0 và diện tích > 0,279894,265005,14889,"giá hoặc diện tích trống, không đọc được số, hoặc ≤ 0"
+Hồ Chí Minh,3 có phường và (đường hoặc tên dự án),265005,180725,84280,"thiếu phường, hoặc thiếu cả đường lẫn tên dự án"
+Hồ Chí Minh,"4 giá/m² trong [0,5; 1.500] triệu",180725,180648,77,"giá/m² ngoài khoảng (nhập sai đơn vị, giá thỏa thuận ...)"
+Hồ Chí Minh,5 khử trùng lặp luật C,180648,70300,110348,cùng nhóm luật C (tiêu đề+giá+dt; mô tả ≥ 50 ký tự + dt hai cách làm tròn; đơn vị/dự án+giá+dt): giữ tin đăng sau cùng

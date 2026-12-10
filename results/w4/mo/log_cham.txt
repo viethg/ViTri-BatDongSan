@@ -1,0 +1,158 @@
+
+===== 2026-11-26 20:07:37 | chế độ mo | phần ['nd'] =====
+md5 W2/eval/lockbox_ids.csv: khớp
+md5 data/lockbox/chung_cu_lockbox_ids.csv: khớp
+md5 data/lockbox/hcm_nha_dat_lockbox_ids.csv: khớp
+md5 data/lockbox/hn_nha_dat_lockbox_ids.csv: khớp
+md5 results/w2/oof_g2/b1_sai_so_trong.parquet: khớp
+md5 results/w2/oof_g2/b1_khoang.parquet: khớp
+md5 data/processed/df_scope_p1.parquet: khớp
+md5 results/w2/folds_p1.parquet: khớp
+md5 results/w2/groups_p1.parquet: khớp
+tập khóa nd: file 8,324 id, tap == "khoa" 8,324 id; trùng nhau: có
+  kho đếm nhà đất phần CV (cho T0/U0 trên v8): 43,187 văn bản × 49,621 cụm
+  fold -1: điểm Ridge v8, đường nhanh so với w6_7e_lib: lệch 0.00e+00
+  fold -1 v8 T0 90%: q -0.3202 / +0.3217
+  fold -1 v8 T0 80%: q -0.2235 / +0.2274
+  fold -1 v8 U0 90%: q -0.3748 / +0.4019
+  fold -1 v8 U0 80%: q -0.2684 / +0.2835
+nhà đất: xong fold -1 (697 giây)
+  nhà đất  v1         n  8,324 | R² +0.7563 [+0.7224; +0.7849] | MdAPE  19.65 [18.36; 20.77] | MAE  26.74 | MdAE  15.65 | RMSE  43.77 | MdPE +2.23 | <10% 26.9 | <20% 50.9
+  nhà đất  v3         n  8,324 | R² +0.8564 [+0.8322; +0.8755] | MdAPE  13.24 [12.40; 14.12] | MAE  19.53 | MdAE  10.67 | RMSE  33.89 | MdPE +1.57 | <10% 39.6 | <20% 66.5
+  nhà đất  v6         n  8,324 | R² +0.8725 [+0.8534; +0.8878] | MdAPE  11.89 [11.15; 12.61] | MAE  18.13 | MdAE   9.53 | RMSE  32.08 | MdPE +1.20 | <10% 43.5 | <20% 70.8
+  nhà đất  v7         n  8,324 | R² +0.8799 [+0.8631; +0.8938] | MdAPE  11.67 [10.95; 12.50] | MAE  17.61 | MdAE   9.48 | RMSE  30.93 | MdPE +1.21 | <10% 44.0 | <20% 71.0
+  nhà đất  v8         n  8,324 | R² +0.8984 [+0.8846; +0.9094] | MdAPE  11.17 [10.63; 11.76] | MAE  16.45 | MdAE   8.93 | RMSE  28.74 | MdPE +0.60 | <10% 45.9 | <20% 74.0
+  nhà đất  v3 − v1    n  8,324 | R² +0.1001 [+0.0785; +0.1252] | MdAPE  -6.41 [-7.37; -5.34] | MAE  -7.22 | MdAE  -4.97 | RMSE  -9.88 | MdPE -0.65 | <10% 12.7 | <20% 15.7
+  nhà đất  v6 − v3    n  8,324 | R² +0.0162 [+0.0089; +0.0253] | MdAPE  -1.35 [-1.83; -0.79] | MAE  -1.40 | MdAE  -1.14 | RMSE  -1.81 | MdPE -0.37 | <10% 3.9 | <20% 4.2
+  nhà đất  v7 − v6    n  8,324 | R² +0.0074 [+0.0038; +0.0112] | MdAPE  -0.22 [-0.49; 0.06] | MAE  -0.51 | MdAE  -0.06 | RMSE  -1.15 | MdPE +0.01 | <10% 0.6 | <20% 0.3
+  nhà đất  v8 − v7    n  8,324 | R² +0.0185 [+0.0134; +0.0241] | MdAPE  -0.51 [-0.96; -0.07] | MAE  -1.17 | MdAE  -0.55 | RMSE  -2.19 | MdPE -0.61 | <10% 1.9 | <20% 3.0
+  #6b nhà đất: 82/8,324 tin chấm (0.99%) có bản gần trùng ở phần học (cos ≥ 0,97, diện tích ±1%)
+  nhà đất bỏ tin gần trùng phần học v1         n  8,242 | R² +0.7558 [+0.7197; +0.7835] | MdAPE  19.64 [18.33; 20.83] | MAE  26.74 | MdAE  15.64 | RMSE  43.80 | MdPE +2.21 | <10% 26.9 | <20% 50.9
+  nhà đất bỏ tin gần trùng phần học v3         n  8,242 | R² +0.8559 [+0.8311; +0.8747] | MdAPE  13.27 [12.44; 14.06] | MAE  19.54 | MdAE  10.67 | RMSE  33.89 | MdPE +1.56 | <10% 39.5 | <20% 66.5
+  nhà đất bỏ tin gần trùng phần học v6         n  8,242 | R² +0.8721 [+0.8528; +0.8869] | MdAPE  11.90 [11.21; 12.63] | MAE  18.13 | MdAE   9.53 | RMSE  32.07 | MdPE +1.20 | <10% 43.4 | <20% 70.7
+  nhà đất bỏ tin gần trùng phần học v7         n  8,242 | R² +0.8795 [+0.8621; +0.8927] | MdAPE  11.68 [11.05; 12.50] | MAE  17.62 | MdAE   9.47 | RMSE  30.91 | MdPE +1.21 | <10% 43.9 | <20% 71.0
+  nhà đất bỏ tin gần trùng phần học v8         n  8,242 | R² +0.8978 [+0.8837; +0.9087] | MdAPE  11.21 [10.68; 11.89] | MAE  16.48 | MdAE   8.96 | RMSE  28.80 | MdPE +0.61 | <10% 45.7 | <20% 73.9
+  nhà đất bỏ tin gần trùng phần học v3 − v1    n  8,242 | R² +0.1001 [+0.0764; +0.1260] | MdAPE  -6.37 [-7.28; -5.32] | MAE  -7.20 | MdAE  -4.97 | RMSE  -9.91 | MdPE -0.64 | <10% 12.6 | <20% 15.6
+  nhà đất bỏ tin gần trùng phần học v6 − v3    n  8,242 | R² +0.0162 [+0.0085; +0.0260] | MdAPE  -1.36 [-1.87; -0.89] | MAE  -1.41 | MdAE  -1.13 | RMSE  -1.82 | MdPE -0.37 | <10% 3.9 | <20% 4.2
+  nhà đất bỏ tin gần trùng phần học v7 − v6    n  8,242 | R² +0.0074 [+0.0039; +0.0113] | MdAPE  -0.22 [-0.51; 0.08] | MAE  -0.51 | MdAE  -0.07 | RMSE  -1.17 | MdPE +0.01 | <10% 0.5 | <20% 0.3
+  nhà đất bỏ tin gần trùng phần học v8 − v7    n  8,242 | R² +0.0183 [+0.0136; +0.0241] | MdAPE  -0.47 [-0.95; -0.08] | MAE  -1.14 | MdAE  -0.51 | RMSE  -2.11 | MdPE -0.60 | <10% 1.8 | <20% 3.0
+  phân rã nhà đất v6: giữa đơn vị 0.0450 + trong đơn vị 0.0825; phần giữa 35.3% [29.9; 41.7]
+  phân rã nhà đất v7: giữa đơn vị 0.0392 + trong đơn vị 0.0808; phần giữa 32.7% [27.7; 38.3]
+  phân rã nhà đất v8: giữa đơn vị 0.0245 + trong đơn vị 0.0771; phần giữa 24.1% [19.8; 29.1]
+  nhà đất loại: Nhà v7         n  3,368 | R² +0.8351 [+0.8069; +0.8621] | MdAPE  11.73 [11.02; 12.56] | MAE  20.56 | MdAE  11.75 | RMSE  35.64 | MdPE +1.21 | <10% 43.7 | <20% 70.8
+  nhà đất loại: Nhà v8         n  3,368 | R² +0.8633 [+0.8421; +0.8845] | MdAPE  11.28 [10.60; 12.04] | MAE  19.34 | MdAE  11.37 | RMSE  32.89 | MdPE +0.44 | <10% 45.2 | <20% 73.3
+  nhà đất loại: Đất v7         n  4,770 | R² +0.8863 [+0.8677; +0.9008] | MdAPE  11.48 [10.56; 12.73] | MAE  15.35 | MdAE   7.98 | RMSE  27.08 | MdPE +1.34 | <10% 44.4 | <20% 71.4
+  nhà đất loại: Đất v8         n  4,770 | R² +0.9024 [+0.8865; +0.9148] | MdAPE  11.10 [10.19; 12.01] | MAE  14.28 | MdAE   7.36 | RMSE  25.44 | MdPE +0.83 | <10% 46.5 | <20% 74.7
+  nhà đất loại: Biệt thự/Nhà liền kề v7         n    177 | R² +0.8148 [+0.6733; +0.8843] | MdAPE  13.66 [11.14; 17.04] | MAE  21.76 | MdAE  14.76 | RMSE  30.85 | MdPE -3.12 | <10% 37.9 | <20% 66.7
+  nhà đất loại: Biệt thự/Nhà liền kề v8         n    177 | R² +0.8544 [+0.7447; +0.9097] | MdAPE  12.12 [9.72; 14.85] | MAE  19.18 | MdAE  12.87 | RMSE  26.68 | MdPE -1.35 | <10% 42.4 | <20% 71.2
+  nhà đất loại: Shophouse v7         n      9 (dưới 30 tin: chỉ báo n)
+  nhà đất loại: Shophouse v8         n      9 (dưới 30 tin: chỉ báo n)
+  nhà đất định vị: tới đoạn đường v7         n  6,714 | R² +0.8789 [+0.8579; +0.8957] | MdAPE  10.77 [10.19; 11.47] | MAE  16.52 | MdAE   9.14 | RMSE  28.10 | MdPE +1.16 | <10% 46.8 | <20% 74.1
+  nhà đất định vị: tới đoạn đường v8         n  6,714 | R² +0.8910 [+0.8733; +0.9059] | MdAPE  10.72 [10.15; 11.33] | MAE  15.85 | MdAE   8.81 | RMSE  26.73 | MdPE +0.80 | <10% 47.4 | <20% 76.1
+  nhà đất định vị: chỉ biết phường v7         n  1,610 | R² +0.8777 [+0.8434; +0.8986] | MdAPE  16.88 [14.63; 18.70] | MAE  22.20 | MdAE  11.81 | RMSE  40.65 | MdPE +1.54 | <10% 32.4 | <20% 58.2
+  nhà đất định vị: chỉ biết phường v8         n  1,610 | R² +0.9106 [+0.8904; +0.9257] | MdAPE  13.73 [12.13; 15.52] | MAE  18.94 | MdAE   9.48 | RMSE  35.92 | MdPE -0.36 | <10% 39.6 | <20% 65.3
+  nhà đất v7: chỉ biết phường − tới đoạn đường: hiệu MdAPE +6.12 điểm [+3.77; +8.05]; hiệu MAE +5.68 [+0.71; +11.18] triệu/m²
+  nhà đất v8: chỉ biết phường − tới đoạn đường: hiệu MdAPE +3.02 điểm [+1.29; +4.94]; hiệu MAE +3.09 [-1.39; +8.42] triệu/m²
+  v6 T0 90%: độ phủ 87.0% [84.5; 88.9] | hụt dưới 6.6%, hụt trên 6.4% | độ rộng trung vị 67.6% giá | Winkler 1.1361
+  v6 T0 80%: độ phủ 75.3% [72.7; 77.5] | hụt dưới 13.2%, hụt trên 11.5% | độ rộng trung vị 46.1% giá | Winkler 0.8806
+  v6 U0 90%: độ phủ 92.3% [90.5; 93.7] | hụt dưới 4.1%, hụt trên 3.5% | độ rộng trung vị 90.0% giá | Winkler 1.1380
+  v6 U0 80%: độ phủ 84.0% [81.3; 86.1] | hụt dưới 8.7%, hụt trên 7.3% | độ rộng trung vị 61.3% giá | Winkler 0.8814
+  v8 T0 90%: độ phủ 89.0% [87.3; 90.3] | hụt dưới 5.6%, hụt trên 5.4% | độ rộng trung vị 65.3% giá | Winkler 0.9833
+  v8 T0 80%: độ phủ 78.3% [76.2; 80.1] | hụt dưới 10.8%, hụt trên 10.9% | độ rộng trung vị 45.6% giá | Winkler 0.7730
+  v8 U0 90%: độ phủ 93.2% [91.8; 94.2] | hụt dưới 3.8%, hụt trên 3.0% | độ rộng trung vị 80.7% giá | Winkler 1.0009
+  v8 U0 80%: độ phủ 84.7% [82.8; 86.2] | hụt dưới 7.9%, hụt trên 7.4% | độ rộng trung vị 56.3% giá | Winkler 0.7811
+  đã lưu cache\w6\tap_khoa\nd_du_doan.parquet (8,324 dòng)
+  đã lưu cache\w6\tap_khoa\nd_v8_dac_trung.parquet (8,324 dòng)
+  đã lưu cache\w6\tap_khoa\nd_v8_lightgbm.txt (131 cột vào)
+  đã lưu cache\w6\tap_khoa\nd_v8_ridge.parquet (49,598 dòng)
+  Ridge nd_v8_ridge.parquet: 49,598 cụm; điểm tính lại từ phần đã lưu so với điểm đã dùng: lệch 0.00e+00
+  theo phường nhà đất v8: 47 phường, 38 phường có n ≥ 30
+  MANIFEST.md: 4 file
+Xong chế độ mo, phần ['nd'].
+
+===== 2026-11-26 20:19:31 | chế độ mo | phần ['cc'] =====
+md5 W2/eval/lockbox_ids.csv: khớp
+md5 data/lockbox/chung_cu_lockbox_ids.csv: khớp
+md5 data/lockbox/hcm_nha_dat_lockbox_ids.csv: khớp
+md5 data/lockbox/hn_nha_dat_lockbox_ids.csv: khớp
+md5 results/w2/oof_g2/b1_sai_so_trong.parquet: khớp
+md5 results/w2/oof_g2/b1_khoang.parquet: khớp
+md5 data/processed/df_scope_cc.parquet: khớp
+md5 results/w4/cc_folds.parquet: khớp
+tập khóa cc: file 1,585 id, tap == "khoa" 1,585 id; trùng nhau: có
+  chung cư: kho đếm phần CV 7,848 văn bản × 23,760 cụm; loại 0 cụm lóng giá
+  c3_7e: MÔ TẢ — không thay bậc cuối (c3); kết quả tập khóa không dùng để đổi bậc cuối (điểm 385)
+  chung cư  mốc trung bình n  1,585 | R² -0.0027 [-0.3330; -0.0001] | MdAPE  28.85 [20.63; 40.24] | MAE  27.60 | MdAE  19.33 | RMSE  45.36 | MdPE +8.57 | <10% 20.2 | <20% 36.3
+  chung cư  c3         n  1,585 | R² +0.5056 [-0.0422; +0.6681] | MdAPE  19.14 [14.95; 27.95] | MAE  19.00 | MdAE  13.35 | RMSE  33.67 | MdPE +2.28 | <10% 30.0 | <20% 52.0
+  chung cư  c3_7e      n  1,585 | R² +0.5936 [+0.2045; +0.7067] | MdAPE  16.92 [13.26; 23.90] | MAE  17.03 | MdAE  12.05 | RMSE  31.46 | MdPE +1.47 | <10% 32.6 | <20% 56.0
+  chung cư  c3_7e − c3 n  1,585 | R² +0.0880 [+0.0298; +0.2441] | MdAPE  -2.23 [-4.66; -0.65] | MAE  -1.97 | MdAE  -1.31 | RMSE  -2.22 | MdPE -0.81 | <10% 2.6 | <20% 4.0
+  chung cư, số mô tả: bỏ 3 tin có giá/m² ngoài [15; 400] triệu (còn 1582)
+  chung cư giá/m² trong [15; 400] mốc trung bình n  1,582 | R² -0.0027 [-0.3350; -0.0001] | MdAPE  28.83 [20.63; 40.24] | MAE  27.06 | MdAE  19.29 | RMSE  40.15 | MdPE +8.57 | <10% 20.2 | <20% 36.3
+  chung cư giá/m² trong [15; 400] c3         n  1,582 | R² +0.5152 [-0.0527; +0.6751] | MdAPE  19.11 [14.92; 27.95] | MAE  18.47 | MdAE  13.32 | RMSE  26.58 | MdPE +2.23 | <10% 30.1 | <20% 52.1
+  chung cư giá/m² trong [15; 400] c3_7e      n  1,582 | R² +0.6047 [+0.2009; +0.7139] | MdAPE  16.91 [13.26; 23.90] | MAE  16.50 | MdAE  12.04 | RMSE  23.84 | MdPE +1.45 | <10% 32.7 | <20% 56.1
+  chung cư giá/m² trong [15; 400] c3_7e − c3 n  1,582 | R² +0.0896 [+0.0297; +0.2505] | MdAPE  -2.19 [-4.61; -0.61] | MAE  -1.97 | MdAE  -1.28 | RMSE  -2.75 | MdPE -0.78 | <10% 2.6 | <20% 4.0
+  phân rã chung cư c3: giữa đơn vị 0.2967 + trong đơn vị 0.1977; phần giữa 60.0% [39.1; 76.6]
+  đã lưu cache\w6\tap_khoa\cc_du_doan.parquet (1,585 dòng)
+  đã lưu cache\w6\tap_khoa\cc_c3_dac_trung.parquet (1,585 dòng)
+  đã lưu cache\w6\tap_khoa\cc_c3_lightgbm.txt (8 cột vào)
+  theo phường chung cư c3: 30 phường, 11 phường có n ≥ 30
+  MANIFEST.md: 7 file
+Xong chế độ mo, phần ['cc'].
+
+===== 2026-11-26 20:19:56 | chế độ mo | phần ['hcm'] =====
+md5 W2/eval/lockbox_ids.csv: khớp
+md5 data/lockbox/chung_cu_lockbox_ids.csv: khớp
+md5 data/lockbox/hcm_nha_dat_lockbox_ids.csv: khớp
+md5 data/lockbox/hn_nha_dat_lockbox_ids.csv: khớp
+md5 results/w2/oof_g2/b1_sai_so_trong.parquet: khớp
+md5 results/w2/oof_g2/b1_khoang.parquet: khớp
+md5 data/processed/df_scope_hcm.parquet: khớp
+md5 results/w4/hcm_folds.parquet: khớp
+md5 results/w4/hcm_groups.parquet: khớp
+tập khóa hcm: file 50,213 id, tap == "khoa" 50,213 id; trùng nhau: có
+  kho đếm phần CV: 256,354 văn bản × 199,349 cụm; h8s loại 42 cụm (250 giây)
+TP. HCM: xong fold -1 (507 giây)
+  TP. HCM  h7         n 50,213 | R² +0.8056 [+0.7903; +0.8205] | MdAPE  16.62 [16.01; 17.25] | MAE  38.13 | MdAE  19.82 | RMSE  75.29 | MdPE -1.31 | <10% 32.3 | <20% 57.6
+  TP. HCM  h8s        n 50,213 | R² +0.8486 [+0.8372; +0.8590] | MdAPE  14.88 [14.42; 15.33] | MAE  34.30 | MdAE  17.46 | RMSE  69.79 | MdPE -0.93 | <10% 35.7 | <20% 62.3
+  TP. HCM  h8s − h7   n 50,213 | R² +0.0429 [+0.0378; +0.0485] | MdAPE  -1.74 [-2.03; -1.47] | MAE  -3.83 | MdAE  -2.36 | RMSE  -5.50 | MdPE +0.38 | <10% 3.4 | <20% 4.8
+  #6b TP. HCM: 567/50,213 tin chấm (1.13%) có bản gần trùng ở phần học (cos ≥ 0,97, diện tích ±1%)
+  TP. HCM bỏ tin gần trùng phần học h7         n 49,646 | R² +0.8055 [+0.7907; +0.8201] | MdAPE  16.61 [16.01; 17.17] | MAE  38.19 | MdAE  19.83 | RMSE  75.34 | MdPE -1.31 | <10% 32.3 | <20% 57.5
+  TP. HCM bỏ tin gần trùng phần học h8s        n 49,646 | R² +0.8483 [+0.8378; +0.8586] | MdAPE  14.91 [14.42; 15.30] | MAE  34.38 | MdAE  17.50 | RMSE  69.89 | MdPE -0.94 | <10% 35.7 | <20% 62.3
+  TP. HCM bỏ tin gần trùng phần học h8s − h7   n 49,646 | R² +0.0428 [+0.0379; +0.0484] | MdAPE  -1.70 [-1.99; -1.45] | MAE  -3.81 | MdAE  -2.32 | RMSE  -5.44 | MdPE +0.37 | <10% 3.4 | <20% 4.7
+  phân rã TP. HCM h7: giữa đơn vị 0.0311 + trong đơn vị 0.1632; phần giữa 16.0% [14.2; 17.9]
+  phân rã TP. HCM h8s: giữa đơn vị 0.0204 + trong đơn vị 0.1310; phần giữa 13.5% [11.7; 15.3]
+  đã lưu cache\w6\tap_khoa\hcm_du_doan.parquet (50,213 dòng)
+  đã lưu cache\w6\tap_khoa\hcm_h8s_dac_trung.parquet (50,213 dòng)
+  đã lưu cache\w6\tap_khoa\hcm_h8s_lightgbm.txt (74 cột vào)
+  đã lưu cache\w6\tap_khoa\hcm_h8s_ridge.parquet (49,992 dòng)
+  Ridge hcm_h8s_ridge.parquet: 49,992 cụm; điểm tính lại từ phần đã lưu so với điểm đã dùng: lệch 0.00e+00
+  theo phường TP. HCM h8s: 269 phường, 226 phường có n ≥ 30
+  MANIFEST.md: 11 file
+Xong chế độ mo, phần ['hcm'].
+
+===== 2026-11-26 20:29:22 | chế độ mo | phần ['hn'] =====
+md5 W2/eval/lockbox_ids.csv: khớp
+md5 data/lockbox/chung_cu_lockbox_ids.csv: khớp
+md5 data/lockbox/hcm_nha_dat_lockbox_ids.csv: khớp
+md5 data/lockbox/hn_nha_dat_lockbox_ids.csv: khớp
+md5 results/w2/oof_g2/b1_sai_so_trong.parquet: khớp
+md5 results/w2/oof_g2/b1_khoang.parquet: khớp
+md5 data/processed/df_scope_hn.parquet: khớp
+md5 results/w6/hn/hn_folds.parquet: khớp
+md5 results/w6/hn/hn_groups.parquet: khớp
+tập khóa hn: file 41,458 id, tap == "khoa" 41,458 id; trùng nhau: có
+  Hà Nội: kho đếm phần CV 227,281 văn bản × 225,963 cụm; loại 10 cụm lóng giá (253 giây)
+Hà Nội: xong fold -1 (437 giây)
+  Hà Nội  hn_nen     n 41,458 | R² +0.7661 [+0.7389; +0.7900] | MdAPE  17.55 [17.12; 18.07] | MAE  65.86 | MdAE  40.43 | RMSE 106.40 | MdPE -2.36 | <10% 30.3 | <20% 55.5
+  Hà Nội  hn_7e      n 41,458 | R² +0.8283 [+0.8083; +0.8459] | MdAPE  14.52 [14.21; 14.85] | MAE  54.17 | MdAE  33.43 | RMSE  88.29 | MdPE -1.06 | <10% 35.9 | <20% 63.8
+  Hà Nội  hn_7e − hn_nen n 41,458 | R² +0.0622 [+0.0536; +0.0721] | MdAPE  -3.03 [-3.37; -2.72] | MAE -11.69 | MdAE  -7.01 | RMSE -18.11 | MdPE +1.30 | <10% 5.6 | <20% 8.3
+  phân rã Hà Nội hn_nen: giữa đơn vị 0.0435 + trong đơn vị 0.1904; phần giữa 18.6% [16.1; 21.2]
+  phân rã Hà Nội hn_7e: giữa đơn vị 0.0216 + trong đơn vị 0.1501; phần giữa 12.6% [10.3; 15.0]
+  đã lưu cache\w6\tap_khoa\hn_du_doan.parquet (41,458 dòng)
+  đã lưu cache\w6\tap_khoa\hn_7e_dac_trung.parquet (41,458 dòng)
+  đã lưu cache\w6\tap_khoa\hn_7e_lightgbm.txt (42 cột vào)
+  đã lưu cache\w6\tap_khoa\hn_7e_ridge.parquet (49,998 dòng)
+  Ridge hn_7e_ridge.parquet: 49,998 cụm; điểm tính lại từ phần đã lưu so với điểm đã dùng: lệch 0.00e+00
+  theo phường Hà Nội hn_7e: 399 phường, 194 phường có n ≥ 30
+  MANIFEST.md: 15 file
+Xong chế độ mo, phần ['hn'].

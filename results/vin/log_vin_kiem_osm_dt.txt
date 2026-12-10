@@ -1,0 +1,159 @@
+
+===== 2026-11-30 14:28 | vin_kiem_osm_dt.py | MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình) =====
+Bước 0. Tái lập do('chinh', p) từ OOF (ngưỡng: |MdAPE − mốc| ≤ 0,05 điểm %; |R² − mốc| ≤ 0,0005 vì mốc ghi 3 chữ số):
+  c0: n 9,549 | MdAPE 15.59% (mốc 15.6%, lệch -0.012) | R² 0.3498 (mốc 0.35, lệch -0.0002)
+  c1: n 9,549 | MdAPE 16.97% (mốc 17.0%, lệch -0.025) | R² 0.1833 (mốc 0.183, lệch +0.0003)
+  c2: n 9,549 | MdAPE 9.59% (mốc 9.6%, lệch -0.013) | R² 0.5379 (mốc 0.538, lệch -0.0001)
+  c3: n 9,549 | MdAPE 10.76% (mốc 10.8%, lệch -0.042) | R² 0.6019 (mốc 0.602, lệch -0.0001)
+  Khớp cả 4 bậc.
+
+Bước 1. Nhóm theo fold (ĐT đã thấy = đại đô thị có ≥ 1 phân khu khác trong phần học của chính fold, chỉ tin kịch bản chính):
+  fold 0: 1,756 tin kiểm tra, ĐT đã thấy 0.7130 (vin_kiem_c1.csv 0.7130) → khớp
+  fold 1: 1,616 tin kiểm tra, ĐT đã thấy 0.7766 (vin_kiem_c1.csv 0.7766) → khớp
+  fold 2: 2,166 tin kiểm tra, ĐT đã thấy 0.9995 (vin_kiem_c1.csv 0.9995) → khớp
+  fold 3: 2,068 tin kiểm tra, ĐT đã thấy 0.7132 (vin_kiem_c1.csv 0.7132) → khớp
+  fold 4: 1,943 tin kiểm tra, ĐT đã thấy 0.6629 (vin_kiem_c1.csv 0.6629) → khớp
+
+K1. Mức tăng tách theo nhóm (MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình)). R² tính trong nhóm (phương sai của chính nhóm). KTC 95%: bootstrap theo cặp 1.000 lần, cụm nhom_pk, seed 42 (W_of).
+  [ĐT đã thấy] n 7,435 tin, 14 phân khu; số lần bootstrap có tin của nhóm: 1000/1000
+    c0: SSE   429.3 | MdAPE 14.27% [11.97; 17.24] | MdPE  +6.41% | R² -0.1541 [-0.9627; +0.2926]
+    c1: SSE   623.3 | MdAPE 15.35% [8.33; 36.13] | MdPE  +6.32% | R² -0.6758 [-2.4331; +0.3431]
+    c2: SSE   237.3 | MdAPE  7.56% [5.80; 10.87] | MdPE  -0.65% | R² +0.3620 [-0.0118; +0.6002]
+    c3: SSE   267.4 | MdAPE  9.65% [6.98; 14.03] | MdPE  -0.10% | R² +0.2810 [-0.0103; +0.4432]
+    ΔSSE c1 − c0:  +194.1 [-44.7; +496.3] | ΔR² c1 − c0: -0.5217 [-1.5741; +0.1116] (n bootstrap 1000)
+    ΔSSE c2 − c0:  -192.0 [-414.5; -11.0] | ΔR² c2 − c0: +0.5161 [+0.0239; +1.2386] (n bootstrap 1000)
+    ΔSSE c3 − c0:  -161.8 [-386.4; +3.5] | ΔR² c3 − c0: +0.4351 [-0.0095; +1.2196] (n bootstrap 1000)
+  [ĐT chưa thấy] n 2,114 tin, 12 phân khu; số lần bootstrap có tin của nhóm: 1000/1000
+    c0: SSE   280.0 | MdAPE 22.67% [17.83; 32.90] | MdPE -13.72% | R² -0.6717 [-2.0810; -0.3497]
+    c1: SSE   267.5 | MdAPE 22.85% [14.56; 42.34] | MdPE  +8.02% | R² -0.5970 [-2.4217; +0.0549]
+    c2: SSE   266.7 | MdAPE 26.14% [15.74; 40.79] | MdPE  +0.14% | R² -0.5926 [-2.2312; -0.2938]
+    c3: SSE   166.8 | MdAPE 16.19% [11.62; 24.45] | MdPE  -2.09% | R² +0.0040 [-0.6161; +0.1383]
+    ΔSSE c1 − c0:   -12.5 [-146.3; +143.7] | ΔR² c1 − c0: +0.0747 [-1.1329; +1.3804] (n bootstrap 1000)
+    ΔSSE c2 − c0:   -13.3 [-135.3; +118.6] | ΔR² c2 − c0: +0.0791 [-0.8765; +1.4627] (n bootstrap 1000)
+    ΔSSE c3 − c0:  -113.2 [-209.1; -40.6] | ΔR² c3 − c0: +0.6758 [+0.3906; +1.7289] (n bootstrap 1000)
+  [toàn bộ] n 9,549 tin, 26 phân khu; số lần bootstrap có tin của nhóm: 1000/1000
+    c0: SSE   709.3 | MdAPE 15.59% [13.41; 18.88] | MdPE  +3.33% | R² +0.3498 [-0.0100; +0.5221]
+    c1: SSE   890.8 | MdAPE 16.97% [10.14; 31.22] | MdPE  +6.66% | R² +0.1833 [-0.4960; +0.5461]
+    c2: SSE   504.1 | MdAPE  9.59% [6.98; 15.66] | MdPE  -0.59% | R² +0.5379 [+0.2567; +0.6813]
+    c3: SSE   434.3 | MdAPE 10.76% [8.06; 14.86] | MdPE  -0.49% | R² +0.6019 [+0.4412; +0.6715]
+    ΔSSE c1 − c0:  +181.5 [-107.1; +500.0] | ΔR² c1 − c0: -0.1664 [-0.5766; +0.1001] (n bootstrap 1000)
+    ΔSSE c2 − c0:  -205.2 [-447.0; +31.5] | ΔR² c2 − c0: +0.1881 [-0.0330; +0.4818] (n bootstrap 1000)
+    ΔSSE c3 − c0:  -275.0 [-485.4; -103.2] | ΔR² c3 − c0: +0.2521 [+0.0962; +0.5285] (n bootstrap 1000)
+  Tỉ lệ phần giảm SSE (c_b − c0) nằm ở mỗi nhóm = ΔSSE_nhóm / ΔSSE_toàn bộ:
+    c1 − c0, ĐT đã thấy:  106.9% (KTC bootstrap của tỉ số, chỉ mô tả: [-353.8; 496.5])  [ΔSSE toàn bộ > 0: đây là phần TĂNG SSE]
+    c1 − c0, ĐT chưa thấy:   -6.9% (KTC bootstrap của tỉ số, chỉ mô tả: [-396.5; 453.8])  [ΔSSE toàn bộ > 0: đây là phần TĂNG SSE]
+    c2 − c0, ĐT đã thấy:   93.5% (KTC bootstrap của tỉ số, chỉ mô tả: [-23.0; 339.2])
+    c2 − c0, ĐT chưa thấy:    6.5% (KTC bootstrap của tỉ số, chỉ mô tả: [-239.2; 123.0])
+    c3 − c0, ĐT đã thấy:   58.8% (KTC bootstrap của tỉ số, chỉ mô tả: [-1.2; 84.8])
+    c3 − c0, ĐT chưa thấy:   41.2% (KTC bootstrap của tỉ số, chỉ mô tả: [15.2; 101.2])
+
+  Theo phân khu (mã; MdAPE, MdPE %):
+ma_pk ma_dt  fold         nhom    n  toa_do_tho  MdAPE_c0  MdAPE_c1  MdAPE_c3  MdPE_c3  SSE_c0  SSE_c3  dSSE_c3-c0
+  PK2   ĐT1     2   ĐT đã thấy  965       False     18.36     45.71      5.29    -3.45   59.81    6.45      -53.36
+  PK3   ĐT1     2   ĐT đã thấy  653       False     32.39     58.31      5.29     4.53  102.98   24.05      -78.93
+  PK4   ĐT1     0   ĐT đã thấy  594       False     13.43      4.00     13.19    13.14   21.76   12.89       -8.87
+  PK5   ĐT1     2   ĐT đã thấy  546       False     15.12     58.06      4.81     1.76   24.52    3.67      -20.85
+  PK7   ĐT2     3   ĐT đã thấy 1017       False     13.24     17.65     13.82   -13.55   53.60   63.36        9.76
+  PK8   ĐT2     4   ĐT đã thấy  844       False      8.34      7.78     14.71    14.46   23.13   32.55        9.42
+ PK10   ĐT2     3   ĐT đã thấy  458        True     14.35     18.37     15.21   -14.87   18.58   19.98        1.40
+ PK11   ĐT2     0   ĐT đã thấy  407       False     16.28     11.20     29.02    28.84   13.95   29.94       15.99
+ PK15   ĐT3     1   ĐT đã thấy  537        True     15.20      9.05      5.76     1.37   39.60   15.65      -23.95
+ PK16   ĐT3     4   ĐT đã thấy  444        True     10.81      5.65      6.58    -1.47   14.44    9.18       -5.26
+ PK17   ĐT3     1   ĐT đã thấy  361       False     14.52      6.30     18.62   -18.60   13.81   17.57        3.76
+ PK18   ĐT3     1   ĐT đã thấy  357        True     12.36      6.80      6.32    -1.40   31.33   20.82      -10.51
+ PK19   ĐT3     0   ĐT đã thấy  251       False     10.47     11.89     11.45   -11.21   11.73   11.32       -0.41
+ PK22   ĐT3     2   ĐT đã thấy    1        True     15.38      5.26     14.50   -14.50    0.03    0.02       -0.00
+ PK28   ĐT6     3 ĐT chưa thấy    1       False     83.15     46.24     60.04   -60.04    3.17    0.84       -2.33
+ PK30   ĐT7     4 ĐT chưa thấy    1       False      2.79     79.67      8.31     8.31    0.00    0.01        0.01
+ PK31   ĐT7     4 ĐT chưa thấy    1       False     26.16     39.74      8.23     8.23    0.09    0.01       -0.09
+ PK33   ĐT8     0 ĐT chưa thấy  504       False     20.00     11.72     15.62    15.53   37.22   18.80      -18.42
+ PK34   ĐT9     4 ĐT chưa thấy  391       False     25.09     20.78     21.18   -21.10   47.16   27.54      -19.61
+ PK35  ĐT10     1 ĐT chưa thấy  361       False     19.72     10.24      9.89    -3.42   30.33    7.99      -22.34
+ PK38  ĐT13     4 ĐT chưa thấy  196       False     48.71     42.33     41.13   -41.13   90.55   58.37      -32.18
+ PK39  ĐT14     3 ĐT chưa thấy  172       False     20.61     70.52     13.77   -13.45   11.61    5.95       -5.66
+ PK43  ĐT16     4 ĐT chưa thấy   66       False     22.44     16.39     12.64    -6.31    7.74    2.67       -5.07
+ PK50  ĐT23     3 ĐT chưa thấy    8       False     38.71     51.38     23.59   -23.59    2.18    1.17       -1.02
+ PK58  ĐT30     2 ĐT chưa thấy    1       False     20.38     25.65      0.01    -0.01    0.05    0.00       -0.05
+PK_RC ĐT_RC     3 ĐT chưa thấy  412       False     15.13     40.70     11.17     7.91   49.89   43.47       -6.42
+
+K2. Quy tắc 'giá đại đô thị' trên tin nhóm ĐT đã thấy (MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình)); (a) TB y mọi tin học cùng ĐT; (b) TB các TB phân khu học cùng ĐT. Tính trong fold.
+  (a) TB tin ĐT       : MdAPE  9.73% [8.51; 11.49] | MdPE  -1.69% [-6.48; +3.82] | R² +0.3007 [+0.0038; +0.4780]
+  (b) TB phân khu ĐT  : MdAPE  9.79% [8.39; 11.74] | MdPE  -2.50% [-7.09; +2.28] | R² +0.2870 [-0.0434; +0.4894]
+  c3                  : MdAPE  9.65% [6.98; 14.03] | MdPE  -0.10% [-7.55; +7.29] | R² +0.2810 [-0.0103; +0.4432]
+  c0                  : MdAPE 14.27% [11.97; 17.24] | MdPE  +6.41% [-4.66; +14.96] | R² -0.1541 [-0.9627; +0.2926]
+  c1                  : MdAPE 15.35% [8.33; 36.13] | MdPE  +6.32% [-5.09; +35.78] | R² -0.6758 [-2.4331; +0.3431]
+  Hiệu MdAPE c3 − (a) TB tin ĐT: -0.08 điểm % [-2.31; +3.36] (theo cặp)
+  Hiệu MdAPE c3 − (b) TB phân khu ĐT: -0.14 điểm % [-2.39; +3.39] (theo cặp)
+  Hiệu MdAPE c1 − (a) TB tin ĐT: +5.62 điểm % [-1.19; +26.97] (theo cặp)
+
+K3. Láng giềng OSM (MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình)). 39 cột OSM (đúng danh sách OSM của vin_mo_hinh.py), z trên các phân khu phần CV kịch bản chính.
+  26 phân khu phần CV; thiếu OSM/tọa độ (bỏ khỏi K3, cả vai kiểm tra lẫn ứng viên): PK50
+  Cột hằng trên các phân khu này (z = 0): không
+  Phân khu tọa độ thô (tâm ĐT): PK10, PK15, PK16, PK18, PK22; trong phần CV: PK10, PK15, PK16, PK18, PK22
+  (khoảng cách OSM: Euclid trên z; tọa độ: km; hòa → tỉ lệ cùng ĐT trong nhóm hòa)
+ma_pk  fold         ban  dt_da_thay_trong_ban  gan_nhat_osm_cung_dt  n_hoa_osm pk_gan_nhat_osm  kc_osm_cung_dt  kc_osm_khac_dt  gan_nhat_xy_cung_dt  n_hoa_xy pk_gan_nhat_xy  kc_xy_cung_dt  kc_xy_khac_dt
+ PK33     0          đủ                 False                   0.0          1            PK34             NaN           8.934                  0.0         1           PK34            NaN          2.774
+ PK11     0          đủ                  True                   1.0          1            PK10           4.234           5.102                  1.0         1           PK10          0.731         14.660
+  PK4     0          đủ                  True                   1.0          1             PK5           2.817           5.439                  1.0         1            PK5          0.425          5.851
+ PK19     0          đủ                  True                   0.0          1            PK58           5.256           4.297                  1.0         1           PK17          0.820          2.085
+ PK18     1          đủ                  True                   1.0          2       PK16;PK22           0.000           6.314                  1.0         2      PK16;PK22          0.000          2.787
+ PK17     1          đủ                  True                   0.0          1             PK5           5.256           4.611                  1.0         1           PK19          0.820          1.854
+ PK15     1          đủ                  True                   1.0          2       PK16;PK22           0.000           6.314                  1.0         2      PK16;PK22          0.000          2.787
+ PK35     1          đủ                 False                   0.0          1            PK34             NaN           4.920                  0.0         1           PK34            NaN          1.012
+  PK3     2          đủ                  True                   1.0          1             PK4           4.793           5.287                  1.0         1            PK4          0.721          6.200
+  PK5     2          đủ                  True                   1.0          1             PK4           2.817           4.611                  1.0         1            PK4          0.425          6.124
+  PK2     2          đủ                  True                   0.0          1            PK19           5.089           4.837                  1.0         1            PK4          0.717          6.285
+ PK22     2          đủ                  True                   1.0          3  PK18;PK16;PK15           0.000           7.272                  1.0         3 PK18;PK16;PK15          0.000          4.085
+ PK58     2          đủ                 False                   0.0          1            PK19             NaN           4.297                  0.0         1           PK17            NaN          1.854
+ PK28     3          đủ                 False                   0.0          1            PK34             NaN           8.766                  0.0         1           PK11            NaN         14.660
+ PK10     3          đủ                  True                   1.0          1             PK8           2.676           5.023                  1.0         1            PK8          0.286       1121.294
+  PK7     3          đủ                  True                   1.0          1            PK11           5.242           5.772                  1.0         1            PK8          0.743       1120.836
+ PK39     3          đủ                 False                   0.0          1            PK35             NaN           5.449                  0.0         1            PK3            NaN          6.200
+PK_RC     3          đủ                 False                   0.0          1            PK38             NaN           9.730                  0.0         1           PK43            NaN          2.408
+  PK8     4          đủ                  True                   1.0          1            PK10           2.676           5.520                  1.0         1           PK10          0.286         15.508
+ PK38     4          đủ                 False                   0.0          1           PK_RC             NaN           9.730                  0.0         1          PK_RC            NaN          3.212
+ PK43     4          đủ                 False                   0.0          1            PK35             NaN           8.659                  0.0         1          PK_RC            NaN          2.408
+ PK30     4          đủ                 False                   0.0          1             PK2             NaN           6.079                  0.0         1            PK4            NaN          7.178
+ PK31     4          đủ                 False                   0.0          1            PK58             NaN           7.353                  0.0         1            PK4            NaN          5.851
+ PK34     4          đủ                 False                   0.0          1            PK35             NaN           4.920                  0.0         1           PK35            NaN          1.012
+ PK16     4          đủ                  True                   1.0          3  PK18;PK15;PK22           0.000           6.314                  1.0         3 PK18;PK15;PK22          0.000          2.787
+ PK33     0 bỏ 5 PK thô                 False                   0.0          1            PK34             NaN           8.934                  0.0         1           PK34            NaN          2.774
+ PK11     0 bỏ 5 PK thô                  True                   1.0          1             PK8           5.081           5.102                  1.0         1            PK8          0.952         14.660
+  PK4     0 bỏ 5 PK thô                  True                   1.0          1             PK5           2.817           5.439                  1.0         1            PK5          0.425          5.851
+ PK19     0 bỏ 5 PK thô                  True                   0.0          1            PK58           5.256           4.297                  1.0         1           PK17          0.820          2.085
+ PK17     1 bỏ 5 PK thô                  True                   0.0          1             PK5           5.256           4.611                  1.0         1           PK19          0.820          1.854
+ PK35     1 bỏ 5 PK thô                 False                   0.0          1            PK34             NaN           4.920                  0.0         1           PK34            NaN          1.012
+  PK3     2 bỏ 5 PK thô                  True                   1.0          1             PK4           4.793           5.287                  1.0         1            PK4          0.721          6.200
+  PK5     2 bỏ 5 PK thô                  True                   1.0          1             PK4           2.817           4.611                  1.0         1            PK4          0.425          6.124
+  PK2     2 bỏ 5 PK thô                  True                   0.0          1            PK19           5.089           4.837                  1.0         1            PK4          0.717          6.285
+ PK58     2 bỏ 5 PK thô                 False                   0.0          1            PK19             NaN           4.297                  0.0         1           PK17            NaN          1.854
+ PK28     3 bỏ 5 PK thô                 False                   0.0          1            PK34             NaN           8.766                  0.0         1           PK11            NaN         14.660
+  PK7     3 bỏ 5 PK thô                  True                   1.0          1            PK11           5.242           5.772                  1.0         1            PK8          0.743       1120.836
+ PK39     3 bỏ 5 PK thô                 False                   0.0          1            PK35             NaN           5.449                  0.0         1            PK3            NaN          6.200
+PK_RC     3 bỏ 5 PK thô                 False                   0.0          1            PK38             NaN           9.730                  0.0         1           PK43            NaN          2.408
+  PK8     4 bỏ 5 PK thô                  True                   1.0          1            PK11           5.081           5.520                  1.0         1            PK7          0.743         15.508
+ PK38     4 bỏ 5 PK thô                 False                   0.0          1           PK_RC             NaN           9.730                  0.0         1          PK_RC            NaN          3.212
+ PK43     4 bỏ 5 PK thô                 False                   0.0          1            PK35             NaN           8.659                  0.0         1          PK_RC            NaN          2.408
+ PK30     4 bỏ 5 PK thô                 False                   0.0          1             PK2             NaN           6.079                  0.0         1            PK4            NaN          7.178
+ PK31     4 bỏ 5 PK thô                 False                   0.0          1            PK58             NaN           7.353                  0.0         1            PK4            NaN          5.851
+ PK34     4 bỏ 5 PK thô                 False                   0.0          1            PK35             NaN           4.920                  0.0         1           PK35            NaN          1.012
+  [đủ] ĐT đã thấy: 14 phân khu; gần nhất theo OSM cùng ĐT: 78.6% (số PK có hòa: 4); trung vị kc cùng ĐT / khác ĐT: 2.817 / 5.363
+  [đủ] ĐT đã thấy: 14 phân khu; gần nhất theo tọa độ cùng ĐT: 100.0% (số PK có hòa: 4); trung vị kc cùng ĐT / khác ĐT: 0.425 / 5.988
+  [bỏ 5 PK thô] ĐT đã thấy: 9 phân khu; gần nhất theo OSM cùng ĐT: 66.7% (số PK có hòa: 0); trung vị kc cùng ĐT / khác ĐT: 5.081 / 5.102
+  [bỏ 5 PK thô] ĐT đã thấy: 9 phân khu; gần nhất theo tọa độ cùng ĐT: 100.0% (số PK có hòa: 0); trung vị kc cùng ĐT / khác ĐT: 0.743 / 6.200
+
+Đối chiếu ước đoán ghi trước (MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình)):
+  K1: tỉ lệ phần giảm SSE c3 − c0 ở ĐT đã thấy 58.8% (ước ≥ 70%) → sai; ĐT chưa thấy ΔR² +0.6758 [+0.3906; +1.7289] (ước KTC chứa 0) → sai
+  K2: MdAPE (a) − c3 = +0.08 điểm % (ước trong ±2) → đúng
+  K3: gần nhất theo OSM cùng ĐT 78.6% phân khu ĐT đã thấy (ước ≥ 80%) → sai
+  Luật đọc (K1 ≥ 70% và K3 ≥ 80% → ủng hộ; K1 < 50% → bác; còn lại chưa rõ): CHƯA RÕ
+
+Mô tả: 6 phân khu có SSE c3 lớn nhất (MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình)):
+  PK7 (ĐT2, fold 3, ĐT đã thấy, n 1017): SSE c3 63.4 (14.6% tổng), MdAPE c3 13.8%, MdPE c3 -13.5%
+  PK38 (ĐT13, fold 4, ĐT chưa thấy, n 196): SSE c3 58.4 (13.4% tổng), MdAPE c3 41.1%, MdPE c3 -41.1%
+  PK_RC (ĐT_RC, fold 3, ĐT chưa thấy, n 412): SSE c3 43.5 (10.0% tổng), MdAPE c3 11.2%, MdPE c3 +7.9%
+  PK8 (ĐT2, fold 4, ĐT đã thấy, n 844): SSE c3 32.5 (7.5% tổng), MdAPE c3 14.7%, MdPE c3 +14.5%
+  PK11 (ĐT2, fold 0, ĐT đã thấy, n 407): SSE c3 29.9 (6.9% tổng), MdAPE c3 29.0%, MdPE c3 +28.8%
+  PK34 (ĐT9, fold 4, ĐT chưa thấy, n 391): SSE c3 27.5 (6.3% tổng), MdAPE c3 21.2%, MdPE c3 -21.1%
+
+Đã ghi results/vin/vin_kiem_osm_dt.csv, results/vin/vin_kiem_osm_dt_pk.csv.

@@ -1,0 +1,49 @@
+
+===== ov4 D1 2026-12-09 13:44:20 | RAM trống 3.3 GB =====
+Đà Nẵng: Overture trong vùng 71,435 điểm; có nguồn OSM 0 (0.0%); thuộc 7 nhóm 18,582; thuộc 7 nhóm và có nguồn OSM 0 (0.0% của 7 nhóm)
+Đà Nẵng: OSM 7 nhóm 3,422; Overture 7 nhóm không nguồn OSM 18,582
+TP. HCM cũ: Overture trong vùng 371,088 điểm; có nguồn OSM 0 (0.0%); thuộc 7 nhóm 90,699; thuộc 7 nhóm và có nguồn OSM 0 (0.0% của 7 nhóm)
+TP. HCM cũ: OSM 7 nhóm 9,973; Overture 7 nhóm không nguồn OSM 90,699
+  Đà Nẵng     Chợ                          OSM     51 | Overture     39 | khớp     5 | đầy đủ  12.8% [3.1%; 23.5%] | ước tổng       398 [199; 1,139]
+  Đà Nẵng     Trường                       OSM    257 | Overture  1,355 | khớp   147 | đầy đủ  10.8% [9.0%; 12.8%] | ước tổng     2,369 [1,906; 2,879]
+  Đà Nẵng     Bệnh viện, phòng khám        OSM     57 | Overture    921 | khớp    38 | đầy đủ   4.1% [2.9%; 5.5%] | ước tổng     1,382 [983; 1,898]
+  Đà Nẵng     Siêu thị, cửa hàng tiện lợi  OSM    462 | Overture  1,559 | khớp   158 | đầy đủ  10.1% [7.6%; 12.8%] | ước tổng     4,559 [3,596; 5,558]
+  Đà Nẵng     Ngân hàng, ATM               OSM    412 | Overture    317 | khớp   117 | đầy đủ  36.9% [28.7%; 44.0%] | ước tổng     1,116 [712; 1,601]
+  Đà Nẵng     Quán ăn, cà phê              OSM  2,036 | Overture 14,336 | khớp 1,835 | đầy đủ  12.8% [10.0%; 15.4%] | ước tổng    15,906 [12,377; 20,091]
+  Đà Nẵng     Công viên                    OSM    147 | Overture     55 | khớp     7 | đầy đủ  12.7% [3.8%; 20.8%] | ước tổng     1,155 [642; 3,923]
+  Đà Nẵng     Cả 7 nhóm                    OSM  3,422 | Overture 18,582 | khớp 2,307 | đầy đủ  12.4% [9.9%; 14.7%] | ước tổng    27,563 [21,890; 34,140]
+  TP. HCM cũ  Chợ                          OSM    205 | Overture    175 | khớp     9 | đầy đủ   5.1% [2.3%; 8.5%] | ước tổng     3,986 [2,444; 8,815]
+  TP. HCM cũ  Trường                       OSM  1,439 | Overture  7,494 | khớp   847 | đầy đủ  11.3% [10.4%; 12.3%] | ước tổng    12,732 [11,533; 14,052]
+  TP. HCM cũ  Bệnh viện, phòng khám        OSM    409 | Overture  6,772 | khớp   279 | đầy đủ   4.1% [3.2%; 5.2%] | ước tổng     9,927 [8,637; 11,424]
+  TP. HCM cũ  Siêu thị, cửa hàng tiện lợi  OSM  1,413 | Overture  7,358 | khớp   653 | đầy đủ   8.9% [7.7%; 10.1%] | ước tổng    15,922 [14,378; 17,783]
+  TP. HCM cũ  Ngân hàng, ATM               OSM  1,152 | Overture  1,810 | khớp   491 | đầy đủ  27.1% [23.7%; 30.4%] | ước tổng     4,247 [3,709; 4,923]
+  TP. HCM cũ  Quán ăn, cà phê              OSM  4,551 | Overture 66,544 | khớp 4,220 | đầy đủ   6.3% [5.3%; 7.6%] | ước tổng    71,763 [64,133; 81,769]
+  TP. HCM cũ  Công viên                    OSM    804 | Overture    546 | khớp    74 | đầy đủ  13.6% [10.8%; 16.4%] | ước tổng     5,932 [4,787; 7,464]
+  TP. HCM cũ  Cả 7 nhóm                    OSM  9,973 | Overture 90,699 | khớp 6,573 | đầy đủ   7.2% [6.3%; 8.4%] | ước tổng   137,615 [125,129; 152,968]
+  độ nhạy 25 m: Đà Nẵng 10.1%; TP. HCM cũ 5.8%
+  độ nhạy 50 m: Đà Nẵng 12.4%; TP. HCM cũ 7.2%
+  độ nhạy 100 m: Đà Nẵng 14.1%; TP. HCM cũ 8.4%
+đã ghi results/geo/ov_d1_nhom.csv, ov_d1_quan.csv, ov_d1_mau_kiem.parquet
+
+===== ov4b khớp ngẫu nhiên 2026-12-09 13:45:38 =====
+
+===== ov4b khớp ngẫu nhiên 2026-12-09 13:46:08 =====
+Đà Nẵng: Overture trong vùng 71,435 điểm; có nguồn OSM 0 (0.0%); thuộc 7 nhóm 18,582; thuộc 7 nhóm và có nguồn OSM 0 (0.0% của 7 nhóm)
+  Đà Nẵng     Chợ                          khớp thật     5 | khớp khi dịch 300 m: TB       0 [0–0] | đầy đủ 12.8% → trừ ngẫu nhiên 12.8%
+  Đà Nẵng     Trường                       khớp thật   147 | khớp khi dịch 300 m: TB      28 [21–35] | đầy đủ 10.8% → trừ ngẫu nhiên 8.8%
+  Đà Nẵng     Bệnh viện, phòng khám        khớp thật    38 | khớp khi dịch 300 m: TB       8 [6–12] | đầy đủ 4.1% → trừ ngẫu nhiên 3.2%
+  Đà Nẵng     Siêu thị, cửa hàng tiện lợi  khớp thật   158 | khớp khi dịch 300 m: TB      58 [47–72] | đầy đủ 10.1% → trừ ngẫu nhiên 6.4%
+  Đà Nẵng     Ngân hàng, ATM               khớp thật   117 | khớp khi dịch 300 m: TB      29 [17–44] | đầy đủ 36.9% → trừ ngẫu nhiên 27.8%
+  Đà Nẵng     Quán ăn, cà phê              khớp thật 1,835 | khớp khi dịch 300 m: TB   1,094 [926–1,222] | đầy đủ 12.8% → trừ ngẫu nhiên 5.2%
+  Đà Nẵng     Công viên                    khớp thật     7 | khớp khi dịch 300 m: TB       0 [0–2] | đầy đủ 12.7% → trừ ngẫu nhiên 11.8%
+  Đà Nẵng     Cả 7 nhóm                    khớp thật 2,307 | khớp khi dịch 300 m: TB   1,218 [1,062–1,356] | đầy đủ 12.4% → trừ ngẫu nhiên 5.9%
+TP. HCM cũ: Overture trong vùng 371,088 điểm; có nguồn OSM 0 (0.0%); thuộc 7 nhóm 90,699; thuộc 7 nhóm và có nguồn OSM 0 (0.0% của 7 nhóm)
+  TP. HCM cũ  Chợ                          khớp thật     9 | khớp khi dịch 300 m: TB       1 [0–3] | đầy đủ 5.1% → trừ ngẫu nhiên 4.4%
+  TP. HCM cũ  Trường                       khớp thật   847 | khớp khi dịch 300 m: TB     199 [179–214] | đầy đủ 11.3% → trừ ngẫu nhiên 8.6%
+  TP. HCM cũ  Bệnh viện, phòng khám        khớp thật   279 | khớp khi dịch 300 m: TB      99 [92–106] | đầy đủ 4.1% → trừ ngẫu nhiên 2.7%
+  TP. HCM cũ  Siêu thị, cửa hàng tiện lợi  khớp thật   653 | khớp khi dịch 300 m: TB     228 [203–262] | đầy đủ 8.9% → trừ ngẫu nhiên 5.8%
+  TP. HCM cũ  Ngân hàng, ATM               khớp thật   491 | khớp khi dịch 300 m: TB      89 [78–104] | đầy đủ 27.1% → trừ ngẫu nhiên 22.2%
+  TP. HCM cũ  Quán ăn, cà phê              khớp thật 4,220 | khớp khi dịch 300 m: TB   2,786 [2,685–2,896] | đầy đủ 6.3% → trừ ngẫu nhiên 2.2%
+  TP. HCM cũ  Công viên                    khớp thật    74 | khớp khi dịch 300 m: TB      12 [7–20] | đầy đủ 13.6% → trừ ngẫu nhiên 11.3%
+  TP. HCM cũ  Cả 7 nhóm                    khớp thật 6,573 | khớp khi dịch 300 m: TB   3,416 [3,273–3,576] | đầy đủ 7.2% → trừ ngẫu nhiên 3.5%
+đã ghi results/geo/ov_d1_khop_gia.csv

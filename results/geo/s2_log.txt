@@ -1,0 +1,81 @@
+
+===== S2 biểu diễn mạng đường 2026-12-07 02:22:49 (pid 16704) =====
+44,407 tin (gồm tập kiểm tra, chỉ tọa độ); lãnh thổ: {'hochiminh+binhduong+bariavungtau': 20247, 'daklak+phuyen': 4764, 'dongnai+binhphuoc': 4700, 'hanoi': 4610, 'lamdong+daknong+binhthuan': 2527, 'khanhhoa+ninhthuan': 2364, 'tayninh+longan': 2199, 'haiphong+haiduong': 1511, 'quangninh': 1485}
+Đọc đường xong (7 s); way giữ: daklak+phuyen 95,373, dongnai+binhphuoc 367,469, haiphong+haiduong 120,733, hanoi 287,856, hochiminh+binhduong+bariavungtau 460,468, khanhhoa+ninhthuan 48,092, lamdong+daknong+binhthuan 171,487, quangninh 117,099, tayninh+longan 330,388
+  [daklak+phuyen] đồ thị: 1,299,209 nút OSM → 45,995 nút giao/đầu mút, 58,396 cạnh (2 s)
+  [daklak+phuyen] epoch 1: 103,951,582 cặp, loss 0.084 (217 s, 0.48 triệu cặp/s)
+  [daklak+phuyen] epoch 2: 207,896,649 cặp, loss 0.034 (418 s, 0.50 triệu cặp/s)
+  [daklak+phuyen] xong (424 s), khoảng cách tới nút gần nhất trung vị 50 m
+  [dongnai+binhphuoc] đồ thị: 2,236,393 nút OSM → 179,960 nút giao/đầu mút, 203,016 cạnh (5 s)
+  [dongnai+binhphuoc] epoch 1: 406,739,616 cặp, loss 0.071 (1107 s, 0.37 triệu cặp/s)
+  [dongnai+binhphuoc] epoch 2: 813,440,946 cặp, loss 0.022 (2211 s, 0.37 triệu cặp/s)
+  [dongnai+binhphuoc] xong (2217 s), khoảng cách tới nút gần nhất trung vị 51 m
+  [haiphong+haiduong] đồ thị: 777,273 nút OSM → 53,636 nút giao/đầu mút, 64,256 cạnh (2 s)
+
+===== S2 biểu diễn mạng đường 2026-12-07 03:07:58 (pid 9588) =====
+44,407 tin (gồm tập kiểm tra, chỉ tọa độ); lãnh thổ: {'hochiminh+binhduong+bariavungtau': 20247, 'daklak+phuyen': 4764, 'dongnai+binhphuoc': 4700, 'hanoi': 4610, 'lamdong+daknong+binhthuan': 2527, 'khanhhoa+ninhthuan': 2364, 'tayninh+longan': 2199, 'haiphong+haiduong': 1511, 'quangninh': 1485}
+Đọc đường xong (7 s); way giữ: daklak+phuyen 95,373, dongnai+binhphuoc 367,469, haiphong+haiduong 120,733, hanoi 287,856, hochiminh+binhduong+bariavungtau 460,468, khanhhoa+ninhthuan 48,092, lamdong+daknong+binhthuan 171,487, quangninh 117,099, tayninh+longan 330,388
+  [daklak+phuyen] đồ thị (đệm 1000 m): 1,299,209 nút OSM → 45,995 nút giao/đầu mút, 58,396 cạnh (2 s)
+  [daklak+phuyen] dùng lại véc-tơ nút đã học (D:/geo_tam\geo_s\s2_nut_daklak+phuyen.npy)
+  [daklak+phuyen] xong (2 s), khoảng cách tới nút gần nhất trung vị 50 m
+  [dongnai+binhphuoc] đồ thị (đệm 1000 m): 2,236,393 nút OSM → 179,960 nút giao/đầu mút, 203,016 cạnh (6 s)
+  [dongnai+binhphuoc] dùng lại véc-tơ nút đã học (D:/geo_tam\geo_s\s2_nut_dongnai+binhphuoc.npy)
+  [dongnai+binhphuoc] xong (6 s), khoảng cách tới nút gần nhất trung vị 51 m
+  [haiphong+haiduong] đồ thị (đệm 1000 m): 777,273 nút OSM → 53,636 nút giao/đầu mút, 64,256 cạnh (2 s)
+  [haiphong+haiduong] epoch 1: 121,218,359 cặp, loss 0.074 (246 s, 0.49 triệu cặp/s)
+  [haiphong+haiduong] epoch 2: 242,411,396 cặp, loss 0.032 (487 s, 0.50 triệu cặp/s)
+  [haiphong+haiduong] xong (492 s), khoảng cách tới nút gần nhất trung vị 31 m
+  [hanoi] đồ thị (đệm 1000 m): 1,684,216 nút OSM → 243,340 nút giao/đầu mút, 307,505 cạnh (5 s)
+  [hanoi] đồ thị (đệm 700 m): 1,684,216 nút OSM → 207,181 nút giao/đầu mút, 260,889 cạnh (9 s)
+  [hanoi] đồ thị (đệm 500 m): 1,684,216 nút OSM → 173,493 nút giao/đầu mút, 217,160 cạnh (13 s)
+  [hanoi] epoch 1: 392,119,328 cặp, loss 0.060 (1065 s, 0.37 triệu cặp/s)
+  [hanoi] epoch 2: 784,208,758 cặp, loss 0.024 (2130 s, 0.37 triệu cặp/s)
+  [hanoi] xong (2143 s), khoảng cách tới nút gần nhất trung vị 19 m
+  [hochiminh+binhduong+bariavungtau] đồ thị (đệm 1000 m): 2,710,238 nút OSM → 365,699 nút giao/đầu mút, 443,577 cạnh (6 s)
+  [hochiminh+binhduong+bariavungtau] đồ thị (đệm 700 m): 2,710,238 nút OSM → 340,819 nút giao/đầu mút, 411,000 cạnh (12 s)
+  [hochiminh+binhduong+bariavungtau] đồ thị (đệm 500 m): 2,710,238 nút OSM → 307,330 nút giao/đầu mút, 366,876 cạnh (18 s)
+  [hochiminh+binhduong+bariavungtau] đồ thị (đệm 350 m): 2,710,238 nút OSM → 261,667 nút giao/đầu mút, 307,040 cạnh (25 s)
+
+===== S2 biểu diễn mạng đường 2026-12-07 03:53:13 (pid 18332) =====
+44,407 tin (gồm tập kiểm tra, chỉ tọa độ); lãnh thổ: {'hochiminh+binhduong+bariavungtau': 20247, 'daklak+phuyen': 4764, 'dongnai+binhphuoc': 4700, 'hanoi': 4610, 'lamdong+daknong+binhthuan': 2527, 'khanhhoa+ninhthuan': 2364, 'tayninh+longan': 2199, 'haiphong+haiduong': 1511, 'quangninh': 1485}
+Đọc đường xong (7 s); way giữ: daklak+phuyen 95,373, dongnai+binhphuoc 367,469, haiphong+haiduong 120,733, hanoi 287,856, hochiminh+binhduong+bariavungtau 460,468, khanhhoa+ninhthuan 48,092, lamdong+daknong+binhthuan 171,487, quangninh 117,099, tayninh+longan 330,388
+  [daklak+phuyen] đồ thị (đệm 1000 m): 1,299,209 nút OSM → 45,995 nút giao/đầu mút, 58,396 cạnh (3 s)
+  [daklak+phuyen] dùng lại véc-tơ nút đã học (D:/geo_tam\geo_s\s2_nut_daklak+phuyen.npy)
+  [daklak+phuyen] xong (3 s), khoảng cách tới nút gần nhất trung vị 50 m
+  [dongnai+binhphuoc] đồ thị (đệm 1000 m): 2,236,393 nút OSM → 179,960 nút giao/đầu mút, 203,016 cạnh (6 s)
+  [dongnai+binhphuoc] dùng lại véc-tơ nút đã học (D:/geo_tam\geo_s\s2_nut_dongnai+binhphuoc.npy)
+  [dongnai+binhphuoc] xong (6 s), khoảng cách tới nút gần nhất trung vị 51 m
+  [haiphong+haiduong] đồ thị (đệm 1000 m): 777,273 nút OSM → 53,636 nút giao/đầu mút, 64,256 cạnh (2 s)
+  [haiphong+haiduong] dùng lại véc-tơ nút đã học (D:/geo_tam\geo_s\s2_nut_haiphong+haiduong.npy)
+  [haiphong+haiduong] xong (2 s), khoảng cách tới nút gần nhất trung vị 31 m
+  [hanoi] đồ thị (đệm 1000 m): 1,684,216 nút OSM → 243,340 nút giao/đầu mút, 307,505 cạnh (5 s)
+  [hanoi] đồ thị (đệm 700 m): 1,684,216 nút OSM → 207,181 nút giao/đầu mút, 260,889 cạnh (10 s)
+  [hanoi] đồ thị (đệm 500 m): 1,684,216 nút OSM → 173,493 nút giao/đầu mút, 217,160 cạnh (15 s)
+  [hanoi] dùng lại véc-tơ nút đã học (D:/geo_tam\geo_s\s2_nut_hanoi.npy)
+  [hanoi] xong (15 s), khoảng cách tới nút gần nhất trung vị 19 m
+  [hochiminh+binhduong+bariavungtau] đồ thị (đệm 1000 m): 2,710,238 nút OSM → 365,699 nút giao/đầu mút, 443,577 cạnh (8 s)
+  [hochiminh+binhduong+bariavungtau] đồ thị (đệm 700 m): 2,710,238 nút OSM → 340,819 nút giao/đầu mút, 411,000 cạnh (15 s)
+  [hochiminh+binhduong+bariavungtau] đồ thị (đệm 500 m): 2,710,238 nút OSM → 307,330 nút giao/đầu mút, 366,876 cạnh (23 s)
+  [hochiminh+binhduong+bariavungtau] đồ thị (đệm 350 m): 2,710,238 nút OSM → 261,667 nút giao/đầu mút, 307,040 cạnh (31 s)
+  [hochiminh+binhduong+bariavungtau] đồ thị (đệm 250 m): 2,710,238 nút OSM → 210,307 nút giao/đầu mút, 240,045 cạnh (38 s)
+  [hochiminh+binhduong+bariavungtau] đồ thị (đệm 175 m): 2,710,238 nút OSM → 153,574 nút giao/đầu mút, 167,137 cạnh (46 s)
+  [hochiminh+binhduong+bariavungtau] epoch 1: 347,075,625 cặp, loss 0.194 (921 s, 0.38 triệu cặp/s)
+  [hochiminh+binhduong+bariavungtau] epoch 2: 694,166,456 cặp, loss 0.023 (1845 s, 0.38 triệu cặp/s)
+  [hochiminh+binhduong+bariavungtau] xong (1893 s), khoảng cách tới nút gần nhất trung vị 36 m
+  [khanhhoa+ninhthuan] đồ thị (đệm 1000 m): 521,112 nút OSM → 52,255 nút giao/đầu mút, 64,291 cạnh (1 s)
+  [khanhhoa+ninhthuan] epoch 1: 118,097,242 cặp, loss 0.088 (245 s, 0.48 triệu cặp/s)
+  [khanhhoa+ninhthuan] epoch 2: 236,208,460 cặp, loss 0.030 (496 s, 0.48 triệu cặp/s)
+  [khanhhoa+ninhthuan] xong (497 s), khoảng cách tới nút gần nhất trung vị 44 m
+  [lamdong+daknong+binhthuan] đồ thị (đệm 1000 m): 2,478,920 nút OSM → 89,272 nút giao/đầu mút, 100,675 cạnh (5 s)
+  [lamdong+daknong+binhthuan] epoch 1: 201,753,738 cặp, loss 0.093 (481 s, 0.42 triệu cặp/s)
+  [lamdong+daknong+binhthuan] epoch 2: 403,496,788 cặp, loss 0.027 (963 s, 0.42 triệu cặp/s)
+  [lamdong+daknong+binhthuan] xong (968 s), khoảng cách tới nút gần nhất trung vị 61 m
+  [quangninh] đồ thị (đệm 1000 m): 1,193,576 nút OSM → 36,375 nút giao/đầu mút, 45,345 cạnh (3 s)
+  [quangninh] epoch 1: 82,213,579 cặp, loss 0.060 (170 s, 0.48 triệu cặp/s)
+  [quangninh] epoch 2: 164,427,551 cặp, loss 0.037 (331 s, 0.50 triệu cặp/s)
+  [quangninh] xong (333 s), khoảng cách tới nút gần nhất trung vị 34 m
+  [tayninh+longan] đồ thị (đệm 1000 m): 1,660,710 nút OSM → 115,889 nút giao/đầu mút, 128,970 cạnh (4 s)
+  [tayninh+longan] epoch 1: 261,903,765 cặp, loss 0.079 (663 s, 0.40 triệu cặp/s)
+  [tayninh+longan] epoch 2: 523,831,327 cặp, loss 0.025 (1320 s, 0.40 triệu cặp/s)
+  [tayninh+longan] xong (1325 s), khoảng cách tới nút gần nhất trung vị 48 m
+S2 xong 5050 s; tỉ lệ tin thiếu véc-tơ 0.0000

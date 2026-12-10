@@ -1,0 +1,9 @@
+===== 2026-11-26 16:15 | che văn bản phần CV chung cư | luật che từ src/w4/w4_2b_che.py (1943 ký tự mã) =====
+Phần CV chung cư: 7,848 văn bản (12 giây). Cổng: (a) còn chữ số 0; (b) đơn vị rõ 0, đơn vị mơ hồ sau số 0; (c') chuỗi số bằng chữ 0
+  lóng ngay sau <số>: 'tỏi' 1 văn bản
+  lóng ngay sau <số>: 'củ' 0 văn bản
+  lóng ngay sau <số>: 'k' 1 văn bản
+  lóng ngay sau <số>: 'vuông' 11 văn bản
+  lóng ngay sau <số>: 'lít' 0 văn bản
+  tin có lóng giá (tỏi/củ/k/lít ngay sau <số>): 2 (0.03%); c3_7e loại các cụm này khỏi từ vựng như h8s
+Cổng đều bằng 0. Đã lưu cache/w6/cc/van_ban_che.parquet (không vào git).

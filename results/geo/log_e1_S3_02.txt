@@ -1,0 +1,13 @@
+
+===== 2026-12-05 22:30 | S3_02 (fold_don_vi_s42, mức học 2%) | thử=False | pid 13184 =====
+S3: giữ 60/2,973 nhóm đơn vị; tin học mỗi fold 915–1,869
+L0: R² 0.1197 | MdAPE 34.41% (4 giây)
+L0nn: R² 0.2971 | MdAPE 30.40% (4 giây)
+K1: R² 0.4182 | MdAPE 28.45% (5 giây)
+K2: R² 0.6489 | MdAPE 21.93% (4 giây)
+K3: R² 0.5885 | MdAPE 24.40% (5 giây)
+K5: R² 0.6196 | MdAPE 24.39% (6 giây)
+K5nn: R² 0.6226 | MdAPE 24.22% (7 giây)
+Kiểm L0 so với results/w4/thua/oof/w6_thua_L0_p002__fold_don_vi_s42.parquet: lệch lớn nhất 0.00e+00; R² cũ 0.1197 / mới 0.1197
+Kiểm K5 so với results/w4/thua/oof/w6_thua_K5_p002__fold_don_vi_s42.parquet: lệch lớn nhất 0.00e+00; R² cũ 0.6196 / mới 0.6196
+Xong S3_02 (0.6 phút)

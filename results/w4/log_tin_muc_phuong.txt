@@ -1,0 +1,59 @@
+Phần CV: 43,187 tin; chỉ biết phường: 6,185 (14.3%). Theo lý do: {'lech_xa': 3684, 'khong_khop': 2497, 'so_trung_ten': 4}
+Khóa đơn vị dựng lại khớp units_match_p1: 100.0% tin; lý do khớp: 100.0%
+Tên đường OSM (khóa chuẩn hóa): 4,090
+
+Theo nhóm nguyên nhân (đơn vị, tin phần CV):
+  (ii) tên viết khác                    202 đơn vị | 1,986 tin (32.1%) | trong đó lệch chữ số với ứng viên: 143 đơn vị, 1454 tin
+  (iii) đường số hoặc tên dự án           2 đơn vị |    32 tin ( 0.5%)
+  (iv) không có ứng viên                 64 đơn vị |   479 tin ( 7.7%)
+  lech_xa 1 – 3 km                      357 đơn vị | 1,598 tin (25.8%)
+  lech_xa 300 m – 1 km                  359 đơn vị | 1,352 tin (21.9%)
+  lech_xa > 3 km                        150 đơn vị |   734 tin (11.9%)
+  so_trung_ten                            1 đơn vị |     4 tin ( 0.1%)
+
+  Ví dụ (ii) tên viết khác:
+    'Hồng Phước' (Hòa Khánh Bắc, 55 tin) → 'huong phuoc' (ratio 0.95)
+    'An Trung 16' (An Hải Nam, 1 tin) → 'an trung 6' (ratio 0.95)
+    'Bàu Năng 5' (Hòa Minh, 3 tin) → 'bau vang 5' (ratio 0.90)
+    'Phú Xuân' (Hòa Minh, 4 tin) → 'phu xuan 1' (ratio 0.89)
+    'Trà Khê' (Hòa Hải, 4 tin) → 'tra khe 1' (ratio 0.88)
+
+  Ví dụ (iii) đường số hoặc tên dự án:
+    '27' (Hòa Quý, 9 tin)
+    '14G' (Hòa Phú, 23 tin)
+
+  Ví dụ (iv) không có ứng viên:
+    'Nghiêm Xuân Yêm' (Khuê Mỹ, 17 tin)
+    'Phạm Nổi' (Hòa Hải, 4 tin)
+    'A10' (Hòa Hiệp Nam, 3 tin)
+    'K20' (Mỹ An, 4 tin)
+    'An Bắc 5' (Hòa Hải, 1 tin)
+
+  Ví dụ lech_xa 1 – 3 km:
+    'Nguyễn Hoàng' (Hòa Cường Nam, 3 tin), cách phường 2100 m
+    'Bàu Mạc 9' (Hòa Khánh Nam, 1 tin), cách phường 1488 m
+    'Suối Đá 2' (Mân Thái, 1 tin), cách phường 1851 m
+    'Thi Sách' (Hải Châu, 3 tin), cách phường 1178 m
+    'Chế Lan Viên' (Hòa Quý, 16 tin), cách phường 2324 m
+
+  Ví dụ lech_xa 300 m – 1 km:
+    'Nguyễn Đức An' (Nại Hiên Đông, 1 tin), cách phường 819 m
+    'Bàu Cầu 1' (Hòa Xuân, 2 tin), cách phường 331 m
+    'Phan Kế Bính' (Hải Châu, 5 tin), cách phường 764 m
+    'Phước Lý 7' (Hòa Khánh Nam, 1 tin), cách phường 701 m
+    'Bình Minh 2' (Hòa Thuận Tây, 1 tin), cách phường 872 m
+
+  Ví dụ lech_xa > 3 km:
+    'Lương Văn Can' (Hòa An, 1 tin), cách phường 3324 m
+    'An Thượng 17' (Hòa Quý, 2 tin), cách phường 3112 m
+    'Phạm Văn Ngôn' (Hòa Hiệp Bắc, 1 tin), cách phường 4617 m
+    'Nam Kỳ Khởi Nghĩa' (Hòa Phong, 14 tin), cách phường 6028 m
+    'Mỹ An 6' (Hòa Hải, 1 tin), cách phường 3870 m
+
+  Ví dụ so_trung_ten:
+    'Số 5' (An Hải Bắc, 4 tin), cách phường 0 m
+
+Ước số tin có thể cứu (phần CV): chắc (i) 0; cần kiểm tay: (ii) 1,986 (trong đó 1,454 lệch chữ số, nhiều khả năng sai) + lech_xa 300 m – 1 km 1,352 → tối đa 3,338 tin (54.0% số tin chỉ biết phường; 7.7% phần CV)
+v7, tin chỉ biết phường: 6,185 tin, MdAPE 17.22% [15.54; 19.16]
+v7, tin biết đường: 37,002 tin, MdAPE 12.94% [12.41; 13.51]
+Hiệu MdAPE (phường − đường): +4.28 điểm [+2.34; +6.32]

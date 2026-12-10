@@ -1,0 +1,243 @@
+﻿scope_row,id,loai,dac_trung,hien_tai,ban_so_sanh,khop,phan_le,ngu_canh,goc,nguon,gia_tri_mo_hinh,vao_mo_hinh
+1056,r3069,Nhà,mặt tiền,5.2,,ngang 5m2,2,hành phố. - diện tích: 135m2 (ngang 5m2; dài 26m). (diện tích thực tế,5.2,goc,5.2,False
+1091,r3172,Nhà,mặt tiền,43.2,,mặt tiền 43m2,2,"n, đà nẵng, chỉ sau 1 căn nhà mặt tiền 43m2 . - bán căn nhà 2 mặt kiệt ng",5.0,goc,5.0,False
+1317,r3799,Đất,mặt tiền,5.2,,ngang 5 m2,2," văn minh. diện tích: 100 m2 (ngang 5 m2 vuông vức, dễ thiết kế xây dự",5.0,goc,5.0,False
+1626,r4720,Nhà,mặt tiền,8.2,,ngang 8m2,2,"ường giáp văn cương dt: 184m2 ngang 8m2 , 2 lô liền kề , 2 sổ đỏ hướn",8.0,goc,8.0,False
+2204,r6483,Nhà,mặt tiền,14.2,14.0,mặt tiền 14m2,2,"riêng đường núi thành, 150m2, mặt tiền 14m2 đẹp xuất sắc, phù hợp nhà ở k",14.0,goc,14.0,False
+2250,r6676,Nhà,mặt tiền,5.1000000000000005,,"ngang 4,9m2",2,"thất như hình. - dt đất 56m2, ngang 4,9m2. - dt sử dụng 80m2. - kết cấu",5.0,goc,5.0,False
+2381,r7077,Nhà,mặt tiền,4.2,,ngang 4m2,2," diện tích đất 190m2 mặt tiền ngang 4m2 đường lớn 42m huyết mạch, vỉa",4.0,goc,4.0,False
+2558,r7597,Nhà,mặt tiền,5.2,,ngang 5m2,2,"hương, dt 135 m2, giá 16,3 tỷ ngang 5m2 nở hậu lh [phone_number] . bá",5.2,goc,5.2,False
+2937,r8751,Đất,mặt tiền,9.2,,ngang 9m2,2,", biệt thự, villa. - dt 184m2 ngang 9m2 - giá 6 tỷ 100. lh xem đất. [",,regex,9.2,True
+3122,r9279,Nhà,mặt tiền,4.2,,ngang 4m2,2,lưng châu thị vĩnh tế-dt 64m2 ngang 4m2-đang cho thuê 10tr/th . bán n,4.2,goc,4.2,False
+3234,r9629,Nhà,mặt tiền,7.87,,"ngang 7,67m2",2,"đường 5m. - diện tích 126,6m2 ngang 7,67m2. - công năng: 13 phòng căn hộ",7.67,goc,7.67,False
+3516,r10462,Nhà,mặt tiền,6.2,,ngang 6m2,2,"ậc nhất đà nẵng - dt: 135,5m2 ngang 6m2 - nhà 4 tầng hiện đang cho th",,regex,6.2,True
+3518,r10467,Đất,mặt tiền,4.9,,"ngang 4,7m2",2," đà nẵng. - diện tích: 81m2. (ngang 4,7m2 x dài 17,7m. - hiện trạng trê",4.7,goc,4.7,False
+3662,r10889,Nhà,mặt tiền,7.87,,"ngang 7,67m2",2," đường 5m - diện tích 126,6m2 ngang 7,67m2 - công năng: 13 phòng căn hộ,",7.67,goc,7.67,False
+3764,r11233,Nhà,mặt tiền,75.2,,mặt tiền - 75m2,2,bán nhà huy cận - lô góc 2 mặt tiền - 75m2 - 3 tầng - gần các trường đại,5.0,goc,5.0,False
+4245,r12618,Nhà,mặt tiền,4.2,,mặt tiền: 4m2,2,"ăn thoại . + diện tích 112m2, mặt tiền: 4m2 nở hậu: 4m3. + hiện trạng: nh",4.2,goc,4.2,False
+4380,r12965,Đất,mặt tiền,8.2,,ngang 8m2,2,hi công tổng diện tích : 125m ngang 8m2 hướng : bắc và tây giá bán th,8.0,goc,8.0,False
+4908,r14609,Nhà,mặt tiền,7.2,,ngang 7m2,2, dt 120m2. - hướng tây nam. - ngang 7m2. giá 13.2 tỷ (thương lượng tr,7.2,goc,7.2,False
+4928,r14688,Đất,mặt tiền,5.2,,ngang 5m2,2,"nguyễn văn thoại. dt: 93,8m2 (ngang 5m2 nở hậu 5m3). giá tlcc.",5.2,goc,5.2,False
+6290,r18989,Đất,mặt tiền,6.2,,ngang: 6m2,2,m5 lề 4m diện tích đất 100m2. ngang: 6m2. vỉa hè 4m lô đất vị trí siêu,,regex,6.2,True
+6346,r19152,Đất,mặt tiền,6.7,6.5,"ngang 6,5 m2",2,"ất tiềm năng. góc 2 mt 126 m2 ngang 6,5 m2 góc phan tòng và lê như hổ th",6.5,goc,6.5,False
+6784,r20495,Nhà,mặt tiền,6.2,,ngang 6m2,2,"gần nguyễn văn linh. dt 110m2 ngang 6m2 hướng đông. thiết kế 4pn 4wc,",6.2,goc,6.2,False
+7243,r21938,Nhà,mặt tiền,5.2,,ngang 5m2,2,"2 dtxd: 150m2, hướng: tây bắc ngang 5m2 nở hậu đẹp 5,25m. gần siêu th",5.2,goc,5.2,False
+7320,r22189,Đất,mặt tiền,8.2,8.0,ngang 8m2,2,"89 bùi hữu nghĩa- dt 131,2m2- ngang 8m2 giá chỉ 14 tỷ 5 tặng 2 nhà cấ",8.0,goc,8.0,False
+7437,r22640,Nhà,mặt tiền,6.2,,ngang 6m2,2,"c nhất đà nẵng. - dt: 135,5m2 ngang 6m2. - nhà 4 tầng hiện đang cho t",6.2,goc,6.2,False
+7483,r22807,Đất,mặt tiền,4.7,,ngang 4.5m2,2," trung tâm. diện tích: 88,2m2 ngang 4.5m2. đối diện là toà căn hộ cho t",4.5,goc,4.5,False
+7772,r23784,Nhà,mặt tiền,6.2,,ngang 6m2,2,"c nhất đà nẵng. - dt: 135,5m2 ngang 6m2. - nhà 4 tầng hiện đang cho t",6.2,goc,6.2,False
+7863,r24052,Đất,mặt tiền,7.16,,ngang 6.96m2,2,bán đất đường mê linh 191m2 ngang 6.96m2 đoạn kinh doanh sầm uất- đầu ,,regex,7.16,True
+8127,r24905,Nhà,mặt tiền,,10.0,,,,9.0,goc,9.0,False
+8282,r25421,Đất,mặt tiền,15.2,,ngang 15m2,2,"h hoà ninh - diện tích: 450m2 ngang 15m2 - sổ hồng riêng, bán tới công",15.0,goc,15.0,False
+8518,r26238,Đất,mặt tiền,6.2,,ngang 6m2,2, nẵng! diện tích đẹp: 134m2 | ngang 6m2. giá chỉ: ~ 80 triệu/m2 quá t,6.2,goc,6.2,False
+8771,r27064,Đất,mặt tiền,7.2,,ngang 7m2,2,văn đồng. - diện tích: 135m2 (ngang 7m2 x dài 20m). - góc 2 mặt tiền ,7.5,goc,7.5,False
+8980,r27705,Đất,mặt tiền,10.2,,ngang 10m2,2,hố tây an thượng. - dt: 228m2 ngang 10m2. - giá 51 tỷ. thương lượng. -,10.0,goc,10.0,False
+9297,r28768,Nhà,mặt tiền,5.2,,ngang 5m2,2,"huê mỹ và bv 600g. - dt 73m2, ngang 5m2 vuông tờ a4, kiệt trước nhà ô",5.2,goc,5.2,False
+9302,r28785,Đất,mặt tiền,10.2,,ngang 10m2,2,ển giá đầu tư... - dt : 180m2 ngang 10m2 - giá : 40 tỷ 500 ( làm việc ,,regex,10.2,True
+9330,r28883,Đất,mặt tiền,11.2,,ngang 11m2,2,"iệu, đà nẵng diện tích; 155m2 ngang 11m2 hướng: tây nam ( t h ầ n t à ",11.0,goc,11.0,False
+10178,r31568,Đất,mặt tiền,7.2,,ngang 7m2,2,", võ nguyên giáp. - dt: 164m2 ngang 7m2. - giá bán: 38 tỷ. thương lượ",7.2,goc,7.2,False
+10458,r32445,Đất,mặt tiền,5.2,,ngang 5m2,2,ăn thoại sát biển mỹ khê 87m2 ngang 5m2 nở hậu 5m3 giá tốt chỉ 8ty2 c,5.2,goc,5.2,False
+10887,r33797,Đất,mặt tiền,7.2,,ngang 7m2,2,", võ nguyên giáp. - dt: 164m2 ngang 7m2. - giá bán: 43 tỷ. ---- liên ",7.2,goc,7.2,False
+10904,r33853,Đất,mặt tiền,6.2,6.0,ngang 6m2,2,ng luồng 1m2 thành thái 120m2 ngang 6m2 sát nguyễn hữu thọ . bán đất ,,regex,6.2,True
+10918,r33908,Nhà,mặt tiền,6.2,,ngang 6m2,2," gần nguyễn văn linh dt 110m2 ngang 6m2 hướng đông thiết kế 4pn 4wc, ",,regex,6.2,True
+11244,r34998,Đất,mặt tiền,4.7,,ngang 4.5m2,2," trung tâm. diện tích: 88,2m2 ngang 4.5m2 đối diện là toà căn hộ cho th",4.5,goc,4.5,False
+11374,r35401,Đất,mặt tiền,7.2,7.0,ngang 7m2,2,bán lô đất siêu đẹp ngang 7m2 kiệt oto chế lan viên cách võ,7.2,goc,7.2,False
+11481,r35773,Nhà,mặt tiền,5.2,,ngang 5m2,2,"công bên cạnh nhà. dt: 81,4m2 ngang 5m2. hướng: đông nam. cách trần h",5.2,goc,5.2,False
+12110,r37974,Đất,mặt tiền,5.2,,ngang 5m2,2,"i, hải châu diện tích: 78m2 ( ngang 5m2) nhà 2 tầng, gồm 2 phòng ngủ,",,regex,5.2,True
+12132,r38043,Đất,mặt tiền,10.2,,ngang 10m2,2,đà nẵng. - diện tích: 220 m2 (ngang 10m2). - hướng: bắc. - thích hợp x,,regex,10.2,True
+12464,r39183,Biệt thự/Nhà liền kề,mặt tiền,,12.0,,,,12.0,goc,12.0,False
+12580,r39625,Nhà,mặt tiền,7.2,,ngang 7m2,2,"n - sơn trà). diện tích: 80m2 ngang 7m2 (hướng tây) giá: 3,2 tỷ. lh: ",7.2,goc,7.2,False
+12761,r40284,Nhà,mặt tiền,5.2,,ngang: 5m2,2,nội thất diện tích đất 101m2. ngang: 5m2. có sân gồm 3 tầng 4 phòng ng,,regex,5.2,True
+13021,r41255,Nhà,mặt tiền,6.2,,ngang 6m2,2,"t 2 mặt tiền trước sau 114m2, ngang 6m2 cách biển 100m giá 16 tỷ còn ",6.2,goc,6.2,False
+13033,r41289,Đất,mặt tiền,9.2,,ngang 9m2,2, đông nam. - diện tích: 163m2 ngang 9m2. - giá: 16 tỷ 800 thương lượn,9.2,goc,9.2,False
+13932,r44490,Đất,mặt tiền,4.7,,ngang 4.5m2,2," trung tâm. diện tích: 88,2m2 ngang 4.5m2. đối diện là toà căn hộ cho t",4.5,goc,4.5,False
+14159,r45328,Nhà,mặt tiền,5.2,,ngang 5m2,2,g 5m5 lề 3m. - diện tích 85m2 ngang 5m2. - nhà thoáng và chia được nh,5.2,goc,5.2,False
+14181,r45408,Đất,mặt tiền,4.7,,ngang 4.5m2,2," trung tâm. diện tích: 88,2m2 ngang 4.5m2. đối diện là toà căn hộ cho t",4.5,goc,4.5,False
+14196,r45491,Đất,mặt tiền,9.2,9.0,ngang 9m2,2,"ặp đỗ bá đường 10m5 , 320m2 , ngang 9m2 , phù xây căn hộ khác sạn , g",,regex,9.2,True
+14349,r45953,Đất,mặt tiền,7.2,,ngang 7m2,2,"kiệt chế lan viên, 138m2, ngang 7m2 sát võ nguyên giáp, giá 14 tỷ",7.2,goc,7.2,False
+14682,r47088,Nhà,mặt tiền,5.2,,ngang 5m2,2,a kinh doanh.. diện tích 95m2 ngang 5m2 đường 48m2 hai làn oto giá ch,5.0,goc,5.0,False
+14834,r47684,Đất,mặt tiền,5.2,,ngang 5m2,2,+ đông hải 8: diện tích 100m2 ngang 5m2 giá 4.7 tỷ. + đông hải 5: diệ,5.0,goc,5.0,False
+15115,r48641,Đất,mặt tiền,25.2,20.0,ngang 25m2,2,à nẵng. diện tích đất: 500m2 (ngang 25m2 x 20). hướng đông bắc. vị trí,25.0,goc,25.0,False
+15184,r48923,Đất,mặt tiền,5.5,,"ngang 5,3m2",2," toà căn hộ diện tích : 171m2 ngang 5,3m2 đường nhựa vi vu giá 12ty5 có",,regex,5.5,True
+15210,r48999,Nhà,mặt tiền,4.2,,ngang 4m2,2,ường nhựa 5m lề 2m5. dt 65 m2 ngang 4m2. bên hông kẹp kiệt . mặt tiền,4.2,goc,4.2,False
+15347,r49492,Nhà,mặt tiền,5.2,,ngang 5m2,2,"n: 16,3 tỷ. diện tích: 135m2 (ngang 5m2 dài 26m) bề ngang 5m2 hậu 5,2",5.2,goc,5.2,False
+15595,r50432,Đất,mặt tiền,4.7,,ngang 4.5m2,2," trung tâm. diện tích: 88,2m2 ngang 4.5m2. đối diện là toà căn hộ cho t",4.5,goc,4.5,False
+16301,r52916,Đất,mặt tiền,4.2,,ngang 4m2,2,ngoài ra còn 40m2 ngoài sổ. + ngang 4m2 nở hậu 5m2 đất thích hợp đầu ,4.0,goc,4.0,False
+16308,r52940,Đất,mặt tiền,6.2,,ngang 6m2,2,"ang, tp đà nẵng. - dt: 145m2 (ngang 6m2) full thổ cư. - gần chợ túy l",6.2,goc,6.2,False
+16382,r53202,Đất,mặt tiền,20.2,20.0,ngang 20m2,2,"đường chương dương, diện tích ngang 20m2 view sông mát mẻ . bán lô góc",20.0,goc,20.0,False
+16767,r54658,Nhà,mặt tiền,12.2,16.0,ngang 12m2,2,ị trí sát bùi tá hán dt 264m2 ngang 12m2 . chuyển nhượng nhà vườn 3 tầ,12.2,goc,12.2,False
+17183,r56172,Nhà,mặt tiền,4.2,,ngang 4m2,2,"- đà nẵng. diện tích: 95,6m2 (ngang 4m2). giá 3 tỷ 800 (thương lượng ",4.2,goc,4.2,False
+17292,r56536,Nhà,mặt tiền,,5.0,,,,5.0,goc,5.0,False
+17610,r57581,Nhà,mặt tiền,74.2,,mặt tiền 74m2,2,", kiệt nhựa 5m, cách 1 nhà ra mặt tiền 74m2 chỉ nhỉnh 6tỷ . hàng hiếm phạ",3.4,goc,3.4,False
+18396,r60442,Nhà,mặt tiền,10.2,10.0,ngang 10m2,2,x siêu phẩm 3 tầng- dt 296m2- ngang 10m2 - mặt tiền trần nguyên đán- t,10.0,goc,10.0,False
+18598,r61167,Đất,mặt tiền,5.3,,"ngang 5,10m2",2,"300m, dân cư đông - dt: 114m2 ngang 5,10m2 vuông vức -đang cho thuê 4 ph",5.1,goc,5.1,False
+18762,r61744,Nhà,mặt tiền,68.2,,mặt tiền 68m2,2,siêu phẩm giá rẻ gần mặt tiền 68m2 nhà 3 tầng 2 mặt kiệt dũng sĩ,6.0,goc,6.0,False
+20053,r66500,Nhà,mặt tiền,4.2,,ngang 4m2,2,"ờng học,... _diện tích: 113m2 ngang 4m2 _nhà bao gồm 3 phòng ngủ, có ",4.5,goc,4.5,False
+20115,r66731,Đất,mặt tiền,10.2,,bề ngang 10m2,2,"ng vức, mặt tiền rộng rãi với bề ngang 10m2. đường lớn, ô tô ra vào thoải",10.0,goc,10.0,False
+21806,r73010,Đất,mặt tiền,8.2,8.0,ngang 8m2,2," 7m5 , gần nguyễn văn thoại , ngang 8m2 / 225m2 . chính chủ gửi bán n",,regex,8.2,True
+21852,r73160,Nhà,mặt tiền,20.2,,ngang 20m2,2,"lô đất biển ngang 20m2 cực hiếm - thương lượng tốt ,",20.0,goc,20.0,False
+22150,r74236,Nhà,mặt tiền,8.2,,ngang 8m2,2,hước nguyên. diện tích 88.5m2 ngang 8m2 vuông vức. kẹp kiệt. gần trườ,8.2,goc,8.2,False
+22857,r76812,Đất,mặt tiền,4.2,,ngang 4m2,2, - thanh khê - diện tích 52m2 ngang 4m2 vuông vắn . đất mt 40 thanh t,4.2,goc,4.2,False
+23245,r78336,Đất,mặt tiền,13.68,,"ngang 13,48m2",2,"đình tựu. - diện tích: 156m2 (ngang 13,48m2 dài 13,87m). - hiện hữu có nh",13.48,goc,13.48,False
+23812,r80504,Đất,mặt tiền,7.2,,ngang 7m2,2,", võ nguyên giáp. - dt: 164m2 ngang 7m2. - giá bán: 45 tỷ. ---- liên ",7.2,goc,7.2,False
+24194,r82008,Đất,mặt tiền,4.2,,ngang 4m2,2,"khê, đà nẵng - diện tích 52m2 ngang 4m2 vuông vắn. - khu dân trí cao,",,regex,4.2,True
+24334,r82567,Nhà,mặt tiền,20.2,,ngang 20m2,2,"lô đất biển ngang 20m2 cực hiếm - thương lượng tốt, ",20.0,goc,20.0,False
+24564,r83566,Nhà,mặt tiền,5.2,,ngang 5m2,2,y mỹ an ngũ hành sơn. - 105m2 ngang 5m2 hiện trạng nhà 3 tầng kiên cố,5.2,goc,5.2,False
+24954,r85040,Đất,mặt tiền,10.2,10.0,ngang 10m2,2,trội ! - diện tích đất: 226m2 ngang 10m2. - đường kiệt 6m trải nhựa ô ,,regex,10.2,True
+24977,r85130,Đất,mặt tiền,17.7,,ngang 17.5m2,2,"xxxxxxxxx - diện tích: 345m2, ngang 17.5m2 - đường : 15m, vỉa hè 7m. lộ ",17.5,goc,17.5,False
+24991,r85190,Đất,mặt tiền,10.2,,ngang 10m2,2, bán 200m2 đường ngô huy diễn ngang 10m2 dài 20m2 số nhà 66 và 68 ngô ,10.0,goc,10.0,False
+25085,r85553,Nhà,mặt tiền,70.2,,mặt tiền 70m2,2,mới nguyễn văn linh - sau nhà mặt tiền 70m2 - 4 tầng - nở hậu - kinh doan,5.0,goc,5.0,False
+25114,r85695,Đất,mặt tiền,5.2,,ngang 5 m2,2," văn minh. diện tích: 100 m2 (ngang 5 m2 vuông vức, dễ thiết kế xây dự",5.0,goc,5.0,False
+25241,r86178,Đất,mặt tiền,8.2,,ngang 8m2,2,"shymphony sun dtich đất 106m2 ngang 8m2 nở hậu, hướng đông nam tặng b",8.24,goc,8.24,False
+25284,r86342,Nhà,mặt tiền,6.2,,ngang 6m2,2,ơng cá nguyễn văn thoại 168m2 ngang 6m2 giá chỉ 23ty còn tlcc. . sát ,6.2,goc,6.2,False
+25331,r86521,Nhà,mặt tiền,5.2,,ngang 5m2,2,"n đông đúc. diện tích: 100m2 (ngang 5m2, vuông vức). nhà 2 tầng kiên ",5.2,goc,5.2,False
+25757,r88180,Đất,mặt tiền,12.2,,ngang 12m2,2,"liên chiểu - diện tích 148m2, ngang 12m2 - mt đường 5m5, lề 3m - đang ",,regex,12.2,True
+26299,r90128,Đất,mặt tiền,8.5,,"ngang 8,3m2",2,"ệt trung nghĩa 4. - dt: 67m2 (ngang 8,3m2). - phù hợp đầu tư, xây nhà đ",8.3,goc,8.3,False
+26442,r90764,Nhà,mặt tiền,3.35,,"ngang 3,15m2",2,"ách khoa. - diện tích: 127m2 (ngang 3,15m2). - phù hợp mua ở, kinh doanh",,regex,3.35,True
+26599,r91359,Nhà,mặt tiền,4.2,,ngang 4m2,2," mt hải hồ - hải châu dt 92m2 ngang 4m2 nhà đẹp hiện đại gồm 3pn, gar",4.2,goc,4.2,False
+27112,r93276,Đất,mặt tiền,12.2,,ngang 12m2,2,"iên chiểu. - diện tích 148m2, ngang 12m2. - mt đường 5m5, lề 3m. - đan",12.0,goc,12.0,False
+27278,r93924,Nhà,mặt tiền,9.2,,ngang 9m2,2,áp lý chuẩn. diện tích: 68m2 (ngang 9m2).,9.0,goc,9.0,False
+27320,r94095,Đất,mặt tiền,5.2,,ngang 5m2,2,iệt k256/.. âu cơ . - dt 90m2 ngang 5m2 . đất 2 mặt kiệt k256/.. âu c,5.2,goc,5.2,False
+27556,r95038,Đất,mặt tiền,5.2,,ngang 5m2,2,ng sát nguyễn văn thoại 105m2 ngang 5m2 giá chỉ 14ty5 tl . khu phố tâ,5.2,goc,5.2,False
+27839,r96026,Nhà,mặt tiền,5.2,,ngang 5m2,2, công chứng. diện tích: 53m2 (ngang 5m2 cực đẹp). giá chỉ: 5 tỷ xx nh,5.2,goc,5.2,False
+27937,r96468,Đất,mặt tiền,8.2,,ngang 8m2,2,chiểu. - diện tích đất: 285m2 ngang 8m2. - giá bán 7.6 tỷ có thương l,8.0,goc,8.0,False
+28042,r96994,Đất,mặt tiền,5.3,5.1,"ngang 5,1m2",2," chính, ô tô vi vu - 91,5m2 - ngang 5,1m2. diện tích: 91,5m2 (ngang 5,1",5.1,goc,5.1,False
+28186,r97553,Đất,mặt tiền,25.2,20.0,ngang 25m2,2,à nẵng. diện tích đất: 500m2 (ngang 25m2 x 20). hướng đông bắc. vị trí,25.0,goc,25.0,False
+28645,r99437,Nhà,mặt tiền,8.2,,ngang 8m2,2,eu/năm diện tích đẹp: 140m2 ( ngang 8m2 ) hiện trạng nhà: 2 tầng kiên,8.0,goc,8.0,False
+28843,r100176,Nhà,mặt tiền,89.2,,mặt tiền 89m2,2,"nhà mặt tiền 89m2, thái thị bôi, 8,99 tỷ . mặt ",4.5,goc,4.5,False
+28908,r100461,Biệt thự/Nhà liền kề,mặt tiền,,15.0,,,,15.0,goc,15.0,False
+28922,r100529,Nhà,mặt tiền,8.2,,ngang 8m2,2,rieu/năm diện tích đẹp: 140m2 ngang 8m2 hiện trạng nhà: 2 tầng kiên c,,regex,8.2,True
+29187,r101652,Đất,mặt tiền,,10.0,,,,10.0,goc,10.0,False
+29391,r102487,Shophouse,mặt tiền,5.1000000000000005,,mặt tiền: 4.9m2,2,". - tổng dt 2 tầng: 97.5m2. - mặt tiền: 4.9m2, dài 10m. - giá bán có tl nhẹ",4.9,goc,4.9,False
+30391,r106540,Đất,mặt tiền,8.2,,ngang 8m2,2,h lời. - diện tích đất: 285m2 ngang 8m2. - giá bán 7.65 tỷ có thương ,8.0,goc,8.0,False
+30688,r107729,Đất,mặt tiền,6.2,,ngang 6m2,2, sau trần cao vân - dt: 144m2 ngang 6m2 nở hậu . đất 2 mặt kiệt ô tô ,6.2,goc,6.2,False
+30792,r108134,Đất,mặt tiền,5.2,,ngang 5m2,2, ô tô quay đầu diện tích 65m2 ngang 5m2 nở hậu đất đẹp sach khu không,5.2,goc,5.2,False
+30867,r108448,Nhà,mặt tiền,7.2,,ngang 7m2,2,"ng thị loan. - diện tích 92m2 ngang 7m2. - hướng đông bắc. - giá 5, x",7.2,goc,7.2,False
+30874,r108480,Đất,mặt tiền,5.3,5.1,"ngang 5,1m2",2,"nh chinh ,oto vivu - 91,5m2 - ngang 5,1m2 diện tích : 91,5m2 ( ngang 5,",5.0,goc,5.0,False
+31080,r109332,Đất,mặt tiền,,10.0,,,,10.0,goc,10.0,False
+31888,r112591,Đất,mặt tiền,8.2,,ngang 8m2,2,"u, hải châu - diện tích 110m2 ngang 8m2 . đất đường 5m5 võ thị sáu, h",8.2,goc,8.2,False
+31946,r112791,Biệt thự/Nhà liền kề,mặt tiền,,10.0,,,,10.0,goc,10.0,False
+31960,r112857,Nhà,mặt tiền,8.75,,"ngang 8,55m2",2,"nh sơn. diện tích đất: 139m2 (ngang 8,55m2 nở hậu). đường rộng 33m vỉa h",8.55,goc,8.55,False
+32063,r113274,Đất,mặt tiền,10.2,,ngang 10m2,2,nguyễn trọng nghĩa dt 230m2 ngang 10m2 thích hợp xây căn hộ. . cặp đ,,regex,10.2,True
+32180,r113737,Đất,mặt tiền,8.2,,ngang 8m2,2,chiểu. - diện tích đất: 285m2 ngang 8m2. - giá bán 7.95 tỷ có thương ,8.0,goc,8.0,False
+32221,r113892,Đất,mặt tiền,6.2,2.0,ngang 6m2,2,"giờ kiếm đâu ra lô đất_100m2 ngang 6m2, k/oto 4m hồ sĩ dương, cẩm lệ",6.0,goc,6.0,False
+32779,r116232,Đất,mặt tiền,5.2,,ngang 5m2,2,"n văn thoại diện tích: 105m2, ngang 5m2 bán đất tặng nhà cấp 4 gác lử",,regex,5.2,True
+33034,r117310,Nhà,mặt tiền,4.2,,ngang 4m2,2,oto nguyễn văn linh - dt 43m2 ngang 4m2 - za 4.090 . nhà gác lửng kiệ,4.2,goc,4.2,False
+33226,r118066,Đất,mặt tiền,,5.28,,,,5.28,goc,5.28,False
+33426,r118874,Nhà,mặt tiền,7.2,6.8,ngang 7m2,2, nhà 2 tầng - điện biên phủ - ngang 7m2 - nở hậu - chỉ 3 tỷ x . nhà đ,6.8,goc,6.8,False
+33861,r120598,Nhà,mặt tiền,5.2,,ngang 5m2,2,"ng ngủ, 4 wc - diện tích 82m2 ngang 5m2 - giá 14,8 tỷ tl liên hệ vĩ",5.2,goc,5.2,False
+34006,r121166,Đất,mặt tiền,,16.5,,,,16.5,goc,16.5,False
+34511,r123415,Nhà,mặt tiền,6.2,,bề ngang 6m2,2,hái tổ - thông hàm nghi - với bề ngang 6m2 thiết kế nhiều sân vườn thoán,,regex,6.2,True
+34801,r124731,Nhà,mặt tiền,5.2,,ngang 5m2,2,hợp đồng cho thuê full khách. ngang 5m2. sau lưng nhà mặt tiền . chun,,regex,5.2,True
+34831,r124867,Đất,mặt tiền,8.2,8.0,ngang 8m2,2,"nh phố. diện tích sổ: 155 m2 (ngang 8m2 x 20m). lô góc cực hiếm, hai ",8.2,goc,8.2,False
+34983,r125552,Đất,mặt tiền,55.300000000000004,56.5,"mặt tiền 55,1m2",2,"c kinh doanh sầm uất lô 3 _ 2 mặt tiền 55,1m2 giá 7,5 tỷ lô 2 _ mặt tiền bê",,regex,55.300000000000004,True
+35119,r126173,Nhà,mặt tiền,5.2,,ngang 5m2,2,với dtd: 81m2 dt xây dựng 260 ngang 5m2 vuông vắn cực đẹp. - nhà thiế,5.2,goc,5.2,False
+35133,r126243,Nhà,mặt tiền,5.2,,ngang 5m2,2,"à quý- đà nẵng - dtđ : 122,5m ngang 5m2 dài 24,5m - dtsd: 480,5m - hư",5.0,goc,5.0,False
+35239,r126711,Nhà,mặt tiền,8.7,9.0,,,,,regex,8.7,True
+35783,r129143,Nhà,mặt tiền,6.2,,ngang 6m2,2,ường 7m5 lý tự trọng-hải châu ngang 6m2 . vị trí kinh doanh đỉnh 4 tầ,6.2,goc,6.2,False
+36834,r133622,Nhà,mặt tiền,4.2,,ngang 4m2,2,"ng tôn đản - diện tích 100m2, ngang 4m2 . nhà cấp 4 kiệt 64 trường ch",4.2,goc,4.2,False
+37382,r135985,Đất,mặt tiền,8.2,,ngang 8m2,2, lệ - diện tích đất : 182m2 ( ngang 8m2 x dài 22m ) - hướng tây băc &,8.0,goc,8.0,False
+37661,r137266,Đất,mặt tiền,5.2,,ngang 5m2,2,ệ sơn 2 - hoà tiến. dt 100m2. ngang 5m2 hướng tb. kiệt 5m ôtô tới nơi,4.0,goc,4.0,False
+38145,r139571,Đất,mặt tiền,,10.0,,,,10.0,goc,10.0,False
+38181,r139733,Đất,mặt tiền,9.2,,ngang gần 9m2,2,"h nghề... - diện tích: 176m2, ngang gần 9m2. - phía sau có đường hẻm rộng",8.0,goc,8.0,False
+38972,r143153,Đất,mặt tiền,7.2,7.0,ngang 7m2,2,chủ gửi bán lô ngang 7m2 sạch đẹp sát đường nhựa hoà t,,regex,7.2,True
+39192,r144111,Nhà,mặt tiền,5.2,,ngang 5m2,2,chính 60m. diện tích: 50.3m2. ngang 5m2 hướng tây bắc công năng: nhà ,5.2,goc,5.2,False
+39569,r145776,Đất,mặt tiền,5.2,,ngang 5m2,2,cao 7 tầng - diện tích : 90m2 ngang 5m2 - đường 7m5 lề 3m gi á bán 8 ,,regex,5.2,True
+39872,r147074,Đất,mặt tiền,6.2,,ngang 6m2,2,"thoại . + diện tích: 167,5m2, ngang 6m2 - có nhà cấp 4 - gía : 23 tỷ ",,regex,6.2,True
+40137,r148144,Đất,mặt tiền,14.0,,ngang 13.8m2,2,ê 800m. - diện tích: 532.4m2 (ngang 13.8m2 nở hậu 24m) đất full thổ cư. ,13.8,goc,13.8,False
+40454,r149603,Đất,mặt tiền,6.2,6.3,ngang 6m2,2," thoại. + diện tích: 167,5m2, ngang 6m2 - có nhà cấp 4 - giá: 23 tỷ. ",6.0,goc,6.0,False
+40807,r151153,Đất,mặt tiền,10.2,,ngang: 10m2,2,"đường chính. - dt đất: 222m2, ngang: 10m2. - tặng bảng vẽ thiết kế và g",10.2,goc,10.2,False
+40816,r151191,Nhà,mặt tiền,5.2,,ngang 5m2,2,"tầng mt nguyễn hữu thọ, 83m2, ngang 5m2, giá nhỉnh 17t . cần bán nhan",5.2,goc,5.2,False
+40821,r151211,Đất,mặt tiền,10.2,,ngang 10m2,2, cư 4 . diện tích 153m2 chiều ngang 10m2 . hướng đông bắc . cho xây dự,,regex,10.2,True
+40942,r151659,Nhà,mặt tiền,,18.0,,,,,thieu,,False
+41521,r153992,Nhà,mặt tiền,4.2,,ngang 4m2,2,"ch vali vô ở diện tích 52,3m2 ngang 4m2 vuông vức công năng: 3 phòng ",4.5,goc,4.5,False
+41631,r154422,Nhà,mặt tiền,5.2,,ngang 5m2,2,"y thêm. diện tích đất: 64.8m2 ngang 5m2. giá chỉ 3,45 tỷ (thương lượn",5.2,goc,5.2,False
+42001,r155953,Đất,mặt tiền,10.2,,ngang 10m2,2,bán đất dt 223m2 - ngang 10m2 - tặng bản thiết kế 6 tầng đư,10.0,goc,10.0,False
+42219,r156798,Nhà,mặt tiền,5.2,,ngang 5m2,2, kinh doanh . diện tích 106m2 ngang 5m2 nở hậu . . nhà 2 tầng đường 7,5.2,goc,5.2,False
+42821,r159125,Nhà,mặt tiền,5.2,,ngang 5m2,2,"a chỉ k347/.. cmt 8 - dt 78m2 ngang 5m2 . nhà gác lửng đúc, cách đườn",5.2,goc,5.2,False
+42875,r159328,Nhà,mặt tiền,5.2,,ngang 5m2,2,rong bán kính 1km - dtd: 48m2 ngang 5m2 nở hậu 5m7 để nội thất cơ bản,5.5,goc,5.5,False
+42905,r159427,Nhà,mặt tiền,4.2,,ngang 4m2,2,"e_number] dt khủng 144m2 đất, ngang 4m2, nở hậu 7m. kiệt chuẩn 3m, ô ",4.2,goc,4.2,False
+42957,r159657,Đất,mặt tiền,5.2,,ngang 5m2,2,"m5, gần công viên. - dt 100m2 ngang 5m2. giá rẻ.",5.2,goc,5.2,False
+43817,r162670,Đất,mặt tiền,7.75,,ngang 7.55m2,2,". vị trí kinh doanh, s= 155m2 ngang 7.55m2 giá: 15.7 tỷ . góc 2 mặt tiền",7.5,goc,7.5,False
+43953,r163154,Nhà,mặt tiền,92.2,4.3,mặt tiền 92m2,2,"bán nhà mặt tiền 92m2 - bình thái, cẩm lệ ở kết hợp",4.3,goc,4.3,False
+43989,r163269,Đất,mặt tiền,5.2,,ngang 5m2,2,yễn minh châu diẹn tích 115m2 ngang 5m2 có lối thoát hiểm phía sau kh,,regex,5.2,True
+43996,r163302,Nhà,mặt tiền,21.2,21.0,ngang 21m2,2, mặt tiền trần phú - dt 467m2 ngang 21m2 x 21m - đất tmdv 50 năm - gọi,21.0,goc,21.0,False
+44151,r163837,Nhà,mặt tiền,5.2,,ngang 5m2,2, gần ông ích khiêm nhà 3 tầng ngang 5m2 . bán nhà 3 tầng mặt tiền đườ,,regex,5.2,True
+44504,r165028,Nhà,mặt tiền,18.2,18.0,mặt tiền 18m2,2,"hách san 4x. diện tích 368m2. mặt tiền 18m2, 54 phòng, có hồ bơi, chỉ 145",18.0,goc,18.0,False
+45230,r167426,Đất,mặt tiền,5.2,,ngang 5m2,2,"5 331 677 - diện tích: 105m2, ngang 5m2 - bán đất tặng nhà cấp 4 gác ",5.2,goc,5.2,False
+45453,r168148,Đất,mặt tiền,8.2,,ngang 8m2,2,ễn cơ thạch diện tích 158.6m2 ngang 8m2 hướng đông bắc sát trần quốc ,8.2,goc,8.2,False
+45498,r168309,Đất,mặt tiền,10.2,10.0,ngang 10m2,2,- sát vương thừa vũ - 185m2 - ngang 10m2 - giá đầu tư . xxx bán lô góc,10.0,goc,10.0,False
+46041,r170276,Đất,mặt tiền,7.4,,"ngang 7,2m2",2,"h , sơn trà diện tích : 232m2 ngang 7,2m2 đường 7m5 vỉa hè 3m vị trí cự",7.2,goc,7.2,False
+46335,r171312,Nhà,mặt tiền,10.2,10.0,mặt tiền 10m2,2, thượng - 110m - nhà 3 tầng - mặt tiền 10m2 - đang có sẵn dòng tiền. . sở,,regex,10.2,True
+47113,r174089,Đất,mặt tiền,7.2,,ngang 7m2,2,", võ nguyên giáp. - dt: 164m2 ngang 7m2. - giá bán: 47 tỷ. thương lượ",7.2,goc,7.2,False
+48487,r178908,Đất,mặt tiền,6.2,,ngang 6m2,2,"905 982 66i diện tích: 166m2, ngang 6m2 cách nguyễn văn thoại chỉ 30m",6.2,goc,6.2,False
+48847,r180096,Đất,mặt tiền,6.2,,ngang 6m2,2,193 m2 - xây căn hộ - 193m2 - ngang 6m2 - 20 tỷ. vị trí cực hiếm sát ,6.2,goc,6.2,False
+49114,r181039,Nhà,mặt tiền,8.2,,ngang 8m2,2, nghỉ dưỡng 3 tầng dt: 216m2 (ngang 8m2) đường ô tô chế lan viên - an,8.0,goc,8.0,False
+49138,r181131,Đất,mặt tiền,6.2,,ngang 6m2,2,trà đà nẵng diện tích : 114m2 ngang 6m2 hướng : đông nam đất 2 mặt ki,6.2,goc,6.2,False
+49482,r182305,Biệt thự/Nhà liền kề,mặt tiền,10.2,,ngang 10m2,2,n 5 phút. - diện tích 185m2 - ngang 10m2 - 3 phòng ngủ + phòng khách +,10.0,goc,10.0,False
+49660,r182918,Nhà,mặt tiền,5.2,,ngang 5m2,2,o ở ngay... - diện tích: 97m2 ngang 5m2. - đường quy hoạch 7m5 lề 3m.,5.2,goc,5.2,False
+49795,r183378,Nhà,mặt tiền,5.2,,ngang 5m2,2,ng tâm đà nẵng) dt : gần 50m..ngang 5m2..nở hậu 5m7.. đường trước nhà,5.2,goc,5.2,False
+49857,r183586,Đất,mặt tiền,4.2,,ngang 4m2,2, phút chạy xe. diện tích: 70m ngang 4m2 nở hậu phong thủy tốt trước n,,regex,4.2,True
+49933,r183849,Nhà,mặt tiền,5.2,,ngang 5m2,2, chính chủ diện tích: 135m2 ( ngang 5m2 dài 26m) | hiện trạng nhà 3 t,5.2,goc,5.2,False
+50417,r185534,Đất,mặt tiền,5.2,,ngang 5m2,2,ng song 2/9 - dòng tiền sẵn - ngang 5m2 - chỉ 8.x tỷ . [giá tốt]đất g,5.26,goc,5.26,False
+1133,r3302,Nhà,độ rộng đường,40.2,,kiệt hải phòng 40m2,2,bán nhà kiệt hải phòng 40m2 thông đường lê duẩn mới xây .,,regex,40.2,True
+1444,r4174,Nhà,độ rộng đường,59.2,3.0,kiệt nguyễn phước nguyên- 59m2,2,b---án nhà lô góc 2 mặt kiệt nguyễn phước nguyên- 59m2 dttt ( xây mới 100%) - 3 tầng,,regex,59.2,True
+2644,r7861,Đất,độ rộng đường,5.2,,đường: 5m2,2,"t tiền: 4,01m, nở hậu 4,63m - đường: 5m2, lề 1,5m đặc điểm: - đất 2 mặ",,regex,5.2,True
+4081,r12155,Nhà,độ rộng đường,30.2,,kiệt điện biên phủ 30m2,2,"kiệt điện biên phủ 30m2, hai tầng giá rất mềm . nhà k",,regex,30.2,True
+4122,r12264,Đất,độ rộng đường,5.2,,đường: 5m2,2," tiền: 4,01m, nở hậu 4,63m. - đường: 5m2, lề 1,5m. đặc điểm: - đất 2 m",,regex,5.2,True
+4665,r13796,Nhà,độ rộng đường,51.800000000000004,,"kiệt trần cao vân dt đất: 51,6m2",2,"300m . siêu phẩm 2,5 mê 2 mặt kiệt trần cao vân dt đất: 51,6m2 ngang 6m6 sâu 8m3 dtsd: 115,3",,regex,51.800000000000004,True
+6209,r18745,Nhà,độ rộng đường,48.2,3.5,kiệt trưng nữ vương - 48m2,2,nhà 2 mặt tiền kiệt trưng nữ vương - 48m2 - 2 tầng - nở hậu - gần cầu r,3.5,goc,3.5,False
+6382,r19258,Nhà,độ rộng đường,40.2,,kiệt trưng nữ vương - dt 40m2,2,g tâm hải châu nhà 2 tầng . - kiệt trưng nữ vương - dt 40m2 ngang 5m nở hậu nhà 2 tầng. -,,regex,40.2,True
+6860,r20787,Đất,độ rộng đường,10.2,,đường ô tô qua 10m2,2,phù hợp để ở hoặc kinh doanh. đường ô tô qua 10m2 - contener đỗ và quay đầu đượ,10.0,goc,10.0,False
+7005,r21235,Đất,độ rộng đường,10.2,,đường 10m2,2," - dt 485m2, hướng tây nam. - đường 10m2 với 7.5m. - vị trí đẹp nằm sá",10.0,goc,10.0,False
+7992,r24474,Nhà,độ rộng đường,7.7,,đường 7.5m2,2, thái tông giá 3.950 tỷ. trục đường 7.5m2 rộng - thoáng - đẹp. - chính ,,regex,7.7,True
+8120,r24889,Đất,độ rộng đường,5.2,,đường kiệt trải nhựa 5m2,2,hậu nhẹ phát tài phát lộc). + đường kiệt trải nhựa 5m2 vỉa hè 1m5. + hướng đông nam ,5.2,goc,5.2,False
+9344,r28921,Đất,độ rộng đường,5.2,,đường: 5m2,2,"t tiền: 4,01m, nở hậu 4,63m - đường: 5m2, lề 1,5m đặc điểm: - đất 2 mặ",,regex,5.2,True
+10904,r33853,Đất,độ rộng đường,1.2,10.5,đường luồng 1m2,2,bán đất kẹp đường luồng 1m2 thành thái 120m2 ngang 6m2 sá,,regex,1.2,True
+11095,r34547,Nhà,độ rộng đường,4.2,,kiệt 4m2,2,"ng 1 mặt tiền đường lớn 1 mặt kiệt 4m2, thông thoáng trước sau thuận",,regex,4.2,True
+11851,r37060,Biệt thự/Nhà liền kề,độ rộng đường,26.2,,đường 26m2,2,vũ trọng phụng đường 26m2 - 4 tầng 1 tum dự án elysia -,,regex,26.2,True
+14682,r47088,Nhà,độ rộng đường,48.2,,đường 48m2,2,nh.. diện tích 95m2 ngang 5m2 đường 48m2 hai làn oto giá chỉ 8ty5 còn ,,regex,48.2,True
+16060,r52089,Nhà,độ rộng đường,49.2,,kiệt triệu nữ vương 49m2,2,bán nhà 2 tầng đầu kiệt triệu nữ vương 49m2 (6x8.5m) giá chỉ 4.15 tỷ. . b,3.0,goc,3.0,False
+16624,r54153,Nhà,độ rộng đường,51.2,,kiệt hoàng diệu 51m2,2,"bán nhà kiệt hoàng diệu 51m2, 2 tầng có ban công giá 4,59 ",,regex,51.2,True
+17175,r56145,Nhà,độ rộng đường,3.2,,kiệt 3m2,2,n chí bán nhà 4 tầng mới cứng kiệt 3m2 tiểu la hòa cường bắc - hải c,,regex,3.2,True
+19982,r66207,Nhà,độ rộng đường,30.8,,"đường đống đa dt 30,6 m2",2,"bán căn góc siêu đẹp đường đống đa dt 30,6 m2 giá 7,5 tỷ lh [phone_number] ",,regex,30.8,True
+21856,r73166,Nhà,độ rộng đường,58.2,,đường hoàng hoa thám dt: 58m2,2,"ệnh viện đa khoa , kiệt thông đường hoàng hoa thám dt: 58m2 x 4tầng nhà 4 phòng ngủ, 1 ph",4.0,goc,4.0,False
+22150,r74236,Nhà,độ rộng đường,2.2,7.5,kiệt trước nhà 2m2,2,t. gần trường học bế văn đàn; kiệt trước nhà 2m2 cách mặt tiền đường 7m5 nguyễ,2.2,goc,2.2,False
+22503,r75537,Nhà,độ rộng đường,46.2,,đường chính - 46m2,2," nhà 2 tầng lê duẩn, gần ngay đường chính - 46m2 xây mới 100% full nội thất xị",3.0,goc,3.0,False
+22589,r75788,Nhà,độ rộng đường,46.2,,đường chính - 46m2,2," nhà 2 tầng lê duẩn, gần ngay đường chính - 46m2 xây mới 100% full nội thất xị",,regex,46.2,True
+22981,r77333,Đất,độ rộng đường,10.7,,"đường rộng 10,5m2",2,"m2).đặc điểm: góc 2 mặt tiền, đường rộng 10,5m2 quý ac nhà đầu tư quan tâm lh",,regex,10.7,True
+23852,r80646,Đất,độ rộng đường,5.7,,đường 5.5m2,2,"g -dt82.5 ngang 5m,hướng nam -đường 5.5m2 vỉa hè 3m -giá 5.1 tỷ liên hệ",,regex,5.7,True
+24998,r85200,Đất,độ rộng đường,10.2,10.5,đường 10m2,2,bán lô góc 2 mặt tiền đường 10m2 bùi trang chước và mai chí th,,regex,10.2,True
+25380,r86740,Nhà,độ rộng đường,57.2,,đường mai thúc lân - 57m2,2,"nhà 2 tầng kiệt ô tô phan tứ, đường mai thúc lân - 57m2 - giá 8,2 tỷ. địa chỉ: kiệt ô",20.0,goc,20.0,False
+25713,r88024,Đất,độ rộng đường,5.7,,"đường 5,5m2",2," 50 bầu mạc 6 hướng đông nam. đường 5,5m2 lề 3m. lô sạch đẹp. tiện ích ",5.5,goc,5.5,False
+26561,r91225,Nhà,độ rộng đường,50.2,,kiệt ô tô trưng nữ vương 50m2,2,"nhà 3 tầng kiệt ô tô trưng nữ vương 50m2 nhà đẹp 3 mê gần sân bay, tru",,regex,50.2,True
+27093,r93206,Nhà,độ rộng đường,37.2,2.5,kiệt đống đa - 37m2,2,hỉ 4tỷ1 sở hữu ngay nhà 2 mặt kiệt đống đa - 37m2 - full nội thất - giá rẻ nhất,,regex,37.2,True
+27172,r93493,Đất,độ rộng đường,10.7,,"đường rộng 10,5m2",2,"m2).đặc điểm: góc 2 mặt tiền, đường rộng 10,5m2 quý ac nhà đầu tư quan tâm lh",10.5,goc,10.5,False
+28766,r99853,Nhà,độ rộng đường,1.2,,kiệt vào hơi nhỏ 1m2,2,"ng tự xây ở nay cần tiền bán. kiệt vào hơi nhỏ 1m2 nhưng bù lại diện tích 75,2m2",2.0,goc,2.0,False
+29341,r102311,Nhà,độ rộng đường,38.2,,kiệt hoàng diệu - 38m2,2,bán nhà kiệt hoàng diệu - 38m2 giá chỉ 2 tỷ 65. [phone_numbe,,regex,38.2,True
+29492,r102887,Đất,độ rộng đường,7.7,,"đường 7,5m2",2,"4,5 tỷ - rẻ nhất khu vực đường 7,5m2. đất đường trung lập 12. sạch",,regex,7.7,True
+30247,r105941,Nhà,độ rộng đường,57.2,,đường dũng sĩ thanh khê -dt: 57m2,2,i xây giá tốt nhà 3 tầng 57m2 đường dũng sĩ thanh khê -dt: 57m2. 3 tầng 3 mê nhà 2 mặt kiệt t,2.5,goc,2.5,False
+31504,r111105,Nhà,độ rộng đường,3.2,,kiệt trước nhà 3m2,2,"n cao vân thanh khê - vị trí: kiệt trước nhà 3m2, sát kiệt ô tô, đi bộ vài bướ",,regex,3.2,True
+31765,r112091,Nhà,độ rộng đường,38.2,,kiệt hoàng diệu - 38m2,2,bán nhà kiệt hoàng diệu - 38m2 giá chỉ 2tỷ89. . bán nhà kiệt,,regex,38.2,True
+32514,r115043,Nhà,độ rộng đường,43.2,2.0,kiệt hà huy tập 43m2,2,nhà kiệt hà huy tập 43m2 hướng tây nam sát kiệt oto gi,,regex,43.2,True
+32879,r116670,Đất,độ rộng đường,48.2,,đường ngô quyền -48m2,2,g đông - 65tr/m2 . thông số : đường ngô quyền -48m2 - 6 làn xe chạy diện tích : 6,48.0,goc,48.0,False
+33034,r117310,Nhà,độ rộng đường,43.2,,kiệt oto nguyễn văn linh - dt 43m2,2,nhà gác lửng kiệt oto nguyễn văn linh - dt 43m2 ngang 4m2 - za 4.090 . nhà gá,5.0,goc,5.0,False
+34023,r121228,Đất,độ rộng đường,15.2,7.5,đường vân đồn (đường 15m2,2,ng đạo . chào bán lô góc 2 mt đường vân đồn (đường 15m2 lề 6m) + nại thịnh 7 (đường 7,15.0,goc,15.0,False
+34080,r121530,Đất,độ rộng đường,53.6,2.0,"đường thông 53,4m2",2,"cc cần bán lo đất đường thông 53,4m2 kiệt 2m đường hoàng thúc trâm",,regex,53.6,True
+34319,r122588,Nhà,độ rộng đường,3.2,,kiệt trước nhà 3m2,2," 3 mê 3 tầng vị trí cực hiếm: kiệt trước nhà 3m2, sát kiệt ô tô, đi bộ vài bướ",3.0,goc,3.0,False
+35174,r126392,Nhà,độ rộng đường,3.2,,kiệt trước nhà chuẩn 3m2,2,. trung tâm quận thanh khê. - kiệt trước nhà chuẩn 3m2 cách chỗ đậu ô tô và bãi biển,3.2,goc,3.2,False
+35710,r128839,Nhà,độ rộng đường,3.2,,kiệt chuẩn 3m2,2,- diện tích 64m ngangg 6m76 - kiệt chuẩn 3m2 mtien kiệt gần đường chính - ,3.2,goc,3.2,False
+37844,r138097,Nhà,độ rộng đường,47.2,,kiệt hoàng diệu 47m2,2," kiên cố, dt 47m2 . đất 2 mặt kiệt hoàng diệu 47m2. tặng nhà 2 tầng đổ mê cứng c",,regex,47.2,True
+38278,r140201,Nhà,độ rộng đường,51.6,,kiệt ô tô ngô quyền 51.4m2,2,"nhà kiệt ô tô ngô quyền 51.4m2 chỉ 3,1 tỷ gần biển sơn trà ở",5.0,goc,5.0,False
+39114,r143798,Đất,độ rộng đường,52.2,,kiệt oto trần cao vân - dt 52m2,2,đất 2 mặt kiệt oto trần cao vân - dt 52m2 ngang 5m8 - gia 4.350 bớt lộc,7.0,goc,7.0,False
+39314,r144660,Nhà,độ rộng đường,56.2,,kiệt châu thị vĩnh tế dt 56m2,2,"bán nhà 2 tầng kiệt châu thị vĩnh tế dt 56m2 2pn 2wc giá 5tỷ8 tl, lh [phon",,regex,56.2,True
+40304,r148954,Nhà,độ rộng đường,59.2,,kiệt ô tô hoàng diệu - 59m2,2,bán nhà 4 tầng kiệt ô tô hoàng diệu - 59m2 3 phòng ngủ hướng bắc nội thấ,,regex,59.2,True
+40679,r150585,Nhà,độ rộng đường,52.2,3.5,kiệt 52m2,2,"bán nhà kiệt 52m2, 3,5 tỷ ở nguyễn như hạnh, hò",,regex,52.2,True
+41783,r155052,Nhà,độ rộng đường,47.7,,kiệt - 47.5m2,2,điện biên phủ - 2 mặt kiệt - 47.5m2 - 2 tầng - 3pn. . nhà 2 tầng ,,regex,47.7,True
+41998,r155935,Đất,độ rộng đường,1.2,5.5,đường luồng 1m2,2, dự án aeonmall hoà xuân. kẹp đường luồng 1m2 giá 4ty990 . nhanh tay sở hữu,,regex,1.2,True
+44160,r163877,Nhà,độ rộng đường,52.2,3.5,kiệt 52m2,2,"giảm 100tr bán gấp nhà kiệt 52m2, 3,25 tỷ ở nguyễn như hạnh, h",3.5,goc,3.5,False
+44563,r165217,Nhà,độ rộng đường,55.2,,kiệt ô tô - hướng chính đông - 55m2,2,bán nhà hà huy tập kiệt ô tô - hướng chính đông - 55m2 - 3 tầng - vào ở ngay . giá 4,,regex,55.2,True
+45589,r168658,Nhà,độ rộng đường,10.7,,đường 10.5m2,2," -dt171m2 ngang 7m,hướng tây -đường 10.5m2,vỉa hè rộng -giá 11.6 tỷ liên",,regex,10.7,True
+46683,r172563,Nhà,độ rộng đường,59.2,6.0,đường lê đình lý - 59m2,2,nhà 2 mặt tiền đường lê đình lý - 59m2 - 3 ngủ 3 wc - 6.6 tỷ . vị tr,,regex,59.2,True
+47570,r175665,Đất,độ rộng đường,55.2,6.0,đường thanh tân thanh khê - dt : 55m2,2,đất kiệt oto đậu đỗ trước nhà đường thanh tân thanh khê - dt : 55m2 (ngang 6m nở hậu) . đất kiệt ,,regex,55.2,True
+49569,r182593,Nhà,độ rộng đường,25.2,,đường 25m2,2,bán toà vp sẵn 3 mặt tiền đường 25m2.đường 2/9 và bạch đằng. giá t,,regex,25.2,True

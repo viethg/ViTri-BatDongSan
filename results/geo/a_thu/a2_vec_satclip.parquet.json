@@ -1,0 +1,5 @@
+{
+ "nguon": "huggingface microsoft/SatCLIP-ResNet50-L40 (satclip-resnet50-l40.ckpt 129,9 MB), mã github microsoft/satclip nhánh main (05/12/2026); đầu vào (kinh độ, vĩ độ)",
+ "so_diem": 200,
+ "so_chieu": 256
+}

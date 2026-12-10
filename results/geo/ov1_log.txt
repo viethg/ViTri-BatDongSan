@@ -1,0 +1,26 @@
+
+===== ov1 osm 2026-12-09 13:36:23 | RAM trống 0.8 GB =====
+POI: 6,872 điểm | theo nhóm cột gốc: {'giao_duc': 268, 'y_te': 138, 'cho_sieu_thi': 518, 'an_uong': 2045, 'tai_chinh': 416, 'du_lich': 1070, 'giai_tri': 714, 'ton_giao': 135, 'cua_hang': 1305} | điểm đơn vị 6,357 | 1 giây
+Kiểm tái tạo (25 cột POI, 51,511 tin): lệch tuyệt đối lớn nhất 0.000e+00; khác chỗ trống 0
+đã ghi C:\Users\ADMIN\Desktop\New folder\data\interim\geo_ov\dn_osm.parquet (3 giây)
+
+===== ov1 gop05 2026-12-09 13:43:51 | RAM trống 3.3 GB =====
+Overture trong khung OSM (107.766–108.338, 15.918–16.213) thuộc 7 nhóm: 18,945; nguồn OSM 0; trạng thái: {'trống': 18945}
+gop05: Overture ≥ 0.5: 13,907; khớp OSM cùng nhóm trong 50 m: 5,002; thêm 8,905 | theo nhóm thêm: {'an_uong': 6214, 'truong': 991, 'sieu_thi_chtl': 873, 'benh_vien_phong_kham': 638, 'ngan_hang_atm': 117, 'cong_vien': 47, 'cho': 25}
+POI: 15,777 điểm | theo nhóm cột gốc: {'giao_duc': 1259, 'y_te': 776, 'cho_sieu_thi': 1416, 'an_uong': 8259, 'tai_chinh': 533, 'du_lich': 1070, 'giai_tri': 761, 'ton_giao': 135, 'cua_hang': 2178} | điểm đơn vị 6,357 | 1 giây
+Hiệu trung bình (biến thể − OSM) của cột đổi: {'n_giao_duc_500m': 7.425, 'n_giao_duc_1000m': 25.011, 'n_y_te_500m': 4.812, 'n_y_te_1000m': 16.248, 'n_cho_sieu_thi_500m': 6.855, 'n_cho_sieu_thi_1000m': 23.022, 'n_an_uong_500m': 51.312, 'n_an_uong_1000m': 171.1, 'n_tai_chinh_500m': 0.865, 'n_tai_chinh_1000m': 3.01, 'n_giai_tri_500m': 0.227, 'n_giai_tri_1000m': 0.846, 'n_cua_hang_500m': 6.591, 'n_cua_hang_1000m': 22.106, 'n_poi_500m': 71.496, 'kc_truong_m': -213.486, 'kc_benh_vien_m': -781.474, 'kc_cho_m': -300.557, 'kc_truong_m_min': -159.34, 'kc_cho_m_min': -238.898, 'n_poi_500m_dolech': 7.198}
+đã ghi C:\Users\ADMIN\Desktop\New folder\data\interim\geo_ov\dn_gop05.parquet (3 giây)
+
+===== ov1 gop08 2026-12-09 13:43:59 | RAM trống 3.3 GB =====
+Overture trong khung OSM (107.766–108.338, 15.918–16.213) thuộc 7 nhóm: 18,945; nguồn OSM 0; trạng thái: {'trống': 18945}
+gop08: Overture ≥ 0.8: 5,433; khớp OSM cùng nhóm trong 50 m: 2,079; thêm 3,354 | theo nhóm thêm: {'an_uong': 2186, 'truong': 562, 'sieu_thi_chtl': 342, 'benh_vien_phong_kham': 227, 'ngan_hang_atm': 26, 'cong_vien': 7, 'cho': 4}
+POI: 10,226 điểm | theo nhóm cột gốc: {'giao_duc': 830, 'y_te': 365, 'cho_sieu_thi': 864, 'an_uong': 4231, 'tai_chinh': 442, 'du_lich': 1070, 'giai_tri': 721, 'ton_giao': 135, 'cua_hang': 1647} | điểm đơn vị 6,357 | 1 giây
+Hiệu trung bình (biến thể − OSM) của cột đổi: {'n_giao_duc_500m': 4.339, 'n_giao_duc_1000m': 14.256, 'n_y_te_500m': 1.747, 'n_y_te_1000m': 5.91, 'n_cho_sieu_thi_500m': 2.601, 'n_cho_sieu_thi_1000m': 8.553, 'n_an_uong_500m': 17.994, 'n_an_uong_1000m': 59.637, 'n_tai_chinh_500m': 0.141, 'n_tai_chinh_1000m': 0.539, 'n_giai_tri_500m': 0.06, 'n_giai_tri_1000m': 0.213, 'n_cua_hang_500m': 2.537, 'n_cua_hang_1000m': 8.344, 'n_poi_500m': 26.882, 'kc_truong_m': -160.959, 'kc_benh_vien_m': -435.936, 'kc_cho_m': -232.023, 'kc_truong_m_min': -127.057, 'kc_cho_m_min': -191.16, 'n_poi_500m_dolech': 2.459}
+đã ghi C:\Users\ADMIN\Desktop\New folder\data\interim\geo_ov\dn_gop08.parquet (2 giây)
+
+===== ov1 ov05 2026-12-09 13:44:05 | RAM trống 3.4 GB =====
+Overture trong khung OSM (107.766–108.338, 15.918–16.213) thuộc 7 nhóm: 18,945; nguồn OSM 0; trạng thái: {'trống': 18945}
+ov05: bỏ 3,456 điểm OSM thuộc 7 nhóm; thêm 13,907 điểm Overture ≥ 0.5
+POI: 17,323 điểm | theo nhóm cột gốc: {'giao_duc': 1181, 'y_te': 786, 'cho_sieu_thi': 1043, 'an_uong': 10675, 'tai_chinh': 247, 'du_lich': 1066, 'giai_tri': 618, 'ton_giao': 135, 'cua_hang': 1852} | điểm đơn vị 6,357 | 1 giây
+Hiệu trung bình (biến thể − OSM) của cột đổi: {'n_giao_duc_500m': 6.887, 'n_giao_duc_1000m': 23.328, 'n_y_te_500m': 4.906, 'n_y_te_1000m': 16.599, 'n_cho_sieu_thi_500m': 1.123, 'n_cho_sieu_thi_1000m': 5.406, 'n_an_uong_500m': 84.452, 'n_an_uong_1000m': 277.446, 'n_tai_chinh_500m': -1.417, 'n_tai_chinh_1000m': -5.489, 'n_du_lich_500m': -0.045, 'n_du_lich_1000m': -0.139, 'n_giai_tri_500m': -0.753, 'n_giai_tri_1000m': -2.544, 'n_cua_hang_500m': 1.3, 'n_cua_hang_1000m': 5.867, 'n_poi_500m': 95.198, 'kc_truong_m': -198.068, 'kc_benh_vien_m': -773.702, 'kc_cho_m': -274.588, 'kc_truong_m_min': -151.573, 'kc_cho_m_min': -221.757, 'n_poi_500m_dolech': 12.655}
+đã ghi C:\Users\ADMIN\Desktop\New folder\data\interim\geo_ov\dn_ov05.parquet (3 giây)

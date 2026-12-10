@@ -1,0 +1,452 @@
+
+===== 2026-11-26 22:28:25 | kiểm khớp PoC, chế độ nhe =====
+Nạp poc/data: md5 file, md5 đoạn mã lấy nguyên văn, phiên bản sklearn/lightgbm đều khớp MANIFEST_POC.csv
+  [ĐẠT] K1 | mô hình từ file × ma trận đã lưu | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6
+    … 10,000/51,511 tin (192 giây)
+    … 20,000/51,511 tin (369 giây)
+Nạp poc/data: md5 file, md5 đoạn mã lấy nguyên văn, phiên bản sklearn/lightgbm đều khớp MANIFEST_POC.csv
+    K0a nhóm cột 'Diện tích': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Loại hình': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Mặt tiền, hình dáng lô': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Đường trước nhà, kiệt/hẻm': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Số tầng, phòng, hiện trạng nhà': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Pháp lý': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Kinh doanh, cho thuê': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Cảnh quan, khu đô thị': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Tình trạng bán (gấp, chính chủ)': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Hướng nhà': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Thời gian đăng': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: tọa độ': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: tiện ích và môi trường xung quanh': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: mức giá khu vực': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Nội dung mô tả (văn bản)': lệch lớn nhất 2.146e-06
+  [ĐẠT] K0a | dự đoán một tin (vector đã lưu) | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt
+  [ĐẠT] K1 | mô hình từ file × ma trận đã lưu | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6
+  [ĐẠT] K2 | đặc trưng bảng: frontage_width (hợp nhất) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | nguồn của frontage_width | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | đặc trưng bảng: road_width (hợp nhất) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | nguồn của road_width | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | đặc trưng bảng: floor_count (hợp nhất) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | nguồn của floor_count | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | đặc trưng bảng: bedroom_count (hợp nhất) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | nguồn của bedroom_count | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | đặc trưng bảng: bathroom_count (hợp nhất) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | nguồn của bathroom_count | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | cờ co_kiet | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_mat_tien | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_lo_goc | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_2_mat_tien | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_cap4 | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_so | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_oto | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_kinh_doanh | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_gan_bien | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_noi_that | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_dang_thue | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_khu_do_thi | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_can_gap | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_toa_can_ho | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cột ln_area (như load_p1) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cột la_dat (như load_p1) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cột mt_tren_can_dt (như load_p1) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cột ln_road (như load_p1) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cột thang_idx (như load_p1) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cột loai | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | cột huong | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | định vị: số tin bị từ chối | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0
+  [ĐẠT] K2 | định vị: unit_id và mức vị trí | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | định vị: unit_cv | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | tọa độ x, y_utm | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | 53 cột OSM | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | mức giá khu vực te_quan (tập khóa) | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-9
+  [ĐẠT] K2 | mức giá khu vực te_phuong (tập khóa) | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-9
+  [ĐẠT] K2 | mức giá khu vực te_unit (tập khóa) | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-9
+  [ĐẠT] K2 | mức giá khu vực n_unit_train (tập khóa) | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-9
+  [ĐẠT] K2 | văn bản đã che (so chuỗi) | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chuỗi khác
+  [ĐẠT] K2 | txt_ridge | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-9 | kiểu float32
+  [ĐẠT] K2 | 15 cột điều chế dc_* | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | PCA văn bản (vector đã lưu, theo lô) | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 | kiểu float32
+  [ĐẠT] K2 | ma trận 131 cột ráp theo lô | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6
+  [ĐẠT] K2 | dự đoán từ ma trận ráp theo lô | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6
+  [ĐẠT] K4 | bộ mã hóa học lại × bản đã lưu (tin CV) | n 2,000 | lệch lớn nhất 0.000e+00 | ngưỡng 0 | 2000 tin có đơn vị đã thấy
+    K0b nhóm cột 'Diện tích': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Loại hình': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Mặt tiền, hình dáng lô': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Đường trước nhà, kiệt/hẻm': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Số tầng, phòng, hiện trạng nhà': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Pháp lý': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Kinh doanh, cho thuê': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Cảnh quan, khu đô thị': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Tình trạng bán (gấp, chính chủ)': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Hướng nhà': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Thời gian đăng': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Vị trí: tọa độ': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Vị trí: tiện ích và môi trường xung quanh': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Vị trí: mức giá khu vực': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Nội dung mô tả (văn bản)': lệch lớn nhất 2.009e-05
+  K0b: lệch vector câu lớn nhất 1.170e-05; phân vị |Δ| 50/90/99%: 0.00e+00 / 0.00e+00 / 0.00e+00
+  [ĐẠT] K0b | tỉ lệ tin |Δ| ≤ 0,001 | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≥ 99% tin | 50/50 tin
+  [ĐẠT] K0b | mọi tin |Δ| ≤ 0,01 | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 0,01
+  [ĐẠT] K0b | (tham khảo) lệch vector câu lớn nhất; số tin |Δ| ≤ 1e-6 | n 50 | lệch lớn nhất 1.170e-05 | ngưỡng — | 50/50 tin
+    dn toàn bộ tập khóa nhóm cột 'Nội dung mô tả (văn bản)': lệch lớn nhất 3.815e-06
+  [KHÔNG ĐẠT] dn toàn bộ tập khóa | dự đoán một tin (vector câu đã lưu) | n 8,324 | lệch lớn nhất 5.500e-03 | ngưỡng ≤ 1e-6 mọi tin | 8,323/8,324 tin đạt; từ chối 0
+  [ĐẠT] hcm K1 | mô hình từ file × ma trận đã lưu | n 50,213 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6
+    dn toàn bộ tập khóa nhóm cột 'Nội dung mô tả (văn bản)': lệch lớn nhất 5.722e-06
+  [ĐẠT] dn toàn bộ tập khóa | dự đoán một tin (vector câu đã lưu) | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 8,324/8,324 tin đạt; từ chối 0
+  [ĐẠT] hcm K2 | đặc trưng bảng: frontage_width (hợp nhất) | n 70,213 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] hcm K2 | nguồn của frontage_width | n 70,213 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] hcm K2 | đặc trưng bảng: road_width (hợp nhất) | n 70,213 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] hcm K2 | nguồn của road_width | n 70,213 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] hcm K2 | đặc trưng bảng: floor_count (hợp nhất) | n 70,213 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] hcm K2 | nguồn của floor_count | n 70,213 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] hcm K2 | đặc trưng bảng: bedroom_count (hợp nhất) | n 70,213 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] hcm K2 | nguồn của bedroom_count | n 70,213 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] hcm K2 | đặc trưng bảng: bathroom_count (hợp nhất) | n 70,213 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] hcm K2 | nguồn của bathroom_count | n 70,213 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] hcm K2 | 14 cờ | n 70,213 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] hcm K2 | định vị: số tin bị từ chối | n 70,213 | lệch lớn nhất 0.000e+00 | ngưỡng 0
+  [ĐẠT] hcm K2 | quận, phường, đơn vị (tin CV) so với df_scope | n 20,000 | lệch lớn nhất 0.000e+00 | ngưỡng 0 ô khác
+  [ĐẠT] hcm K2 | cột bảng và cờ (tập khóa) so với ma trận | n 50,213 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [KHÔNG ĐẠT] hcm K2 | loai, huong (tập khóa) | n 50,213 | lệch lớn nhất 1.000e+00 | ngưỡng 0 ô khác
+  [ĐẠT] hcm K2 | mức giá khu vực (4 cột, tập khóa) | n 50,213 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-9
+  [ĐẠT] hcm K2 | văn bản đã che (so chuỗi) | n 50,213 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chuỗi khác
+  [ĐẠT] hcm K2 | txt_ridge | n 50,213 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-9
+  [ĐẠT] hcm K2 | 15 cột điều chế | n 50,213 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] hcm K2 | PCA văn bản (vector đã lưu) | n 50,213 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6
+  [ĐẠT] hcm K2 | dự đoán từ ma trận ráp theo lô | n 50,213 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6
+  [ĐẠT] hcm K4 | bộ mã hóa học lại × bản đã lưu (tin CV) | n 2,000 | lệch lớn nhất 0.000e+00 | ngưỡng 0 | 2000 tin có đơn vị đã thấy
+    hcm K0a (50 tin) nhóm cột 'Nội dung mô tả (văn bản)': lệch lớn nhất 2.861e-06
+  [ĐẠT] hcm K0a (50 tin) | dự đoán một tin (vector câu đã lưu) | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt; từ chối 0
+    hcm toàn bộ tập khóa nhóm cột 'Nội dung mô tả (văn bản)': lệch lớn nhất 6.437e-06
+  [KHÔNG ĐẠT] hcm toàn bộ tập khóa | dự đoán một tin (vector câu đã lưu) | n 50,213 | lệch lớn nhất 3.533e-03 | ngưỡng ≤ 1e-6 mọi tin | 50,202/50,213 tin đạt; từ chối 0
+    hcm K0b (300 tin nhúng lại) nhóm cột 'Nội dung mô tả (văn bản)': lệch lớn nhất 1.791e-04
+  [ĐẠT] hcm K0b (300 tin nhúng lại) | tỉ lệ tin |Δ| ≤ 0,001 | n 300 | lệch lớn nhất 0.000e+00 | ngưỡng ≥ 99% tin | 300/300 tin
+  [ĐẠT] hcm K0b (300 tin nhúng lại) | mọi tin |Δ| ≤ 0,01 | n 300 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 0,01 | từ chối 0
+  [ĐẠT] hcm K0b (300 tin nhúng lại) | (tham khảo) lệch vector câu lớn nhất; số tin |Δ| ≤ 1e-6 | n 300 | lệch lớn nhất 1.234e-04 | ngưỡng — | 300/300 tin
+  [ĐẠT] hn K1 | mô hình từ file × ma trận đã lưu | n 41,458 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6
+  [ĐẠT] hn K2 | đặc trưng bảng: frontage_width (hợp nhất) | n 61,458 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] hn K2 | nguồn của frontage_width | n 61,458 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] hn K2 | đặc trưng bảng: road_width (hợp nhất) | n 61,458 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] hn K2 | nguồn của road_width | n 61,458 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] hn K2 | đặc trưng bảng: floor_count (hợp nhất) | n 61,458 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] hn K2 | nguồn của floor_count | n 61,458 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] hn K2 | đặc trưng bảng: bedroom_count (hợp nhất) | n 61,458 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] hn K2 | nguồn của bedroom_count | n 61,458 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] hn K2 | đặc trưng bảng: bathroom_count (hợp nhất) | n 61,458 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] hn K2 | nguồn của bathroom_count | n 61,458 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] hn K2 | 14 cờ | n 61,458 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] hn K2 | định vị: số tin bị từ chối | n 61,458 | lệch lớn nhất 0.000e+00 | ngưỡng 0
+  [ĐẠT] hn K2 | quận, phường, đơn vị (tin CV) so với df_scope | n 20,000 | lệch lớn nhất 0.000e+00 | ngưỡng 0 ô khác
+  [ĐẠT] hn K2 | cột bảng và cờ (tập khóa) so với ma trận | n 41,458 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] hn K2 | loai, huong (tập khóa) | n 41,458 | lệch lớn nhất 0.000e+00 | ngưỡng 0 ô khác
+  [ĐẠT] hn K2 | mức giá khu vực (4 cột, tập khóa) | n 41,458 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-9
+  [ĐẠT] hn K2 | văn bản đã che (so chuỗi) | n 41,458 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chuỗi khác
+  [ĐẠT] hn K2 | txt_ridge | n 41,458 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-9
+  [ĐẠT] hn K2 | 15 cột điều chế | n 41,458 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] hn K2 | dự đoán từ ma trận ráp theo lô | n 41,458 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6
+  [ĐẠT] hn K4 | bộ mã hóa học lại × bản đã lưu (tin CV) | n 2,000 | lệch lớn nhất 0.000e+00 | ngưỡng 0 | 2000 tin có đơn vị đã thấy
+  [ĐẠT] hn K0a (50 tin) | dự đoán một tin | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt; từ chối 0
+  [ĐẠT] hn toàn bộ tập khóa | dự đoán một tin | n 41,458 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 41,458/41,458 tin đạt; từ chối 0
+    dn K0b (1000 tin nhúng lại) nhóm cột 'Nội dung mô tả (văn bản)': lệch lớn nhất 3.947e-04
+  [ĐẠT] dn K0b (1000 tin nhúng lại) | tỉ lệ tin |Δ| ≤ 0,001 | n 1,000 | lệch lớn nhất 1.489e-03 | ngưỡng ≥ 99% tin | 999/1,000 tin
+  [ĐẠT] dn K0b (1000 tin nhúng lại) | mọi tin |Δ| ≤ 0,01 | n 1,000 | lệch lớn nhất 1.489e-03 | ngưỡng ≤ 0,01 | từ chối 0
+  [ĐẠT] dn K0b (1000 tin nhúng lại) | (tham khảo) lệch vector câu lớn nhất; số tin |Δ| ≤ 1e-6 | n 1,000 | lệch lớn nhất 2.455e-04 | ngưỡng — | 999/1,000 tin
+  [ĐẠT] dn độ bền | 300 tin giá trị biên: không sập, có giá hoặc từ chối rõ ràng | n 300 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin hỏng | có giá 213, từ chối 87, lỗi 0
+  [ĐẠT] hcm độ bền | 300 tin giá trị biên: không sập, có giá hoặc từ chối rõ ràng | n 300 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin hỏng | có giá 213, từ chối 87, lỗi 0
+  [ĐẠT] hn độ bền | 300 tin giá trị biên: không sập, có giá hoặc từ chối rõ ràng | n 300 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin hỏng | có giá 213, từ chối 87, lỗi 0
+  [ĐẠT] app dn | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 3 giây
+  [ĐẠT] app dn | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app hcm | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 2 giây
+  [ĐẠT] app hcm | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app hn | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 2 giây
+  [ĐẠT] app hn | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app | màn Tra tin tập kiểm tra cuối | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app | màn Giới hạn | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+Nạp poc/data: md5 file, md5 đoạn mã lấy nguyên văn, phiên bản sklearn/lightgbm đều khớp MANIFEST_POC.csv
+    K0a nhóm cột 'Diện tích': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Loại hình': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Mặt tiền, hình dáng lô': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Đường trước nhà, kiệt/hẻm': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Số tầng, phòng, hiện trạng nhà': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Pháp lý': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Kinh doanh, cho thuê': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Cảnh quan, khu đô thị': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Tình trạng bán (gấp, chính chủ)': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Hướng nhà': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Thời gian đăng': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: tọa độ': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: tiện ích và môi trường xung quanh': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: mức giá khu vực': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Nội dung mô tả (văn bản)': lệch lớn nhất 0.000e+00
+  [ĐẠT] K0a | dự đoán một tin (vector đã lưu) | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt
+    K0b nhóm cột 'Diện tích': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Loại hình': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Mặt tiền, hình dáng lô': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Đường trước nhà, kiệt/hẻm': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Số tầng, phòng, hiện trạng nhà': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Pháp lý': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Kinh doanh, cho thuê': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Cảnh quan, khu đô thị': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Tình trạng bán (gấp, chính chủ)': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Hướng nhà': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Thời gian đăng': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Vị trí: tọa độ': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Vị trí: tiện ích và môi trường xung quanh': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Vị trí: mức giá khu vực': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Nội dung mô tả (văn bản)': lệch lớn nhất 2.000e-05
+  K0b: lệch vector câu lớn nhất 1.170e-05; phân vị |Δ| 50/90/99%: 0.00e+00 / 0.00e+00 / 0.00e+00
+  [ĐẠT] K0b | tỉ lệ tin |Δ| ≤ 0,001 | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≥ 99% tin | 50/50 tin
+  [ĐẠT] K0b | mọi tin |Δ| ≤ 0,01 | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 0,01
+  [ĐẠT] K0b | (tham khảo) lệch vector câu lớn nhất; số tin |Δ| ≤ 1e-6 | n 50 | lệch lớn nhất 1.170e-05 | ngưỡng — | 50/50 tin
+  [ĐẠT] dn toàn bộ tập khóa | dự đoán một tin (vector câu đã lưu) | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 8,324/8,324 tin đạt; từ chối 0
+  [ĐẠT] hcm K0a (50 tin) | dự đoán một tin (vector câu đã lưu) | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt; từ chối 0
+  [ĐẠT] hcm toàn bộ tập khóa | dự đoán một tin (vector câu đã lưu) | n 50,213 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50,213/50,213 tin đạt; từ chối 0
+    hcm K0b (300 tin nhúng lại) nhóm cột 'Nội dung mô tả (văn bản)': lệch lớn nhất 1.791e-04
+  [ĐẠT] hcm K0b (300 tin nhúng lại) | tỉ lệ tin |Δ| ≤ 0,001 | n 300 | lệch lớn nhất 0.000e+00 | ngưỡng ≥ 99% tin | 300/300 tin
+  [ĐẠT] hcm K0b (300 tin nhúng lại) | mọi tin |Δ| ≤ 0,01 | n 300 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 0,01 | từ chối 0
+  [ĐẠT] hcm K0b (300 tin nhúng lại) | (tham khảo) lệch vector câu lớn nhất; số tin |Δ| ≤ 1e-6 | n 300 | lệch lớn nhất 1.234e-04 | ngưỡng — | 300/300 tin
+    dn K0b (1000 tin nhúng lại) nhóm cột 'Nội dung mô tả (văn bản)': lệch lớn nhất 3.947e-04
+  [ĐẠT] dn K0b (1000 tin nhúng lại) | tỉ lệ tin |Δ| ≤ 0,001 | n 1,000 | lệch lớn nhất 1.489e-03 | ngưỡng ≥ 99% tin | 999/1,000 tin
+  [ĐẠT] dn K0b (1000 tin nhúng lại) | mọi tin |Δ| ≤ 0,01 | n 1,000 | lệch lớn nhất 1.489e-03 | ngưỡng ≤ 0,01 | từ chối 0
+  [ĐẠT] dn K0b (1000 tin nhúng lại) | (tham khảo) lệch vector câu lớn nhất; số tin |Δ| ≤ 1e-6 | n 1,000 | lệch lớn nhất 2.455e-04 | ngưỡng — | 999/1,000 tin
+  [ĐẠT] dn độ bền | 300 tin giá trị biên: không sập, có giá hoặc từ chối rõ ràng | n 300 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin hỏng | có giá 213, từ chối 87, lỗi 0
+  [ĐẠT] hcm độ bền | 300 tin giá trị biên: không sập, có giá hoặc từ chối rõ ràng | n 300 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin hỏng | có giá 213, từ chối 87, lỗi 0
+  [ĐẠT] app dn | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 4 giây
+  [ĐẠT] app dn | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app hcm | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 2 giây
+  [ĐẠT] app hcm | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app hn | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 2 giây
+  [ĐẠT] app hn | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app | màn Tra tin tập kiểm tra cuối | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app | màn Giới hạn | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+    hcm K0b (300 tin nhúng lại) nhóm cột 'Nội dung mô tả (văn bản)': lệch lớn nhất 1.791e-04
+  [ĐẠT] hcm K0b (300 tin nhúng lại) | tỉ lệ tin |Δ| ≤ 0,001 | n 300 | lệch lớn nhất 0.000e+00 | ngưỡng ≥ 99% tin | 300/300 tin
+  [ĐẠT] hcm K0b (300 tin nhúng lại) | mọi tin |Δ| ≤ 0,01 | n 300 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 0,01 | từ chối 0
+  [ĐẠT] hcm K0b (300 tin nhúng lại) | (tham khảo) lệch vector câu lớn nhất; số tin |Δ| ≤ 1e-6 | n 300 | lệch lớn nhất 1.234e-04 | ngưỡng — | 300/300 tin
+    dn K0b (1000 tin nhúng lại) nhóm cột 'Nội dung mô tả (văn bản)': lệch lớn nhất 3.949e-04
+  [ĐẠT] dn K0b (1000 tin nhúng lại) | tỉ lệ tin |Δ| ≤ 0,001 | n 1,000 | lệch lớn nhất 1.489e-03 | ngưỡng ≥ 99% tin | 999/1,000 tin
+  [ĐẠT] dn K0b (1000 tin nhúng lại) | mọi tin |Δ| ≤ 0,01 | n 1,000 | lệch lớn nhất 1.489e-03 | ngưỡng ≤ 0,01 | từ chối 0
+  [ĐẠT] dn K0b (1000 tin nhúng lại) | (tham khảo) lệch vector câu lớn nhất; số tin |Δ| ≤ 1e-6 | n 1,000 | lệch lớn nhất 2.455e-04 | ngưỡng — | 999/1,000 tin
+  [ĐẠT] dn độ bền | 300 tin giá trị biên: không sập, có giá hoặc từ chối rõ ràng | n 300 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin hỏng | có giá 213, từ chối 87, lỗi 0
+  [ĐẠT] hcm độ bền | 300 tin giá trị biên: không sập, có giá hoặc từ chối rõ ràng | n 300 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin hỏng | có giá 213, từ chối 87, lỗi 0
+  [ĐẠT] app dn | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 3 giây
+  [ĐẠT] app dn | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app hcm | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 2 giây
+  [ĐẠT] app hcm | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app hn | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 2 giây
+  [ĐẠT] app hn | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app | màn Tra tin tập kiểm tra cuối | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app | màn Giới hạn | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app dn | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 2 giây
+  [ĐẠT] app dn | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app hcm | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 1 giây
+  [ĐẠT] app hcm | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app hn | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 1 giây
+  [ĐẠT] app hn | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app | màn Tra tin tập kiểm tra cuối | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app | màn Giới hạn | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app dn | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 1 giây
+  [ĐẠT] app dn | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app hcm | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 1 giây
+  [ĐẠT] app hcm | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app hn | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 1 giây
+  [ĐẠT] app hn | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app | màn Tra tin tập kiểm tra cuối | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app | màn Giới hạn | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+Nạp poc/data: md5 file, md5 đoạn mã lấy nguyên văn, phiên bản sklearn/lightgbm đều khớp MANIFEST_POC.csv
+  [ĐẠT] K1 | mô hình từ file × ma trận đã lưu | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6
+  [ĐẠT] K2 | đặc trưng bảng: frontage_width (hợp nhất) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | nguồn của frontage_width | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | đặc trưng bảng: road_width (hợp nhất) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | nguồn của road_width | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | đặc trưng bảng: floor_count (hợp nhất) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | nguồn của floor_count | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | đặc trưng bảng: bedroom_count (hợp nhất) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | nguồn của bedroom_count | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | đặc trưng bảng: bathroom_count (hợp nhất) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | nguồn của bathroom_count | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | cờ co_kiet | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_mat_tien | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_lo_goc | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_2_mat_tien | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_cap4 | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_so | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_oto | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_kinh_doanh | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_gan_bien | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_noi_that | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_dang_thue | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_khu_do_thi | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_can_gap | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_toa_can_ho | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cột ln_area (như load_p1) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cột la_dat (như load_p1) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cột mt_tren_can_dt (như load_p1) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cột ln_road (như load_p1) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cột thang_idx (như load_p1) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cột loai | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | cột huong | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | định vị: số tin bị từ chối | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0
+  [ĐẠT] K2 | định vị: unit_id và mức vị trí | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | định vị: unit_cv | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | tọa độ x, y_utm | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | 53 cột OSM | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | mức giá khu vực te_quan (tập khóa) | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-9
+  [ĐẠT] K2 | mức giá khu vực te_phuong (tập khóa) | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-9
+  [ĐẠT] K2 | mức giá khu vực te_unit (tập khóa) | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-9
+  [ĐẠT] K2 | mức giá khu vực n_unit_train (tập khóa) | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-9
+  [ĐẠT] K2 | văn bản đã che (so chuỗi) | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chuỗi khác
+  [ĐẠT] K2 | txt_ridge | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-9 | kiểu float32
+  [ĐẠT] K2 | 15 cột điều chế dc_* | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | PCA văn bản (vector đã lưu, theo lô) | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 | kiểu float32
+  [ĐẠT] K2 | ma trận 131 cột ráp theo lô | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6
+  [ĐẠT] K2 | dự đoán từ ma trận ráp theo lô | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6
+  [ĐẠT] K4 | bộ mã hóa học lại × bản đã lưu (tin CV) | n 2,000 | lệch lớn nhất 0.000e+00 | ngưỡng 0 | 2000 tin có đơn vị đã thấy
+    K0a nhóm cột 'Diện tích': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Loại hình': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Mặt tiền, hình dáng lô': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Đường trước nhà, kiệt/hẻm': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Số tầng, phòng, hiện trạng nhà': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Pháp lý': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Kinh doanh, cho thuê': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Cảnh quan, khu đô thị': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Tình trạng bán (gấp, chính chủ)': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Hướng nhà': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Thời gian đăng': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: tọa độ': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: tiện ích và môi trường xung quanh': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: mức giá khu vực': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Nội dung mô tả (văn bản)': lệch lớn nhất 0.000e+00
+  [ĐẠT] K0a | dự đoán một tin (vector đã lưu) | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt
+    K0b nhóm cột 'Diện tích': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Loại hình': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Mặt tiền, hình dáng lô': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Đường trước nhà, kiệt/hẻm': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Số tầng, phòng, hiện trạng nhà': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Pháp lý': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Kinh doanh, cho thuê': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Cảnh quan, khu đô thị': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Tình trạng bán (gấp, chính chủ)': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Hướng nhà': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Thời gian đăng': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Vị trí: tọa độ': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Vị trí: tiện ích và môi trường xung quanh': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Vị trí: mức giá khu vực': lệch lớn nhất 0.000e+00
+    K0b nhóm cột 'Nội dung mô tả (văn bản)': lệch lớn nhất 2.000e-05
+  K0b: lệch vector câu lớn nhất 1.170e-05; phân vị |Δ| 50/90/99%: 0.00e+00 / 0.00e+00 / 0.00e+00
+  [ĐẠT] K0b | tỉ lệ tin |Δ| ≤ 0,001 | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≥ 99% tin | 50/50 tin
+  [ĐẠT] K0b | mọi tin |Δ| ≤ 0,01 | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 0,01
+  [ĐẠT] K0b | (tham khảo) lệch vector câu lớn nhất; số tin |Δ| ≤ 1e-6 | n 50 | lệch lớn nhất 1.170e-05 | ngưỡng — | 50/50 tin
+  [ĐẠT] dn toàn bộ tập khóa | dự đoán một tin (vector câu đã lưu) | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 8,324/8,324 tin đạt; từ chối 0
+  [ĐẠT] hcm K1 | mô hình từ file × ma trận đã lưu | n 50,213 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6
+  [ĐẠT] hcm K4 | bộ mã hóa học lại × bản đã lưu (tin CV) | n 2,000 | lệch lớn nhất 0.000e+00 | ngưỡng 0 | 2000 tin có đơn vị đã thấy
+  [ĐẠT] hcm K0a (50 tin) | dự đoán một tin (vector câu đã lưu) | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt; từ chối 0
+  [ĐẠT] hcm mẫu 5000 tin tập khóa (seed 42) | dự đoán một tin (vector câu đã lưu) | n 5,000 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 5,000/5,000 tin đạt; từ chối 0
+  [ĐẠT] hn K1 | mô hình từ file × ma trận đã lưu | n 41,458 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6
+  [ĐẠT] hn K4 | bộ mã hóa học lại × bản đã lưu (tin CV) | n 2,000 | lệch lớn nhất 0.000e+00 | ngưỡng 0 | 2000 tin có đơn vị đã thấy
+  [ĐẠT] hn K0a (50 tin) | dự đoán một tin | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt; từ chối 0
+  [ĐẠT] hn mẫu 5000 tin tập khóa (seed 42) | dự đoán một tin | n 5,000 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 5,000/5,000 tin đạt; từ chối 0
+  [ĐẠT] dn độ bền | 300 tin giá trị biên: không sập, có giá hoặc từ chối rõ ràng | n 300 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin hỏng | có giá 213, từ chối 87, lỗi 0
+  [ĐẠT] hcm độ bền | 300 tin giá trị biên: không sập, có giá hoặc từ chối rõ ràng | n 300 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin hỏng | có giá 213, từ chối 87, lỗi 0
+  [ĐẠT] hn độ bền | 300 tin giá trị biên: không sập, có giá hoặc từ chối rõ ràng | n 300 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin hỏng | có giá 213, từ chối 87, lỗi 0
+  [ĐẠT] app dn | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 3 giây
+  [ĐẠT] app dn | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app hcm | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 1 giây
+  [ĐẠT] app hcm | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app hn | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 1 giây
+  [ĐẠT] app hn | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app | màn Tra tin tập kiểm tra cuối | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app | màn Giới hạn | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app dn | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 2 giây
+  [ĐẠT] app dn | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app hcm | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 2 giây
+  [ĐẠT] app hcm | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app hn | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 1 giây
+  [ĐẠT] app hn | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app | màn Tra tin tập kiểm tra cuối | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app | màn Giới hạn | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app dn | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 3 giây
+  [ĐẠT] app dn | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app hcm | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 2 giây
+  [ĐẠT] app hcm | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app hn | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 1 giây
+  [ĐẠT] app hn | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app | màn Tra tin tập kiểm tra cuối | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app | màn Giới hạn | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app dn | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 2 giây
+  [ĐẠT] app dn | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app hcm | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 1 giây
+  [ĐẠT] app hcm | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app hn | màn Định giá một tin (bấm Định giá) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi | 1 giây
+  [ĐẠT] app hn | màn Độ tin cậy theo phường | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app | màn Tra tin tập kiểm tra cuối | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+  [ĐẠT] app | màn Giới hạn | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng 0 lỗi
+
+===== 2026-12-02 15:22:19 | kiểm khớp PoC, chạy tay, chế độ nhe =====
+Nạp poc/data: md5 file, md5 đoạn mã lấy nguyên văn, phiên bản sklearn/lightgbm đều khớp MANIFEST_POC.csv
+  50 tin: {'loai': {'Đất': 18, 'Nhà': 18, 'Biệt thự/Nhà liền kề': 9, 'Shophouse': 5}, 'chi_biet_phuong': 19, 'thieu_mat_tien': 13}
+  [ĐẠT] K1 | mô hình từ file × ma trận đã lưu | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6
+  [ĐẠT] K2 | đặc trưng bảng: frontage_width (hợp nhất) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | nguồn của frontage_width | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | đặc trưng bảng: road_width (hợp nhất) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | nguồn của road_width | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | đặc trưng bảng: floor_count (hợp nhất) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | nguồn của floor_count | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | đặc trưng bảng: bedroom_count (hợp nhất) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | nguồn của bedroom_count | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | đặc trưng bảng: bathroom_count (hợp nhất) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | nguồn của bathroom_count | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | cờ co_kiet | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_mat_tien | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_lo_goc | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_2_mat_tien | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_cap4 | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_so | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_oto | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_kinh_doanh | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_gan_bien | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_noi_that | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_dang_thue | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_khu_do_thi | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_can_gap | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cờ co_toa_can_ho | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cột ln_area (như load_p1) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cột la_dat (như load_p1) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cột mt_tren_can_dt (như load_p1) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cột ln_road (như load_p1) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cột thang_idx (như load_p1) | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | cột loai | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | cột huong | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | định vị: số tin bị từ chối | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0
+  [ĐẠT] K2 | định vị: unit_id và mức vị trí | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | định vị: unit_cv | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng 0 tin khác
+  [ĐẠT] K2 | tọa độ x, y_utm | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | 53 cột OSM | n 51,511 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | mức giá khu vực te_quan (tập khóa) | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-9
+  [ĐẠT] K2 | mức giá khu vực te_phuong (tập khóa) | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-9
+  [ĐẠT] K2 | mức giá khu vực te_unit (tập khóa) | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-9
+  [ĐẠT] K2 | mức giá khu vực n_unit_train (tập khóa) | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-9
+  [ĐẠT] K2 | văn bản đã che (so chuỗi) | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chuỗi khác
+  [ĐẠT] K2 | txt_ridge | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-9 | kiểu float32
+  [ĐẠT] K2 | 15 cột điều chế dc_* | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng bằng nhau
+  [ĐẠT] K2 | PCA văn bản (vector đã lưu, theo lô) | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 | kiểu float32
+  [ĐẠT] K2 | ma trận 131 cột ráp theo lô | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6
+  [ĐẠT] K2 | dự đoán từ ma trận ráp theo lô | n 8,324 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6
+  [ĐẠT] K4 | bộ mã hóa học lại × bản đã lưu (tin CV) | n 2,000 | lệch lớn nhất 0.000e+00 | ngưỡng 0 | 2000 tin có đơn vị đã thấy
+    K0a nhóm cột 'Diện tích': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Loại hình': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Mặt tiền, hình dáng lô': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Đường trước nhà, kiệt/hẻm': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Số tầng, phòng, hiện trạng nhà': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Pháp lý': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Kinh doanh, cho thuê': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Cảnh quan, khu đô thị': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Tình trạng bán (gấp, chính chủ)': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Hướng nhà': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Thời gian đăng': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: tọa độ': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: tiện ích và môi trường xung quanh': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: mức giá khu vực': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Nội dung mô tả (văn bản)': lệch lớn nhất 0.000e+00
+  [ĐẠT] K0a | dự đoán một tin (vector đã lưu) | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt
+Tổng: 49/49 mục đạt.

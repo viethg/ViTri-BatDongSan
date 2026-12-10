@@ -1,0 +1,92 @@
+{
+ "tong": "xong",
+ "pid": 18800,
+ "lenh_chay_lai": [
+  "src/geo/h_chay.py"
+ ],
+ "bat_dau": "2026-12-06 02:07:42",
+ "buoc": {
+  "H2a": {
+   "trang_thai": "xong",
+   "bat_dau": "2026-12-06 02:07:42",
+   "lan": 1,
+   "loi": null,
+   "pid_con": 21500,
+   "ket_thuc": "2026-12-06 02:11:16"
+  },
+  "H2_S1": {
+   "trang_thai": "xong",
+   "bat_dau": "2026-12-06 02:11:16",
+   "lan": 1,
+   "loi": null,
+   "pid_con": 19720,
+   "ket_thuc": "2026-12-06 03:22:10"
+  },
+  "H2_S2": {
+   "trang_thai": "xong",
+   "bat_dau": "2026-12-06 03:22:11",
+   "lan": 1,
+   "loi": null,
+   "pid_con": 1148,
+   "ket_thuc": "2026-12-06 04:32:08"
+  },
+  "H1_chinh_s43": {
+   "trang_thai": "xong",
+   "bat_dau": "2026-12-06 04:32:08",
+   "lan": 1,
+   "loi": null,
+   "pid_con": 12960,
+   "ket_thuc": "2026-12-06 04:37:40"
+  },
+  "H1_chinh_s44": {
+   "trang_thai": "xong",
+   "bat_dau": "2026-12-06 04:37:40",
+   "lan": 1,
+   "loi": null,
+   "pid_con": 21288,
+   "ket_thuc": "2026-12-06 04:43:10"
+  },
+  "H1_phu_s43": {
+   "trang_thai": "xong",
+   "bat_dau": "2026-12-06 04:43:10",
+   "lan": 1,
+   "loi": null,
+   "pid_con": 20924,
+   "ket_thuc": "2026-12-06 05:04:53"
+  },
+  "H1_phu_s44": {
+   "trang_thai": "xong",
+   "bat_dau": "2026-12-06 05:04:53",
+   "lan": 1,
+   "loi": null,
+   "pid_con": 2660,
+   "ket_thuc": "2026-12-06 05:26:23"
+  },
+  "H1_dg_s43": {
+   "trang_thai": "xong",
+   "bat_dau": "2026-12-06 05:26:23",
+   "lan": 1,
+   "loi": null,
+   "pid_con": 10128,
+   "ket_thuc": "2026-12-06 05:26:33"
+  },
+  "H1_dg_s44": {
+   "trang_thai": "xong",
+   "bat_dau": "2026-12-06 05:26:33",
+   "lan": 1,
+   "loi": null,
+   "pid_con": 21396,
+   "ket_thuc": "2026-12-06 05:26:43"
+  },
+  "H9": {
+   "trang_thai": "xong",
+   "bat_dau": "2026-12-06 05:26:43",
+   "lan": 1,
+   "loi": null,
+   "pid_con": 16220,
+   "ket_thuc": "2026-12-06 05:26:58"
+  }
+ },
+ "cap_nhat": "2026-12-06 05:26:58",
+ "buoc_loi": []
+}

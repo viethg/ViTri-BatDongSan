@@ -1,0 +1,17 @@
+﻿muc,noi_dung,dat,ghi_chu
+dn một tin,"khoang_90 = exp(y + q), giá đoán trong khoảng",True,"giá 79.8, khoảng 54.9–119.3 triệu/m²; lệch 0.0e+00"
+hcm hằng số,khoang.json (md5 khớp MANIFEST khi nạp) = khoang_tp.csv,True,q -0.4585/+0.4531
+hcm một tin,"khoang_90 = exp(y + q), giá đoán trong khoảng",True,"giá 154.7, khoảng 97.8–243.4 triệu/m²; lệch 0.0e+00"
+hn hằng số,khoang.json (md5 khớp MANIFEST khi nạp) = khoang_tp.csv,True,q -0.4165/+0.4241
+hn một tin,"khoang_90 = exp(y + q), giá đoán trong khoảng",True,"giá 36.3, khoảng 23.9–55.4 triệu/m²; lệch 0.0e+00"
+app dn,màn Định giá một tin (bấm Định giá),True,2 giây
+app dn,màn Độ tin cậy theo phường,True,
+app hcm,màn Định giá một tin (bấm Định giá),True,1 giây
+app hcm,màn Độ tin cậy theo phường,True,
+app hn,màn Định giá một tin (bấm Định giá),True,1 giây
+app hn,màn Độ tin cậy theo phường,True,
+app,màn Tra tin tập kiểm tra cuối,True,
+app,màn Giới hạn,True,
+app dn khoảng,màn Định giá hiện khoảng 90% và câu giải thích,True,"48,2 – 104,8 triệu | Khoảng 90%: giá rao của khoảng 9/10 tin tương tự nằm trong khoảng này (đã kiểm trên tin mô hình chưa từng thấy)."
+app hcm khoảng,màn Định giá hiện khoảng 90% và câu giải thích,True,"106,4 – 264,7 triệu | Khoảng 90%: giá rao của khoảng 9/10 tin tương tự nằm trong khoảng này (đã kiểm trên tin mô hình chưa từng thấy)."
+app hn khoảng,màn Định giá hiện khoảng 90% và câu giải thích,True,"21,1 – 49,0 triệu | Khoảng 90%: giá rao của khoảng 9/10 tin tương tự nằm trong khoảng này (đã kiểm trên tin mô hình chưa từng thấy)."

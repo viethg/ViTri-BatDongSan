@@ -1,0 +1,28 @@
+{
+ "c1_giu": false,
+ "c2_giu": false,
+ "nen_c3": "c0",
+ "te_on": false,
+ "xy_on": false,
+ "c3_giu": true,
+ "nen_c4": "c3",
+ "c4_giu": false,
+ "c4_cau_hinh": "v6_thu_23",
+ "c4_params": {
+  "n_estimators": 1000,
+  "learning_rate": 0.02,
+  "num_leaves": 31,
+  "min_child_samples": 10,
+  "subsample": 1.0,
+  "subsample_freq": 1,
+  "colsample_bytree": 0.5,
+  "reg_lambda": 10.0,
+  "random_state": 42,
+  "n_jobs": 8,
+  "verbose": -1
+ },
+ "nen_c5": "c3",
+ "c5_giu": false,
+ "c5_gia_dR2": -0.016887589504783196,
+ "bac_cuoi": "c3"
+}

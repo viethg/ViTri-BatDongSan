@@ -1,0 +1,17 @@
+﻿stt,id,tang_so,tang_nhom,view,can_goc,loai_can,noi_that,so_hong,nguoi_dang,uu_dai,chiet_khau_pct,loai_hinh,tinh_trang,nam_ban_giao,ghi_chu,trang_thai
+1,v2470710,,khong_ro,khong_ro,co,thuong,khong_ro,khong_ro,ban_lai,khong,,condotel_50nam,khong_ro,,,du_sao
+2,v664613,,khong_ro,khong_ro,khong_ro,thuong,khong_ro,khong_ro,ban_lai,khong,,thuong_mai,khong_ro,,"loại hình và loại căn đều có nhãn mặc định, tôi không biết phân biệt giữa mặc định và khong_ro kiểu gì, nên tôi để hết là mặc định",du_sao
+3,v2582103,,khong_ro,khong_ro,khong_ro,thuong,khong_ro,co_so,khong_ro,khong,,thuong_mai,khong_ro,,,du_sao
+4,v2627332,,khong_ro,noi_khu,khong_ro,thuong,co_ban,khong_ro,khong_ro,khong,,thuong_mai,khong_ro,,"ca khó: có chữ ""nhà đầu tư"" nhưng ko rõ là chủ đầu tư rao hay bán lại chính chủ. tôi để không rõ.",du_sao
+5,v3478692,9,khong_ro,khong_ro,khong_ro,penthouse,khong_ro,co_so,khong_ro,khong,,thuong_mai,khong_ro,,,du_sao
+6,v1193531,,khong_ro,khong_ro,khong_ro,penthouse,khong_ro,khong_ro,ban_lai,khong,,thuong_mai,khong_ro,,,du_sao
+7,v2312083,,thap,noi_khu,,thuong,khong_ro,khong_ro,chu_dau_tu,khong,,thuong_mai,khong_ro,,"tin khó: đây là tổ hợp nhiều tin đăng, tôi không biết điền kiểu gì. nên skip",bo_qua
+8,v1271004,,khong_ro,khong_ro,khong_ro,thuong,day_du,khong_ro,khong_ro,co,,thuong_mai,khong_ro,,,du_sao
+9,v2475040,,khong_ro,khong_ro,khong_ro,thuong,co_ban,khong_ro,chu_dau_tu,co,8,thuong_mai,khong_ro,,,du_sao
+10,v3232578,,trung,noi_khu,khong_ro,thuong,day_du,co_so,khong_ro,khong,,thuong_mai,khong_ro,,,du_sao
+11,v2935446,,,,,thuong,khong_ro,khong_ro,,khong,,thuong_mai,khong_ro,,"đây là tin tổng hợp, tôi skip",bo_qua
+12,v2625492,,khong_ro,khong_ro,khong_ro,thuong,khong_ro,khong_ro,ban_lai,khong,5,thuong_mai,khong_ro,,,du_sao
+13,v770069,,khong_ro,khong_ro,khong_ro,thuong,khong_ro,co_so,khong_ro,khong,,thuong_mai,khong_ro,,,du_sao
+14,v550081,,khong_ro,khong_ro,khong_ro,thuong,khong_ro,co_so,khong_ro,khong,,thuong_mai,khong_ro,,,du_sao
+15,v3158770,,khong_ro,khong_ro,co,thuong,khong_ro,khong_ro,ban_lai,khong,,thuong_mai,khong_ro,,,du_sao
+16,v3167328,,khong_ro,khong_ro,co,thuong,co_ban,khong_ro,khong_ro,khong,,thuong_mai,khong_ro,,,du_sao

@@ -1,0 +1,5 @@
+
+===== hb0 trích PBF 2026-12-09 14:47:17 =====
+Lượt 1 xong (121 s; RSS 0.16 GB): 28,920 way; theo loại: aeroway {'runway': 9, 'aerodrome': 5}, highway {'tertiary': 7280, 'secondary': 5571, 'primary': 5456, 'trunk': 3444, 'primary_link': 1567, 'construction': 1299, 'trunk_link': 1104, 'secondary_link': 887, 'motorway': 727, 'tertiary_link': 546, 'motorway_link': 390, 'proposed': 201}, railway {'rail': 293, 'proposed': 69, 'subway': 55, 'construction': 13, 'light_rail': 2, 'monorail': 1, 'narrow_gauge': 1}
+Quan hệ aerodrome toàn quốc: 2; có IATA DAD/SGN: []
+đã ghi data/interim/geo_hb/hb0_way.parquet (28,920 way, 121 s)

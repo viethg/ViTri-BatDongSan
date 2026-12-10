@@ -1,0 +1,20 @@
+Tái lập c3 của V13: MdAPE 13.3101% (V13 13.3101%), R² khớp. 1,865 tin tập khóa; học trên 9,549 tin phần CV rõ phân khu.
+
+Theo phân khu (c3; < 30 tin chỉ báo n):
+ma_phan_khu ma_dai_do_thi        tinh   n  dai_do_thi_da_thay  so_tin_hoc_cung_dai_do_thi  so_tin_chua_ro_cung_dai_do_thi_phan_cv  MdAPE   MdPE  PPE10
+       PK12           ĐT2 Hồ Chí Minh 389                True                        2726                                     740  17.31 -17.10  21.34
+       PK26           ĐT5      Hà Nội 379               False                           0                                     634  14.23 -13.91  29.29
+       PK20           ĐT3      Hà Nội 244                True                        1951                                     866   8.08  -7.19  61.07
+       PK36          ĐT11      Hà Nội 230               False                           0                                       0  12.23  -0.89  43.04
+        PK6           ĐT1      Hà Nội 223                True                        2758                                    1691   8.14   7.14  62.33
+       PK21           ĐT3      Hà Nội 170                True                        1951                                     866   9.97  -7.79  50.00
+       PK24           ĐT4 Hồ Chí Minh 114               False                           0                                    1282  60.03 -60.03   0.00
+       PK45          ĐT18 Hồ Chí Minh  55               False                           0                                       0  58.63  58.63   3.64
+       PK49          ĐT22      Hà Nội  41               False                           0                                       0  34.18  34.18  14.63
+       PK42          ĐT15      Hà Nội  17               False                           0                                     193    NaN    NaN    NaN
+       PK52          ĐT25      Hà Nội   2               False                           0                                       0    NaN    NaN    NaN
+       PK47          ĐT20      Hà Nội   1               False                           0                                       0    NaN    NaN    NaN
+
+Theo nhóm đại đô thị (c3):
+  đại đô thị đã thấy: n 1,026, 4 phân khu (PK12, PK20, PK21, PK6) | MdAPE 11.23% [8.08; 16.45] | MdPE -7.90% [-15.85; +7.14] | PPE10 44.4% [26.5; 62.3] | R² -0.0331 | phần trong tổng bình phương sai số 29.2%
+  đại đô thị chưa thấy: n 839, 8 phân khu (PK24, PK26, PK36, PK42, PK45, PK47, PK49, PK52) | MdAPE 17.24% [13.15; 57.41] | MdPE -10.71% [-53.43; +25.01] | PPE10 27.1% [4.1; 39.4] | R² -0.4726 | phần trong tổng bình phương sai số 70.8%

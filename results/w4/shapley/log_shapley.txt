@@ -1,0 +1,48 @@
+
+===== 2026-11-26 18:09 | A2 Shapley 4 dạng vị trí, CẤU HÌNH RẺ | điểm 390 | commit 6e8cea428ac801f6b94c9f08046ef6eed478ed26 =====
+L0 22 cột; tham số rẻ: n_estimators 400, learning_rate 0.05, num_leaves 63
+  fold_don_vi_s42 L0                 xong (12 giây)
+  fold_don_vi_s42 L0+K4              xong (34 giây)
+  fold_don_vi_s42 L0+K3              xong (57 giây)
+  fold_don_vi_s42 L0+K3+K4           xong (86 giây)
+  fold_don_vi_s42 L0+K2              xong (93 giây)
+  fold_don_vi_s42 L0+K2+K4           xong (114 giây)
+  fold_don_vi_s42 L0+K2+K3           xong (134 giây)
+  fold_don_vi_s42 L0+K2+K3+K4        xong (168 giây)
+  fold_don_vi_s42 L0+K1              xong (175 giây)
+  fold_don_vi_s42 L0+K1+K4           xong (193 giây)
+  fold_don_vi_s42 L0+K1+K3           xong (214 giây)
+  fold_don_vi_s42 L0+K1+K3+K4        xong (253 giây)
+  fold_don_vi_s42 L0+K1+K2           xong (260 giây)
+  fold_don_vi_s42 L0+K1+K2+K4        xong (282 giây)
+  fold_don_vi_s42 L0+K1+K2+K3        xong (303 giây)
+  fold_don_vi_s42 L0+K1+K2+K3+K4     xong (336 giây)
+  KIỂM fold_don_vi_s42: L0 rẻ R² 0.4511 (2a đủ chuẩn 0.4452); K5 − L0 rẻ +0.3873 (2a đủ chuẩn +0.3894) → cùng chiều
+  fold_don_vi_s42: tổng vị trí v(K1234) +0.3848; phần trùng +1.0844 [+1.0245; +1.1481]
+    K1 mức giá khu vực : đứng riêng +0.3424 | Shapley +0.0882 [+0.0826; +0.0948] | 22.9% [21.9; 24.0] tổng vị trí
+    K2 tọa độ          : đứng riêng +0.3759 | Shapley +0.0969 [+0.0917; +0.1025] | 25.2% [24.7; 25.8] tổng vị trí
+    K3 OSM (53 cột)    : đứng riêng +0.3799 | Shapley +0.1045 [+0.0958; +0.1128] | 27.2% [25.7; 28.3] tổng vị trí
+    K4 ảnh (55 cột)    : đứng riêng +0.3710 | Shapley +0.0952 [+0.0894; +0.1015] | 24.7% [24.2; 25.3] tổng vị trí
+  fold_phuong L0                 xong (12 giây)
+  fold_phuong L0+K4              xong (31 giây)
+  fold_phuong L0+K3              xong (47 giây)
+  fold_phuong L0+K3+K4           xong (73 giây)
+  fold_phuong L0+K2              xong (80 giây)
+  fold_phuong L0+K2+K4           xong (97 giây)
+  fold_phuong L0+K2+K3           xong (118 giây)
+  fold_phuong L0+K2+K3+K4        xong (151 giây)
+  fold_phuong L0+K1              xong (156 giây)
+  fold_phuong L0+K1+K4           xong (174 giây)
+  fold_phuong L0+K1+K3           xong (189 giây)
+  fold_phuong L0+K1+K3+K4        xong (216 giây)
+  fold_phuong L0+K1+K2           xong (222 giây)
+  fold_phuong L0+K1+K2+K4        xong (241 giây)
+  fold_phuong L0+K1+K2+K3        xong (257 giây)
+  fold_phuong L0+K1+K2+K3+K4     xong (284 giây)
+  KIỂM fold_phuong: L0 rẻ R² 0.3873 (2a đủ chuẩn 0.3875); K5 − L0 rẻ +0.4142 (2a đủ chuẩn +0.4137) → cùng chiều
+  fold_phuong: tổng vị trí v(K1234) +0.4109; phần trùng +0.6105 [+0.4250; +0.9119]
+    K1 mức giá khu vực : đứng riêng -0.0497 | Shapley -0.0035 [-0.0854; +0.0980] | -0.8% [-18.9; 25.3] tổng vị trí
+    K2 tọa độ          : đứng riêng +0.3448 | Shapley +0.1266 [+0.0873; +0.1668] | 30.8% [21.1; 37.5] tổng vị trí
+    K3 OSM (53 cột)    : đứng riêng +0.3952 | Shapley +0.1758 [+0.1110; +0.2392] | 42.8% [30.2; 52.0] tổng vị trí
+    K4 ảnh (55 cột)    : đứng riêng +0.3311 | Shapley +0.1121 [+0.0490; +0.1564] | 27.3% [13.5; 34.4] tổng vị trí
+Kết thúc 18:20 (CẤU HÌNH RẺ; phép mô tả)

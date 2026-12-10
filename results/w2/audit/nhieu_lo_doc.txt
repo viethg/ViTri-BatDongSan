@@ -1,0 +1,72 @@
+
+[L01] 3 tin | Thanh Tịnh / Hòa Minh | 12.5 tỷ | 160 m² | mặt tiền [5.25, 8.0, 8.2] | tầng [] | loại {'Đất': 3} | cờ: mt 
+   - Đất | mt 5.25 | tầng nan | 2025-09-17 | Chính chủ cần bán gấp đất 2 mặt tiền Thanh Tịnh, gần bến xe, gần biển Hoà Minh,  || Cần bán đất 2 mặt tiền Thanh Tịnh và Nguyễn Đỗ Cung đang cho thuê kho dòng tiền 10 tr. Gần biển Nguyễn Tất Thà
+   - Đất | mt 8.2 | tầng nan | 2026-02-27 | Lô góc 2 mặt tiền đường 10m5 Thanh Tịnh và Nguyễn Đỗ Cung . Hoà Minh - Diện tích || Lô góc 2 mặt tiền đường 10m5 Thanh Tịnh và Nguyễn Đỗ Cung . Hoà Minh - Diện tích 160m2 ngang 8m2 , Zá 12,5T
+   - Đất | mt 8.0 | tầng nan | 2026-03-03 | Góc 2 mặt tiền đường 10m5 Thanh Tịnh Và Nguyễn Đổ Cung cạnh Nam Trân, Bến Xe. S= || Góc 2 mặt tiền đường 10m5 Thanh Tịnh Và Nguyễn Đổ Cung cạnh Nam Trân, Bến Xe. S= 160m2 (8x21) Giá: 12.5 tỷ -Sổ
+
+[L02] 13 tin | Chương Dương / Mỹ An | 75 tỷ | 300 m² | mặt tiền [6.0, 15.0] | tầng [] | loại {'Đất': 13} | cờ: mt 
+   - Đất | mt 6.0 | tầng nan | 2025-06-22 | Bán đất: góc hai mặt tiền đường Chương Dương view Pháo Hoa. Diện tích 300m. Ngan || LÔ GÓC DUY NHẤT: mặt tiền đường Chương Dương. Với diện tích 300m được chào bán. - VỊ TRÍ: phố Chương Dương là 
+   - Đất | mt 15.0 | tầng nan | 2025-07-01 | Bán gấp 300m Góc 2MT trục đường Chương Dương - Vị trí rất đẹp sát Cầu Trần Thị L || Góc 2MT trục đường Chương Dương - Vị trí rất đẹp sát dự án Sun Cosmo - View Pháo Hoa - 300m2 - DT đất: 300m² (
+   - Đất | mt 15.0 | tầng nan | 2025-07-01 | Bán gấp 300m Góc 2MT trục đường Chương Dương - Vị trí rất đẹp sát Cầu Trần Thị L || Góc 2MT trục đường Chương Dương - Vị trí rất đẹp sát dự án Sun Cosmo - View Pháo Hoa - 300m2 - DT đất: 300m² (
+   - Đất | mt 15.0 | tầng nan | 2025-07-01 | BÁN LÔ GÓC: diện tích 300m, mặt tiền Chương Dương. View pháo hoa, trực diện Sông || BA LÔ LIỀN KỀ: duy nhất được chào bán tại đường Chương Dương. - Với diện tích 300m. Chiều ngang lên đến 15m. -
+   - Đất | mt nan | tầng nan | 2025-07-02 | Chuyển nhượng 3 lô liền kề 2 mặt tiền đường Chương Dương, Ngũ Hành Sơn || Chuyển nhượng 3 lô liền kề 2 mặt tiền đường Chương Dương, Ngũ Hành Sơn. Tài sản đắt giá vị trí không thể đẹp h
+   - Đất | mt 15.0 | tầng nan | 2025-07-06 | Bán 3 lô liền kề bên hông kẹp lối đi bộ 10m mặt tiền đường Chương Dương, view sô || Chủ cần tiền, bán nhanh 3 lô liền kề bên hông kẹp lối đi bộ 10m, đất mặt tiền view sông Hàn, đường Chương Dươn
+
+[L03] 6 tin | Lê Mạnh Trinh / Phước Mỹ | 21.2 tỷ | 100 m² | mặt tiền [5.0] | tầng [5.0, 6.0] | loại {'Nhà': 6} | cờ: tầng 
+   - Nhà | mt 5.0 | tầng 6.0 | 2026-01-13 | 1 căn duy nhất biển Mỹ Khê MP Lê Mạnh Trinh 8m lề 5m cắt lỗ 6T 12PN full NTCC 10 || Rẻ nhất khu biển Mỹ Khê | cắt lỗ khách sạn MT Lê Mạnh Trinh. Sơn Trà cách biển chỉ 300m. Trung tâm du lịch biể
+   - Nhà | mt 5.0 | tầng 6.0 | 2026-01-13 | Rẻ nhất biển Mỹ Khê cắt lỗ 6T 12PN full NT 100m2 MT5 MPLê Mạnh Trinh rộng 8m lề  || Bán khách sạn mặt tiền Lê Mạnh Trinh, Sơn Trà | cách biển 300m. Diện tích: 100m2 (5m x 20m). Kết cấu: 6 tầng 1
+   - Nhà | mt 5.0 | tầng 5.0 | 2026-01-13 | Bán khách sạn mặt tiền Lê Mạnh Trinh - Sơn Trà | cách biển 300m || Bán khách sạn mặt tiền Lê Mạnh Trinh, Sơn Trà | cách biển 300m. - Diện tích: 100m2 (5m x 20m). - Kết cấu: 5 tầ
+   - Nhà | mt 5.0 | tầng 5.0 | 2026-03-19 | Bán gấp căn hộ 11 phòng, Lê Mạnh Trinh, Sơn Trà, diện tích 100m2 - 5 tầng thang  || - Bán gấp căn hộ 11 phòng, Lê Mạnh Trinh, Sơn Trà, diện tích 100m - 5 tầng thang máy - ngang 5m. Liên hệ sơn -
+   - Nhà | mt 5.0 | tầng nan | 2026-03-22 | Bán gấp căn hộ 11 phòng, Lê Mạnh Trinh, Sơn Trà, diện tích 100m2 - 5 tầng thang  || - Bán gấp căn hộ 11 phòng, Lê Mạnh Trinh, Sơn Trà, diện tích 100m - 5 tầng thang máy - ngang 5m. Liên hệ sơn [
+   - Nhà | mt 5.0 | tầng nan | 2026-03-22 | SIÊU PHẨM KHÁCH SẠN VIEW BIỂN MỸ KHÊ! Thiết kế 5 tầng đường Lê Mạnh Trinh view c || KHÁCH SẠN MT LÊ MẠNH TRINH SƠN TRÀ | CÁCH BIỂN 300M Cơ hội sở hữu tài sản dòng tiền ổn định ngay trung tâm du 
+
+[L04] 13 tin | Trần Quốc Hoàn / Hòa Hải | 30 tỷ | 225 m² | mặt tiền [10.0, 15.0] | tầng [] | loại {'Đất': 13} | cờ: mt 
+   - Đất | mt 10.0 | tầng nan | 2025-08-30 | Cần bán 1 cặp đất đường Trần Quốc Hoàn vị trí đẹp ngay bãi tắm thuộc Ngũ hành sơ || Hàng chính chủ chào bán 1 cặp đất đường Trần Quốc Hoàn vị trí đẹp nằm gần biển thuộc Ngũ Hành Sơn, Tp Đà nẵng.
+   - Đất | mt 10.0 | tầng nan | 2025-09-01 | Cặp trần quốc hoàn 225 m2 hướng đông nam duy nhất tại khu sơn thủy || LIÊN HỆ SƠN [phone_number] ĐỂ GIAO DỊCH Cặp Trần Quốc Hoàn - trục chính thông bãi tắm Sơn thủy - Dt 225 m2 nga
+   - Đất | mt 10.0 | tầng nan | 2025-09-01 | CẶP TRẦN QUỐC HOàn 225 m2 hướng Đông Nam duy nhất tại khu sơn thủy || Liên hệ sơn để giao dịch. Cặp Trần Quốc Hoàn. - Trục chính thông bãi tắm Sơn thủy. - DT 225 m2 ngang 10m, hướn
+   - Đất | mt 10.0 | tầng nan | 2025-09-04 | Bán cặp Trần Quốc Hoàn, thông bãi tắm Sơn Thuỷ, Ngũ Hành Sơn. 225m2 giá 30tỷ. LH || Bán đất đường Trần Quốc Hoàn, trục thông bãi tắm Sơn Thuỷ, Hoà Hải, Ngũ Hành Sơn, Đà Nẵng. [phone_number] - Vị
+   - Đất | mt 10.0 | tầng nan | 2025-09-04 | Bán cặp Trần Quốc Hoàn, thông bãi tắm Sơn Thuỷ, Ngũ Hành Sơn. 225m2 giá 30 tỷ. L || Bán đất đường Trần Quốc Hoàn, trục thông bãi tắm Sơn Thuỷ, Hoà Hải, Ngũ Hành Sơn, Đà Nẵng. - Vị trí: Trục 15m 
+   - Đất | mt 10.0 | tầng nan | 2025-09-07 | Bán cặp đất đường Trần Quốc Hoàn vị trí đẹp, Ngũ Hành Sơn, Tp Đà Nẵng || Hàng chính chủ chào bán 1 cặp đất đường Trần Quốc Hoàn vị trí đẹp nằm gần biển thuộc Ngũ Hành Sơn, Tp Đà nẵng.
+
+[L05] 34 tin | Phạm Vấn / Phước Mỹ | 18.5 tỷ | 95 m² | mặt tiền [5.0, 5.5, 21.0, 21.7] | tầng [] | loại {'Đất': 34} | cờ: mt 
+   - Đất | mt 5.5 | tầng nan | 2025-09-09 | Bán đất 2 mặt tiền đường 7m5 Phạm Vấn và Phước Truong 7 - Diện tích 95m2 gần biể || bán đất 2 mặt tiền đường 7m5 Phạm Vấn - Diện tích: 95m² - ngang 5m5 Vị trí lô góc 2MT gần biển gần chợ gần trư
+   - Đất | mt 21.0 | tầng nan | 2025-09-10 | Chính chủ cần bán lô góc mặt tiền Phạm Vấn và Phước Trường 7, Phước Mỹ, Sơn Trà || " Miễn tiếp bên đăng tin nhé ". Cần bán: Lô góc Phạm Vấn giao Phước Trường 7, Sơn Trà, Đà Nẵng. Mô tả: + Diện 
+   - Đất | mt nan | tầng nan | 2025-09-10 | Chào bán lô góc 2 mặt tiền đường 7m5 Phạm Vấn - Phù hợp xây căn hộ KS cho thuê,  || Chào bán lô góc 2 mặt tiền đường 7m5 Phạm Vấn. Vị trí phù hợp xây căn hộ, khách sạn cho thuê, cách biển 400m. 
+   - Đất | mt 5.5 | tầng nan | 2025-09-11 | Bán đất 2 mặt tiền đường 7m5 Phạm Vấn và Phước Truong 7 - Diện tích 95m2 gần biể || bán đất 2 mặt tiền đường 7m5 Phạm Vấn - Diện tích: 95m² - ngang 5m5 Vị trí lô góc 2MT gần biển gần chợ gần trư
+   - Đất | mt nan | tầng nan | 2025-09-11 | Chính chủ cần bán lô góc mặt tiền phạm vấn và phước trường 7, phước mỹ, sơn trà || " MIỄN TIẾP BÊN ĐĂNG TIN NHÉ " cần bán: Lô góc Phạm Vấn giao Phước Trường 7, Sơn Trà, Đà Nẵng. Mô tả: + Diện t
+   - Đất | mt nan | tầng nan | 2025-09-11 | Chào bán lô góc 2 mặt tiền Đường 7m5 PHẠM VẤN - Phù hợp xây căn hộ KS cho thuê,  || Chào bán lô góc 2 mặt tiền Đường 7m5 PHẠM VẤN ..Vị trí phù hợp xây căn hộ , khách sạn cho thuê , cách biển 400
+
+[L06] 7 tin | Bùi Công Trừng / Hòa Xuân | 8.5 tỷ | 100 m² | mặt tiền [5.0] | tầng [3.0, 4.0] | loại {'Nhà': 7} | cờ: tầng 
+   - Nhà | mt nan | tầng 4.0 | 2025-12-10 | CẦN BÁN NHÀ 4 TẦNG ĐƯỜNG BÙI CÔNG TRỪNG ( 4PN , 4WC ) ĐỐI DIỆN CÔNG VIÊN . || CHÀO BÁN NHÀ 4 TẦNG ĐƯỜNG BÙI CÔNG TRỪNG - HOÀ XUÂN . - vị trí : nằm gần Sông thoáng mát . - đối diện Công Viê
+   - Nhà | mt nan | tầng nan | 2025-12-11 | Cần bán nhà 4 tầng đường bùi công trừng ( 4pn , 4wc ) đối diện công viên . || CHÀO BÁN NHÀ 4 TẦNG ĐƯỜNG BÙI CÔNG TRỪNG - HOÀ XUÂN . - vị trí : nằm gần Sông thoáng mát . - đối diện Công Viê
+   - Nhà | mt nan | tầng 4.0 | 2026-02-05 | Siêu phẩm 4 tầng Bùi Công Trừng - view công viên - Hòa Xuân - Cẩm Lệ || Siêu phẩm 4 tầng Bùi Công Trừng - view công viên - Hòa Xuân - Cẩm Lệ. Mô tả: - Nhà 4 tầng kiên cố, hiện đại, d
+   - Nhà | mt nan | tầng nan | 2026-02-08 | Siêu phẩm 4 tầng Bùi Công Trừng - view công viên - Hòa Xuân - Cẩm Lệ || Siêu phẩm 4 tầng Bùi Công Trừng - view công viên - Hòa Xuân - Cẩm Lệ. Mô tả: - Nhà 4 tầng kiên cố, hiện đại, d
+   - Nhà | mt nan | tầng nan | 2026-02-13 | Nhà 4T kiên cố đối diện công viên Hoà Xuân - Đà Nẵng || Chuyển nhượng nhà 4T - Đối diện công viên. - Vị trí: Đường Bùi Công Trừng - Hoà Xuân - ĐN. - DT: 5x20m, hướng:
+   - Nhà | mt 5.0 | tầng 3.0 | 2026-03-04 | Nhà riêng đẹp tại Bùi Công Trừng, giá tốt 8,5 tỷ, 100m2, 3PN, 2WC || Nhà riêng Đường Bùi Công Trừng, Phường Hòa Xuân, Đà Nẵng, trước đây Quận Cẩm Lệ, Đà Nẵng đang chờ đón chủ mới 
+
+[L07] 3 tin | An Đồn / An Hải Bắc | 48 tỷ | 251 m² | mặt tiền [7.0, 10.0] | tầng [] | loại {'Đất': 3} | cờ: mt 
+   - Đất | mt 7.0 | tầng nan | 2025-08-23 | Bán lô góc vị trí siêu hiếm tại Đà Nẵng. Cận biển - cận sông - trung tâm thành p || Lô góc đẹp vị trí hiếm cơ hội đầu tư siêu hot. An Đồn 6 giao Lê Văn Quý Sơn Trà, Đà Nẵng. Lô góc 2 mặt tiền si
+   - Đất | mt 10.0 | tầng nan | 2025-09-16 | Bán nhanh 251m2 góc đường An Đồn 6 và Lê Văn Quý, Sơn Trà. Sát biển Phạm Văn Đồn || Bán đất góc 2mt Lê Văn Quý và An Đồn 6, Sơn Trà, Đà Nẵng - DT: 251 (ngang 10m) - Pháp lý: Sổ đỏ sẵn sàn giao d
+   - Đất | mt 10.0 | tầng nan | 2025-09-22 | Lô góc 2 mặt tiền VIP đường Lê Văn Quý - An Đồn 6, 251m2 ngang 10m, xây dựng cao || BÁN NHÀ GÓC 2 MẶT TIỀN - NGAY BIỂN PHẠM VĂN ĐỒNG - Góc Lê Văn Quý An Đồn 6, Sơn Trà, Đà Nẵng - Diện tích: 251m
+
+[L08] 4 tin | Cồn Dầu 2 / Hòa Xuân | 13.8 tỷ | 200 m² | mặt tiền [5.0, 10.0] | tầng [] | loại {'Đất': 4} | cờ: mt 
+   - Đất | mt 5.0 | tầng nan | 2025-10-08 | Cặp đất cực hiếm Cồn Dầu 16 sát sông, gần cầu Hòa Xuân || Cặp đất cực hiếm Cồn Dầu 16 sát sông, gần cầu Hòa Xuân. Diện tích 200m², hướng Đông Nam, dân trí cao. Giá chỉ 
+   - Đất | mt 10.0 | tầng nan | 2025-10-27 | Bán vài cặp đất khu hòa xuân , đà nẵng || BÁN VÀI CẶP ĐẤT ĐẸP KHU HÒA XUÂN CỒN DẦU, ĐÀ NẴNG Vị trí đẹp, hạ tầng hoàn thiện, dân cư đông đúc thích hợp an
+   - Đất | mt 10.0 | tầng nan | 2025-12-18 | Bán cặp đất đường cồn dầu 16 - sát sông - gần cầu hòa xuân || BÁN CẶP ĐẤT ĐƯỜNG CỒN DẦU 16 - SÁT SÔNG - GẦN CẦU HÒA XUÂN Block B1.135 - 02 lô liền kề, vị trí đẹp, khu dân c
+   - Đất | mt 10.0 | tầng nan | 2025-12-19 | Chính chủ, cần bán cặp đất đường Cồn Dầu 16 (Đông Nam, 200 m2) - Hoà Xuân || Cần bán 2 lô liền kề đường Cồn Dầu 16 (B1.135) - Hoà Xuân. - Vị trí: Nằm song song với đường Nguyễn Văn Thông 
+
+[L09] 20 tin | Lý Chính Thắng / Hòa Minh | 4.35 tỷ | 90 m² | mặt tiền [4.5, 5.0, 7.5] | tầng [] | loại {'Đất': 18, 'Nhà': 2} | cờ: mt 
+   - Đất | mt 4.5 | tầng nan | 2025-06-28 | Bán đất MT LÝ CHÍNH THẮNG hướng Đông Nam mát mẻ cả ngày || Bán đất MT Lý Chính Thắng-P. Hoà Minh. Dt 90m2 ( 4.5mx 20m) Đường 7m5 vĩa hè 4m Hướng Đông Nam mát mẻ cả ngày 
+   - Đất | mt 4.5 | tầng nan | 2025-06-28 | Một lô đất đường 7m5 cực kỳ đẹp mà khách hàng k nên bỏ qua || Một lô đất đẹp - Giá thì cực kỳ hợp lý Mt Lý Chính Thắng - Hoà Minh Dt 90m2 ( 4.5mx 20m) Đường 7m5 vĩa hè 4m H
+   - Đất | mt 4.5 | tầng nan | 2025-06-28 | Một lô đất đường 7m5 cực kỳ đẹp mà khách hàng k nên bỏ qua || Một lô đất đẹp - Giá thì cực kỳ hợp lý Mt Lý Chính Thắng - Hoà Minh Dt 90m2 ( 4.5mx 20m) Đường 7m5 vĩa hè 4m H
+   - Đất | mt 4.5 | tầng nan | 2025-06-28 | Bán đất MT LÝ CHÍNH THẮNG hướng Đông Nam mát mẻ cả ngày || Bán đất MT Lý Chính Thắng-P. Hoà Minh. Dt 90m2 ( 4.5mx 20m) Đường 7m5 vĩa hè 4m Hướng Đông Nam mát mẻ cả ngày 
+   - Đất | mt 5.0 | tầng nan | 2025-06-29 | Chào bán lô đất mặt tiền siêu đẹp -mặt tiền đường 7,5m lý chính thắng - hoà minh || CHÀO BÁN LÔ ĐẤT MẶT TIỀN SIÊU ĐẸP -MẶT TIỀN ĐƯỜNG 7,5m LÝ CHÍNH THẮNG - HOÀ MINH CHỈ 4 TỶ X Vị trí đắc địa: Lê
+   - Đất | mt 5.0 | tầng nan | 2025-06-29 | CHÀO BÁN LÔ ĐẤT MẶT TIỀN SIÊU ĐẸP -MẶT TIỀN ĐƯỜNG 7,5m LÝ CHÍNH THẮNG - HOÀ MINH || CHÀO BÁN LÔ ĐẤT MẶT TIỀN SIÊU ĐẸP -MẶT TIỀN ĐƯỜNG 7,5m LÝ CHÍNH THẮNG - HOÀ MINH CHỈ 4 TỶ X Vị trí đắc địa: Lê
+
+[L10] 12 tin | Nguyễn Đức An / Phước Mỹ | 34 tỷ | 200 m² | mặt tiền [10.0, 12.8, 13.0, 16.0] | tầng [] | loại {'Đất': 12} | cờ: mt 
+   - Đất | mt 13.0 | tầng nan | 2025-11-02 | Bán lô góc 2 mặt tiền cực đẹp đường Nguyễn Đức An, sát biển Võ Nguyên Giáp. || ***Bán lô góc 2 mặt tiền cực đẹp đường Nguyễn Đức An sát biển Võ Nguyên Giáp, vị trí đắc địa khu du lịch biển 
+   - Đất | mt 13.0 | tầng nan | 2025-11-02 | Bán lô góc 2 mặt tiền cực đẹp đường Nguyễn Đức An, sát biển Võ Nguyên Giáp. || ***Bán lô góc 2 mặt tiền cực đẹp đường Nguyễn Đức An sát biển Võ Nguyên Giáp, vị trí đắc địa khu du lịch biển 
+   - Đất | mt nan | tầng nan | 2025-11-03 | Bán lô góc 2 mặt tiền Nguyễn Đức An sát biển || **Bán lô góc 2 mặt tiền Nguyễn Đức An sát biển --------------------------- -Vị trí: trục thông Vương Thừa Vũ, 
+   - Đất | mt nan | tầng nan | 2025-11-03 | Bán lô góc 2 mặt tiền Nguyễn Đức An sát biển || **Bán lô góc 2 mặt tiền Nguyễn Đức An sát biển --------------------------- -Vị trí: trục thông Vương Thừa Vũ, 
+   - Đất | mt 16.0 | tầng nan | 2025-12-01 | Bán gấp đất tại 2 MẶT TIỀN Nguyễn Đức An, Phước Mỹ, Sơn Trà, Đà Nẵng, 34 tỷ, 200 || Nhanh tay sở hữu lô đất đắc địa tại đường Nguyễn Đức An, Phường Phước Mỹ, Sơn Trà, Đà Nẵng với diện tích 200m2
+   - Đất | mt 16.0 | tầng nan | 2026-01-04 | Bán gấp đất tại 2 mặt tiền Nguyễn Đức An, Phước Mỹ, Sơn Trà, Đà Nẵng, 34 tỷ, 200 || Nhanh tay sở hữu lô đất đắc địa tại đường Nguyễn Đức An, Phường Phước Mỹ, Sơn Trà, Đà Nẵng với diện tích 200m2

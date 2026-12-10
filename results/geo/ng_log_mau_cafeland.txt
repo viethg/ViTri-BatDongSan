@@ -1,0 +1,3 @@
+DN lien_ket 30 moi 30 co_toa 30
+HCM lien_ket 26 moi 26 co_toa 25
+HN lien_ket 30 moi 30 co_toa 30

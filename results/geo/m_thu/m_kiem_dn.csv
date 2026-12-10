@@ -1,0 +1,5 @@
+﻿dich,muc,gia_tri_m,gia_tri_k,nguong,lech,khop
+dn,A tập đủ lần 0 vs k_o met_H1,24.014026303421222,24.014026303421222,0.01,0.0,True
+dn,A tập đủ lần 1 vs k_o met_H1,24.160229196400508,24.160229196400508,0.01,0.0,True
+dn,"A tập chính, TB 2 lần rút vs k_duong_cong_n H1 n=200 (20 lần)",24.09521522692245,23.648510825926007,0.3,0.4467044009964418,False
+dn,(tham khảo) k_o met_H1 TB đúng 2 lần rút đầu vs k_duong_cong_n (20 lần),24.087127749910863,23.648510825926007,inf,0.4386169239848563,True

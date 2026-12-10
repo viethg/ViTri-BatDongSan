@@ -1,0 +1,130 @@
+====================================================================================================
+1a. CODE CHỌN TIN GIỮ LẠI (nguyên văn từ R2_phieu_du_lieu.ipynb)
+====================================================================================================
+-- hàm dedup (trong DEDUP_SRC):
+def dedup(d, strict=True, numeric_guard=False):
+    lab, _, _ = dedup_labels(d, strict, numeric_guard=numeric_guard)
+    d = d.assign(_grp=lab).sort_values("published_at", kind="stable", na_position="first")
+    return d.drop_duplicates("_grp", keep="last").drop(columns="_grp")   # giữ tin mới nhất mỗi nhóm
+-- ô gọi (bản dùng cho df_scope):
+strict2 = dedup(df_in, strict=True, numeric_guard=True)
+-- ô lưu:
+    df_scope = strict2.sort_index().reset_index(drop=True)
+    df_scope.to_parquet(ROOT / "df_scope.parquet")
+    df_scope_nodedup.to_parquet(ROOT / "df_scope_nodedup.parquet")
+
+Tái tạo quy tắc hiện tại trên df_scope_nodedup (98,920 tin): còn 50,537; df_scope.parquet có 50,537 tin; trùng khớp TỪNG Ô (DataFrame.equals): True
+→ Tin giữ lại là NGUYÊN MỘT DÒNG của df_scope_nodedup (drop_duplicates giữ dòng cuối sau khi sắp theo published_at); không có bước ghép cột từ nhiều dòng.
+Số dòng df_scope có dòng giống hệt (mọi cột) trong nodedup: 50,537/50,537
+Nhóm có ≥2 tin cùng published_at lớn nhất (tin giữ do thứ tự dòng quyết định): 0; tin published_at thiếu: 0
+Nối nodedup → danang_raw: 98,920/98,920 tin có id
+
+====================================================================================================
+1b. QUY TẮC HIỆN TẠI (A): phân bố cỡ nhóm
+====================================================================================================
+        số nhóm  số tin
+n                      
+1         26734   26734
+2         15638   31276
+3          3283    9849
+4–5        2915   12538
+6–10       1471   10680
+11–20       418    5653
+21–50        76    2078
+51–100        2     112
+>100          0       0
+Tổng: 50,537 nhóm (= số tin còn lại), 23,803 nhóm có ≥2 tin chứa 72,186 tin; nhóm lớn nhất 58 tin
+Nhóm có >1 loại hình: 1,277 nhóm, 6,615 tin
+Nhóm bắc cầu (≥2 cặp (giá, diện tích) khác nhau): 662 nhóm, 3,616 tin
+  trong đó vừa bắc cầu vừa trộn loại: 63 nhóm
+Cỡ 10 nhóm bắc cầu lớn nhất: 54 tin/2 cặp, 48 tin/3 cặp, 41 tin/3 cặp, 39 tin/2 cặp, 39 tin/2 cặp, 38 tin/2 cặp, 37 tin/4 cặp, 36 tin/2 cặp, 33 tin/2 cặp, 33 tin/3 cặp
+
+1c. Đã in: W2/audit/nhom_tron_loai_20.txt, W2/audit/nhom_bac_cau_10.txt (mọi tin của mỗi nhóm)
+
+====================================================================================================
+1d. SỐ TIN CÒN LẠI THEO 3 QUY TẮC (trên df_scope_nodedup, 98,920 tin)
+====================================================================================================
+A hiện tại: mô tả chuẩn hóa ≥50 ký tự HOẶC (đường, phường, giá, diện tích); đường kiểu số chỉ gộp theo mô tả
+   còn 50,537 | bỏ 48,383 | nhóm ≥2 tin 23,803 | lớn nhất 58 | trộn loại 1,277 | bắc cầu 662
+B như A, khóa thuộc tính thêm loại hình
+   còn 51,768 | bỏ 47,152 | nhóm ≥2 tin 23,954 | lớn nhất 58 | trộn loại 81 | bắc cầu 663
+C không bắc cầu: (mô tả chuẩn hóa VÀ giá, diện tích) HOẶC (đường, phường, giá, diện tích); đường kiểu số như A
+   còn 51,240 | bỏ 47,680 | nhóm ≥2 tin 23,709 | lớn nhất 58 | trộn loại 1,274 | bắc cầu 0
+Lưu ý: cả 3 quy tắc dùng cùng điều kiện đường kiểu số như A để so được với nhau.
+
+====================================================================================================
+4. eval_lib.record() và W2/eval/results.csv
+====================================================================================================
+def record(rows, path=ROOT / "W2/eval/results.csv"):
+    """CHỈ THÊM dòng vào bảng chung, không xóa/ghi đè dòng cũ (kể cả cùng mô_hình, kịch_bản).
+    Mỗi dòng mới có thời điểm chạy và phiên bản tab_features; dòng ghi trước 11/11/2026 để trống hai cột này.
+    Muốn lấy kết quả mới nhất: sắp theo thời_điểm_chạy rồi giữ dòng cuối mỗi (mô_hình, kịch_bản)."""
+    import datetime
+    new = pd.DataFrame(rows)
+    new["thời_điểm_chạy"] = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    new["phiên_bản_tab_features"] = tab_features_version()
+    if path.exists():
+        old = pd.read_csv(path)
+        new = pd.concat([old, new], ignore_index=True)
+    new.to_csv(path, index=False, encoding="utf-8-sig")
+
+results.csv: 40 dòng, 40 cặp (mô_hình, kịch_bản) khác nhau, dòng thuộc cặp trùng: 0; có cột thời_điểm_chạy: False
+mtime results.csv: 2026-11-08 19:01
+
+====================================================================================================
+5. DÒNG CHỌN CỤM BOOTSTRAP Ở TỪNG SCRIPT (nguyên văn, kèm số dòng)
+====================================================================================================
+-- W2/step_baseline.py
+     60: for s in SCHEMES:
+     68: bs = bootstrap_r2(y[mask], {k: v[mask] for k, v in P.items()}, b.unit_cv.values[mask], base="M2 + mức giá phường")
+     85: for s in ["fold_random", "fold_unit"]:
+     90: bs = bootstrap_r2(y, P, b.unit_cv.values, base="Đầy đủ")
+-- W2/step_osm_eval.py
+     60: for s in SCHEMES:
+     69: cl = (b.phuong if s == "fold_ward" else b.unit_cv).values[mask]        # phường chưa thấy: lấy lại mẫu theo phường
+     70: bs = bootstrap_r2(y[mask], {k: v[mask] for k, v in P.items()}, cl, base="M6 Đầy đủ: gốc + regex + vị trí")
+     98: for s in ["fold_unit", "fold_ward"]:
+    102: cl = (b.phuong if s == "fold_ward" else b.unit_cv).values
+    103: bs = bootstrap_r2(y, P, cl, base="M6")
+-- W2/step_sat_eval.py
+     68: for s in SCHEMES:
+     76: cl = (b.phuong if s == "fold_ward" else b.unit_cv).values[mask]
+     77: bs7 = bootstrap_r2(y[mask], {k: v[mask] for k, v in P.items()}, cl, base="M7 M6 + OSM").set_index("mô_hình")
+     78: bs6 = bootstrap_r2(y[mask], {k: v[mask] for k, v in P.items()}, cl, base="M6 Đầy đủ: gốc + regex + vị trí").set_index("mô_hình")
+     94: for s in ["fold_unit", "fold_ward"]:
+     97: cl = (b.phuong if s == "fold_ward" else b.unit_cv).values
+     98: bs = bootstrap_r2(y, {"M7": base, "hai_buoc": p}, cl, base="M7").set_index("mô_hình").loc["hai_buoc"]
+-- W2/step_summary.py
+     49: for s in SCHEMES:
+     64: cl = (b.phuong if s == "fold_ward" else b.unit_cv).values[mask]
+     65: bs = bootstrap_r2(y[mask], {k: v[mask] for k, v in P.items()}, cl, base="Mốc + tọa độ").set_index("mô_hình")
+     71: S = pd.DataFrame(rows)
+-- W2/step_osm_robust.py
+     91: for s in SCHEMES:
+     98: cl = (b.phuong if s == "fold_ward" else b.unit_cv).values[mask]
+    105: bs = bootstrap_r2(y[mask], {lo: P[lo][mask], hi: P[hi][mask]}, cl, base=lo, B=1000, seed=SEED + rep)
+-- W2/step_floorarea_sensitivity.py
+     22: S = "fold_unit"
+     47: bs = bootstrap_r2(y[ev], {"giu": pg[ev], "bo": pb[ev]}, b.unit_cv.values[ev], base="giu", B=1000, seed=seed)
+
+====================================================================================================
+6. TIN THUÊ
+====================================================================================================
+df_scope: giá nhỏ nhất 0.500 tỷ (1 tin); giá < 1 tỷ: 75 tin; giá/m² nhỏ nhất 7.14 triệu/m²
+Theo loại hình, giá nhỏ nhất (tỷ) và giá/m² nhỏ nhất (triệu/m²):
+                      gia_min_ty  ppm_min      n
+property_type_name                              
+Biệt thự/Nhà liền kề        3.20   25.882   1336
+Nhà                         1.18   25.197  20306
+Shophouse                   1.70   42.400    872
+Đất                         0.50    7.143  28023
+Điều kiện 'giá theo tháng' của step_data_checks.py (chuỗi '/tháng', '/th', 'tr/tháng' trong tiêu đề + mô tả): 5,294 tin; trong đó giá < 1 tỷ: 0
+Dòng code tương ứng (W2/step_data_checks.py):
+     25: RENT_T = re.compile(r"cho thuê|cần thuê|thuê nguyên căn|thuê mặt bằng")
+     26: SALE = re.compile(r"\bbán\b|chuyển nhượng|sang nhượng|sang lại|nhượng lại|chính chủ gửi|siêu phẩm|đầu tư|dòng tiền|đang thuê")
+     27: F["thue_tieu_de"] = [bool(RENT_T.search(t)) and not SALE.search(t) for t in ttl]
+     28: F["thue_gia_thap"] = [("/tháng" in t or "/th" in t or "tr/tháng" in t) and p < 1e9 for t, p in zip(txt, d.price_vnd)]
+     29: show(F.thue_tieu_de.values, "Tiêu đề có chữ thuê, không có từ bán")
+     30: show(F.thue_gia_thap.values, "Có giá theo tháng và tổng giá < 1 tỷ")
+     85: for c in ["thue_tieu_de", "thue_gia_thap", "gia_lech_20pct", "gia_lech_gap_doi", "dt_la_san", "nhieu_lo", "tin_du_an"]:
+     91: bad = F[["thue_tieu_de", "thue_gia_thap", "gia_lech_gap_doi"]].any(axis=1).values

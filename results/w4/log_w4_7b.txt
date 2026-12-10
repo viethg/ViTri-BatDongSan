@@ -1,0 +1,7 @@
+fold 0: 115 cột → giữ 93; bỏ L1 1, L2 8, L3 13 (70 giây)
+fold 1: 115 cột → giữ 93; bỏ L1 1, L2 8, L3 13 (151 giây)
+fold 2: 115 cột → giữ 90; bỏ L1 1, L2 8, L3 16 (229 giây)
+fold 3: 115 cột → giữ 92; bỏ L1 1, L2 8, L3 14 (302 giây)
+fold 4: 115 cột → giữ 95; bỏ L1 1, L2 9, L3 10 (381 giây)
+Cột bị bỏ ở ≥ 3/5 fold: co_can_gap (5/5, L3); co_gan_bien (5/5, L3); co_cap4 (5/5, L3); co_noi_that (5/5, L3); co_khu_do_thi (5/5, L3); dac_trung_muc_phuong (5/5, L3); kc_bai_tam_m_min (5/5, L2); co_so (5/5, L3); co_toa_can_ho (5/5, L3); kc_bien_m_min (5/5, L2); n_giao_duc_500m (5/5, L3); n_an_uong_1000m (5/5, L2); kc_trung_tam_m_min (5/5, L2); te_unit (5/5, L2); so_diem (5/5, L2); n_unit_train (5/5, L1); n_cua_hang_500m (5/5, L2); n_y_te_1000m (4/5, L3); n_cho_sieu_thi_1000m (4/5, L2); bedroom_count (4/5, L3); co_dang_thue (3/5, L3); n_y_te_500m (3/5, L3)
+7b: R² 0.8469 → 0.8439; ΔR² -0.0029 [-0.0061; -0.0010]; MdAPE 13.45% → 13.57% → làm kém → không giữ

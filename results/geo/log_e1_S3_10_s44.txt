@@ -1,0 +1,11 @@
+
+===== 2026-12-05 23:03 | S3_10_s44 (fold_don_vi_s44, mức học 10%) | thử=False | pid 29524 =====
+S3: giữ 298/2,973 nhóm đơn vị; tin học mỗi fold 3,396–4,450
+L0: R² 0.2977 | MdAPE 31.70% (13 giây)
+L0nn: R² 0.4742 | MdAPE 25.82% (12 giây)
+K1: R² 0.7045 | MdAPE 21.41% (13 giây)
+K2: R² 0.7385 | MdAPE 17.97% (9 giây)
+K3: R² 0.7509 | MdAPE 18.19% (14 giây)
+K5: R² 0.7574 | MdAPE 18.29% (18 giây)
+K5nn: R² 0.7649 | MdAPE 17.89% (18 giây)
+Xong S3_10_s44 (1.6 phút)

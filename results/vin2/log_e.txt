@@ -1,0 +1,189 @@
+[15:32:06] ===== e_chay.py =====
+[15:32:06]   E0 2025-11: học 7,535 | tin trong tháng 1,585 | bỏ chưa rõ 744 | bỏ pk mới 0 | kiểm tra 841
+[15:32:06]   E0 2025-12: học 9,120 | tin trong tháng 1,979 | bỏ chưa rõ 855 | bỏ pk mới 1 | kiểm tra 1,123
+[15:32:06]   E0 2026-01: học 11,099 | tin trong tháng 1,481 | bỏ chưa rõ 726 | bỏ pk mới 0 | kiểm tra 755
+[15:32:06]   E0 2026-02: học 12,580 | tin trong tháng 905 | bỏ chưa rõ 362 | bỏ pk mới 0 | kiểm tra 543
+[15:32:06]   E0 2026-03: học 13,485 | tin trong tháng 2,893 | bỏ chưa rõ 1,117 | bỏ pk mới 1 | kiểm tra 1,775
+[15:32:06]   E0 (R) gộp: học 53,819 | tin trong tháng 8,843 | bỏ chưa rõ 3,804 | bỏ pk mới 2 | kiểm tra 5,037
+[15:32:07]     c3 [2025-11] 841 tin, 1 s
+[15:32:07]     c3 [2025-12] 1,123 tin, 1 s
+[15:32:08]     c3 [2026-01] 755 tin, 0 s
+[15:32:08]     c3 [2026-02] 543 tin, 1 s
+[15:32:09]     c3 [2026-03] 1,775 tin, 1 s
+[15:32:10]     c3 [isua_0] 3,276 tin, 1 s
+[15:32:10]     c3 [isua_1] 3,276 tin, 1 s
+[15:32:11]     c3 [isua_2] 3,276 tin, 1 s
+[15:32:12]     c3 [isua_3] 3,275 tin, 1 s
+[15:32:12]     c3 [isua_4] 3,275 tin, 1 s
+[15:32:12]   xong c3: e_oof_c3.parquet
+[15:32:13]   c3 (R) gộp     n  5,037 (102 pk) | MdAPE 5.85% [5.44; 6.37] | MdPE +0.18% | PPE5 43.7% | PPE10 73.2% | PPE20 93.4% | MAPE 9.38%
+[15:32:13]   c3 2025-11     n    841 (20 pk) | MdAPE 6.27% [5.03; 7.64] | MdPE +0.28% | PPE5 41.4% | PPE10 71.2% | PPE20 91.8% | MAPE 8.65%
+[15:32:13]   c3 2025-12     n  1,123 (20 pk) | MdAPE 5.78% [4.81; 7.41] | MdPE +0.27% | PPE5 44.2% | PPE10 72.8% | PPE20 92.5% | MAPE 8.18%
+[15:32:13]   c3 2026-01     n    755 (20 pk) | MdAPE 5.79% [4.78; 6.96] | MdPE -0.19% | PPE5 44.5% | PPE10 72.7% | PPE20 93.0% | MAPE 17.10%
+[15:32:13]   c3 2026-02     n    543 (21 pk) | MdAPE 5.98% [4.66; 7.65] | MdPE +1.39% | PPE5 43.3% | PPE10 69.4% | PPE20 90.6% | MAPE 9.01%
+[15:32:13]   c3 2026-03     n  1,775 (21 pk) | MdAPE 5.76% [5.18; 6.35] | MdPE -0.11% | PPE5 44.4% | PPE10 75.8% | PPE20 95.8% | MAPE 7.31%
+[15:32:13]   c3 02–03/2026  n  2,318 (42 pk) | MdAPE 5.80% [5.26; 6.37] | MdPE +0.20% | PPE5 44.1% | PPE10 74.3% | PPE20 94.6% | MAPE 7.71%
+[15:32:13]   c3 (i) sửa     n 16,378 (36 pk) | MdAPE 6.41% [5.54; 7.47] | MdPE -0.04% | PPE5 40.8% | PPE10 67.9% | PPE20 90.2% | MAPE 14.53%
+[15:32:13]     d1 [2025-11] 841 tin, 1 s
+[15:32:14]     d1 [2025-12] 1,123 tin, 1 s
+[15:32:15]     d1 [2026-01] 755 tin, 1 s
+[15:32:16]     d1 [2026-02] 543 tin, 1 s
+[15:32:17]     d1 [2026-03] 1,775 tin, 1 s
+[15:32:18]     d1 [isua_0] 3,276 tin, 1 s
+[15:32:19]     d1 [isua_1] 3,276 tin, 1 s
+[15:32:20]     d1 [isua_2] 3,276 tin, 1 s
+[15:32:20]     d1 [isua_3] 3,275 tin, 1 s
+[15:32:21]     d1 [isua_4] 3,275 tin, 1 s
+[15:32:21]   xong d1: e_oof_d1.parquet
+[15:32:22]   d1 − c3: Δ(R) -0.20 [-0.42; -0.03] (cụm pk [-0.48; +0.04]) | tháng âm 4/5 | Δ(i) sửa -0.21 | Δ 02–03 -0.24 → GIỮ
+[15:32:22]     d6 [2025-11] 841 tin, 1 s
+[15:32:23]     d6 [2025-12] 1,123 tin, 1 s
+[15:32:24]     d6 [2026-01] 755 tin, 1 s
+[15:32:24]     d6 [2026-02] 543 tin, 1 s
+[15:32:25]     d6 [2026-03] 1,775 tin, 1 s
+[15:32:25]     d6 [isua_0] 3,276 tin, 1 s
+[15:32:26]     d6 [isua_1] 3,276 tin, 1 s
+[15:32:27]     d6 [isua_2] 3,276 tin, 1 s
+[15:32:27]     d6 [isua_3] 3,275 tin, 1 s
+[15:32:28]     d6 [isua_4] 3,275 tin, 1 s
+[15:32:28]   xong d6: e_oof_d6.parquet
+[15:32:28]   d6 − c3: Δ(R) -0.43 [-0.62; -0.27] (cụm pk [-0.62; -0.26]) | tháng âm 5/5 | Δ(i) sửa -0.47 | Δ 02–03 -0.47 → GIỮ
+[15:32:31]     d7 [2025-11] 841 tin, 3 s
+[15:32:35]     d7 [2025-12] 1,123 tin, 3 s
+[15:32:38]     d7 [2026-01] 755 tin, 4 s
+[15:32:42]     d7 [2026-02] 543 tin, 4 s
+[15:32:46]     d7 [2026-03] 1,775 tin, 4 s
+[15:32:50]     d7 [isua_0] 3,276 tin, 4 s
+[15:32:53]     d7 [isua_1] 3,276 tin, 4 s
+[15:32:57]     d7 [isua_2] 3,276 tin, 4 s
+[15:33:01]     d7 [isua_3] 3,275 tin, 4 s
+[15:33:05]     d7 [isua_4] 3,275 tin, 4 s
+[15:33:05]   xong d7: e_oof_d7.parquet
+[15:33:05]   d7 − c3: Δ(R) -0.29 [-0.48; -0.15] (cụm pk [-0.50; -0.17]) | tháng âm 4/5 | Δ(i) sửa -0.46 | Δ 02–03 -0.25 → GIỮ
+[15:33:06]     d6+d7 [2025-11] 841 tin, 1 s
+[15:33:07]     d6+d7 [2025-12] 1,123 tin, 1 s
+[15:33:08]     d6+d7 [2026-01] 755 tin, 1 s
+[15:33:08]     d6+d7 [2026-02] 543 tin, 1 s
+[15:33:09]     d6+d7 [2026-03] 1,775 tin, 1 s
+[15:33:10]     d6+d7 [isua_0] 3,276 tin, 1 s
+[15:33:11]     d6+d7 [isua_1] 3,276 tin, 1 s
+[15:33:11]     d6+d7 [isua_2] 3,276 tin, 1 s
+[15:33:12]     d6+d7 [isua_3] 3,275 tin, 1 s
+[15:33:13]     d6+d7 [isua_4] 3,275 tin, 1 s
+[15:33:13]   xong d6+d7: e_oof_d6+d7.parquet
+[15:33:13]   d6+d7 − c3: Δ(R) -0.36 [-0.56; -0.22] (cụm pk [-0.57; -0.21]) | tháng âm 5/5 | Δ(i) sửa -0.47 | Δ 02–03 -0.40 → GIỮ
+[15:33:14]     d6+d7+d1 [2025-11] 841 tin, 1 s
+[15:33:15]     d6+d7+d1 [2025-12] 1,123 tin, 1 s
+[15:33:16]     d6+d7+d1 [2026-01] 755 tin, 1 s
+[15:33:16]     d6+d7+d1 [2026-02] 543 tin, 1 s
+[15:33:17]     d6+d7+d1 [2026-03] 1,775 tin, 1 s
+[15:33:18]     d6+d7+d1 [isua_0] 3,276 tin, 1 s
+[15:33:19]     d6+d7+d1 [isua_1] 3,276 tin, 1 s
+[15:33:20]     d6+d7+d1 [isua_2] 3,276 tin, 1 s
+[15:33:21]     d6+d7+d1 [isua_3] 3,275 tin, 1 s
+[15:33:23]     d6+d7+d1 [isua_4] 3,275 tin, 1 s
+[15:33:23]   xong d6+d7+d1: e_oof_d6+d7+d1.parquet
+[15:33:23]   d6+d7+d1 − c3: Δ(R) -0.38 [-0.62; -0.21] (cụm pk [-0.66; -0.20]) | tháng âm 5/5 | Δ(i) sửa -0.65 | Δ 02–03 -0.35 → GIỮ
+[15:33:23]   E1: qua luật ['d1', 'd6', 'd7', 'd6+d7', 'd6+d7+d1'] → bản gộp tốt nhất E1 = d6
+[15:33:24]     d2l [2025-11] 841 tin, 1 s
+[15:33:26]     d2l [2025-12] 1,123 tin, 2 s
+[15:33:28]     d2l [2026-01] 755 tin, 2 s
+[15:33:30]     d2l [2026-02] 543 tin, 2 s
+[15:33:32]     d2l [2026-03] 1,775 tin, 2 s
+[15:33:34]     d2l [isua_0] 3,276 tin, 2 s
+[15:33:36]     d2l [isua_1] 3,276 tin, 2 s
+[15:33:39]     d2l [isua_2] 3,276 tin, 2 s
+[15:33:41]     d2l [isua_3] 3,275 tin, 2 s
+[15:33:43]     d2l [isua_4] 3,275 tin, 2 s
+[15:33:43]   xong d2l: e_oof_d2l.parquet
+[15:33:44]   d2l − c3: Δ(R) +0.01 [-0.27; +0.27] (cụm pk [-0.33; +0.39]) | tháng âm 3/5 | Δ(i) sửa -0.07 | Δ 02–03 -0.26 → không giữ
+[15:33:45]     d6+d2l [2025-11] 841 tin, 1 s
+[15:33:47]     d6+d2l [2025-12] 1,123 tin, 2 s
+[15:33:49]     d6+d2l [2026-01] 755 tin, 2 s
+[15:33:50]     d6+d2l [2026-02] 543 tin, 2 s
+[15:33:53]     d6+d2l [2026-03] 1,775 tin, 2 s
+[15:33:55]     d6+d2l [isua_0] 3,276 tin, 2 s
+[15:33:57]     d6+d2l [isua_1] 3,276 tin, 2 s
+[15:34:00]     d6+d2l [isua_2] 3,276 tin, 3 s
+[15:34:02]     d6+d2l [isua_3] 3,275 tin, 2 s
+[15:34:04]     d6+d2l [isua_4] 3,275 tin, 2 s
+[15:34:04]   xong d6+d2l: e_oof_d6+d2l.parquet
+[15:34:05]   d6+d2l − d6: Δ(R) +0.29 [-0.02; +0.60] (cụm pk [-0.04; +0.57]) | tháng âm 2/5 | Δ(i) sửa -0.12 | Δ 02–03 +0.00 → không giữ
+[15:34:06]   E3: 9,876 tin chưa có tòa (regex) / 16,378 → 198 lô 50 tin
+[15:34:37]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 1; {"error":{"message":"Provider returned error","code":429,"metadata":
+[15:37:07]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 2; {"error":{"message":"Provider returned error","code":429,"metadata":
+[15:39:37]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 3; {"error":{"message":"Provider returned error","code":429,"metadata":
+[15:42:07]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 4; {"error":{"message":"Provider returned error","code":429,"metadata":
+[15:44:37]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 5; {"error":{"message":"Provider returned error","code":429,"metadata":
+[15:46:37]     lỗi lô (429 lặp lại); chờ 30 s rồi thử lại
+[15:47:37]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 1; {"error":{"message":"Provider returned error","code":429,"metadata":
+[15:50:07]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 2; {"error":{"message":"Provider returned error","code":429,"metadata":
+[15:52:37]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 3; {"error":{"message":"Provider returned error","code":429,"metadata":
+[15:55:08]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 4; {"error":{"message":"Provider returned error","code":429,"metadata":
+[15:57:38]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 5; {"error":{"message":"Provider returned error","code":429,"metadata":
+[15:59:38]     lỗi lô (429 lặp lại); chờ 60 s rồi thử lại
+[16:01:08]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 1; {"error":{"message":"Provider returned error","code":429,"metadata":
+[16:03:39]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 2; {"error":{"message":"Provider returned error","code":429,"metadata":
+[16:06:08]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 3; {"error":{"message":"Provider returned error","code":429,"metadata":
+[16:08:38]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 4; {"error":{"message":"Provider returned error","code":429,"metadata":
+[16:11:08]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 5; {"error":{"message":"Provider returned error","code":429,"metadata":
+[16:13:08]     lỗi lô (429 lặp lại); chờ 120 s rồi thử lại
+[16:15:38]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 1; {"error":{"message":"Provider returned error","code":429,"metadata":
+[16:18:08]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 2; {"error":{"message":"Provider returned error","code":429,"metadata":
+[16:20:38]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 3; {"error":{"message":"Provider returned error","code":429,"metadata":
+[16:23:08]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 4; {"error":{"message":"Provider returned error","code":429,"metadata":
+[16:25:38]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 5; {"error":{"message":"Provider returned error","code":429,"metadata":
+[16:27:38]     lỗi lô (429 lặp lại); chờ 240 s rồi thử lại
+[16:32:08]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 1; {"error":{"message":"Provider returned error","code":429,"metadata":
+[18:34:34]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 2; {"error":{"message":"Provider returned error","code":429,"metadata":
+[18:36:46]     [HTTP None] ConnectionError
+[18:36:46]     lỗi lô (mạng: ConnectionError); chờ 480 s rồi thử lại
+[18:45:19]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 1; {"error":{"message":"Provider returned error","code":429,"metadata":
+[18:47:51]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 2; {"error":{"message":"Provider returned error","code":429,"metadata":
+[18:50:39]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 3; {"error":{"message":"Provider returned error","code":429,"metadata":
+[18:53:13]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 4; {"error":{"message":"Provider returned error","code":429,"metadata":
+[18:55:43]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 5; {"error":{"message":"Provider returned error","code":429,"metadata":
+[18:57:43]     lỗi lô (429 lặp lại); chờ 600 s rồi thử lại
+[19:08:13]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 1; {"error":{"message":"Provider returned error","code":429,"metadata":
+[19:10:43]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 2; {"error":{"message":"Provider returned error","code":429,"metadata":
+[19:13:13]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 3; {"error":{"message":"Provider returned error","code":429,"metadata":
+[19:15:43]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 4; {"error":{"message":"Provider returned error","code":429,"metadata":
+[19:18:14]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 5; {"error":{"message":"Provider returned error","code":429,"metadata":
+[19:20:14]     lỗi lô (429 lặp lại); chờ 600 s rồi thử lại
+[19:30:44]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 1; {"error":{"message":"Provider returned error","code":429,"metadata":
+[19:33:14]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 2; {"error":{"message":"Provider returned error","code":429,"metadata":
+[19:35:44]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 3; {"error":{"message":"Provider returned error","code":429,"metadata":
+[19:38:14]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 4; {"error":{"message":"Provider returned error","code":429,"metadata":
+[19:40:45]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 5; {"error":{"message":"Provider returned error","code":429,"metadata":
+[19:42:45]     lỗi lô (429 lặp lại); chờ 600 s rồi thử lại
+[19:53:15]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 1; {"error":{"message":"Provider returned error","code":429,"metadata":
+[19:55:55]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 2; {"error":{"message":"Provider returned error","code":429,"metadata":
+[19:58:25]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 3; {"error":{"message":"Provider returned error","code":429,"metadata":
+[20:00:55]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 4; {"error":{"message":"Provider returned error","code":429,"metadata":
+[20:03:24]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 5; {"error":{"message":"Provider returned error","code":429,"metadata":
+[20:05:25]     lỗi lô (429 lặp lại); chờ 600 s rồi thử lại
+[20:15:55]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 1; {"error":{"message":"Provider returned error","code":429,"metadata":
+[20:18:25]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 2; {"error":{"message":"Provider returned error","code":429,"metadata":
+[20:20:55]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 3; {"error":{"message":"Provider returned error","code":429,"metadata":
+[20:23:25]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 4; {"error":{"message":"Provider returned error","code":429,"metadata":
+[20:25:56]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 5; {"error":{"message":"Provider returned error","code":429,"metadata":
+[20:27:56]     lỗi lô (429 lặp lại); chờ 600 s rồi thử lại
+[20:38:27]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 1; {"error":{"message":"Provider returned error","code":429,"metadata":
+[20:40:57]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 2; {"error":{"message":"Provider returned error","code":429,"metadata":
+[20:43:27]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 3; {"error":{"message":"Provider returned error","code":429,"metadata":
+[20:45:57]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 4; {"error":{"message":"Provider returned error","code":429,"metadata":
+[20:48:27]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 5; {"error":{"message":"Provider returned error","code":429,"metadata":
+[20:50:27]     lỗi lô (429 lặp lại); chờ 600 s rồi thử lại
+[21:00:57]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 1; {"error":{"message":"Provider returned error","code":429,"metadata":
+[21:03:27]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 2; {"error":{"message":"Provider returned error","code":429,"metadata":
+[21:05:57]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 3; {"error":{"message":"Provider returned error","code":429,"metadata":
+[21:08:32]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 4; {"error":{"message":"Provider returned error","code":429,"metadata":
+[21:11:02]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 5; {"error":{"message":"Provider returned error","code":429,"metadata":
+[21:13:02]     lỗi lô (429 lặp lại); chờ 600 s rồi thử lại
+[21:23:32]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 1; {"error":{"message":"Provider returned error","code":429,"metadata":
+[21:26:03]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 2; {"error":{"message":"Provider returned error","code":429,"metadata":
+[21:28:33]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 3; {"error":{"message":"Provider returned error","code":429,"metadata":
+[21:31:03]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 4; {"error":{"message":"Provider returned error","code":429,"metadata":
+[21:33:33]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 5; {"error":{"message":"Provider returned error","code":429,"metadata":
+[21:35:33]     lỗi lô (429 lặp lại); chờ 600 s rồi thử lại
+[21:46:04]     [HTTP 429] openrouter/deepseek/deepseek-v4.1-flash-1017 lần 1; {"error":{"message":"Provider returned error","code":429,"metadata":

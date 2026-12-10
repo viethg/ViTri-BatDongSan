@@ -1,0 +1,84 @@
+{
+ "tong": "xong",
+ "pid": 22236,
+ "lenh_chay_lai": [
+  "src/geo/g0_chay.py"
+ ],
+ "bat_dau": "2026-12-06 02:17:15",
+ "buoc": {
+  "trich_pbf": {
+   "trang_thai": "xong",
+   "giay": 2,
+   "lan": 1,
+   "luc": "2026-12-06 02:17:16"
+  },
+  "toa_do_hcm": {
+   "trang_thai": "bo_qua_da_co",
+   "luc": "2026-12-06 02:17:16"
+  },
+  "osm_hcm": {
+   "trang_thai": "bo_qua_da_co",
+   "luc": "2026-12-06 02:17:16"
+  },
+  "kiem_hcm": {
+   "trang_thai": "bo_qua_da_co",
+   "luc": "2026-12-06 02:17:16"
+  },
+  "toa_do_hn": {
+   "trang_thai": "xong",
+   "giay": 20,
+   "lan": 1,
+   "luc": "2026-12-06 02:17:36"
+  },
+  "mo_hinh_hcm": {
+   "trang_thai": "xong",
+   "giay": 1040,
+   "lan": 1,
+   "luc": "2026-12-06 02:35:44"
+  },
+  "osm_hn": {
+   "trang_thai": "xong",
+   "giay": 45,
+   "lan": 1,
+   "luc": "2026-12-06 02:18:21"
+  },
+  "kiem_hn": {
+   "trang_thai": "xong",
+   "giay": 3,
+   "lan": 1,
+   "luc": "2026-12-06 02:18:24"
+  },
+  "mo_hinh_hn": {
+   "trang_thai": "xong",
+   "giay": 1169,
+   "lan": 1,
+   "luc": "2026-12-06 02:55:13"
+  },
+  "tong_hop": {
+   "trang_thai": "xong",
+   "giay": 838,
+   "lan": 1,
+   "luc": "2026-12-06 03:09:11"
+  },
+  "duoi_hcm": {
+   "trang_thai": "xong",
+   "giay": 443,
+   "lan": 1,
+   "luc": "2026-12-06 03:16:34"
+  },
+  "duoi_hn": {
+   "trang_thai": "xong",
+   "giay": 382,
+   "lan": 1,
+   "luc": "2026-12-06 03:22:57"
+  },
+  "tong_hop_duoi": {
+   "trang_thai": "xong",
+   "giay": 782,
+   "lan": 1,
+   "luc": "2026-12-06 03:35:59"
+  }
+ },
+ "buoc_loi": [],
+ "ket_thuc": "2026-12-06 03:35:59"
+}

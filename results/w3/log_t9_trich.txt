@@ -1,0 +1,39 @@
+[20:48:12] ===== T9 chế độ trich | commit 298f324 =====
+[20:48:12] 7,869 ô; 31 khối × 256; đã có 0, còn 31
+[20:51:54] Khối 1/31 xong; còn 30 khối, ước còn 106 phút
+[20:55:24] Khối 2/31 xong; còn 29 khối, ước còn 102 phút
+[20:59:07] Khối 3/31 xong; còn 28 khối, ước còn 100 phút
+[21:02:41] Khối 4/31 xong; còn 27 khối, ước còn 97 phút
+[21:06:20] Khối 5/31 xong; còn 26 khối, ước còn 93 phút
+[21:09:55] Khối 6/31 xong; còn 25 khối, ước còn 90 phút
+[21:13:33] Khối 7/31 xong; còn 24 khối, ước còn 86 phút
+[21:17:15] Khối 8/31 xong; còn 23 khối, ước còn 83 phút
+[21:20:57] Khối 9/31 xong; còn 22 khối, ước còn 80 phút
+[21:22:46] ===== T9 chế độ trich | commit dd4e135 =====
+[21:22:47] 7,869 ô; 31 khối × 256; đã có 9, còn 22
+[21:27:32] Khối 10/31 xong; còn 21 khối, ước còn 93 phút
+[21:34:02] Khối 11/31 xong; còn 20 khối, ước còn 109 phút
+[21:40:57] Khối 12/31 xong; còn 19 khối, ước còn 113 phút
+[21:45:00] Khối 13/31 xong; còn 18 khối, ước còn 99 phút
+[21:48:20] Khối 14/31 xong; còn 17 khối, ước còn 86 phút
+[21:51:49] Khối 15/31 xong; còn 16 khối, ước còn 77 phút
+[21:55:23] Khối 16/31 xong; còn 15 khối, ước còn 69 phút
+[21:59:00] Khối 17/31 xong; còn 14 khối, ước còn 63 phút
+[22:02:35] Khối 18/31 xong; còn 13 khối, ước còn 57 phút
+[22:06:10] Khối 19/31 xong; còn 12 khối, ước còn 52 phút
+[22:09:51] Khối 20/31 xong; còn 11 khối, ước còn 47 phút
+[22:13:30] Khối 21/31 xong; còn 10 khối, ước còn 42 phút
+[22:17:02] Khối 22/31 xong; còn 9 khối, ước còn 37 phút
+[22:20:26] Khối 23/31 xong; còn 8 khối, ước còn 33 phút
+[22:23:56] Khối 24/31 xong; còn 7 khối, ước còn 28 phút
+[22:27:15] Khối 25/31 xong; còn 6 khối, ước còn 24 phút
+[22:30:40] Khối 26/31 xong; còn 5 khối, ước còn 20 phút
+[22:34:01] Khối 27/31 xong; còn 4 khối, ước còn 16 phút
+[22:37:21] Khối 28/31 xong; còn 3 khối, ước còn 12 phút
+[22:40:41] Khối 29/31 xong; còn 2 khối, ước còn 8 phút
+[22:44:01] Khối 30/31 xong; còn 1 khối, ước còn 4 phút
+[22:46:30] Khối 31/31 xong; còn 0 khối, ước còn 0 phút
+[22:46:31] Kiểm ô: 7,869 ô × 1024; ô trùng trong danh sách 0; hữu hạn True; vector ô trùng hệt nhau 0
+[22:46:32] Vector điểm (6357, 1024); PCA ảnh 0,6 m trên điểm phần CV: 32 chiều giữ 91.5% phương sai, 8 chiều đầu 78.9%. Đã lưu W3/sat_anh06_p1.parquet (51511, 34)
+[22:46:32] Điểm phần CV có ít nhất 1 ô trắng hoặc gần như một màu trong 3×3 ô: 0/5,087
+[22:46:38] Hình: figures/fig_w3_t9_tuong_quan.png; hình láng giềng chỉ lưu cục bộ W3/cache/t9_lang_gieng.png (6 quận ['Cẩm Lệ', 'Hải Châu', 'Liên Chiểu', 'Ngũ Hành Sơn', 'Sơn Trà', 'Thanh Khê']). Kiểm tự động đạt (điểm 176) → đi tiếp E1, E2.

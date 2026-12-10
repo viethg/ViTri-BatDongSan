@@ -1,0 +1,323 @@
+Số shard: 10
+
+===== Đà Nẵng =====
+                               buoc  con_lai  bi_loai  pct_mat  pct_con
+                         0. Toàn bộ   185973        0     0.00   100.00
+               1. Loại tin cho thuê   185968        5     0.00   100.00
+  2. Giữ Đất/Nhà/Biệt thự/Shophouse   155239    30729    16.52    83.47
+        3. Giá > 0 và diện tích > 0   144876    10363     6.68    77.90
+          4. Đủ tên đường và phường   100934    43942    30.33    54.27
+5. Giá/m² trong [p1, p99] theo loại    98920     2014     2.00    53.19
+ 6. Khử trùng lặp (chặt + đường số)    50537    48383    48.91    27.17
+Ví dụ bị loại ở bước 1: ['Cho thuê nhà 2 tầng đường Tô Hiệu, Hòa Minh, Đà Nẵng', 'Cho thuê nhà ở và KD gồm 5 căn hộ gần sông Hàn', 'CHO THUÊ PENHOUSE INDOCHINA RIVERSIDE- FULL NOI THAT', 'Cho thuê kho 322.5m2 mặt tiền đường Phạm Hùng', 'Cho thuê kho 322.5m2 mặt tiền đường Phạm Hùng']
+Ví dụ bị loại ở bước 2: ['Cực Hiếm! Giá Tốt Nhất Thị Trường - Căn Hộ Cao Cấp Vị Trí Bao Trọn Biển Mỹ Khuê - Sẵn Sàn ', 'Bán căn 1PN + cực hiếm view biển Mỹ Khê, Non Nước tầng cao hướng Đông Nam mát mẻ', 'Căn hộ 2 phòng ngủ Masteri Rivera Đà Nẵng, thanh toán sớm nhận chiết khấu lên đến 18%', 'Chủ đầu tư Masterise Home nhận booking tòa A và cập nhập giỏ hàng còn lại tòa B', 'Masteri Rivera Danang đỉnh cao sống thượng lưu giữa trái tim Đà Nẵng', 'Độc quyền căn view pháo hoa tầng 16 đến 22 tòa A, hướng đẹp, sở hữu ngay căn hộ Masteri Ri']
+Ví dụ bị loại ở bước 3: ['Bán đất Hòa Châu, Hòa Vang, Đà Nẵng, diện tích 100m2, hướng Nam, gần chợ, trường học', 'Bán lô đất 195m2, mặt tiền 6m, đường 5m, gần Quốc lộ 14B, Hòa Khương, Đà Nẵng', 'Chào bán 3 lô liền kề siêu đắt địa mặt tiền biển đường Hoàng Sa, Đà Nẵng', 'Siêu phẩm đất nền Sun Group - mặt tiền Lê Quảng Chí - vị trí kim cương', 'Nhận giữ chỗ siêu dự án Vinhomes Làng Vân - Hải Vân Bay, Đà Nẵng', 'Chủ giao độc quyền bán cặp đất 2 Tháng 9, Đà Nẵng, đối diện dự án của Sun Group. DT: 225 m']
+Ví dụ bị loại ở bước 4: ['Trục thông biển Xuân Thiều, ngang 7m đẹp', 'Bán nhà Shophouse 5 tầng, view sông Hàn, Nam Hòa Xuân, Đà Nẵng, 14,5 tỷ', 'Biệt thự VIP như hình ven sông Hàn 12X25m = 300m2, 500m2 sàn 23 tỷ [phone_number] cọc chín', 'Nhà 2 tầng 2 mặt kiệt Pasteur, Hải Châu cách Lê Duẩn vài bước chân, full nội thất cao cấp', 'Bán đất lô góc 2 mặt tiền - trung tâm KĐT FPT City Đà Nẵng', 'Bán lô đất sát sông khu TĐC Đông Hải']
+Ví dụ bị loại ở bước 5:       property_type_name     price_vnd   area         ppm
+62130                Đất  2.700000e+11  600.0  450.000000
+28098                Nhà  2.280000e+09   92.0   24.782609
+20684                Đất  7.990000e+08  120.0    6.658333
+72513                Đất  1.250000e+11  300.0  416.666667
+23149                Nhà  2.150000e+09  127.0   16.929134
+87964                Nhà  5.400000e+10  122.1  442.260442
+{
+ "truoc_khu_trung": {
+  "n": 98920,
+  "n_quan": 7,
+  "n_phuong": 47,
+  "n_ten_phuong": 47,
+  "n_duong": 1941,
+  "n_don_vi": 3989,
+  "don_vi_ge10": 1619,
+  "don_vi_eq1": 704,
+  "tin_tb_don_vi": 24.8,
+  "tin_tv_don_vi": 6.0,
+  "ti_le_tin_trong_don_vi_ge10": 0.9239,
+  "n_don_vi_khong_tinh_quan": 3989,
+  "don_vi_ge10_khong_tinh_quan": 1619
+ },
+ "sau_khu_trung": {
+  "n": 50537,
+  "n_quan": 7,
+  "n_phuong": 47,
+  "n_ten_phuong": 47,
+  "n_duong": 1938,
+  "n_don_vi": 3967,
+  "don_vi_ge10": 1168,
+  "don_vi_eq1": 1103,
+  "tin_tb_don_vi": 12.7,
+  "tin_tv_don_vi": 4.0,
+  "ti_le_tin_trong_don_vi_ge10": 0.8359,
+  "n_don_vi_khong_tinh_quan": 3967,
+  "don_vi_ge10_khong_tinh_quan": 1168
+ },
+ "sau_khu_trung_neu_khoa_co_quan": 50537,
+ "loai_hinh_goc": {
+  "Đất": 95809,
+  "Nhà": 49054,
+  "Căn hộ chung cư": 30730,
+  "Biệt thự/Nhà liền kề": 7058,
+  "Shophouse": 3322
+ },
+ "loai_hinh_cuoi": {
+  "Đất": 28023,
+  "Nhà": 20306,
+  "Biệt thự/Nhà liền kề": 1336,
+  "Shophouse": 872
+ },
+ "trung_vi_gia_m2_cuoi": {
+  "Biệt thự/Nhà liền kề": 100.0,
+  "Nhà": 100.0,
+  "Shophouse": 97.3,
+  "Đất": 72.3
+ },
+ "gia_duoi_50tr_sau_buoc1": 45
+}
+         so_phuong  so_ten  so_tin
+thang                             
+2025-06         47      47   12246
+2025-07         47      47   19721
+2025-08         47      47   19656
+2025-09         47      47   17610
+2025-10         47      47   18206
+2025-11         47      47   16723
+2025-12         47      47   18713
+2026-01         47      47   14161
+2026-02         47      47   10205
+2026-03         47      47   21942
+        quan         phuong  so_tin_sau_loc
+  Liên Chiểu   Hòa Hiệp Nam          2005.0
+     Sơn Trà       Phước Mỹ          3838.0
+  Liên Chiểu   Hòa Hiệp Bắc           208.0
+   Thanh Khê  Thanh Khê Tây           721.0
+    Hải Châu    Thuận Phước           366.0
+     Sơn Trà     An Hải Nam          1163.0
+    Hòa Vang      Hòa Phong            58.0
+    Hải Châu  Hòa Cường Nam          1323.0
+      Cẩm Lệ       Hòa Xuân          2684.0
+    Hải Châu    Thạch Thang           310.0
+    Hòa Vang     Hòa Khương           114.0
+      Cẩm Lệ   Hòa Thọ Đông           518.0
+    Hòa Vang        Hòa Bắc            13.0
+     Sơn Trà      Thọ Quang          1458.0
+Ngũ Hành Sơn        Khuê Mỹ          2499.0
+    Hòa Vang        Hòa Phú            29.0
+    Hải Châu     Bình Thuận           530.0
+   Thanh Khê Thanh Khê Đông           758.0
+    Hòa Vang        Hòa Sơn           173.0
+    Hòa Vang       Hòa Liên           210.0
+
+===== Hồ Chí Minh =====
+                               buoc  con_lai  bi_loai  pct_mat  pct_con
+                         0. Toàn bộ  1357526        0     0.00   100.00
+               1. Loại tin cho thuê  1357391      135     0.01    99.99
+  2. Giữ Đất/Nhà/Biệt thự/Shophouse  1077497   279894    20.62    79.37
+        3. Giá > 0 và diện tích > 0  1013963    63534     5.90    74.69
+          4. Đủ tên đường và phường   633543   380420    37.52    46.67
+5. Giá/m² trong [p1, p99] theo loại   620942    12601     1.99    45.74
+ 6. Khử trùng lặp (chặt + đường số)   298703   322239    51.90    22.00
+Ví dụ bị loại ở bước 1: ['Cho thuê nhà nguyên căn đường Thích Quảng Đức', 'Cho thuê nhà nguyên căn Q. Phú Nhuận 2 lầu 3 phòng ngủ. Nằm trên đường Đoàn Thị Điểm', 'Cho thuê phòng gần chợ Bình Triệu,Gigamall & ĐH Luật,full nội thất,thuê riêng phòng hoặc n', 'Cho Thuê căn 2PN 85m2, Alnata Plus Celadon Tân Phú, giá 16tr/tháng, căn góc, view hồ bơi c', 'Cần cho thuê CC Sơn Kì 1 DT 90m2 3PN 2WC NTCB. Giá 3,5 tỷ có sổ. LH Tuấn', 'Thuê 15tr/th, hẻm xe hơi, Nguyễn Văn Khối, 87m², 3 tầng, 5 PN, 7.3 tỷ']
+Ví dụ bị loại ở bước 2: ['Bán căn hộ An Phú đường Hậu Giang, diện tích 50m, 1pn, 1wc giá 2,2 tỷ', 'Bán gấp CC Grand Marina Saigon, 53,4 tỷ, 89m2, 2PN, 2WC, p Bến Nghé, Q1, HCM', 'Căn hộ Quận 12 cần bán giá siêu rẻ', 'Bán chung cư Saigon Town: DT 85m2, 3PN giá 2.45 tỷ LH [phone_number] Hưng', 'Chốt đơn anh chị ơi căn studio sẵn nội thất còn 1,640 tỷ giá siêu hời để ở khu đô thị bậc ', 'Cần Bán Chung Cư Sơn Kỳ 1, 66m2 Sổ Hồng Đầy Đủ Quận Tân Phú.']
+Ví dụ bị loại ở bước 3: ['Hiếm có! Nhà đẹp Nguyễn Kiệm, sát công viên Gia Định, SHR, giá tốt', 'Chính chủ bán gấp nhà đường Trịnh Như Khuê 5x20m đang cho thuê 8tr/th , giá 1 tỷ 2', 'Cần bán gấp căn nhà Đoàn Nguyễn Tuấn - thuận tiện kinh doanh buôn bán - SHR', 'Bán nhà hẻm 6m đường Phổ Quang, Phú Nhuận. Gần bệnh viện Tâm Anh. LH', 'Bán gấp lô đất gần KDC Tân Đô, DT 105m2 5mx16 gần ban quản lý, SHR, XDTD, giá thượng lượng', 'Nhận booking siêu dự án Vinhome Green Paradise Cần Giờ, đại lý f1 an tâm có căn cho anh ch']
+Ví dụ bị loại ở bước 4: ['Bán nhà riêng 64m2, Đường số 10, Hiệp Bình Chánh, Thủ Đức, HCM, hẻm xe hơi. Chỉ 2,2tỷ. [ph', 'Nhà ngộp bank Bình Tân. Giảm ngay 1,3 tỷ. 4x14m Hẻm xe hơi. Ngày Lê Văn Quới giáp Tân Phú', 'Đất HXH ngay Chung cư 4s, Thủ Đức, Hồ Chí Minh, giá 5,6 tỷ, diện tích 50m2 chỉ với uy tín', 'Nhà mằm ngay khu bảo minh vip nhất Phường Thới An 1/ mặt tiền Tô Ngọc Vân', 'Chỉ 54tr/m2 - đất full thổ 365m2 ngang khủng 7.5m x 50m - Kha Vạn Cân đường 8m sát mặt tiề', 'Bán nhà đẹp 80m2 giá 8,15 tỷ gần trung tâm y tế quận Bình Thạnh, đang cho thuê 23tr/tháng']
+Ví dụ bị loại ở bước 5:           property_type_name     price_vnd   area         ppm
+176561                   Nhà  3.500000e+11  450.0  777.777778
+48485                    Nhà  1.500000e+09   60.0   25.000000
+76994                    Nhà  1.220000e+09   85.0   14.352941
+151700                   Nhà  1.080000e+09   64.0   16.875000
+364125  Biệt thự/Nhà liền kề  9.500000e+09  353.0   26.912181
+559159                   Nhà  1.680000e+09   67.0   25.074627
+{
+ "truoc_khu_trung": {
+  "n": 620942,
+  "n_quan": 22,
+  "n_phuong": 272,
+  "n_ten_phuong": 174,
+  "n_duong": 2763,
+  "n_don_vi": 10866,
+  "don_vi_ge10": 3603,
+  "don_vi_eq1": 2566,
+  "tin_tb_don_vi": 57.1,
+  "tin_tv_don_vi": 4.0,
+  "ti_le_tin_trong_don_vi_ge10": 0.9669,
+  "n_don_vi_khong_tinh_quan": 10353,
+  "don_vi_ge10_khong_tinh_quan": 3541
+ },
+ "sau_khu_trung": {
+  "n": 298703,
+  "n_quan": 22,
+  "n_phuong": 272,
+  "n_ten_phuong": 174,
+  "n_duong": 2751,
+  "n_don_vi": 10747,
+  "don_vi_ge10": 2983,
+  "don_vi_eq1": 3695,
+  "tin_tb_don_vi": 27.8,
+  "tin_tv_don_vi": 3.0,
+  "ti_le_tin_trong_don_vi_ge10": 0.9342,
+  "n_don_vi_khong_tinh_quan": 10247,
+  "don_vi_ge10_khong_tinh_quan": 2954
+ },
+ "sau_khu_trung_neu_khoa_co_quan": 298957,
+ "loai_hinh_goc": {
+  "Nhà": 842922,
+  "Căn hộ chung cư": 279948,
+  "Đất": 162110,
+  "Biệt thự/Nhà liền kề": 62666,
+  "Shophouse": 9880
+ },
+ "loai_hinh_cuoi": {
+  "Nhà": 258358,
+  "Đất": 29869,
+  "Biệt thự/Nhà liền kề": 8658,
+  "Shophouse": 1818
+ },
+ "trung_vi_gia_m2_cuoi": {
+  "Biệt thự/Nhà liền kề": 150.0,
+  "Nhà": 135.0,
+  "Shophouse": 92.3,
+  "Đất": 61.8
+ },
+ "gia_duoi_50tr_sau_buoc1": 152
+}
+         so_phuong  so_ten  so_tin
+thang                             
+2025-06        271     173   75626
+2025-07        270     172  103316
+2025-08        272     174  101718
+2025-09        271     173  101760
+2025-10        270     172  142177
+2025-11        273     174  134991
+2025-12        272     174  156817
+2026-01        272     174  107357
+2026-02        271     173   67118
+2026-03        271     173  153701
+      quan          phuong  so_tin_sau_loc
+        11               8           350.0
+Bình Chánh      Vĩnh Lộc B           255.0
+         6               7           246.0
+Bình Thạnh              25          4341.0
+    Nhà Bè          Nhà Bè          2641.0
+  Bình Tân Bình Hưng Hòa B          1922.0
+ Phú Nhuận               7          2472.0
+         3              14          1326.0
+    Củ Chi     Phước Thạnh            26.0
+  Tân Bình              10          2834.0
+   Hóc Môn         Hóc Môn           274.0
+   Tân Phú       Tân Thành          1761.0
+   Thủ Đức       Linh Đông          1038.0
+         7      Bình Thuận          1898.0
+    Củ Chi      Tân An Hội           164.0
+    Nhà Bè      Hiệp Phước           274.0
+   Thủ Đức       Linh Xuân           756.0
+   Cần Giờ        Long Hòa           384.0
+Bình Chánh       Bình Hưng          1018.0
+         4               8           339.0
+
+===== Hà Nội =====
+                               buoc  con_lai  bi_loai  pct_mat  pct_con
+                         0. Toàn bộ  1140542        0     0.00   100.00
+               1. Loại tin cho thuê  1140471       71     0.01    99.99
+  2. Giữ Đất/Nhà/Biệt thự/Shophouse   836895   303576    26.62    73.38
+        3. Giá > 0 và diện tích > 0   778152    58743     7.02    68.23
+          4. Đủ tên đường và phường   515162   262990    33.80    45.17
+5. Giá/m² trong [p1, p99] theo loại   504919    10243     1.99    44.27
+ 6. Khử trùng lặp (chặt + đường số)   262410   242509    48.03    23.01
+Ví dụ bị loại ở bước 1: ['Cho thuê nhà nguyên căn chính chủ ko qua trung gian', 'Cho thuê văn phòng/cửa hàng phố Nguyễn Văn Tuyết 3 tầng, giá tốt, view đẹp', 'Cho thuê nhà mặt phố 201 Lĩnh Nam tầng 3, 140m2 đẹp, thang máy, KD sầm uất. Giá 25tr/th', 'Cho thuê nhà riêng số 26/10 Tú Mỡ Phường 1 Quận Gò Vấp', 'Cho thuê nhà vị trí vàng – Tràng Tiền – Hai Bà Trưng – Đinh Tiên Hoàng', 'Cho thuê toà văn phòng 9 tầng Phú Gia, dt 350m2,mt 14m. 2 mặt tiền,sau thoáng.Giá thuê 430']
+Ví dụ bị loại ở bước 2: ['Giá rẻ giật mình Soleil căn 3 ngủ góc 146m2 full NT bao phí sẵn sàng ở hay cho thuê [phone', 'Bán căn hộ CC 1PN, 58m2 tại Khu nhà ở Bắc Hà, 3,49 tỷ, giá cực chất hot. Có slot ô tô dưới', 'Bán chung cư The Charm An Hưng căn 2 ngủ giá rẻ nhất thị trường', 'Cần bán căn hộ tòa S1 giá tốt 3,62 tỷ 2N1VS DT 54,2m2 hướng ĐN mát mẻ nội thất full đồ.', 'Cc bán căn hộ CC Vina HUD - 536A Minh Khai cạnh Times City DT 75m2 giá 5.9tỷ có bớt LH [ph', 'Cần bán căn hộ 3 ngủ, 90m2 hướng Đông Nam mát mẻ cả ngày gần Mỹ Đình, Cầu Diễn, BigC Trần ']
+Ví dụ bị loại ở bước 3: ['Đại Tự - Kim Chung - ô tô đỗ gần - hàng xóm khu đô thị Hinode', 'Bán gấp nhà 6 tầng thang máy phố Ngoạ Long, Nam Từ Liêm', 'Săn sổ CCC luôn. DV Lại Yên lô góc 40m2 giá hợp lý để đầu tư', 'Bán nhà lô góc Nguyễn Đổng Chi - Ô tô tránh - View Vinhomes - Hiện đã xong phần khung 5 tầ', 'Bán biệt thự đường nguyễn Khuyến KĐT Văn Quán, Hà Đông 220m2*4T mặt tiền 10m, full nội thấ', 'Bán đất chính chủ Xã Tân Tiến, Xuân Mai, Hà Nội diện tích: 108m2 (full thổ cư) mặt tiền: 5']
+Ví dụ bị loại ở bước 4: ['Chính chủ gửi bán 135m2 đất thổ cư An Thượng ô tô vào nhà', 'Bán toà building đường Nguyễn Hữu Thọ 90m2 9 tầng vp + ở cực đỉnh. LH: [phone_number]', 'Cực Sốc! Siêu siêu rẻ! Phân lô - ô tô - kinh doanh. Nhà đẹp ở luôn. Full nội thất', 'Vĩnh Phúc - đầu tư - chốt - 8,45 tỷ', 'SIÊU PHẨM 78m2 XÃ ĐÀN 30M RA MẶT PHỐ DT RỘNG ĐỂ 3 THẾ HỆ Ở THOẢI MÁI', 'Đất vàng mặt tiền Gia Lâm - kinh doanh đỉnh, full thổ cư, chốt deal ngay']
+Ví dụ bị loại ở bước 5:           property_type_name     price_vnd    area            ppm
+25551                    Đất  2.400000e+07    93.0       0.258065
+497829  Biệt thự/Nhà liền kề  2.160000e+10  1300.0      16.615385
+135074                   Nhà  7.000000e+10    77.0     909.090909
+371782                   Nhà  6.799900e+13   100.0  679990.000000
+201861                   Nhà  3.250000e+09    50.0      65.000000
+212161                   Đất  9.000000e+09  1470.0       6.122449
+{
+ "truoc_khu_trung": {
+  "n": 504919,
+  "n_quan": 30,
+  "n_phuong": 489,
+  "n_ten_phuong": 465,
+  "n_duong": 1573,
+  "n_don_vi": 8034,
+  "don_vi_ge10": 2871,
+  "don_vi_eq1": 1656,
+  "tin_tb_don_vi": 62.8,
+  "tin_tv_don_vi": 4.0,
+  "ti_le_tin_trong_don_vi_ge10": 0.9697,
+  "n_don_vi_khong_tinh_quan": 8030,
+  "don_vi_ge10_khong_tinh_quan": 2870
+ },
+ "sau_khu_trung": {
+  "n": 262410,
+  "n_quan": 30,
+  "n_phuong": 488,
+  "n_ten_phuong": 464,
+  "n_duong": 1571,
+  "n_don_vi": 7980,
+  "don_vi_ge10": 2394,
+  "don_vi_eq1": 2553,
+  "tin_tb_don_vi": 32.9,
+  "tin_tv_don_vi": 3.0,
+  "ti_le_tin_trong_don_vi_ge10": 0.9438,
+  "n_don_vi_khong_tinh_quan": 7976,
+  "don_vi_ge10_khong_tinh_quan": 2393
+ },
+ "sau_khu_trung_neu_khoa_co_quan": 262410,
+ "loai_hinh_goc": {
+  "Nhà": 549408,
+  "Căn hộ chung cư": 303589,
+  "Đất": 181534,
+  "Biệt thự/Nhà liền kề": 92936,
+  "Shophouse": 13075
+ },
+ "loai_hinh_cuoi": {
+  "Nhà": 197847,
+  "Đất": 41389,
+  "Biệt thự/Nhà liền kề": 20756,
+  "Shophouse": 2418
+ },
+ "trung_vi_gia_m2_cuoi": {
+  "Biệt thự/Nhà liền kề": 281.5,
+  "Nhà": 255.8,
+  "Shophouse": 189.4,
+  "Đất": 119.1
+ },
+ "gia_duoi_50tr_sau_buoc1": 334
+}
+         so_phuong  so_ten  so_tin
+thang                             
+2025-06        487     465   78202
+2025-07        488     466  111603
+2025-08        488     468  113312
+2025-09        489     466  107570
+2025-10        496     475  121506
+2025-11        488     466  116707
+2025-12        490     468  125103
+2026-01        472     452   69063
+2026-02        452     434   45635
+2026-03        488     465  106560
+       quan        phuong  so_tin_sau_loc
+   Cầu Giấy      Nghĩa Đô          5372.0
+  Phú Xuyên    Phượng Dực            11.0
+   Đông Anh     Kim Chung           413.0
+    Gia Lâm      Dương Xá           188.0
+ Thạch Thất      Thạch Xá             1.0
+    Ứng Hòa Quảng Phú Cầu             6.0
+    Mê Linh    Tiền Phong            65.0
+  Chương Mỹ      Tốt Động            13.0
+    Gia Lâm      Phù Đổng            38.0
+    Sóc Sơn       Đức Hòa             3.0
+      Ba Vì      Tây Đằng             2.0
+   Cầu Giấy     Dịch Vọng          3430.0
+   Đông Anh       Võng La           204.0
+ Thường Tín        Lê Lợi             7.0
+   Quốc Oai     Ngọc Liệp            28.0
+ Thanh Xuân   Thượng Đình           868.0
+   Đông Anh        Cổ Loa           149.0
+Bắc Từ Liêm      Liên Mạc           622.0
+  Hoàng Mai       Tân Mai          1816.0
+   Đông Anh    Nguyên Khê           579.0
+Đối chiếu Đà Nẵng với funnel.csv: KHỚP

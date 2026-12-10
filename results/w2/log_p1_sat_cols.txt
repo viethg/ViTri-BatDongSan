@@ -1,0 +1,14 @@
+Bảng ảnh: 71 cột (không tính scope_row, id, dac_trung_muc_phuong)
+- Chỉ số phổ Sentinel-2 (NDVI, NDBI, MNDWI, độ sáng, tỉ lệ xây dựng, tỉ lệ nước; 150/500/1.500 m) + độ lệch NDVI: 19 cột
+    s2_ndvi_150m, s2_ndvi_500m, s2_ndvi_1500m, s2_ndbi_150m, s2_ndbi_500m, s2_ndbi_1500m, s2_mndwi_150m, s2_mndwi_500m, s2_mndwi_1500m, s2_do_sang_150m, s2_do_sang_500m, s2_do_sang_1500m, s2_ti_le_xay_dung_150m, s2_ti_le_xay_dung_500m, s2_ti_le_xay_dung_1500m, s2_ti_le_nuoc_150m, s2_ti_le_nuoc_500m, s2_ti_le_nuoc_1500m, s2_ndvi_dolech_500m
+- Địa hình (độ cao, độ dốc): 4 cột
+    do_cao_m, do_cao_tb_500m, do_cao_so_voi_1500m, do_doc_tb_500m
+- PCA 32 chiều SSL4EO-S12 2,24 km, trung bình các điểm của đơn vị (pcXX_tb): 32 cột
+    pc00_tb, pc01_tb, pc02_tb, pc03_tb, pc04_tb, pc05_tb, pc06_tb, pc07_tb, pc08_tb, pc09_tb, pc10_tb, pc11_tb, pc12_tb, pc13_tb, pc14_tb, pc15_tb, pc16_tb, pc17_tb, pc18_tb, pc19_tb, pc20_tb, pc21_tb, pc22_tb, pc23_tb, pc24_tb, pc25_tb, pc26_tb, pc27_tb, pc28_tb, pc29_tb, pc30_tb, pc31_tb
+- Độ lệch chuẩn 8 thành phần PCA đầu giữa các điểm của đơn vị (pcXX_dl): 8 cột
+    pc00_dl, pc01_dl, pc02_dl, pc03_dl, pc04_dl, pc05_dl, pc06_dl, pc07_dl
+- Giá trị nhỏ nhất 8 thành phần PCA đầu giữa các điểm của đơn vị (pcXX_min): 8 cột
+    pc00_min, pc01_min, pc02_min, pc03_min, pc04_min, pc05_min, pc06_min, pc07_min
+
+Giữ trong v5 (SAT_P1): 55 cột = 23 chỉ số + 32 PCA
+Bỏ khỏi v5 (SAT_BO, ngoài biến thể khai báo): 16 cột: pc00_dl, pc01_dl, pc02_dl, pc03_dl, pc04_dl, pc05_dl, pc06_dl, pc07_dl, pc00_min, pc01_min, pc02_min, pc03_min, pc04_min, pc05_min, pc06_min, pc07_min

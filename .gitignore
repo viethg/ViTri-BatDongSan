@@ -1,0 +1,63 @@
+# Dữ liệu lớn: không đưa vào git, chỉ lưu md5 (results/w2/manifest_p1.csv). PROTOCOL mục 4.1.
+*.parquet
+*.gpkg
+*.tif
+*.tiff
+*.npy
+*.npz
+# Dữ liệu ngoài đã tải (trước 22/11/2026: data_ext/)
+data/external/
+data_ext/
+# cache Hugging Face (nếu có bản trong dự án)
+.cache/
+hf_cache/
+huggingface/
+
+# Python, Office
+__pycache__/
+*.pyc
+~$*
+.ipynb_checkpoints/
+
+# Bộ nhớ đệm và file chỉ dùng cục bộ, gồm vector và hình có chứa ảnh 0,6 m được cung cấp (decision_log điểm 167).
+# Trước 22/11/2026: W2/cache/, W3/cache/ → nay cache/w2/, cache/w3/.
+cache/
+W2/cache/
+W3/cache/
+
+# Báo cáo .docx (quyết định người dùng 22/11/2026): không đưa vào git
+reports/**/*.docx
+archive/**/*.docx
+
+# Công cụ gán nhãn có dữ liệu tin (chỉ dùng cục bộ)
+tools/gan_nhan_hn.html
+
+# PoC định giá: dữ liệu xuất (docs/app/SPEC_POC.md)
+poc/data/
+poc/trang_thai/
+poc/data_gia/
+poc/data_hcm/
+poc/data_hn/
+archive/trung_lap/*.csv
+
+# Khóa API (04/12/2026): chỉ để cục bộ, không bao giờ đưa vào git
+.env
+# Mẫu gán tay có văn bản tin rao (w5): chỉ cục bộ
+data/labels/w5/*_van_ban.csv
+data/labels/w5/*_van_ban.xlsx
+data/labels/w5/*_van_ban.html
+
+# vin2: dữ liệu cào (05/12, điểm 442)
+data/raw/vin2/
+data/raw/geo/
+
+# Không đưa lên GitHub (10/12/2026): dữ liệu trung gian, dữ liệu cào thử, file phụ của LaTeX
+data/interim/
+data/raw/
+*.aux
+*.nav
+*.out
+*.snm
+*.toc
+*.synctex.gz
+reports/final/slide/*.log

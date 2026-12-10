@@ -1,0 +1,21 @@
+{
+ "goc": {
+  "trang_thai": "bo_qua_da_co",
+  "luc": "2026-12-05 21:49:13"
+ },
+ "R0_s42": {
+  "trang_thai": "bo_qua_da_co",
+  "luc": "2026-12-05 21:49:13"
+ },
+ "R25_s42": {
+  "trang_thai": "bo_qua_da_co",
+  "luc": "2026-12-05 21:49:13"
+ },
+ "tong": "xong",
+ "pid": 5024,
+ "lenh_chay_lai": [
+  "src/geo/c0_chay.py",
+  "--thu"
+ ],
+ "buoc_loi": []
+}

@@ -1,0 +1,10 @@
+
+===== 2026-12-05 22:42 | S1_s43 (fold_don_vi_s43, mức học 100%) | thử=False | pid 29348 =====
+L0: R² 0.4379 | MdAPE 29.02% (16 giây)
+L0nn: R² 0.6128 | MdAPE 21.53% (15 giây)
+K1: R² 0.7908 | MdAPE 17.38% (21 giây)
+K2: R² 0.8195 | MdAPE 14.93% (15 giây)
+K3: R² 0.8301 | MdAPE 14.22% (28 giây)
+K5: R² 0.8341 | MdAPE 14.10% (44 giây)
+K5nn: R² 0.8382 | MdAPE 13.86% (42 giây)
+Xong S1_s43 (3.0 phút)

@@ -1,0 +1,36 @@
+===== 2026-12-05 21:42 | A1(a) | thử=True =====
+===== 2026-12-05 21:43 | A1(a) | thử=True =====
+Từ vựng 49,598 cụm; 2.000 cụm |hệ số| lớn nhất: |hệ số| 0.187–2.018; dương 905, âm 1095; cụm có chữ số (phải 0): 0
+Khóa: OpenRouter có; DeepSeek có (không in giá trị)
+Vòng 1: còn 40 cụm, gọi openrouter/deepseek/deepseek-v4.1-flash-1017
+  LLM lỗi HTTP 429: openrouter/deepseek/deepseek-v4.1-flash-1017 lần 1; {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"deepseek/deepseek-v4.1-flash-101
+  LLM lỗi HTTP 429: openrouter/deepseek/deepseek-v4.1-flash-1017 lần 2; {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"deepseek/deepseek-v4.1-flash-101
+  LLM lỗi HTTP 429: openrouter/deepseek/deepseek-v4.1-flash-1017 lần 3; {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"deepseek/deepseek-v4.1-flash-101
+  LLM lỗi HTTP 429: openrouter/deepseek/deepseek-v4.1-flash-1017 lần 4; {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"deepseek/deepseek-v4.1-flash-101
+  LLM lỗi HTTP 429: openrouter/deepseek/deepseek-v4.1-flash-1017 lần 5; {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"deepseek/deepseek-v4.1-flash-101
+===== 2026-12-05 21:53 | A1(a) | thử=True =====
+Khóa: OpenRouter có; DeepSeek có (không in giá trị)
+Vòng 1: còn 40 cụm, gọi deepseek/deepseek-flash
+  lô: 20/20 cụm, 1158+328 token, 0.0007 USD, ok
+  lô: 20/20 cụm, 1178+320 token, 0.0007 USD, ok
+Chi phí LLM cộng dồn: 0.0015 USD; khong_ro: 0
+    nhom  so_cum  tong_abs_he_so  duong  am
+cau_truc       4        4.935649      2   2
+dia_danh      14       14.300705      7   7
+    khac      17       21.227933      4  13
+ phap_ly       1        1.148586      0   1
+   vi_mo       4        3.906925      2   2
+Mẫu kiểm: 19 cụm ({'khac': np.int64(5), 'dia_danh': np.int64(5), 'cau_truc': np.int64(4), 'vi_mo': np.int64(4), 'phap_ly': np.int64(1)}). Xong A1(a).
+===== 2026-12-05 21:53 | A1(a) | thử=True =====
+Khóa: OpenRouter có; DeepSeek có (không in giá trị)
+Vòng 1: còn 40 cụm, gọi deepseek/deepseek-flash
+  lô: 20/20 cụm, 1340+338 token, 0.0008 USD, ok
+  lô: 20/20 cụm, 1360+326 token, 0.0008 USD, ok
+Chi phí LLM cộng dồn: 0.0031 USD; khong_ro: 0
+    nhom  so_cum  tong_abs_he_so  duong  am
+cau_truc       6        6.824121      3   3
+dia_danh      20       23.303473      8  12
+    khac       5        5.612150      1   4
+ phap_ly       1        1.148586      0   1
+   vi_mo       8        8.631468      3   5
+Mẫu kiểm: 21 cụm ({'dia_danh': np.int64(5), 'khac': np.int64(5), 'vi_mo': np.int64(5), 'cau_truc': np.int64(5), 'phap_ly': np.int64(1)}). Xong A1(a).

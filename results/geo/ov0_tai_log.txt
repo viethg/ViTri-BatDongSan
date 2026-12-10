@@ -1,0 +1,34 @@
+16 file
+file 00: xong (6 giây)
+file 01: xong (9 giây)
+file 02: xong (14 giây)
+file 03: xong (18 giây)
+file 04: xong (21 giây)
+file 05: xong (26 giây)
+file 06: xong (30 giây)
+file 07: xong (36 giây)
+file 08: xong (39 giây)
+file 09: xong (44 giây)
+file 10: xong (47 giây)
+file 11: xong (50 giây)
+file 12: xong (111 giây)
+file 13: xong (158 giây)
+file 14: xong (161 giây)
+file 15: xong (193 giây)
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\Desktop\New folder\src\geo\ov0_tai.py", line 96, in <module>
+    tai(c)
+    ~~~^^^
+  File "C:\Users\ADMIN\Desktop\New folder\src\geo\ov0_tai.py", line 85, in tai
+    n = c.sql(f"SELECT count(*) FROM read_parquet('{OUT}')").fetchone()[0]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\miniconda3\Lib\site-packages\duckdb\_relation.py", line 3011, in guarded
+    return function(*args, **kwargs)
+  File "C:\Users\ADMIN\miniconda3\Lib\site-packages\duckdb\_relation.py", line 1781, in __getattr__
+    return self._column(name)
+           ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\miniconda3\Lib\site-packages\duckdb\_relation.py", line 1808, in _column
+    raise AttributeError(msg)
+AttributeError: Relations no longer have fetchone(): a relation keeps no result between calls, so every call runs it again. Use rel.limit(1).fetchall() instead. Did you mean: 'fetchall'?
+16 file
+đã ghi data/external/overture/places_vn_2026-11-18.0.parquet: 2,296,945 điểm, 101.3 MB, 9 giây

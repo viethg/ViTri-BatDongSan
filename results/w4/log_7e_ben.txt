@@ -1,0 +1,17 @@
+
+===== 2026-11-25 21:01 | điểm 352 | commit 6b192a41d432a5f6e3674baf8bf3f2733367f1e4 | hạn 22:50 =====
+G* v7: giữa 0.0328 [0.0272; 0.0392] | trong 0.1203 [0.1089; 0.1320] | phần giữa 21.4%
+G* 7e: giữa 0.0209 [0.0179; 0.0244] | trong 0.1142 [0.1037; 0.1251] | phần giữa 15.5%
+Hiệu 7e − v7: Δgiữa -0.0119 [-0.0161; -0.0084] | Δtrong -0.0060 [-0.0081; -0.0040]
+s42: điểm Ridge lưu (md5 cc52061683b07702e9aa338c9ef4fc78); 7e chạy lại lệch lớn nhất 0.00e+00 (644 giây)
+(a) v7 + te_duong − v7: R² 0.8469 → 0.8481 | ΔR² +0.0012 [-0.0002; +0.0027] | ΔMdAPE -0.02 → không phân biệt được với 0
+(b) v8 + te_duong − v8: R² 0.8648 → 0.8654 | ΔR² +0.0005 [-0.0001; +0.0012] | ΔMdAPE +0.02 → không phân biệt được với 0
+Đọc (a): te_duong lấy lại 7% mức tăng của 7e-txt (+0,0173). (263 giây)
+  v7+te_duong − v7: Δgiữa -0.0017 [-0.0032; -0.0004] | Δtrong +0.0005 [-0.0000; +0.0009]
+  v8+te_duong − 7e: Δgiữa -0.0008 [-0.0013; -0.0002] | Δtrong +0.0002 [-0.0002; +0.0006]
+fold_don_vi_s43: v7 0.8441 → 7e 0.8627 | ΔR² +0.0186 [+0.0146; +0.0231] | ΔMdAPE -0.68 | điểm Ridge md5 3bd59d5d402a4ad5a75d2670adcc2aba (821 giây)
+fold_don_vi_s44: v7 0.8444 → 7e 0.8647 | ΔR² +0.0203 [+0.0158; +0.0258] | ΔMdAPE -0.78 | điểm Ridge md5 37f8cc2f5d644bd008fb163368c68246 (863 giây)
+fold_don_vi_s45: v7 0.8451 → 7e 0.8617 | ΔR² +0.0166 [+0.0130; +0.0207] | ΔMdAPE -0.66 | điểm Ridge md5 5deecaf901f9571713681a703d295df9 (596 giây)
+fold_don_vi_s46: v7 0.8468 → 7e 0.8627 | ΔR² +0.0159 [+0.0126; +0.0195] | ΔMdAPE -0.69 | điểm Ridge md5 3914f3e33c363f9ab23ae190128d2a47 (522 giây)
+Độ bền: 4/4 lần chia xong; ΔR² trung bình +0.0179 (nhỏ nhất +0.0159); KTC > 0 ở 4/4; ≥ 0,005 ở 4/4
+Kết thúc 22:03

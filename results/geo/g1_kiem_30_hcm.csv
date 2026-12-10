@@ -1,0 +1,31 @@
+﻿unit_id,ten_duong,phuong,nguon_phuong,ly_do,n_tin,chieu_dai_m,lat,lon,trong_phuong_300m,duong_gan_nhat,kc_duong_gan_nhat_m,kc_duong_cung_ten_m,kc_tam_phuong_m,ban_kinh_tuong_duong_m,xa_tam,sai
+42|Thủ Đức|Hiệp Bình Chánh,42,Thủ Đức|Hiệp Bình Chánh,kontur,exact,37,896,10.84722,106.73309,True,Đường Số 42,25.0,25.0,1294,1437,False,False
+55|6|10,55,6|10,kontur,exact,9,180,10.7374,106.62492,True,Đường số 55,0.0,0.0,363,690,False,False
+thai phien|11|14,Thái Phiên,11|14,kontur,giap_ranh,1,199,10.76346,106.6468,True,Thái Phiên,0.0,0.0,680,314,True,False
+nguyen huu tho|7|Tân Quy,Nguyễn Hữu Thọ,7|Tân Quy,kontur,giap_ranh,2,719,10.74292,106.70141,True,Nguyễn Hữu Thọ,0.3,0.3,933,541,False,False
+vo duy ninh|Bình Thạnh|22,Võ Duy Ninh,Bình Thạnh|22,kontur,exact,273,477,10.79152,106.71618,True,Hẻm 74 Võ Duy Ninh,11.2,44.7,414,759,False,False
+3b|Bình Chánh|Hưng Long,Số 3B,Bình Chánh|Hưng Long,kontur,giap_ranh,1,319,10.68347,106.61525,True,Đường Số 3B,0.2,0.2,2179,2027,False,False
+14|Bình Tân|An Lạc A,Số 14,Bình Tân|An Lạc A,kontur,exact,30,382,10.74567,106.61658,True,Đường số 14,1.3,1.3,574,598,False,False
+cao trieu phat|7|Tân Phong,Cao Triều Phát,7|Tân Phong,kontur,exact,6,606,10.73199,106.70948,True,Cao Triều Phát,0.4,0.4,744,1192,False,False
+2f|Bình Tân|An Lạc,2F,Bình Tân|An Lạc,kontur,exact,4,172,10.7263,106.61717,True,Đường số 2F,0.0,0.0,538,1246,False,False
+12|Bình Tân|An Lạc,Số 12,Bình Tân|An Lạc,kontur,exact,8,49,10.72021,106.61033,True,Đường số 12,0.0,0.0,899,1246,False,False
+tran van quang|Tân Bình|10,Trần Văn Quang,Tân Bình|10,kontur,exact,279,619,10.77959,106.64716,True,Trần Văn Quang,1.9,1.9,223,519,False,False
+5b|Bình Chánh|Vĩnh Lộc B,Số 5B,Bình Chánh|Vĩnh Lộc B,kontur,exact,1,102,10.77181,106.56518,True,Số 5B,0.0,0.0,2046,2367,False,False
+xo viet nghe tinh|Bình Thạnh|26,Xô Viết Nghệ Tĩnh,Bình Thạnh|26,kontur,exact,711,1004,10.81004,106.7136,True,Hẻm 694 Xô viết Nghệ Tĩnh,12.9,61.7,523,648,False,True
+do nhuan|Tân Phú|Tân Sơn Nhì,Đỗ Nhuận,Tân Phú|Tân Sơn Nhì,kontur,giap_ranh,16,219,10.80411,106.62605,True,Đỗ Nhuận,0.0,0.0,869,597,False,False
+c1|Tân Bình|12,C1,Tân Bình|12,kontur,giap_ranh,2,289,10.80344,106.64584,True,Đường C1,0.5,0.5,600,674,False,False
+dang minh tru|Tân Bình|10,Đặng Minh Trứ,Tân Bình|10,kontur,exact,39,313,10.78515,106.64713,True,Hẻm 23/43 Bùi Thế Mỹ,6.2,36.7,404,519,False,False
+ho hao hon|1|Cô Giang,Hồ Hảo Hớn,1|Cô Giang,kontur,exact,89,458,10.7613,106.69241,True,Hồ Hảo Hớn,5.4,5.4,177,338,False,False
+dong thanh 2 thang 6|Hóc Môn|Đông Thạnh,Đông Thạnh 2-6,Hóc Môn|Đông Thạnh,kontur,exact,4,947,10.89914,106.63293,True,Hẻm 283 Đông Thạnh,36.5,60.5,1235,2024,False,True
+bau cat 8|Tân Bình|14,Bàu Cát 8,Tân Bình|14,kontur,exact,10,266,10.78795,106.64215,True,Bàu Cát 8,0.2,0.2,651,506,False,False
+hoa lan|Phú Nhuận|2,Hoa Lan,Phú Nhuận|2,kontur,exact,234,660,10.79753,106.68912,True,Hoa Lan,11.2,11.2,306,343,False,False
+c3|Tân Bình|13,C3,Tân Bình|13,kontur,exact,1,227,10.80571,106.64652,True,Đường C3,0.0,0.0,582,644,False,False
+dien bien phu|3|1,Điện Biên Phủ,3|1,kontur,exact,164,384,10.76926,106.67559,True,Điện Biên Phủ,4.0,4.0,178,218,False,False
+nguyen cuu van|Bình Thạnh|17,Nguyễn Cửu Vân,Bình Thạnh|17,kontur,exact,642,650,10.796,106.70668,True,Hẻm 46 Nguyễn Cửu Vân,2.3,11.1,76,451,False,False
+ba xan|Cần Giờ|Bình Khánh,Bà Xán,Cần Giờ|Bình Khánh,kontur,exact,19,3009,10.61876,106.83029,True,Bà Xán,39.3,39.3,4595,3701,False,False
+bui huu dien|Bình Tân|An Lạc A,Bùi Hữu Diện,Bình Tân|An Lạc A,kontur,exact,47,516,10.74359,106.61888,True,Đường Bùi Hữu Diên,0.0,0.0,518,598,False,False
+lac long quan|Tân Bình|9,Lạc Long Quân,Tân Bình|9,kontur,exact,342,566,10.77701,106.64922,True,Hẻm 565 Lạc Long Quân,21.7,42.0,297,399,False,False
+8|Gò Vấp|15,Số 8,Gò Vấp|15,kontur,giap_ranh,1,73,10.84817,106.6782,True,Đường Số 8,0.0,0.0,962,671,False,False
+29|Thủ Đức|Long Thạnh Mỹ,29,Thủ Đức|Long Thạnh Mỹ,kontur,exact,1,386,10.8468,106.83269,True,Đường Số 29,1.0,1.0,1102,1957,False,False
+nguyen thai binh|1|Cầu Ông Lãnh,Nguyễn Thái Bình,1|Cầu Ông Lãnh,kontur,giap_ranh,1,314,10.76809,106.69848,True,Nguyễn Thái Bình,2.0,2.0,353,269,False,False
+pham van chieu|Gò Vấp|14,Phạm Văn Chiêu,Gò Vấp|14,kontur,exact,1366,1944,10.84813,106.64818,True,Hẻm 212 Phạm Văn Chiêu,6.3,10.8,1012,812,False,False

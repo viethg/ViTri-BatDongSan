@@ -1,0 +1,11 @@
+﻿mau,dac_trung,nguon,n,nhan_co,nguon_co,ca_hai,khop_khi_ca_hai_pct,tim_duoc_pct,nguon_co_ma_nhan_trong
+mẫu 150,Mặt tiền,regex mới,150,103,99,97,100.0,94.2,2
+mẫu 150,Mặt tiền,hợp nhất p1,149,103,127,100,96.0,93.2,27
+mẫu 150,Độ rộng đường,regex mới,150,83,82,82,100.0,98.8,0
+mẫu 150,Độ rộng đường,hợp nhất p1,149,83,96,82,96.3,95.2,14
+mẫu 150,Số tầng (nhà),regex mới,75,57,58,57,96.5,96.5,1
+mẫu 150,Số tầng (nhà),hợp nhất p1,74,57,60,57,94.7,94.7,3
+mẫu 150,Phòng ngủ (nhà),regex mới,75,41,41,40,95.0,92.7,1
+mẫu 150,Phòng ngủ (nhà),hợp nhất p1,74,41,56,41,100.0,100.0,15
+mẫu 150,Phòng vệ sinh (nhà),regex mới,75,27,24,24,95.8,85.2,0
+mẫu 150,Phòng vệ sinh (nhà),hợp nhất p1,74,27,50,26,96.2,92.6,24

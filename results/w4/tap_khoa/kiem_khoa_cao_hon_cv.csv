@@ -1,0 +1,24 @@
+﻿khu_vuc,chi_so,gia_tri
+Đà Nẵng nhà đất,% tin tập khóa có đơn vị trong CV,0.0
+Đà Nẵng nhà đất,% tin tập khóa có phường trong CV,100.0
+TP. HCM,% tin tập khóa có đơn vị trong CV,0.0
+TP. HCM,% tin tập khóa có phường trong CV,100.0
+Hà Nội,% tin tập khóa có đơn vị trong CV,0.0
+Hà Nội,% tin tập khóa có phường trong CV,100.0
+Đà Nẵng nhà đất,phương sai y – phần CV (OOF s42),0.5234587236623309
+Đà Nẵng nhà đất,MSE thang ln v8 – phần CV (OOF s42),0.07076325026402047
+Đà Nẵng nhà đất,MAE thang ln v8 – phần CV (OOF s42),0.17871246458217596
+Đà Nẵng nhà đất,R² v8 – phần CV (OOF s42),0.8648159882236142
+Đà Nẵng nhà đất,phương sai y – tập khóa,0.45581106920276565
+Đà Nẵng nhà đất,MSE thang ln v8 – tập khóa,0.046301039474647136
+Đà Nẵng nhà đất,MAE thang ln v8 – tập khóa,0.15282001394456968
+Đà Nẵng nhà đất,R² v8 – tập khóa,0.8984205461362977
+Đà Nẵng nhà đất,"R² nếu MSE như CV, phương sai như tập khóa",0.844753111442009
+Đà Nẵng nhà đất,"R² nếu MSE như tập khóa, phương sai như CV",0.9115478692365538
+Đà Nẵng nhà đất,R² v8 fold 0,0.8793787346420532
+Đà Nẵng nhà đất,R² v8 fold 1,0.8692133083490046
+Đà Nẵng nhà đất,R² v8 fold 2,0.8481310995697366
+Đà Nẵng nhà đất,R² v8 fold 3,0.8617355732533349
+Đà Nẵng nhà đất,R² v8 fold 4,0.8618164760125222
+Đà Nẵng nhà đất,số tin gần trùng CV–tập khóa,82.0
+Đà Nẵng nhà đất,R² v8 bỏ gần trùng,0.8978299436011002

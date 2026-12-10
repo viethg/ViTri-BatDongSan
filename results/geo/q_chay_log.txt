@@ -1,0 +1,12 @@
+
+===== runner geo_q bắt đầu 2026-12-06 23:23:51 (pid 26152) =====
+q1_dac_trung: đã có đầu ra, bỏ qua
+q1_mo_hinh: đã có đầu ra, bỏ qua
+
+===== runner geo_q bắt đầu 2026-12-06 23:33:39 (pid 11144) =====
+q1_dac_trung: đã có đầu ra, bỏ qua
+q1_mo_hinh: đã có đầu ra, bỏ qua
+q2_tang: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 69, 'luc': '2026-12-06 23:34:48'}
+q3_cham: {'trang_thai': 'loi', 'ma_thoat': 1, 'giay': 16, 'luc': '2026-12-06 23:35:04'}
+q9_tong_hop: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 38, 'luc': '2026-12-06 23:35:43'}
+===== runner geo_q kết thúc 2026-12-06 23:35:43; bước lỗi: ['q3_cham'] =====

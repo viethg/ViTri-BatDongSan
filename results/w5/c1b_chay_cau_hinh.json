@@ -1,0 +1,24 @@
+{
+ "cot_can_llm": [
+  "tang_so",
+  "tang_nhom",
+  "can_goc",
+  "so_hong",
+  "nguoi_dang",
+  "uu_dai",
+  "tinh_trang",
+  "nhieu_can"
+ ],
+ "chay_nen": true,
+ "cach_gui": "cau",
+ "co_lo_deepseek": 25,
+ "mo_hinh_openrouter": "O-ernie-5.5-flash-preview",
+ "precision_tb_150": {
+  "D-best-50": 0.9293333333333332,
+  "D-cau-25": 0.9459166666666667,
+  "D-full-25": 0.9345833333333333,
+  "O-ernie-5.5-flash-preview": 0.8875833333333333,
+  "O-nemotron-3.5-lightning": 0.4563333333333333
+ },
+ "mo_hinh_openrouter_id": "baidu/ernie-5.5-flash-preview:free"
+}

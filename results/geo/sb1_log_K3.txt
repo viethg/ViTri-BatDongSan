@@ -1,0 +1,54 @@
+
+===== sb1 SIMEX Đà Nẵng, nhóm K3 2026-12-09 13:33:22 (pid 29344) =====
+pois.json: 6,872 điểm; tiện ích bị nhiễu: 6,834; giữ cố định (sân bay, bãi tắm): 38
+KIỂM tính lại 28 cột POI từ pois.json so với listing_osm_features_p1: lệch lớn nhất 0, số ô NaN khác 0
+Cột đổi theo nhiễu (25): n_giao_duc_500m, n_giao_duc_1000m, n_y_te_500m, n_y_te_1000m, n_cho_sieu_thi_500m, n_cho_sieu_thi_1000m, n_an_uong_500m, n_an_uong_1000m, n_tai_chinh_500m, n_tai_chinh_1000m, n_du_lich_500m, n_du_lich_1000m, n_giai_tri_500m, n_giai_tri_1000m, n_ton_giao_500m, n_ton_giao_1000m, n_cua_hang_500m, n_cua_hang_1000m, n_poi_500m, kc_truong_m, kc_benh_vien_m, kc_cho_m, kc_truong_m_min, kc_cho_m_min, n_poi_500m_dolech
+Cột OSM giữ nguyên (28): kc_bien_m, kc_song_m, kc_mat_nuoc_m, kc_bai_tam_m, kc_san_bay_m, kc_trung_tam_m, dai_duong_250m_km, dai_duong_500m_km, n_cong_trinh_250m, ti_le_phu_cong_trinh_250m, n_cong_trinh_500m, ti_le_phu_cong_trinh_500m, dt_cong_trinh_tv_500m, ti_le_dat_dan_cu_500m, ti_le_dat_thuong_mai_500m, ti_le_dat_cong_nghiep_500m, ti_le_dat_xanh_500m, kc_bien_m_min, kc_song_m_min, kc_trung_tam_m_min, kc_bai_tam_m_min, ti_le_phu_cong_trinh_250m_dolech, cap_duong, chieu_dai_don_vi_m, so_diem, dt_phuong_km2, mat_do_dan_so, dac_trung_muc_phuong
+Đỉnh đường có tên (nơi đặt điểm giả): 52,341
+Trọng số lệch: 37,002 tin dựng chỉ số; 6,342 điểm có tin trong 1 km, 530 điểm w = 1
+  KIỂM p = 0 K3 S1: MdAPE 14.065% (OOF đã lưu 14.065%), lệch dự đoán lớn nhất 0.00e+00
+  KIỂM p = 0 K3 S2: MdAPE 16.651% (OOF đã lưu 16.651%), lệch dự đoán lớn nhất 0.00e+00
+p0: gốc; K3 S1 14.065%; K3 S2 16.651% (38 s; tổng 45 s)
+xoa_0.1_s42: xóa 675 điểm (9.9% tiện ích); K3 S1 13.997%; K3 S2 16.523% (56 s; tổng 101 s)
+xoa_0.1_s43: xóa 720 điểm (10.5% tiện ích); K3 S1 13.942%; K3 S2 17.033% (70 s; tổng 170 s)
+xoa_0.1_s44: xóa 664 điểm (9.7% tiện ích); K3 S1 14.011%; K3 S2 16.796% (84 s; tổng 254 s)
+xoa_0.2_s42: xóa 1,415 điểm (20.7% tiện ích); K3 S1 13.954%; K3 S2 16.784% (79 s; tổng 333 s)
+xoa_0.2_s43: xóa 1,422 điểm (20.8% tiện ích); K3 S1 14.045%; K3 S2 16.809% (103 s; tổng 436 s)
+xoa_0.2_s44: xóa 1,367 điểm (20.0% tiện ích); K3 S1 14.095%; K3 S2 16.949% (118 s; tổng 553 s)
+xoa_0.4_s42: xóa 2,770 điểm (40.5% tiện ích); K3 S1 14.010%; K3 S2 16.636% (128 s; tổng 681 s)
+xoa_0.4_s43: xóa 2,757 điểm (40.3% tiện ích); K3 S1 14.027%; K3 S2 16.601% (109 s; tổng 790 s)
+xoa_0.4_s44: xóa 2,702 điểm (39.5% tiện ích); K3 S1 14.047%; K3 S2 16.790% (136 s; tổng 926 s)
+xoa_0.6_s42: xóa 4,168 điểm (61.0% tiện ích); K3 S1 14.040%; K3 S2 16.586% (104 s; tổng 1030 s)
+xoa_0.6_s43: xóa 4,080 điểm (59.7% tiện ích); K3 S1 14.072%; K3 S2 16.397% (99 s; tổng 1129 s)
+xoa_0.6_s44: xóa 4,064 điểm (59.5% tiện ích); K3 S1 14.052%; K3 S2 17.186% (112 s; tổng 1242 s)
+lech_0.1_s42: xóa 680 điểm (10.0% tiện ích); K3 S1 13.921%; K3 S2 16.769% (116 s; tổng 1358 s)
+lech_0.1_s43: xóa 716 điểm (10.5% tiện ích); K3 S1 14.003%; K3 S2 16.937% (96 s; tổng 1454 s)
+lech_0.1_s44: xóa 640 điểm (9.4% tiện ích); K3 S1 13.995%; K3 S2 17.178% (104 s; tổng 1559 s)
+lech_0.2_s42: xóa 1,386 điểm (20.3% tiện ích); K3 S1 14.023%; K3 S2 16.830% (94 s; tổng 1652 s)
+lech_0.2_s43: xóa 1,449 điểm (21.2% tiện ích); K3 S1 14.068%; K3 S2 16.850% (97 s; tổng 1750 s)
+lech_0.2_s44: xóa 1,387 điểm (20.3% tiện ích); K3 S1 14.017%; K3 S2 16.891% (75 s; tổng 1824 s)
+lech_0.4_s42: xóa 2,777 điểm (40.6% tiện ích); K3 S1 14.135%; K3 S2 17.056% (56 s; tổng 1880 s)
+lech_0.4_s43: xóa 2,773 điểm (40.6% tiện ích); K3 S1 13.969%; K3 S2 17.430% (54 s; tổng 1934 s)
+lech_0.4_s44: xóa 2,734 điểm (40.0% tiện ích); K3 S1 14.114%; K3 S2 17.292% (62 s; tổng 1996 s)
+lech_0.6_s42: xóa 4,007 điểm (58.6% tiện ích); K3 S1 14.123%; K3 S2 17.301% (59 s; tổng 2056 s)
+lech_0.6_s43: xóa 3,995 điểm (58.5% tiện ích); K3 S1 14.145%; K3 S2 17.531% (57 s; tổng 2112 s)
+lech_0.6_s44: xóa 3,984 điểm (58.3% tiện ích); K3 S1 14.179%; K3 S2 17.455% (55 s; tổng 2168 s)
+doi_50_s42: dời 6,834 điểm 50 m; K3 S1 14.080%; K3 S2 16.691% (53 s; tổng 2221 s)
+doi_50_s43: dời 6,834 điểm 50 m; K3 S1 14.072%; K3 S2 16.667% (62 s; tổng 2283 s)
+doi_50_s44: dời 6,834 điểm 50 m; K3 S1 14.071%; K3 S2 16.724% (64 s; tổng 2347 s)
+doi_100_s42: dời 6,834 điểm 100 m; K3 S1 14.025%; K3 S2 16.740% (68 s; tổng 2415 s)
+doi_100_s43: dời 6,834 điểm 100 m; K3 S1 14.059%; K3 S2 16.626% (67 s; tổng 2482 s)
+doi_100_s44: dời 6,834 điểm 100 m; K3 S1 14.102%; K3 S2 16.679% (73 s; tổng 2555 s)
+doi_200_s42: dời 6,834 điểm 200 m; K3 S1 14.038%; K3 S2 16.860% (72 s; tổng 2627 s)
+doi_200_s43: dời 6,834 điểm 200 m; K3 S1 14.015%; K3 S2 16.825% (111 s; tổng 2738 s)
+doi_200_s44: dời 6,834 điểm 200 m; K3 S1 13.975%; K3 S2 16.629% (74 s; tổng 2813 s)
+gia_0.1_s42: thêm 683 điểm giả; K3 S1 14.006%; K3 S2 16.482% (76 s; tổng 2889 s)
+gia_0.1_s43: thêm 683 điểm giả; K3 S1 14.039%; K3 S2 16.842% (59 s; tổng 2948 s)
+gia_0.1_s44: thêm 683 điểm giả; K3 S1 14.002%; K3 S2 16.478% (74 s; tổng 3022 s)
+gia_0.2_s42: thêm 1,367 điểm giả; K3 S1 14.134%; K3 S2 16.795% (59 s; tổng 3082 s)
+gia_0.2_s43: thêm 1,367 điểm giả; K3 S1 14.077%; K3 S2 16.400% (74 s; tổng 3156 s)
+gia_0.2_s44: thêm 1,367 điểm giả; K3 S1 14.158%; K3 S2 16.881% (73 s; tổng 3229 s)
+gia_0.4_s42: thêm 2,734 điểm giả; K3 S1 14.145%; K3 S2 16.577% (88 s; tổng 3317 s)
+gia_0.4_s43: thêm 2,734 điểm giả; K3 S1 14.096%; K3 S2 16.340% (82 s; tổng 3399 s)
+gia_0.4_s44: thêm 2,734 điểm giả; K3 S1 14.075%; K3 S2 16.757% (105 s; tổng 3504 s)
+sb1 K3 xong (3504 s)

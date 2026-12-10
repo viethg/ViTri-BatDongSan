@@ -1,0 +1,27 @@
+2. Gán dự án (luật bản 2): văn bản 10,406, cột 7,897, không có 1,387; trong đó đổi khác cột 1,892 tin; gán cho tin có cột trống 1,291 tin
+1. Phễu:
+   0. Toàn bộ Đà Nẵng                            185,973
+   1. Loại tin cho thuê                          185,968
+   2. Chỉ căn hộ chung cư                         30,729
+   3. Giá > 0, diện tích > 0                      22,999
+   4. Có phường và (đường hoặc tên dự án)         19,707
+   5. Giá/m² trong [0,5; 1.500] triệu             19,690
+   8. Khử trùng lặp luật C (giữ tin mới nhất)      9,449
+   Cờ quảng cáo mở bán: 30.7% số tin (2,897); không loại
+   Dự án: 85 dự án, 93.7% số tin; phần không có dự án: 157 đơn vị (đường × phường), 599 tin
+
+4. Nhóm tài sản 8,863 (nhóm ≥ 2 tin 579); nhóm dự án 242 (nối ≥ 2 đơn vị: 0; lớn nhất 747 tin)
+
+5. Tin đã đọc tay (mẫu 1–5): 312 raw_row; còn trong phạm vi sau khử trùng lặp: 96
+   Tập khóa: 1,585 tin (16.8%), 102 nhóm dự án, 28 dự án có tên; phần CV 7,848; bỏ (đã đọc tay, thuộc nhóm khóa) 16
+   3 dự án lớn nhất trong tập khóa: filmore 210 tin; sun ponte residence 187 tin; sang residence 162 tin
+   md5 data\lockbox\chung_cu_lockbox_ids.csv: 0f6f647e7310f8fc46bc8e73fd4c3aae; md5 data/processed/df_scope_cc.parquet: d5f245fd46e16d91cb11a3516282c56b
+   Theo quận: Cẩm Lệ 304.0/1582.0 (19.2%); Hải Châu 320.0/2140.0 (15.0%); Liên Chiểu 97.0/630.0 (15.4%); Ngũ Hành Sơn 325.0/1968.0 (16.5%); Sơn Trà 525.0/3042.0 (17.3%); Thanh Khê 14.0/87.0 (16.1%)
+   Theo tháng (%): 2025-06 5.4/4.7; 2025-07 8.1/7.8; 2025-08 6.1/7.1; 2025-09 8.4/8.4; 2025-10 9.8/10.3; 2025-11 12.0/11.4; 2025-12 14.9/13.4; 2026-01 11.1/11.3; 2026-02 7.0/8.5; 2026-03 17.2/17.2
+   Cờ quảng cáo: tập khóa 20.8%, phần CV 32.7%
+
+6. Fold fold_du_an_s42: cỡ [1661, 1498, 1472, 1656, 1561]; mỗi nhóm dự án nằm gọn trong 1 fold (5 lần chia)
+
+7. data/labels/w4/cc_du_an_can_dinh_vi.csv: 57 dự án cần định vị (≥ 10 tin theo B′), chứa 8,785 tin theo luật C (93.0% số tin của df_scope_cc)
+   thay_doi: DA015 fpt plaza 3: gộp vào DA021 (fpt plaza 1 3 4); DA021 fpt plaza 1 3 4: gộp FPT Plaza 1 (DA021), 3 (DA015), 4 (DA027); DA027 fpt plaza 4: gộp vào DA021 (fpt plaza 1 3 4); DA057 vien dong meridian: biến mất (còn 3 tin sau gán lại)
+   số dự án chỉ đổi số tin: 41; không đổi: 15

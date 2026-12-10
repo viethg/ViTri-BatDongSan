@@ -1,0 +1,3 @@
+Chạy thử 500 tin (seed 42), văn bản đã che, tách từ pyvi: số token trung vị 144, p90 237, p99 468
+Tỉ lệ bị cắt ở 256 token: 6.6% (ngưỡng đổi sang bge-m3: > 20%) → giữ vietnamese-embedding
+Vector (500, 768); tách từ 0.9 giây, nhúng 99.2 giây (5.0 tin/giây) → ước toàn phần CV 43.187 tin: 144 phút

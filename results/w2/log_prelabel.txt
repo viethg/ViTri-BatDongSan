@@ -1,0 +1,26 @@
+          đặc_trưng       nguồn   n  n_nhãn_có  n_nguồn_có  n_cả_hai  khớp_khi_cả_hai  tìm_được  nguồn_có_mà_nhãn_trống
+           Mặt tiền       regex 150        103         100        98            100.0      95.1                       2
+           Mặt tiền     cột gốc 150        103         108        81             96.3      75.7                      27
+           Mặt tiền gốc + regex 150        103         128       101             97.0      95.1                      27
+      Độ rộng đường       regex 150         83          82        82            100.0      98.8                       0
+      Độ rộng đường     cột gốc 150         83          42        28             89.3      30.1                      14
+      Độ rộng đường gốc + regex 150         83          96        82             96.3      95.2                      14
+      Số tầng (nhà)       regex  75         57          58        57             96.5      96.5                       1
+      Số tầng (nhà)     cột gốc  75         57          24        21             85.7      31.6                       3
+      Số tầng (nhà) gốc + regex  75         57          61        57             94.7      94.7                       4
+    Phòng ngủ (nhà)       regex  75         41          41        40             95.0      92.7                       1
+    Phòng ngủ (nhà)     cột gốc  75         41          52        37            100.0      90.2                      15
+    Phòng ngủ (nhà) gốc + regex  75         41          56        41            100.0     100.0                      15
+Phòng vệ sinh (nhà)       regex  75         27          24        24             95.8      85.2                       0
+Phòng vệ sinh (nhà)     cột gốc  75         27          48        24             95.8      85.2                      24
+Phòng vệ sinh (nhà) gốc + regex  75         27          50        26             96.2      92.6                      24
+Lô góc: nhãn=1 20, regex=1 22, cả hai 20
+Nhà cấp 4: nhãn=1 4, regex=1 4, cả hai 4
+Có sổ: nhãn=1 25, regex=1 24, cả hai 24
+
+Regex sai, ví dụ:
+  frontage_m r81520: nhãn nan | regex 9.0 | Bán lô hoàng công chất sát nguyễn cơ thạch-nhìn ra minh mạng-t
+  frontage_m r104583: nhãn nan | regex 10.0 | Siêu phẩm căn hộ lô góc MT Trần Văn Thành, gần biển Mỹ Khê đan
+  floor_count r36461: nhãn 4.0 | regex 3.0 | BÁN NHÀ 3 TẦNG CÓ SÂN Ô TÔ NGỦ TRONG NHÀ SÁT ĐƯỜNG NGUYỄN HỮU 
+  floor_count r26074: nhãn 2.0 | regex 3.0 | Bán nhà 3 tầng ngay chợ An Hải Đông trung tâm Quận Sơn Trà 150
+  floor_count r98166: nhãn nan | regex 2.0 | Cơ hội đầu tư hiếm 10 căn nhà phố thương mại sát sông Hàn, tru

@@ -1,0 +1,26 @@
+{
+ "kb": "S1",
+ "nhan": "a1",
+ "fold": 4,
+ "bien_the": [
+  "day_du",
+  "chi_2000",
+  "chi_vi_mo",
+  "bo_vi_mo",
+  "chi_dia_danh",
+  "bo_dia_danh",
+  "chi_cau_truc",
+  "bo_cau_truc",
+  "chi_phap_ly",
+  "bo_phap_ly",
+  "chi_tinh_trang",
+  "bo_tinh_trang",
+  "chi_tiep_thi",
+  "bo_tiep_thi",
+  "chi_khac",
+  "bo_khac"
+ ],
+ "alpha": 3.0,
+ "xao": false,
+ "git": "affab83b5b2418dc960b6ab4429ab3fb801f2c55+sua_chua_commit"
+}

@@ -1,0 +1,45 @@
+===== w5 Bước 1a (1): đặc trưng vị trí dự án (2026-12-04 15:38); không dùng giá =====
+  đầu vào results/w5/c0b_toa_do_du_an.csv: md5 3772046aa4f2edcc93374dd6344e7dc3 (khớp)
+  đầu vào cache/w5/osm_ten_hn_hcm.parquet: md5 7c5ce7698cf163f032f2e601b9300fa5 (khớp)
+  Tái tạo khớp OSM của c0b: 961 dự án; nguồn và tọa độ trùng c0b_toa_do_du_an.csv (assert đạt)
+  Trích lớp từ PBF (một lượt): vùng có tên đã khớp (lấy diện tích) + lớp đặc trưng
+  Đọc PBF xong (326 s); lỗi dựng hình: {}
+  Ghi cache/w5/osm_lop_vi_tri.parquet (md5 6571a2cf01d1963139ad0a9062209b5e)
+  Số đối tượng theo lớp (trước ngưỡng diện tích): _vung_ten 25,349; mat_nuoc 15,041; truong 3,896; cong_vien 1,867; nghia_trang 1,495; cao_toc 1,317; kcn 1,248; song 967; duong_sat 628; benh_vien 511; mall 119; bai_rac 30
+  Đối tượng khớp là way/relation mà không dựng được vùng (diện tích tính 0): 0
+  Ga trùng tên Hà Nội 'Thượng Đình': 2 điểm (20.99768, 105.81225) cách ga kề gần nhất 1009 m; (20.99744, 105.81378) cách ga kề gần nhất 1024 m → giữ (20.99768, 105.81225)
+  Ga trùng tên Hà Nội 'Lê Đức Thọ': 2 điểm (21.03805, 105.77299) cách ga kề gần nhất 1019 m; (21.03701, 105.77137) cách ga kề gần nhất 1015 m → giữ (21.03701, 105.77137)
+  Ga dùng: Hà Nội 20, TP. HCM 14; ga thiếu trong metro.json: không
+  Ngưỡng diện tích ≥ 5 ha cho mặt nước, công viên, khu công nghiệp: mat_nuoc 1,208/15,041; cong_vien 92/1,867; kcn 541/1,248
+
+--- Phủ đặc trưng (dự án / số tin toàn bộ, theo toa_do_chinh_xac) ---
+  Hà Nội: 847 dự án; toa_do_chinh_xac = 1: 458 dự án (55,687 tin); khớp OSM nhưng vùng > 0,5 km²: 65 dự án
+    kc_tt_km: trung vị 7.0, ≤ 15 km 818 dự án, > 15 km 29
+    metro_800m        = 1 | chính xác=1: 97 dự án, 10,887 tin | chính xác=0: 63 dự án, 5,454 tin
+    nuoc_cv_500m      = 1 | chính xác=1: 302 dự án, 37,695 tin | chính xác=0: 216 dự án, 22,803 tin
+    tien_ich_1km      = 1 | chính xác=1: 456 dự án, 55,682 tin | chính xác=0: 386 dự án, 35,158 tin
+    mall_1km          = 1 | chính xác=1: 225 dự án, 25,823 tin | chính xác=0: 163 dự án, 13,910 tin
+    truong_1km        = 1 | chính xác=1: 456 dự án, 55,682 tin | chính xác=0: 386 dự án, 35,158 tin
+    benh_vien_1km     = 1 | chính xác=1: 336 dự án, 40,600 tin | chính xác=0: 265 dự án, 28,111 tin
+    kho_chiu_500m     = 1 | chính xác=1: 241 dự án, 25,902 tin | chính xác=0: 225 dự án, 20,966 tin
+    nghia_trang_500m  = 1 | chính xác=1: 222 dự án, 24,176 tin | chính xác=0: 215 dự án, 20,535 tin
+    bai_rac_500m      = 1 | chính xác=1: 0 dự án, 0 tin | chính xác=0: 0 dự án, 0 tin
+    kcn_500m          = 1 | chính xác=1: 50 dự án, 5,492 tin | chính xác=0: 30 dự án, 1,879 tin
+    duong_sat_500m    = 1 | chính xác=1: 61 dự án, 6,739 tin | chính xác=0: 42 dự án, 2,902 tin
+    cao_toc_500m      = 1 | chính xác=1: 81 dự án, 13,937 tin | chính xác=0: 78 dự án, 7,705 tin
+  Hồ Chí Minh: 749 dự án; toa_do_chinh_xac = 1: 427 dự án (42,490 tin); khớp OSM nhưng vùng > 0,5 km²: 11 dự án
+    kc_tt_km: trung vị 6.4, ≤ 15 km 723 dự án, > 15 km 26
+    metro_800m        = 1 | chính xác=1: 39 dự án, 6,887 tin | chính xác=0: 17 dự án, 838 tin
+    nuoc_cv_500m      = 1 | chính xác=1: 294 dự án, 33,606 tin | chính xác=0: 186 dự án, 16,121 tin
+    tien_ich_1km      = 1 | chính xác=1: 422 dự án, 42,124 tin | chính xác=0: 310 dự án, 23,644 tin
+    mall_1km          = 1 | chính xác=1: 148 dự án, 17,032 tin | chính xác=0: 109 dự án, 12,866 tin
+    truong_1km        = 1 | chính xác=1: 422 dự án, 42,124 tin | chính xác=0: 310 dự án, 23,644 tin
+    benh_vien_1km     = 1 | chính xác=1: 262 dự án, 25,472 tin | chính xác=0: 166 dự án, 11,769 tin
+    kho_chiu_500m     = 1 | chính xác=1: 77 dự án, 4,829 tin | chính xác=0: 44 dự án, 1,886 tin
+    nghia_trang_500m  = 1 | chính xác=1: 31 dự án, 1,676 tin | chính xác=0: 13 dự án, 959 tin
+    bai_rac_500m      = 1 | chính xác=1: 0 dự án, 0 tin | chính xác=0: 2 dự án, 15 tin
+    kcn_500m          = 1 | chính xác=1: 49 dự án, 3,422 tin | chính xác=0: 29 dự án, 912 tin
+    duong_sat_500m    = 1 | chính xác=1: 20 dự án, 793 tin | chính xác=0: 9 dự án, 331 tin
+    cao_toc_500m      = 1 | chính xác=1: 5 dự án, 888 tin | chính xác=0: 7 dự án, 432 tin
+
+  Ghi results/w5/c1a_vi_tri_du_an.csv (1,596 dòng), md5 f99d7df1d04aa6fc41fe3a3b9e5a7ebf

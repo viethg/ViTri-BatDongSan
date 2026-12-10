@@ -1,0 +1,19 @@
+PARAMS_V4: {'n_estimators': 400, 'learning_rate': 0.04, 'num_leaves': 31, 'min_child_samples': 30, 'subsample': 0.8, 'subsample_freq': 1, 'colsample_bytree': 0.8, 'random_state': 42, 'n_jobs': 8, 'verbose': -1}
+Phần CV: 8,553 tin, 2,017 đơn vị, 110 phường; 28 cột OSM + x, y
+  B P      xong (4 s)
+  B U      xong (6 s)
+  B E      xong (9 s)
+  B E+     xong (12 s)
+  B E_xáo  xong (15 s)
+B+D P      xong (18 s)
+B+D U      xong (21 s)
+B+D E      xong (25 s)
+B+D E+     xong (28 s)
+B+D E_xáo  xong (32 s)
+
+K6 (phép giả):
+              so_sanh    dR2  dR2_lo  dR2_hi
+    (B,E_xáo) − (B,U) 0.0107  0.0020  0.0185
+(B+D,E_xáo) − (B+D,U) 0.0033 -0.0016  0.0080
+
+K6 KHÔNG ĐẠT (|ΔR²| > 0,005): nghi đường ống có lỗi. DỪNG theo luật NK6; không in K1–K5, R² từng mô hình.

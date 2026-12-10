@@ -1,0 +1,295 @@
+{
+ "tinh": "Hồ Chí Minh",
+ "funnel": [
+  {
+   "buoc": "0. Toàn bộ",
+   "con_lai": 1357526,
+   "bi_loai": 0,
+   "pct_mat": 0.0,
+   "pct_con": 100.0
+  },
+  {
+   "buoc": "1. Loại tin cho thuê",
+   "con_lai": 1357391,
+   "bi_loai": 135,
+   "pct_mat": 0.01,
+   "pct_con": 99.99
+  },
+  {
+   "buoc": "2. Giữ Đất/Nhà/Biệt thự/Shophouse",
+   "con_lai": 1077497,
+   "bi_loai": 279894,
+   "pct_mat": 20.62,
+   "pct_con": 79.37
+  },
+  {
+   "buoc": "3. Giá > 0 và diện tích > 0",
+   "con_lai": 1013963,
+   "bi_loai": 63534,
+   "pct_mat": 5.9,
+   "pct_con": 74.69
+  },
+  {
+   "buoc": "4. Đủ tên đường và phường",
+   "con_lai": 633543,
+   "bi_loai": 380420,
+   "pct_mat": 37.52,
+   "pct_con": 46.67
+  },
+  {
+   "buoc": "5. Giá/m² trong [p1, p99] theo loại",
+   "con_lai": 620942,
+   "bi_loai": 12601,
+   "pct_mat": 1.99,
+   "pct_con": 45.74
+  },
+  {
+   "buoc": "6. Khử trùng lặp (chặt + đường số)",
+   "con_lai": 298703,
+   "bi_loai": 322239,
+   "pct_mat": 51.9,
+   "pct_con": 22.0
+  }
+ ],
+ "truoc_khu_trung": {
+  "n": 620942,
+  "n_quan": 22,
+  "n_phuong": 272,
+  "n_ten_phuong": 174,
+  "n_duong": 2763,
+  "n_don_vi": 10866,
+  "don_vi_ge10": 3603,
+  "don_vi_eq1": 2566,
+  "tin_tb_don_vi": 57.1,
+  "tin_tv_don_vi": 4.0,
+  "ti_le_tin_trong_don_vi_ge10": 0.9669,
+  "n_don_vi_khong_tinh_quan": 10353,
+  "don_vi_ge10_khong_tinh_quan": 3541
+ },
+ "sau_khu_trung": {
+  "n": 298703,
+  "n_quan": 22,
+  "n_phuong": 272,
+  "n_ten_phuong": 174,
+  "n_duong": 2751,
+  "n_don_vi": 10747,
+  "don_vi_ge10": 2983,
+  "don_vi_eq1": 3695,
+  "tin_tb_don_vi": 27.8,
+  "tin_tv_don_vi": 3.0,
+  "ti_le_tin_trong_don_vi_ge10": 0.9342,
+  "n_don_vi_khong_tinh_quan": 10247,
+  "don_vi_ge10_khong_tinh_quan": 2954
+ },
+ "sau_khu_trung_neu_khoa_co_quan": 298957,
+ "loai_hinh_goc": {
+  "Nhà": 842922,
+  "Căn hộ chung cư": 279948,
+  "Đất": 162110,
+  "Biệt thự/Nhà liền kề": 62666,
+  "Shophouse": 9880
+ },
+ "loai_hinh_sau_buoc1": {
+  "Nhà": 842845,
+  "Căn hộ chung cư": 279894,
+  "Đất": 162109,
+  "Biệt thự/Nhà liền kề": 62666,
+  "Shophouse": 9877
+ },
+ "loai_hinh_cuoi": {
+  "Nhà": 258358,
+  "Đất": 29869,
+  "Biệt thự/Nhà liền kề": 8658,
+  "Shophouse": 1818
+ },
+ "trung_vi_gia_m2_cuoi": {
+  "Biệt thự/Nhà liền kề": 150.0,
+  "Nhà": 135.0,
+  "Shophouse": 92.3,
+  "Đất": 61.8
+ },
+ "nguong_gia_m2": {
+  "Biệt thự/Nhà liền kề": {
+   "p1": 30.0,
+   "p99": 1000.0
+  },
+  "Nhà": {
+   "p1": 33.33,
+   "p99": 714.29
+  },
+  "Shophouse": {
+   "p1": 25.35,
+   "p99": 342.43
+  },
+  "Đất": {
+   "p1": 2.42,
+   "p99": 408.16
+  }
+ },
+ "gia_duoi_50tr_sau_buoc1": 152,
+ "thieu_ngay_cuoi": 0,
+ "phuong_theo_thang": [
+  {
+   "thang": "2025-06",
+   "so_phuong": 271,
+   "so_ten": 173,
+   "so_tin": 75626
+  },
+  {
+   "thang": "2025-07",
+   "so_phuong": 270,
+   "so_ten": 172,
+   "so_tin": 103316
+  },
+  {
+   "thang": "2025-08",
+   "so_phuong": 272,
+   "so_ten": 174,
+   "so_tin": 101718
+  },
+  {
+   "thang": "2025-09",
+   "so_phuong": 271,
+   "so_ten": 173,
+   "so_tin": 101760
+  },
+  {
+   "thang": "2025-10",
+   "so_phuong": 270,
+   "so_ten": 172,
+   "so_tin": 142177
+  },
+  {
+   "thang": "2025-11",
+   "so_phuong": 273,
+   "so_ten": 174,
+   "so_tin": 134991
+  },
+  {
+   "thang": "2025-12",
+   "so_phuong": 272,
+   "so_ten": 174,
+   "so_tin": 156817
+  },
+  {
+   "thang": "2026-01",
+   "so_phuong": 272,
+   "so_ten": 174,
+   "so_tin": 107357
+  },
+  {
+   "thang": "2026-02",
+   "so_phuong": 271,
+   "so_ten": 173,
+   "so_tin": 67118
+  },
+  {
+   "thang": "2026-03",
+   "so_phuong": 271,
+   "so_ten": 173,
+   "so_tin": 153701
+  }
+ ],
+ "vi_du_phuong": [
+  {
+   "quan": "11",
+   "phuong": "8",
+   "so_tin_sau_loc": 350.0
+  },
+  {
+   "quan": "Bình Chánh",
+   "phuong": "Vĩnh Lộc B",
+   "so_tin_sau_loc": 255.0
+  },
+  {
+   "quan": "6",
+   "phuong": "7",
+   "so_tin_sau_loc": 246.0
+  },
+  {
+   "quan": "Bình Thạnh",
+   "phuong": "25",
+   "so_tin_sau_loc": 4341.0
+  },
+  {
+   "quan": "Nhà Bè",
+   "phuong": "Nhà Bè",
+   "so_tin_sau_loc": 2641.0
+  },
+  {
+   "quan": "Bình Tân",
+   "phuong": "Bình Hưng Hòa B",
+   "so_tin_sau_loc": 1922.0
+  },
+  {
+   "quan": "Phú Nhuận",
+   "phuong": "7",
+   "so_tin_sau_loc": 2472.0
+  },
+  {
+   "quan": "3",
+   "phuong": "14",
+   "so_tin_sau_loc": 1326.0
+  },
+  {
+   "quan": "Củ Chi",
+   "phuong": "Phước Thạnh",
+   "so_tin_sau_loc": 26.0
+  },
+  {
+   "quan": "Tân Bình",
+   "phuong": "10",
+   "so_tin_sau_loc": 2834.0
+  },
+  {
+   "quan": "Hóc Môn",
+   "phuong": "Hóc Môn",
+   "so_tin_sau_loc": 274.0
+  },
+  {
+   "quan": "Tân Phú",
+   "phuong": "Tân Thành",
+   "so_tin_sau_loc": 1761.0
+  },
+  {
+   "quan": "Thủ Đức",
+   "phuong": "Linh Đông",
+   "so_tin_sau_loc": 1038.0
+  },
+  {
+   "quan": "7",
+   "phuong": "Bình Thuận",
+   "so_tin_sau_loc": 1898.0
+  },
+  {
+   "quan": "Củ Chi",
+   "phuong": "Tân An Hội",
+   "so_tin_sau_loc": 164.0
+  },
+  {
+   "quan": "Nhà Bè",
+   "phuong": "Hiệp Phước",
+   "so_tin_sau_loc": 274.0
+  },
+  {
+   "quan": "Thủ Đức",
+   "phuong": "Linh Xuân",
+   "so_tin_sau_loc": 756.0
+  },
+  {
+   "quan": "Cần Giờ",
+   "phuong": "Long Hòa",
+   "so_tin_sau_loc": 384.0
+  },
+  {
+   "quan": "Bình Chánh",
+   "phuong": "Bình Hưng",
+   "so_tin_sau_loc": 1018.0
+  },
+  {
+   "quan": "4",
+   "phuong": "8",
+   "so_tin_sau_loc": 339.0
+  }
+ ]
+}

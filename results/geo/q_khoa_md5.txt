@@ -1,0 +1,4 @@
+data/lockbox/geo_q_test_ids.csv
+md5 9650a1f636c5dade16986a5fb518c153
+ghi lúc 2026-12-06 23:15:43
+5927 tin, 1437 đơn vị (20% đơn vị vùng ngoài TP. HCM cũ, phân tầng theo vùng, seed 42)

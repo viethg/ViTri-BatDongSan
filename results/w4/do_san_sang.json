@@ -1,0 +1,263 @@
+{
+ "1a_pheu": [
+  [
+   "0. Toàn bộ Đà Nẵng",
+   185973
+  ],
+  [
+   "1. Loại tin cho thuê",
+   185968
+  ],
+  [
+   "2. Chỉ giữ căn hộ chung cư",
+   30729
+  ],
+  [
+   "3. Giá > 0 và diện tích > 0",
+   22999
+  ],
+  [
+   "4. Đủ tên đường và phường",
+   14698
+  ],
+  [
+   "5. Giá/m² trong [0,5; 1.500]",
+   14684
+  ],
+  [
+   "6. Diện tích sàn (chỉ áp cho nhà): không áp",
+   14684
+  ],
+  [
+   "7. Khử trùng lặp quy tắc A",
+   7468
+  ]
+ ],
+ "1a_pheu_noi": {
+  "sau4": 19707,
+  "sau5": 19690,
+  "sau7": 10116
+ },
+ "1a_gia_m2": {
+  "chung_cu": {
+   "0.01": 26.06,
+   "0.05": 37.55,
+   "0.25": 55.97,
+   "0.5": 67.98,
+   "0.75": 81.08,
+   "0.95": 118.91,
+   "0.99": 206.87
+  },
+  "nha_dat_CV": {
+   "0.01": 8.06,
+   "0.05": 28.1,
+   "0.25": 56.36,
+   "0.5": 86.0,
+   "0.75": 137.16,
+   "0.95": 263.16,
+   "0.99": 387.68
+  }
+ },
+ "1a_du_an": {
+  "tin_co": 6271,
+  "tin": 7468,
+  "ty_le": 0.8397,
+  "so_du_an_chuan_hoa": 73,
+  "top10": 0.6168,
+  "du_an_ge10": 44,
+  "du_an_1tin": 10,
+  "du_an_nhieu_phuong": 3
+ },
+ "1a_osm": {
+  "du_an": 73,
+  "khop_dung": 8,
+  "tin_khop_dung": 0.1604,
+  "khop_long": 33,
+  "tin_khop_long": 0.5422
+ },
+ "1b_hn": {
+  "sau_buoc1": 1140471,
+  "nha_dat": {
+   "sau_buoc2": 836895,
+   "sau_buoc3": 778152,
+   "co_duong": 0.725,
+   "co_phuong": 0.8933,
+   "co_du_an": 0.1082,
+   "sau_buoc4": 515162,
+   "sau_buoc5": 514567,
+   "sau_khu_trung": 268868,
+   "gia_m2_trung_vi": 242.6
+  },
+  "chung_cu": {
+   "sau_buoc2": 303576,
+   "sau_buoc3": 257633,
+   "co_duong": 0.5882,
+   "co_phuong": 0.8125,
+   "co_du_an": 0.848,
+   "sau_buoc4": 140322,
+   "sau_buoc5": 140267,
+   "sau_khu_trung": 75099,
+   "gia_m2_trung_vi": 82.8,
+   "thieu_duong_co_du_an": 89925,
+   "so_du_an": 964,
+   "top10_du_an": 0.1249
+  },
+  "hanh_chinh": {
+   "so_quan": 31,
+   "so_cap_quan_phuong": 552,
+   "so_ten_phuong": 495,
+   "tin_thieu_quan": 0.0,
+   "tin_thieu_phuong": 0.1274,
+   "cap_chi_co_06_08_2025": 14,
+   "cap_chi_co_01_03_2026": 9,
+   "tin_phuong_trung_ten_quan": 0.0146,
+   "ten_phuong_lap_o_nhieu_quan": 27
+  },
+  "quan_top": {
+   "Hà Đông": 118756,
+   "Cầu Giấy": 112828,
+   "Nam Từ Liêm": 105693,
+   "Long Biên": 93609,
+   "Hoàng Mai": 84318,
+   "Đống Đa": 79021,
+   "Thanh Xuân": 78089,
+   "Tây Hồ": 58809,
+   "Bắc Từ Liêm": 54434,
+   "Hai Bà Trưng": 52462,
+   "Gia Lâm": 45506,
+   "Ba Đình": 45094,
+   "Hoài Đức": 39561,
+   "Đông Anh": 36598,
+   "Thanh Trì": 26996,
+   "Quốc Oai": 14289,
+   "Thạch Thất": 12179,
+   "Sơn Tây": 10729,
+   "Chương Mỹ": 10715,
+   "Đan Phượng": 10695,
+   "Sóc Sơn": 10477,
+   "Mê Linh": 8853,
+   "Hoàn Kiếm": 7441,
+   "Ba Vì": 5734,
+   "Thường Tín": 5173,
+   "Thanh Oai": 4858,
+   "Mỹ Đức": 3220,
+   "Phúc Thọ": 1981,
+   "Ứng Hòa": 1273,
+   "Phú Xuyên": 1077,
+   "(trống)": 3
+  }
+ },
+ "1b_hcm": {
+  "sau_buoc1": 1357391,
+  "nha_dat": {
+   "sau_buoc2": 1077497,
+   "sau_buoc3": 1013963,
+   "co_duong": 0.6771,
+   "co_phuong": 0.8795,
+   "co_du_an": 0.0488,
+   "sau_buoc4": 633543,
+   "sau_buoc5": 632922,
+   "sau_khu_trung": 306313,
+   "gia_m2_trung_vi": 132.4
+  },
+  "chung_cu": {
+   "sau_buoc2": 279894,
+   "sau_buoc3": 265005,
+   "co_duong": 0.4655,
+   "co_phuong": 0.697,
+   "co_du_an": 0.8663,
+   "sau_buoc4": 117022,
+   "sau_buoc5": 116982,
+   "sau_khu_trung": 45576,
+   "gia_m2_trung_vi": 63.9,
+   "thieu_duong_co_du_an": 114093,
+   "so_du_an": 843,
+   "top10_du_an": 0.122
+  },
+  "hanh_chinh": {
+   "so_quan": 23,
+   "so_cap_quan_phuong": 297,
+   "so_ten_phuong": 176,
+   "tin_thieu_quan": 0.0616,
+   "tin_thieu_phuong": 0.1569,
+   "cap_chi_co_06_08_2025": 0,
+   "cap_chi_co_01_03_2026": 0,
+   "tin_phuong_trung_ten_quan": 0.2087,
+   "ten_phuong_lap_o_nhieu_quan": 21
+  },
+  "quan_top": {
+   "Thủ Đức": 225296,
+   "7": 109134,
+   "Bình Thạnh": 101252,
+   "Gò Vấp": 100386,
+   "Tân Bình": 91258,
+   "(trống)": 83626,
+   "Tân Phú": 83011,
+   "Bình Tân": 81339,
+   "12": 65293,
+   "Phú Nhuận": 58227,
+   "1": 54893,
+   "3": 42342,
+   "8": 41732,
+   "Nhà Bè": 37730,
+   "10": 37610,
+   "Bình Chánh": 35862,
+   "6": 21670,
+   "Củ Chi": 18878,
+   "4": 15968,
+   "Hóc Môn": 15832,
+   "5": 14897,
+   "11": 14075,
+   "Cần Giờ": 7080
+  }
+ },
+ "1b_dn": {
+  "sau_buoc1": 185968,
+  "nha_dat": {
+   "sau_buoc2": 155239,
+   "sau_buoc3": 144876,
+   "co_duong": 0.7331,
+   "co_phuong": 0.9201,
+   "co_du_an": 0.0834,
+   "sau_buoc4": 100934,
+   "sau_buoc5": 100866,
+   "sau_khu_trung": 51638,
+   "gia_m2_trung_vi": 88.0
+  },
+  "chung_cu": {
+   "sau_buoc2": 30729,
+   "sau_buoc3": 22999,
+   "co_duong": 0.6984,
+   "co_phuong": 0.8746,
+   "co_du_an": 0.8436,
+   "sau_buoc4": 14698,
+   "sau_buoc5": 14684,
+   "sau_khu_trung": 7468,
+   "gia_m2_trung_vi": 67.0,
+   "thieu_duong_co_du_an": 6153,
+   "so_du_an": 104,
+   "top10_du_an": 0.5047
+  },
+  "hanh_chinh": {
+   "so_quan": 8,
+   "so_cap_quan_phuong": 55,
+   "so_ten_phuong": 48,
+   "tin_thieu_quan": 0.0,
+   "tin_thieu_phuong": 0.0903,
+   "cap_chi_co_06_08_2025": 0,
+   "cap_chi_co_01_03_2026": 0,
+   "tin_phuong_trung_ten_quan": 0.0053,
+   "ten_phuong_lap_o_nhieu_quan": 1
+  },
+  "quan_top": {
+   "Ngũ Hành Sơn": 50846,
+   "Sơn Trà": 46197,
+   "Cẩm Lệ": 25315,
+   "Liên Chiểu": 24729,
+   "Hải Châu": 22547,
+   "Thanh Khê": 9417,
+   "Hòa Vang": 6914,
+   "Hoàng Sa": 3
+  }
+ }
+}

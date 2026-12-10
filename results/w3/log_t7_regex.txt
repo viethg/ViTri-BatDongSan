@@ -1,0 +1,23 @@
+
+===== 2026-11-17 17:03:17 | T7 chế độ rut | commit 4f579eeefd27511e3776c60996e1555f9c336ae3 =====
+Loại vùng phát triển regex: 8,652 tin phần CV (mới thêm 8,652)
+Loại id được bảo vệ: 475 tin phần CV (mới thêm 380)
+Loại 195 tin đọc tay thế hệ 2: 195 tin phần CV (mới thêm 193)
+Loại tiêu đề đã hiện ở thẻ T4: 208 tin phần CV (mới thêm 167)
+Số id thế hệ 2 đọc được từ g2_vi_tri_doc.txt: 195; số tin tiêu đề T4: 208
+Khung: 33,795 tin (nhà 15,068, đất 18,727)
+Mẫu: 50 tin (nhà 25, đất 25); khóa W3/audit/t7_khoa.csv; file gán W3/t7_gan_nhan.html. Điểm dừng 1.
+
+===== 2026-11-17 19:55:23 | T7 chế độ cham | commit 9e56e97314162bef9e7f03e647df504844182ccc =====
+Mặt tiền [regex] (tin chấm 49, ô ? 1): đọc đúng 30/31 = 96.8% [83.8; 99.4]; bỏ sót 2/33 = 6.1% [1.7; 19.6]; đọc thừa 0/16 = 0.0% [0.0; 19.4] → đạt
+Mặt tiền [hợp nhất (mô tả)] (tin chấm 49, ô ? 1): đọc đúng 30/33 = 90.9% [76.4; 96.9]; bỏ sót 0/33 = 0.0% [-0.0; 10.4]; đọc thừa 12/16 = 75.0% [50.5; 89.8] → mô tả
+Độ rộng đường [regex] (tin chấm 47, ô ? 3): đọc đúng 27/29 = 93.1% [78.0; 98.1]; bỏ sót 3/32 = 9.4% [3.2; 24.2]; đọc thừa 1/15 = 6.7% [1.2; 29.8] → đạt
+Độ rộng đường [hợp nhất (mô tả)] (tin chấm 47, ô ? 3): đọc đúng 29/31 = 93.5% [79.3; 98.2]; bỏ sót 1/32 = 3.1% [0.6; 15.7]; đọc thừa 3/15 = 20.0% [7.0; 45.2] → mô tả
+Số tầng (tin không có lửng) [regex] (tin chấm 22, ô ? 1, có lửng 2): đọc đúng 17/17 = 100.0% [81.6; 100.0]; bỏ sót 2/19 = 10.5% [2.9; 31.4]; đọc thừa 2/3 = 66.7% [20.8; 93.9] → đạt
+Số tầng (tin không có lửng) [hợp nhất (mô tả)] (tin chấm 22, ô ? 1, có lửng 2): đọc đúng 16/18 = 88.9% [67.2; 96.9]; bỏ sót 1/19 = 5.3% [0.9; 24.6]; đọc thừa 3/3 = 100.0% [43.9; 100.0] → mô tả
+Phòng ngủ [regex] (tin chấm 23, ô ? 2): đọc đúng 12/12 = 100.0% [75.8; 100.0]; bỏ sót 0/12 = 0.0% [0.0; 24.2]; đọc thừa 1/11 = 9.1% [1.6; 37.7] → đạt
+Phòng ngủ [hợp nhất (mô tả)] (tin chấm 23, ô ? 2): đọc đúng 11/12 = 91.7% [64.6; 98.5]; bỏ sót 0/12 = 0.0% [0.0; 24.2]; đọc thừa 9/11 = 81.8% [52.3; 94.9] → mô tả
+Phòng vệ sinh [regex] (tin chấm 24, ô ? 1): đọc đúng 9/9 = 100.0% [70.1; 100.0]; bỏ sót 0/9 = 0.0% [-0.0; 29.9]; đọc thừa 1/15 = 6.7% [1.2; 29.8] → đạt
+Phòng vệ sinh [hợp nhất (mô tả)] (tin chấm 24, ô ? 1): đọc đúng 7/9 = 77.8% [45.3; 93.7]; bỏ sót 0/9 = 0.0% [-0.0; 29.9]; đọc thừa 10/15 = 66.7% [41.7; 84.8] → mô tả
+Số tầng có lửng (mô tả): [{'ma_the': 'tin_27', 'nhan_khong_ke_lung': np.float64(1.0), 'regex': np.float64(1.5), 'khop_lung_0_5': True, 'khop_lung_1': False, 'doan_mo_ta': '4m2 MÔ TẢ: DT: 54m2 ngang 4m vuông vứt. Hiện trạng nhà cấp 4 gác lửng. Sau mặt tiền 1 căn. Vị trí nằm ngay sát …  DT: 54m2 ngang 4m vuông vứt. Hiện trạng nhà cấp 4 gác lửng. Sau mặt tiền 1 căn. Vị trí nằm ngay sát tòa nhà 7'}, {'ma_the': 'tin_30', 'nhan_khong_ke_lung': np.float64(1.0), 'regex': np.float64(1.0), 'khop_lung_0_5': False, 'khop_lung_1': False, 'doan_mo_ta': ' toà cao ốc hàng đầu tại TP biển đà nẵng. Nhà hiện giờ cấp 4 có 3 phòng có gác đang cho thuê. Diện tích: 80 m2'}]
+Tin regex đọc sai / bỏ sót / đọc thừa: 15 dòng → W3/eval/t7_regex_sai.csv. Điểm dừng 2.

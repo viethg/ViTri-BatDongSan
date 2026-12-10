@@ -1,0 +1,22 @@
+Gần trùng: 289 tin (so với 289 của lần chạy thử script chấm)
+Tin mẫu (văn bản đã che ≥ 50 ký tự trùng nguyên văn tin học đơn vị khác): 6 tin
+Tên đường có trong tin học (ở phường khác): 32,112 tin; không có: 11,075
+
+=== 7e − v7 theo nhóm ===
+  toàn bộ                                    n 43,187 | R² 0.8469 → 0.8648 | ΔR² +0.0179 [+0.0134; +0.0233] | ΔMdAPE -0.61 [-0.82; -0.42] | phần giảm SSE 100.0%
+  1. gần trùng: CÓ                           n    289 | R² 0.8824 → 0.9228 | ΔR² +0.0403 [+0.0270; +0.0584] | ΔMdAPE -1.00 [-2.58; +0.17] | phần giảm SSE 1.3%
+  1. gần trùng: KHÔNG                        n 42,898 | R² 0.8466 → 0.8644 | ΔR² +0.0178 [+0.0133; +0.0235] | ΔMdAPE -0.61 [-0.85; -0.40] | phần giảm SSE 98.7%
+  2. tin mẫu: CÓ                             n      6 | R² 0.8061 → 0.8610 | ΔR² +0.0549 [-0.0076; +1.3831] | ΔMdAPE +4.32 [-3.04; +8.92] | phần giảm SSE 0.1%
+  2. tin mẫu: KHÔNG                          n 43,181 | R² 0.8469 → 0.8648 | ΔR² +0.0179 [+0.0134; +0.0235] | ΔMdAPE -0.61 [-0.83; -0.42] | phần giảm SSE 99.9%
+  3. tên đường có trong tin học: CÓ          n 32,112 | R² 0.8384 → 0.8593 | ΔR² +0.0210 [+0.0156; +0.0282] | ΔMdAPE -0.76 [-1.04; -0.52] | phần giảm SSE 91.7%
+  3. tên đường có trong tin học: KHÔNG       n 11,075 | R² 0.8645 → 0.8721 | ΔR² +0.0076 [+0.0041; +0.0119] | ΔMdAPE -0.38 [-0.68; -0.04] | phần giảm SSE 8.3%
+
+=== Đọc (ghi trước) ===
+1. gần trùng: nhóm KHÔNG ΔR² +0.0178 → ≥ 0,01: loại khả năng học thuộc; nhóm CÓ chiếm 1.3% phần giảm SSE → không dồn
+2. tin mẫu: nhóm KHÔNG ΔR² +0.0179 → ≥ 0,01: loại khả năng học thuộc; nhóm CÓ chiếm 0.1% phần giảm SSE → không dồn
+
+=== Phân rã G* theo nhóm 3 (thang phương sai y của từng nhóm) ===
+  tên đường có trong tin học: CÓ         v7: 1 − R² 0.1616 = giữa 0.0330 [0.0261; 0.0411] + trong 0.1287; phần giữa 20.4%
+  tên đường có trong tin học: CÓ         7e: 1 − R² 0.1407 = giữa 0.0200 [0.0167; 0.0238] + trong 0.1206; phần giữa 14.2%
+  tên đường có trong tin học: KHÔNG      v7: 1 − R² 0.1355 = giữa 0.0386 [0.0315; 0.0477] + trong 0.0969; phần giữa 28.5%
+  tên đường có trong tin học: KHÔNG      7e: 1 − R² 0.1279 = giữa 0.0293 [0.0229; 0.0375] + trong 0.0986; phần giữa 22.9%

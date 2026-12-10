@@ -1,0 +1,67 @@
+% ================================================================
+%  Giao diện chung — phong cách slide nghiên cứu (Beamer Madrid)
+%  Biên dịch bằng XeLaTeX / Tectonic
+% ================================================================
+\usetheme{Madrid}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{caption}[numbered]
+\setbeamertemplate{itemize items}[circle]
+\setbeamertemplate{enumerate items}[default]
+
+% ---------------- Font: Latin Modern Sans (giống Computer Modern Sans của KLTN) ----------------
+\usepackage{fontspec}
+\setsansfont{lmsans10}[
+  Extension=.otf, UprightFont=*-regular, BoldFont=*-bold,
+  ItalicFont=*-oblique, BoldItalicFont=*-boldoblique]
+\setmonofont{lmmono10}[Extension=.otf, UprightFont=*-regular, ItalicFont=*-italic, BoldFont=lmmonolt10-bold]
+\usefonttheme{professionalfonts}
+
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,calc,fit,backgrounds,decorations.pathreplacing}
+\usepackage{pgfplots}\pgfplotsset{compat=1.18}
+\usepackage{fancyvrb}
+\usepackage{booktabs,tabularx,array,multirow}
+
+\renewcommand{\figurename}{Hình}
+\renewcommand{\tablename}{Bảng}
+
+% Mục lục ở đầu mỗi phần (làm nổi phần hiện tại)
+\AtBeginSection[]{%
+  \begin{frame}[noframenumbering]{Nội dung}
+    \tableofcontents[currentsection,hideallsubsections]
+  \end{frame}}
+
+% Ghi chú người trình bày
+\setbeamerfont{note page}{size=\footnotesize}
+\setbeamertemplate{note page}{%
+  \vspace*{0.5mm}
+  {\centering\insertslideintonotes{0.3}\par}\vspace{1mm}
+  {\bfseries Ghi chú người nói}\par\vspace{0.3mm}
+  {\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}\let\olditemize\itemize
+   \renewcommand{\itemize}{\olditemize\setlength{\itemsep}{0.4mm}}\insertnote}}
+
+% ---------------- Tiện ích ----------------
+% Nguồn tham khảo nhỏ ở cuối slide
+\newcommand{\source}[1]{\par\vfill{\tiny\color{black!55} Nguồn: #1}}
+
+% Kiểu TikZ đơn sắc
+\tikzset{
+  box/.style={draw=black!70,fill=black!4,rounded corners=1mm,line width=0.5pt,align=center,
+              font=\footnotesize,inner sep=1.4mm},
+  hbox/.style={box,draw=structure.fg,fill=structure.fg!8,line width=0.7pt}, % khối được nhấn mạnh
+  sbox/.style={box,font=\scriptsize,inner sep=1mm},
+  arr/.style={-{Stealth[length=2mm]},line width=0.6pt,draw=black!75},
+  darr/.style={arr,dashed},
+  lbl/.style={font=\scriptsize,text=black!70,align=center},
+}
+
+% Khối code (fancyvrb giữ đúng dấu tiếng Việt)
+\fvset{fontsize=\scriptsize,commandchars=\\\{\},frame=single,framesep=1.5mm,rulecolor=\color{black!35}}
+\newcommand{\kw}[1]{\textbf{#1}}
+\newcommand{\str}[1]{#1}
+\newcommand{\cmt}[1]{\textcolor{black!55}{\textit{#1}}}
+
+% ---------------- Bổ sung cho báo cáo tuần ----------------
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}          % cột tabularx căn trái
+\tikzset{hl/.style={draw=structure.fg,fill=structure.fg!8,line width=0.7pt}} % nhấn mạnh, giữ cỡ chữ
+\pgfplotsset{/pgf/number format/assume math mode=true}      % số trên biểu đồ dùng font chữ

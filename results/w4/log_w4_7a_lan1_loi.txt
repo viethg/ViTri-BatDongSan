@@ -1,0 +1,3 @@
+Bước 0: v7 chạy lại (133 giây): R² 0.8468762483; lệch lớn nhất so với OOF đã lưu 0.00e+00
+v7a: 81 cột bảng (v7: 79); bỏ ['n_cho_sieu_thi_500m', 'n_cho_sieu_thi_1000m', 'kc_cho_m', 'kc_cho_m_min']; thêm ['n_cho_500m', 'n_cho_1000m', 'n_sieu_thi_500m', 'n_sieu_thi_1000m', 'kc_sieu_thi_m', 'kc_sieu_thi_m_min']; huong: 9 giá trị
+7a (151 giây): R² 0.8469 → 0.8463; ΔR² -0.0006 [-0.0015; +0.0003]; MdAPE 13.45% → 13.50% → không phân biệt được với 0 → không giữ

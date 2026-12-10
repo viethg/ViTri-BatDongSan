@@ -1,0 +1,295 @@
+{
+ "tinh": "Đà Nẵng",
+ "funnel": [
+  {
+   "buoc": "0. Toàn bộ",
+   "con_lai": 185973,
+   "bi_loai": 0,
+   "pct_mat": 0.0,
+   "pct_con": 100.0
+  },
+  {
+   "buoc": "1. Loại tin cho thuê",
+   "con_lai": 185968,
+   "bi_loai": 5,
+   "pct_mat": 0.0,
+   "pct_con": 100.0
+  },
+  {
+   "buoc": "2. Giữ Đất/Nhà/Biệt thự/Shophouse",
+   "con_lai": 155239,
+   "bi_loai": 30729,
+   "pct_mat": 16.52,
+   "pct_con": 83.47
+  },
+  {
+   "buoc": "3. Giá > 0 và diện tích > 0",
+   "con_lai": 144876,
+   "bi_loai": 10363,
+   "pct_mat": 6.68,
+   "pct_con": 77.9
+  },
+  {
+   "buoc": "4. Đủ tên đường và phường",
+   "con_lai": 100934,
+   "bi_loai": 43942,
+   "pct_mat": 30.33,
+   "pct_con": 54.27
+  },
+  {
+   "buoc": "5. Giá/m² trong [p1, p99] theo loại",
+   "con_lai": 98920,
+   "bi_loai": 2014,
+   "pct_mat": 2.0,
+   "pct_con": 53.19
+  },
+  {
+   "buoc": "6. Khử trùng lặp (chặt + đường số)",
+   "con_lai": 50537,
+   "bi_loai": 48383,
+   "pct_mat": 48.91,
+   "pct_con": 27.17
+  }
+ ],
+ "truoc_khu_trung": {
+  "n": 98920,
+  "n_quan": 7,
+  "n_phuong": 47,
+  "n_ten_phuong": 47,
+  "n_duong": 1941,
+  "n_don_vi": 3989,
+  "don_vi_ge10": 1619,
+  "don_vi_eq1": 704,
+  "tin_tb_don_vi": 24.8,
+  "tin_tv_don_vi": 6.0,
+  "ti_le_tin_trong_don_vi_ge10": 0.9239,
+  "n_don_vi_khong_tinh_quan": 3989,
+  "don_vi_ge10_khong_tinh_quan": 1619
+ },
+ "sau_khu_trung": {
+  "n": 50537,
+  "n_quan": 7,
+  "n_phuong": 47,
+  "n_ten_phuong": 47,
+  "n_duong": 1938,
+  "n_don_vi": 3967,
+  "don_vi_ge10": 1168,
+  "don_vi_eq1": 1103,
+  "tin_tb_don_vi": 12.7,
+  "tin_tv_don_vi": 4.0,
+  "ti_le_tin_trong_don_vi_ge10": 0.8359,
+  "n_don_vi_khong_tinh_quan": 3967,
+  "don_vi_ge10_khong_tinh_quan": 1168
+ },
+ "sau_khu_trung_neu_khoa_co_quan": 50537,
+ "loai_hinh_goc": {
+  "Đất": 95809,
+  "Nhà": 49054,
+  "Căn hộ chung cư": 30730,
+  "Biệt thự/Nhà liền kề": 7058,
+  "Shophouse": 3322
+ },
+ "loai_hinh_sau_buoc1": {
+  "Đất": 95807,
+  "Nhà": 49052,
+  "Căn hộ chung cư": 30729,
+  "Biệt thự/Nhà liền kề": 7058,
+  "Shophouse": 3322
+ },
+ "loai_hinh_cuoi": {
+  "Đất": 28023,
+  "Nhà": 20306,
+  "Biệt thự/Nhà liền kề": 1336,
+  "Shophouse": 872
+ },
+ "trung_vi_gia_m2_cuoi": {
+  "Biệt thự/Nhà liền kề": 100.0,
+  "Nhà": 100.0,
+  "Shophouse": 97.3,
+  "Đất": 72.3
+ },
+ "nguong_gia_m2": {
+  "Biệt thự/Nhà liền kề": {
+   "p1": 25.85,
+   "p99": 314.69
+  },
+  "Nhà": {
+   "p1": 25.2,
+   "p99": 425.0
+  },
+  "Shophouse": {
+   "p1": 42.25,
+   "p99": 357.14
+  },
+  "Đất": {
+   "p1": 7.13,
+   "p99": 348.82
+  }
+ },
+ "gia_duoi_50tr_sau_buoc1": 45,
+ "thieu_ngay_cuoi": 0,
+ "phuong_theo_thang": [
+  {
+   "thang": "2025-06",
+   "so_phuong": 47,
+   "so_ten": 47,
+   "so_tin": 12246
+  },
+  {
+   "thang": "2025-07",
+   "so_phuong": 47,
+   "so_ten": 47,
+   "so_tin": 19721
+  },
+  {
+   "thang": "2025-08",
+   "so_phuong": 47,
+   "so_ten": 47,
+   "so_tin": 19656
+  },
+  {
+   "thang": "2025-09",
+   "so_phuong": 47,
+   "so_ten": 47,
+   "so_tin": 17610
+  },
+  {
+   "thang": "2025-10",
+   "so_phuong": 47,
+   "so_ten": 47,
+   "so_tin": 18206
+  },
+  {
+   "thang": "2025-11",
+   "so_phuong": 47,
+   "so_ten": 47,
+   "so_tin": 16723
+  },
+  {
+   "thang": "2025-12",
+   "so_phuong": 47,
+   "so_ten": 47,
+   "so_tin": 18713
+  },
+  {
+   "thang": "2026-01",
+   "so_phuong": 47,
+   "so_ten": 47,
+   "so_tin": 14161
+  },
+  {
+   "thang": "2026-02",
+   "so_phuong": 47,
+   "so_ten": 47,
+   "so_tin": 10205
+  },
+  {
+   "thang": "2026-03",
+   "so_phuong": 47,
+   "so_ten": 47,
+   "so_tin": 21942
+  }
+ ],
+ "vi_du_phuong": [
+  {
+   "quan": "Liên Chiểu",
+   "phuong": "Hòa Hiệp Nam",
+   "so_tin_sau_loc": 2005.0
+  },
+  {
+   "quan": "Sơn Trà",
+   "phuong": "Phước Mỹ",
+   "so_tin_sau_loc": 3838.0
+  },
+  {
+   "quan": "Liên Chiểu",
+   "phuong": "Hòa Hiệp Bắc",
+   "so_tin_sau_loc": 208.0
+  },
+  {
+   "quan": "Thanh Khê",
+   "phuong": "Thanh Khê Tây",
+   "so_tin_sau_loc": 721.0
+  },
+  {
+   "quan": "Hải Châu",
+   "phuong": "Thuận Phước",
+   "so_tin_sau_loc": 366.0
+  },
+  {
+   "quan": "Sơn Trà",
+   "phuong": "An Hải Nam",
+   "so_tin_sau_loc": 1163.0
+  },
+  {
+   "quan": "Hòa Vang",
+   "phuong": "Hòa Phong",
+   "so_tin_sau_loc": 58.0
+  },
+  {
+   "quan": "Hải Châu",
+   "phuong": "Hòa Cường Nam",
+   "so_tin_sau_loc": 1323.0
+  },
+  {
+   "quan": "Cẩm Lệ",
+   "phuong": "Hòa Xuân",
+   "so_tin_sau_loc": 2684.0
+  },
+  {
+   "quan": "Hải Châu",
+   "phuong": "Thạch Thang",
+   "so_tin_sau_loc": 310.0
+  },
+  {
+   "quan": "Hòa Vang",
+   "phuong": "Hòa Khương",
+   "so_tin_sau_loc": 114.0
+  },
+  {
+   "quan": "Cẩm Lệ",
+   "phuong": "Hòa Thọ Đông",
+   "so_tin_sau_loc": 518.0
+  },
+  {
+   "quan": "Hòa Vang",
+   "phuong": "Hòa Bắc",
+   "so_tin_sau_loc": 13.0
+  },
+  {
+   "quan": "Sơn Trà",
+   "phuong": "Thọ Quang",
+   "so_tin_sau_loc": 1458.0
+  },
+  {
+   "quan": "Ngũ Hành Sơn",
+   "phuong": "Khuê Mỹ",
+   "so_tin_sau_loc": 2499.0
+  },
+  {
+   "quan": "Hòa Vang",
+   "phuong": "Hòa Phú",
+   "so_tin_sau_loc": 29.0
+  },
+  {
+   "quan": "Hải Châu",
+   "phuong": "Bình Thuận",
+   "so_tin_sau_loc": 530.0
+  },
+  {
+   "quan": "Thanh Khê",
+   "phuong": "Thanh Khê Đông",
+   "so_tin_sau_loc": 758.0
+  },
+  {
+   "quan": "Hòa Vang",
+   "phuong": "Hòa Sơn",
+   "so_tin_sau_loc": 173.0
+  },
+  {
+   "quan": "Hòa Vang",
+   "phuong": "Hòa Liên",
+   "so_tin_sau_loc": 210.0
+  }
+ ]
+}

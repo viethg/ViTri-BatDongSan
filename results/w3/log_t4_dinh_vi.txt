@@ -1,0 +1,113 @@
+
+===== 2026-11-17 12:36:03 | T4 chế độ dung | commit 4618773646cad8a9834c0b975e83951276dbe12a =====
+
+===== 2026-11-17 13:22:03 | T4 chế độ dung | commit e4f503e4ed1115d17ff1fb1b18e7a6ab606d18a6 =====
+Phần CV: 43.187 tin, 3.060 đơn vị (tên đường | phường)
+Bảng 1. Nhánh của quy tắc định vị (phần CV):
+  exact                     1.570 đơn vị  35.076 tin  81,2% → mức đường × phường
+  giap_ranh                   340 đơn vị   1.545 tin   3,6% → mức đường × phường
+  ref, trong phường            15 đơn vị     381 tin   0,9% → mức đường × phường
+  ref, giáp ranh                0 đơn vị       0 tin   0,0% → mức đường × phường
+  lech_xa, 300 m – 1 km       359 đơn vị   1.352 tin   3,1% → mức phường
+  lech_xa, > 1 km             507 đơn vị   2.332 tin   5,4% → mức phường
+  khong_khop                  268 đơn vị   2.497 tin   5,8% → mức phường
+  so_trung_ten                  1 đơn vị       4 tin   0,0% → mức phường
+  Tổng mức đường × phường: 1.925 đơn vị, 37.002 tin (85,7%)
+  Tổng mức phường: 1.135 đơn vị, 6.185 tin (14,3%)
+Bảng 2. Đơn vị/tin phụ thuộc chặt vào ranh giới (phần CV):
+  (a) giap_ranh/ref/lech_xa, khoảng cách tới phường trong [200; 400) m: 166 đơn vị, 655 tin (1,5%) giap_ranh: 106 đv/411 tin; lech_xa, 300 m – 1 km: 60 đv/244 tin
+  (b) exact, đoạn trong phường < 100 m: 105 đơn vị, 620 tin (1,4%) 
+  (c) tin ghi 4 phường có điều chỉnh một phần chưa thể hiện: 307 đơn vị, 4.421 tin (10,2%) Hòa Minh: 3184 tin; Thanh Bình: 332 tin; Thanh Khê Tây: 611 tin; Thuận Phước: 294 tin
+Hình: figures/fig_w3_t4_dinh_vi.png
+
+===== 2026-11-17 13:23:10 | T4 chế độ dung | commit a04d023eae85e214101092d154dde0198c389259 =====
+Phần CV: 43.187 tin, 3.060 đơn vị (tên đường | phường)
+Bảng 1. Nhánh của quy tắc định vị (phần CV):
+  exact                     1.570 đơn vị  35.076 tin  81,2% → mức đường × phường
+  giap_ranh                   340 đơn vị   1.545 tin   3,6% → mức đường × phường
+  ref, trong phường            15 đơn vị     381 tin   0,9% → mức đường × phường
+  ref, giáp ranh                0 đơn vị       0 tin   0,0% → mức đường × phường
+  lech_xa, 300 m – 1 km       359 đơn vị   1.352 tin   3,1% → mức phường
+  lech_xa, > 1 km             507 đơn vị   2.332 tin   5,4% → mức phường
+  khong_khop                  268 đơn vị   2.497 tin   5,8% → mức phường
+  so_trung_ten                  1 đơn vị       4 tin   0,0% → mức phường
+  Tổng mức đường × phường: 1.925 đơn vị, 37.002 tin (85,7%)
+  Tổng mức phường: 1.135 đơn vị, 6.185 tin (14,3%)
+Bảng 2. Đơn vị/tin phụ thuộc chặt vào ranh giới (phần CV):
+  (a) giap_ranh/ref/lech_xa, khoảng cách tới phường trong [200; 400) m: 166 đơn vị, 655 tin (1,5%) giap_ranh: 106 đv/411 tin; lech_xa, 300 m – 1 km: 60 đv/244 tin
+  (b) exact, đoạn trong phường < 100 m: 105 đơn vị, 620 tin (1,4%) 
+  (c) tin ghi 4 phường có điều chỉnh một phần chưa thể hiện: 307 đơn vị, 4.421 tin (10,2%) Hòa Minh: 3184 tin; Thanh Bình: 332 tin; Thanh Khê Tây: 611 tin; Thuận Phước: 294 tin
+Hình: figures/fig_w3_t4_dinh_vi.png
+Ghi chú (17/11/2026): DỪNG ở bước rút mẫu. Cột so_cum của units_match_p1.csv chỉ được tính cho đường tên dạng số (W2/p1_location.py dòng 150–153; đơn vị khác mặc định 0), nên tầng A/B khai ở decision_log điểm 103 không dùng được. Chờ người dùng quyết cách định nghĩa lại tầng. Chưa rút mẫu, chưa dựng file chấm.
+
+===== 2026-11-17 13:30:22 | T4 chế độ dung | commit 82fa2ab11e9b189ff4d7120f7474a8fc35147582 =====
+Phần CV: 43.187 tin, 3.060 đơn vị (tên đường | phường)
+Bảng 1. Nhánh của quy tắc định vị (phần CV):
+  exact                     1.570 đơn vị  35.076 tin  81,2% → mức đường × phường
+  giap_ranh                   340 đơn vị   1.545 tin   3,6% → mức đường × phường
+  ref, trong phường            15 đơn vị     381 tin   0,9% → mức đường × phường
+  ref, giáp ranh                0 đơn vị       0 tin   0,0% → mức đường × phường
+  lech_xa, 300 m – 1 km       359 đơn vị   1.352 tin   3,1% → mức phường
+  lech_xa, > 1 km             507 đơn vị   2.332 tin   5,4% → mức phường
+  khong_khop                  268 đơn vị   2.497 tin   5,8% → mức phường
+  so_trung_ten                  1 đơn vị       4 tin   0,0% → mức phường
+  Tổng mức đường × phường: 1.925 đơn vị, 37.002 tin (85,7%)
+  Tổng mức phường: 1.135 đơn vị, 6.185 tin (14,3%)
+Bảng 2. Đơn vị/tin phụ thuộc chặt vào ranh giới (phần CV):
+  (a) giap_ranh/ref/lech_xa, khoảng cách tới phường trong [200; 400) m: 166 đơn vị, 655 tin (1,5%) giap_ranh: 106 đv/411 tin; lech_xa, 300 m – 1 km: 60 đv/244 tin
+  (b) exact, đoạn trong phường < 100 m: 105 đơn vị, 620 tin (1,4%) 
+  (c) tin ghi 4 phường có điều chỉnh một phần chưa thể hiện (cận trên: chỉ tin gần phần điều chỉnh mới có thể bị ảnh hưởng): 307 đơn vị, 4.421 tin (10,2%) Hòa Minh: 3184 tin; Thanh Bình: 332 tin; Thanh Khê Tây: 611 tin; Thuận Phước: 294 tin
+Hình: figures/fig_w3_t4_dinh_vi.png
+Tầng A: khung 1.563 đơn vị / 34.728 tin; rút 48
+Tầng B: khung 7 đơn vị / 348 tin; rút 7
+Tầng C: khung 340 đơn vị / 1.545 tin; rút 15
+Tầng D: khung 15 đơn vị / 381 tin; rút 10
+Mẫu: 80 đơn vị; khóa ở W3/audit/t4_khoa.csv
+Nền: 8660 đoạn đường có tên, 693 đường nước (từ file trên máy)
+File chấm: W3/t4_cham_tay.html (1.1 MB, 80 thẻ). Điểm dừng 1.
+Ghi chú (17/11/2026): khuôn W3/t4_cham_tay_mau.html thêm dòng báo "cả khung nằm trọn trong phường" khi thẻ không có viền phường (the_20, the_80; đã kiểm bằng contains). File chấm ghép lại với cùng dữ liệu 80 thẻ, không rút lại mẫu.
+
+===== 2026-11-17 14:43:04 | T4 chế độ cham | commit 863df6ca52982069088a42e19fcdc4ed1b7983ef =====
+Phần CV: 43.187 tin, 3.060 đơn vị (tên đường | phường)
+Nhãn theo tầng:
+nhan  dung  mot_phan  sai  All
+tang                          
+A       47         1    0   48
+B        5         2    0    7
+C       14         1    0   15
+D        9         0    1   10
+All     75         4    1   80
+Không chấm được: 0/80 (0.0%); ngưỡng 'không đủ tin cậy' là > 12 đơn vị (15%) → không chạm ngưỡng
+Tỉ lệ tin đúng (chinh: chỉ 'Đúng'): 99.0% [96.9; 100.0] | tỉ lệ sai 1.0% [0.0; 3.1]
+Tỉ lệ tin đúng (phụ: 'Đúng' hoặc 'Một phần'): 100.0% [100.0; 100.0] | tỉ lệ sai 0.0% [0.0; 0.0]
+Cách đọc (điểm 107): tỉ lệ sai 1.0% (ngưỡng 10%), cận trên 3.1% (ngưỡng 15%) → đoạn đường gán đúng ở khoảng 99.0% [96.9; 100.0] số tin đã định vị
+Tầng A: 47/48 đơn vị 'Đúng' = 97.9% [Wilson 89.1; 99.6] (khung 1563 đơn vị)
+Tầng B: 5/7 đơn vị 'Đúng' = 71.4% [Wilson 35.9; 91.8] (khung 7 đơn vị)
+Tầng C: 14/15 đơn vị 'Đúng' = 93.3% [Wilson 70.2; 98.8] (khung 340 đơn vị)
+Tầng D: 9/10 đơn vị 'Đúng' = 90.0% [Wilson 59.6; 98.2] (khung 15 đơn vị)
+Thẻ 'Sai' và 'Một phần':
+ma_the     nhan tang         street_name          ward             nhanh  n_tin_cv                                                  ghi_chu
+the_38 mot_phan    A       Ông Ích Khiêm    Phước Ninh             exact        10                                Điểm 2 là Nguyễn Văn Linh
+the_49 mot_phan    B              Đà Sơn Hòa Khánh Nam             exact        58       2 không thấy ghi tên, đường gần 2 nhất ghi Nam Cao
+the_59 mot_phan    B        Trường Chinh  Hòa Thọ Đông             exact         4                                                    3 sai
+the_51 mot_phan    C Cách Mạng Tháng Tám      Hòa Xuân         giap_ranh         1 1 và 2 không thuộc Cách Mạng Tháng Tám, chỉ có 3 là đúng
+the_23      sai    D          Quốc lộ 1A  Hòa Hiệp Bắc ref, trong phường         1                                tên đúng là "Đèo Hải Vân"
+
+===== 2026-11-17 23:18:40 | T4 chế độ hinh | commit 76e0083f02e9287aff5cb91bdf51d5891eddae29+sua_chua_commit =====
+Phần CV: 43.187 tin, 3.060 đơn vị (tên đường | phường)
+Bảng 1. Nhánh của quy tắc định vị (phần CV):
+  exact                     1.570 đơn vị  35.076 tin  81,2% → mức đường × phường
+  giap_ranh                   340 đơn vị   1.545 tin   3,6% → mức đường × phường
+  ref, trong phường            15 đơn vị     381 tin   0,9% → mức đường × phường
+  ref, giáp ranh                0 đơn vị       0 tin   0,0% → mức đường × phường
+  lech_xa, 300 m – 1 km       359 đơn vị   1.352 tin   3,1% → mức phường
+  lech_xa, > 1 km             507 đơn vị   2.332 tin   5,4% → mức phường
+  khong_khop                  268 đơn vị   2.497 tin   5,8% → mức phường
+  so_trung_ten                  1 đơn vị       4 tin   0,0% → mức phường
+  Tổng mức đường × phường: 1.925 đơn vị, 37.002 tin (85,7%)
+  Tổng mức phường: 1.135 đơn vị, 6.185 tin (14,3%)
+Bảng 2. Đơn vị/tin phụ thuộc chặt vào ranh giới (phần CV):
+  (a) giap_ranh/ref/lech_xa, khoảng cách tới phường trong [200; 400) m: 166 đơn vị, 655 tin (1,5%) giap_ranh: 106 đv/411 tin; lech_xa, 300 m – 1 km: 60 đv/244 tin
+  (b) exact, đoạn trong phường < 100 m: 105 đơn vị, 620 tin (1,4%) 
+  (c) tin ghi 4 phường có điều chỉnh một phần chưa thể hiện (cận trên: chỉ tin gần phần điều chỉnh mới có thể bị ảnh hưởng): 307 đơn vị, 4.421 tin (10,2%) Hòa Minh: 3184 tin; Thanh Bình: 332 tin; Thanh Khê Tây: 611 tin; Thuận Phước: 294 tin
+Vẽ lại figures/fig_w3_t4_dinh_vi.png (bỏ tiêu đề; sửa nhãn 'dài ≥ 30 m)'); số liệu không đổi.

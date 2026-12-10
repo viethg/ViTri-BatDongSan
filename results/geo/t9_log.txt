@@ -1,0 +1,51 @@
+
+===== T9 2026-12-07 01:20:07 (pid 7432) =====
+chờ điều kiện: geo_t (a),(b) xong True; geo_s xong False; quá 09:30 False (01:20)
+chờ điều kiện: geo_t (a),(b) xong True; geo_s xong False; quá 09:30 False (01:50)
+chờ điều kiện: geo_t (a),(b) xong True; geo_s xong False; quá 09:30 False (02:20)
+chờ điều kiện: geo_t (a),(b) xong True; geo_s xong False; quá 09:30 False (02:50)
+chờ điều kiện: geo_t (a),(b) xong True; geo_s xong False; quá 09:30 False (03:20)
+chờ điều kiện: geo_t (a),(b) xong True; geo_s xong False; quá 09:30 False (03:50)
+chờ điều kiện: geo_t (a),(b) xong True; geo_s xong False; quá 09:30 False (04:20)
+chờ điều kiện: geo_t (a),(b) xong True; geo_s xong False; quá 09:30 False (04:50)
+chờ điều kiện: geo_t (a),(b) xong True; geo_s xong False; quá 09:30 False (05:20)
+Đủ điều kiện lúc 05:24:07: geo_s xong
+geo_s: kỹ thuật đạt không
+E+++ = E++ + geo_s [] + geo_t nhóm ['D']
+Phát triển 38,480 tin; kiểm tra 5,927 tin, 1,437 đơn vị
+  U xong
+  E++ xong
+  E+++ (LightGBM) xong
+
+===== T9 2026-12-07 05:27:23 (pid 16452) =====
+geo_s: kỹ thuật đạt không
+E+++ = E++ + geo_s [] + geo_t nhóm ['D']
+Phát triển 38,480 tin; kiểm tra 5,927 tin, 1,437 đơn vị
+T9 ĐÃ CHẤM (chấm lúc 2026-12-07 05:24:15, khóa md5 9650a1f636c5dade16986a5fb518c153, lần dùng thứ hai; E+++ = E++ + geo_s [] + geo_t ['D']) → không dự đoán lại
+T9 (gộp):
+pham_vi    n       phep  MdAPE_c  MdAPE_a  dMdAPE  dMdAPE_lo  dMdAPE_hi   dR2  dPPE10  tien_trieu_moi_can
+    Gộp 5927 E+++ − E++   25.762   25.749  -0.013     -0.639      0.761 0.001   0.860              -0.463
+    Gộp 5927   E+++ − U   31.607   25.749  -5.858     -7.904     -3.947 0.037   3.762            -210.897
+    Gộp 5927    E++ − U   31.607   25.762  -5.845     -7.915     -3.947 0.035   2.902            -210.434
+E+++ − E++ theo vùng:
+               pham_vi    n       phep  MdAPE_c  MdAPE_a  dMdAPE  dMdAPE_lo  dMdAPE_hi    dR2  dPPE10  tien_trieu_moi_can
+                   Gộp 5927 E+++ − E++   25.762   25.749  -0.013     -0.639      0.761  0.001   0.860              -0.463
+       Tỉnh Bình Dương 1278 E+++ − E++   19.456   18.619  -0.837     -1.844      0.258  0.010   3.052             -30.140
+      Thành phố Hà Nội  728 E+++ − E++   24.873   25.348   0.475     -1.205      1.987  0.004  -1.923              17.087
+         Tỉnh Đồng Nai  699 E+++ − E++   30.686   31.346   0.659     -2.502      2.621 -0.002  -2.146              23.738
+          Tỉnh Đăk Lăk  669 E+++ − E++   27.850   27.929   0.079     -3.257      2.649  0.004   3.139               2.829
+        Tỉnh Khánh Hòa  545 E+++ − E++   27.911   27.907  -0.004     -1.736      3.335  0.013   0.367              -0.152
+Tỉnh Bà Rịa - Vũng Tàu  432 E+++ − E++   22.233   24.482   2.249     -0.344      4.211 -0.004  -2.778              80.948
+       Tỉnh Quảng Ninh  321 E+++ − E++   24.946   24.376  -0.570     -2.020      2.638  0.024   5.919             -20.514
+   Thành phố Hải Phòng  290 E+++ − E++   24.374   21.496  -2.878     -6.254     -1.205  0.029   1.034            -103.612
+         Tỉnh Lâm Đồng  229 E+++ − E++   32.888   36.099   3.211     -2.465      5.462 -0.012  -0.873             115.601
+       Tỉnh Bình Thuận  184 E+++ − E++   42.902   38.679  -4.223    -10.367      2.617  0.014   0.543            -152.022
+          Tỉnh Long An  169 E+++ − E++   29.964   29.658  -0.306     -3.835      4.137 -0.012   0.592             -11.013
+       Tỉnh Bình Phước  162 E+++ − E++   30.560   34.789   4.229     -3.548     16.401 -0.007   2.469             152.253
+         Tỉnh Tây Ninh  126 E+++ − E++   37.232   39.284   2.053     -6.151      7.403 -0.023   2.381              73.896
+          Tỉnh Phú Yên   57 E+++ − E++   43.472   45.795   2.323    -18.947      3.519 -0.076   3.509              83.623
+       Tỉnh Ninh Thuận   21 E+++ − E++   37.784   32.009  -5.775    -29.419     11.405  0.014  -4.762            -207.890
+         Tỉnh Đăk Nông   11 E+++ − E++   47.718   61.861  14.143    -90.667     21.285  0.018   0.000             509.155
+        Tỉnh Hải Dương    6 E+++ − E++   80.876   84.747   3.872    -28.224     21.689 -0.164   0.000             139.375
+Đối chiếu dự đoán Q3 geo_q: lệch tuyệt đối lớn nhất U 0.00e+00, E++ 0.00e+00
+T9 kết thúc: {'chay': True, 'ky_thuat_s': [], 'K_S1': None, 'nhom_t': ['D'], 'MdAPE': {'U': np.float64(31.607274445111244), 'E++': np.float64(25.761896125361094), 'E+++': np.float64(25.74903676798348)}, 'PPE10': {'U': np.float64(17.22625274169057), 'E++': np.float64(20.12822675889995), 'E+++': np.float64(20.988695798886454)}, 'E3_E2': {'dMdAPE': -0.012859357377614344, 'dMdAPE_lo': -0.6390676264879239, 'dMdAPE_hi': 0.761156599088062, 'dR2': 0.0013528556909101486, 'tien_trieu_moi_can': -0.4629368655941164}, 'E3_U': {'dMdAPE': -5.858237677127764, 'dMdAPE_lo': -7.903829991607472, 'dMdAPE_hi': -3.946828525958225, 'dR2': 0.03661752389062045, 'tien_trieu_moi_can': -210.8965563765995}, 'gia_trung_vi_trieu': 3600.0, 'doi_chieu_q3': {'U': 0.0, 'E++': 0.0}, 'lan_dung_tap_kiem_tra': 'thứ hai (lần một: geo_q Q3)'}

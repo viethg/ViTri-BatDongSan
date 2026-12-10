@@ -1,0 +1,26 @@
+
+===== sb2 chợ thiếu và sai số (Đà Nẵng) 2026-12-09 13:39:07 =====
+Tin phần CV có điểm đơn vị: 37,002 (như geo_sim Việc 2: 37.002); MdAPE L3 S1 trên tập này 12.84%
+Số tin nói gần khớp geo_sim: cho 6,006, truong 6,377, bien_song 11,316
+     loai  nguong_m  n_noi_gan  n_khong_co  n_co  so_quan_dung  n_trong_quan_dung  MdAPE_khong_co  MdAPE_co  hieu_tho  hieu_trong_quan    lo    hi
+      cho       500       6006        2035  3971             7               6006           10.38     12.09     -1.71            -1.73 -3.23 -0.52
+   truong       500       6377         770  5607             6               5341            9.80     11.28     -1.47            -1.54 -2.81  0.97
+bien_song      1000      11316         381 10935             5               6769           11.76     12.43     -0.67             0.33 -2.15  3.03
+  cho theo quận: Cẩm Lệ: -2.43; Hòa Vang: -19.39; Hải Châu: -3.27; Liên Chiểu: -1.86; Ngũ Hành Sơn: -0.96; Sơn Trà: +0.38; Thanh Khê: +2.23
+  truong theo quận: Cẩm Lệ: -0.49; Hòa Vang: -5.33; Liên Chiểu: -1.77; Ngũ Hành Sơn: -1.83; Sơn Trà: -1.98; Thanh Khê: -0.47
+  bien_song theo quận: Cẩm Lệ: +3.51; Hải Châu: +7.44; Liên Chiểu: +0.27; Ngũ Hành Sơn: -0.66; Thanh Khê: -0.22
+sb2 xong (85 s)
+
+===== sb2 chợ thiếu và sai số (Đà Nẵng) 2026-12-09 13:40:54 =====
+Tin phần CV có điểm đơn vị: 37,002 (như geo_sim Việc 2: 37.002); MdAPE L3 S1 trên tập này 12.84%
+Số tin nói gần khớp geo_sim: cho 6,006, truong 6,377, bien_song 11,316
+                       loai  nguong_m  n_noi_gan  n_khong_co  n_co  so_quan_dung  n_trong_quan_dung  MdAPE_khong_co  MdAPE_co  hieu_tho  hieu_trong_quan    lo    hi
+                        cho       500       6006        2035  3971             7               6006           10.38     12.09     -1.71            -1.73 -3.23 -0.52
+                     truong       500       6377         770  5607             6               5341            9.80     11.28     -1.47            -1.54 -2.81  0.97
+                  bien_song      1000      11316         381 10935             5               6769           11.76     12.43     -0.67             0.33 -2.15  3.03
+cho_bo_hoa_vang (tham khảo)       500       5779        1837  3942             6               5779           10.24     12.04     -1.80            -1.04 -2.43  0.09
+  cho theo quận: Cẩm Lệ: -2.43; Hòa Vang: -19.39; Hải Châu: -3.27; Liên Chiểu: -1.86; Ngũ Hành Sơn: -0.96; Sơn Trà: +0.38; Thanh Khê: +2.23
+  truong theo quận: Cẩm Lệ: -0.49; Hòa Vang: -5.33; Liên Chiểu: -1.77; Ngũ Hành Sơn: -1.83; Sơn Trà: -1.98; Thanh Khê: -0.47
+  bien_song theo quận: Cẩm Lệ: +3.51; Hải Châu: +7.44; Liên Chiểu: +0.27; Ngũ Hành Sơn: -0.66; Thanh Khê: -0.22
+  cho_bo_hoa_vang (tham khảo) theo quận: Cẩm Lệ: -2.43; Hải Châu: -3.27; Liên Chiểu: -1.86; Ngũ Hành Sơn: -0.96; Sơn Trà: +0.38; Thanh Khê: +2.23
+sb2 xong (101 s)

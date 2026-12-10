@@ -1,0 +1,98 @@
+TP. HCM, 10 shard: 1,357,526 tin (mọi loại hình). Theo loại hình: {'Nhà': 842922, 'Căn hộ chung cư': 279948, 'Đất': 162110, 'Biệt thự/Nhà liền kề': 62666, 'Shophouse': 9880}
+
+--- Bước 1. Loại tin có tên bắt đầu bằng 'cho thuê' | trước 1,357,526 → sau 1,357,391 | bị loại 135 (0.01%)
+    5 ví dụ bị loại (seed 42):
+    - h596170 | Nhà | nan / 6 / 10 | giá nan | 24.0 m² | nan tr/m² | Cho thuê trọ quận 10 - tặng gói dọn nhà 1 triệu
+    - h192418 | Căn hộ chung cư | Nguyễn Văn Luông / 12 / 6 | giá 3300000000.0 | 62.0 m² | 53.2 tr/m² | Cần cho thuê cc saigon asiana 62m2 2pn 2wc giá 3,3 tỷ lh [phone_number] tuấn
+    - h728431 | Căn hộ chung cư | N1 / Sơn Kỳ / Tân Phú | giá 7700000000.0 | 135.0 m² | 57 tr/m² | Cho thuê Diamond Brilliant Celadon City 3PN loại 135m2 -2 view - NTCB đèn, bếp, 
+    - h64207 | Nhà | Trần Quý Khoách / Tân Định / 1 | giá 24000000000.0 | 67.5 m² | 356 tr/m² | Cho thuê tốt 96tr/th chỉ 24 tỷ khu Trần Quang Khải TĐ Quận 1 - 5 tầng có thang m
+    - h136346 | Căn hộ chung cư | Nguyễn Văn Luông / 12 / 6 | giá 4200000000.0 | 80.0 m² | 52.5 tr/m² | Cần cho thuê cc saigon asiana q6 80m2 3pn 2wc giá 4,2 tỷ lh [phone_number] tuấn
+
+--- Bước 2. Giữ Đất, Nhà, Biệt thự/Nhà liền kề, Shophouse | trước 1,357,391 → sau 1,077,497 | bị loại 279,894 (20.62%)
+    5 ví dụ bị loại (seed 42):
+    - h1260109 | Căn hộ chung cư | nan / Sơn Kỳ / Tân Phú | giá 7100000000.0 | 104.3 m² | 68.1 tr/m² | Sống chuẩn resort tại Emerald Celadon - Căn 3PN đẹp như mơ
+    - h14291 | Căn hộ chung cư | Tân Hòa Đông / 14 / 6 | giá 3800000000.0 | 75.0 m² | 50.7 tr/m² | Bán căn hộ chung cư Summer Square, 3,8 tỷ, 75m2, 3PN, 2WC, Quận 6, HCM TL chính 
+    - h585157 | Căn hộ chung cư | nan /  /  | giá 5500000000.0 | 64.0 m² | 85.9 tr/m² | Cần bán căn 2PN Victoria Village - Quận 2 - tầng cao view đẹp thoáng mát - Giá 5
+    - h754751 | Căn hộ chung cư | nan /  /  | giá 6000000000.0 | 60.77 m² | 98.7 tr/m² | Hàng hiếm New City căn góc 2PN - 60.77m2 giá 6 tỷ. Liên hệ:
+    - h207852 | Căn hộ chung cư | nan / Bình Trưng Tây / Thủ Đức | giá 8000000000.0 | 72.0 m² | 111 tr/m² | 8 tỷ bao trọn, sở hữu 2PN tại Đảo - tầng trung view đẹp, ban công lớn ngắm sông
+
+--- Bước 3. Giá > 0 và diện tích > 0 | trước 1,077,497 → sau 1,013,963 | bị loại 63,534 (5.90%)
+    5 ví dụ bị loại (seed 42):
+    - h121320 | Nhà | Hoàng Sa / 1 / Tân Bình | giá nan | 64.0 m² | nan tr/m² | HXH Hoàng Sa, DT 64m2 (4mx16m), 2 tầng, Tân Bình
+    - h290819 | Nhà | nan / Tân Kiên / Bình Chánh | giá nan | 300.0 m² | nan tr/m² | Bán dãy trọ đẹp tại Trần Đại Nghĩa, Tân Kiên, Bình Chánh, 300m2
+    - h499867 | Nhà | nan / Thới An / 12 | giá nan | 154.5 m² | nan tr/m² | Bán nhà tại phường Thới An, Quận 12, Hồ Chí Minh, 154,5m2 hẻm ô tô KDC hiện hữu
+    - h785511 | Nhà | Nguyễn Trường Tộ / 13 / 4 | giá nan | 63.0 m² | nan tr/m² | Bán nhà giá ngộp hiếm Nguyễn Trường Tộ, P12, Quận 4, DT 63 m2 có HĐ thuê sẵn 24t
+    - h207019 | Nhà | Quang Trung / 8 / Gò Vấp | giá nan | 76.5 m² | nan tr/m² | Giá cực chất! Đường Quang Trung, P8, Gò Vấp - DT 76,5m2 - SHR - Gần chợ Hạnh Thô
+
+--- Bước 4. Có đủ tên đường, phường và quận | trước 1,013,963 → sau 633,543 | bị loại 380,420 (37.52%)
+    5 ví dụ bị loại (seed 42):
+    - h912909 | Nhà | nan / Tân Hưng / 7 | giá 5600000000.0 | 55.0 m² | 102 tr/m² | Bán Nhà SHR Hẻm Nhà Thờ Đón Noel, 02 Tầng, DT 3,7x15m
+    - h285761 | Biệt thự/Nhà liền kề | nan / Tân Thông Hội / Củ Chi | giá 15000000000.0 | 2700.0 m² | 5.56 tr/m² | Chính chủ bán biệt thự vườn nghỉ dưỡng tại ấp Tiền, xã Tân Thông Hội, Củ Chi. LH
+    - h203761 | Nhà | nan / Tân Hưng / 7 | giá 13500000000.0 | 78.0 m² | 173 tr/m² | Bán nhà 4 tầng hẻm xe hơi khu Kiều Đàm, Tân Hưng, Quận 7 giá nhỉnh 13 tỷ
+    - h980731 | Nhà | nan /  / Tân Bình | giá 5500000000.0 | 38.0 m² | 145 tr/m² | Bán Nhà Riêng tại Bàu Cát II, 5,5 tỷ, 38m2, giá cực chất, view đẹp
+    - h43930 | Nhà | nan / Bình Trưng Tây / Thủ Đức | giá 10290000000.0 | 96.0 m² | 107 tr/m² | Ngộp! Giảm 2 tỷ! Nhà 4 tầng 96m2 5x19m 6PN, 6WC sát Nguyễn Duy Trinh chỉ 10.x tỷ
+    trong bước 4: thiếu quận (có đường và phường) 0
+
+--- Bước 5. Giá/m² trong [0.5; 1500] triệu/m² | trước 633,543 → sau 632,922 | bị loại 621 (0.10%)
+    5 ví dụ bị loại (seed 42):
+    - h34825 | Nhà | Trương Đăng Quế / 5 / Phú Nhuận | giá 82500000000.0 | 50.0 m² | 1.65e+03 tr/m² | Chính chủ bán Mặt Tiền 121 Trương Đăng Quế 8.25 tỷ tl
+    - h1249084 | Nhà | Nguyễn Trãi / Bến Thành / 1 | giá 320000000000.0 | 160.0 m² | 2e+03 tr/m² | Góc 2MT Nguyễn Trãi - Cống Quỳnh - DT 13 x 17m - 5 tầng - HĐT 722 triệu/tháng - 
+    - h62687 | Nhà | Thuận Kiều / 7 / 11 | giá 14990000.0 | 43.0 m² | 0.349 tr/m² | Nhà mặt tiền 5 tầng Thuận Kiều, giáp Nguyễn Chí Thanh, Quận 11, dòng tiền 500tr/
+    - h538109 | Nhà | Ngô Văn Năm / Bến Nghé / 1 | giá 238700000000.0 | 62.0 m² | 3.85e+03 tr/m² | Bán Nhà Quận 1, Ngay Công Viên Bến Bạch Đằng . Đường Ngô Văn Năm. 62m2(4m x 15,5
+    - h95005 | Nhà | Đông Du / Bến Nghé / 1 | giá 135000000000.0 | 68.2 m² | 1.98e+03 tr/m² | Bán góc 2 mặt tiền Đông Du, Bến Nghé, quận 1, 6.2x11, 2 lầu [phone_number] Tuấn
+    dưới 0.5: 77 | trên 1500 (chạm trần): 544 = 0.086% số tin sau bước 4 → không dừng (≤ 0,5%)
+    giá/m² sau bước 4: trung vị 132.5, p99 705.1, p99,9 1419.3 triệu/m²
+    20 ví dụ chạm trần (seed 42):
+    - h1123658 | Nhà | Nguyễn Trãi / Bến Thành / 1 | 320 tỷ | 161 m² | 1,988 tr/m² | Bán tòa nhà góc 3 mặt tiền Nguyễn Trãi, Cống Quỳnh, Q1 |ngang 18m HĐ thuê 722tr/
+    - h597310 | Nhà | Nguyễn Đình Chiểu / Đa Kao / 1 | 950 tỷ | 500 m² | 1,900 tr/m² | Bán building góc 2 mặt tiền Nguyễn Đình Chiểu, Q. 1
+    - h853685 | Nhà | Nguyễn Đình Chiểu / Đa Kao / 1 | 1000 tỷ | 508.4 m² | 1,967 tr/m² | Toà nhà duy nhất 2MT Nguyễn Đình & Nguyễn Văn Thủ, Quận 1. KC: 2 hầm + 16 tầng -
+    - h1315097 | Nhà | Trần Xuân Soạn / Tân Hưng / 7 | 13.9 tỷ | 5 m² | 2,780 tr/m² | Xe tải thông, khu kiều đàm quận 7, chdv 4 tầng, ngang hiếm 5mét, dòng tiền 50tr,
+    - h1354975 | Nhà | Trần Thiện Chánh / 12 / 10 | 3850 tỷ | 79.3 m² | 48,550 tr/m² | Trần Thiện Chánh - P.12 - Q.10, 1 trệt - 1 lầu - gara ôtô. Giá 3 tỷ 800 đang cho
+    - h112532 | Nhà | Nguyễn Huệ / Bến Nghé / 1 | 2000 tỷ | 463.8 m² | 4,312 tr/m² | Vị trí duy nhất tài sản 2 mặt tiền Nguyễn Huệ và Nguyễn Thiệp, Q.1
+    - h248782 | Nhà | Phạm Ngọc Thạch / Võ Thị Sáu / 3 | 5000 tỷ | 1683.7 m² | 2,970 tr/m² | Bán khách sạn 5 sao Citadines Regency Saigon, Quận 3, TP.HCM
+    - h112014 | Nhà | Lê Thị Kim / Xuân Thới Sơn / Hóc Môn | 299.9 tỷ | 70 m² | 4,284 tr/m² | Chưa tới 3 tỷ|lô góc 2 mt|70m2-2 tầng mới ở ngay|cách trần văn mười 200m
+    - h124722 | Nhà | Lê Thánh Tôn / Bến Thành / 1 | 160 tỷ | 98.4 m² | 1,626 tr/m² | Bán KS góc 2 MT Lê Thánh Tôn, Bến Thành, Quận 1. DT 4,1x24m, hầm 8 tầng. TN: 600
+    - h933846 | Nhà | Pasteur / Bến Nghé / 1 | 1400 tỷ | 885.8 m² | 1,580 tr/m² | Siêu bất động sản mặt tiền Pasteur P. Bến Nghé Quận 1 - ngang 22m cực kì hiếm
+    - h8122 | Nhà | Tôn Đức Thắng / Bến Nghé / 1 | 10200 tỷ | 3235 m² | 3,153 tr/m² | Chuyển nhượng khách sạn 5 sao & cao ốc văn phòng Le Méridien Saigon
+    - h1062527 | Nhà | Lê Thánh Tôn / Bến Thành / 1 | 313 tỷ | 142.91 m² | 2,190 tr/m² | Giảm sốc 18 tỷ - Góc 2MT Lê Thánh Tôn, Trương Định 8.35m x 18.25m - HĐT 600 tr/t
+    - h1033136 | Nhà | Nguyễn Đình Chiểu / Võ Thị Sáu / 3 | 1800 tỷ | 1185 m² | 1,519 tr/m² | Deal tỷ đô! Tòa nhà Endovina Nguyễn Đình Chiểu TT Q3, 7.000m2 sàn, 2 hầm, 13 lầu
+    - h103005 | Nhà | Nguyễn Đình Chiểu / Đa Kao / 1 | 1050 tỷ | 509 m² | 2,063 tr/m² | Tòa nhà siêu vị trí góc 2 mặt tiền Quận 1, siêu lợi nhuận - làm việc chính chủ n
+    - h1297288 | Nhà | Nguyễn Đình Chiểu / Đa Kao / 1 | 1000 tỷ | 494 m² | 2,024 tr/m² | Chuyển nhượng building hạng A - góc 2 MT Nguyễn Đình Chiểu, Q1 (20x26m) - 2 hầm 
+    - h1093274 | Nhà | Phạm Ngọc Thạch / Võ Thị Sáu / 3 | 808 tỷ | 410 m² | 1,971 tr/m² | Siêu VIP! Nhà góc 2 mặt tiền Hồ Con Rùa, DT 410 m2 (18.4 x 25), dòng tiền gần 1,
+    - h1207573 | Nhà | Lý Tự Trọng / Bến Thành / 1 | 320 tỷ | 149 m² | 2,148 tr/m² | Bán khách sạn siêu vị trí MT Lý Tự Trọng, P. Bến Thành - hầm 9T - HĐT: 833,25 tr
+    - h73331 | Nhà | Nam Kỳ Khởi Nghĩa / Võ Thị Sáu / 3 | 1470 tỷ | 851 m² | 1,727 tr/m² | Vị trí đẹp! Bán mặt tiền khu Nam Kỳ Khởi Nghĩa, Q3. DT 851m2 (23x37m), 8 tầng TN
+    - h837262 | Nhà | Lê Duy Nhuận / 12 / Tân Bình | 72 tỷ | 45 m² | 1,600 tr/m² | Bán nhà MẶT TIỀN Lê Duy Nhuận, P. 12, Quận Tân Bình - DT 3x15m - 3 Tầng - Giá 7 
+    - h1270051 | Nhà | Nguyễn Đình Chiểu / Đa Kao / 1 | 1050 tỷ | 508.4 m² | 2,065 tr/m² | Chuyển nhượng tòa nhà 56 Nguyễn Đình Chiểu, Quận 1, XD: 2 Hầm, 15 tầng, HĐT 17 t
+
+--- Bước 6 (chỉ gắn cờ, không loại): nhà nghi mạnh ghi diện tích sàn 4,142/576,711 (0.72%). Đà Nẵng loại ở bước này 202 tin (0,5%).
+
+--- Bước 7. Khử trùng lặp, quy tắc A, khóa thuộc tính có quận (giữ tin mới nhất) | trước 632,922 → sau 306,567 | bị loại 326,355 (51.56%)
+    5 ví dụ bị loại (seed 42):
+    - h977212 | Nhà | Thích Quảng Đức / 5 / Phú Nhuận | giá 5450000000.0 | 35.0 m² | 156 tr/m² | Bán nhà Thích Quảng Đức P5 Phú Nhuận, 35m², thiết kế Nhật, giá 5,45 tỷ
+    - h756472 | Nhà | Tân Hương / Tân Quý / Tân Phú | giá 17000000000.0 | 150.0 m² | 113 tr/m² | Nhà Cấp 4 Tiện Xây Mới, 8x19, Hẻm 8M Xe Tải Tránh, Ngay Tân Hương, tiện xây Mới,
+    - h23280 | Nhà | Tô Hiến Thành / 13 / 10 | giá 15500000000.0 | 85.0 m² | 182 tr/m² | Bán nhà hẻm VIP HXH Tô Hiến Thành, P13 Q10 DT:4x22m, trệt 3 lầu, sân thượng, Giá
+    - h831326 | Nhà | Hai Bà Trưng / Võ Thị Sáu / 3 | giá 31000000000.0 | 110.0 m² | 282 tr/m² | Bán nhà hẻm xe hơi siêu đẹp đường Hai Bà Trưng, Quận 3. DT 5,2 x 21m. Trệt 3 lầu
+    - h826013 | Nhà | Thăng Long / 4 / Tân Bình | giá 18000000000.0 | 80.0 m² | 225 tr/m² | MTKD Thăng Long, 6 tầng, 80m2, ngang 5m, thiết kế dạng văn phòng công ty, chỉ 18
+    nhóm ≥ 2 tin: 148,478; nhóm lớn nhất 558 tin; so sánh: khóa thuộc tính không có quận (như Đà Nẵng) → còn 306,313 tin
+
+Đã lưu data/processed/df_scope_hcm.parquet: 306,567 tin | nhà 276,100 / đất 30,467
+ buoc                                                              quy_tac   truoc     sau  bi_loai  pct_loai  pct_con_so_voi_ban_dau
+    0                                                      Toàn bộ TP. HCM 1357526 1357526        0      0.00                  100.00
+    1                              Loại tin có tên bắt đầu bằng 'cho thuê' 1357526 1357391      135      0.01                   99.99
+    2                        Giữ Đất, Nhà, Biệt thự/Nhà liền kề, Shophouse 1357391 1077497   279894     20.62                   79.37
+    3                                             Giá > 0 và diện tích > 0 1077497 1013963    63534      5.90                   74.69
+    4                                      Có đủ tên đường, phường và quận 1013963  633543   380420     37.52                   46.67
+    5                                    Giá/m² trong [0.5; 1500] triệu/m²  633543  632922      621      0.10                   46.62
+    6                                        Cờ diện tích sàn (chỉ gắn cờ)  632922  632922        0      0.00                   46.62
+    7 Khử trùng lặp, quy tắc A, khóa thuộc tính có quận (giữ tin mới nhất)  632922  306567   326355     51.56                   22.58
+Cờ: gia_m2_bien 1,000; nhieu_so_m2 30,357 (9.9%); nghi_dt_san 2,072 (0.68%)
+y = ln(giá/m², triệu đồng): trung bình 4.820, phương sai 0.5734
+
+=== Đơn vị hành chính và đơn vị (spec mục 2) ===
+Quận 22, phường (quận|phường) 272, tên phường 174, đơn vị (đường|quận|phường) 10,335; đơn vị ≥ 10 tin 2,995 chứa 288,169 tin (94.0%)
+Tên phường lặp ở ≥ 2 quận: 19; tin có tên phường lặp: 48.2%
+Số tin theo quận: Gò Vấp 33,734; Tân Bình 32,262; Bình Thạnh 27,555; Tân Phú 26,101; Bình Tân 24,897; 7 20,861; 12 20,034; Phú Nhuận 17,707; 1 17,250; Thủ Đức 14,522; 3 14,159; 10 11,606; Nhà Bè 8,688; 8 6,363; 6 5,964; Bình Chánh 5,297; Hóc Môn 4,241; 11 3,825; Củ Chi 3,736; 5 3,460; 4 3,029; Cần Giờ 1,276
+20 khóa đường gộp nhiều tên gốc nhất: '48a' ← 2 tên; '21' ← 2 tên; '37' ← 2 tên; '48c' ← 2 tên; '49' ← 2 tên; '38' ← 2 tên; '78' ← 2 tên; '21b' ← 2 tên; '21d' ← 2 tên; '21e' ← 2 tên; '22' ← 2 tên; '9' ← 2 tên; '65' ← 2 tên; '39' ← 2 tên; '79' ← 2 tên; '7' ← 2 tên; '23' ← 2 tên; '3a' ← 2 tên; '1' ← 2 tên; '232' ← 2 tên
+Khóa đường rỗng: 0 tin
+
+Mẫu đọc tay: cache\w4\hcm\hcm_doc_mau_a.txt, cache\w4\hcm\hcm_doc_mau_b.txt (chỉ trên máy, không vào git)

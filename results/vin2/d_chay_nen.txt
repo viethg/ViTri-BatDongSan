@@ -1,0 +1,9 @@
+
+===== d_khai_pha.py d7 d5 d8 | 2026-12-05 15:12 | n_jobs 6 =====
+  d8: df_cc_hn_hcm 172,809 → bỏ tin V 17,574 → bỏ giu_lai 23,513 → cùng quận với tin V 73,705 → y, diện tích hợp lệ 73,705
+  d7 [ii] xong 3 s | d7 bỏ 546/12580 tin học
+  d7 [i_sua] xong 22 s | d7 bỏ 519/13102 tin học; d7 bỏ 528/13102 tin học …
+  d5 [ii] xong 51 s
+  d5 [i_sua] xong 246 s
+  d8 [ii] xong 1 s | d8 thêm 57,907 tin không V
+  d8 [i_sua] xong 7 s | d8 thêm 73,705 tin không V; d8 thêm 73,705 tin không V …

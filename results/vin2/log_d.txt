@@ -1,0 +1,113 @@
+
+===== d_tap_do.py =====
+nhóm cùng căn ≥ 2 tin: 136 tin; nhóm gộp 16,101; cỡ fold 3276, 3276, 3276, 3275, 3275
+kiểm tái tạo c3 (i) sửa so với oof_a: chênh lớn nhất 0.00e+00
+đã ghi results\vin2\d_fold_ts_sua.parquet
+
+===== d_boc.py (mục 1: sửa bóc tòa/tầng) =====
+  (tất cả)                     n 16,378 | tòa  42.4% →  39.7% (tòa hoặc cụm  42.5%; cụm trần  2.8%) | tầng  7.0% →  6.8% | mã căn  2.1% →  1.9% | bỏ L81 sau 'view'  0.4% | bỏ tầng thấp  0.1%
+  Vinhomes Ocean Park          n  4,449 | tòa  53.8% →  47.3% (tòa hoặc cụm  53.9%; cụm trần  6.8%) | tầng  7.7% →  7.2% | mã căn  4.6% →  4.1% | bỏ L81 sau 'view'  0.0% | bỏ tầng thấp  0.0%
+  Vinhomes Grand Park          n  3,466 | tòa  35.7% →  35.7% (tòa hoặc cụm  35.7%; cụm trần  0.0%) | tầng  7.8% →  7.8% | mã căn  1.5% →  1.5% | bỏ L81 sau 'view'  0.0% | bỏ tầng thấp  0.1%
+  Vinhomes Smart City          n  2,817 | tòa  50.8% →  45.4% (tòa hoặc cụm  50.9%; cụm trần  5.7%) | tầng  8.7% →  8.6% | mã căn  2.3% →  2.3% | bỏ L81 sau 'view'  0.0% | bỏ tầng thấp  0.0%
+  Vinhomes Central Park        n  1,282 | tòa  53.0% →  52.8% (tòa hoặc cụm  52.8%; cụm trần  0.0%) | tầng  3.7% →  3.5% | mã căn  0.4% →  0.4% | bỏ L81 sau 'view'  5.4% | bỏ tầng thấp  0.2%
+  Vinhomes Golden River        n    749 | tòa  31.1% →  31.1% (tòa hoặc cụm  31.1%; cụm trần  0.0%) | tầng  2.9% →  2.7% | mã căn  0.3% →  0.3% | bỏ L81 sau 'view'  0.0% | bỏ tầng thấp  0.3%
+  Vinhomes Times City          n    634 | tòa  47.0% →  47.0% (tòa hoặc cụm  47.0%; cụm trần  0.0%) | tầng  5.7% →  5.7% | mã căn  0.2% →  0.2% | bỏ L81 sau 'view'  0.0% | bỏ tầng thấp  0.0%
+  Vinhomes Ocean Park 2        n    610 | tòa  10.2% →  10.2% (tòa hoặc cụm  10.2%; cụm trần  0.0%) | tầng  9.2% →  9.2% | mã căn  0.0% →  0.0% | bỏ L81 sau 'view'  0.0% | bỏ tầng thấp  0.0%
+  Vinhomes Gardenia            n    504 | tòa  22.0% →  22.0% (tòa hoặc cụm  22.0%; cụm trần  0.0%) | tầng  4.0% →  3.4% | mã căn  0.8% →  0.8% | bỏ L81 sau 'view'  0.0% | bỏ tầng thấp  0.6%
+  Vinhomes Royal City          n    412 | tòa  43.2% →  43.2% (tòa hoặc cụm  43.2%; cụm trần  0.0%) | tầng  5.3% →  4.9% | mã căn  1.2% →  1.2% | bỏ L81 sau 'view'  0.0% | bỏ tầng thấp  1.0%
+  Vinhomes Skylake             n    391 | tòa  19.9% →  19.9% (tòa hoặc cụm  19.9%; cụm trần  0.0%) | tầng  3.8% →  3.8% | mã căn  0.5% →  0.5% | bỏ L81 sau 'view'  0.0% | bỏ tầng thấp  0.3%
+  Vinhomes West Point          n    361 | tòa  29.1% →  29.1% (tòa hoặc cụm  29.1%; cụm trần  0.0%) | tầng  2.5% →  2.5% | mã căn  0.3% →  0.3% | bỏ L81 sau 'view'  0.0% | bỏ tầng thấp  0.0%
+  Số tin có tầng 1–3: vin2_a 147 → 126
+  mẫu T16_grand_park: 18 tin đủ điều kiện
+  mẫu ocean_park_2: 62 tin đủ điều kiện
+  đã ghi results/vin2/d_boc.parquet, d_boc_ty_le.csv, d_mau_kiem_toa_2.csv (20 dòng)
+
+===== d_khai_pha.py c3 | 2026-12-05 15:09 | n_jobs 6 =====
+  c3 [ii] xong 1 s
+  c3 [i_sua] xong 3 s
+
+===== d_sai_so.py (mục 2) =====
+  38 dòng → results/vin2/d_sai_so_c3.csv. Toàn tập: n 2,318, MdAPE 5.72%, MdPE +1.22%
+  10 dòng 'vượt' lớn nhất (đóng góp tổng APE − tỉ lệ số tin):
+    [tòa] không tòa                                n 1,318 (56.9% tin) | MdAPE  6.50% | MdPE  +1.93% | đóng góp  63.4% (vượt +6.6)
+    [ngũ phân vị giá đoán] Q5 (cao)                                 n   464 (20.0% tin) | MdAPE  7.77% | MdPE  -1.66% | đóng góp  26.3% (vượt +6.3)
+    [diện tích m²] ≥100                                     n   283 (12.2% tin) | MdAPE  7.54% | MdPE  -0.32% | đóng góp  16.8% (vượt +4.6)
+    [phân khu] Vinhomes Grand Park | The Beverly        n   371 (16.0% tin) | MdAPE  7.86% | MdPE  +4.74% | đóng góp  19.9% (vượt +3.9)
+    [tháng] 02/2026                                  n   543 (23.4% tin) | MdAPE  5.98% | MdPE  +1.39% | đóng góp  27.0% (vượt +3.5)
+    [phân khu] Vinhomes Royal City                      n    84 ( 3.6% tin) | MdAPE  8.32% | MdPE  -1.11% | đóng góp   5.8% (vượt +2.2)
+    [phân khu] (gộp 2 phân khu < 30 tin)                n    35 ( 1.5% tin) | MdAPE 11.88% | MdPE  -5.10% | đóng góp   3.5% (vượt +2.0)
+    [phân khu] Vinhomes Smart City | The Sapphire 2     n   145 ( 6.3% tin) | MdAPE  6.25% | MdPE  +3.73% | đóng góp   7.8% (vượt +1.5)
+    [phân khu] Vinhomes Metropolis                      n    75 ( 3.2% tin) | MdAPE  9.91% | MdPE  -4.56% | đóng góp   4.4% (vượt +1.2)
+    [tỉnh] Hồ Chí Minh                              n 1,001 (43.2% tin) | MdAPE  6.51% | MdPE  +2.01% | đóng góp  44.2% (vượt +1.0)
+  [(ii)] phần dư ln(ppm) của 946 tin có tòa (185 tòa, 19 phân khu có ≥ 2 tòa): phần nằm giữa các tòa trong phân khu 33.1% (hiệu chỉnh cỡ nhóm nhỏ, kiểu ω²: 18.4%)
+  [(i) sửa — mô tả] phần dư ln(ppm) của 6,499 tin có tòa (540 tòa, 28 phân khu có ≥ 2 tòa): phần nằm giữa các tòa trong phân khu 13.9% (hiệu chỉnh cỡ nhóm nhỏ, kiểu ω²: 6.4%)
+(chạy lại d_sai_so.py: thêm cột mã PK/ĐT)
+
+===== d_sai_so.py (mục 2) =====
+  38 dòng → results/vin2/d_sai_so_c3.csv. Toàn tập: n 2,318, MdAPE 5.72%, MdPE +1.22%
+  10 dòng 'vượt' lớn nhất (đóng góp tổng APE − tỉ lệ số tin):
+    [tòa] không tòa                                n 1,318 (56.9% tin) | MdAPE  6.50% | MdPE  +1.93% | đóng góp  63.4% (vượt +6.6)
+    [ngũ phân vị giá đoán] Q5 (cao)                                 n   464 (20.0% tin) | MdAPE  7.77% | MdPE  -1.66% | đóng góp  26.3% (vượt +6.3)
+    [diện tích m²] ≥100                                     n   283 (12.2% tin) | MdAPE  7.54% | MdPE  -0.32% | đóng góp  16.8% (vượt +4.6)
+    [phân khu] PK7 (ĐT2)                                n   371 (16.0% tin) | MdAPE  7.86% | MdPE  +4.74% | đóng góp  19.9% (vượt +3.9)
+    [tháng] 02/2026                                  n   543 (23.4% tin) | MdAPE  5.98% | MdPE  +1.39% | đóng góp  27.0% (vượt +3.5)
+    [phân khu] Vinhomes Royal City                      n    84 ( 3.6% tin) | MdAPE  8.32% | MdPE  -1.11% | đóng góp   5.8% (vượt +2.2)
+    [phân khu] (gộp 2 phân khu < 30 tin)                n    35 ( 1.5% tin) | MdAPE 11.88% | MdPE  -5.10% | đóng góp   3.5% (vượt +2.0)
+    [phân khu] PK15 (ĐT3)                               n   145 ( 6.3% tin) | MdAPE  6.25% | MdPE  +3.73% | đóng góp   7.8% (vượt +1.5)
+    [phân khu] PK38 (ĐT13)                              n    75 ( 3.2% tin) | MdAPE  9.91% | MdPE  -4.56% | đóng góp   4.4% (vượt +1.2)
+    [tỉnh] Hồ Chí Minh                              n 1,001 (43.2% tin) | MdAPE  6.51% | MdPE  +2.01% | đóng góp  44.2% (vượt +1.0)
+  [(ii)] phần dư ln(ppm) của 946 tin có tòa (185 tòa, 19 phân khu có ≥ 2 tòa): phần nằm giữa các tòa trong phân khu 33.1% (hiệu chỉnh cỡ nhóm nhỏ, kiểu ω²: 18.4%)
+  [(i) sửa — mô tả] phần dư ln(ppm) của 6,499 tin có tòa (540 tòa, 28 phân khu có ≥ 2 tòa): phần nằm giữa các tòa trong phân khu 13.9% (hiệu chỉnh cỡ nhóm nhỏ, kiểu ω²: 6.4%)
+
+===== d_khai_pha.py d1 d1pk d2 d3 d4 d6 | 2026-12-05 15:10 | n_jobs 6 =====
+  d4 độ phủ w5 phần CV: có LLM 34.8%, có regex 87.0%, không có (giu_lai hoặc ngoài w5) 13.0%
+  d4 độ phủ w5 (ii) kiểm tra: có LLM 41.1%, có regex 91.6%, không có (giu_lai hoặc ngoài w5) 8.4%
+  d4 độ phủ w5 (ii) học: có LLM 34.8%, có regex 87.8%, không có (giu_lai hoặc ngoài w5) 12.2%
+  d1 [ii] xong 1 s
+  d1 [i_sua] xong 5 s
+  d1pk [ii] xong 1 s
+  d1pk [i_sua] xong 5 s
+  d2 [ii] xong 3 s
+  d2 [i_sua] xong 18 s
+  d3 [ii] xong 1 s
+  d3 [i_sua] xong 5 s
+  d4 [ii] xong 1 s
+  d4 [i_sua] xong 3 s
+  d6 [ii] xong 1 s
+  d6 [i_sua] xong 3 s
+
+===== d_danh_gia.py d1 d1pk d2 d3 d4 d6 =====
+  c3 (ii)           n  2,318 (21 pk) | MdAPE 5.72% [4.94; 6.70] | MdPE +1.22% | PPE5 44.8% | PPE10 73.6% | PPE20 93.9% | MAPE 7.83%
+  c3 (i) sửa∩(ii)   n  2,318 (21 pk) | MdAPE 5.34% [4.71; 6.07] | MdPE +0.18% | PPE5 47.7% | PPE10 76.0% | PPE20 94.5% | MAPE 7.30%
+  c3 (i) sửa        n 16,378 (36 pk) | MdAPE 6.41% [5.54; 7.40] | MdPE -0.04% | PPE5 40.8% | PPE10 67.9% | PPE20 90.2% | MAPE 14.53%
+  d1           Δ(ii) -0.08 [-0.47; +0.21] p 0.640 (Holm nan) | Δ(i) sửa -0.21 [-0.36; -0.05] | MdAPE (ii) 5.64%, (i)∩(ii) 5.24%, (i) 6.20% → không giữ
+  d1pk         Δ(ii) +0.12 [-0.21; +0.42] p 0.506 (Holm nan) | Δ(i) sửa +0.00 [-0.10; +0.11] | MdAPE (ii) 5.84%, (i)∩(ii) 5.24%, (i) 6.42% → không giữ
+  d2           Δ(ii) +0.88 [+0.41; +1.42] p 0.000 (Holm nan) | Δ(i) sửa -0.11 [-0.28; +0.04] | MdAPE (ii) 6.60%, (i)∩(ii) 5.24%, (i) 6.30% → không giữ
+  d3           Δ(ii) +0.01 [-0.18; +0.21] p 0.874 (Holm nan) | Δ(i) sửa +0.09 [-0.05; +0.17] | MdAPE (ii) 5.73%, (i)∩(ii) 5.37%, (i) 6.50% → không giữ
+  d4           Δ(ii) -0.02 [-0.33; +0.34] p 0.758 (Holm nan) | Δ(i) sửa -0.13 [-0.26; -0.02] | MdAPE (ii) 5.71%, (i)∩(ii) 5.39%, (i) 6.28% → không giữ
+  d6           Δ(ii) -0.14 [-0.45; +0.14] p 0.272 (Holm nan) | Δ(i) sửa -0.47 [-0.72; -0.31] | MdAPE (ii) 5.58%, (i)∩(ii) 4.88%, (i) 5.94% → không giữ
+  → results/vin2/d_khai_pha.csv, d_khai_pha_chi_so.csv
+
+===== d_khai_pha.py d7 d5 d8 | 2026-12-05 15:12 | n_jobs 6 =====
+  d8: df_cc_hn_hcm 172,809 → bỏ tin V 17,574 → bỏ giu_lai 23,513 → cùng quận với tin V 73,705 → y, diện tích hợp lệ 73,705
+  d7 [ii] xong 3 s | d7 bỏ 546/12580 tin học
+  d7 [i_sua] xong 22 s | d7 bỏ 519/13102 tin học; d7 bỏ 528/13102 tin học …
+  d5 [ii] xong 51 s
+  d5 [i_sua] xong 246 s
+  d8 [ii] xong 1 s | d8 thêm 57,907 tin không V
+  d8 [i_sua] xong 7 s | d8 thêm 73,705 tin không V; d8 thêm 73,705 tin không V …
+
+===== d_danh_gia.py d1 d2 d3 d4 d5 d6 d7 d8 d1pk =====
+  c3 (ii)           n  2,318 (21 pk) | MdAPE 5.72% [4.94; 6.70] | MdPE +1.22% | PPE5 44.8% | PPE10 73.6% | PPE20 93.9% | MAPE 7.83%
+  c3 (i) sửa∩(ii)   n  2,318 (21 pk) | MdAPE 5.34% [4.71; 6.07] | MdPE +0.18% | PPE5 47.7% | PPE10 76.0% | PPE20 94.5% | MAPE 7.30%
+  c3 (i) sửa        n 16,378 (36 pk) | MdAPE 6.41% [5.54; 7.40] | MdPE -0.04% | PPE5 40.8% | PPE10 67.9% | PPE20 90.2% | MAPE 14.53%
+  d1           Δ(ii) -0.08 [-0.47; +0.21] p 0.640 (Holm 1.000) | Δ(i) sửa -0.21 [-0.36; -0.05] | MdAPE (ii) 5.64%, (i)∩(ii) 5.24%, (i) 6.20% → không giữ
+  d2           Δ(ii) +0.88 [+0.41; +1.42] p 0.000 (Holm 0.000) | Δ(i) sửa -0.11 [-0.28; +0.04] | MdAPE (ii) 6.60%, (i)∩(ii) 5.24%, (i) 6.30% → không giữ
+  d3           Δ(ii) +0.01 [-0.18; +0.21] p 0.874 (Holm 1.000) | Δ(i) sửa +0.09 [-0.05; +0.17] | MdAPE (ii) 5.73%, (i)∩(ii) 5.37%, (i) 6.50% → không giữ
+  d4           Δ(ii) -0.02 [-0.33; +0.34] p 0.758 (Holm 1.000) | Δ(i) sửa -0.13 [-0.26; -0.02] | MdAPE (ii) 5.71%, (i)∩(ii) 5.39%, (i) 6.28% → không giữ
+  d5           Δ(ii) +0.15 [-0.29; +0.56] p 0.574 (Holm 1.000) | Δ(i) sửa -0.15 [-0.25; +0.02] | MdAPE (ii) 5.88%, (i)∩(ii) 5.24%, (i) 6.27% → không giữ
+  d6           Δ(ii) -0.14 [-0.45; +0.14] p 0.272 (Holm 1.000) | Δ(i) sửa -0.47 [-0.72; -0.31] | MdAPE (ii) 5.58%, (i)∩(ii) 4.88%, (i) 5.94% → không giữ
+  d7           Δ(ii) -0.16 [-0.46; +0.09] p 0.200 (Holm 1.000) | Δ(i) sửa -0.46 [-0.70; -0.27] | MdAPE (ii) 5.56%, (i)∩(ii) 5.11%, (i) 5.95% → không giữ
+  d8           Δ(ii) +1.04 [+0.56; +1.56] p 0.000 (Holm 0.000) | Δ(i) sửa +0.87 [+0.66; +1.11] | MdAPE (ii) 6.76%, (i)∩(ii) 6.31%, (i) 7.29% → không giữ
+  d1pk         Δ(ii) +0.12 [-0.21; +0.42] p 0.506 (Holm nan) | Δ(i) sửa +0.00 [-0.10; +0.11] | MdAPE (ii) 5.84%, (i)∩(ii) 5.24%, (i) 6.42% → không giữ
+  → results/vin2/d_khai_pha.csv, d_khai_pha_chi_so.csv

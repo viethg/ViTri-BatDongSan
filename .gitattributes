@@ -1,0 +1,11 @@
+# Thống kê ngôn ngữ trên GitHub: chỉ tính mã nguồn, không tính dữ liệu và nhật ký chạy
+*.csv linguist-generated
+*.json linguist-generated
+*.txt linguist-generated
+*.err linguist-generated
+*.html linguist-generated
+results/** linguist-generated
+figures/** linguist-generated
+docs/** linguist-documentation
+reports/** linguist-documentation
+archive/** linguist-vendored

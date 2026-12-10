@@ -1,0 +1,64 @@
+data/processed/df_scope_hn.parquet: 268,739 tin; đơn vị 8,247; phường (quận|phường) 494
+Nhóm tài sản: 262,087 | nhóm ≥ 2 tin 6,536 (13,188 tin) | lớn nhất 5 tin
+Nhóm đơn vị: 8,247 đơn vị → 7,809 nhóm | nhóm ≥ 2 đơn vị 280 | lớn nhất 3744 tin (8 đơn vị) | nhóm trải ≥ 2 phường: 0 (kỳ vọng 0)
+
+Tin được bảo vệ: 80 id đã in ra trong 2 file; quy về 35 tin của df_scope_hn, 34 nhóm đơn vị
+Tập kiểm tra cuối: 41,458 tin (15.4%), 3,233 nhóm đơn vị | phần CV 227,281 tin | md5 2956f1d5a9511aff6ead8332c059e5a0
+Tỉ lệ nhà: tập khóa 83.7% | toàn bộ 84.3% | phần CV 84.4%
+Phân bố theo tháng (%):
+              toan_bo_pct  khoa_pct  chenh
+published_at                              
+2025-06              9.45      9.71   0.26
+2025-07             10.60     10.88   0.27
+2025-08             10.20     10.36   0.16
+2025-09             10.25     10.63   0.39
+2025-10             12.36     12.41   0.05
+2025-11             11.89     11.85  -0.04
+2025-12             12.25     11.78  -0.46
+2026-01              5.77      5.53  -0.24
+2026-02              5.11      4.83  -0.28
+2026-03             12.13     12.02  -0.11
+Tỉ lệ tập khóa theo phường: nhỏ nhất 0.0%, trung vị 15.4%, lớn nhất 20.0%; phường tỉ lệ 0: 95
+Theo quận:
+                  n  khoa  ti_le
+quan                            
+Cầu Giấy      28933  4814  0.166
+Long Biên     27491  4574  0.166
+Hà Đông       25362  3447  0.136
+Đống Đa       25302  4085  0.161
+Thanh Xuân    20007  3424  0.171
+Hoàng Mai     19236  3106  0.161
+Nam Từ Liêm   18707  2905  0.155
+Tây Hồ        17423  1854  0.106
+Hai Bà Trưng  17006  2738  0.161
+Ba Đình       14921  2566  0.172
+Bắc Từ Liêm   11586  1813  0.156
+Đông Anh       7945  1135  0.143
+Hoài Đức       6339   700  0.110
+Thanh Trì      6267   973  0.155
+Gia Lâm        5091   840  0.165
+Hoàn Kiếm      3304   532  0.161
+Quốc Oai       2400   408  0.170
+Sơn Tây        1927   185  0.096
+Thạch Thất     1664   281  0.169
+Chương Mỹ      1621   256  0.158
+Sóc Sơn        1601   279  0.174
+Đan Phượng     1227   129  0.105
+Mê Linh         873   140  0.160
+Thanh Oai       662    42  0.063
+Thường Tín      662    98  0.148
+Ba Vì           542    69  0.127
+Mỹ Đức          214    25  0.117
+Phúc Thọ        183    14  0.077
+Ứng Hòa         144    22  0.153
+Phú Xuyên        99     4  0.040
+Nhóm tài sản có tin ở cả hai phía: 175 nhóm, 362 tin (nối qua (ii) khác phường; như Đà Nẵng)
+
+Assert đạt: nhóm đơn vị và phường nằm gọn trong một fold; tập khóa không giao phần CV; không tin bảo vệ nào trong tập khóa.
+   fold_don_vi_s42 : cỡ [46976, 45050, 45034, 45147, 45074] | lớn/nhỏ 1.043
+   fold_don_vi_s43 : cỡ [45296, 45323, 46026, 45294, 45342] | lớn/nhỏ 1.016
+   fold_don_vi_s44 : cỡ [45097, 46628, 45216, 45083, 45257] | lớn/nhỏ 1.034
+   fold_don_vi_s45 : cỡ [47210, 44680, 44652, 45242, 45497] | lớn/nhỏ 1.057
+   fold_don_vi_s46 : cỡ [45429, 45273, 45265, 45317, 45997] | lớn/nhỏ 1.016
+   fold_phuong     : cỡ [45457, 45456, 45456, 45456, 45456] | lớn/nhỏ 1.000
+   Nhóm tài sản trải ≥ 2 fold (s42): 650 nhóm, 1315 tin

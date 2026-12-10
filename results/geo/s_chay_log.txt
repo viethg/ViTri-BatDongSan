@@ -1,0 +1,28 @@
+00:21:19 ===== runner geo_s bắt đầu (pid 1756) =====
+00:21:19 S3_s42: bắt đầu
+00:29:24 S3_s42: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 485, 'luc': '2026-12-07 00:29:24'}
+00:29:24 S3_s43: bắt đầu
+00:30:54 S3_s43: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 90, 'luc': '2026-12-07 00:30:54'}
+00:30:54 S3_loro: bắt đầu
+00:37:14 S3_loro: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 380, 'luc': '2026-12-07 00:37:14'}
+00:37:14 S1_s42: bắt đầu
+00:49:30 S1_s42: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 736, 'luc': '2026-12-07 00:49:30'}
+00:49:30 S1_s43: bắt đầu
+01:31:05 S1_s43: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 2496, 'luc': '2026-12-07 01:31:05'}
+01:31:05 S1_loro: bắt đầu
+02:22:46 S1_loro: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 3101, 'luc': '2026-12-07 02:22:46'}
+02:22:46 S2_bieu_dien: bắt đầu
+03:07:56 ===== runner geo_s bắt đầu (pid 18132) =====
+03:07:56 S2_bieu_dien: bắt đầu
+03:53:10 ===== runner geo_s bắt đầu (pid 19056) =====
+03:53:10 S2_bieu_dien: bắt đầu
+05:17:23 S2_bieu_dien: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 5053, 'luc': '2026-12-07 05:17:23'}
+05:17:23 S2_s42: bắt đầu
+05:18:06 S2_s42: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 43, 'luc': '2026-12-07 05:18:06'}
+05:18:06 S2_s43: bắt đầu
+05:18:46 S2_s43: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 40, 'luc': '2026-12-07 05:18:46'}
+05:18:46 S2_loro: bắt đầu
+05:21:43 S2_loro: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 177, 'luc': '2026-12-07 05:21:43'}
+05:21:43 tong_hop: bắt đầu
+05:23:06 tong_hop: {'trang_thai': 'xong', 'ma_thoat': 0, 'giay': 83, 'luc': '2026-12-07 05:23:06'}
+05:23:06 ===== runner geo_s kết thúc; bước lỗi/chưa kịp: không =====

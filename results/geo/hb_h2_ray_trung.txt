@@ -1,0 +1,6 @@
+dn đường sắt quy hoạch/đang xây nằm trong 100 m quanh đường sắt hiện có: 0.0% (tổng 55.6 km)
+dn đường sắt quy hoạch/đang xây nằm trong 300 m quanh đường sắt hiện có: 0.0% (tổng 55.6 km)
+dn đường sắt quy hoạch/đang xây nằm trong 500 m quanh đường sắt hiện có: 0.0% (tổng 55.6 km)
+hcm đường sắt quy hoạch/đang xây nằm trong 100 m quanh đường sắt hiện có: 2.1% (tổng 614.0 km)
+hcm đường sắt quy hoạch/đang xây nằm trong 300 m quanh đường sắt hiện có: 5.1% (tổng 614.0 km)
+hcm đường sắt quy hoạch/đang xây nằm trong 500 m quanh đường sắt hiện có: 6.6% (tổng 614.0 km)

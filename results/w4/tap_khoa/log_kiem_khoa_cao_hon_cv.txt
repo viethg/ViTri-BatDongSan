@@ -1,0 +1,14 @@
+Đà Nẵng nhà đất: tập khóa 8,324 tin; đơn vị có trong CV 0.00% tin (0/926 đơn vị); phường có trong CV 100.00% tin (47/47 phường)
+  Đà Nẵng: nhóm đơn vị của tập khóa có trong CV: 0.00% tin
+TP. HCM: tập khóa 50,213 tin; đơn vị có trong CV 0.00% tin (0/3,595 đơn vị); phường có trong CV 100.00% tin (269/269 phường)
+Hà Nội: tập khóa 41,458 tin; đơn vị có trong CV 0.00% tin (0/3,294 đơn vị); phường có trong CV 100.00% tin (399/399 phường)
+  phần CV (OOF s42): n 43,187 | phương sai y 0.5235 | MSE ln 0.0708 | MAE ln 0.1787 | R² 0.8648
+  tập khóa: n 8,324 | phương sai y 0.4558 | MSE ln 0.0463 | MAE ln 0.1528 | R² 0.8984
+  tách chênh R²: chỉ đổi phương sai (MSE CV, phương sai tập khóa) R² 0.8448; chỉ đổi MSE (MSE tập khóa, phương sai CV) R² 0.9115
+  fold 0: n 8,620 | phương sai y 0.5392 | MSE 0.0650 | R² 0.8794
+  fold 1: n 8,626 | phương sai y 0.5686 | MSE 0.0744 | R² 0.8692
+  fold 2: n 8,696 | phương sai y 0.4471 | MSE 0.0679 | R² 0.8481
+  fold 3: n 8,622 | phương sai y 0.4786 | MSE 0.0662 | R² 0.8617
+  fold 4: n 8,623 | phương sai y 0.5816 | MSE 0.0804 | R² 0.8618
+  R² v8 theo fold: thấp nhất 0.8481, cao nhất 0.8794, khoảng 0.0312
+  gần trùng: 82 tin tập khóa có bản gần trùng ở CV; R² v8 đủ 0.8984, bỏ gần trùng 0.8978

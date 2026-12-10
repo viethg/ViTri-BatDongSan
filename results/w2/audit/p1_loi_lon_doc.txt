@@ -1,0 +1,207 @@
+C2: 30 tin có |sai số ln| lớn nhất và 10 tin Shophouse sai nhiều nhất. Bậc v6, đơn vị chưa thấy, lần chia s42, chỉ phần CV.
+sai số = ln(dự đoán) − ln(thật); > 0 là mô hình đoán CAO hơn giá rao.
+
+
+################ 30 TIN SAI NHIỀU NHẤT ################
+
+=== 1. r1358 | Đất | Sơn Trà | An Hải Bắc | đường Trần Hưng Đạo | mức vị trí duong_phuong | lần đăng 1
+giá 0.230 tỷ | DT 250.0 m² | giá/m² thật 0.9 tr, dự đoán 180.8 tr (sai số ln +5.28, gấp 196.49 lần) | mặt tiền 10.0 | đường rộng nan | tầng nan | cờ chất lượng gia_m2_bien
+TIÊU ĐỀ: Bán đất mặt tiền đường trần hưng đạo,đối diện khán đài pháo hoa,view trực diện sông Hàn
+MÔ TẢ: Mặt tiền đường trần hưng đạo,view trực diện sông Hàn.Đối diện khán đài pháo hoa,thuận tiện xây căn hộ,khách sạn,nhà hàng Đt 10m*25m.giá 230tt/m2 LH [phone_number]
+
+=== 2. r165214 | Đất | Sơn Trà | An Hải Bắc | đường Vương Thừa Vũ | mức vị trí duong_phuong | lần đăng 1
+giá 0.320 tỷ | DT 500.0 m² | giá/m² thật 0.6 tr, dự đoán 121.9 tr (sai số ln +5.25, gấp 190.50 lần) | mặt tiền 25.0 | đường rộng 33.0 | tầng nan | cờ chất lượng gia_m2_bien
+TIÊU ĐỀ: Bán lô đất Vương Thừa Vũ 500m2 - Ngang 25m, gần Hồ Nghinh thông biển - Giá chỉ 320tr/m2
+MÔ TẢ: Siêu hiếm! Đất Vương Thừa Vũ biển Sơn Trà - thông biển. Trục đường 33m thông thẳng biển kinh doanh đa lĩnh vực. Vị trí vàng: Sát biển, ra bãi tắm chỉ 300m. Đối diện chung cư Sun Group. Gần Hồ Nghinh khu du lịch & lưu trú sầm uất. Diện tích: 500m2 ngang 25m. - Chuẩn quy hoạch 33m - Hè 5m. - Hướng Bắc. Công năng: Kinh doanh đa mô hình: Khách sạn, căn hộ, nhà hàng, thương mại dịch vụ. Làm việc chính chủ!
+
+=== 3. r38528 | Đất | Hải Châu | Hòa Cường Bắc | đường Xô Viết Nghệ Tĩnh | mức vị trí duong_phuong | lần đăng 1
+giá 0.129 tỷ | DT 125.0 m² | giá/m² thật 1.0 tr, dự đoán 136.2 tr (sai số ln +4.88, gấp 132.02 lần) | mặt tiền 5.0 | đường rộng 33.0 | tầng nan | cờ chất lượng -
+TIÊU ĐỀ: 129tr/m2 Giá Tốt cho Lô đất MT đường Xô Viết Nghệ Tĩnh, Cạnh Trường ĐH Ngoại Ngữ,Đông Á, Kiến Trúc
+MÔ TẢ: #Chuyển_nhượng Lô đất mặt tiền đường Xô Viết Nghệ Tĩnh, Vị trí Kinh doanh - DT đất: 125m2 ngang 5m - Đường 33m vỉa hè 5m - Hướng: TB - Vị trí lô Đất nằm Đoạn Ngã 4 Lương Nhữ Học - Tuyến Đường Thông Từ Nguyễn Hữu Thọ Qa Biển Mỹ Khê - Vị trí phù hợp xây Toà Văn Phòng, Căn hộ, showrom .... #Giá_bán: 129tr/m2 ( Giá cực tốt )
+
+=== 4. r58784 | Nhà | Sơn Trà | Phước Mỹ | đường Hồ Nghinh | mức vị trí duong_phuong | lần đăng 2
+giá 0.180 tỷ | DT 180.0 m² | giá/m² thật 1.0 tr, dự đoán 130.7 tr (sai số ln +4.87, gấp 130.75 lần) | mặt tiền 4.98 | đường rộng nan | tầng 2.0 | cờ chất lượng -
+TIÊU ĐỀ: Nhà đất đường Hồ Nghinh (nối dài sắp quy hoạch đường lớn), khu du lịch bậc nhất biển Mỹ Khê Đà Nẵng
+MÔ TẢ: Chính chủ định cư nước ngoài cần bán căn nhà tâm huyết đường Hồ Nghinh nối dài, thông Trần Bạch Đằng. DTĐ 212,7m2, ngang 4,98m dài 43m. Hiện trạng nhà 2 tầng đang cho Spa thuê 20tr/tháng. Giá bán 2x tỷ, tính theo đơn giá đất vì nhà đã cũ. Sắp quy hoạch thành đường lớn, tiềm năng tăng giá mạnh, diện tích lớn để thuận tiện kinh doanh, xây dựng khách sạn, nhà hàng phục vụ du lịch. Nằm trong khu du du lịch đắt đỏ bật nhất Đà nẵng, thông Võ Văn Kiệt và Nguyễn Văn Thoại, ra biển chỉ vài bước chân. Liên hệ em Thư để thương lượng trực tiếp chính chủ.
+
+=== 5. r4463 | Đất | Sơn Trà | Phước Mỹ | đường Hà Bổng | mức vị trí duong_phuong | lần đăng 1
+giá 0.190 tỷ | DT 123.3 m² | giá/m² thật 1.5 tr, dự đoán 180.4 tr (sai số ln +4.76, gấp 117.10 lần) | mặt tiền 5.0 | đường rộng 7.5 | tầng nan | cờ chất lượng -
+TIÊU ĐỀ: Bán đất đường Hà Bổng - DT 123.3m2 ngang 5m nở hậu sát Trung tâm tài chính quốc tế - Giá cực tốt
+MÔ TẢ: Bán lô đất đường Hà Bổng , phố khách sạn du lịch sát biển Mỹ Khê - Đường 7.5m vỉa hè 4m song song Võ Nguên Giáp - DT : 123.3m2 ngang 5m , nở hậu - Hướng Đông , view biển - XD cao tầng - Canhh TTTC Quốc Tế , 2 bước đi bộ ra biển - Đang cho thuê đất 20tr/tháng - Xây Khách sạn , căn hộ cho thuê - Giá : 190tr/m2 rẻ nhất tuyến LH : [phone_number] Hoàng
+
+=== 6. r17670 | Đất | Ngũ Hành Sơn | Khuê Mỹ | đường Đinh Gia Khánh | mức vị trí duong_phuong | lần đăng 3
+giá 0.053 tỷ | DT 100.0 m² | giá/m² thật 0.5 tr, dự đoán 54.0 tr (sai số ln +4.62, gấp 101.90 lần) | mặt tiền 5.0 | đường rộng 5.5 | tầng nan | cờ chất lượng gia_m2_bien
+TIÊU ĐỀ: Bán đất Đinh Gia Khánh, Khuê Mỹ, Ngũ Hành Sơn, Đà Nẵng, giá cực chất 53 triệu/m2, 100m2
+MÔ TẢ: Đất nền tại Đinh Gia Khánh, thuộc phường Khuê Mỹ, quận Ngũ Hành Sơn, Đà Nẵng là một cơ hội đầu tư tuyệt vời. + Diện tích 100m2, phù hợp với nhiều mục đích sử dụng. + Mặt tiền rộng 5m, lý tưởng cho việc kinh doanh. + Ngõ vào rộng 5.5m, thuận tiện cho giao thông. + Pháp lý đầy đủ, đảm bảo an toàn cho khách hàng. + Phong thủy tốt, phù hợp cho việc xây dựng nhà ở. Gần bệnh viện mắt Sài Gòn sông Hàn, bệnh viện đa khoa Ngũ Hành Sơn, bệnh viện phụ sản - nhi Đà Nẵng. Gần siêu thị F5 Mart & More, tiện lợi cho sinh hoạt hàng ngày. Liên hệ ngay với Nguyễn Trung Tín qua số điện thoại để biết thêm chi tiết.
+
+=== 7. r12923 | Nhà | Sơn Trà | Phước Mỹ | đường Phước Trường 8 | mức vị trí duong_phuong | lần đăng 1
+giá 0.156 tỷ | DT 92.5 m² | giá/m² thật 1.7 tr, dự đoán 170.3 tr (sai số ln +4.61, gấp 100.95 lần) | mặt tiền 5.0 | đường rộng nan | tầng 5.0 | cờ chất lượng -
+TIÊU ĐỀ: Sập hầm toà homestay phước trường 8 - sát biển
+MÔ TẢ: Hàng siêu hiếm siêu ngon gần biển Chào bán toà 5 tầng căn hộ phước trường 8 Dt : 92,5m2 ngang 5m Công năng : 7 phòng studio Đang cho thuê vận hành : 32tr/ tháng Lúa : ib Lh : [phone_number] ( Thợ săn BĐS sập hầm )
+
+=== 8. r14083 | Đất | Ngũ Hành Sơn | Mỹ An | đường An Thượng | mức vị trí phuong | lần đăng 1
+giá 0.115 tỷ | DT 130.0 m² | giá/m² thật 0.9 tr, dự đoán 86.7 tr (sai số ln +4.59, gấp 98.40 lần) | mặt tiền 7.0 | đường rộng 6.0 | tầng nan | cờ chất lượng gia_m2_bien
+TIÊU ĐỀ: Cắt lổ bán nhanh lô đất 2 mặt tiền an thượng ngang 7m giá chỉ 11,x tỷ
+MÔ TẢ: Cắt lổ bán nhanh lô đất 2 mặt tiền an thượng ngang 7m giá chỉ 11,x tỷ BÁN ĐẤT HAI MẶT TIỀN AN THƯỢNG - Diện tích: 127m2(ngang 7m) - Đường 6m - Rất phù hợp để quí anh chị đầu tư xây tòa căn hộ, homestay, tạo dòng tiền. Giá bán: 11.5ty Liên hệ em Nhung để xem nhà và gặp chính chủ đàm phán giá SĐT: [phone_number]call hoặc zl 24/7)
+
+=== 9. r70114 | Biệt thự/Nhà liền kề | Cẩm Lệ | Hòa Xuân | đường Nguyễn Phước Lan | mức vị trí duong_phuong | lần đăng 1
+giá 0.074 tỷ | DT 40.0 m² | giá/m² thật 1.9 tr, dự đoán 92.0 tr (sai số ln +3.91, gấp 49.74 lần) | mặt tiền nan | đường rộng nan | tầng nan | cờ chất lượng -
+TIÊU ĐỀ: Sun spana tower - 2 toà tháp cao tầng đầu tiên tại kđt sinh thái hoà xuân
+MÔ TẢ: SPANA TOWER 02 TÒA THÁP BIỂU TƯỢNG ĐẦU TIÊN TẠI KĐT SINH THÁI HÒA XUÂN Chỉ từ 700 triệu vốn ban đầu, bạn đã có thể trở thành chủ nhân căn hộ cao cấp tiên phong tại trung tâm mới phía Đông Nam Đà Nẵng nơi hội tụ hạ tầng chiến lược và nhịp sống phồn hoa sau sáp nhập. 5 GIÁ TRỊ KHẲNG ĐỊNH ĐẲNG CẤP SPANA TOWER 1 Trung tâm phát triển mới của Đà Nẵng Vị trí trọng điểm khu Đông Nam, thụ hưởng hạ tầng đồng bộ từ đề án cầu vượt - hầm chui Hòa Xuân với tổng mức đầu tư lên tới hơn 1.570 tỉ đồng, kết nối thẳng đến trung tâm và toàn bộ các tiện ích hàng đầu của TP Đà Nẵng 2 Tiên phong xu thế Đón đầu tiềm năng Dự án căn hộ cao cấp đầu tiên tại Hòa Xuân sở hữu shophouse khối đế thương mại, phục vụ [...]
+
+=== 10. r181644 | Đất | Liên Chiểu | Hòa Khánh Bắc | đường Nguyễn Tất Thành | mức vị trí duong_phuong | lần đăng 3
+giá 6.500 tỷ | DT 6000.0 m² | giá/m² thật 1.1 tr, dự đoán 37.9 tr (sai số ln +3.56, gấp 35.01 lần) | mặt tiền 100.0 | đường rộng nan | tầng nan | cờ chất lượng -
+TIÊU ĐỀ: Bán đất làm kho xưởng - đối diện khu công nghệ cao Đà Nẵng
+MÔ TẢ: Bán đất làm kho xưởng - đối diện khu công nghệ cao Đà Nẵng. Cần chuyển nhượng lô đất CLN diện tích lớn, vị trí đắc địa: Diện tích: 6.000m² (Mặt tiền ngang 100m). Vị trí: Phường Hòa Hiệp Bắc (hoặc Hòa Khánh), Liên Chiểu. Gần trục Vành đai, giao thông kết nối cao tốc cực thuận tiện. Hiện trạng: Đất bằng phẳng, xe lớn vào tận nơi. Phù hợp làm kho trung chuyển, nhà xưởng sản xuất, gara xe tải. Giá chốt: 6.5 tỷ (Có thương lượng cho khách thiện chí). Sổ đỏ chính chủ, thủ tục nhanh gọn. Alo xem đất:
+
+=== 11. r167033 | Đất | Liên Chiểu | Hòa Hiệp Bắc | đường Nguyễn Tất Thành | mức vị trí phuong | lần đăng 2
+giá 6.500 tỷ | DT 5000.0 m² | giá/m² thật 1.3 tr, dự đoán 35.2 tr (sai số ln +3.30, gấp 27.10 lần) | mặt tiền 100.0 | đường rộng nan | tầng nan | cờ chất lượng -
+TIÊU ĐỀ: Bán đất tại Nguyễn Tất Thành nối dài, 6,5 tỷ, 5000 m2, view đẹp làm kho bãi DA hợp lý
+MÔ TẢ: BánĐất rộng 5000 m2 tại Phường Hải Vân, Đà Nẵng thích hợp cho đầu tư và phát triển dự án. Giá bán hấp dẫn 6,5 tỷ VND, pháp lý đầy đủ. Mặt tiền 100m, thuận lợi cho việc kinh doanh. Khu vực xung quanh có nhiều tiện ích như chợ và trường học. Nằm trong khu vực phát triển, tiềm năng tăng giá cao. Thích hợp cho nhu cầu kho bãi hoặc đầu tư sinh lời. Khu vực xung quanh - Gần cảng cao tốc bắc nam - Trường mầm non Vành Khuyên và Mầm Non Nắng Mai trong khu vực. Liên hệ ngay để được tư vấn miễn phí qua [phone_number] với BĐS -MINH PHƯƠNG PHÁT.
+
+=== 12. r5529 | Đất | Hòa Vang | Hòa Sơn | đường ĐT 602 | mức vị trí duong_phuong | lần đăng 1
+giá 0.250 tỷ | DT 386.0 m² | giá/m² thật 0.6 tr, dự đoán 12.5 tr (sai số ln +2.96, gấp 19.24 lần) | mặt tiền 17.0 | đường rộng nan | tầng nan | cờ chất lượng gia_m2_bien
+TIÊU ĐỀ: Mình Chính Chủ Bán lô đất trồng cây lâu năm mặt tiền đường ĐT 602
+MÔ TẢ: Mình Chính Chủ Bán Lô Đất Trồng Cây Lâu Năm Mặt Tiền Đường DT 602 , phường Hòa Khánh , thành phố Đà Nẵng , mặt tiền ngang 17m , tổng diện tích 386 m2 , SĐT : [phone_number]
+
+=== 13. r1304 | Nhà | Sơn Trà | Phước Mỹ | đường Nguyễn Văn Thoại | mức vị trí duong_phuong | lần đăng 1
+giá 25.000 tỷ | DT 1150.0 m² | giá/m² thật 21.7 tr, dự đoán 382.1 tr (sai số ln +2.87, gấp 17.58 lần) | mặt tiền 30.0 | đường rộng 10.5 | tầng 15.0 | cờ chất lượng nhieu_so_m2
+TIÊU ĐỀ: Chào bán khách sạn 3 sao đường Nguyễn Văn Thoại, diện tích 99m2, giá 25 tỷ
+MÔ TẢ: Chào bán khách sạn đường Nguyễn Văn Thoại, Sơn Trà, Đà Nẵng. - Diện tích đất: 1150m2 (mặt tiền 30m), đất 3 mặt tiền. - Đường: 10.5m. - Hướng: Nam. - Diện tích sàn: 9000m2, 15 tầng, 127 phòng. - Đang nằm ở khu vực du lịch sầm uất nhất Đà Nẵng. - Tuyến đường giao thông thuận tiện.. - Giá bán: 25 tỷ. - Quý khách có nhu cầu xin liên hệ Thanh.
+
+=== 14. r124893 | Đất | Ngũ Hành Sơn | Hòa Quý | đường Nam Kỳ Khởi Nghĩa | mức vị trí duong_phuong | lần đăng 1
+giá 5.200 tỷ | DT 1749.5 m² | giá/m² thật 3.0 tr, dự đoán 46.9 tr (sai số ln +2.76, gấp 15.78 lần) | mặt tiền 55.93 | đường rộng 33.0 | tầng nan | cờ chất lượng nghi_duong_rong
+TIÊU ĐỀ: Bán Đất tại Nam Kỳ Khởi Nghĩa, 5,2 tỷ, 1749,5m2, pháp lý đầy đủ, mặt tiền 55,93m
+MÔ TẢ: Đất có diện tích 1749,5m2 tại đường Nam Kỳ Khởi Nghĩa, ph.Hòa Quý, Ngũ Hành Sơn, Đà Nẵng. Mặt tiền rộng 55,93m, rất thuận lợi cho việc kinh doanh hoặc xây dựng nhà ở. Ngõ vào rộng 33m, phù hợp cho ô tô ra vào thoải mái. Pháp lý đầy đủ, sổ đỏ/ sổ hồng rõ ràng. Giá chỉ 5,2 tỷ VND, cơ hội đầu tư hấp dẫn. Liên hệ ngay để biết thêm thông tin chi tiết: Chị dung, [phone_number]
+
+=== 15. r74860 | Nhà | Ngũ Hành Sơn | Hòa Hải | đường Trần Văn Dư | mức vị trí phuong | lần đăng 1
+giá 100.010 tỷ | DT 80.0 m² | giá/m² thật 1250.1 tr, dự đoán 84.5 tr (sai số ln -2.69, gấp 0.07 lần) | mặt tiền 6.5 | đường rộng 30.0 | tầng 2.0 | cờ chất lượng gia_m2_bien,nghi_duong_rong
+TIÊU ĐỀ: Lô góc 2 mặt kiệt ô tô 30m ra mặt tiền trần văn dư giá chốt siêu tốt
+MÔ TẢ: Mô tả tài sản: Nhà 2 tầng mái Thái, chủ tự xây cực tâm huyết sạch sẽ, vào ở ngay Diện tích: 81m, ngang hơn 6m, vuông vức đẹp Lô góc 2 mặt kiệt, ô tô ra vào thoải mái, thông tứ hướng chỉ 30m ra mặt tiền Trần Văn Dư Công năng đầy đủ: 4 phòng ngủ, 3 WC, sân thượng rộng rãi Vị trí vàng: Nằm sát khu Phố Tây An Thượng trung tâm du lịch, khách Tây lưu trú đông Gần chợ Bắc Mỹ An, trường học, siêu thị, nhà hàng, cafe Chỉ vài phút đi bộ ra biển môi trường sống mát mẻ, sầm uất
+
+=== 16. r103868 | Nhà | Sơn Trà | Phước Mỹ | đường Nguyễn Đình | mức vị trí duong_phuong | lần đăng 1
+giá 2.150 tỷ | DT 222.0 m² | giá/m² thật 9.7 tr, dự đoán 133.6 tr (sai số ln +2.62, gấp 13.79 lần) | mặt tiền 10.0 | đường rộng 5.5 | tầng nan | cờ chất lượng -
+TIÊU ĐỀ: Giảm sâu 3 tỷ bán lô góc Nguyễn Đình. DT 222 m2 ngang 10m đường 5m5. Sát biển Mỹ Khê
+MÔ TẢ: Giảm sâu 3 tỷ bán lô góc Nguyễn Đình. DT 222 m2 ngang 10m đường 5m5. Cách bãi biển Mỹ Khê đúng 500m. Giá bán 21.5 tỷ. Lh em Thiết: [phone_number] Hỗ trợ tư vấn, hỗ trợ pháp lý miễn phí.
+
+=== 17. r12487 | Đất | Sơn Trà | Thọ Quang | đường Nguyễn Lâm | mức vị trí duong_phuong | lần đăng 1
+giá 1.830 tỷ | DT 280.0 m² | giá/m² thật 6.5 tr, dự đoán 82.3 tr (sai số ln +2.53, gấp 12.60 lần) | mặt tiền 14.0 | đường rộng 7.5 | tầng nan | cờ chất lượng -
+TIÊU ĐỀ: Bán gấp lô góc Nguyễn Lâm, Sơn Trà, giá tốt 300m ra biển
+MÔ TẢ: + Lô góc 2 mặt đường 7m5, xây gì cũng đẹp. + Ngang lớn 14m, sổ đẹp. + Khu vực cực kỳ tiềm năng phát triển mua là lời. + DT 280m2.
+
+=== 18. r40612 | Đất | Ngũ Hành Sơn | Hòa Quý | đường Minh Mạng | mức vị trí duong_phuong | lần đăng 1
+giá 2.500 tỷ | DT 770.0 m² | giá/m² thật 3.2 tr, dự đoán 39.8 tr (sai số ln +2.51, gấp 12.25 lần) | mặt tiền 35.0 | đường rộng 5.5 | tầng nan | cờ chất lượng -
+TIÊU ĐỀ: Cần bán lô đất 2 mặt tiền đường QH 5,5m, thông và cách KCN 500m, P. Bàn Thạch (mới), TP Đà Nẵng
+MÔ TẢ: Diện tích: 35x22m (770m2), đã xây tường rào, cổng ngõ. Phù hợp tách thửa, xây nhà trọ, biệt thự vườn, trường mầm non,... Liên hệ chính chủ:
+
+=== 19. r17008 | Nhà | Sơn Trà | Mân Thái | đường Phùng Tá Chu | mức vị trí duong_phuong | lần đăng 1
+giá 85.000 tỷ | DT 69.0 m² | giá/m² thật 1231.9 tr, dự đoán 105.8 tr (sai số ln -2.45, gấp 0.09 lần) | mặt tiền 5.0 | đường rộng 7.5 | tầng 2.0 | cờ chất lượng gia_m2_bien
+TIÊU ĐỀ: Bán nhà 2 tầng mới đẹp đường phùng tá chu cách biển chỉ 40m ngay chợ mân thái đường 7m5 nhiỉh 8 ty
+MÔ TẢ: BÁN NHÀ 2 TẦNG MỚI ĐẸP ĐƯỜNG PHÙNG TÁ CHU CÁCH BIỂN CHỈ 40M NGAY CHỢ MÂN THÁI ĐƯỜNG 7M5 THÔNG THOÁNG Vị trí cực kỳ đắc địa: Cách biển chỉ vài bước chân Gần chợ Mân Thái, khu dân cư sầm uất Đường lớn 7m5, thông thoáng, ô tô ra vào dễ dàng Diện tích đất: 69m Nhà 2 tầng hiện trạng: Tầng 1: Trống suốt thuận tiện kinh doanh, mở quán, cửa hàng Tầng 2: Gồm 2 phòng ngủ, WC riêng biệt Sổ hồng chính chủ pháp lý rõ ràng sang tên nhanh Giá bán: chỉ nhỉnh 8 TỶ có thương lượng chính chủ Liên hệ ngay: [phone_number] để xem nhà thực tế và làm việc trực tiếp
+
+=== 20. r69587 | Đất | Hòa Vang | Hòa Tiến | đường Nam Sơn | mức vị trí phuong | lần đăng 1
+giá 12.000 tỷ | DT 150.0 m² | giá/m² thật 80.0 tr, dự đoán 7.0 tr (sai số ln -2.43, gấp 0.09 lần) | mặt tiền 5.0 | đường rộng 5.0 | tầng nan | cờ chất lượng -
+TIÊU ĐỀ: Đất Hòa Tiến sát đường nhựa, đầu tư sinh lời ngay
+MÔ TẢ: Cơ hội vàng để sở hữu lô đất tại Nam Sơn, Hòa Tiến, vị trí đắc địa, chỉ cách đường nhựa 15m và đường DT605 vỏn vẹn 1km. Diện tích lý tưởng 150m2 (5m x 30m), vuông vắn, sạch sẽ, không vướng bận tâm linh, mang lại sự an tâm tuyệt đối cho gia chủ. Đường rộng 5m, ô tô di chuyển thoải mái, thông thoáng. Giá chỉ 12.xx tỷ (có thương lượng). Liên hệ ngay Nga qua số điện thoại [phone_number] để xem đất và nắm bắt cơ hội đầu tư hấp dẫn này
+
+=== 21. r72439 | Nhà | Ngũ Hành Sơn | Mỹ An | đường An Thượng 37 | mức vị trí duong_phuong | lần đăng 1
+giá 1.480 tỷ | DT 60.0 m² | giá/m² thật 24.7 tr, dự đoán 262.9 tr (sai số ln +2.37, gấp 10.66 lần) | mặt tiền 5.0 | đường rộng 5.5 | tầng 4.0 | cờ chất lượng -
+TIÊU ĐỀ: Nhà 4 tầng MT An Thượng 37, đi bộ ra biển khu phố Tây
+MÔ TẢ: Nhà 4 tầng phố Tây An Thượng 37, đi bộ ra biển Mỹ Khê. Vị trí vàng: Trung tâm phố Tây An Thượng khu du lịch sôi động nhất Đà Nẵng. Đi bộ vài phút ra biển Mỹ Khê. Sát các trục đường lớn: Đỗ Bá, Lê Quang Đạo. Khu vực đông khách du lịch & người nước ngoài thuê ở dài hạn khai thác cho thuê cực tốt. Diện tích đất: 60m2. Đường 5,5m vỉa hè 3,5m. Kết cấu: Tầng 1: Phòng khách + bếp. Tầng 23: 4 phòng ngủ (toilet riêng từng phòng). Tầng 4: Phòng thờ + sân phơi, công năng đầy đủ. Giá bán: Thương lượng chính chủ. Liên hệ: [phone_number]
+
+=== 22. r132846 | Nhà | Sơn Trà | Mân Thái | đường Hoàng Sa | mức vị trí duong_phuong | lần đăng 1
+giá 1186.000 tỷ | DT 1000.0 m² | giá/m² thật 1186.0 tr, dự đoán 111.5 tr (sai số ln -2.36, gấp 0.09 lần) | mặt tiền 30.0 | đường rộng 25.0 | tầng nan | cờ chất lượng gia_m2_bien,nghi_duong_rong
+TIÊU ĐỀ: Bán Khách Sạn 5 sao Võ Nguyên Giáp 1000m2, 265 Phòng, Doanh Thu 15 Tỷ /tháng Q.Sơn Trà, Đà Nẵng
+MÔ TẢ: Bán Khách Sạn 5 sao Võ Nguyên Giáp 1000m2, 265 Phòng, Doanh Thu 15 Tỷ /tháng Mân Thái, Sơn Trà, Đà Nẵng, với diện tích 1000m2, là cơ hội lý tưởng cho các nhà đầu tư và gia đình. Cấu trúc nhà gồm 265PN + 265WC, thiết kế hiện đại, hướng cửa chính Đông Nam và ban công hướng Đông, phù hợp cho việc kinh doanh và sinh sống. Giá bán 1186 tỷ VND, pháp lý đầy đủ. Nội thất đầy đủ với điều hòa, tủ lạnh,... Tiện ích đạt chuẩn 5 sao: + Hồ bơi vô cực view biển. + Nhà hàng buffet chứa hơn 500 khách. + Phòng hội nghị, sky bar, phòng khách Vip... vô cùng đẳng cấp và sang trọng. Pháp lý chuẩn chỉnh. Ngõ vào rộng 25m, mặt tiền rộng 30m, dễ dàng tiếp cận và thuận tiện cho các hoạt động thương mại. Tiện [...]
+
+=== 23. r111413 | Đất | Ngũ Hành Sơn | Hòa Quý | đường Mai Đăng Chơn | mức vị trí duong_phuong | lần đăng 1
+giá 28.500 tỷ | DT 98.0 m² | giá/m² thật 290.8 tr, dự đoán 27.4 tr (sai số ln -2.36, gấp 0.09 lần) | mặt tiền 8.0 | đường rộng 5.0 | tầng nan | cờ chất lượng -
+TIÊU ĐỀ: Bán đất tại Mai Đăng Chơn, Hòa Quý, Ngũ Hành Sơn, Đà Nẵng, 28,5 tỷ, 98m2
+MÔ TẢ: Đất nền siêu đẹp tại Đường Mai Đăng Chơn, p Hòa Quý, Q. Ngũ Hành Sơn, Đà Nẵng. Diện tích 98m2, giá 28,5 tỷ. Mặt tiền rộng 8m, ngõ vào rộng 5m, cực kỳ thuận tiện cho việc xây dựng hoặc kinh doanh. Pháp lý đầy đủ, sổ đỏ sẵn sàng. Khu vực phát triển mạnh mẽ, gần các tiện ích cần thiết. Liên hệ ngay để được tư vấn miễn phí - Trần Văn Tuấn.
+
+=== 24. r100483 | Đất | Hòa Vang | Hòa Nhơn | đường DH2 | mức vị trí phuong | lần đăng 1
+giá 0.270 tỷ | DT 333.0 m² | giá/m² thật 0.8 tr, dự đoán 8.6 tr (sai số ln +2.36, gấp 10.61 lần) | mặt tiền 15.0 | đường rộng nan | tầng nan | cờ chất lượng gia_m2_bien,nhieu_so_m2
+TIÊU ĐỀ: Chào bán 333m2 đất trồng cây hằng năm. Sát đường DH2. Gần Hoàng Văn Thái
+MÔ TẢ: Diện tích 333m2 ngang 15m (thực tế 379m2). Cách đường nhựa DH2 chỉ 20m, cách đường Hoàng Văn Thái tầm 200m. - Đất gần suối. Sạch sẽ không cấn mồ mã nhà thờ. - Giá chỉ: 270 triệu. LH: gặp Mr. Ngọc.
+
+=== 25. r6598 | Đất | Hòa Vang | Hòa Sơn | đường Phan Khôi | mức vị trí phuong | lần đăng 1
+giá 0.187 tỷ | DT 100.0 m² | giá/m² thật 1.9 tr, dự đoán 19.8 tr (sai số ln +2.36, gấp 10.57 lần) | mặt tiền 5.0 | đường rộng 7.5 | tầng nan | cờ chất lượng -
+TIÊU ĐỀ: Đất bán tại Phan Thêm, Hòa Sơn, Hòa Vang, Đà Nẵng, 187 triệu, 100m2
+MÔ TẢ: + Địa chỉ: Đường Phan Thêm, Xã Hòa Sơn, Hòa Vang, Đà Nẵng + Diện tích: 100m2 + Giá: 187 triệu VND + Pháp lý: đầy đủ + Mặt tiền: 5m, ngõ trước: 7.5m, thuận tiện cho xe vào + Hướng cửa chính: Đông Nam, phù hợp phong thủy Đất này có vị trí cực chất, thích hợp cho việc xây dựng nhà ở hoặc đầu tư. Với mặt tiền rộng và ngõ vào thoáng đãng,cách đường DT 602 chỉ có 100m,cách KCN hòa khánh chỉ có 10phut đi xe,bán kính 500m trường mầm non,cấp 1.2.3.chợ.. Liên hệ ngay để biết thêm chi tiết và xem đất thực tế nhé! Huynh Dieu [phone_number]
+
+=== 26. r68465 | Đất | Cẩm Lệ | Hòa Xuân | đường Lê Quang Hòa | mức vị trí duong_phuong | lần đăng 1
+giá 8.080 tỷ | DT 950.0 m² | giá/m² thật 8.5 tr, dự đoán 86.6 tr (sai số ln +2.32, gấp 10.18 lần) | mặt tiền 36.0 | đường rộng nan | tầng nan | cờ chất lượng -
+TIÊU ĐỀ: HÀNG VIP Cặp đất siêu rộng mặt tiền Lê Quang Hoà Đảo 1 Hoà Xuân ngay khu EURO VILLAGE 2
+MÔ TẢ: HÀNG VIP DÀNH CHO KHÁCH VIP Cặp đất siêu rộng mặt tiền Lê Quang Hoà Đảo 1 Hoà Xuân * Thông số siêu phẩm: - Diện tích: 950m (36m ngang mặt tiền gồm 2 lô liền kề, mỗi lô ngang 18m). - Thế đất cực hiếm, lưng kênh nước thoáng mát, vượng khí. - Khu vực dân cư thượng lưu, hàng xóm Euro Village 2 nơi hội tụ giới giàu trẻ, thành đạt. * Vị trí kim cương: - Trục Lê Quang Hòa trái tim Đảo 1 Hoà Xuân. - Kết nối nhanh trung tâm thành phố, sân bay, biển. - Khu vực phát triển mạnh, tiềm năng tăng giá bền vững. * Giá bán cả cặp: 6x tỷ có thương lượng Sở hữu ngay quỹ đất hiếm hoi mặt tiền siêu rộng đẳng cấp xứng tầm chủ nhân. LH: [phone_number] em Tuấn Anh để làm việc chính chủ Cám ơn quý A/c khách [...]
+
+=== 27. r134230 | Đất | Ngũ Hành Sơn | Hòa Hải | đường Huỳnh Bá Chánh | mức vị trí duong_phuong | lần đăng 1
+giá 1.900 tỷ | DT 1000.0 m² | giá/m² thật 1.9 tr, dự đoán 19.2 tr (sai số ln +2.31, gấp 10.09 lần) | mặt tiền 5.0 | đường rộng 5.5 | tầng nan | cờ chất lượng -
+TIÊU ĐỀ: Bán đất tại Huỳnh Bá Chánh, 1,9 tỷ, 1000m2, Ngũ Hành Sơn, Đà Nẵng
+MÔ TẢ: Đất nền có diện tích 1000m2, tọa lạc tại đường Huỳnh Bá Chánh, Phường Hòa Hải, Ngũ Hành Sơn, Đà Nẵng. Với giá chỉ 1,9 tỷ VND, đây là cơ hội đầu tư lý tưởng cho những ai tìm kiếm một vị trí thuận lợi. Mặt tiền rộng 5m, ngõ vào 5.5m, rất phù hợp cho việc xây dựng nhà ở hoặc kinh doanh. Pháp lý đang chờ sổ. Tiện ích nổi bật bao gồm: + Gần trường mầm non Thế Giới Toàn Cầu. + Gần trường Đại học Mỹ tại Việt Nam (AUV). + Gần trường Cao đẳng Quốc tế Pegasus. Liên hệ ngay để được tư vấn miễn phí: [phone_number] Chị dung.
+
+=== 28. r66009 | Đất | Liên Chiểu | Hòa Khánh Bắc | đường Bàu Mạc | mức vị trí phuong | lần đăng 1
+giá 0.486 tỷ | DT 100.0 m² | giá/m² thật 4.9 tr, dự đoán 48.2 tr (sai số ln +2.30, gấp 9.93 lần) | mặt tiền 5.0 | đường rộng 7.5 | tầng nan | cờ chất lượng -
+TIÊU ĐỀ: Bán đất Mặt tiền Bàu Mạc 21 gần giáp Bàu Mạc 17 thông Nguyễn An Ninh ra Biển Nguyễn Tất Thành 800m.
+MÔ TẢ: Chính Chủ Gởi bán Lô Đất Bàu Mạc 21 ngay gần BàU Mạc 17 Thông Trục Nguyễn An Ninh và Phan Văn Định. - Vị trí đẹp, Thuận tiện kinh doanh buôn bán, gần Ngã 5 Hoàng Thị Loan, Nguyễn Lương Bằng cách Biển Nguyễn Tất Thành 800m, gần Trường THPT Nguyễn Trãi. - Đường 7.5m Lề 4m Hướng Tây Bắc. - Diện tích: 100m2 ngang 5m * Giá bán: 4.8x tỷ bớt lộc. Liên hệ: [phone_number] xem đất.
+
+=== 29. r34195 | Nhà | Sơn Trà | Thọ Quang | đường Nguyễn Đăng Tuyển | mức vị trí duong_phuong | lần đăng 1
+giá 65.500 tỷ | DT 90.0 m² | giá/m² thật 727.8 tr, dự đoán 73.5 tr (sai số ln -2.29, gấp 0.10 lần) | mặt tiền 5.5 | đường rộng 5.5 | tầng nan | cờ chất lượng -
+TIÊU ĐỀ: Bán Nhà Mặt Phố Nguyễn Đăng Tuyển, Thọ Quang, Sơn Trà, Đà Nẵng, 65,5 tỷ, 90m2
+MÔ TẢ: Nhanh tay sở hữu nhà mặt phố tại Nguyễn Đăng Tuyển, Thọ Quang, Sơn Trà, Đà Nẵng với giá cực chất 65,5 tỷ. Ưu điểm nổi bật: 1PN + 1WC + bếp, thiết kế hiện đại, mặt tiền 5,5m thuận lợi cho kinh doanh. Đường vào rộng 5,5m, pháp lý đầy đủ. Cách trường học, chợ/siêu thị, công viên tầm 2km, thuận tiện cho cuộc sống. Liên hệ ngay để được tư vấn miễn phí: Vy [phone_number]
+
+=== 30. r101751 | Đất | Ngũ Hành Sơn | Hòa Hải | đường Nguyễn Cơ Thạch | mức vị trí duong_phuong | lần đăng 1
+giá 85.500 tỷ | DT 117.0 m² | giá/m² thật 730.8 tr, dự đoán 74.4 tr (sai số ln -2.28, gấp 0.10 lần) | mặt tiền nan | đường rộng 7.5 | tầng nan | cờ chất lượng -
+TIÊU ĐỀ: Chính Chủ Cần Bán Các Sản Phẩm Khu Bãi Tắm Sơn Thuỷ . LH : Vp Nhà Đất Đại Nam ( Chuyên Đất Biển )
+MÔ TẢ: 1/ Bán Lô MT Đường Nguyễn Cơ Thạch - Diện tích : 117,5m ; Hướng Tây - Đường : 7.5m ( vỉa hè 4.5m ) - Giá : 8.550 tỷ 2/ Bán Lô MT Đường Thuỷ Sơn 6 - Diện tích : 112,5m ; Hướng Tây - Đường : 7.5m ( vỉa hè 4.5m ) - Giá : 7.550 tỷ 3/ Bán Lô MT Đường Thuỷ Sơn 5 - Diện tích : 125m ; Hướng Bắc - Đường : 7.5m ( vỉa hè 4.5m ) - Giá : 8.6 tỷ 4/ Bán Lô MT Đường Thuỷ Sơn 4 - Diện tích : 125m ; Hướng Nam - Đường : 5.5m ( vỉa hè 3.5m ) - Giá : 7.x tỷ 5/ Bán Lô MT Đường Thuỷ Sơn 3 - Diện tích : 112m ; Hướng Đông - Đường : 7.5m ( vỉa hè 4.5m ) - Giá : 8 tỷ LH : [phone_number] Mr. Đại Nam Địa Chỉ Vp : Lô 511 Nguyễn Khắc Viện ( Khu Bãi Tắm Sơn Thuỷ )
+
+################ 10 TIN SHOPHOUSE SAI NHIỀU NHẤT ################
+
+=== 1. r88312 | Shophouse | Sơn Trà | Nại Hiên Đông | đường Trần Hưng Đạo | mức vị trí duong_phuong | lần đăng 1
+giá 122.500 tỷ | DT 122.0 m² | giá/m² thật 1004.1 tr, dự đoán 140.3 tr (sai số ln -1.97, gấp 0.14 lần) | mặt tiền nan | đường rộng nan | tầng nan | cờ chất lượng gia_m2_bien
+TIÊU ĐỀ: Shophouse khối đế tòa s2-giá chỉ từ tỷ-tặng gói nội thất 10 triệu/m2- vay 30 tháng 0% lãi suất
+MÔ TẢ: SHOPHOUSE KHỐI ĐẾ TÒA S2 - SUN SYMPHONY RESIDENCE ĐÀ NẴNG LIÊN HỆ: HOÀI THANH- [phone_number] Cơ hội đầu tư sinh lời Sở hữu ngay vị trí kinh doanh đắc địa ngay trung tâm thành phố Đà Nẵng - Tòa S2 sở hữu vị trí trung tâm nhất dự án, nằm ngay mặt nước, kết nối trực tiếp khu căn hộ cao cấp và tuyến phố thương mại nơi hội tụ đông đảo cư dân, khách du lịch và giới thượng lưu. Sở hữu 23 căn shophouse độc bản Vị trí mặt tiền đắt giá ngay bến du thuyền TỔNG QUAN SHOPHOUSE KHỐI ĐẾ CỦA DỰ ÁN SUN SYMPHONY -Vị trí: trục đường Trần Hưng Đạo- Sơn Trà- Đà - Số lượng giới hạn: Symphony S1: 22 căn Symphony S2: 23 căn Symphony S3: 11 căn Không dành cho số đông Chỉ dành cho nhà đầu tư tiên phong & quyết [...]
+
+=== 2. r62571 | Shophouse | Sơn Trà | Nại Hiên Đông | đường Lê Văn Duyệt | mức vị trí duong_phuong | lần đăng 1
+giá 5.800 tỷ | DT 198.7 m² | giá/m² thật 29.2 tr, dự đoán 136.5 tr (sai số ln +1.54, gấp 4.68 lần) | mặt tiền 16.0 | đường rộng nan | tầng 2.0 | cờ chất lượng nhieu_so_m2
+TIÊU ĐỀ: [Vay 70%] Shophouse khối đế Peninsula sông Hàn 2 mặt tiền, dòng tiền lớn, view hoàng hôn vịnh ĐN
+MÔ TẢ: Chỉ cần bỏ ra gần 5,8 tỷ đồng (phương án thanh toán Vay 70%) - Sở hữu ngay Shophouse Peninsula Đà Nẵng khối đế thương mại ven sông Hàn, căn góc 2 mặt tiền - siêu phẩm tại bán đảo Sơn Trà. 1. Giới thiệu dự án: - Shophouse Peninsula Đà Nẵng - biểu tượng mới của nhà phố thương mại ven sông Hàn. - Pháp lý minh bạch & Sở hữu lâu dài. - Quỹ đất trung tâm hạn chế, sản phẩm hiếm có. - Giá trị tăng bền vững nhờ tiềm năng du lịch & thương mại quốc tế. 2. Vị trí vàng - Lợi thế kinh doanh: - Khối đế tòa P1 & P2, tầng 1 & 2, trực diện sông Hàn. - 4 trục đường huyết mạch: Lê Văn Duyệt, Hồ Hán Thương, Bùi Dương Lịch, Nại Hưng 1. - Liền kề cầu Sông Hàn, phố du lịch, trung tâm thương mại, khách sạn 5 [...]
+
+=== 3. r92601 | Shophouse | Ngũ Hành Sơn | Hòa Quý | đường Minh Mạng | mức vị trí duong_phuong | lần đăng 2
+giá 139.000 tỷ | DT 329.0 m² | giá/m² thật 422.5 tr, dự đoán 92.9 tr (sai số ln -1.52, gấp 0.22 lần) | mặt tiền 12.0 | đường rộng 15.0 | tầng 5.0 | cờ chất lượng -
+TIÊU ĐỀ: Siêu phẩm villa 3 mặt tiền một mặt sông Hàn, trung tâm Đà Nẵng
+MÔ TẢ: Siêu phẩm villa 3 mặt tiền một mặt sông Hàn, trung tâm Đà Nẵng. Vị trí đẳng cấp độc bản: Một mặt giáp sông Hàn thơ mộng, tầm nhìn panorama không che chắn. Một mặt tiền đường lớn trục chính kết nối trung tâm. Một mặt hướng về khu chung cư cao cấp, sôi động, sẵn nguồn khách tiềm năng. Thông tin chi tiết: Diện tích đất: 329m². Kết cấu: 5 tầng, bàn giao thô hoàn thiện mặt ngoài sang trọng. Pháp lý: Sổ đỏ lâu dài. Vị trí: Trung tâm lõi Đà Nẵng, hiếm có không còn căn thứ 2. Giá bán: 139 tỷ xứng tầm đẳng cấp giới tinh hoa. Công năng & tiềm năng sử dụng: Phù hợp kinh doanh nhà hàng, khách sạn, coffee view sông, spa cao cấp, hoặc villa doanh nhân biệt thự sông Hàn độc bản. Vị trí vàng, giá trị [...]
+
+=== 4. r117256 | Shophouse | Sơn Trà | An Hải Nam | đường Trần Hưng Đạo | mức vị trí duong_phuong | lần đăng 1
+giá 14.000 tỷ | DT 226.0 m² | giá/m² thật 61.9 tr, dự đoán 233.9 tr (sai số ln +1.33, gấp 3.78 lần) | mặt tiền nan | đường rộng nan | tầng nan | cờ chất lượng nhieu_so_m2
+TIÊU ĐỀ: Cơ hội vàng đầu tư khối đế thương mại Sun Ponte giá gốc CĐT không chênh
+MÔ TẢ: Sở hữu mặt bằng kinh doanh ngay trung tâm du lịch Đà Nẵng pháp lý lâu dài tiềm năng sinh lời cao. Tổng quan dự án: * Tên dự án: Sun Ponte khối đế thương mại thuộc tổ hợp Sun Cosmo Residence. * Vị trí: Đường Trần Hưng Đạo, ngay chân cầu Rồng khu vực sầm uất và đắt giá bậc nhất Đà Nẵng. * Chủ đầu tư: Tập đoàn Sun Group bảo chứng uy tín và tiềm năng phát triển bền vững. * Loại hình: Mặt bằng khối đế thương mại pháp lý "sở hữu lâu dài". * Diện tích: Từ 60m², 226m², linh hoạt nhu cầu kinh doanh và đầu tư. Lợi thế nổi bật của khối đế Sun Ponte: * Vị trí vàng: Trục đường ven sông Hàn đối diện cầu Rồng lưu lượng du khách & dân cư đông đúc. * Tầng trệt thông thoáng, mặt tiền rộng, thiết kế hiện [...]
+
+=== 5. r84798 | Shophouse | Liên Chiểu | Hòa Hiệp Nam | đường Nguyễn Tất Thành | mức vị trí duong_phuong | lần đăng 1
+giá 41.000 tỷ | DT 163.0 m² | giá/m² thật 251.5 tr, dự đoán 70.5 tr (sai số ln -1.27, gấp 0.28 lần) | mặt tiền nan | đường rộng nan | tầng 4.0 | cờ chất lượng nhieu_so_m2
+TIÊU ĐỀ: Duy nhất tại Đà Nẵng - Nhà Phố, Shophouse mặt tiền trực diện biển Đà Nẵng Nam Ô Heritage
+MÔ TẢ: Nhà phố thương mại mặt tiền biển đà nẵng Nam Ô Heritage. Chính thức nhận giữ chỗ ưu tiên vị trí đẹp cho khách hàng đặt sớm. Dự án cao cấp hiếm hoi nằm ngay bờ biển Nam Ô Vị trí độc tôn Thiết kế đẳng cấp Khai thác kinh doanh & nghỉ dưỡng vượt trội! Thông tin tổng quan dự án. Tên dự án: Nam Ô Heritage. Chủ đầu tư: Tập đoàn Trung Thủy. Thi công: Coteccons. Thiết kế: KTS Bill Bensley người đứng sau thiết kế InterContinental Danang. Vị trí: Ghềnh Nam Ô, P. Hòa Hiệp Nam, Q. Liên Chiểu, TP. Đà Nẵng. Tổng quy mô: 36,5 ha chia 2 giai đoạn. Giai đoạn 1: Nhà phố thương mại gồm 22 căn mặt tiền biển. Giai đoạn 2: Biệt thự biển, căn hộ dịch vụ, công viên nước, khách sạn 5 sao. Sản phẩm đang mở bán [...]
+
+=== 6. r38372 | Shophouse | Sơn Trà | Nại Hiên Đông | đường Trần Hưng Đạo | mức vị trí duong_phuong | lần đăng 2
+giá 5.000 tỷ | DT 108.0 m² | giá/m² thật 46.3 tr, dự đoán 160.4 tr (sai số ln +1.24, gấp 3.46 lần) | mặt tiền 6.0 | đường rộng 27.0 | tầng 5.0 | cờ chất lượng -
+TIÊU ĐỀ: Bán nhà phố 5tầng và 3tầng mặt tiền Trần Hưng Đạo- view trực diện sông hàn- vị trí vip nhất Đà Nẵng
+MÔ TẢ: Bán nhà phố shophouse 5 tầng và shophouse 3 tầng ngay mặt tiền Trần Hưng Đạo, Sơn Trà, Đà Nẵng. - Phân khu The Sonata nằm tại Vị trí lược Vip nhất Đà Nẵng, là vị trí chỉ có 1 không 2 view trực diện Sông Hàn thơ mộng và điểm bắn pháo Hoa quốc tế Đà Nẵng, ngay trong lòng trung tâm thành phố. - Giá gốc từ chủ đầu tư. - Sổ đỏ sở hữu lâu dài. Shophouse 3 tầng ven sông Hàn, nằm trên trục đường 17,5m. - Diện tích 108m, ngang 6m. - Xây dựng 3 tầng, Mật độ xây dựng 85%, Diện tích sử dụng 280m. - Giá 16,7 tỷ/căn. + Đặt cọc 500tr/căn. + Ngân hàng hỗ trợ vay lên đến 70% giá trị căn hộ. Shophouse 5 tầng nằm ngay trên mặt tiền Trần Hưng Đạo Đà Nẵng. - Diện tích 108m, ngang 6m. - Xây dựng 5 tầng, Mật [...]
+
+=== 7. r83271 | Shophouse | Ngũ Hành Sơn | Mỹ An | đường Trần Thị Lý | mức vị trí duong_phuong | lần đăng 1
+giá 7.000 tỷ | DT 115.0 m² | giá/m² thật 60.9 tr, dự đoán 200.6 tr (sai số ln +1.19, gấp 3.30 lần) | mặt tiền 5.0 | đường rộng 25.0 | tầng 7.0 | cờ chất lượng -
+TIÊU ĐỀ: Cần ra hàng gấp shophouse ngay trục đường Trần Hưng Đạo, giá cắt lỗ, bao thuế phí, HTLS 24 tháng
+MÔ TẢ: Sun Cosmo mặt đường Trần Thị Lý - Trung tâm thành phố Đà Nẵng bao gồm: - 145 nhà phố thương mại, xây dựng 6 - 7 tầng, 2 tòa tháp chung cư lên đến 500 căn hộ. - Đường 1 chiều thuận tiện kinh doanh cho thuê, - Mặt tiền 5m, nhà xây dựng 7 tầng. Diện tích sử dụng lên đên 600m. - Cư dân đông đúc thuận tiên, 1.2km ra bãi biển Mỹ Khê, 100 ra sông Hàn. - Được hỗ trợ LS lên đến 24 tháng, Quý III bàn giao hoàn thiện mặt ngoài, thô trong. LH: em Oanh để biết thêm thông tin chi tiết).
+
+=== 8. r120298 | Shophouse | Sơn Trà | Nại Hiên Đông | đường Trần Hưng Đạo | mức vị trí duong_phuong | lần đăng 1
+giá 139.400 tỷ | DT 328.9 m² | giá/m² thật 423.8 tr, dự đoán 150.9 tr (sai số ln -1.03, gấp 0.36 lần) | mặt tiền nan | đường rộng 33.0 | tầng 5.0 | cờ chất lượng -
+TIÊU ĐỀ: Siêu phẩm 5T S5 - 21 phân khu The Sonata căn góc 3 mặt tiền sông Hàn giá chủ đầu tư. LH:
+MÔ TẢ: The Sonata "Nốt son bên bờ sông Hàn". Quỹ căn Townhouse 5T The Sonata - Sun Symphony Đà Nẵng, vị trí mặt tiền đường Trần Hưng Đạo - Lê Văn Duyệt, đường 15m, vỉa hè 6m, thích hợp kinh doanh, cho thuê, chiết khấu khủng lên đến 11%. Liên hệ: Nguyễn Sương SRT) để biết thông tin chi tiết! S5 dãy Townhouse 2 mặt tiền của The Sonata. Sở hữu 1 mặt đường 33m, trục huyết mạch du lịch thành phố; 1 mặt sông, bước vài bước chạm tới mặt sông. Thông tin Townhouse. Mã căn: S5 - 21. Diện tích: 328,9m². Diện tích xây dựng: 879,9m. Giá đã VAT chưa chiết khấu: 139,4 tỷ. CSBH: - TT tiến độ: Ck 10%. - TT vay: Ngân hàng hỗ trợ 70%, ân hạn lãi 18 tháng. - Bàn giao: Quý IV/. S5 - 21: Thiết kế 5 tầng, 3 mặt [...]
+
+=== 9. r30243 | Shophouse | Sơn Trà | An Hải Nam | đường Trần Hưng Đạo | mức vị trí duong_phuong | lần đăng 1
+giá 8.000 tỷ | DT 108.0 m² | giá/m² thật 74.1 tr, dự đoán 205.7 tr (sai số ln +1.02, gấp 2.78 lần) | mặt tiền 6.0 | đường rộng 15.0 | tầng nan | cờ chất lượng nhieu_so_m2
+TIÊU ĐỀ: Khối đế Sun Ponte Residence chỉ từ 7 tỷ, thích hợp kinh doanh đa dịch vụ, sinh lời bên vững
+MÔ TẢ: Vị trí: Tầng 1 và tầng 2 của phân khu The Ponte, tiếp giáp trực tiếp với đại lộ Trần Hưng Đạo tuyến đường ven sông Hàn sầm uất và nhộn nhịp. Sun Ponte Residence. + 3. Tin nhanh bất động sản CafeLand. + 3. Sun Ponte Residence. + 3. Số lượng sản phẩm: 26 căn shophouse khối đế. Bất Động Sản. + 2. Sun Ponte Residence. + 2. Sun Ponte Đà Nẵng. + 2. Diện tích mỗi căn: Từ 40 m² đến 150 m², phù hợp với nhiều loại hình kinh doanh như nhà hàng, quán cà phê, cửa hàng thời trang, spa, văn phòng đại diện, v. V. Sun Ponte Residence. Chiều cao tầng: Tầng 1: 7 mét. Tầng 2: 4,5 mét. Sun Ponte Residence. Mặt tiền: Rộng từ 5 đến 7,5 mét, giúp tối ưu hóa không gian trưng bày và thu hút khách hàng. Chiều [...]
+
+=== 10. r121719 | Shophouse | Liên Chiểu | Hòa Khánh Bắc | đường Hòa Khánh | mức vị trí phuong | lần đăng 1
+giá 1.600 tỷ | DT 54.0 m² | giá/m² thật 29.6 tr, dự đoán 81.9 tr (sai số ln +1.02, gấp 2.76 lần) | mặt tiền nan | đường rộng nan | tầng 15.0 | cờ chất lượng nhieu_so_m2
+TIÊU ĐỀ: Bán gấp shophouse nhà ở xã hội Hòa Khánh, giá rẻ nhất thị trường 54m2
+MÔ TẢ: Vị trí: Khu nhà ở xã hội Hòa Khánh khu dân cư đông đúc, nhu cầu thuê cao, tiện ích đầy đủ. Diện tích: 54m2. Giá bán: 1 tỷ 600 triệu giá rẻ nhất thị trường hiện nay! Lợi thế nổi bật: Shophouse 2 trong 1: Vừa ở vừa kinh doanh cực thuận tiện. Khu vực dân cư ổn định, đông công nhân sinh viên khách thuê. Tiềm năng cho thuê tốt, phù hợp làm: Quán ăn nail tạp hóa văn phòng dịch vụ cà phê. Nguồn thu lợi nhuận cao, dễ khai thác ngay. Đầu tư giữ tài sản an toàn, thanh khoản tốt. - Chủ đầu tư: Công ty Cổ phần Địa ốc xanh Sài Gòn Thuận Phước. - Tiện ích: Khu dịch vụ - thương mại, khu thể thao, siêu thị mini, trường mầm non, công viên cây xanh, sân vui chơi trẻ em. - Thiết kế: 8 block cao từ 12 - [...]

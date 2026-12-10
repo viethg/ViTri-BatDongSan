@@ -1,0 +1,73 @@
+
+===== hb1 H1 đường bay 2026-12-09 14:51:20 | RAM trống 3.5 GB | chỉ đếm=True =====
+Đà Nẵng: đường băng trong ranh DAD: [('17L/35R', 3503), ('17R/35L', 3051)]; tâm [ 200314. 1775855.]
+  tin phát triển có tọa độ: 37,002; trong ranh sân bay: 0; thiếu quận: 0
+  xoay  0° nửa rộng 500 m: hành lang 1,495 tin / 130 đơn vị; so sánh 26,925 tin
+  xoay  0° nửa rộng 300 m: hành lang 853 tin / 67 đơn vị; so sánh 26,925 tin
+  xoay  0° nửa rộng 800 m: hành lang 2,322 tin / 197 đơn vị; so sánh 26,925 tin
+  xoay 45° nửa rộng 500 m: hành lang 4,364 tin / 239 đơn vị; so sánh 19,148 tin
+  xoay 45° nửa rộng 300 m: hành lang 2,523 tin / 139 đơn vị; so sánh 19,148 tin
+  xoay 45° nửa rộng 800 m: hành lang 7,192 tin / 397 đơn vị; so sánh 19,148 tin
+  xoay 90° nửa rộng 500 m: hành lang 3,946 tin / 110 đơn vị; so sánh 22,353 tin
+  xoay 90° nửa rộng 300 m: hành lang 2,664 tin / 79 đơn vị; so sánh 22,353 tin
+  xoay 90° nửa rộng 800 m: hành lang 5,781 tin / 174 đơn vị; so sánh 22,353 tin
+TP. HCM cũ: đường băng trong ranh SGN: [('07R/25L', 3827), ('07L/25R', 3048)]; tâm [ 680567. 1196426.]
+  tin phát triển có tọa độ: 10,443; trong ranh sân bay: 4; thiếu quận: 129
+  xoay  0° nửa rộng 500 m: hành lang 435 tin / 89 đơn vị; so sánh 2,609 tin
+  xoay  0° nửa rộng 300 m: hành lang 292 tin / 61 đơn vị; so sánh 2,609 tin
+  xoay  0° nửa rộng 800 m: hành lang 633 tin / 137 đơn vị; so sánh 2,609 tin
+  xoay 45° nửa rộng 500 m: hành lang 497 tin / 157 đơn vị; so sánh 2,406 tin
+  xoay 45° nửa rộng 300 m: hành lang 351 tin / 116 đơn vị; so sánh 2,406 tin
+  xoay 45° nửa rộng 800 m: hành lang 714 tin / 221 đơn vị; so sánh 2,406 tin
+  xoay 90° nửa rộng 500 m: hành lang 275 tin / 89 đơn vị; so sánh 2,637 tin
+  xoay 90° nửa rộng 300 m: hành lang 210 tin / 70 đơn vị; so sánh 2,637 tin
+  xoay 90° nửa rộng 800 m: hành lang 374 tin / 129 đơn vị; so sánh 2,637 tin
+đã ghi results/geo/hb_h1_dem.csv
+
+===== hb1 H1 đường bay 2026-12-09 14:51:45 | RAM trống 3.6 GB | chỉ đếm=False =====
+Đà Nẵng: đường băng trong ranh DAD: [('17L/35R', 3503), ('17R/35L', 3051)]; tâm [ 200314. 1775855.]
+  tin phát triển có tọa độ: 37,002; trong ranh sân bay: 0; thiếu quận: 0
+  xoay  0° nửa rộng 500 m: hành lang 1,495 tin / 130 đơn vị; so sánh 26,925 tin
+
+===== hb1 H1 đường bay 2026-12-09 14:54:07 | RAM trống 3.4 GB | chỉ đếm=False =====
+Đà Nẵng: đường băng trong ranh DAD: [('17L/35R', 3503), ('17R/35L', 3051)]; tâm [ 200314. 1775855.]
+  tin phát triển có tọa độ: 37,002; trong ranh sân bay: 0; thiếu quận: 0
+  xoay  0° nửa rộng 500 m: hành lang 1,495 tin / 130 đơn vị; so sánh 26,925 tin
+    β → -3.73% [-13.62; +4.61] (cụm: [-12.11; +5.46]), 28,420 tin, nhóm FE có cả hai 6 (58 s)
+  xoay  0° nửa rộng 300 m: hành lang 853 tin / 67 đơn vị; so sánh 26,925 tin
+    β → -3.69% [-17.71; +6.13] (cụm: [-13.53; +7.27]), 27,778 tin, nhóm FE có cả hai 6 (63 s)
+  xoay  0° nửa rộng 800 m: hành lang 2,322 tin / 197 đơn vị; so sánh 26,925 tin
+    β → -2.25% [-10.18; +5.89] (cụm: [-9.74; +5.87]), 29,247 tin, nhóm FE có cả hai 6 (54 s)
+  xoay 45° nửa rộng 500 m: hành lang 4,364 tin / 239 đơn vị; so sánh 19,148 tin
+    β → +7.96% [-0.18; +16.88] (cụm: [+0.23; +16.29]), 23,512 tin, nhóm FE có cả hai 10 (41 s)
+  xoay 45° nửa rộng 300 m: hành lang 2,523 tin / 139 đơn vị; so sánh 19,148 tin
+    β → +12.97% [+3.03; +22.07] (cụm: [+4.14; +22.54]), 21,671 tin, nhóm FE có cả hai 9 (41 s)
+  xoay 45° nửa rộng 800 m: hành lang 7,192 tin / 397 đơn vị; so sánh 19,148 tin
+    β → +1.81% [-6.83; +11.88] (cụm: [-6.85; +11.28]), 26,340 tin, nhóm FE có cả hai 10 (54 s)
+  xoay 90° nửa rộng 500 m: hành lang 3,946 tin / 110 đơn vị; so sánh 22,353 tin
+    β → +16.47% [+7.78; +28.12] (cụm: [+7.55; +26.13]), 26,299 tin, nhóm FE có cả hai 7 (59 s)
+  xoay 90° nửa rộng 300 m: hành lang 2,664 tin / 79 đơn vị; so sánh 22,353 tin
+    β → +27.67% [+14.54; +43.57] (cụm: [+13.69; +43.38]), 25,017 tin, nhóm FE có cả hai 6 (56 s)
+  xoay 90° nửa rộng 800 m: hành lang 5,781 tin / 174 đơn vị; so sánh 22,353 tin
+    β → +8.17% [+0.31; +17.71] (cụm: [+0.26; +16.70]), 28,134 tin, nhóm FE có cả hai 7 (63 s)
+TP. HCM cũ: đường băng trong ranh SGN: [('07R/25L', 3827), ('07L/25R', 3048)]; tâm [ 680567. 1196426.]
+  tin phát triển có tọa độ: 10,443; trong ranh sân bay: 4; thiếu quận: 129
+  xoay  0° nửa rộng 500 m: hành lang 435 tin / 89 đơn vị; so sánh 2,609 tin
+    β → -4.71% [-10.03; +1.53] (cụm: [-9.89; +0.76]), 3,044 tin, nhóm FE có cả hai 10 (3 s)
+  xoay  0° nửa rộng 300 m: hành lang 292 tin / 61 đơn vị; so sánh 2,609 tin
+    β → -3.39% [-9.05; +4.79] (cụm: [-9.64; +3.29]), 2,901 tin, nhóm FE có cả hai 10 (3 s)
+  xoay  0° nửa rộng 800 m: hành lang 633 tin / 137 đơn vị; so sánh 2,609 tin
+    β → -4.89% [-8.51; -0.76] (cụm: [-8.90; -0.70]), 3,242 tin, nhóm FE có cả hai 10 (3 s)
+  xoay 45° nửa rộng 500 m: hành lang 497 tin / 157 đơn vị; so sánh 2,406 tin
+    β → +1.34% [-3.27; +6.82] (cụm: [-3.32; +6.22]), 2,903 tin, nhóm FE có cả hai 9 (3 s)
+  xoay 45° nửa rộng 300 m: hành lang 351 tin / 116 đơn vị; so sánh 2,406 tin
+    β → +2.74% [-2.81; +9.59] (cụm: [-3.03; +8.86]), 2,757 tin, nhóm FE có cả hai 9 (2 s)
+  xoay 45° nửa rộng 800 m: hành lang 714 tin / 221 đơn vị; so sánh 2,406 tin
+    β → -0.36% [-4.13; +4.27] (cụm: [-4.29; +3.74]), 3,120 tin, nhóm FE có cả hai 11 (3 s)
+  xoay 90° nửa rộng 500 m: hành lang 275 tin / 89 đơn vị; so sánh 2,637 tin
+    β → +0.69% [-11.49; +10.65] (cụm: [-9.90; +12.52]), 2,912 tin, nhóm FE có cả hai 9 (3 s)
+  xoay 90° nửa rộng 300 m: hành lang 210 tin / 70 đơn vị; so sánh 2,637 tin
+    β → +3.47% [-11.14; +15.92] (cụm: [-9.32; +18.05]), 2,847 tin, nhóm FE có cả hai 7 (3 s)
+  xoay 90° nửa rộng 800 m: hành lang 374 tin / 129 đơn vị; so sánh 2,637 tin
+    β → -1.63% [-11.40; +7.38] (cụm: [-10.63; +8.27]), 3,011 tin, nhóm FE có cả hai 11 (3 s)
+đã ghi results/geo/hb_h1_dem.csv, hb_h1_he_so.csv

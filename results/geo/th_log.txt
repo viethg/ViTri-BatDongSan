@@ -1,0 +1,61 @@
+2026-12-09 14:12:44 === th1 bat dau: da co 0, se goi 1 diem
+2026-12-09 14:12:44 diem 1: ma=200 co_thua=False truong_giu=['do_dai_mang', 'kieu_phan_hoi']
+2026-12-09 14:12:44 === th1 xong 1 luot tong
+2026-12-09 14:13:10 Kiem lai diem 1 (1 luot, khong luu): ma=200, content-type text/html, 45 ky tu, noi dung {'error' : 'The land is temporarily locked!'}
+2026-12-09 14:13:10 DUNG: may chu tu choi du lieu thua ('temporarily locked') -> dau hieu chan theo luat giao viec. Tong 2 luot goi API. Khong chay nen 49 diem con lai.
+2026-12-09 14:17:59 === th3 tham 5 diem (diem 505): 5 diem, quan ['Huyện Hóc Môn', 'Huyện Nhà Bè', 'Quận 10', 'Quận Gò Vấp', 'Quận Tân Bình']
+2026-12-09 14:18:00 TEN_TRUONG phan_hoi: ['CTXD', 'DCCB', 'LoGioi', 'QHChiTiet', 'QHNganh', 'QHPK', 'ThongTinChung', 'VatGoc', 'blocked'] | ThongTinChung: ['dientich', 'dsdoan', 'dsttdoan', 'marker', 'mathuadat', 'ranh', 'sothua', 'soto', 'tenphuongxa', 'tenquanhuyen']
+2026-12-09 14:18:00 tham5 diem thu_tu=2 quan=Huyện Nhà Bè: ma=200 phan_loai=thua
+2026-12-09 14:18:06 tham5 diem thu_tu=3 quan=Huyện Hóc Môn: ma=200 phan_loai=thua
+2026-12-09 14:18:14 tham5 diem thu_tu=7 quan=Quận Tân Bình: ma=200 phan_loai=thua
+2026-12-09 14:18:14 ket luan da ro, dung som
+2026-12-09 14:18:14 === th3 ket qua: {'thua': 3, 'locked': 0, 'quyen': 0, 'khac': 0} | tong luot API: 5
+2026-12-09 14:19:14 === th1 bat dau: da co 4, se goi 46 diem
+2026-12-09 14:19:15 diem 4: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:19:21 diem 5: ma=200 co_thua=False truong_giu=['do_dai_mang', 'kieu_phan_hoi']
+2026-12-09 14:19:27 diem 6: ma=200 co_thua=False truong_giu=['do_dai_mang', 'kieu_phan_hoi']
+2026-12-09 14:19:33 diem 8: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:19:39 diem 9: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:19:47 diem 10: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:19:54 diem 11: ma=200 LOCKED (tinh la khong co thua)
+2026-12-09 14:20:01 diem 12: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:20:07 diem 13: ma=200 co_thua=False truong_giu=['do_dai_mang', 'kieu_phan_hoi']
+2026-12-09 14:20:13 diem 14: ma=200 co_thua=False truong_giu=['do_dai_mang', 'kieu_phan_hoi']
+2026-12-09 14:20:20 diem 15: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:20:26 diem 16: ma=200 co_thua=False truong_giu=['do_dai_mang', 'kieu_phan_hoi']
+2026-12-09 14:20:32 diem 17: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:20:39 diem 18: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:20:45 diem 19: ma=200 co_thua=False truong_giu=['do_dai_mang', 'kieu_phan_hoi']
+2026-12-09 14:20:51 diem 20: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:20:57 diem 21: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:21:03 diem 22: ma=200 co_thua=False truong_giu=['do_dai_mang', 'kieu_phan_hoi']
+2026-12-09 14:21:10 diem 23: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:21:17 diem 24: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:21:24 diem 25: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:21:30 TEN_TRUONG DCCB: ['geometry', 'properties', 'type']
+2026-12-09 14:21:30 diem 26: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:21:37 diem 27: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:21:44 diem 28: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:21:51 diem 29: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:21:57 diem 30: ma=200 co_thua=False truong_giu=['do_dai_mang', 'kieu_phan_hoi']
+2026-12-09 14:22:03 diem 31: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:22:09 diem 32: ma=200 co_thua=False truong_giu=['do_dai_mang', 'kieu_phan_hoi']
+2026-12-09 14:22:15 diem 33: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:22:21 diem 34: ma=200 co_thua=False truong_giu=['do_dai_mang', 'kieu_phan_hoi']
+2026-12-09 14:22:28 diem 35: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:22:35 diem 36: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:22:41 diem 37: ma=200 co_thua=False truong_giu=['do_dai_mang', 'kieu_phan_hoi']
+2026-12-09 14:22:48 diem 38: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:22:54 diem 39: ma=200 co_thua=False truong_giu=['do_dai_mang', 'kieu_phan_hoi']
+2026-12-09 14:23:01 diem 40: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:23:07 diem 41: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:23:14 diem 42: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:23:22 diem 43: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:23:28 diem 44: ma=200 LOCKED (tinh la khong co thua)
+2026-12-09 14:23:34 diem 45: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:23:40 diem 46: ma=200 co_thua=False truong_giu=['do_dai_mang', 'kieu_phan_hoi']
+2026-12-09 14:23:46 diem 47: ma=200 LOCKED (tinh la khong co thua)
+2026-12-09 14:23:53 diem 48: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:24:00 diem 49: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:24:07 diem 50: ma=200 co_thua=True truong_giu=['blocked', 'dien_tich_thua', 'ma_thua', 'phan_loai', 'ranh', 'so_thua', 'so_to']
+2026-12-09 14:24:07 === th1 xong 51 luot tong

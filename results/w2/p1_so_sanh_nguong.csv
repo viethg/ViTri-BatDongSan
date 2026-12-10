@@ -1,0 +1,4 @@
+﻿cach,bi_cat,duoi,tren,pct,cat_Đất,cat_Nhà,cat_Biệt thự/Nhà liền kề,cat_Shophouse,cat_Hoa_Vang,mau_doc_gia_that
+p1–p99 theo loại hình,2014,1009,1005,2.0,1214,717,52,31,673,"37/40 giá thật (T4/6b: 20 dưới p1, 20 trên p99)"
+"Hàng rào IQR trên thang log, theo loại hình",1811,1594,217,1.79,1315,437,44,15,1312,"10/10 giá thật trong số tin IQR cắt mà ngưỡng chọn giữ (W2/audit/p1_iqr_doc.txt, đọc 12/11/2026)"
+Ngưỡng chọn [0.5; 1500] triệu/m²,68,40,28,0.07,36,29,2,1,12,"3/20 giá thật (T5/1: 10 tin < 0,5 và 10 tin > 1.500)"

@@ -1,0 +1,26 @@
+
+===== 2026-11-17 12:11:50 | T0 kiểm mốc v6 | commit fc1c567ac50e8dd1999cc7886b956000ef93c733 =====
+[LỆCH] git status sạch (trừ docx của người dùng và reports/): kỳ vọng không có dòng nào | thực tế ['?? W3/eval/'] | nguồn git status --short
+[khớp] git describe --tags: kỳ vọng dong_bang_gen2_20261116[-n-g...] (biết số commit sau tag) | thực tế dong_bang_gen2_20261116-2-gfc1c567 | nguồn git describe --tags (chỉ ghi nhận)
+[khớp] md5 df_scope_p1.parquet: kỳ vọng 0028bac9c33c79cef81b40871f2d728a | thực tế 0028bac9c33c79cef81b40871f2d728a | nguồn docs/gen2/BAN_DO_FILE.md mục 4
+[khớp] md5 W2/eval/folds_p1.parquet: kỳ vọng c81f8c0cf0d4055866bb14169f6cf4e3 | thực tế c81f8c0cf0d4055866bb14169f6cf4e3 | nguồn docs/gen2/BAN_DO_FILE.md mục 4
+[khớp] md5 W2/eval/groups_p1.parquet (thêm): kỳ vọng 8913ac8b93c017431d13520e174ff9d3 | thực tế 8913ac8b93c017431d13520e174ff9d3 | nguồn W2/eval/oof_p1/v6__fold_don_vi_s42.parquet.json
+[khớp] md5 W2/tab_features_p1.parquet (thêm): kỳ vọng d2b3885e95ef477eb6a435ba242523dc | thực tế d2b3885e95ef477eb6a435ba242523dc | nguồn W2/eval/oof_p1/v6__fold_don_vi_s42.parquet.json
+[khớp] md5 W2/listing_location_p1.parquet (thêm): kỳ vọng deddc966042b764985cd9a9f4406e46d | thực tế deddc966042b764985cd9a9f4406e46d | nguồn W2/eval/oof_p1/v6__fold_don_vi_s42.parquet.json
+[khớp] md5 W2/unit_xy_p1.parquet (thêm): kỳ vọng 7b5312ddd572cc6582a53ee7fe97a485 | thực tế 7b5312ddd572cc6582a53ee7fe97a485 | nguồn W2/eval/oof_p1/v6__fold_don_vi_s42.parquet.json
+[khớp] md5 W2/listing_osm_features_p1.parquet (thêm): kỳ vọng e17179f1809a1497620a94cf69274620 | thực tế e17179f1809a1497620a94cf69274620 | nguồn W2/eval/oof_p1/v6__fold_don_vi_s42.parquet.json
+[khớp] md5 W2/sat/listing_sat_p1.parquet (thêm): kỳ vọng 636ce1b8233bc81e777a12e2a5448f98 | thực tế 636ce1b8233bc81e777a12e2a5448f98 | nguồn W2/eval/oof_p1/v6__fold_don_vi_s42.parquet.json
+[khớp] md5 W2/eval/flags_p1.parquet (thêm): kỳ vọng d3850c1f0a185b80e838feae187b04a8 | thực tế d3850c1f0a185b80e838feae187b04a8 | nguồn W2/eval/manifest_p1.csv
+[khớp] md5 W2/eval/oof_p1/v6__fold_don_vi_s42.parquet (thêm): kỳ vọng 026a979c82ff8f0534e6804762719435 | thực tế 026a979c82ff8f0534e6804762719435 | nguồn W2/eval/manifest_p1.csv
+[khớp] V6_PARAMS (features.py) = tham số v6_thu_24 (p1_v6_chon.json): kỳ vọng v6_thu_24: {'n_estimators': 2000, 'learning_rate': 0.01, 'num_leaves': 63, 'min_child_samples': 30, 'subsample': 0.7, 'subsample_freq': 1, 'colsample_bytree': 0.8, 'reg_lambda': 1.0, 'random_state': 42, 'n_jobs': 8, 'verbose': -1} | thực tế {'n_estimators': 2000, 'learning_rate': 0.01, 'num_leaves': 63, 'min_child_samples': 30, 'subsample': 0.7, 'subsample_freq': 1, 'colsample_bytree': 0.8, 'reg_lambda': 1.0, 'random_state': 42, 'n_jobs': 8, 'verbose': -1} | nguồn W2/eval/p1_v6_chon.json
+[khớp] V6 có co_toa_can_ho: kỳ vọng co_toa_can_ho = co | thực tế có (79 cột) | nguồn W2/eval/p1_v6_chon.json
+Chạy lại v6 fold_don_vi_s42: 72 giây
+[khớp] số tin có dự đoán (phần CV): kỳ vọng 43187 | thực tế 43187 | nguồn PROTOCOL 1.8 (phần CV 43.187 tin)
+[khớp] R² v6 s42 (làm tròn 4 chữ số): kỳ vọng 0,8410 | thực tế 0,8410 | nguồn W3/SO_VIEC_TUAN3.md T0; báo cáo tuần 2 Bảng 11
+[khớp] R² v6 s42 (đủ chữ số, so registry): kỳ vọng 0.8409741560 | thực tế 0.8409741560 | nguồn W2/eval/registry.csv run_id 20261112_165638_06385b
+[khớp] MdAPE v6 s42: kỳ vọng 13.3818% | thực tế 13.3818% | nguồn W2/eval/registry.csv run_id 20261112_165638_06385b
+[khớp] OOF khớp file đã lưu: cùng tập scope_row: kỳ vọng 43187 tin | thực tế 43187 tin, chung 43187 | nguồn W2/eval/oof_p1/v6__fold_don_vi_s42.parquet
+[khớp] OOF khớp file đã lưu: lệch tuyệt đối lớn nhất: kỳ vọng ≤ 1e-9 (cùng code, cùng seed) | thực tế 0.000e+00 | nguồn W2/eval/oof_p1/v6__fold_don_vi_s42.parquet
+[khớp] OOF khớp file đã lưu: y giống hệt: kỳ vọng lệch 0 | thực tế 0.000e+00 | nguồn W2/eval/oof_p1/v6__fold_don_vi_s42.parquet
+Tổng: 21 phép kiểm, 20 khớp, 1 lệch
+Ghi chú (17/11/2026, decision_log điểm 86): dòng [LỆCH] "git status sạch" do chính script tạo thư mục W3/eval/ (mở file nhật ký) trước khi kiểm git status; ngay trước lượt chạy, cây làm việc chỉ có docx của người dùng và reports/. Không chạy lại T0. T0 không ghi registry.csv.

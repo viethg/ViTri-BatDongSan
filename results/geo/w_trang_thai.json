@@ -1,0 +1,53 @@
+{
+ "tong": "xong",
+ "pid": 10048,
+ "lenh_chay_lai": [
+  "src/geo/w0_chay.py"
+ ],
+ "w1_huong": {
+  "trang_thai": "bo_qua_da_co"
+ },
+ "w9_sau_B": {
+  "trang_thai": "xong",
+  "ma_thoat": 0,
+  "giay": 2,
+  "luc": "2026-12-08 01:11:07"
+ },
+ "w2a_tai_dem": {
+  "trang_thai": "bo_qua_da_co"
+ },
+ "w2_dia_hinh": {
+  "trang_thai": "bo_qua_da_co"
+ },
+ "w9_sau_A": {
+  "trang_thai": "xong",
+  "ma_thoat": 0,
+  "giay": 2,
+  "luc": "2026-12-08 01:11:09"
+ },
+ "w2b_ngap": {
+  "trang_thai": "xong",
+  "ma_thoat": 0,
+  "giay": 26,
+  "luc": "2026-12-08 01:11:35"
+ },
+ "w3_dien": {
+  "trang_thai": "bo_qua_da_co"
+ },
+ "w4_metro": {
+  "trang_thai": "bo_qua_da_co"
+ },
+ "w9_tong_hop": {
+  "trang_thai": "xong",
+  "ma_thoat": 0,
+  "giay": 2,
+  "luc": "2026-12-08 01:12:23"
+ },
+ "buoc_loi": [],
+ "w2c_dia_hinh_kiem": {
+  "trang_thai": "xong",
+  "ma_thoat": 0,
+  "giay": 46,
+  "luc": "2026-12-08 01:12:21"
+ }
+}

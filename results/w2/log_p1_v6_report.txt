@@ -1,0 +1,180 @@
+=== B. Tìm 40 cấu hình (s42) ===
+v4 (tham số cũ) R² s42 = 0.8357
+ cau_hinh  learning_rate  n_estimators  num_leaves  min_child_samples  subsample  colsample_bytree  reg_lambda co_toa_can_ho     R2  MdAPE_pct  giay
+v6_thu_24           0.01          2000          63                 30        0.7               0.8           1            co 0.8410    13.3818   107
+v6_thu_06           0.01          2000         127                 10        0.7               0.8          10         khong 0.8409    13.3321   174
+v6_thu_03           0.01          2000          63                100        0.8               0.8          10            co 0.8398    13.3218   120
+v6_thu_04           0.04           400          63                 30        0.8               0.8          10         khong 0.8392    13.4847    23
+v6_thu_33           0.04           400         127                 30        0.7               1.0           1         khong 0.8391    13.5621    29
+v6_thu_22           0.02          1000          63                 10        0.8               0.5          10            co 0.8391    13.3744    42
+v6_thu_07           0.01          2000         127                100        0.7               1.0          10         khong 0.8390    13.3324   160
+v6_thu_29           0.01          2000          63                 10        1.0               0.5           0            co 0.8390    13.3989    79
+v6_thu_35           0.02          1000          63                100        0.8               1.0           0            co 0.8388    13.5350    57
+v6_thu_18           0.02          1000         127                100        0.7               1.0          10         khong 0.8387    13.3524    89
+v6_thu_28           0.02          1000          63                 10        1.0               1.0          10         khong 0.8382    13.6916    53
+v6_thu_31           0.01          2000          31                 30        0.7               1.0          10            co 0.8382    13.6787    58
+v6_thu_11           0.02          1000          63                100        0.7               0.5           1         khong 0.8379    13.3852    48
+v6_thu_25           0.01          2000          31                 10        0.8               1.0           1            co 0.8376    13.8277    73
+v6_thu_37           0.01          2000          31                 10        0.7               0.8           1         khong 0.8375    13.7932    58
+v6_thu_13           0.02          1000          31                 30        0.8               0.8           0            co 0.8375    13.7579    30
+v6_thu_39           0.02          1000          31                 30        0.7               0.8          10            co 0.8373    13.7495    29
+v6_thu_14           0.02          1000         127                100        1.0               0.5           1         khong 0.8371    13.3260    63
+v6_thu_34           0.01          2000          31                 30        0.8               0.5           1            co 0.8370    13.6703    44
+v6_thu_09           0.02          1000          31                 30        0.8               0.8          10         khong 0.8369    13.7125    28
+v6_thu_15           0.02          1000          31                 10        0.8               0.8           1         khong 0.8368    13.7954    29
+v6_thu_17           0.04           400          63                100        1.0               0.8          10         khong 0.8367    13.5955    19
+v6_thu_36           0.02          1000         127                100        1.0               1.0          10            co 0.8363    13.5148    90
+v6_thu_30           0.04           400          63                 10        1.0               0.5           1            co 0.8360    13.7573    18
+v6_thu_23           0.02          1000          31                 10        1.0               0.5          10         khong 0.8352    13.7788    30
+v6_thu_12           0.04           400          31                 10        0.7               0.8          10         khong 0.8351    13.9872    16
+v6_thu_08           0.04           400          31                 10        0.8               0.5          10            co 0.8348    13.8779    12
+v6_thu_02           0.04           400          31                 10        0.8               0.8           0         khong 0.8347    14.1012    21
+v6_thu_01           0.01          2000          31                300        0.7               1.0          10            co 0.8340    13.7142    70
+v6_thu_26           0.01          2000          31                300        1.0               0.5           0         khong 0.8335    13.6542    51
+v6_thu_20           0.01          2000          31                300        1.0               1.0          10            co 0.8325    13.8171    90
+v6_thu_19           0.02          1000          31                300        1.0               0.8           1         khong 0.8324    13.7911    40
+v6_thu_16           0.04           400          31                100        0.7               0.5          10         khong 0.8320    14.0234    11
+v6_thu_40           0.04           400          31                 10        0.7               0.5           1         khong 0.8316    14.0962    11
+v6_thu_10           0.01          2000          15                 30        0.7               0.5           1         khong 0.8302    14.3360    42
+v6_thu_32           0.02          1000          15                 30        1.0               0.5           0            co 0.8300    14.2118    16
+v6_thu_21           0.01          2000          15                100        0.7               0.5          10         khong 0.8292    14.2919    40
+v6_thu_27           0.01          2000          15                100        1.0               1.0           1         khong 0.8276    14.3454    45
+v6_thu_38           0.02          1000          15                300        0.7               0.8          10         khong 0.8275    14.2580    21
+v6_thu_05           0.04           400          15                300        0.7               0.5           1         khong 0.8248    14.5168     8
+Số cấu hình vượt v4: 24/40 | có cờ tòa căn hộ: R² TB 0.8368 (n 16); không cờ: 0.8347 (n 24)
+Chọn: v6_thu_24 {'n_estimators': 2000, 'learning_rate': 0.01, 'num_leaves': 63, 'min_child_samples': 30, 'subsample': 0.7, 'subsample_freq': 1, 'colsample_bytree': 0.8, 'reg_lambda': 1.0, 'random_state': 42, 'n_jobs': 8, 'verbose': -1} cờ co
+Luật 2.2 cho v6 − v4: s42 +0.0053 [+0.0034; +0.0074] (a)=True | 5 lần chia {'fold_don_vi_s42': 0.005321314134479449, 'fold_don_vi_s43': 0.005834925928419499, 'fold_don_vi_s44': 0.005713676479216279, 'fold_don_vi_s45': 0.005317352335053149, 'fold_don_vi_s46': 0.006451768277452863} (b)=True | TB s43–s46 +0.0058 → BẬC CUỐI: v6
+
+=== v4 và v6 theo lần chia/kịch bản (ΔR² = v6 − v4) ===
+fold_don_vi_s42    v4 0.8357 [0.8167; 0.8517] MdAPE 13.99% | v6 0.8410 [0.8217; 0.8574] MdAPE 13.38% | Δ +0.0053 [+0.0034; +0.0074]
+fold_don_vi_s43    v4 0.8326 [0.8134; 0.8493] MdAPE 14.21% | v6 0.8384 [0.8199; 0.8553] MdAPE 13.49% | Δ +0.0058 [+0.0036; +0.0085]
+fold_don_vi_s44    v4 0.8324 [0.8134; 0.8493] MdAPE 14.12% | v6 0.8381 [0.8191; 0.8551] MdAPE 13.53% | Δ +0.0057 [+0.0038; +0.0075]
+fold_don_vi_s45    v4 0.8334 [0.8132; 0.8506] MdAPE 13.85% | v6 0.8387 [0.8187; 0.8561] MdAPE 13.30% | Δ +0.0053 [+0.0035; +0.0072]
+fold_don_vi_s46    v4 0.8353 [0.8160; 0.8515] MdAPE 13.92% | v6 0.8417 [0.8226; 0.8578] MdAPE 13.34% | Δ +0.0065 [+0.0047; +0.0084]
+fold_ngau_nhien    v4 0.8784 [0.8649; 0.8904] MdAPE 11.20% | v6 0.8890 [0.8764; 0.9004] MdAPE 10.10% | Δ +0.0106 [+0.0094; +0.0120]
+fold_phuong        v4 0.8080 [0.7463; 0.8427] MdAPE 16.07% | v6 0.8106 [0.7478; 0.8448] MdAPE 15.70% | Δ +0.0026 [-0.0020; +0.0066]
+fold_thoi_gian     v4 0.8738 [0.8547; 0.8900] MdAPE 12.29% | v6 0.8836 [0.8648; 0.8987] MdAPE 11.30% | Δ +0.0098 [+0.0082; +0.0117]
+
+=== Dao động do seed mô hình (s42) ===
+bac  seed     R2  MdAPE_pct
+ v4    42 0.8357    13.9921
+ v4    43 0.8336    13.9628
+ v4    44 0.8335    14.0437
+ v6    42 0.8410    13.3818
+ v6    43 0.8414    13.3950
+ v6    44 0.8416    13.3614
+v4: R² 0.8335–0.8357 (khoảng 0.0022)
+v6: R² 0.8410–0.8416 (khoảng 0.0006)
+
+=== C1. Sai số của v6 theo nhóm (đơn vị chưa thấy s42; sai số = dự đoán − thật, thang ln; R² dùng trung bình riêng của nhóm) ===
+                      chieu                 nhom     n     R2  MdAPE_pct  sai_so_tb_ln  sai_so_tuyet_doi_tb_ln
+                  Loại hình   Nhà (gồm biệt thự) 18476 0.7838    13.1801       -0.0107                  0.1886
+                  Loại hình            Shophouse   830 0.4849    23.0998        0.0286                  0.2854
+                  Loại hình                  Đất 23881 0.8578    13.2944       -0.0107                  0.1930
+         Loại hình chi tiết Biệt thự/Nhà liền kề  1185 0.5694    17.6442       -0.0218                  0.2517
+         Loại hình chi tiết                  Nhà 17291 0.7963    12.9382       -0.0099                  0.1843
+         Loại hình chi tiết            Shophouse   830 0.4849    23.0998        0.0286                  0.2854
+         Loại hình chi tiết                  Đất 23881 0.8578    13.2944       -0.0107                  0.1930
+                       Quận               Cẩm Lệ  4188 0.6940    10.1230       -0.0111                  0.1469
+                       Quận             Hòa Vang  1499 0.6741    20.4777        0.0100                  0.3032
+                       Quận             Hải Châu  5142 0.6177    13.1962       -0.0054                  0.1881
+                       Quận           Liên Chiểu  6875 0.6727    12.0126       -0.0022                  0.1747
+                       Quận         Ngũ Hành Sơn 11532 0.8184    14.0778       -0.0091                  0.1960
+                       Quận              Sơn Trà 10447 0.6230    14.6744       -0.0213                  0.2077
+                       Quận            Thanh Khê  3504 0.6842    13.3792       -0.0078                  0.1896
+                 Mức vị trí           Chỉ phường  6185 0.8420    17.7284       -0.0169                  0.2487
+                 Mức vị trí       Đường × phường 37002 0.8337    12.8568       -0.0088                  0.1836
+Số lần đăng (cỡ nhóm trùng)                    1 22888 0.8266    14.0358       -0.0136                  0.2055
+Số lần đăng (cỡ nhóm trùng)                    2 13318 0.8545    13.2609       -0.0049                  0.1865
+Số lần đăng (cỡ nhóm trùng)                  3–5  5292 0.8650    12.0416       -0.0062                  0.1684
+Số lần đăng (cỡ nhóm trùng)                 6–10  1256 0.8769    11.4564       -0.0094                  0.1542
+Số lần đăng (cỡ nhóm trùng)                 ≥ 11   433 0.8980    10.3409       -0.0198                  0.1365
+                 Tháng đăng              01/2026  2930 0.8451    13.4519       -0.0112                  0.1970
+                 Tháng đăng              02/2026  2581 0.8514    13.6822       -0.0130                  0.1921
+                 Tháng đăng              03/2026  6034 0.8535    13.2181       -0.0118                  0.1872
+                 Tháng đăng              06/2025  3932 0.7876    13.6565       -0.0052                  0.2000
+                 Tháng đăng              07/2025  5635 0.8278    13.7666       -0.0135                  0.1982
+                 Tháng đăng              08/2025  5229 0.8336    13.5615       -0.0099                  0.1932
+                 Tháng đăng              09/2025  4559 0.8368    13.4622       -0.0092                  0.1944
+                 Tháng đăng              10/2025  4389 0.8606    13.6198       -0.0090                  0.1939
+                 Tháng đăng              11/2025  3833 0.8404    12.8040       -0.0136                  0.1909
+                 Tháng đăng              12/2025  4065 0.8548    12.5639       -0.0024                  0.1836
+             Cờ gia_m2_bien                   có    31 0.5284   198.2055        0.4204                  2.3099
+             Cờ gia_m2_bien                không 43156 0.8466    13.3744       -0.0102                  0.1914
+             Cờ nhieu_so_m2                   có  3836 0.8598    15.1772        0.0065                  0.2247
+             Cờ nhieu_so_m2                không 39351 0.8382    13.2294       -0.0115                  0.1898
+         Cờ nghi_duong_rong                   có   261 0.5652    20.5277       -0.0708                  0.2969
+         Cờ nghi_duong_rong                không 42926 0.8424    13.3391       -0.0096                  0.1923
+    Cờ mat_tien_goc_sau_lt3                   có    34 0.2403    20.0759       -0.3440                  0.4889
+    Cờ mat_tien_goc_sau_lt3                không 43153 0.8418    13.3797       -0.0097                  0.1927
+
+C2: đã ghi W2/audit/p1_loi_lon_doc.txt (30 + 10 tin; trùng giữa hai mẫu: 0)
+C2 tổng hợp nguyên nhân (nhãn LLM đọc tay):
+                            mau            nguyen_nhan  so_tin  doan_cao
+          30 tin sai nhiều nhất lỗi nhập giá/diện tích      18        13
+          30 tin sai nhiều nhất        thiếu đặc trưng       5         4
+          30 tin sai nhiều nhất               không rõ       3         3
+          30 tin sai nhiều nhất               nhiều lô       2         1
+          30 tin sai nhiều nhất                  dự án       1         1
+          30 tin sai nhiều nhất             vị trí sai       1         1
+10 tin Shophouse sai nhiều nhất                  dự án       9         6
+10 tin Shophouse sai nhiều nhất             vị trí sai       1         0
+
+=== C3. Bản đồ sai số: 1,925 đơn vị mức đường × phường có tin; vẽ 1,199 đơn vị có ≥ 5 tin (35,484 tin) ===
+Moran's I (8 láng giềng) = 0.010, p hoán vị = 0.268 (999 lần); I kỳ vọng khi ngẫu nhiên ≈ -0.0008
+Sai số TB theo đơn vị: phân vị 5% -0.191, 95% +0.196; |TB| > 0,2: 110 đơn vị
+Phường đoán thấp nhiều nhất (TB ln, n):
+                     sai_so_tb_ln     n
+quan     phuong                        
+Hòa Vang Hòa Nhơn          -0.120    66
+Sơn Trà  Mân Thái          -0.059  1167
+         Thọ Quang         -0.057  1232
+Hải Châu Phước Ninh        -0.049   373
+Hòa Vang Hòa Tiến          -0.048   232
+         Hòa Phong         -0.046    90
+Phường đoán cao nhiều nhất:
+                         sai_so_tb_ln    n
+quan       phuong                         
+Thanh Khê  Xuân Hà              0.050  381
+Cẩm Lệ     Hòa Thọ Tây          0.060  104
+Hòa Vang   Hòa Khương           0.087  200
+Liên Chiểu Hòa Hiệp Bắc         0.092  185
+Hòa Vang   Hòa Bắc              0.109   42
+           Hòa Phú              0.224   74
+
+=== C4. Độ quan trọng, v6, top 20 theo gain ===
+                                                                    nhan  gain_pct  shap_tb_tuyet_doi  shap_pct
+te_phuong                               Mức giá phường (tính trong fold)   32.4170             0.1453   11.5431
+kc_trung_tam_m_min  Khoảng cách tới trung tâm (điểm gần nhất của đơn vị)   13.0672             0.1388   11.0268
+te_unit                                 Mức giá đơn vị (tính trong fold)    5.0608             0.0248    1.9730
+n_du_lich_500m                               Số điểm du lịch trong 500 m    4.6820             0.0706    5.6130
+ln_road                                                 ln độ rộng đường    4.3458             0.0741    5.8866
+floor_count                                                      Số tầng    4.1034             0.0570    4.5291
+ln_area                                                     ln diện tích    3.4675             0.0512    4.0710
+kc_trung_tam_m                                 Khoảng cách tới trung tâm    3.2973             0.0486    3.8654
+te_quan                                   Mức giá quận (tính trong fold)    3.0121             0.0097    0.7738
+co_kiet                                                    Cờ: kiệt, hẻm    2.2068             0.0441    3.5008
+thang_idx                                                     Tháng đăng    2.0155             0.0797    6.3347
+mt_tren_can_dt                                     Mặt tiền / √diện tích    1.7940             0.0348    2.7612
+n_du_lich_1000m                             Số điểm du lịch trong 1000 m    1.4248             0.0255    2.0295
+kc_bien_m                                           Khoảng cách tới biển    1.2636             0.0138    1.0947
+n_giai_tri_1000m                           Số điểm giải trí trong 1000 m    0.9057             0.0156    1.2409
+cap_duong                                                Cấp đường (OSM)    0.7843             0.0256    2.0359
+kc_bien_m_min            Khoảng cách tới biển (điểm gần nhất của đơn vị)    0.7281             0.0146    1.1590
+co_mat_tien                                             Cờ: nhà mặt tiền    0.6586             0.0256    2.0325
+dai_duong_250m_km                       Tổng chiều dài đường trong 250 m    0.5991             0.0077    0.6130
+mat_do_dan_so                                       Mật độ dân số phường    0.5977             0.0049    0.3933
+Thứ hạng SHAP top 10: Mức giá phường (tính trong fold); Khoảng cách tới trung tâm (điểm gần nhất của đơn vị); Tháng đăng; ln độ rộng đường; Số điểm du lịch trong 500 m; Số tầng; ln diện tích; Khoảng cách tới trung tâm; Cờ: kiệt, hẻm; Mặt tiền / √diện tích
+
+=== C5. Phép thử mô tả (s42; ΔR² so với bậc gốc, KTC 95%) ===
+v6: bỏ khỏi tập học tin có cờ      gia_m2_bien              R² 0.8410 ΔR² +0.0000 [-0.0011; +0.0013]
+v6: bỏ khỏi tập học tin có cờ      nhieu_so_m2              R² 0.8402 ΔR² -0.0008 [-0.0022; +0.0007]
+v6: bỏ khỏi tập học tin có cờ      nghi_duong_rong          R² 0.8415 ΔR² +0.0005 [-0.0003; +0.0015]
+v6: bỏ khỏi tập học tin có cờ      mat_tien_goc_sau_lt3     R² 0.8416 ΔR² +0.0006 [-0.0004; +0.0017]
+v4: bỏ một nhóm OSM                khoang_cach              R² 0.8330 ΔR² -0.0026 [-0.0055; -0.0001]
+v4: bỏ một nhóm OSM                tien_ich                 R² 0.8296 ΔR² -0.0060 [-0.0104; -0.0023]
+v4: bỏ một nhóm OSM                cong_trinh               R² 0.8350 ΔR² -0.0006 [-0.0029; +0.0011]
+v4: bỏ một nhóm OSM                su_dung_dat              R² 0.8347 ΔR² -0.0009 [-0.0023; +0.0004]
+v4: bỏ một nhóm OSM                duong                    R² 0.8307 ΔR² -0.0049 [-0.0074; -0.0026]
+v4: bỏ một nhóm OSM                phuong                   R² 0.8340 ΔR² -0.0017 [-0.0041; -0.0000]
+Xong

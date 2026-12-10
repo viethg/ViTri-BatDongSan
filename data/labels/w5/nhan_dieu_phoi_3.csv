@@ -1,0 +1,51 @@
+﻿stt,id,tang_so,tang_nhom,view,can_goc,loai_can,noi_that,so_hong,nguoi_dang,uu_dai,chiet_khau_pct,loai_hinh,tinh_trang,nam_ban_giao,ghi_chu
+101,v992825,12,khong_ro,khong_ro,co,thuong,day_du,khong_ro,khong_ro,khong,,thuong_mai,da_ban_giao,,"S5.02 là mã tòa; ""2 view"" không nêu đối tượng; không rõ người đăng; tình trạng suy từ ""dọn vào ở ngay"""
+102,v2292523,,khong_ro,khong_ro,khong_ro,,khong_ro,khong_ro,chu_dau_tu,khong,,thuong_mai,dang_xay,2026,NHIEU_CAN quỹ căn 3PN; bàn giao quý IV 2026
+103,v3064338,,cao,mat_nuoc,co,thuong,day_du,co_so,ban_lai,khong,,thuong_mai,khong_ro,,"view sông + thành phố, lấy sông; ""góc""; chỉ hỗ trợ vay ngân hàng, không tính ưu đãi"
+104,v95346,,trung,mat_nuoc,co,thuong,co_ban,khong_ro,chu_dau_tu,khong,,condotel_50nam,da_ban_giao,,"officetel; view sông + PMH; ""5% khi có sổ hồng"" gợi ý chưa có sổ nhưng không nói rõ"
+105,v2918434,,cao,noi_khu,khong_ro,thuong,day_du,khong_ro,khong_ro,khong,,thuong_mai,khong_ro,,"view hồ bơi → nội khu; pháp lý ""HĐMB/Sổ hồng"" mập mờ; ""lãi suất ưu đãi"" là lãi ngân hàng, không tính ưu đãi"
+106,v2103259,,khong_ro,khong_ro,co,thuong,khong_ro,co_so,ban_lai,khong,,thuong_mai,khong_ro,,"""thương lượng chính chủ"""
+107,v3144793,,khong_ro,khong_ro,khong_ro,,khong_ro,khong_ro,khong_ro,co,,thuong_mai,khong_ro,,"NHIEU_CAN danh sách môi giới, mỗi căn khác nhau; ưu đãi = tặng xe"
+108,v1769280,33,khong_ro,cong_vien,khong_ro,penthouse,co_ban,khong_ro,chu_dau_tu,co,,thuong_mai,khong_ro,,"penthouse thật (C.33.03); view công viên 36ha + sông, lấy công viên (công viên của đại đô thị, ngoài phân khu); nội thất = tiêu chuẩn bàn giao CĐT → cơ bản (QU11); hỗ trợ vay không lãi không gốc"
+109,v3105563,,khong_ro,khong_ro,khong_ro,,khong_ro,khong_ro,khong_ro,co,23.5,thuong_mai,khong_ro,,"NHIEU_CAN bảng giá nhiều dự án; ""sổ hồng lâu dài"" → không rõ; vừa chính sách CĐT vừa căn chuyển nhượng → người đăng không rõ; CK lên đến 23,5%"
+110,v3394383,,khong_ro,khong_ro,khong_ro,studio,khong_ro,khong_ro,khong_ro,khong,,thuong_mai,khong_ro,,"""view đẹp"" không đối tượng; nội thất chỉ liệt kê, không nói mức"
+111,v3114271,,khong_ro,khong_ro,khong_ro,thuong,co_ban,khong_ro,khong_ro,khong,,thuong_mai,khong_ro,,"""view thoáng""; pháp lý đầy đủ không nói sổ"
+112,v104882,,khong_ro,mat_nuoc,co,thuong,co_ban,khong_ro,chu_dau_tu,co,19,thuong_mai,khong_ro,,"view hồ ở tiêu đề nêu trước (mô tả: công viên & hồ); ""sổ đỏ lâu dài"" khi chưa nhận nhà → không rõ (QU3); ""bàn giao nội thất cao cấp"" → cơ bản (QU11); CK lên đến 19%"
+113,v3238815,,trung,khong_ro,khong_ro,thuong,co_ban,khong_ro,ban_lai,khong,,thuong_mai,khong_ro,,"1 ngủ cộng; đã thanh toán 95%, không nói HĐMB hay sổ"
+114,v3266121,9,khong_ro,noi_khu,khong_ro,thuong,khong_ro,khong_ro,chu_dau_tu,co,,thuong_mai,da_ban_giao,,"view công viên nội khu → nội khu (QU12); ưu đãi chung chung do bên bán đưa (""chính sách ưu đãi""); ""nhận nhà ở ngay"" → đã bàn giao"
+115,v608209,,trung,mat_nuoc,khong_ro,studio,cao_cap,hdmb,khong_ro,khong,,condotel_50nam,khong_ro,,"tầng 16–20 (khoảng) để trống tầng số; ""HĐMB 50 năm"" → condotel_50nam (QU14); chỉ ""cần bán nhanh"" → người đăng không rõ (QU13)"
+116,v875695,,khong_ro,khong_ro,khong_ro,thuong,co_ban,khong_ro,chu_dau_tu,khong,,thuong_mai,dang_xay,2025,"""nội thất gắn tường nhập khẩu"" → coi như liền tường → cơ bản; ""sổ lâu dài"" → không rõ; dự kiến giao cuối 2025–đầu 2026"
+117,v2734074,,khong_ro,khong_ro,khong_ro,thuong,day_du,co_so,ban_lai,khong,,thuong_mai,khong_ro,,"""LH chủ nhà""; ""view đẹp"" không đối tượng"
+118,v1218581,,khong_ro,khong_ro,khong_ro,,khong_ro,khong_ro,ban_lai,co,,thuong_mai,khong_ro,,"NHIEU_CAN quỹ căn BQL, ""làm việc chính chủ"" thắng ""quỹ căn""; ưu đãi chung chung cho khách đặt cọc; 30T là tên tòa"
+119,v314914,,cao,mat_nuoc,khong_ro,thuong,khong_ro,khong_ro,chu_dau_tu,co,17.3,thuong_mai,khong_ro,,"view sông ở tiêu đề (mô tả thêm công viên nội khu); CK lên đến 17,3%; giỏ hàng CĐT"
+120,v561643,,khong_ro,khong_ro,khong_ro,thuong,day_du,co_so,ban_lai,khong,,thuong_mai,khong_ro,,"""sổ đỏ lâu dài, sẵn sàng giao dịch"" tin bán lại → coi là sổ đã có; tòa 30 tầng không phải tầng căn"
+121,v3236170,,khong_ro,mat_nuoc,khong_ro,thuong,co_ban,khong_ro,ban_lai,khong,,thuong_mai,da_ban_giao,,"có hợp đồng thuê sẵn; ""gia lộc"" là thương lượng, không tính ưu đãi"
+122,v2956529,,khong_ro,khong_ro,khong_ro,thuong,day_du,co_so,ban_lai,khong,,thuong_mai,khong_ro,,"""LH chủ nhà""; ""view đẹp"" không đối tượng"
+123,v2847743,,khong_ro,khong_ro,khong_ro,thuong,day_du,co_so,ban_lai,khong,,thuong_mai,khong_ro,,chuyển nhượng
+124,v837375,,khong_ro,khong_ro,khong_ro,,khong_ro,khong_ro,ban_lai,khong,,thuong_mai,khong_ro,,NHIEU_CAN 6 căn chuyển nhượng; tầng/view/nội thất/sổ theo từng căn → không rõ
+125,v3287591,,cao,noi_khu,khong_ro,thuong,co_ban,hdmb,chu_dau_tu,co,11,thuong_mai,khong_ro,,"view nội khu nêu trước (còn công viên, sông); CK 11% ở tiêu đề, mô tả 10%; nội thất = bàn giao CĐT (tủ bếp, máy lạnh) → cơ bản (QU11); có tặng gói nội thất"
+126,v886264,,khong_ro,khong_ro,khong_ro,,khong_ro,khong_ro,chu_dau_tu,co,3,thuong_mai,dang_xay,2027,NHIEU_CAN tin dự án nhiều diện tích; booking đợt 1; ân hạn nợ gốc; bàn giao quý III/2027
+127,v2430882,,khong_ro,khong_ro,khong_ro,thuong,khong_ro,khong_ro,khong_ro,khong,,thuong_mai,khong_ro,,"""nội thất mới 100%"" không nói mức đầy đủ; không rõ người đăng"
+128,v1180128,,khong_ro,khong_ro,khong_ro,thuong,co_ban,hdmb,chu_dau_tu,co,10,thuong_mai,khong_ro,,"tin dự án một loại căn 2PN (không coi là nhiều căn); ""nội thất bàn giao cao cấp"" → cơ bản (QU11); 15% ký HĐMB; CK lên tới 10%"
+129,v2187693,,khong_ro,khong_ro,khong_ro,thuong,co_ban,khong_ro,khong_ro,khong,,thuong_mai,khong_ro,,4PN vẫn là căn thường
+130,v212649,12,khong_ro,mat_nuoc,khong_ro,thuong,khong_ro,khong_ro,ban_lai,co,20,thuong_mai,khong_ro,,"mã 1201; ""nhượng lại suất ngoại giao"" nhưng nội dung là chính sách bán hàng CĐT"
+131,v3040484,,khong_ro,mat_nuoc,khong_ro,thuong,khong_ro,khong_ro,ban_lai,khong,,thuong_mai,khong_ro,,"""chuyển nhượng"" ở tiêu đề, nội dung không có chính sách CĐT → bán lại dù ghi ""PKD"""
+132,v623127,,khong_ro,khong_ro,co,thuong,khong_ro,co_so,chu_dau_tu,khong,,condotel_50nam,da_ban_giao,,"""căn hộ thương mại dịch vụ"" → condotel_50nam (QU14); đã có SHR; đã xây xong, nhận nhà ở ngay; lãi suất ưu đãi của ngân hàng không tính"
+133,v2285609,,khong_ro,khong_ro,khong_ro,thuong,day_du,khong_ro,ban_lai,khong,,thuong_mai,khong_ro,,"""chính chủ"" ở tiêu đề; pháp lý đầy đủ không nói sổ"
+134,v530985,,khong_ro,khong_ro,khong_ro,thuong,co_ban,co_so,ban_lai,khong,,thuong_mai,khong_ro,,"""miễn trung gian, môi giới"" + ""sổ chính chủ"" → coi là chủ bán (không có đúng cụm trong QU13); ""tầng đẹp"""
+135,v1715909,,khong_ro,khong_ro,khong_ro,,khong_ro,khong_ro,ban_lai,khong,,thuong_mai,da_ban_giao,,NHIEU_CAN 2 căn ở tiêu đề + rổ hàng; cư dân đã về ở → đã bàn giao; môi giới thương lượng với chủ nhà
+136,v678507,,khong_ro,khong_ro,khong_ro,,khong_ro,khong_ro,ban_lai,khong,,thuong_mai,khong_ro,,"NHIEU_CAN chính chủ gửi bán 2 căn, hai giá khác nhau"
+137,v3468986,,khong_ro,mat_nuoc,co,duplex,khong_ro,hdmb,chu_dau_tu,co,26,thuong_mai,khong_ro,,"view sông + thành phố; nhiều mức CK 4/8/10/26%, ghi mức cao nhất; có quà tặng"
+138,v742955,,khong_ro,khong_ro,khong_ro,thuong,co_ban,khong_ro,ban_lai,khong,,thuong_mai,khong_ro,,"""sang nhượng""; nhà trống không đủ để ghi đã bàn giao; lãi suất ưu đãi của ngân hàng không tính"
+139,v3190049,1,khong_ro,khong_ro,khong_ro,thuong,khong_ro,co_so,khong_ro,khong,,thuong_mai,da_ban_giao,,"LAU ""lầu 1"" ghi đúng 1 (QU9); đang cho thuê; ""bớt lộc"" không tính ưu đãi"
+140,v2135494,,khong_ro,mat_nuoc,khong_ro,thuong,khong_ro,co_so,khong_ro,khong,,thuong_mai,khong_ro,,"view hồ công viên → mặt nước; nội thất chỉ điều hòa, tủ bếp, nóng lạnh; chỉ ""cần bán"" → người đăng không rõ (QU13); ""gia lộc"" không tính"
+141,v1399915,,cao,thanh_pho,khong_ro,thuong,co_ban,hdmb,chu_dau_tu,co,,thuong_mai,dang_xay,2025,"chính sách CĐT thắng tiêu đề ""chủ bán gấp"" (QU6); view Landmark + sông; nội thất = bàn giao CĐT → cơ bản (QU11); có voucher, HTLS"
+142,v106985,,khong_ro,khong_ro,khong_ro,thuong,cao_cap,co_so,khong_ro,khong,,thuong_mai,da_ban_giao,,"""full nội thất cao cấp""; ""xách vali vào ở""; ""view thoáng"""
+143,v2179873,27,khong_ro,khong_ro,khong_ro,thuong,day_du,khong_ro,khong_ro,khong,,thuong_mai,khong_ro,,"chỉ ""em cần bán"" → người đăng không rõ (QU13)"
+144,v1844741,,trung,khong_ro,co,thuong,day_du,co_so,khong_ro,khong,,thuong_mai,da_ban_giao,,đang cho thuê; ảnh minh họa căn khác; người đăng là tư vấn
+145,v1348754,,khong_ro,khong_ro,khong_ro,thuong,day_du,co_so,khong_ro,khong,,thuong_mai,da_ban_giao,,"""dọn vào ở ngay""; người đăng nhận ký gửi"
+146,v2084100,18,khong_ro,mat_nuoc,khong_ro,thuong,day_du,co_so,ban_lai,khong,,thuong_mai,da_ban_giao,,"view hồ công viên; chủ nhà đổi căn; ""khách chỉ về ở"""
+147,v2930243,,trung,mat_nuoc,khong_ro,thuong,day_du,khong_ro,ban_lai,khong,,thuong_mai,khong_ro,,chính chủ cần bán gấp; pháp lý đầy đủ không nói sổ
+148,v2306075,,khong_ro,khong_ro,khong_ro,thuong,day_du,khong_ro,khong_ro,khong,,thuong_mai,khong_ro,,pháp lý đầy đủ không nói sổ
+149,v3026556,,khong_ro,khong_ro,khong_ro,thuong,day_du,khong_ro,khong_ro,khong,,thuong_mai,khong_ro,,"S2.06 là mã tòa; ""tầng đẹp"", ""view thoáng"""
+150,v3272381,,trung,noi_khu,khong_ro,thuong,khong_ro,hdmb,ban_lai,khong,,condotel_50nam,khong_ro,,"officetel; sang nhượng; ""bớt lộc"" không tính"

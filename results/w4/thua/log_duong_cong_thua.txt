@@ -1,0 +1,212 @@
+===== 2026-11-25 17:06 | commit d1c413fa30714e4d84865b9289a64ba8c2827277 | 2,973 nhóm đơn vị ở phần CV =====
+Kiểm mức 100%, L0: lệch lớn nhất so với OOF 2a 0.00e+00
+Kiểm mức 100%, K1: lệch lớn nhất so với OOF 2a 0.00e+00
+
+seed rút 42, mức 50%: 1,487 nhóm; tin học mỗi fold 15,712–17,014; phường có tin học 46–47/47; tin kiểm tra ở phường không còn tin học: 14
+  L0: R² 0.4167 (3 giây)
+  K1: R² 0.7694 (7 giây)
+  K2: R² 0.8068 (6 giây)
+  K3: R² 0.8101 (15 giây)
+  K4: R² 0.7884 (11 giây)
+  K5: R² 0.8141 (12 giây)
+
+seed rút 42, mức 25%: 744 nhóm; tin học mỗi fold 7,810–9,036; phường có tin học 44–46/47; tin kiểm tra ở phường không còn tin học: 154
+  L0: R² 0.3530 (3 giây)
+  K1: R² 0.7496 (5 giây)
+  K2: R² 0.7875 (4 giây)
+  K3: R² 0.7901 (7 giây)
+  K4: R² 0.7699 (9 giây)
+  K5: R² 0.7935 (12 giây)
+
+seed rút 42, mức 10%: 298 nhóm; tin học mỗi fold 3,178–4,377; phường có tin học 37–41/47; tin kiểm tra ở phường không còn tin học: 1,367
+  L0: R² 0.2945 (3 giây)
+  K1: R² 0.6874 (4 giây)
+  K2: R² 0.7326 (3 giây)
+  K3: R² 0.7501 (4 giây)
+  K4: R² 0.7058 (5 giây)
+  K5: R² 0.7572 (6 giây)
+
+seed rút 42, mức 5%: 149 nhóm; tin học mỗi fold 1,873–2,992; phường có tin học 36–40/47; tin kiểm tra ở phường không còn tin học: 2,075
+  L0: R² 0.2395 (3 giây)
+  K1: R² 0.6168 (5 giây)
+  K2: R² 0.6976 (3 giây)
+  K3: R² 0.6843 (4 giây)
+  K4: R² 0.6332 (5 giây)
+  K5: R² 0.6931 (7 giây)
+
+seed rút 42, mức 2%: 60 nhóm; tin học mỗi fold 915–1,869; phường có tin học 25–30/47; tin kiểm tra ở phường không còn tin học: 8,012
+  L0: R² 0.1197 (3 giây)
+  K1: R² 0.4182 (4 giây)
+  K2: R² 0.6489 (3 giây)
+  K3: R² 0.5885 (3 giây)
+  K4: R² 0.5344 (4 giây)
+  K5: R² 0.6196 (5 giây)
+
+seed rút 43, mức 50%: 1,487 nhóm; tin học mỗi fold 16,006–17,151; phường có tin học 45–46/47; tin kiểm tra ở phường không còn tin học: 237
+  L0: R² 0.4211 (6 giây)
+  K1: R² 0.7716 (7 giây)
+  K2: R² 0.8077 (6 giây)
+  K3: R² 0.8127 (12 giây)
+  K4: R² 0.8003 (11 giây)
+  K5: R² 0.8173 (15 giây)
+
+seed rút 43, mức 25%: 744 nhóm; tin học mỗi fold 7,546–8,638; phường có tin học 42–45/47; tin kiểm tra ở phường không còn tin học: 453
+  L0: R² 0.3825 (7 giây)
+  K1: R² 0.7439 (6 giây)
+  K2: R² 0.7822 (5 giây)
+  K3: R² 0.7775 (7 giây)
+  K4: R² 0.7652 (6 giây)
+  K5: R² 0.7907 (9 giây)
+
+seed rút 43, mức 10%: 298 nhóm; tin học mỗi fold 2,810–3,685; phường có tin học 39–42/47; tin kiểm tra ở phường không còn tin học: 952
+  L0: R² 0.3202 (2 giây)
+  K1: R² 0.6995 (4 giây)
+  K2: R² 0.7365 (3 giây)
+  K3: R² 0.7403 (5 giây)
+  K4: R² 0.6908 (5 giây)
+  K5: R² 0.7279 (7 giây)
+
+seed rút 43, mức 5%: 149 nhóm; tin học mỗi fold 1,196–1,526; phường có tin học 34–35/47; tin kiểm tra ở phường không còn tin học: 3,828
+  L0: R² 0.2032 (3 giây)
+  K1: R² 0.5807 (3 giây)
+  K2: R² 0.6289 (3 giây)
+  K3: R² 0.6819 (4 giây)
+  K4: R² 0.6013 (4 giây)
+  K5: R² 0.6824 (6 giây)
+
+seed rút 43, mức 2%: 60 nhóm; tin học mỗi fold 388–576; phường có tin học 21–24/47; tin kiểm tra ở phường không còn tin học: 9,550
+  L0: R² -0.0133 (1 giây)
+  K1: R² 0.4241 (2 giây)
+  K2: R² 0.4896 (1 giây)
+  K3: R² 0.6020 (2 giây)
+  K4: R² 0.4031 (2 giây)
+  K5: R² 0.6042 (2 giây)
+
+seed rút 44, mức 50%: 1,487 nhóm; tin học mỗi fold 16,403–18,149; phường có tin học 46–47/47; tin kiểm tra ở phường không còn tin học: 82
+  L0: R² 0.4268 (6 giây)
+  K1: R² 0.7660 (9 giây)
+  K2: R² 0.8044 (6 giây)
+  K3: R² 0.8137 (10 giây)
+  K4: R² 0.7873 (12 giây)
+  K5: R² 0.8194 (13 giây)
+
+seed rút 44, mức 25%: 744 nhóm; tin học mỗi fold 7,987–9,762; phường có tin học 45–47/47; tin kiểm tra ở phường không còn tin học: 466
+  L0: R² 0.3798 (5 giây)
+  K1: R² 0.7553 (9 giây)
+  K2: R² 0.7912 (7 giây)
+  K3: R² 0.7929 (11 giây)
+  K4: R² 0.7592 (12 giây)
+  K5: R² 0.7995 (18 giây)
+
+seed rút 44, mức 10%: 298 nhóm; tin học mỗi fold 3,227–3,964; phường có tin học 39–42/47; tin kiểm tra ở phường không còn tin học: 1,379
+  L0: R² 0.3103 (6 giây)
+  K1: R² 0.7025 (7 giây)
+  K2: R² 0.7446 (6 giây)
+  K3: R² 0.7431 (8 giây)
+  K4: R² 0.6881 (9 giây)
+  K5: R² 0.7377 (12 giây)
+
+seed rút 44, mức 5%: 149 nhóm; tin học mỗi fold 1,756–2,496; phường có tin học 33–37/47; tin kiểm tra ở phường không còn tin học: 2,406
+  L0: R² 0.2051 (5 giây)
+  K1: R² 0.6215 (6 giây)
+  K2: R² 0.6869 (5 giây)
+  K3: R² 0.7012 (7 giây)
+  K4: R² 0.6164 (7 giây)
+  K5: R² 0.7001 (5 giây)
+
+seed rút 44, mức 2%: 60 nhóm; tin học mỗi fold 456–920; phường có tin học 25–27/47; tin kiểm tra ở phường không còn tin học: 8,857
+  L0: R² 0.1802 (2 giây)
+  K1: R² 0.4500 (2 giây)
+  K2: R² 0.6092 (1 giây)
+  K3: R² 0.6482 (2 giây)
+  K4: R² 0.5563 (2 giây)
+  K5: R² 0.6384 (2 giây)
+
+Cấu hình nhỏ (num_leaves 7, min_child_samples 50), seed rút 42, mức 2%:
+  L0: R² 0.1405
+  K1: R² 0.3959
+  K2: R² 0.6644
+  K3: R² 0.6307
+  K4: R² 0.5772
+  K5: R² 0.6333
+
+Cột của w4_2a.csv: ['kich_ban', 'ma', 'dang', 'R2_L0', 'R2', 'dR2', 'lo', 'hi', 'dMAE', 'dMAE_lo', 'dMAE_hi', 'ti_le_tren_K5', 'ket_luan']
+Kiểm KTC 100% K1 − L0: [+0.3220; +0.3652] (so với AC4 của results_summary)
+Kiểm KTC 100% K2 − L0: [+0.3570; +0.3980] (so với AC4 của results_summary)
+Kiểm KTC 100% K3 − L0: [+0.3602; +0.4071] (so với AC4 của results_summary)
+Kiểm KTC 100% K4 − L0: [+0.3527; +0.3944] (so với AC4 của results_summary)
+Kiểm KTC 100% K5 − L0: [+0.3684; +0.4118] (so với AC4 của results_summary)
+
+=== 35 phép phân tích (seed rút 42, PARAMS_V4) ===
+  (  i) K1 − L0 @ 50%                      ΔR² +0.3527 [+0.3317; +0.3777] → có đóng góp
+  (  i) K2 − L0 @ 50%                      ΔR² +0.3901 [+0.3677; +0.4150] → có đóng góp
+  (  i) K3 − L0 @ 50%                      ΔR² +0.3935 [+0.3683; +0.4207] → có đóng góp
+  (  i) K4 − L0 @ 50%                      ΔR² +0.3717 [+0.3310; +0.4054] → có đóng góp
+  (  i) K5 − L0 @ 50%                      ΔR² +0.3974 [+0.3729; +0.4237] → có đóng góp
+  (  i) K1 − L0 @ 25%                      ΔR² +0.3966 [+0.3716; +0.4246] → có đóng góp
+  (  i) K2 − L0 @ 25%                      ΔR² +0.4345 [+0.4075; +0.4671] → có đóng góp
+  (  i) K3 − L0 @ 25%                      ΔR² +0.4371 [+0.4091; +0.4682] → có đóng góp
+  (  i) K4 − L0 @ 25%                      ΔR² +0.4169 [+0.3743; +0.4571] → có đóng góp
+  (  i) K5 − L0 @ 25%                      ΔR² +0.4405 [+0.4135; +0.4704] → có đóng góp
+  (  i) K1 − L0 @ 10%                      ΔR² +0.3929 [+0.3615; +0.4266] → có đóng góp
+  (  i) K2 − L0 @ 10%                      ΔR² +0.4381 [+0.4073; +0.4728] → có đóng góp
+  (  i) K3 − L0 @ 10%                      ΔR² +0.4556 [+0.4217; +0.4908] → có đóng góp
+  (  i) K4 − L0 @ 10%                      ΔR² +0.4114 [+0.3688; +0.4527] → có đóng góp
+  (  i) K5 − L0 @ 10%                      ΔR² +0.4627 [+0.4324; +0.4965] → có đóng góp
+  (  i) K1 − L0 @ 5%                       ΔR² +0.3772 [+0.3481; +0.4113] → có đóng góp
+  (  i) K2 − L0 @ 5%                       ΔR² +0.4580 [+0.4236; +0.4984] → có đóng góp
+  (  i) K3 − L0 @ 5%                       ΔR² +0.4448 [+0.4049; +0.4854] → có đóng góp
+  (  i) K4 − L0 @ 5%                       ΔR² +0.3937 [+0.3496; +0.4377] → có đóng góp
+  (  i) K5 − L0 @ 5%                       ΔR² +0.4536 [+0.4213; +0.4894] → có đóng góp
+  (  i) K1 − L0 @ 2%                       ΔR² +0.2986 [+0.2378; +0.3625] → có đóng góp
+  (  i) K2 − L0 @ 2%                       ΔR² +0.5293 [+0.4776; +0.5906] → có đóng góp
+  (  i) K3 − L0 @ 2%                       ΔR² +0.4688 [+0.4153; +0.5271] → có đóng góp
+  (  i) K4 − L0 @ 2%                       ΔR² +0.4147 [+0.2979; +0.5002] → có đóng góp
+  (  i) K5 − L0 @ 2%                       ΔR² +0.4999 [+0.4498; +0.5557] → có đóng góp
+  ( ii) K5 − K1 @ 100%                     ΔR² +0.0460 [+0.0363; +0.0566] → có đóng góp
+  ( ii) K5 − K1 @ 50%                      ΔR² +0.0447 [+0.0322; +0.0588] → có đóng góp
+  ( ii) K5 − K1 @ 25%                      ΔR² +0.0439 [+0.0334; +0.0557] → có đóng góp
+  ( ii) K5 − K1 @ 10%                      ΔR² +0.0698 [+0.0518; +0.0905] → có đóng góp
+  ( ii) K5 − K1 @ 5%                       ΔR² +0.0764 [+0.0546; +0.1001] → có đóng góp
+  ( ii) K5 − K1 @ 2%                       ΔR² +0.2013 [+0.1520; +0.2480] → có đóng góp
+  (iii) [K2 − L0] @ 2% − @ 100%            ΔR² +0.1527 [+0.1001; +0.2118] → lớn hơn khi thưa
+  (iii) [K3 − L0] @ 2% − @ 100%            ΔR² +0.0854 [+0.0240; +0.1429] → lớn hơn khi thưa
+  (iii) [K4 − L0] @ 2% − @ 100%            ΔR² +0.0420 [-0.0637; +0.1213] → không phân biệt được
+  (iii) [K5 − K1] @ 2% − @ 100%            ΔR² +0.1554 [+0.1054; +0.2038] → lớn hơn khi thưa
+
+=== Độ nhạy (điểm ước lượng) ===
+loai           seed 42  seed 43  seed 44  cấu hình nhỏ
+phep                                                  
+K1 − L0 @ 50%  +0.3527  +0.3505  +0.3392           NaN
+K2 − L0 @ 50%  +0.3901  +0.3866  +0.3776           NaN
+K3 − L0 @ 50%  +0.3935  +0.3916  +0.3869           NaN
+K4 − L0 @ 50%  +0.3717  +0.3792  +0.3605           NaN
+K5 − L0 @ 50%  +0.3974  +0.3962  +0.3927           NaN
+K5 − K1 @ 50%  +0.0447  +0.0457  +0.0534           NaN
+K1 − L0 @ 25%  +0.3966  +0.3614  +0.3755           NaN
+K2 − L0 @ 25%  +0.4345  +0.3997  +0.4113           NaN
+K3 − L0 @ 25%  +0.4371  +0.3950  +0.4131           NaN
+K4 − L0 @ 25%  +0.4169  +0.3827  +0.3794           NaN
+K5 − L0 @ 25%  +0.4405  +0.4082  +0.4197           NaN
+K5 − K1 @ 25%  +0.0439  +0.0468  +0.0442           NaN
+K1 − L0 @ 10%  +0.3929  +0.3794  +0.3923           NaN
+K2 − L0 @ 10%  +0.4381  +0.4163  +0.4343           NaN
+K3 − L0 @ 10%  +0.4556  +0.4201  +0.4328           NaN
+K4 − L0 @ 10%  +0.4114  +0.3707  +0.3778           NaN
+K5 − L0 @ 10%  +0.4627  +0.4077  +0.4275           NaN
+K5 − K1 @ 10%  +0.0698  +0.0284  +0.0352           NaN
+K1 − L0 @ 5%   +0.3772  +0.3775  +0.4164           NaN
+K2 − L0 @ 5%   +0.4580  +0.4257  +0.4818           NaN
+K3 − L0 @ 5%   +0.4448  +0.4788  +0.4961           NaN
+K4 − L0 @ 5%   +0.3937  +0.3981  +0.4113           NaN
+K5 − L0 @ 5%   +0.4536  +0.4792  +0.4950           NaN
+K5 − K1 @ 5%   +0.0764  +0.1016  +0.0786           NaN
+K1 − L0 @ 2%   +0.2986  +0.4373  +0.2698       +0.2554
+K2 − L0 @ 2%   +0.5293  +0.5029  +0.4290       +0.5239
+K3 − L0 @ 2%   +0.4688  +0.6153  +0.4679       +0.4902
+K4 − L0 @ 2%   +0.4147  +0.4164  +0.3761       +0.4367
+K5 − L0 @ 2%   +0.4999  +0.6175  +0.4581       +0.4928
+K5 − K1 @ 2%   +0.2013  +0.1801  +0.1883       +0.2374
+Phép ở 2% đổi dấu giữa cấu hình chính và cấu hình nhỏ: không có
+
+Xong (9.4 phút). Hình: figures/fig_w6_thua_duong_cong.png

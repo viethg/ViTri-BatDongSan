@@ -1,0 +1,25 @@
+Đơn vị: cũ 3,962, mới 3,986, chung 3,959; chỉ cũ 3; chỉ mới 27
+Cột so sánh (không tính n_tin và tên đường đại diện, vốn phụ thuộc số tin): ['key', 'ward', 'osm_name', 'match', 'refk', 'ly_do', 'co_giap_ranh', 'dist_m', 'nguon', 'muc_vi_tri', 'chieu_dai_m', 'n_way', 'n_way_bo', 'chieu_dai_tho_m', 'so_cum']
+  key: khác 0
+  ward: khác 0
+  osm_name: khác 0
+  match: khác 0
+  refk: khác 0
+  ly_do: khác 0
+  co_giap_ranh: khác 0
+  dist_m: khác 0
+  nguon: khác 0
+  muc_vi_tri: khác 0
+  chieu_dai_m: khác 0
+  n_way: khác 0
+  n_way_bo: khác 0
+  chieu_dai_tho_m: khác 0
+  so_cum: khác 0
+Hình học: đơn vị có hình học cũ 2,463, mới 2,467, chung 2,463; hình học khác 0
+Điểm lấy mẫu: cũ 6,349 điểm / 2,463 đơn vị, mới 6,357 / 2,467; đơn vị chung 2,463; tập điểm khác 0
+Tin chung 50,389: unit_id khác 0
+Tin chung 50,389: muc_vi_tri khác 0
+Tin chung 50,389: ly_do khác 0
+Không có khác biệt nào trên các đơn vị chung.
+Đơn vị có hình học chỉ ở bản mới: 4: ['bach dang|Phước Ninh', 'bang lang 4|An Hải Nam', 'phuoc truong 4|An Hải Bắc', 'thanh vinh 11|Hòa Khánh Bắc']
+Điểm mới cần tính đặc trưng OSM/ảnh: 8 điểm thuộc đơn vị mới; cộng điểm của đơn vị có tập điểm khác: 0

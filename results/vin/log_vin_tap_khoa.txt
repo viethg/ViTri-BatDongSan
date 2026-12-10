@@ -1,0 +1,16 @@
+Tập khóa Vinhomes: 1,865 tin, 12 nhóm phân khu; học trên 9,549 tin phần CV rõ phân khu. md5 khớp; tập id khớp.
+  c1: tin tập khóa có te_dt trống 45.0%, te_pk trống 100.0%
+  c1: MdAPE 15.87% [9.21; 22.89] | MdPE -4.73% | PPE10 32.5% [19.3; 52.8] | PPE20 60.4% | MAE 21.90, MdAE 14.88 tr/m² | R² 0.0962 [-0.7769; 0.4892] | RMSE log 0.3411
+  c3: MdAPE 13.31% [9.86; 18.74] | MdPE -9.19% | PPE10 36.6% [24.0; 50.5] | PPE20 70.6% | MAE 19.97, MdAE 11.76 tr/m² | R² 0.0212 [-0.5595; 0.3928] | RMSE log 0.3550
+  c4: MdAPE 12.84% [9.18; 18.14] | MdPE -8.87% | PPE10 39.6% [26.5; 54.2] | PPE20 71.9% | MAE 18.82, MdAE 11.25 tr/m² | R² 0.1471 [-0.2850; 0.4219] | RMSE log 0.3314
+  c3 − c1 (mô tả): ΔR² -0.0750 [-0.8989; +0.7562]
+  c4 − c3 (mô tả): ΔR² +0.1259 [+0.0068; +0.3079]
+  Hà Nội (c3): n 1,307 | MdAPE 10.83% | PPE10 45.8% | R² 0.3631
+  Hồ Chí Minh (c3): n 558 | MdAPE 23.61% | PPE10 15.2% | R² -0.5957
+  G* c3 (tập khóa): giữa 0.5629 [0.0931; 1.7781] + trong 0.4159; phần giữa / tổng bình phương sai số 57.5%
+  Khoảng 90% CV cùng mẫu  : n 9,549 | độ phủ 90.0% [83.3; 95.0] | hụt dưới 5.0%, hụt trên 5.0% | độ rộng 64.0% giá đoán | Winkler 0.8791 | q -0.2621/+0.3435
+  Khoảng 90% CV chéo fold : n 9,549 | độ phủ 86.1% [76.0; 93.3] | hụt dưới 7.4%, hụt trên 6.5% | độ rộng 64.0% giá đoán | Winkler 0.9785 | q -0.2621/+0.3435
+  Khoảng 90% tập khóa     : n 1,865 | độ phủ 84.2% [64.5; 94.4] | hụt dưới 5.0%, hụt trên 10.8% | độ rộng 64.0% giá đoán | Winkler 1.7023 | q -0.2621/+0.3435
+  Khoảng 80% CV cùng mẫu  : n 9,549 | độ phủ 80.0% [69.8; 88.0] | hụt dưới 10.0%, hụt trên 10.0% | độ rộng 46.9% giá đoán | Winkler 0.6996 | q -0.1993/+0.2533
+  Khoảng 80% CV chéo fold : n 9,549 | độ phủ 74.9% [63.3; 85.4] | hụt dưới 12.9%, hụt trên 12.2% | độ rộng 45.7% giá đoán | Winkler 0.7712 | q -0.1993/+0.2533
+  Khoảng 80% tập khóa     : n 1,865 | độ phủ 75.6% [57.3; 87.6] | hụt dưới 7.2%, hụt trên 17.2% | độ rộng 46.9% giá đoán | Winkler 1.1615 | q -0.1993/+0.2533

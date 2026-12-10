@@ -1,0 +1,39 @@
+===== w5 kiểm chứng đợt 2 — phần kiem_chung (2026-12-05 10:59) =====
+  cấu hình results/w5/c2b_cau_hinh_dot2.json md5 d413f66cc8a7063dbb1a26b6db73059e (da_khoa = True); script md5 b441333dabe1fb84346ce2e2a2512786; do_dot2_lib md5 3063bbe6638aceeb81a9846480556a2c; do_dot1_lib md5 28cbad80ead53ba3002b0cb164517c27; bảng biến dự án md5 7516df1e0fb46ebce151e1346bbcbd2b
+  Mẫu: 61,974 tin phần kiem_chung có dự án; {'Hà Nội': 352, 'Hồ Chí Minh': 293} dự án; 536 khu
+  30 lượt cấp căn + giữa dự án (6 đặc tả); 2000 lần bootstrap theo khu, seed 42; 6 tiến trình
+  có phép so trong phường (P3 cấp tin): nạp thêm mọi tin của phần, kể cả tin không có dự án; nhóm FE = phường, bootstrap riêng theo nhom_chia
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\miniconda3\Lib\multiprocessing\pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\miniconda3\Lib\multiprocessing\pool.py", line 48, in mapstar
+    return list(map(*args))
+  File "C:\Users\ADMIN\Desktop\New folder\src/w5\do_dot2_lib.py", line 200, in lam_trong
+    R = chay_mo_hinh2(S, W, nb, msk, {b: them[b] for b in bien_ok}, bo=tuple(dt.get("bo", [])), ham_them=ham if set(them) <= set(bien_ok) else None)
+  File "C:\Users\ADMIN\Desktop\New folder\src/w5\do_dot2_lib.py", line 100, in chay_mo_hinh2
+    beta = L.fe_ols(y, X, g, W[b, msk], G)[0]; bt = beta[Xb.shape[1]:]
+           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\Desktop\New folder\src/w5\do_dot1_lib.py", line 76, in fe_ols
+    yt, Xt = y - my[g], X - MX[g]
+                        ~~^~~~~~~
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 10.4 MiB for an array with shape (61974, 22) and data type float64
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\Desktop\New folder\src\w5\c2b_kiem_chung_dot2.py", line 145, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\ADMIN\Desktop\New folder\src\w5\c2b_kiem_chung_dot2.py", line 88, in main
+    r_t = p.map(L2.lam_trong, jobs, chunksize=1); RG = r_g.get()
+  File "C:\Users\ADMIN\miniconda3\Lib\multiprocessing\pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\ADMIN\miniconda3\Lib\multiprocessing\pool.py", line 774, in get
+    raise self._value
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 10.4 MiB for an array with shape (61974, 22) and data type float64
+exit 1 ket thuc Sat Dec  5 11:22:47 SEAST 2026

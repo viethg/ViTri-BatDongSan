@@ -1,0 +1,94 @@
+
+===== 2026-11-26 11:01 | a | điểm 361 | commit 9ab004275286df5c00e52271d50578fd9196ca4d =====
+Tin có lóng giá (<số> tỏi/củ/k/lít): 906
+Từ vựng đầy đủ: 50,000 cụm; h8s loại 8 cụm; cụm có số liền đơn vị giá trong từ vựng đầy đủ: 6 (129 giây)
+  Ví dụ cụm bị loại: <số> củ, <số> k, <số> tỏi, <số> tỏi tl, chỉ <số> tỏi, nhỉnh <số> tỏi, tỏi, tỏi tl
+Từ vựng h8s: 49,992 cụm. Cụm la_gia của 7e: 2,174, 4.7% tổng |hệ số| (Đà Nẵng 4,1%)
+  'củ':   45 cụm, |hệ số| lớn nhất 4.158
+  'k':    7 cụm, |hệ số| lớn nhất 0.068
+  'lít':    0 cụm, |hệ số| lớn nhất 0.000
+  'nghìn':    0 cụm, |hệ số| lớn nhất 0.000
+  'ngàn':    0 cụm, |hệ số| lớn nhất 0.000
+  'tr':    0 cụm, |hệ số| lớn nhất 0.000
+  'triệu':    0 cụm, |hệ số| lớn nhất 0.000
+  'tỉ':    0 cụm, |hệ số| lớn nhất 0.000
+  'tỏi':    0 cụm, |hệ số| lớn nhất 0.000
+  'tỷ':    0 cụm, |hệ số| lớn nhất 0.000
+Cụm có đơn vị giá: 52 (0.35% tổng |hệ số|); cụm có số liền đơn vị giá: 0
+    củ chi                         số tin   2,734  hệ số -4.158
+    củ                             số tin   3,163  hệ số -2.100
+    củ chi hồ                      số tin     352  hệ số -1.103
+    bình mỹ củ                     số tin     326  hệ số +0.874
+    củ chi <số>                    số tin     559  hệ số -0.688
+    thị trấn củ                    số tin     252  hệ số -0.649
+    phú củ chi                     số tin      82  hệ số -0.634
+    trấn củ                        số tin     253  hệ số -0.596
+    trấn củ chi                    số tin     253  hệ số -0.581
+    phú củ                         số tin      86  hệ số -0.561
+    củ chi tp                      số tin     254  hệ số -0.467
+    củ chi hcm                     số tin     154  hệ số -0.410
+    củ chi giá                     số tin     259  hệ số -0.403
+    tây củ chi                     số tin      84  hệ số -0.349
+    củ chi diện                    số tin     528  hệ số -0.326
+20 cụm có |hệ số| lớn nhất (từ vựng h8s):
+    củ chi                         số tin   2,734  hệ số -4.158
+    lý nhơn                        số tin     125  hệ số -3.275
+    đất vườn                       số tin     329  hệ số -3.029
+    bình chánh                     số tin   5,057  hệ số -2.652
+    đất                            số tin  55,953  hệ số -2.287
+    lúa                            số tin     122  hệ số -2.150
+    vườn                           số tin   8,615  hệ số -2.137
+    củ                             số tin   3,163  hệ số -2.100
+    bình khánh                     số tin     298  hệ số -2.032
+    cần giờ                        số tin   1,187  hệ số -2.007
+    nông nghiệp                    số tin     228  hệ số -1.995
+    nhà vườn                       số tin   1,310  hệ số -1.845
+    cln                            số tin     199  hệ số -1.814
+    thái mỹ                        số tin     114  hệ số -1.804
+    đất nông nghiệp                số tin     168  hệ số -1.792
+    xã                             số tin   8,844  hệ số -1.743
+    đất nông                       số tin     171  hệ số -1.739
+    nhơn                           số tin   3,267  hệ số -1.723
+    bến thành                      số tin   4,249  hệ số +1.713
+    shophouse                      số tin   1,556  hệ số -1.668
+Mục 2 sạch.
+Gần trùng: 1,920 tin; tin mẫu: 69 tin (999 giây)
+  toàn bộ            n 256,354 | R² 0.8004 → 0.8415 | ΔR² +0.0411 [+0.0373; +0.0450] | phần giảm SSE 100.0% | Δgiữa -0.0085 [-0.0101; -0.0069] | Δtrong -0.0326 [-0.0351; -0.0304]
+  gần trùng: CÓ      n   1,920 | R² 0.7862 → 0.8495 | ΔR² +0.0634 [+0.0484; +0.0816] | phần giảm SSE 0.8% | Δgiữa -0.0346 [-0.0497; -0.0209] | Δtrong -0.0288 [-0.0455; -0.0178]
+  gần trùng: KHÔNG   n 254,434 | R² 0.8004 → 0.8414 | ΔR² +0.0410 [+0.0373; +0.0452] | phần giảm SSE 99.2% | Δgiữa -0.0084 [-0.0101; -0.0067] | Δtrong -0.0326 [-0.0349; -0.0305]
+  tin mẫu: CÓ        n      69 | R² 0.8005 → 0.8506 | ΔR² +0.0501 [+0.0019; +0.1060] | phần giảm SSE 0.0% | Δgiữa -0.0016 [-0.0530; +0.0577] | Δtrong -0.0484 [-0.0867; -0.0167]
+  tin mẫu: KHÔNG     n 256,285 | R² 0.8004 → 0.8415 | ΔR² +0.0411 [+0.0377; +0.0451] | phần giảm SSE 100.0% | Δgiữa -0.0085 [-0.0102; -0.0070] | Δtrong -0.0326 [-0.0348; -0.0305]
+  lóng giá: CÓ       n     906 | R² 0.8464 → 0.8476 | ΔR² +0.0012 [-0.0117; +0.0147] | phần giảm SSE 0.0%
+  lóng giá: KHÔNG    n 255,448 | R² 0.8001 → 0.8414 | ΔR² +0.0413 [+0.0377; +0.0452] | phần giảm SSE 100.0%
+gần trùng: nhóm KHÔNG ΔR² +0.0410 → ≥ 0,02: loại khả năng học thuộc; nhóm CÓ chiếm 0.8% phần giảm SSE → < 50%
+tin mẫu: nhóm KHÔNG ΔR² +0.0411 → ≥ 0,02: loại khả năng học thuộc; nhóm CÓ chiếm 0.0% phần giảm SSE → < 50%
+3b. 906 tin lóng giá chiếm 0.01% phần giảm SSE (tỉ lệ số tin 0.35%; ngưỡng dừng 3,5%) → không dồn
+Phần A sạch: được chạy phần B.
+Kết thúc 11:20
+
+===== 2026-11-26 11:55 | qd | điểm 361 | commit e5ee463eda7ca81ed43906f8cdb6c294e23b2d33 =====
+Kho đếm: 199,349 cụm; h8s loại 42 cụm của kho
+  fold 0: xong (103 giây)
+  fold 1: xong (218 giây)
+  fold 2: xong (344 giây)
+  fold 3: xong (432 giây)
+  fold 4: xong (535 giây)
+h8s − h7: R² 0.8004 → 0.8414 | ΔR² +0.0410 [+0.0373; +0.0450] | ΔMdAPE -1.50 [-1.65; -1.35] | ΔMAE -3.82 [-4.15; -3.51] | ΔPPE10 +3.05 [+2.74; +3.36] | ΔPPE20 +4.16 [+3.82; +4.49] → QUA LUẬT nhưng ΔR² > 0,02: chỉ GIỮ khi phép giả (mục 5) đạt
+h8s − h8: R² 0.8415 → 0.8414 | ΔR² -0.0000 [-0.0002; +0.0001] | ΔMdAPE -0.00 [-0.02; +0.02] | ΔMAE -0.00 [-0.01; +0.01] | ΔPPE10 +0.05 [-0.00; +0.11] | ΔPPE20 -0.02 [-0.08; +0.03] (mô tả)
+  h7: giữa 0.0249 [0.0216; 0.0286] | trong 0.1747 [0.1678; 0.1820] | phần giữa 12.5%
+  h8: giữa 0.0165 [0.0142; 0.0192] | trong 0.1421 [0.1364; 0.1485] | phần giữa 10.4%
+  h8s: giữa 0.0165 [0.0142; 0.0193] | trong 0.1420 [0.1363; 0.1485] | phần giữa 10.4%
+  h8 − h7: Δgiữa -0.0085 [-0.0101; -0.0069] | Δtrong -0.0326 [-0.0351; -0.0304]
+  h8s − h7: Δgiữa -0.0084 [-0.0100; -0.0068] | Δtrong -0.0326 [-0.0351; -0.0304]
+Kết thúc 12:07
+
+===== 2026-11-26 12:07 | gia | điểm 361 | commit e5ee463eda7ca81ed43906f8cdb6c294e23b2d33+sua_chua_commit =====
+Kho đếm: 199,349 cụm; h8s loại 42 cụm của kho
+Đã xáo văn bản giữa các tin phần CV (seed 42); chỉ điểm Ridge h8s, không 15 cột điều chế (như phép giả của 7e).
+  fold 0: xong (150 giây)
+  fold 1: xong (352 giây)
+  fold 2: xong (481 giây)
+  fold 3: xong (595 giây)
+  fold 4: xong (712 giây)
+h8s_gia − h7: R² 0.8004 → 0.8002 | ΔR² -0.0002 [-0.0005; +0.0000] → đạt (|ΔR²| ≤ 0,002)
+Kết thúc 12:20

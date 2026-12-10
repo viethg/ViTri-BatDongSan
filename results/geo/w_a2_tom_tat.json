@@ -1,0 +1,131 @@
+{
+ "lop": [
+  {
+   "bo": "satellite-detected-surface-waters-extent-in-ho-chi",
+   "lop": "RS2_20171218_Analysis_Limit.shp",
+   "n": 1,
+   "dung": false
+  },
+  {
+   "bo": "satellite-detected-surface-waters-extent-in-ho-chi",
+   "lop": "RS2_20171218_HCMC_Flood.shp",
+   "n": 79825,
+   "dung": true,
+   "km2": 365.5,
+   "n_tin_trong_50m": 2574
+  },
+  {
+   "bo": "satellite-detected-water-extents-in-red-river-delt",
+   "lop": "ST1_20240910_AnalysisExtent_BacGiang.shp",
+   "n": 1,
+   "dung": false
+  },
+  {
+   "bo": "satellite-detected-water-extents-in-red-river-delt",
+   "lop": "ST1_20240910_FloodExtent_BacGiang.shp",
+   "n": 1,
+   "dung": true,
+   "km2": 56.6,
+   "n_tin_trong_50m": 0
+  },
+  {
+   "bo": "satellite-detected-water-extents-in-red-river-delt",
+   "lop": "ST1_20240912_AnalysisExtent_RedRiverDelta.shp",
+   "n": 1,
+   "dung": false
+  },
+  {
+   "bo": "satellite-detected-water-extents-in-red-river-delt",
+   "lop": "ST1_20240912_FloodExtent_RedRiverDelta.shp",
+   "n": 1,
+   "dung": true,
+   "km2": 1283.4,
+   "n_tin_trong_50m": 31
+  },
+  {
+   "bo": "satellite-detected-water-extents-in-red-river-delt",
+   "lop": "ST1_20240925_AnalysisExtent_RedRiverDelta.shp",
+   "n": 1,
+   "dung": false
+  },
+  {
+   "bo": "satellite-detected-water-extents-in-red-river-delt",
+   "lop": "ST1_20240925_FloodExtent_RedRiverDelta.shp",
+   "n": 1,
+   "dung": true,
+   "km2": 577.0,
+   "n_tin_trong_50m": 22
+  },
+  {
+   "bo": "satellite-detected-water-extents-in-red-river-delt",
+   "lop": "ST1_20240910_AnalysisExtent_BacGiang.shp",
+   "n": 1,
+   "dung": false
+  },
+  {
+   "bo": "satellite-detected-water-extents-in-red-river-delt",
+   "lop": "ST1_20240910_FloodExtent_BacGiang.shp",
+   "n": 1,
+   "dung": true,
+   "km2": 56.6,
+   "n_tin_trong_50m": 0
+  },
+  {
+   "bo": "satellite-detected-water-extents-in-red-river-delt",
+   "lop": "ST1_20240912_AnalysisExtent_RedRiverDelta.shp",
+   "n": 1,
+   "dung": false
+  },
+  {
+   "bo": "satellite-detected-water-extents-in-red-river-delt",
+   "lop": "ST1_20240912_FloodExtent_RedRiverDelta.shp",
+   "n": 1,
+   "dung": true,
+   "km2": 1283.4,
+   "n_tin_trong_50m": 31
+  },
+  {
+   "bo": "satellite-detected-water-extents-in-red-river-delt",
+   "lop": "ST1_20240925_AnalysisExtent_RedRiverDelta.shp",
+   "n": 1,
+   "dung": false
+  },
+  {
+   "bo": "satellite-detected-water-extents-in-red-river-delt",
+   "lop": "ST1_20240925_FloodExtent_RedRiverDelta.shp",
+   "n": 1,
+   "dung": true,
+   "km2": 577.0,
+   "n_tin_trong_50m": 22
+  },
+  {
+   "bo": "satellite-detected-water-extents-in-north-viet-nam",
+   "lop": "ST1_20250826_AnalysisExtent_VNM.shp",
+   "n": 1,
+   "dung": false
+  },
+  {
+   "bo": "satellite-detected-water-extents-in-north-viet-nam",
+   "lop": "ST1_20250826_FloodWater_VNM.shp",
+   "n": 1,
+   "dung": true,
+   "km2": 1157.1,
+   "n_tin_trong_50m": 4
+  },
+  {
+   "bo": "water-extents-in-bac-giang-and-hai-duong-provinces",
+   "lop": "ST1_20240910_AnalysisExtent_BacGiang.shp",
+   "n": 1,
+   "dung": false
+  },
+  {
+   "bo": "water-extents-in-bac-giang-and-hai-duong-provinces",
+   "lop": "ST1_20240910_FloodExtent_BacGiang.shp",
+   "n": 1,
+   "dung": true,
+   "km2": 56.6,
+   "n_tin_trong_50m": 0
+  }
+ ],
+ "n_tin_co": 2615
+}

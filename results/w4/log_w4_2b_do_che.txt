@@ -1,0 +1,6 @@
+R² ngoài fold của ridge trên 5.000 tin (5 fold s42):
+vector          chưa che  đã che  chênh (chưa che − đã che)
+muc_tieu                                                   
+ln(diện tích)     0.4459  0.3495                     0.0964
+ln(giá)           0.5611  0.4951                     0.0660
+y = ln(giá/m²)    0.5184  0.5111                     0.0073

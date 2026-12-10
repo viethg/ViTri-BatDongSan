@@ -1,0 +1,116 @@
+{
+ "tong": "xong",
+ "pid": 26852,
+ "lenh_chay_lai": [
+  "src/geo/d0_chay.py",
+  "--thu"
+ ],
+ "kg_nap": {
+  "trang_thai": "xong",
+  "giay": 1,
+  "luc": "2026-12-05 22:15:40"
+ },
+ "kg_L0_p100": {
+  "trang_thai": "xong",
+  "giay": 12,
+  "luc": "2026-12-05 22:15:53"
+ },
+ "kg_K1_p100": {
+  "trang_thai": "xong",
+  "giay": 12,
+  "luc": "2026-12-05 22:16:05"
+ },
+ "kg_K2_p100": {
+  "trang_thai": "xong",
+  "giay": 10,
+  "luc": "2026-12-05 22:16:15"
+ },
+ "kg_K3_p100": {
+  "trang_thai": "xong",
+  "giay": 10,
+  "luc": "2026-12-05 22:16:26"
+ },
+ "kg_K5_p100": {
+  "trang_thai": "xong",
+  "giay": 14,
+  "luc": "2026-12-05 22:16:40"
+ },
+ "kg_L0_p002": {
+  "trang_thai": "xong",
+  "giay": 3,
+  "luc": "2026-12-05 22:16:43"
+ },
+ "kg_K1_p002": {
+  "trang_thai": "xong",
+  "giay": 3,
+  "luc": "2026-12-05 22:16:46"
+ },
+ "kg_K2_p002": {
+  "trang_thai": "xong",
+  "giay": 2,
+  "luc": "2026-12-05 22:16:48"
+ },
+ "kg_K3_p002": {
+  "trang_thai": "xong",
+  "giay": 2,
+  "luc": "2026-12-05 22:16:49"
+ },
+ "kg_K5_p002": {
+  "trang_thai": "xong",
+  "giay": 1,
+  "luc": "2026-12-05 22:16:50"
+ },
+ "hcm_nap": {
+  "trang_thai": "xong",
+  "giay": 2,
+  "luc": "2026-12-05 22:16:53"
+ },
+ "hcm_L0_p002": {
+  "trang_thai": "xong",
+  "giay": 15,
+  "luc": "2026-12-05 22:17:09"
+ },
+ "hcm_K1_p002": {
+  "trang_thai": "xong",
+  "giay": 27,
+  "luc": "2026-12-05 22:17:36"
+ },
+ "hcm_K5_p002": {
+  "trang_thai": "xong",
+  "giay": 15,
+  "luc": "2026-12-05 22:17:51"
+ },
+ "hn_nap": {
+  "trang_thai": "xong",
+  "giay": 2,
+  "luc": "2026-12-05 22:17:53"
+ },
+ "hn_L0_p002": {
+  "trang_thai": "xong",
+  "giay": 29,
+  "luc": "2026-12-05 22:18:23"
+ },
+ "hn_K1_p002": {
+  "trang_thai": "xong",
+  "giay": 35,
+  "luc": "2026-12-05 22:18:58"
+ },
+ "hn_K5_p002": {
+  "trang_thai": "xong",
+  "giay": 17,
+  "luc": "2026-12-05 22:19:15"
+ },
+ "buoc_loi": [],
+ "kg": {
+  "trang_thai": "bo_qua_da_co",
+  "luc": "2026-12-05 22:22:00"
+ },
+ "hcm": {
+  "trang_thai": "bo_qua_da_co",
+  "luc": "2026-12-05 22:22:00"
+ },
+ "hn": {
+  "trang_thai": "bo_qua_da_co",
+  "luc": "2026-12-05 22:22:00"
+ }
+}

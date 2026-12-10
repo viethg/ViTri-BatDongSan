@@ -1,0 +1,45 @@
+===== Vinhomes V3: phạm vi, nhóm, tập khóa, fold =====
+V1: 17,831 tin (Vinhomes 17,719, ứng viên thêm 112)
+Kiểm: hai cấp của V1 trùng ban_do_ten.csv (bản người dùng duyệt)
+Hà Nội chạy lại: luật C 102,509 tin, Vinhomes 11,024 (V1: 102.509; 11.024)
+S2: Royal City (khóa 'royal city', không 'vinhome', Thanh Xuân): 412 tin; tên cột: royal city 412
+    tên 'royal city' ở quận khác (không nhận): 
+S2: Times City không ghi Vinhomes, Hai Bà Trưng, chưa nhận ở V1: 0 tin; tên cột: 
+
+Phạm vi df_scope_vin: 18,243 tin; rõ phân khu 11,414; chưa rõ 6,829
+  Hà Nội: 11,519 tin (17 đại đô thị, 33 phân khu); rõ phân khu 8,127 (28 phân khu)
+  Hồ Chí Minh: 6,055 tin (4 đại đô thị, 11 phân khu); rõ phân khu 3,285 (8 phân khu)
+  Hưng Yên: 669 tin (2 đại đô thị, 4 phân khu); rõ phân khu 2 (2 phân khu)
+  Nguồn: cột 17,620; S2 Royal City 412; ứng viên 112; tiêu đề 99
+
+Nhóm tài sản 17,995 (≥ 2 tin: 242)
+Nhóm phân khu (tin rõ phân khu): 38 nhóm từ 38 phân khu; nhóm nối ≥ 2 phân khu: 0: 
+Nhóm đại đô thị: 22 nhóm từ 23 đại đô thị; nhóm nối ≥ 2 đại đô thị: 1: Vinhomes Ocean Park + Vinhomes Ocean Park 2
+
+Tập khóa: chọn trong 11,414 tin rõ phân khu; nhóm > 10% tổng (1,141 tin) không được rút: 0
+  Tập khóa: 1,865 tin = 16.3% số tin rõ phân khu; 12 nhóm phân khu: Vinhomes Grand Park | The Opus One 389; Vinhomes Times City | Park Hill 379; Vinhomes Smart City | The Victoria 244; Vinhomes Green Bay 230; Vinhomes Ocean Park | The Pavilion 223; Vinhomes Smart City | The Tonkin 170; Vinhomes Central Park | The Landmark 114; Vinhomes Green Paradise 55; Vinhomes Wonder City 41; Vinhomes Global Gate (Cổ Loa) | The Cosmopolitan 17; Vinhomes Green Villas 2; Vinhomes Sky Park 1
+  Bỏ hẳn (tin 'chưa rõ' cùng nhóm tài sản với tin tập khóa): 0 | phần CV 16,378 (rõ phân khu 9,549)
+  Theo tỉnh (tin rõ phân khu): Hà Nội 1307.0/8127.0 (16.1%); Hưng Yên 0.0/2.0 (0.0%); Hồ Chí Minh 558.0/3285.0 (17.0%)
+  Theo tháng (% rõ phân khu / % tập khóa): 2025-06 7.2/7.0; 2025-07 10.7/12.0; 2025-08 10.2/9.0; 2025-09 9.3/8.4; 2025-10 9.5/9.4; 2025-11 9.1/10.7; 2025-12 12.0/13.2; 2026-01 7.9/8.0; 2026-02 5.6/5.4; 2026-03 18.3/16.9
+  Cờ quảng cáo: tập khóa 18.3%, phần CV rõ phân khu 12.3%
+  md5 data\lockbox\vin_lockbox_ids.csv: 2fe70b3639dabc8a67c4cca2f034dd51 | md5 data/processed/df_scope_vin.parquet: a9f9e266674d165e16f2fa80ab481751
+  Giao id với data/lockbox\chung_cu_lockbox_ids.csv: 0 (kỳ vọng 0)
+  Giao id với data/lockbox\hcm_nha_dat_lockbox_ids.csv: 0 (kỳ vọng 0)
+  Giao id với data/lockbox\hn_nha_dat_lockbox_ids.csv: 0 (kỳ vọng 0)
+  Giao id với W2/eval/lockbox_ids.csv: 0 (kỳ vọng 0)
+(tiếp, src/vin/vin_fold.py) md5 tập khóa và df_scope_vin khớp; tập id 'khoa' trùng file tập khóa
+  Tin tập khóa có bản gần trùng (mô tả chuẩn hóa ≥ 50 ký tự hoặc tiêu đề chuẩn hóa giống hệt) ở phần CV: 8 / 1,865
+  fold_pk_s42: 9,549 tin, 26 nhóm; cỡ fold [1756, 1616, 2166, 2068, 1943]
+     fold 0: Vinhomes Gardenia, Vinhomes Grand Park | The Rainbow, Vinhomes Ocean Park | The Sapphire 2, Vinhomes Smart City | The Canopy Residences
+     fold 1: Vinhomes Smart City | The Miami, Vinhomes Smart City | The Sakura, Vinhomes Smart City | The Sapphire 2, Vinhomes West Point
+     fold 2: Vinhomes Ocean Park | The Beverly, Vinhomes Ocean Park | The Sapphire 1, Vinhomes Ocean Park | The Zurich, Vinhomes Smart City | The Sapphire 3, Vinhomes Thăng Long
+     fold 3: Vinhomes Galaxy, Vinhomes Golden River | The Aqua, Vinhomes Grand Park | Glory Heights, Vinhomes Grand Park | The Beverly, Vinhomes Riverside | Symphony, Vinhomes Royal City
+     fold 4: Vinhomes Grand Park | The Origami, Vinhomes Metropolis, Vinhomes Nguyễn Chí Thanh, Vinhomes Ocean Park 2 | Chà Là, Vinhomes Ocean Park 2 | Mega Complex, Vinhomes Skylake, Vinhomes Smart City | The Sapphire (không số)
+  fold_dt: 16,378 tin, 17 nhóm; cỡ fold [1798, 4529, 1475, 3321, 5255]
+     fold 0: Vinhomes Golden River, Vinhomes Nguyễn Chí Thanh, Vinhomes Riverside, Vinhomes Royal City, Vinhomes Skylake
+     fold 1: Vinhomes Galaxy, Vinhomes Grand Park, Vinhomes Ocean Park 3, Vinhomes Thăng Long, Vinhomes Times City, Vinhomes West Point
+     fold 2: Vinhomes Central Park, Vinhomes Global Gate (Cổ Loa)
+     fold 3: Vinhomes Gardenia, Vinhomes Smart City
+     fold 4: Vinhomes Metropolis, Vinhomes Ocean Park, Vinhomes Ocean Park 2
+  fold_ts_s42: 16,378 tin, 16161 nhóm; cỡ fold [3276, 3276, 3276, 3275, 3275]
+  md5 results/vin/vin_folds.parquet: 0989688524bc5f40d2d8742f020048d9

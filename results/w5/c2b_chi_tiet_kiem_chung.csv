@@ -1,0 +1,64 @@
+﻿ma,loai,ten,chieu,tinh,uoc_luong,ktc_lo,ktc_hi,don_vi,n_boot_hop_le,du_du_lieu,cap,so_tin,so_du_an,so_du_an_ca_hai,so_du_an_bien_1,so_du_an_bien_0
+A6,quyet_dinh,"diện tích gấp đôi → giá/m² (2^β − 1), không phòng ngủ",-,Hà Nội,-4.333,-6.633,-1.573,% khi gấp đôi,2000,True,trong dự án,36295,352,324.0,,
+A6,quyet_dinh,"diện tích gấp đôi → giá/m² (2^β − 1), không phòng ngủ",-,Hồ Chí Minh,-1.726,-5.14,1.392,% khi gấp đôi,2000,True,trong dự án,25679,293,259.0,,
+A6,quyet_dinh,"diện tích gấp đôi → giá/m² (2^β − 1), không phòng ngủ",-,chung,-3.181,-5.281,-1.045,% khi gấp đôi,2000,True,trong dự án,61974,645,583.0,,
+A8,quyet_dinh,nội thất đầy đủ + cao cấp so với thô + cơ bản (không rõ: cờ riêng),+,Hà Nội,0.395,-0.415,1.139,%,2000,True,trong dự án,36295,352,273.0,,
+A8,quyet_dinh,nội thất đầy đủ + cao cấp so với thô + cơ bản (không rõ: cờ riêng),+,Hồ Chí Minh,-1.33,-2.906,0.29,%,2000,True,trong dự án,25679,293,213.0,,
+A8,quyet_dinh,nội thất đầy đủ + cao cấp so với thô + cơ bản (không rõ: cờ riêng),+,chung,-0.241,-1.056,0.572,%,2000,True,trong dự án,61974,645,486.0,,
+A9,quyet_dinh,có sổ so với HĐMB + chờ sổ (không rõ: cờ riêng),+,Hà Nội,1.579,-2.129,6.312,%,2000,True,trong dự án,36295,352,101.0,,
+A9,quyet_dinh,có sổ so với HĐMB + chờ sổ (không rõ: cờ riêng),+,Hồ Chí Minh,-5.208,-8.319,-2.308,%,2000,True,trong dự án,25679,293,114.0,,
+A9,quyet_dinh,có sổ so với HĐMB + chờ sổ (không rõ: cờ riêng),+,chung,-1.627,-4.198,1.378,%,2000,True,trong dự án,61974,645,215.0,,
+A10,quyet_dinh,"chủ đầu tư đăng so với bán lại, bỏ quang_cao (không rõ: cờ riêng)",±,Hà Nội,-1.462,-3.086,-0.112,%,2000,True,trong dự án,36295,352,177.0,,
+A10,quyet_dinh,"chủ đầu tư đăng so với bán lại, bỏ quang_cao (không rõ: cờ riêng)",±,Hồ Chí Minh,4.156,0.665,8.003,%,2000,True,trong dự án,25679,293,144.0,,
+A10,quyet_dinh,"chủ đầu tư đăng so với bán lại, bỏ quang_cao (không rõ: cờ riêng)",±,chung,1.261,-0.62,3.295,%,2000,True,trong dự án,61974,645,321.0,,
+B3,quyet_dinh,"chủ đầu tư lớn (không V) so với vừa/nhỏ, mẫu B3 ∪ V, cùng mô hình với V",+,Hà Nội,19.925,-33.679,2975.708,%,2000,True,giữa dự án,15258,41,,10.0,31.0
+B3,quyet_dinh,"chủ đầu tư lớn (không V) so với vừa/nhỏ, mẫu B3 ∪ V, cùng mô hình với V",+,Hồ Chí Minh,33.797,-89.46,1888.294,%,2000,True,giữa dự án,10123,25,,16.0,9.0
+B3,quyet_dinh,"chủ đầu tư lớn (không V) so với vừa/nhỏ, mẫu B3 ∪ V, cùng mô hình với V",+,chung,21.802,-13.433,70.991,%,2000,True,giữa dự án,25381,66,,26.0,40.0
+B5,quyet_dinh,khu lớn — cách (i) đại đô thị (khu ≥ 3 dự án),+,Hà Nội,3.036,-17.253,15.797,%,2000,True,giữa dự án,35672,254,,47.0,207.0
+B5,quyet_dinh,khu lớn — cách (i) đại đô thị (khu ≥ 3 dự án),+,Hồ Chí Minh,14.318,-12.067,42.379,%,2000,True,giữa dự án,25082,193,,33.0,160.0
+B5,quyet_dinh,khu lớn — cách (i) đại đô thị (khu ≥ 3 dự án),+,chung,11.248,-5.189,23.702,%,2000,True,giữa dự án,60754,447,,80.0,367.0
+D1,quyet_dinh,V so với mọi dự án khác,+,Hà Nội,26.221,11.536,53.487,%,2000,True,giữa dự án,35672,254,,12.0,242.0
+D1,quyet_dinh,V so với mọi dự án khác,+,Hồ Chí Minh,101.638,0.0,166.1,%,2000,False,giữa dự án,25082,193,,2.0,191.0
+D1,quyet_dinh,V so với mọi dự án khác,+,chung,43.208,24.528,89.35,%,2000,True,giữa dự án,60754,447,,14.0,433.0
+P1,quyet_dinh,"nhà ở xã hội, dự án ≥ 5 tin",-,Hà Nội,-24.714,-44.666,-8.823,%,2000,True,giữa dự án,36199,300,,9.0,291.0
+P1,quyet_dinh,"nhà ở xã hội, dự án ≥ 5 tin",-,Hồ Chí Minh,-36.015,-63.159,32.512,%,2000,False,giữa dự án,25588,240,,3.0,237.0
+P1,quyet_dinh,"nhà ở xã hội, dự án ≥ 5 tin",-,chung,-27.021,-42.42,-13.866,%,2000,True,giữa dự án,61787,540,,12.0,528.0
+A11,phu,có ưu đãi,+,Hà Nội,0.014,-1.473,1.573,%,2000,True,trong dự án,36295,352,223.0,,
+A11,phu,có ưu đãi,+,Hồ Chí Minh,1.445,-1.605,4.339,%,2000,True,trong dự án,25679,293,174.0,,
+A11,phu,có ưu đãi,+,chung,0.801,-0.866,2.446,%,2000,True,trong dự án,61974,645,397.0,,
+P6,phu,đang xây so với đã bàn giao (không rõ: cờ riêng),-,Hà Nội,-1.213,-3.523,1.291,%,2000,True,trong dự án,36295,352,90.0,,
+P6,phu,đang xây so với đã bàn giao (không rõ: cờ riêng),-,Hồ Chí Minh,-0.925,-4.857,2.087,%,2000,True,trong dự án,25679,293,39.0,,
+P6,phu,đang xây so với đã bàn giao (không rõ: cờ riêng),-,chung,-1.345,-3.445,0.635,%,2000,True,trong dự án,61974,645,129.0,,
+A6,phu,"diện tích gấp đôi, có phòng ngủ",-,Hà Nội,-6.465,-9.428,-3.596,% khi gấp đôi,2000,True,trong dự án,36295,352,324.0,,
+A6,phu,"diện tích gấp đôi, có phòng ngủ",-,Hồ Chí Minh,-8.563,-12.29,-4.808,% khi gấp đôi,2000,True,trong dự án,25679,293,259.0,,
+A6,phu,"diện tích gấp đôi, có phòng ngủ",-,chung,-7.036,-9.375,-4.656,% khi gấp đôi,2000,True,trong dự án,61974,645,583.0,,
+A10,phu,"chủ đầu tư so với bán lại, có quang_cao",±,Hà Nội,0.58,-1.036,2.133,%,2000,True,trong dự án,36295,352,177.0,,
+A10,phu,"chủ đầu tư so với bán lại, có quang_cao",±,Hồ Chí Minh,3.297,0.211,6.768,%,2000,True,trong dự án,25679,293,144.0,,
+A10,phu,"chủ đầu tư so với bán lại, có quang_cao",±,chung,1.914,0.155,3.781,%,2000,True,trong dự án,61974,645,321.0,,
+B5,phu,(ii) diện tích vùng OSM gấp đôi,+,Hà Nội,-0.12,-1.424,1.758,% khi gấp đôi,2000,True,giữa dự án,16910,112,,,
+B5,phu,(ii) diện tích vùng OSM gấp đôi,+,Hồ Chí Minh,3.85,-0.264,7.837,% khi gấp đôi,2000,True,giữa dự án,18441,130,,,
+B5,phu,(ii) diện tích vùng OSM gấp đôi,+,chung,1.563,-0.257,3.915,% khi gấp đôi,2000,True,giữa dự án,35351,242,,,
+D1,phu,"V so với vừa/nhỏ, mẫu B3 ∪ V, cùng mô hình với cdt_lon",+,Hà Nội,23.088,-6.993,74.134,%,2000,True,giữa dự án,15258,41,,12.0,29.0
+D1,phu,"V so với vừa/nhỏ, mẫu B3 ∪ V, cùng mô hình với cdt_lon",+,Hồ Chí Minh,69.799,-0.0,1947.076,%,2000,False,giữa dự án,10123,25,,2.0,23.0
+D1,phu,"V so với vừa/nhỏ, mẫu B3 ∪ V, cùng mô hình với cdt_lon",+,chung,34.116,-1.681,80.622,%,2000,True,giữa dự án,25381,66,,14.0,52.0
+CHUNG,phu,"đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): B3",+,Hà Nội,20.055,-2.611,44.565,%,2000,True,giữa dự án,35672,254,,10.0,244.0
+CHUNG,phu,"đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): B3",+,Hồ Chí Minh,12.554,-24.031,70.249,%,2000,True,giữa dự án,25082,193,,16.0,177.0
+CHUNG,phu,"đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): B3",+,chung,21.497,7.147,40.346,%,2000,True,giữa dự án,60754,447,,26.0,421.0
+CHUNG,phu,"đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): D1",+,Hà Nội,34.328,12.806,55.579,%,2000,True,giữa dự án,35672,254,,12.0,242.0
+CHUNG,phu,"đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): D1",+,Hồ Chí Minh,84.712,-0.0,204.161,%,2000,False,giữa dự án,25082,193,,2.0,191.0
+CHUNG,phu,"đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): D1",+,chung,43.125,20.609,83.887,%,2000,True,giữa dự án,60754,447,,14.0,433.0
+CHUNG,phu,"đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): B5(i)",+,Hà Nội,-4.76,-17.189,11.405,%,2000,True,giữa dự án,35672,254,,47.0,207.0
+CHUNG,phu,"đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): B5(i)",+,Hồ Chí Minh,-0.767,-23.174,24.825,%,2000,True,giữa dự án,25082,193,,33.0,160.0
+CHUNG,phu,"đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): B5(i)",+,chung,-1.699,-12.999,12.001,%,2000,True,giữa dự án,60754,447,,80.0,367.0
+CHUNG,phu,"đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): P1",-,Hà Nội,-23.19,-43.393,-6.759,%,2000,True,giữa dự án,35672,254,,8.0,246.0
+CHUNG,phu,"đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): P1",-,Hồ Chí Minh,-26.642,-34.674,0.0,%,2000,False,giữa dự án,25082,193,,1.0,192.0
+CHUNG,phu,"đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): P1",-,chung,-22.74,-40.302,-8.784,%,2000,True,giữa dự án,60754,447,,9.0,438.0
+CHUNG,phu,"đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): P5",-,Hà Nội,,,,%,0,False,giữa dự án,35672,254,,0.0,254.0
+CHUNG,phu,"đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): P5",-,Hồ Chí Minh,-34.084,-42.61,0.0,%,2000,False,giữa dự án,25082,193,,1.0,192.0
+CHUNG,phu,"đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): P5",-,chung,-35.788,-42.609,0.0,%,2000,False,giữa dự án,60754,447,,1.0,446.0
+P5,phu,cấp tin trong dự án: cờ officetel / condotel / 50 năm (regex),-,Hà Nội,-12.408,-26.161,6.027,%,2000,True,trong dự án,36295,352,39.0,,
+P5,phu,cấp tin trong dự án: cờ officetel / condotel / 50 năm (regex),-,Hồ Chí Minh,-1.252,-5.095,3.537,%,2000,True,trong dự án,25679,293,47.0,,
+P5,phu,cấp tin trong dự án: cờ officetel / condotel / 50 năm (regex),-,chung,-3.728,-10.003,2.223,%,2000,True,trong dự án,61974,645,86.0,,
+P3,phu,"cấp tin so trong phường: tin tập thể (có hoặc không dự án) so với tin cùng phường, FE phường + tỉnh × tháng",±,Hà Nội,-17.182,-20.395,-10.858,%,2000,True,trong dự án,40873,170,86.0,,
+P3,phu,"cấp tin so trong phường: tin tập thể (có hoặc không dự án) so với tin cùng phường, FE phường + tỉnh × tháng",±,Hồ Chí Minh,-21.755,-39.037,2.813,%,2000,True,trong dự án,27153,188,11.0,,
+P3,phu,"cấp tin so trong phường: tin tập thể (có hoặc không dự án) so với tin cùng phường, FE phường + tỉnh × tháng",±,chung,-16.711,-19.805,-10.478,%,2000,True,trong dự án,68026,358,97.0,,

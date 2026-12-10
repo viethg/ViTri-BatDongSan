@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiểm tay 30 tin</title>
+<!-- Công cụ điền results/w6/do_abc/kiem_tay_30.csv (phép B, decision_log điểm 413). Mở bằng Edge hoặc Chrome.
+     Đọc và GHI ĐÈ trực tiếp file CSV đã chọn (File System Access API). Không gửi dữ liệu đi đâu. Chỉ sửa hai cột dong_y, ghi_chu. -->
+<style>
+:root{--nen:#f6f6f4;--the:#ffffff;--chu:#1f1f1f;--phu:#5f5f5f;--vien:#dcdcd6;--xanh:#2a6fdb;--xanh-nhat:#e6efff;--do:#c0392b;--do-nhat:#fdecea;--luc:#1e7e45;--luc-nhat:#e5f5ec;--vang:#fff3c4}
+@media (prefers-color-scheme:dark){:root{--nen:#161616;--the:#202020;--chu:#ececec;--phu:#a8a8a8;--vien:#3a3a3a;--xanh:#6b9cff;--xanh-nhat:#1c2a44;--do:#ff7b6b;--do-nhat:#3a1f1c;--luc:#5fd08f;--luc-nhat:#173226;--vang:#4a3f12}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--nen);color:var(--chu);font:15px/1.55 system-ui,"Segoe UI",sans-serif}
+header{position:sticky;top:0;z-index:2;background:var(--the);border-bottom:1px solid var(--vien);padding:10px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header h1{font-size:16px;margin:0 8px 0 0}
+button{font:inherit;border:1px solid var(--vien);background:var(--the);color:var(--chu);border-radius:6px;padding:6px 12px;cursor:pointer}
+button:hover{border-color:var(--xanh)}
+button.chinh{background:var(--xanh);color:#fff;border-color:var(--xanh)}
+button:disabled{opacity:.45;cursor:default}
+#trangthai{color:var(--phu);font-size:13px}
+#trangthai.chua{color:var(--do)}
+main{display:grid;grid-template-columns:210px 1fr;gap:16px;padding:16px;max-width:1200px;margin:0 auto}
+@media (max-width:760px){main{grid-template-columns:1fr}#ds{display:flex;flex-wrap:wrap;gap:4px}}
+#ds{background:var(--the);border:1px solid var(--vien);border-radius:8px;padding:6px;align-self:start;position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto}
+#ds div{padding:4px 8px;border-radius:5px;cursor:pointer;font-size:13px;display:flex;justify-content:space-between;gap:6px}
+#ds div:hover{background:var(--xanh-nhat)}
+#ds div.dang{outline:2px solid var(--xanh)}
+#ds .co{color:var(--luc)} #ds .khong{color:var(--do)} #ds .trong{color:var(--phu)}
+.the{background:var(--the);border:1px solid var(--vien);border-radius:8px;padding:16px;margin-bottom:12px}
+.nhan{font-size:12px;color:var(--phu);text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px}
+#tieude{font-size:17px;font-weight:600}
+#mota{white-space:pre-wrap;max-height:52vh;overflow:auto}
+mark{background:var(--vang);color:inherit;border-radius:2px}
+#nhanmu{font-size:22px;font-weight:700}
+.luoi{display:flex;gap:24px;flex-wrap:wrap}
+.nut{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.nut button.chon-co{background:var(--luc-nhat);border-color:var(--luc);color:var(--luc);font-weight:600}
+.nut button.chon-khong{background:var(--do-nhat);border-color:var(--do);color:var(--do);font-weight:600}
+textarea{width:100%;min-height:60px;font:inherit;border:1px solid var(--vien);border-radius:6px;padding:8px;background:var(--the);color:var(--chu)}
+.goiy{font-size:12px;color:var(--phu)}
+#mo{max-width:640px;margin:60px auto;padding:24px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Kiểm tay 30 tin (nhãn vị trí vi mô)</h1>
+  <button id="b_mo" class="chinh">Mở file CSV…</button>
+  <button id="b_luu" disabled>Lưu vào file (Ctrl+S)</button>
+  <span id="dem"></span>
+  <span id="trangthai"></span>
+  <label style="margin-left:auto;font-size:13px"><input type="checkbox" id="to_sang" checked> Tô sáng từ chỉ vị trí</label>
+</header>
+
+<div id="mo" class="the">
+  <p><b>Bước 1.</b> Bấm <b>Mở file CSV…</b> và chọn <code>results/w6/do_abc/kiem_tay_30.csv</code>. Trình duyệt sẽ hỏi quyền sửa file ở lần lưu đầu: chọn <b>Cho phép</b>.</p>
+  <p><b>Bước 2.</b> Với mỗi tin, đọc tiêu đề và mô tả rồi bấm <b>Đồng ý</b> hoặc <b>Không đồng ý</b> với nhãn đọc mù. Nếu không đồng ý, bấm nhãn bạn cho là đúng (được ghi vào ghi chú) hoặc tự gõ ghi chú.</p>
+  <p><b>Bước 3.</b> Bấm <b>Lưu vào file</b> (hoặc Ctrl+S). Có thể lưu giữa chừng rồi mở lại sau.</p>
+  <p class="goiy">Phím tắt: <b>1</b> đồng ý, <b>2</b> không đồng ý, <b>←/→</b> tin trước/sau, <b>Ctrl+S</b> lưu. Cột <code>dong_y</code> ghi <code>co</code> hoặc <code>khong</code>; chỉ hai cột <code>dong_y</code>, <code>ghi_chu</code> bị sửa. Cần Edge hoặc Chrome; trình duyệt khác chỉ tải được bản sao về máy.</p>
+</div>
+
+<main id="khung" hidden>
+  <nav id="ds"></nav>
+  <section>
+    <div class="the">
+      <div class="nhan">Tin <span id="so"></span> · mã <span id="ma"></span></div>
+      <div id="tieude"></div>
+    </div>
+    <div class="the"><div class="nhan">Mô tả</div><div id="mota"></div></div>
+    <div class="the">
+      <div class="luoi">
+        <div><div class="nhan">Nhãn đọc mù</div><div id="nhanmu"></div></div>
+        <div><div class="nhan">Độ rộng kiệt (m)</div><div id="rong"></div></div>
+        <div><div class="nhan">Cách mặt tiền (m)</div><div id="sau"></div></div>
+      </div>
+      <div class="nhan" style="margin-top:10px">Ghi chú của người đọc mù</div>
+      <div id="gcmu"></div>
+    </div>
+    <div class="the">
+      <div class="nhan">Bạn có đồng ý với nhãn đọc mù không?</div>
+      <div class="nut">
+        <button id="b_co">Đồng ý (1)</button>
+        <button id="b_khong">Không đồng ý (2)</button>
+        <button id="b_xoa" title="Xóa câu trả lời của tin này">Để trống</button>
+      </div>
+      <div id="nhandung" hidden>
+        <span class="goiy">Nhãn đúng theo bạn:</span>
+        <span class="nut" style="display:inline-flex">
+          <button data-nhan="MT">MT (mặt tiền)</button>
+          <button data-nhan="KIET">KIET (trong kiệt)</button>
+          <button data-nhan="KHONG_RO">KHONG_RO</button>
+        </span>
+      </div>
+      <div class="nhan" style="margin-top:8px">Ghi chú</div>
+      <textarea id="ghichu" placeholder="Không bắt buộc"></textarea>
+      <div class="nut">
+        <button id="b_truoc">← Tin trước</button>
+        <button id="b_sau">Tin sau →</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+"use strict";
+const COT_SUA = ["dong_y", "ghi_chu"];
+let tep = null, tenTep = "", dauBOM = false, xuongDong = "\n", cot = [], dong = [], i = 0, chuaLuu = false;
+
+// ---------- CSV (RFC 4180: dấu phẩy, dấu ngoặc kép, xuống dòng trong ô) ----------
+function docCSV(s) {
+  const hang = []; let o = "", h = [], q = false;
+  for (let k = 0; k < s.length; k++) {
+    const c = s[k];
+    if (q) {
+      if (c === '"') { if (s[k + 1] === '"') { o += '"'; k++; } else q = false; }
+      else o += c;
+    } else if (c === '"') q = true;
+    else if (c === ",") { h.push(o); o = ""; }
+    else if (c === "\r" && s[k + 1] === "\n") { h.push(o); hang.push(h); h = []; o = ""; k++; }
+    else if (c === "\n") { h.push(o); hang.push(h); h = []; o = ""; }
+    else o += c;
+  }
+  if (o !== "" || h.length) { h.push(o); hang.push(h); }
+  return hang;
+}
+const oCSV = v => /[",\r\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
+function vietCSV() {
+  return (dauBOM ? "﻿" : "") + [cot, ...dong].map(h => h.map(oCSV).join(",")).join(xuongDong) + xuongDong;
+}
+
+// ---------- mở / lưu ----------
+async function moTep() {
+  try {
+    if (window.showOpenFilePicker) {
+      [tep] = await showOpenFilePicker({ types: [{ description: "CSV", accept: { "text/csv": [".csv"] } }] });
+      napNoiDung(await (await tep.getFile()).text(), tep.name);
+    } else {
+      const inp = Object.assign(document.createElement("input"), { type: "file", accept: ".csv" });
+      inp.onchange = async () => napNoiDung(await inp.files[0].text(), inp.files[0].name);
+      inp.click();
+    }
+  } catch (e) { if (e.name !== "AbortError") baoLoi("Không mở được file: " + e.message); }
+}
+function napNoiDung(s, ten) {
+  dauBOM = s.charCodeAt(0) === 0xFEFF; if (dauBOM) s = s.slice(1);
+  const dau = s.indexOf("\n"); xuongDong = dau > 0 && s[dau - 1] === "\r" ? "\r\n" : "\n";
+  const h = docCSV(s); cot = h[0]; dong = h.slice(1).filter(r => r.length > 1);
+  const can = ["id", "tieu_de", "mo_ta", "vi_tri_nhan", ...COT_SUA];
+  const thieu = can.filter(c => !cot.includes(c));
+  if (thieu.length) return baoLoi("File thiếu cột: " + thieu.join(", "));
+  dong.forEach(r => { while (r.length < cot.length) r.push(""); });
+  tenTep = ten; i = Math.max(0, dong.findIndex(r => !gt(r, "dong_y"))); if (i < 0) i = 0;
+  document.getElementById("mo").hidden = true; document.getElementById("khung").hidden = false;
+  document.getElementById("b_luu").disabled = false; chuaLuu = false; ve();
+}
+async function luu() {
+  if (!dong.length) return;
+  luuGhiChu();
+  try {
+    if (tep && tep.createWritable) {
+      const w = await tep.createWritable(); await w.write(vietCSV()); await w.close();
+      chuaLuu = false; trangThai(`Đã lưu vào ${tenTep} lúc ${new Date().toLocaleTimeString("vi-VN")}`);
+    } else {
+      const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(new Blob([vietCSV()], { type: "text/csv" })), download: tenTep || "kiem_tay_30.csv" });
+      a.click(); chuaLuu = false; trangThai("Trình duyệt này không ghi đè được: đã tải bản sao về thư mục Tải xuống; chép đè vào results/w6/do_abc/.");
+    }
+  } catch (e) { baoLoi("Không lưu được: " + e.message); }
+}
+
+// ---------- hiển thị ----------
+const gt = (r, c) => r[cot.indexOf(c)] ?? "";
+const dat = (r, c, v) => { r[cot.indexOf(c)] = v; };
+const MAU = /(mặt tiền|mặt phố|\bmt\b|kiệt|hẻm|ngõ|ngách|kiet|hem|cách (mặt tiền|mt|đường)[^.,;\n]{0,25}|ô ?tô|oto|xe hơi|lô góc|\bk\d+(\/\d+)*)/giu;
+function toSang(s) {
+  const e = s.replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
+  return document.getElementById("to_sang").checked ? e.replace(MAU, "<mark>$1</mark>") : e;
+}
+function ve() {
+  const r = dong[i];
+  document.getElementById("so").textContent = `${i + 1}/${dong.length}`;
+  document.getElementById("ma").textContent = gt(r, "id");
+  document.getElementById("tieude").innerHTML = toSang(gt(r, "tieu_de"));
+  document.getElementById("mota").innerHTML = toSang(gt(r, "mo_ta"));
+  document.getElementById("mota").scrollTop = 0;
+  document.getElementById("nhanmu").textContent = gt(r, "vi_tri_nhan");
+  const so = v => v === "" ? "—" : String(+v).replace(".", ",");
+  document.getElementById("rong").textContent = so(gt(r, "do_rong_nhan"));
+  document.getElementById("sau").textContent = so(gt(r, "do_sau_nhan"));
+  document.getElementById("gcmu").textContent = gt(r, "ghi_chu_doc_mu") || "—";
+  document.getElementById("ghichu").value = gt(r, "ghi_chu");
+  const dy = gt(r, "dong_y");
+  document.getElementById("b_co").className = dy === "co" ? "chon-co" : "";
+  document.getElementById("b_khong").className = dy === "khong" ? "chon-khong" : "";
+  document.getElementById("nhandung").hidden = dy !== "khong";
+  document.getElementById("b_truoc").disabled = i === 0;
+  document.getElementById("b_sau").disabled = i === dong.length - 1;
+  veDS();
+}
+function veDS() {
+  const ds = document.getElementById("ds"); ds.innerHTML = "";
+  dong.forEach((r, k) => {
+    const d = document.createElement("div"), dy = gt(r, "dong_y");
+    d.className = k === i ? "dang" : "";
+    d.innerHTML = `<span>${k + 1}. ${gt(r, "id")}</span><span class="${dy || "trong"}">${dy === "co" ? "✓ đồng ý" : dy === "khong" ? "✗ không" : "·"}</span>`;
+    d.onclick = () => { luuGhiChu(); i = k; ve(); };
+    ds.appendChild(d);
+  });
+  const xong = dong.filter(r => gt(r, "dong_y")).length, co = dong.filter(r => gt(r, "dong_y") === "co").length;
+  document.getElementById("dem").textContent = `Đã điền ${xong}/${dong.length}` + (xong ? ` · đồng ý ${co}/${xong} (${Math.round(100 * co / xong)}%)` : "");
+}
+function luuGhiChu() {
+  if (!dong.length) return;
+  const v = document.getElementById("ghichu").value.replace(/\r?\n/g, " ").trim();
+  if (v !== gt(dong[i], "ghi_chu")) { dat(dong[i], "ghi_chu", v); danhDau(); }
+}
+function traLoi(v) {
+  luuGhiChu(); dat(dong[i], "dong_y", v); danhDau(); ve();
+  if (v === "co" && i < dong.length - 1) setTimeout(() => { i++; ve(); }, 150);
+}
+function danhDau() { chuaLuu = true; trangThai("Có thay đổi chưa lưu", true); }
+function trangThai(s, chua = false) { const e = document.getElementById("trangthai"); e.textContent = s; e.className = chua ? "chua" : ""; }
+function baoLoi(s) { trangThai(s, true); alert(s); }
+
+// ---------- sự kiện ----------
+document.getElementById("b_mo").onclick = moTep;
+document.getElementById("b_luu").onclick = luu;
+document.getElementById("b_co").onclick = () => traLoi("co");
+document.getElementById("b_khong").onclick = () => traLoi("khong");
+document.getElementById("b_xoa").onclick = () => traLoi("");
+document.getElementById("b_truoc").onclick = () => { luuGhiChu(); if (i > 0) { i--; ve(); } };
+document.getElementById("b_sau").onclick = () => { luuGhiChu(); if (i < dong.length - 1) { i++; ve(); } };
+document.getElementById("to_sang").onchange = () => dong.length && ve();
+document.getElementById("ghichu").addEventListener("input", danhDau);
+document.querySelectorAll("#nhandung button").forEach(b => b.onclick = () => {
+  const g = document.getElementById("ghichu"), them = "Nhãn đúng: " + b.dataset.nhan;
+  g.value = g.value.replace(/Nhãn đúng: \w+;? ?/g, "").trim();
+  g.value = them + (g.value ? "; " + g.value : ""); luuGhiChu(); danhDau();
+});
+document.addEventListener("keydown", e => {
+  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "s") { e.preventDefault(); luu(); return; }
+  if (!dong.length || e.target.tagName === "TEXTAREA") return;
+  if (e.key === "1") traLoi("co");
+  else if (e.key === "2") traLoi("khong");
+  else if (e.key === "ArrowRight") document.getElementById("b_sau").click();
+  else if (e.key === "ArrowLeft") document.getElementById("b_truoc").click();
+});
+window.addEventListener("beforeunload", e => { if (chuaLuu) { e.preventDefault(); e.returnValue = ""; } });
+</script>
+</body>
+</html>

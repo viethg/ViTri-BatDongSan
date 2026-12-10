@@ -1,0 +1,19 @@
+
+===== 2026-11-27 09:29 | khoảng 90/80% cho h8s, hn_7e (điểm 404) =====
+TP. HCM (h8s): phần CV 256,354 tin; tập khóa 50,213 tin; R² tập khóa từ dự đoán đã lưu 0.8486 (bảng chấm 0.8486)
+  h8s 90% CV cùng mẫu  : n 256,354 | độ phủ 90.0% [89.4; 90.5] | hụt dưới 5.0%, hụt trên 5.0% | độ rộng trung vị 94.1% giá | Winkler 1.3845 | q -0.4585/+0.4531
+  h8s 90% CV chéo fold : n 256,354 | độ phủ 90.0% [89.4; 90.5] | hụt dưới 5.0%, hụt trên 5.0% | độ rộng trung vị 94.5% giá | Winkler 1.3854 | q -0.4602/+0.4490;-0.4614/+0.4593;-0.4547/+0.4575;-0.4562/+0.4444;-0.4604/+0.4556
+  h8s 90% tập khóa     : n 50,213 | độ phủ 90.0% [89.2; 90.7] | hụt dưới 4.9%, hụt trên 5.2% | độ rộng trung vị 94.1% giá | Winkler 1.3934 | q -0.4585/+0.4531
+  h8s 80% CV cùng mẫu  : n 256,354 | độ phủ 80.0% [79.2; 80.8] | hụt dưới 10.0%, hụt trên 10.0% | độ rộng trung vị 65.7% giá | Winkler 1.0725 | q -0.3185/+0.3253
+  h8s 80% CV chéo fold : n 256,354 | độ phủ 80.0% [79.2; 80.7] | hụt dưới 10.0%, hụt trên 10.0% | độ rộng trung vị 65.8% giá | Winkler 1.0730 | q -0.3196/+0.3242;-0.3198/+0.3287;-0.3140/+0.3286;-0.3186/+0.3180;-0.3198/+0.3279
+  h8s 80% tập khóa     : n 50,213 | độ phủ 80.1% [79.0; 81.1] | hụt dưới 9.8%, hụt trên 10.1% | độ rộng trung vị 65.7% giá | Winkler 1.0763 | q -0.3185/+0.3253
+  đã ghi poc/data_hcm/khoang.json và cập nhật MANIFEST_POC.csv: {'h8s_OOF_90': [-0.4585454067959196, 0.453093973420172], 'h8s_OOF_80': [-0.31845659370777923, 0.32529203398615003], 'phu_cv_cheo_90': 0.8997675089914727, 'phu_khoa_90': 0.8997470774500628, 'phu_cv_cheo_80': 0.7998899958650928, 'phu_khoa_80': 0.8011869436201781, 'cach_tinh': 'phân vị phần dư ngoài fold s42 trên phần CV (decision_log điểm 404)'}
+Hà Nội (hn_7e): phần CV 227,281 tin; tập khóa 41,458 tin; R² tập khóa từ dự đoán đã lưu 0.8283 (bảng chấm 0.8283)
+  hn_7e 90% CV cùng mẫu  : n 227,281 | độ phủ 90.0% [89.0; 90.7] | hụt dưới 5.0%, hụt trên 5.0% | độ rộng trung vị 86.9% giá | Winkler 1.2930 | q -0.4165/+0.4241
+  hn_7e 90% CV chéo fold : n 227,281 | độ phủ 90.0% [89.0; 90.7] | hụt dưới 5.0%, hụt trên 5.0% | độ rộng trung vị 87.2% giá | Winkler 1.2942 | q -0.4111/+0.4297;-0.4152/+0.4256;-0.4221/+0.4237;-0.4214/+0.4279;-0.4126/+0.4154
+  hn_7e 90% tập khóa     : n 41,458 | độ phủ 90.4% [89.7; 91.1] | hụt dưới 4.4%, hụt trên 5.2% | độ rộng trung vị 86.9% giá | Winkler 1.3037 | q -0.4165/+0.4241
+  hn_7e 80% CV cùng mẫu  : n 227,281 | độ phủ 80.0% [78.8; 80.9] | hụt dưới 10.0%, hụt trên 10.0% | độ rộng trung vị 62.1% giá | Winkler 1.0025 | q -0.3034/+0.3072
+  hn_7e 80% CV chéo fold : n 227,281 | độ phủ 80.0% [78.8; 80.9] | hụt dưới 10.0%, hụt trên 10.0% | độ rộng trung vị 62.2% giá | Winkler 1.0032 | q -0.2971/+0.3116;-0.3032/+0.3081;-0.3085/+0.3046;-0.3066/+0.3090;-0.3018/+0.3031
+  hn_7e 80% tập khóa     : n 41,458 | độ phủ 80.7% [79.7; 81.5] | hụt dưới 8.6%, hụt trên 10.7% | độ rộng trung vị 62.1% giá | Winkler 1.0026 | q -0.3034/+0.3072
+  đã ghi poc/data_hn/khoang.json và cập nhật MANIFEST_POC.csv: {'hn_7e_OOF_90': [-0.4164960714573036, 0.424142526234629], 'hn_7e_OOF_80': [-0.30343781908448975, 0.3072271293115154], 'phu_cv_cheo_90': 0.8998464455893805, 'phu_khoa_90': 0.9044092816826668, 'phu_cv_cheo_80': 0.7995564961435404, 'phu_khoa_80': 0.8065270876549762, 'cach_tinh': 'phân vị phần dư ngoài fold s42 trên phần CV (decision_log điểm 404)'}
+Xong 09:29

@@ -1,0 +1,70 @@
+﻿ma_gia_thuyet,mo_hinh,mau,tinh,so_tin,so_du_an,so_khu,chi_tieu,uoc_luong_pct,ktc_lo,ktc_hi,n_boot_hop_le,so_du_an_co_bien_doi,so_tin_bien_1,ghi_chu
+A1,(a) tuyến tính,tin có tang_so,Hà Nội,1829,244,209,tang_so (mỗi tầng),0.207,0.091,0.4,1000.0,185.0,1829.0,
+A1,(a) tuyến tính,tin có tang_so,Hồ Chí Minh,0,0,0,(không có tin),,,,,,,KHÔNG ƯỚC ĐƯỢC: 0 tin
+A1,(a) tuyến tính,tin có tang_so,chung,1829,244,209,tang_so (mỗi tầng),0.207,0.091,0.4,1000.0,185.0,1829.0,
+A1,(b) cờ tầng ≤ 3,tin có tang_so,Hà Nội,1829,244,209,tầng ≤ 3 so với > 3,-1.74,-6.124,3.381,1000.0,73.0,177.0,
+A1,(b) cờ tầng ≤ 3,tin có tang_so,Hồ Chí Minh,0,0,0,(không có tin),,,,,,,KHÔNG ƯỚC ĐƯỢC: 0 tin
+A1,(b) cờ tầng ≤ 3,tin có tang_so,chung,1829,244,209,tầng ≤ 3 so với > 3,-1.74,-6.124,3.381,1000.0,73.0,177.0,
+A1,(c) gãy khúc tại 20,tin có tang_so,Hà Nội,1829,244,209,dốc tầng 1–20 (mỗi tầng),0.155,-0.037,0.382,1000.0,180.0,1829.0,
+A1,(c) gãy khúc tại 20,tin có tang_so,Hà Nội,1829,244,209,dốc trên tầng 20 (mỗi tầng),0.283,0.111,0.61,1000.0,103.0,429.0,
+A1,(c) gãy khúc tại 20,tin có tang_so,Hồ Chí Minh,0,0,0,(không có tin),,,,,,,KHÔNG ƯỚC ĐƯỢC: 0 tin
+A1,(c) gãy khúc tại 20,tin có tang_so,chung,1829,244,209,dốc tầng 1–20 (mỗi tầng),0.155,-0.037,0.382,1000.0,180.0,1829.0,
+A1,(c) gãy khúc tại 20,tin có tang_so,chung,1829,244,209,dốc trên tầng 20 (mỗi tầng),0.283,0.111,0.61,1000.0,103.0,429.0,
+A1,nhóm chữ (mốc trung),tin có tang_nhom (DeepSeek),Hà Nội,234,109,97,tầng thấp so với tầng trung,-9.975,-32.637,15.864,1000.0,3.0,3.0,KHÔNG ĐỦ DỮ LIỆU (< 5 dự án có biến đổi)
+A1,nhóm chữ (mốc trung),tin có tang_nhom (DeepSeek),Hà Nội,234,109,97,tầng cao so với tầng trung,5.903,-5.03,29.864,1000.0,14.0,44.0,
+A1,nhóm chữ (mốc trung),tin có tang_nhom (DeepSeek),Hồ Chí Minh,0,0,0,(không có tin),,,,,,,KHÔNG ƯỚC ĐƯỢC: 0 tin
+A1,nhóm chữ (mốc trung),tin có tang_nhom (DeepSeek),chung,234,109,97,tầng thấp so với tầng trung,-9.975,-32.637,15.864,1000.0,3.0,3.0,KHÔNG ĐỦ DỮ LIỆU (< 5 dự án có biến đổi)
+A1,nhóm chữ (mốc trung),tin có tang_nhom (DeepSeek),chung,234,109,97,tầng cao so với tầng trung,5.903,-5.03,29.864,1000.0,14.0,44.0,
+A2,tầng xấu + tuyến tính,tin có tang_so,Hà Nội,1829,244,209,tang_so (mỗi tầng),0.202,0.084,0.395,1000.0,185.0,1829.0,
+A2,tầng xấu + tuyến tính,tin có tang_so,Hà Nội,1829,244,209,"tầng 4, 13, 14 (kiểm soát tang_so)",-1.633,-4.511,1.481,1000.0,41.0,85.0,
+A2,tầng xấu + tuyến tính,tin có tang_so,Hồ Chí Minh,0,0,0,(không có tin),,,,,,,KHÔNG ƯỚC ĐƯỢC: 0 tin
+A2,tầng xấu + tuyến tính,tin có tang_so,chung,1829,244,209,tang_so (mỗi tầng),0.202,0.084,0.395,1000.0,185.0,1829.0,
+A2,tầng xấu + tuyến tính,tin có tang_so,chung,1829,244,209,"tầng 4, 13, 14 (kiểm soát tang_so)",-1.633,-4.511,1.481,1000.0,41.0,85.0,
+A5,riêng,bỏ nhieu_can,Hà Nội,39371,369,319,căn góc,0.039,-0.607,0.798,1000.0,305.0,5584.0,
+A5,riêng,bỏ nhieu_can,Hồ Chí Minh,31787,340,314,căn góc,2.683,1.287,4.181,1000.0,247.0,3209.0,
+A5,riêng,bỏ nhieu_can,chung,71158,709,633,căn góc,0.859,0.159,1.641,1000.0,552.0,8793.0,
+A4,riêng (mọi tin),bỏ nhieu_can,Hà Nội,39371,369,319,view_dep (LLM),1.859,0.732,3.065,1000.0,202.0,1867.0,
+A4,riêng (mọi tin),bỏ nhieu_can,Hồ Chí Minh,31787,340,314,view_dep (LLM),,,,,,,KHÔNG ƯỚC ĐƯỢC: biến không thay đổi trong dự án nào
+A4,riêng (mọi tin),bỏ nhieu_can,chung,71158,709,633,view_dep (LLM),1.287,0.094,2.69,1000.0,202.0,1867.0,
+A4,riêng (chỉ tin đã đọc LLM),"bỏ nhieu_can, chỉ tin đã đọc LLM",Hà Nội,13087,336,289,view_dep (LLM),2.039,0.684,3.472,1000.0,199.0,1867.0,
+A4,riêng (chỉ tin đã đọc LLM),"bỏ nhieu_can, chỉ tin đã đọc LLM",Hồ Chí Minh,0,0,0,(không có tin),,,,,,,KHÔNG ƯỚC ĐƯỢC: 0 tin
+A4,riêng (chỉ tin đã đọc LLM),"bỏ nhieu_can, chỉ tin đã đọc LLM",chung,13087,336,289,view_dep (LLM),2.039,0.684,3.472,1000.0,199.0,1867.0,
+A4,"riêng, nguồn regex (tham khảo)",bỏ nhieu_can,Hà Nội,39371,369,319,"view_dep (regex, tham khảo)",1.761,0.607,2.863,1000.0,214.0,3557.0,
+A4,"riêng, nguồn regex (tham khảo)",bỏ nhieu_can,Hồ Chí Minh,31787,340,314,"view_dep (regex, tham khảo)",6.64,4.888,8.733,1000.0,149.0,3584.0,
+A4,"riêng, nguồn regex (tham khảo)",bỏ nhieu_can,chung,71158,709,633,"view_dep (regex, tham khảo)",4.463,3.265,5.761,1000.0,363.0,7141.0,
+A3,m0: như 1a (mọi tin),tất cả tin,Hà Nội,40314,369,319,hướng (Tây + Tây Nam) so với (Đông Nam + Nam),1.439,0.342,2.487,1000.0,,3256.0,
+A3,m0: như 1a (mọi tin),tất cả tin,Hồ Chí Minh,31787,340,314,hướng (Tây + Tây Nam) so với (Đông Nam + Nam),1.287,-0.5,3.335,1000.0,,1505.0,
+A3,m0: như 1a (mọi tin),tất cả tin,chung,72101,709,633,hướng (Tây + Tây Nam) so với (Đông Nam + Nam),1.629,0.676,2.617,1000.0,,4761.0,
+A3,m1: hướng (bỏ nhieu_can),bỏ nhieu_can,Hà Nội,39371,369,319,hướng (Tây + Tây Nam) so với (Đông Nam + Nam),1.267,0.196,2.27,1000.0,,3207.0,
+A3,m1: hướng (bỏ nhieu_can),bỏ nhieu_can,Hồ Chí Minh,31787,340,314,hướng (Tây + Tây Nam) so với (Đông Nam + Nam),1.287,-0.5,3.335,1000.0,,1505.0,
+A3,m1: hướng (bỏ nhieu_can),bỏ nhieu_can,chung,71158,709,633,hướng (Tây + Tây Nam) so với (Đông Nam + Nam),1.502,0.575,2.496,1000.0,,4712.0,
+A3,m2: + view_dep,bỏ nhieu_can,Hà Nội,39371,369,319,view_dep (LLM),1.911,0.844,3.101,1000.0,202.0,1867.0,
+A3,m2: + view_dep,bỏ nhieu_can,Hà Nội,39371,369,319,hướng (Tây + Tây Nam) so với (Đông Nam + Nam),1.272,0.185,2.284,1000.0,,3207.0,
+A3,m2: + view_dep,bỏ nhieu_can,Hồ Chí Minh,31787,340,314,view_dep (LLM),,,,,,,KHÔNG ƯỚC ĐƯỢC: biến không thay đổi trong dự án nào (bỏ khỏi mô hình)
+A3,m2: + view_dep,bỏ nhieu_can,Hồ Chí Minh,31787,340,314,hướng (Tây + Tây Nam) so với (Đông Nam + Nam),1.287,-0.5,3.335,1000.0,,1505.0,
+A3,m2: + view_dep,bỏ nhieu_can,chung,71158,709,633,view_dep (LLM),1.276,0.119,2.628,1000.0,202.0,1867.0,
+A3,m2: + view_dep,bỏ nhieu_can,chung,71158,709,633,hướng (Tây + Tây Nam) so với (Đông Nam + Nam),1.505,0.579,2.497,1000.0,,4712.0,
+A3,m2r: + view_dep regex (tham khảo),bỏ nhieu_can,Hà Nội,39371,369,319,"view_dep (regex, tham khảo)",1.84,0.707,2.967,1000.0,214.0,3557.0,
+A3,m2r: + view_dep regex (tham khảo),bỏ nhieu_can,Hà Nội,39371,369,319,hướng (Tây + Tây Nam) so với (Đông Nam + Nam),1.283,0.197,2.298,1000.0,,3207.0,
+A3,m2r: + view_dep regex (tham khảo),bỏ nhieu_can,Hồ Chí Minh,31787,340,314,"view_dep (regex, tham khảo)",6.513,4.76,8.593,1000.0,149.0,3584.0,
+A3,m2r: + view_dep regex (tham khảo),bỏ nhieu_can,Hồ Chí Minh,31787,340,314,hướng (Tây + Tây Nam) so với (Đông Nam + Nam),1.544,-0.12,3.457,1000.0,,1505.0,
+A3,m2r: + view_dep regex (tham khảo),bỏ nhieu_can,chung,71158,709,633,"view_dep (regex, tham khảo)",4.441,3.237,5.718,1000.0,363.0,7141.0,
+A3,m2r: + view_dep regex (tham khảo),bỏ nhieu_can,chung,71158,709,633,hướng (Tây + Tây Nam) so với (Đông Nam + Nam),1.583,0.666,2.53,1000.0,,4712.0,
+A3,m3: + view_dep + căn góc = đo chung A3+A4+A5 (mọi tin),bỏ nhieu_can,Hà Nội,39371,369,319,view_dep (LLM),1.914,0.823,3.119,1000.0,202.0,1867.0,
+A3,m3: + view_dep + căn góc = đo chung A3+A4+A5 (mọi tin),bỏ nhieu_can,Hà Nội,39371,369,319,căn góc,-0.031,-0.69,0.741,1000.0,305.0,5584.0,
+A3,m3: + view_dep + căn góc = đo chung A3+A4+A5 (mọi tin),bỏ nhieu_can,Hà Nội,39371,369,319,hướng (Tây + Tây Nam) so với (Đông Nam + Nam),1.271,0.187,2.286,1000.0,,3207.0,
+A3,m3: + view_dep + căn góc = đo chung A3+A4+A5 (mọi tin),bỏ nhieu_can,Hồ Chí Minh,31787,340,314,căn góc,2.626,1.237,4.165,1000.0,247.0,3209.0,
+A3,m3: + view_dep + căn góc = đo chung A3+A4+A5 (mọi tin),bỏ nhieu_can,Hồ Chí Minh,31787,340,314,view_dep (LLM),,,,,,,KHÔNG ƯỚC ĐƯỢC: biến không thay đổi trong dự án nào (bỏ khỏi mô hình)
+A3,m3: + view_dep + căn góc = đo chung A3+A4+A5 (mọi tin),bỏ nhieu_can,Hồ Chí Minh,31787,340,314,hướng (Tây + Tây Nam) so với (Đông Nam + Nam),1.367,-0.461,3.451,1000.0,,1505.0,
+A3,m3: + view_dep + căn góc = đo chung A3+A4+A5 (mọi tin),bỏ nhieu_can,chung,71158,709,633,view_dep (LLM),1.166,-0.022,2.557,1000.0,202.0,1867.0,
+A3,m3: + view_dep + căn góc = đo chung A3+A4+A5 (mọi tin),bỏ nhieu_can,chung,71158,709,633,căn góc,0.866,0.171,1.67,1000.0,552.0,8793.0,
+A3,m3: + view_dep + căn góc = đo chung A3+A4+A5 (mọi tin),bỏ nhieu_can,chung,71158,709,633,hướng (Tây + Tây Nam) so với (Đông Nam + Nam),1.53,0.604,2.499,1000.0,,4712.0,
+CHUNG,A1 tuyến tính + A3 + A4 + A5 (tin có tang_so),tin có tang_so,Hà Nội,1829,244,209,tang_so (mỗi tầng),0.21,0.093,0.403,1000.0,185.0,1829.0,
+CHUNG,A1 tuyến tính + A3 + A4 + A5 (tin có tang_so),tin có tang_so,Hà Nội,1829,244,209,view_dep (LLM),2.176,-0.035,4.137,1000.0,84.0,247.0,
+CHUNG,A1 tuyến tính + A3 + A4 + A5 (tin có tang_so),tin có tang_so,Hà Nội,1829,244,209,căn góc,0.607,-1.125,2.829,1000.0,134.0,364.0,
+CHUNG,A1 tuyến tính + A3 + A4 + A5 (tin có tang_so),tin có tang_so,Hà Nội,1829,244,209,hướng (Tây + Tây Nam) so với (Đông Nam + Nam),2.402,-0.701,7.702,1000.0,,165.0,
+CHUNG,A1 tuyến tính + A3 + A4 + A5 (tin có tang_so),tin có tang_so,Hồ Chí Minh,0,0,0,(không có tin),,,,,,,KHÔNG ƯỚC ĐƯỢC: 0 tin
+CHUNG,A1 tuyến tính + A3 + A4 + A5 (tin có tang_so),tin có tang_so,chung,1829,244,209,tang_so (mỗi tầng),0.21,0.093,0.403,1000.0,185.0,1829.0,
+CHUNG,A1 tuyến tính + A3 + A4 + A5 (tin có tang_so),tin có tang_so,chung,1829,244,209,view_dep (LLM),2.176,-0.035,4.137,1000.0,84.0,247.0,
+CHUNG,A1 tuyến tính + A3 + A4 + A5 (tin có tang_so),tin có tang_so,chung,1829,244,209,căn góc,0.607,-1.125,2.829,1000.0,134.0,364.0,
+CHUNG,A1 tuyến tính + A3 + A4 + A5 (tin có tang_so),tin có tang_so,chung,1829,244,209,hướng (Tây + Tây Nam) so với (Đông Nam + Nam),2.402,-0.701,7.702,1000.0,,165.0,

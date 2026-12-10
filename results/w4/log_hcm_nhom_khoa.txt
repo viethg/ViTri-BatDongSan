@@ -1,0 +1,56 @@
+data/processed/df_scope_hcm.parquet: 306,567 tin; đơn vị 10,335; phường (quận|phường) 272
+Nhóm tài sản: 300,352 | nhóm ≥ 2 tin 6,108 (12,323 tin) | lớn nhất 8 tin
+Nhóm đơn vị: 10,335 đơn vị → 10,046 nhóm | nhóm ≥ 2 đơn vị 232 | lớn nhất 2561 tin (5 đơn vị) | nhóm trải ≥ 2 phường: 0 (kỳ vọng 0)
+
+Tin được bảo vệ: 130 id đã in ra trong 3 file; quy về 35 tin của df_scope_hcm, 33 nhóm đơn vị
+Tập kiểm tra cuối: 50,213 tin (16.4%), 3,542 nhóm đơn vị | phần CV 256,354 tin | md5 457318288feb15a3aabc756151cf30e5
+Tỉ lệ nhà: tập khóa 90.2% | toàn bộ 90.1% | phần CV 90.0%
+Phân bố theo tháng (%):
+              toan_bo_pct  khoa_pct  chenh
+published_at                              
+2025-06              8.10      8.39   0.29
+2025-07              9.35      9.45   0.10
+2025-08              8.30      7.84  -0.46
+2025-09              8.70      8.81   0.11
+2025-10             11.45     11.44  -0.01
+2025-11             10.65     11.06   0.41
+2025-12             12.64     12.86   0.22
+2026-01              8.09      7.93  -0.16
+2026-02              6.14      6.13  -0.01
+2026-03             16.56     16.08  -0.48
+Tỉ lệ tập khóa theo phường: nhỏ nhất 0.0%, trung vị 16.2%, lớn nhất 20.0%; phường tỉ lệ 0: 3
+Theo quận:
+                n  khoa  ti_le
+quan                          
+Gò Vấp      33734  5937  0.176
+Tân Bình    32262  5352  0.166
+Bình Thạnh  27555  4507  0.164
+Tân Phú     26101  4299  0.165
+Bình Tân    24897  4136  0.166
+7           20861  3282  0.157
+12          20034  3254  0.162
+Phú Nhuận   17707  2939  0.166
+1           17250  2888  0.167
+Thủ Đức     14522  2431  0.167
+3           14159  2335  0.165
+10          11606  1764  0.152
+Nhà Bè       8688   964  0.111
+8            6363  1049  0.165
+6            5964   968  0.162
+Bình Chánh   5297   850  0.160
+Hóc Môn      4241   702  0.166
+11           3825   634  0.166
+Củ Chi       3736   610  0.163
+5            3460   600  0.173
+4            3029   491  0.162
+Cần Giờ      1276   221  0.173
+Nhóm tài sản có tin ở cả hai phía: 230 nhóm, 468 tin (nối qua (ii) khác phường; như Đà Nẵng)
+
+Assert đạt: nhóm đơn vị và phường nằm gọn trong một fold; tập khóa không giao phần CV; không tin bảo vệ nào trong tập khóa.
+   fold_don_vi_s42 : cỡ [51154, 51098, 51770, 51162, 51170] | lớn/nhỏ 1.013
+   fold_don_vi_s43 : cỡ [51204, 51174, 51162, 51162, 51652] | lớn/nhỏ 1.010
+   fold_don_vi_s44 : cỡ [51175, 52056, 51008, 51058, 51057] | lớn/nhỏ 1.021
+   fold_don_vi_s45 : cỡ [51953, 51367, 50836, 51407, 50791] | lớn/nhỏ 1.023
+   fold_don_vi_s46 : cỡ [51204, 51202, 51250, 51305, 51393] | lớn/nhỏ 1.004
+   fold_phuong     : cỡ [51279, 51261, 51279, 51259, 51276] | lớn/nhỏ 1.000
+   Nhóm tài sản trải ≥ 2 fold (s42): 454 nhóm, 918 tin

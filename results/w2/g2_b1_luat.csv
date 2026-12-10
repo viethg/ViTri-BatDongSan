@@ -1,0 +1,7 @@
+﻿luat,noi_dung,con_so,nguong,dat
+L1,"Độ phủ T0 mức 90% ≤ 87,0% và cận trên khoảng tin cậy < 90,0%","83,7% [82,3%; 85,0%]","≤ 87,0% và cận trên < 90,0%",True
+L2,Độ phủ U0 lệch ≤ 3 điểm % ở cả hai mức,"mức 90%: 90,7% (lệch 0,7 điểm); mức 80%: 81,0% (lệch 1,0 điểm)",|lệch| ≤ 3 điểm ở cả hai mức,True
+L3 (U1 so với U0),"Hiệu điểm Winkler mức 90% U1 − U0 có khoảng tin cậy không chứa 0, theo chiều giảm","-0,0993 [-0,1201; -0,0816]",cận trên < 0,True
+L3 (U2 so với U1),"Hiệu điểm Winkler mức 90% U2 − U1 có khoảng tin cậy không chứa 0, theo chiều giảm","-0,0396 [-0,0606; -0,0200]",cận trên < 0,True
+L4,"Biến thể được chọn (U2): MdAPE của 50% số tin dễ nhất ≤ 10,0%","10,18% [9,74; 10,64]","≤ 10,0%",False
+L5,"Biến thể được chọn: U0 → U1 → U2, dừng ở bước đầu tiên không có ích",U2,theo L3,U2

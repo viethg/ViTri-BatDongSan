@@ -1,0 +1,22 @@
+﻿ma,loai,ten,chieu_du_kien,tinh,nhan,uoc_luong_pct,ktc95_lo,ktc95_hi,p_bootstrap,hang_holm,p_holm,muc_ktc_hieu_chinh,ktc_hc_lo,ktc_hc_hi,du_du_lieu,ket_luan
+A6,quyet_dinh,"diện tích gấp đôi → giá/m² (2^β − 1), không phòng ngủ",-,chung,0.6931471805599453,-3.181,-5.281,-1.045,0.004,3.0,0.024,0.99167,-5.865,-0.443,True,xác nhận
+A8,quyet_dinh,nội thất đầy đủ + cao cấp so với thô + cơ bản (không rõ: cờ riêng),+,chung,,-0.241,-1.056,0.572,0.5857,8.0,0.8396,0.95,-1.056,0.572,True,không đủ dữ liệu
+A9,quyet_dinh,có sổ so với HĐMB + chờ sổ (không rõ: cờ riêng),+,chung,,-1.627,-4.198,1.378,0.2909,7.0,0.8396,0.975,-4.374,1.832,True,không đủ dữ liệu
+A10,quyet_dinh,"chủ đầu tư đăng so với bán lại, bỏ quang_cao (không rõ: cờ riêng)",±,chung,,1.261,-0.62,3.295,0.2329,6.0,0.8396,0.98333,-1.0,3.8,True,không đủ dữ liệu
+B3,quyet_dinh,"chủ đầu tư lớn (không V) so với vừa/nhỏ, mẫu B3 ∪ V, cùng mô hình với V",+,chung,,21.802,-13.433,70.991,0.1679,4.0,0.8396,0.99,-37.343,99.639,True,không đủ dữ liệu
+B5,quyet_dinh,khu lớn — cách (i) đại đô thị (khu ≥ 3 dự án),+,chung,,11.248,-5.189,23.702,0.1799,5.0,0.8396,0.9875,-9.737,27.939,True,không đủ dữ liệu
+D1,quyet_dinh,V so với mọi dự án khác,+,chung,,43.208,24.528,89.35,0.002,1.0,0.016,0.99375,0.0,141.456,True,xác nhận
+P1,quyet_dinh,"nhà ở xã hội, dự án ≥ 5 tin",-,chung,,-27.021,-42.42,-13.866,0.002,2.0,0.016,0.99286,-47.713,-5.709,True,xác nhận
+A11,phu,có ưu đãi,+,chung,,0.801,-0.866,2.446,0.3988,,,0.95,-0.866,2.446,True,(phụ) không đủ dữ liệu
+P6,phu,đang xây so với đã bàn giao (không rõ: cờ riêng),-,chung,,-1.345,-3.445,0.635,0.2069,,,0.95,-3.445,0.635,True,(phụ) không đủ dữ liệu
+A6,phu,"diện tích gấp đôi, có phòng ngủ",-,chung,0.6931471805599453,-7.036,-9.375,-4.656,0.001,,,0.95,-9.375,-4.656,True,(phụ) xác nhận
+A10,phu,"chủ đầu tư so với bán lại, có quang_cao",±,chung,,1.914,0.155,3.781,0.032,,,0.95,0.155,3.781,True,(phụ) xác nhận (+)
+B5,phu,(ii) diện tích vùng OSM gấp đôi,+,chung,0.6931471805599453,1.563,-0.257,3.915,0.1049,,,0.95,-0.257,3.915,True,(phụ) không đủ dữ liệu
+D1,phu,"V so với vừa/nhỏ, mẫu B3 ∪ V, cùng mô hình với cdt_lon",+,chung,,34.116,-1.681,80.622,0.072,,,0.95,-1.681,80.622,True,(phụ) không đủ dữ liệu
+CHUNG,phu,"đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): B3",+,chung,,21.497,7.147,40.346,0.007,,,0.95,7.147,40.346,True,(phụ) xác nhận
+CHUNG,phu,"đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): D1",+,chung,,43.125,20.609,83.887,0.005,,,0.95,20.609,83.887,True,(phụ) xác nhận
+CHUNG,phu,"đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): B5(i)",+,chung,,-1.699,-12.999,12.001,0.9215,,,0.95,-12.999,12.001,True,(phụ) không đủ dữ liệu
+CHUNG,phu,"đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): P1",-,chung,,-22.74,-40.302,-8.784,0.009,,,0.95,-40.302,-8.784,True,(phụ) xác nhận
+CHUNG,phu,"đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): P5",-,chung,,-35.788,-42.609,0.0,0.3638,,,0.95,-42.609,0.0,False,(phụ) không đủ dữ liệu
+P5,phu,cấp tin trong dự án: cờ officetel / condotel / 50 năm (regex),-,chung,,-3.728,-10.003,2.223,0.2849,,,0.95,-10.003,2.223,True,(phụ) không đủ dữ liệu
+P3,phu,"cấp tin so trong phường: tin tập thể (có hoặc không dự án) so với tin cùng phường, FE phường + tỉnh × tháng",±,chung,,-16.711,-19.805,-10.478,0.001,,,0.95,-19.805,-10.478,True,(phụ) xác nhận (−)

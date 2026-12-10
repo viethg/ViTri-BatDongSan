@@ -1,0 +1,622 @@
+﻿pl,key,kieu_59,diem_59,gia_vt1_59,gia_vt2_59,gia_vt3_59,gia_vt4_59,gia_vt5_59,nhieu_doan_59,trung_ten_59,ten_ocr_59,stt_59,n_tin_59,kieu_45,diem_45,gia_vt1_45,gia_vt2_45,gia_vt3_45,gia_vt4_45,gia_vt5_45,nhieu_doan_45,trung_ten_45,ten_ocr_45,stt_45,n_tin_45,r
+I,30 thang 4,chinh_xac,1.0,78.3,,,,,False,False,30Tháng4,4,56,chinh_xac,1.0,102.16,,,,,False,False,30Tháng4,4,56,1.3047254150702428
+I,an bac 1,chinh_xac,1.0,16.16,,,,,False,False,An Bac 1,5,4,cua_so,0.909,24.12,,,,,False,False,An Bc 1,5,4,1.4925742574257426
+I,an cu 1,chinh_xac,1.0,38.79,,,,,False,False,An Cu 1,10,3,cua_so,0.8,24.12,,,,,False,False,An Bc 1,5,3,0.6218097447795824
+I,an cu 2,chinh_xac,1.0,38.79,,,,,False,False,An Cu 2,11,10,chinh_xac,1.0,50.47,,,,,False,False,An Cu 2,11,10,1.3011085331270946
+I,an cu 4,chinh_xac,1.0,36.25,,,,,False,False,AnCu'4,13,21,cua_so,0.8,48.1,,,,,False,False,AnCr4,13,21,1.326896551724138
+I,an cu 5,chinh_xac,1.0,36.25,,,,,False,False,AnCu5,14,19,chinh_xac,1.0,48.07,,,,,False,False,An Cu 5,14,19,1.3260689655172413
+I,an cu 6,chinh_xac,1.0,36.25,,,,,False,False,An Cu' 6,15,2,chinh_xac,1.0,48.07,,,,,False,False,AnCu6,15,2,1.3260689655172413
+I,an cu 7,chinh_xac,1.0,36.25,,,,,False,False,AnCu7,16,37,chinh_xac,1.0,46.96,,,,,False,False,AnCu7,16,37,1.295448275862069
+I,an don 3,cua_so,0.909,50.02,,,,,False,False,An Bn 3,21,3,chinh_xac,1.0,66.74,,,,,False,False,AnDôn3,21,3,1.3342662934826068
+I,an duong vuong,chinh_xac,1.0,40.31,,,,,False,False,An Du'o'ng Vuong,17,100,cua_so,0.833,61.25,,,,,False,False,AnDuongVuflg,17,100,1.5194740759116843
+I,an hai 19,cua_so,0.857,21.45,,,,,False,False,An Hal 19,42,1,cua_so,0.857,27.64,,,,,False,False,AnHãj 19,42,1,1.2885780885780886
+I,an hai 3,chinh_xac,1.0,24.44,,,,,False,False,An Hãi 3,27,3,cua_so,0.833,21.29,,,,,False,False,An HOa 3,57,3,0.8711129296235678
+I,an hai 8,cua_so,0.833,24.44,,,,,False,False,An Hal 8,32,2,cua_so,0.833,21.29,,,,,False,False,An Hàa 8,62,2,0.8711129296235678
+I,an hai bac 1,cua_so,0.824,19.5,,,,,False,False,An Hãj Bc 1,46,4,cua_so,0.824,25.16,,,,,False,False,AnH6jBäc1,46,4,1.2902564102564102
+I,an hai bac 8,cua_so,0.824,20.8,,,,,False,False,An Hal Bc 8,53,2,cua_so,0.8,21.29,,,,,False,False,An Hàa 8,62,2,1.0235576923076923
+I,an hoa 10,chinh_xac,1.0,13.31,7.26,6.06,4.94,4.03,False,False,An HOa 10,64,7,cua_so,0.857,17.47,8.35,6.97,5.68,4.63,False,False,An Hon 10,64,7,1.3125469571750563
+I,an hoa 12,chinh_xac,1.0,18.98,,,,,False,False,An Hôa 12,66,14,chinh_xac,1.0,26.9,,,,,False,False,AnHôa12,66,14,1.417281348788198
+I,an hoa 7,chinh_xac,1.0,15.89,,,,,False,False,An HOa 7,61,2,cua_so,0.833,31.62,,,,,False,False,An Haj 7,31,2,1.9899307740717431
+I,an hoa 9,chinh_xac,1.0,18.98,,,,,False,False,An Hôa 9,63,1,cua_so,0.833,26.9,,,,,False,False,An1-jôa9,63,1,1.417281348788198
+I,an my,cua_so,0.857,39.11,,,,,False,False,An M,67,27,cua_so,0.857,49.86,,,,,False,False,An M,72,27,1.27486576323191
+I,an my 7,cua_so,0.889,30.44,,,,,False,False,An M 7,73,1,cua_so,0.8,38.72,,,,,False,False,AnMS'7,78,1,1.272010512483574
+I,an nhon 12,chinh_xac,1.0,27.17,13.63,11.7,9.89,8.23,False,False,An Nhon 12,87,25,chinh_xac,1.0,34.47,15.67,13.46,11.37,9.46,False,False,AnNho'n 12,92,25,1.2686786897313211
+I,an nhon 15,chinh_xac,1.0,27.17,,,,,False,False,An Nhon 15,89,3,chinh_xac,1.0,34.47,,,,,False,False,AnNhon15,94,3,1.2686786897313211
+I,an nhon 3,chinh_xac,1.0,33.52,13.63,11.7,9.89,8.23,False,False,An Nho'n 3,78,32,chinh_xac,1.0,44.01,15.67,13.46,11.37,9.46,False,False,An Nhon 3,83,32,1.3129474940334127
+I,an nhon 9,chinh_xac,1.0,27.17,13.63,11.7,9.89,8.23,False,False,An Nhon 9,84,3,chinh_xac,1.0,34.47,15.67,13.46,11.37,9.46,False,False,An Nhon 9,89,3,1.2686786897313211
+I,an thuong 10,cua_so,0.9,36.66,,,,,False,False,An Thu'qng 10,100,25,cua_so,0.857,51.3,,,,,False,False,AnThu'oiig 10,105,25,1.3993453355155483
+I,an thuong 14,cua_so,0.9,27.82,15.42,13.24,10.87,8.92,False,False,An Thuyng 14,103,34,chinh_xac,1.0,39.19,,,,,False,False,An Thu'o'ng 14,108,34,1.4086987778576563
+I,an thuong 15,cua_so,0.9,26.45,,,,,False,False,An Thuyng 15,104,24,cua_so,0.857,37.28,,,,,False,False,An Thu'ono 15 F,109,24,1.4094517958412098
+I,an thuong 16,cua_so,0.9,26.45,,,,,False,False,An Thu'çng 16,105,32,chinh_xac,1.0,37.19,,,,,False,False,AnThu'ong 16,110,32,1.4060491493383742
+I,an thuong 17,cua_so,0.947,29.71,,,,,False,False,An Thu9ng 17,106,39,cua_so,0.857,41.77,,,,,False,False,AnThu'rnig 17,111,39,1.4059239313362504
+I,an thuong 18,chinh_xac,1.0,26.45,15.42,13.24,10.87,8.92,False,False,An Thu'ong 18,107,34,cua_so,0.8,37.3,,14.56,,9.81,False,False,An Thtrog 18,112,34,1.4102079395085065
+I,an thuong 19,cua_so,0.842,29.71,,,,,False,False,An Tbu9ng 19,108,20,chinh_xac,1.0,7.51,,,,,False,False,An Thu'o'ng 19,113,20,0.25277684281386736
+I,an thuong 22,cua_so,0.947,33.11,,,,,False,False,An Thu9ng22,111,61,chinh_xac,1.0,46.96,17.94,5.33,2.57,0.32,False,False,An Thu'ong 22,116,61,1.4183026276049533
+I,an thuong 3,cua_so,0.889,94.62,,,,,False,False,An Thu'Qng 3,93,29,cua_so,0.889,147.23,,,,,False,False,An Thuqng 3,98,29,1.556013527795392
+I,an thuong 31,cua_so,0.857,60.02,,,,,False,False,An Thirong 31,119,23,chinh_xac,1.0,93.6,,,,,False,False,An Thuo'ng 31,124,23,1.5594801732755745
+I,an thuong 32,cua_so,0.9,60.02,,,,,False,False,An Thuçng 32,120,48,cua_so,0.857,93.6,,,,,False,False,An Thu'oiig 32,125,48,1.5594801732755745
+I,an thuong 33,cua_so,0.857,60.02,,,,,False,False,An Thirong 33,121,22,chinh_xac,1.0,93.6,,,,,False,False,An Thuong 33,126,22,1.5594801732755745
+I,an thuong 36,chinh_xac,1.0,64.51,,,,,False,False,An Thuong 36,124,12,cua_so,0.9,105.48,,,,,False,False,An Thuona 36,129,12,1.6350953340567354
+I,an thuong 37,chinh_xac,1.0,54.57,,,,,False,False,An Thuong 37,125,25,cua_so,0.9,83.4,,,,,False,False,An Thu'o'nu 37,130,25,1.5283122594832326
+I,an thuong 38,chinh_xac,1.0,54.57,,,,,False,False,An Thuong 38,126,19,chinh_xac,1.0,84.93,,,,,False,False,An Thu'ong 38,131,19,1.5563496426608028
+I,an thuong 40,cua_so,0.9,50.02,,,,,False,False,An ThuQng 40,128,6,cua_so,0.857,77.68,,,,,False,False,An Thuoiig 40,133,6,1.5529788084766094
+I,an trung 1,chinh_xac,1.0,39.07,19.23,15.48,12.64,9.71,False,False,An Trung 1,129,11,chinh_xac,1.0,51.48,22.11,17.8,14.54,11.17,False,False,An Trung 1,134,11,1.317635014077297
+I,an trung 14,chinh_xac,1.0,21.97,,,,,False,False,An Trung 14,141,1,chinh_xac,1.0,27.91,,,,,False,False,AnTrung14,146,1,1.270368684569868
+I,an trung 16,chinh_xac,1.0,21.97,,,,,False,False,An Trung 16,143,6,chinh_xac,1.0,27.91,,,,,False,False,AnTrung16,148,6,1.270368684569868
+I,an trung 2,chinh_xac,1.0,39.07,,,,,False,False,An Trung 2,130,2,chinh_xac,1.0,51.48,,,,,False,False,AnTrung2,135,2,1.317635014077297
+I,an trung 3,chinh_xac,1.0,44.8,,,,,False,False,AnTrung3,131,1,chinh_xac,1.0,70.12,,,,,False,False,AnTrung3,136,1,1.5651785714285715
+I,an trung 4,chinh_xac,1.0,27.01,,,,,False,False,An Trung 4,132,8,chinh_xac,1.0,34.28,,,,,False,False,AnTrung4,137,8,1.2691595705294336
+I,an trung 6,chinh_xac,1.0,21.97,,,,,False,False,An Trung 6,134,10,chinh_xac,1.0,27.91,,,,,False,False,AnTrung6,139,10,1.270368684569868
+I,an trung 7,chinh_xac,1.0,21.97,,,,,False,False,An Trung 7,135,3,chinh_xac,1.0,27.91,,,,,False,False,AnTrung7,140,3,1.270368684569868
+I,an trung dong 5,cua_so,1.0,30.46,,,,,False,False,An Trung BOng 5,148,1,chinh_xac,1.0,40.83,,,,,False,False,An Trung Dông 5,153,1,1.3404464871963229
+I,an trung dong 6,cua_so,0.917,30.46,,,,,False,False,An Trungf1Ong 6,149,7,chinh_xac,1.0,40.83,,,,,False,False,AnTrung Dông 6,154,7,1.3404464871963229
+I,an trung dong 7,cua_so,1.0,30.46,18.62,15.71,12.43,10.13,False,False,AnTrungBông7,150,31,chinh_xac,1.0,40.83,21.41,18.07,14.29,11.65,False,False,An Trung Dông 7,155,31,1.3404464871963229
+I,an xuan,chinh_xac,1.0,31.17,,,,,False,False,An Xuan,152,2,cua_so,0.923,25.87,,,,,False,False,AnXuânl,158,2,0.8299647096567212
+I,ba giang 6,chinh_xac,1.0,8.17,,,,,False,False,BáGiáng6,181,7,chinh_xac,1.0,16.44,,,,,False,False,BáGiáng6,190,7,2.0122399020807835
+I,ba giang 7,chinh_xac,1.0,8.17,,,,,False,False,Ba Giáng7,182,6,chinh_xac,1.0,6.44,,,,,False,False,BáGiáng7,191,6,0.788249694002448
+I,bat nan cong chua,cua_so,0.929,14.14,,,,,False,False,BátNàn CôngChña,193,52,cua_so,0.857,23.9,,,,,False,False,BltNànCôngChOa,202,52,1.69024045261669
+I,bau gia thuong 2,cua_so,0.923,10.8,,,,,False,False,Bàu Cia Thu'ong2,196,8,cua_so,0.8,13.66,,,,,False,False,Blu Cia Thung 2,205,8,1.2648148148148148
+I,bau hac 2,chinh_xac,1.0,30.36,,,,,False,False,Bãu Hac 2,200,22,cua_so,0.857,39.11,,,,,False,False,BluHac2,209,22,1.2882081686429512
+I,bau hac 3,chinh_xac,1.0,30.36,,,,,False,False,Bàu Hac 3,201,3,chinh_xac,1.0,37.59,,,,,False,False,Bàu Hac3,210,3,1.2381422924901186
+I,bau hac 6,chinh_xac,1.0,32.96,16.77,13.71,10.28,7.88,False,False,Bàu Hac 6,204,3,cua_so,0.857,41.01,18.45,15.08,11.31,8.67,False,False,Blu Hac 6,213,3,1.2442354368932038
+I,bau mac 12,cua_so,0.875,11.59,5.48,4.75,3.88,3.15,False,False,Bàn Mac 12,219,3,cua_so,0.875,17.01,6.3,5.46,4.46,3.62,False,False,Bui Mac 12,228,3,1.467644521138913
+I,bau mac 14,chinh_xac,1.0,10.31,5.48,4.75,3.88,3.15,False,False,Bãu Mac 14,220,5,chinh_xac,1.0,15.15,6.3,5.46,4.46,3.62,False,False,Bau Mac 14,229,5,1.469447138700291
+I,bau mac 2,cua_so,0.857,11.33,,,,,False,False,Ban Mac 2,209,4,cua_so,0.857,16.67,,,,,False,False,BluMac2,218,4,1.4713150926743161
+I,bau mac 20,chinh_xac,1.0,10.31,,,,,False,False,Bàu Mac 20,226,33,chinh_xac,1.0,14.71,,,,,False,False,Bâu Mac 20,235,33,1.4267701260911736
+I,bau mac 4,chinh_xac,1.0,11.33,,,,,False,False,Bàu Mac 4,211,12,chinh_xac,1.0,16.25,,,,,False,False,BauMac4,220,12,1.4342453662842012
+I,bau mac 5,chinh_xac,1.0,11.33,,,,,False,False,Bàu Mac 5,212,31,cua_so,0.857,16.99,,,,,False,False,BluMac5,221,31,1.4995586937334509
+I,bau mac 6,chinh_xac,1.0,11.33,,,,,False,False,Bàu Mac 6,213,40,chinh_xac,1.0,16.63,,,,,False,False,Bàu Mac 6,222,40,1.467784642541924
+I,bau nang 1,cua_so,0.875,15.21,7.44,6.39,5.23,4.27,False,False,Bàn Nàng 1,230,16,cua_so,0.824,23.51,10.2,7.83,6.48,5.45,False,False,Bãu Tráng 1,262,16,1.5456936226166995
+I,bau nang 11,chinh_xac,1.0,15.35,7.65,6.55,5.36,4.53,False,False,Bàu Nàng 11,240,7,cua_so,0.824,20.86,8.8,7.53,6.16,5.21,False,False,Bñu Nng 11,249,7,1.358957654723127
+I,bau nang 3,chinh_xac,1.0,18.27,,,,,False,False,Bàu Nang3,232,6,cua_so,0.824,25.16,,,,,False,False,Bati Nãng 3,241,6,1.3771209633278598
+I,bau nang 5,cua_so,0.875,16.73,,,,,False,False,Bàn Nàng5,234,4,cua_so,0.941,22.33,,,,,False,False,BãuNãng 15,252,4,1.334728033472803
+I,bau nang 9,chinh_xac,1.0,16.28,,,,,False,False,Bàu Nàng 9,238,12,cua_so,0.933,22.71,,,,,False,False,Bãu N6ng 9,247,12,1.394963144963145
+I,bau tram 1,chinh_xac,1.0,25.67,,,,,False,False,Bàu Tram 1,249,6,cua_so,0.824,23.51,10.2,7.83,6.48,5.45,False,False,Bãu Tráng 1,262,6,0.9158550837553564
+I,bau tram 2,chinh_xac,1.0,25.67,,,,,False,False,Bàu Tram 2,250,1,cua_so,0.933,34.27,,,,,False,False,Bàu Tr6m 2,259,1,1.3350214257888586
+I,bau trang 1,chinh_xac,1.0,18.84,9.27,7.12,5.89,4.95,False,False,Bàu Trãng 1,253,3,chinh_xac,1.0,23.51,10.2,7.83,6.48,5.45,False,False,Bãu Tráng 1,262,3,1.2478768577494692
+I,bau trang 4,chinh_xac,1.0,20.66,,,,,False,False,Bàu Tráng 4,256,2,cua_so,0.889,25.21,,,,,False,False,BñuTrãng4,265,2,1.2202323330106486
+I,bau trang 6,chinh_xac,1.0,20.66,,,,,False,False,Bàu Trãng 6,258,5,chinh_xac,1.0,25.8,,,,,False,False,BauTrang6,267,5,1.2487899322362053
+I,bau trang 7,chinh_xac,1.0,17.48,9.27,7.12,5.89,4.95,False,False,Bàu Trãng 7,259,3,cua_so,0.889,21.81,10.2,7.83,6.48,5.45,False,False,BiuTrãng7,268,3,1.247711670480549
+I,bau vang 3,cua_so,0.875,12.34,,,,,False,False,Bàn Vang 3,265,5,chinh_xac,1.0,17.79,,,,,False,False,BàuVàng3,274,5,1.4416531604538088
+I,bau vang 4,cua_so,0.875,12.32,,,,,False,False,Bàu yang 4,266,1,chinh_xac,1.0,17.79,,,,,False,False,BãuVàng4,275,1,1.4439935064935063
+I,bau vang 5,cua_so,0.875,12.35,,,,,False,False,Bàu yang 5,267,19,cua_so,0.933,17.79,,,,,False,False,B6uVàng5,276,19,1.4404858299595142
+I,bau vang 6,cua_so,0.875,12.36,,,,,False,False,Bàu yang 6,268,9,chinh_xac,1.0,17.79,,,,,False,False,BàuVàng6,277,9,1.4393203883495145
+I,binh an 2,chinh_xac,1.0,25.51,,,,,False,False,Binh An 2,274,6,chinh_xac,1.0,31.29,,,,,False,False,BinhAn2,283,6,1.2265778126225009
+I,binh an 4,chinh_xac,1.0,25.51,,,,,False,False,BInh An 4,276,8,chinh_xac,1.0,31.29,,,,,False,False,Binh An 4,285,8,1.2265778126225009
+I,binh hoa 15,chinh_xac,1.0,14.3,7.57,6.67,5.43,4.43,False,False,BInh Hôa 15,294,14,chinh_xac,1.0,8.71,,,,,False,False,BinhHôa 15,303,14,0.6090909090909091
+I,binh hoa 2,chinh_xac,1.0,13.3,,,,,False,False,Binh HOa 2,282,10,chinh_xac,1.0,17.47,,,,,False,False,Binh Hôa 2,291,10,1.313533834586466
+I,binh hoa 5,chinh_xac,1.0,13.3,,,,,False,False,BInh HOa 5,285,11,chinh_xac,1.0,17.47,,,,,False,False,Binh Hôa 5,294,11,1.313533834586466
+I,binh hoa 9,chinh_xac,1.0,13.3,,,,,False,False,BInh Hôa 9,289,1,chinh_xac,1.0,17.76,,,,,False,False,BInh Hôa 9,298,1,1.3353383458646617
+I,bui huu nghia,cua_so,0.87,27.83,,,,,False,False,Büi Hfru Nghia,331,33,cua_so,0.87,34.41,,,,,False,False,BÜI Flüu Nghia,340,33,1.2364355012576356
+I,bui huy bich,cua_so,0.952,16.03,,,,,False,False,BIuI Huy Bich,330,10,chinh_xac,1.0,21.23,,,,,False,False,BüiHuyBich,339,10,1.3243917654398003
+I,bui quoc hung,chinh_xac,1.0,33.31,,,,,False,False,Büi Quôc Hung,334,3,cua_so,0.87,50.19,,,,,False,False,BüiQuocHtrng,343,3,1.5067547283098166
+I,bui tan dien,chinh_xac,1.0,12.33,,,,,False,False,Büi Tan Diên,337,43,cua_so,0.9,18.55,,,,,False,False,Büi Tan DiCn,346,43,1.5044606650446066
+I,bui thi xuan,cua_so,0.9,39.69,19.23,15.48,12.64,9.71,False,False,Büi Thj Xuân,339,20,chinh_xac,1.0,52.24,22.11,17.8,14.54,11.17,False,False,BÜI Thi Xuãn,348,20,1.3162005542957924
+I,bui thien ngo,cua_so,0.952,14.85,,,,,False,False,Büi Thiên Ng,340,49,cua_so,0.9,25.81,,,,,False,False,BüiThinNg,349,49,1.738047138047138
+I,bui trang chuoc,chinh_xac,1.0,16.5,,,,,False,False,BÜi Trang Chuóc,341,52,cua_so,0.96,32.46,,,,,False,False,BüiTrangChu&c - ..,350,52,1.9672727272727273
+I,bui vien,chinh_xac,1.0,26.34,,,,,False,False,Büi Viên,343,22,chinh_xac,1.0,34.2,,,,,False,False,Büi Viên,352,22,1.2984054669703873
+I,bui xuong trach,chinh_xac,1.0,15.03,6.92,5.64,4.62,3.77,False,False,Büi Xuong Trach,347,33,cua_so,0.846,19.97,7.96,6.49,5.31,4.34,False,False,Büi XirongTrch,356,33,1.3286759813705922
+I,bui xuong tu,cua_so,0.947,13.24,6.88,6.06,4.94,4.03,False,False,Büi Xuong T,346,1,cua_so,0.857,19.1,7.91,6.97,5.68,4.63,False,False,Büi Xuo'ng Tii,355,1,1.4425981873111784
+I,cam nam 2,chinh_xac,1.0,9.54,,,,,False,False,Cam Nam 2,386,1,cua_so,0.933,20.11,,,,,False,False,CâmNam12,405,1,2.107966457023061
+I,cao hong lanh,cua_so,0.909,11.37,,,,,False,False,Cao Hông LOnh,353,27,cua_so,0.952,22.83,,,,,False,False,CaoHngLãnh,362,27,2.0079155672823217
+I,cao lo,cua_so,0.889,20.13,,,,,False,False,Cao L,354,3,cua_so,0.889,25.54,,,,,False,False,CaoL,363,3,1.2687531048186786
+I,cao son 5,chinh_xac,1.0,14.0,,,,,False,False,Cao Son 5,359,7,cua_so,0.8,23.61,,,,,False,False,Ca o Soii 5,368,7,1.6864285714285714
+I,cao xuan huy,chinh_xac,1.0,29.08,,,,,False,False,Cao Xuãn Huy,366,32,cua_so,0.9,39.96,,,,,False,False,Cao XuOn Huy,375,32,1.3741403026134802
+I,chu van an,chinh_xac,1.0,68.77,25.81,23.38,20.04,17.17,False,False,Chu Van An,471,5,chinh_xac,1.0,87.27,28.39,25.72,22.04,18.89,False,False,Chu Van An,481,5,1.2690126508652029
+I,co giang,chinh_xac,1.0,59.41,26.83,23.06,18.87,15.37,False,False,Co Giang,400,20,chinh_xac,1.0,80.03,29.51,25.37,20.76,16.91,False,False,Co Giang,409,20,1.3470796162262246
+I,con dau 9,cua_so,0.923,9.41,,,,,False,False,Con Du 9,431,5,chinh_xac,1.0,14.81,,,,,False,False,COnDãu9,440,5,1.5738575982996812
+I,da man dong 1,cua_so,0.947,13.81,,,,,False,False,Ba Mn Bong 1,519,21,cua_so,0.947,21.9,,,,,False,False,Da MnDOng 1,529,21,1.5858073859522084
+I,da man dong 2,cua_so,0.947,15.26,,,,,False,False,Ba Mn BOng 2,520,34,cua_so,0.9,23.17,,,,,False,False,Da Man DOug 2,530,34,1.5183486238532111
+I,da man dong 3,cua_so,0.947,12.49,10.3,8.9,7.26,5.9,False,False,Ba Mn Bong 3,521,5,cua_so,0.8,18.93,11.33,9.79,7.99,6.49,False,False,DaMOn Ddng 3,531,5,1.5156124899919936
+I,da man dong 4,cua_so,1.0,13.81,10.3,8.9,7.26,5.9,False,False,Ba Man Bong 4,522,20,cua_so,0.947,20.96,11.33,9.79,7.99,6.49,False,False,Da Mn DOng 4,532,20,1.5177407675597394
+I,da moc 1,cua_so,0.833,11.72,6.21,5.47,4.46,3.62,False,False,Ba Moe 1,523,5,cua_so,0.833,16.46,7.14,6.29,5.13,4.16,False,False,Dá Moe 1,533,5,1.4044368600682593
+I,da phuoc 2,cua_so,0.824,20.56,,,,,False,False,Ba Phufrc 2,529,5,chinh_xac,1.0,31.46,,,,,False,False,DaPhuO'c2,539,5,1.5301556420233464
+I,da phuoc 4,cua_so,1.0,20.56,,,,,False,False,Ba Phuóc 4,531,6,chinh_xac,1.0,30.33,,,,,False,False,DaPhu'ó'c4,541,6,1.475194552529183
+I,da phuoc 6,cua_so,1.0,20.15,,,,,False,False,Ba Phuóc 6,533,6,chinh_xac,1.0,29.71,,,,,False,False,Da Phu'óc 6,543,6,1.4744416873449133
+I,da phuoc 9,cua_so,1.0,20.56,,,,,False,False,Ba Phuóc 9,536,7,chinh_xac,1.0,30.33,,,,,False,False,DaPhu'O'c9,546,7,1.475194552529183
+I,da son 2,cua_so,1.0,6.22,3.2,2.72,2.24,1.76,False,False,Ba Son 2,539,19,cua_so,0.833,9.05,3.68,3.13,2.58,2.02,False,False,DO So'n 2,549,19,1.4549839228295822
+I,dai an 1,chinh_xac,1.0,7.51,,,,,False,False,Dai An 1,546,8,chinh_xac,1.0,15.11,,,,,False,False,DaiAn 1,556,8,2.0119840213049267
+I,dai an 2,chinh_xac,1.0,7.51,,,,,False,False,Dai An 2,547,3,chinh_xac,1.0,15.11,,,,,False,False,DaiAn2,557,3,2.0119840213049267
+I,dam quang trung,cua_so,0.923,6.46,4.51,3.92,3.36,2.75,False,False,Dim Quang Trung,551,8,chinh_xac,1.0,8.96,5.19,4.51,3.86,3.16,False,False,Dam QuangTrung,561,8,1.386996904024768
+I,dam rong 2,cua_so,0.933,35.87,19.16,15.5,12.66,10.27,False,False,Bm Rong2,613,30,cua_so,0.933,42.55,21.08,17.05,,11.3,False,False,Dm Rong 2,625,30,1.186228045720658
+I,dam thanh 2,chinh_xac,1.0,7.65,,,,,False,False,Dam Thanh 2,553,2,cua_so,0.889,10.6,,,,,False,False,DOm Thanh 2,563,2,1.3856209150326797
+I,dam thanh 3,cua_so,0.889,7.65,,,,,False,False,Dim Thanh 3,554,1,cua_so,0.889,10.24,,,,,False,False,DOmThanh3,564,1,1.3385620915032679
+I,dam thanh 5,cua_so,0.889,7.65,,,,,False,False,Dim Thanh 5,556,1,cua_so,0.842,10.6,,,,,False,False,Darn Thanh 5,566,1,1.3856209150326797
+I,dam thanh 7,cua_so,0.889,7.65,,,,,False,False,Dim Thanh 7,558,21,cua_so,0.842,10.6,,,,,False,False,Darn Thanh 7,568,21,1.3856209150326797
+I,dang chat,cua_so,0.857,7.98,3.21,2.67,2.29,1.73,False,False,Bng Cht,585,8,cua_so,0.8,9.81,3.69,3.07,2.63,1.99,False,False,Dng Chit,596,8,1.2293233082706767
+I,dang dinh van,cua_so,0.818,26.18,,,,,False,False,Ding Dinh VOn,589,9,cua_so,0.857,33.28,,,,,False,False,Dng Oinh Van,600,9,1.2711993888464477
+I,dang doan bang,cua_so,0.87,26.72,,,,,False,False,Dng Boàn Bang,588,21,cua_so,0.909,39.94,,,,,False,False,DngDoànBng,599,21,1.4947604790419162
+I,dang nguyen can,cua_so,1.0,26.79,,,,,False,False,Bang Nguyen Can,596,5,cua_so,0.846,34.45,,,,,False,False,Dng Nguyen Cfln,607,5,1.2859275849197462
+I,dang nhon,cua_so,0.933,10.47,,,,,False,False,Bng Nhon,597,1,cua_so,0.933,19.92,,,,,False,False,DngNhon,608,1,1.9025787965616046
+I,dang nhu mai,cua_so,1.0,12.32,7.18,6.3,5.3,4.3,False,False,Bang NhuMai,599,3,cua_so,0.947,17.86,8.26,7.25,6.1,4.95,False,False,Dng NhuMai,610,3,1.4496753246753247
+I,dang phuc thong,cua_so,1.0,11.85,,,,,False,False,Bang PhUc Thông,600,12,cua_so,0.88,14.87,,,,,False,False,Dng PhOc Thông,611,12,1.2548523206751054
+I,dang tat,cua_so,0.833,18.01,,,,,False,False,Bng Tt,601,5,cua_so,0.923,22.42,,,,,False,False,DngTat,612,5,1.2448639644641866
+I,dang thai than,cua_so,0.957,13.06,6.49,5.57,4.55,3.72,False,False,Bng Thai Than,604,81,cua_so,0.957,19.32,7.14,6.13,5.01,4.09,False,False,D9ng Thai Than,615,81,1.4793261868300154
+I,dang van ba,cua_so,0.941,9.1,,,,,False,False,Bng Van Ba,607,12,cua_so,0.941,18.31,,,,,False,False,DngVànBà,618,12,2.012087912087912
+I,dang van ngu,cua_so,0.8,23.76,8.42,7.48,6.12,4.99,False,False,Bng Van Ngfl,608,27,cua_so,0.842,33.64,9.68,8.6,7.04,5.74,False,False,DngVAnNg0,619,27,1.4158249158249157
+I,dang xuan thieu,cua_so,0.88,17.83,,,,,False,False,BOng Xuân Thiu,611,15,cua_so,0.917,26.32,,,,,False,False,Dng Xuãn Thiu,623,15,1.4761637689287719
+I,dau quang linh,cua_so,0.917,14.85,,,,,False,False,DOu Quang Linh,614,21,cua_so,0.957,25.81,,,,,False,False,DuQuangLinh,626,21,1.738047138047138
+I,dien hong,cua_so,0.933,17.82,,,,,False,False,Diên Hng,475,57,cua_so,0.875,30.97,,,,,False,False,DiCn Hông,485,57,1.737934904601571
+I,diep minh chau,cua_so,0.957,14.85,,,,,False,False,Dip Minh Chãu,476,28,cua_so,0.957,25.81,,,,,False,False,DipMinhChâu,486,28,1.738047138047138
+I,dinh cong trang,chinh_xac,1.0,32.52,,,,,False,False,Dinh Cong Trang,616,9,cua_so,0.846,39.87,,,,,False,False,Dinh Cong Tr6iig,628,9,1.2260147601476012
+I,dinh dat,cua_so,0.8,36.3,12.15,10.41,8.54,7.0,False,False,Dinh flat,619,84,chinh_xac,1.0,47.51,13.97,11.97,9.82,8.05,False,False,Dinh Dat,631,84,1.3088154269972452
+I,dinh duc thien,cua_so,0.88,15.82,,,,,False,False,Dinh Dfrc Thiên,620,66,cua_so,0.833,26.52,,,,,False,False,Dinh DOt 'fhiën,632,66,1.6763590391908976
+I,dinh gia trinh,cua_so,1.0,11.54,4.66,3.81,2.65,2.07,False,False,Binh Gia Trinh,622,11,cua_so,0.8,22.68,5.36,4.38,3.05,2.38,False,False,Dirih Cia Trinh,634,11,1.9653379549393415
+I,dinh le,cua_so,0.909,22.02,,,,,False,False,Dinh L,623,1,chinh_xac,1.0,28.03,,,,,False,False,Dinh Lê,635,1,1.2729336966394187
+I,dinh nhat tan,cua_so,0.833,15.93,11.16,9.43,7.71,6.27,False,False,Birth Nhãt Than,627,10,cua_so,0.818,13.12,7.14,,5.13,4.16,False,False,Dinh Nh1it TOn,638,10,0.8236032642812303
+I,dinh thi hoa,cua_so,1.0,51.32,17.74,15.23,12.42,10.11,False,False,Binh Thi HOa,629,71,chinh_xac,1.0,70.96,20.4,,14.28,,False,False,Dinh Thi HOa,641,71,1.38269680436477
+I,dinh thi van,chinh_xac,1.0,24.18,,,,,False,False,Dinh Thi Van,630,7,cua_so,0.8,70.96,20.4,,14.28,,False,False,Dinh Thi HOa,641,7,2.9346567411083537
+I,do bi,cua_so,0.857,61.44,26.84,21.88,18.2,14.93,False,False,D BI,645,28,cua_so,0.857,104.19,29.52,24.07,20.02,16.42,False,False,DBi,658,28,1.69580078125
+I,do dang de,cua_so,0.8,18.8,,,,,False,False,BDàngDé,646,14,cua_so,0.857,32.77,,,,,False,False,D Dãng D,659,14,1.7430851063829789
+I,do doc tuyet,cua_so,0.889,10.41,,,,,False,False,Do Dc Tuyt,652,22,cua_so,0.947,20.17,,,,,False,False,DODOcTuyt,665,22,1.937560038424592
+I,do quang,cua_so,0.923,52.98,30.35,23.83,19.34,14.3,False,False,B Quang,660,37,cua_so,0.923,69.88,33.39,,21.27,15.73,False,False,D Quang,673,37,1.3189882974707436
+I,do the chap,cua_so,0.875,50.28,,,,,False,False,D The Chp,662,64,cua_so,0.8,92.85,,,,,False,False,D Th Chp,675,64,1.8466587112171837
+I,doan ke thien,cua_so,0.9,21.92,,,,,False,False,Don K Thiên,477,4,cua_so,0.952,31.58,,,,,False,False,DoãnKThiên,487,4,1.4406934306569341
+I,doan nguyen tuan,cua_so,0.963,8.66,,,,,False,False,Boàn Nguyn Tun,635,2,cua_so,0.828,13.64,,,,,False,False,DoOn Nguyn Tuiin,647,2,1.5750577367205543
+I,doan quy phi,cua_so,0.9,32.63,,,,,False,False,Bonn Quy' Phi,639,9,cua_so,0.842,39.11,,,,,False,False,BoOn Qu Phi,651,9,1.1985902543671467
+I,doan uan,chinh_xac,1.0,24.46,11.82,10.13,8.29,6.76,False,False,Doãn Uãn,479,28,cua_so,0.824,36.17,13.0,11.14,9.12,7.44,False,False,Doan Un Trn,489,28,1.4787408013082584
+I,dong bai 1,cua_so,0.933,18.01,,,,,False,False,Dng Bài 1,669,14,cua_so,0.875,25.84,,,,,False,False,DOug Bài 1,682,14,1.4347584675180454
+I,dong loi 4,cua_so,0.933,19.49,,,,,False,False,BOng L9i 4,696,4,cua_so,1.0,26.46,,,,,False,False,BOng Loi 4,709,4,1.357619291944587
+I,dong phuoc huyen,cua_so,0.857,8.06,,,,,False,False,BOng Phtr&c Huyên,697,6,cua_so,0.857,16.21,,,,,False,False,Bong PhirOc Huyn,711,6,2.011166253101737
+I,dong thanh 3,cua_so,0.947,15.38,,,,,False,False,Bong Th0nh 3,700,11,cua_so,0.947,22.13,,,,,False,False,DôngThnh3,714,11,1.4388816644993496
+I,dong tra 1,cua_so,1.0,6.99,,,,,False,False,Bong Trà 1,701,3,cua_so,0.933,12.9,,,,,False,False,ôngTrà 1,715,3,1.8454935622317596
+I,dong tra 2,cua_so,1.0,6.99,,,,,False,False,BOng Trâ 2,702,12,chinh_xac,1.0,12.9,,,,,False,False,DôngTrã2,716,12,1.8454935622317596
+I,dong tra 4,cua_so,1.0,6.99,,,,,False,False,BOng Trà 4,704,5,chinh_xac,1.0,13.55,,,,,False,False,DôngTrà4,718,5,1.938483547925608
+I,dong tra 5,cua_so,1.0,6.99,,,,,False,False,Bong Trã 5,705,1,chinh_xac,1.0,12.9,,,,,False,False,DôngTrà5,719,1,1.8454935622317596
+I,dong tri 3,cua_so,0.824,6.99,,,,,False,False,Bong Trñ 3,703,10,chinh_xac,1.0,13.05,7.61,6.74,5.24,4.5,False,False,DOngTri 3,725,10,1.8669527896995708
+I,dong tri 4,cua_so,0.933,8.66,,,,,False,False,Bng TrI 4,712,12,chinh_xac,1.0,11.79,,,,,False,False,DôngTri4,726,12,1.361431870669746
+I,dong tri 5,cua_so,1.0,9.22,,,,,False,False,BôngTri5,713,16,chinh_xac,1.0,12.35,,,,,False,False,DOngTri5,727,16,1.3394793926247288
+I,dong tri 6,cua_so,0.875,6.99,,,,,False,False,Bong Trà 6,706,10,chinh_xac,1.0,14.52,,,,,False,False,DOngTri6,728,10,2.07725321888412
+I,duc loi 1,cua_so,0.857,33.57,,,,,False,False,Due Loi 1,718,1,cua_so,0.8,40.26,,,,,False,False,Dirc Loi 1,732,1,1.199285075960679
+I,duong ba cung,chinh_xac,1.0,8.06,,,,,False,False,Duong Ba Cung,482,6,chinh_xac,1.0,12.66,,,,,False,False,Du'o'ng Ba Cung,492,6,1.5707196029776673
+I,duong ba trac,cua_so,0.9,31.48,18.47,15.82,12.94,10.59,False,False,Duong B Trc,483,23,cua_so,0.818,38.67,20.32,17.4,14.23,11.65,False,False,Dtrong Ba Trc,493,23,1.2283989834815756
+I,duong bich lien,chinh_xac,1.0,20.16,,,,,False,False,Duong BIch Lien,485,18,chinh_xac,1.0,27.42,,,,,False,False,Du'ong BichLiên,495,18,1.3601190476190477
+I,duong khue,chinh_xac,1.0,44.24,17.01,14.6,12.01,9.83,False,False,Duong Khuê,490,31,cua_so,0.8,73.95,,,,,False,False,Duong KhuC Ho,500,31,1.6715641952983724
+I,duong quang ham,chinh_xac,1.0,29.08,,,,,False,False,Duong Quang Ham,493,3,cua_so,0.815,0.25,,,,,False,False,Dirang Quãng Ham,503,3,0.008596973865199451
+I,gia tron 2,cua_so,0.875,7.16,,,,,False,False,Cia TrOn 2,722,4,cua_so,0.875,11.67,,,,,False,False,Gin TrOn 2,736,4,1.6298882681564246
+I,giang chau 1,chinh_xac,1.0,21.3,,,,,False,False,Giang Chãu 1,726,13,cua_so,0.857,31.5,,,,,False,False,GiangChiIu 1,740,13,1.4788732394366197
+I,giang chau 3,chinh_xac,1.0,21.3,,,,,False,False,Giang Châu 3,728,2,chinh_xac,1.0,31.5,,,,,False,False,GiangChãu3,742,2,1.4788732394366197
+I,giang van minh,cua_so,0.917,30.45,15.41,13.27,10.54,9.08,False,False,Ciang Van Minh,729,14,chinh_xac,1.0,37.53,16.95,14.6,11.59,9.99,False,False,Giang Van Minh,743,14,1.232512315270936
+I,giap van cuong,cua_so,0.833,15.31,,,,,False,False,Clap Van Cuong,731,48,cua_so,0.833,22.21,,,,,False,False,Giáp Vim Cu'o'ng,755,48,1.450685826257348
+I,ha bong,chinh_xac,1.0,56.825,25.37,21.76,18.45,15.13,False,True,Ha Bong / Ha BOng,732 / 733,274,chinh_xac,1.0,0.13,29.18,,,17.4,False,False,Ha Bong,757,274,0.0022877254729432466
+I,ha chuong,chinh_xac,1.0,98.8,24.06,20.71,17.58,14.41,False,False,Ha Chu'ong,734,23,cua_so,0.824,128.51,27.67,23.82,20.22,16.57,False,False,Him Chu'o'ng,758,23,1.3007085020242914
+I,ha dong 3,cua_so,1.0,24.35,10.16,8.23,6.82,4.68,False,False,Ha Bông3,739,7,cua_so,0.8,30.29,11.18,9.05,7.5,5.15,False,False,Him DOng 3,763,7,1.24394250513347
+I,ha tong huan,chinh_xac,1.0,25.78,,,,,False,False,Ha Tong Huan,746,29,cua_so,0.857,33.83,,,,,False,False,Ha TOng Huimn,770,29,1.3122575640031031
+I,ha tong quyen,chinh_xac,1.0,23.52,8.42,7.48,6.12,4.99,False,False,Ha Tong Quyen,747,14,cua_so,0.9,6.78,9.68,8.6,7.04,5.74,False,False,H Tong Quyn,771,14,0.288265306122449
+I,ham nghi,chinh_xac,1.0,138.32,36.64,31.25,22.57,17.11,False,False,Ham Nghi,757,33,chinh_xac,1.0,17.71,40.3,34.38,24.83,18.82,False,False,HàmNghi,781,33,0.12803643724696356
+I,ham trung 2,chinh_xac,1.0,7.85,,,,,False,False,Ham Trung2,760,2,chinh_xac,1.0,10.85,,,,,False,False,HàmTrung2,784,2,1.3821656050955413
+I,ham trung 4,chinh_xac,1.0,6.89,,,,,False,False,Ham Trung 4,762,6,chinh_xac,1.0,10.0,,,,,False,False,HàmTrung4,786,6,1.451378809869376
+I,ham trung 6,chinh_xac,1.0,8.38,,,,,False,False,Ham Trung 6,764,4,chinh_xac,1.0,11.61,,,,,False,False,HàmTrung6,788,4,1.3854415274463006
+I,ham trung 7,chinh_xac,1.0,6.91,,,,,False,False,Ham Trung 7,765,9,chinh_xac,1.0,9.59,,,,,False,False,HàmTrung7,789,9,1.3878437047756873
+I,ham trung 9,chinh_xac,1.0,6.89,,,,,False,False,Ham Trung 9,767,7,cua_so,0.857,9.55,,,,,False,False,HàmTrung9 Eo9n,791,7,1.3860667634252541
+I,han thuyen,cua_so,0.889,48.72,18.74,16.17,13.23,10.8,False,False,Bàn Thuyên,769,126,cua_so,0.889,58.51,20.61,17.79,14.55,11.88,False,False,HànThuyCn,793,126,1.200944170771757
+I,ho si phan,cua_so,0.933,21.37,,,,,False,False,Ho Si Phn,979,18,cua_so,0.933,28.89,,,,,False,False,HO SiPhn,1013,18,1.3518951801591015
+I,ho si tan,cua_so,0.923,18.45,,,,,False,False,H SiTàn,980,17,cua_so,0.857,25.49,,,,,False,False,HOSTTãn,1014,17,1.3815718157181571
+I,ho tong thoc,cua_so,0.889,42.18,,,,,False,False,H Tong Thc,981,2,cua_so,0.947,51.2,,,,,False,False,HTOngThOc,1015,2,1.2138454243717403
+I,ho trung luong,cua_so,0.8,16.54,,,,,False,False,Ho Trung LirQng,976,16,cua_so,0.833,27.52,,,,,False,False,HTrungLung LC,1010,16,1.663845223700121
+I,ho tuong,chinh_xac,1.0,31.17,11.97,9.86,8.54,6.77,False,False,Ho Tuong,983,4,cua_so,0.875,15.75,,,,,False,False,HOTruôngl,1021,4,0.505293551491819
+I,hoa an 1,chinh_xac,1.0,13.64,,,,,False,False,HOa An 1,771,1,cua_so,0.923,15.61,,,,,False,False,HOa An 11,805,1,1.1444281524926685
+I,hoa an 16,chinh_xac,1.0,10.13,7.18,6.3,5.3,4.3,False,False,HOa An 16,785,7,cua_so,0.857,14.17,8.26,7.25,6.1,4.95,False,False,HOn An 16,809,7,1.3988153998025665
+I,hoa an 17,chinh_xac,1.0,10.13,7.18,6.3,5.3,4.3,False,False,HOa An 17,786,1,cua_so,0.857,14.17,8.26,7.25,6.1,4.95,False,False,HOn An 17,810,1,1.3988153998025665
+I,hoa an 5,chinh_xac,1.0,13.78,,,,,False,False,HOa An 5,775,2,cua_so,0.923,14.17,8.26,,6.1,4.95,False,False,HOa An 15,808,2,1.028301886792453
+I,hoa lu,chinh_xac,1.0,14.57,,,,,False,False,Hoa Lu,802,18,cua_so,0.8,21.78,,,,,False,False,Hon Lu,827,18,1.4948524365133837
+I,hoa minh 1,chinh_xac,1.0,14.4,,,,,False,False,Hôa Minh 1,803,6,cua_so,0.941,19.29,,,,,False,False,Hôa Minh 11,838,6,1.3395833333333333
+I,hoa minh 10,chinh_xac,1.0,14.33,,,,,False,False,Hôa Minh 10,812,67,cua_so,0.889,19.73,,,,,False,False,Han Minh 10,837,67,1.3768318213538033
+I,hoa minh 11,chinh_xac,1.0,14.33,,,,,False,False,Hôa Minh 11,813,33,chinh_xac,1.0,19.29,,,,,False,False,Hôa Minh 11,838,33,1.3461270062805304
+I,hoa minh 12,cua_so,0.889,14.08,,,,,False,False,Hon Minh 12,814,8,chinh_xac,1.0,19.39,,,,,False,False,Hôa Minh 12,839,8,1.3771306818181819
+I,hoa minh 15,chinh_xac,1.0,14.08,,,,,False,False,HOa Minh 15,816,26,cua_so,0.889,19.17,,,,,False,False,HOaMjnh15,841,26,1.3615056818181819
+I,hoa minh 16,chinh_xac,1.0,14.3,,,,,False,False,HOa Minh 16,817,8,chinh_xac,1.0,19.73,,,,,False,False,Hôa Minh 16,842,8,1.3797202797202797
+I,hoa minh 17,chinh_xac,1.0,14.35,,,,,False,False,HOa Minh 17,818,6,cua_so,0.889,19.73,,,,,False,False,Hon Minh 17,843,6,1.3749128919860627
+I,hoa minh 19,chinh_xac,1.0,14.08,,,,,False,False,HOa Minh 19,820,31,chinh_xac,1.0,19.88,,,,,False,False,HOa Minh 19,845,31,1.4119318181818181
+I,hoa minh 2,chinh_xac,1.0,14.38,,,,,False,False,Hôa Minh 2,804,2,cua_so,0.941,19.39,,,,,False,False,Hôa Minh 12,839,2,1.3484005563282335
+I,hoa minh 21,chinh_xac,1.0,14.33,,,,,False,False,HOa Minh 21,822,10,cua_so,0.889,19.73,,,,,False,False,HOn Minh 21,847,10,1.3768318213538033
+I,hoa minh 22,chinh_xac,1.0,14.33,,,,,False,False,Hôa Minh 22,823,7,chinh_xac,1.0,20.29,,,,,False,False,HOa Minh 22,848,7,1.415910676901605
+I,hoa minh 23,chinh_xac,1.0,14.33,,,,,False,False,Hôa Minh 23,824,9,cua_so,0.842,19.73,,,,,False,False,HOa Mirth 23,849,9,1.3768318213538033
+I,hoa minh 8,chinh_xac,1.0,14.35,,,,,False,False,Hôa Minh 8,810,2,cua_so,0.875,22.09,,,,,False,False,}lôa Minh 8,835,2,1.5393728222996517
+I,hoa my 6,cua_so,0.909,10.52,,,,,False,False,Hôa M 6,837,3,cua_so,0.833,14.3,,,,,False,False,HoaMc6,862,3,1.3593155893536122
+I,hoa nam 2,chinh_xac,1.0,12.65,,,,,False,False,Hôa Nam 2,842,7,cua_so,0.8,17.64,,,,,False,False,HOa Nain 2,867,7,1.3944664031620553
+I,hoa son 1,chinh_xac,1.0,20.92,,,,,False,True,Hóa Son 1 / Hóa Son 1,911 / 921,13,chinh_xac,1.0,34.07,,,,,False,False,Hóa Son 1,944,13,1.628585086042065
+I,hoa son 3,chinh_xac,1.0,28.52,,,,,False,False,HóaSon3,913,35,chinh_xac,1.0,36.26,,,,,False,False,HóaSon3,946,35,1.2713884992987377
+I,hoa son 4,chinh_xac,1.0,19.225,,,,,False,True,Hóa So'n 4 / HOa Son 4,914 / 924,3,cua_so,0.8,33.25,,,,,False,False,FlóaSon4,947,3,1.729518855656697
+I,hoa son 6,chinh_xac,1.0,25.75,,,,,False,False,Hóa Son 6,916,18,cua_so,0.8,34.98,,,,,False,False,FIóa Son 6,949,18,1.3584466019417474
+I,hoang bich son,chinh_xac,1.0,51.32,17.74,15.23,12.42,10.11,False,False,Hoang Bich Son,928,97,cua_so,0.917,73.41,20.4,17.51,,11.63,False,False,HoOng Bich Son,961,97,1.4304364770070148
+I,hoang hiep,chinh_xac,1.0,14.85,,,,,False,False,Hoàng Hiêp,938,22,cua_so,0.889,25.81,,,,,False,False,HoOng Hiêp,971,22,1.738047138047138
+I,hoang minh giam,cua_so,0.88,8.98,,,,,False,False,bang Minh Giám,942,14,chinh_xac,1.0,14.02,,,,,False,False,Hoàng Minh Giám,975,14,1.5612472160356345
+I,hoang minh thao,chinh_xac,1.0,12.53,4.62,4.12,3.29,2.69,False,False,Hoàng Minh Thao,943,24,chinh_xac,1.0,18.07,5.31,4.74,3.78,3.09,False,False,Hoàng Minh Thâo,976,24,1.4421388667198725
+I,hoang ngan,chinh_xac,1.0,10.47,,,,,False,False,Hoàng Ngân,944,9,chinh_xac,1.0,19.92,,,,,False,False,Hoàng Ngân,978,9,1.9025787965616046
+I,hoang sam,chinh_xac,1.0,10.18,,,,,False,False,HoangSam,948,4,chinh_xac,1.0,15.94,,,,,False,False,Hoàng SAm,982,4,1.5658153241650294
+I,hoang si khai,chinh_xac,1.0,44.14,15.86,13.63,11.15,9.08,False,False,HoàngSiKhãi,949,9,cua_so,0.952,62.42,18.24,15.67,12.82,10.44,False,False,HoàngSKhAi,983,9,1.41413683733575
+I,hoang thieu hoa,cua_so,0.88,14.2,,,,,False,False,HoOng Thiu Hoa,955,34,cua_so,0.88,24.0,,,,,False,False,Hoàng Thiu Hon,989,34,1.6901408450704227
+I,hoang thuc tram,cua_so,0.923,44.23,25.45,21.62,17.44,14.21,False,False,HoOngThücTrâm,956,36,cua_so,0.846,53.64,28.0,23.78,19.18,15.63,False,False,HoIng ThOc TrAm,990,36,1.2127515261134978
+I,hoang trong mau,cua_so,0.88,25.78,,,,,False,False,Hoãng TrQng Mu,957,27,cua_so,0.88,37.22,,,,,False,False,HoàngTrçngMu,991,27,1.4437548487199379
+I,hoang xuan nhi,cua_so,0.957,33.98,,,,,False,False,Hoang Xuãn Nh,965,27,cua_so,0.8,42.2,,,,,False,False,HoOng Xuiin Nhi,999,27,1.2419070041200708
+I,hung hoa 3,chinh_xac,1.0,31.74,,,,,False,False,Hu-ngHoa 3,1016,10,cua_so,0.875,39.17,,,,,False,False,Hung Hon 3,1050,10,1.2340894770006303
+I,huy du,chinh_xac,1.0,39.74,,,,,False,False,HuyDu,997,6,chinh_xac,1.0,55.01,,,,,False,False,HuyDu,1031,6,1.3842476094614997
+I,huynh ly,cua_so,0.833,27.14,14.95,13.25,11.2,9.63,False,False,Hu'nh L,1003,6,cua_so,0.833,49.84,,,,,False,False,Hu5'nhL,1037,6,1.836403831982314
+I,khanh an 2,chinh_xac,1.0,9.52,,,,,False,False,Khánh An 2,1039,7,cua_so,0.824,12.27,,,,,False,False,Kharih An 2,1079,7,1.2888655462184875
+I,khanh an 3,chinh_xac,1.0,7.82,,,,,False,False,Khãnh An 3,1040,51,chinh_xac,1.0,10.55,,,,,False,False,Khãnh An 3,1080,51,1.3491048593350383
+I,kim lien 2,chinh_xac,1.0,5.26,,,,,False,False,Kim Lien 2,1028,8,chinh_xac,1.0,7.43,,,,,False,False,Kim Lien 2,1064,8,1.4125475285171103
+I,lac long quan,cua_so,0.909,15.05,6.19,5.53,4.53,3.7,False,False,LOc Long Quãn,1073,32,cua_so,0.857,20.61,7.12,6.36,5.21,4.26,False,False,Lc Long QuIn,1113,32,1.3694352159468437
+I,le a,chinh_xac,1.0,10.88,,,,,False,False,Lê A,7,1,chinh_xac,1.0,14.67,,,,,False,False,LeA,1117,1,1.348345588235294
+I,le am,chinh_xac,1.0,14.85,,,,,False,False,Lê Am,1080,31,cua_so,0.857,14.67,,,,,False,False,LeA,1117,31,0.9878787878787879
+I,le anh xuan,chinh_xac,1.0,32.12,,,,,False,False,Lê Anh Xuân,1079,1,cua_so,0.842,24.44,,,,,False,False,LêCãnhTuân,1123,1,0.7608966376089665
+I,le boi,chinh_xac,1.0,28.19,11.5,9.89,8.12,6.65,False,False,Lê BOi,1083,45,cua_so,0.889,38.41,13.23,11.37,9.34,7.65,False,False,L6BÔi,1122,45,1.3625399077687121
+I,le canh tuan,chinh_xac,1.0,17.48,,,,,False,False,Lê Cãnh Tuãn,1084,3,chinh_xac,1.0,24.44,,,,,False,False,LêCãnhTuân,1123,3,1.3981693363844394
+I,le cao lang,chinh_xac,1.0,13.0,,,,,False,False,Lê Cao Lang,1085,12,cua_so,0.818,16.42,,,,,False,False,LeCao Lang Doan,1124,12,1.2630769230769232
+I,le chan,chinh_xac,1.0,24.95,,,,,False,False,Lê Chãn,1088,33,chinh_xac,1.0,34.56,,,,,False,False,LêChân,1127,33,1.385170340681363
+I,le dai,chinh_xac,1.0,31.37,,,,,False,False,Lê Dai,1094,14,chinh_xac,1.0,38.26,,,,,False,False,LêDai,1132,14,1.219636595473382
+I,le dinh chinh,chinh_xac,1.0,9.1,,,,,False,False,Lê Dinh Chinh,1097,29,cua_so,0.818,18.31,,,,,False,False,L Dinli Chinh,1135,29,2.012087912087912
+I,le dinh duong,cua_so,0.909,108.68,38.61,33.92,28.68,22.71,False,False,LC Dinh Duong,1099,32,cua_so,0.952,135.42,42.47,37.31,31.55,24.98,False,False,LDinhDuong,1137,32,1.2460434302539565
+I,le dinh ky,chinh_xac,1.0,11.97,6.39,5.58,4.79,3.87,False,False,LêDinh Ky,1100,35,cua_so,0.857,15.18,,,,,False,False,LêDinh,1134,35,1.2681704260651627
+I,le duy dinh,chinh_xac,1.0,35.31,21.37,16.52,13.24,10.02,False,False,Lê DuyDInh,1092,12,chinh_xac,1.0,44.66,23.51,18.17,14.56,,False,False,LêDuyDinh,1130,12,1.264797507788162
+I,le duy luong,chinh_xac,1.0,14.12,,,,,False,False,Lê Duy Luong,1093,6,chinh_xac,1.0,20.38,,,,,False,False,LêDuyLu'ong,1131,6,1.4433427762039661
+I,le hien mai,cua_so,0.889,10.6,,,,,False,False,Lê lien Mai,1105,10,cua_so,0.824,16.31,,,,,False,False,LêHinMaj,1143,10,1.5386792452830187
+I,le hong phong,cua_so,0.952,98.8,38.61,33.92,28.68,22.71,False,False,Lê Hng Phong,1106,24,cua_so,0.952,122.06,42.47,37.31,31.55,24.98,False,False,LêHngPhong,1144,24,1.235425101214575
+I,le huy cat,cua_so,0.857,23.21,11.2,9.62,7.87,6.41,False,False,L Hy Cat,1114,3,cua_so,0.8,33.6,12.32,10.58,8.66,7.05,False,False,LéHy Cit,1150,3,1.4476518741921585
+I,le hy cat,cua_so,0.923,23.21,11.2,9.62,7.87,6.41,False,False,L Hy Cat,1114,11,cua_so,0.857,33.6,12.32,10.58,8.66,7.05,False,False,LéHy Cit,1150,11,1.4476518741921585
+I,le ngo cat,cua_so,0.875,43.01,18.75,16.63,13.19,11.21,False,False,LêNgô Cit,1128,3,cua_so,0.875,54.1,20.63,,14.51,12.33,False,False,LI Ngö Cat,1164,3,1.2578470123227157
+I,le phu tran,chinh_xac,1.0,22.65,,,,,False,False,Lê Phu Trãn,1129,6,cua_so,0.889,29.05,,,,,False,False,Là Phu Tr.n,1165,6,1.2825607064017661
+I,le sao,chinh_xac,1.0,9.83,,,,,False,False,Lê Sao,1139,6,cua_so,0.8,15.69,,,,,False,False,LISao,1175,6,1.5961342828077314
+I,le tan toan,chinh_xac,1.0,46.65,,,,,False,False,Lê Tan Toán,1142,42,cua_so,0.842,88.03,42.76,34.61,30.0,23.71,False,False,LêThánhTôn,1184,42,1.887031082529475
+I,le thanh ton,chinh_xac,1.0,71.04,38.87,31.46,27.27,21.55,False,False,Lê Thánh Ton,1148,1,chinh_xac,1.0,88.03,42.76,34.61,30.0,23.71,False,False,LêThánhTôn,1184,1,1.239161036036036
+I,le thi rieng,cua_so,0.9,14.15,,,,,False,False,Lê Thj Riêng,1152,18,cua_so,0.889,23.9,,,,,False,False,LêThRing,1188,18,1.6890459363957595
+I,le thi tinh,chinh_xac,1.0,24.3,13.88,11.31,9.25,7.21,False,False,Lê Thi TInh,1153,16,cua_so,0.889,30.51,15.27,12.44,10.18,7.93,False,False,LêThjTInh,1189,16,1.2555555555555555
+I,le thi xuyen,chinh_xac,1.0,30.6,14.45,13.07,10.89,9.03,False,False,Lê Thi Xuyén,1154,3,cua_so,0.842,38.7,15.9,14.38,11.98,9.93,False,False,LêThj Xuyn,1190,3,1.2647058823529411
+I,le thuoc,cua_so,0.857,41.66,17.74,15.23,12.42,10.11,False,False,Lê Th*róc,1158,70,cua_so,0.8,12.04,,,,,False,False,LêThuong,1195,70,0.28900624099855976
+I,le thuong,cua_so,0.941,7.9,,,,,False,False,Lè Thuorng,1159,33,chinh_xac,1.0,12.04,,,,,False,False,LêThuong,1195,33,1.5240506329113923
+I,le trung dinh,cua_so,0.909,7.11,,,,,False,False,Lê Ti-ungDInh,1163,23,chinh_xac,1.0,13.16,,,,,False,False,LêTrungDInh - .,1199,23,1.850914205344585
+I,le van duyet,cua_so,0.9,48.24,16.32,14.76,12.6,10.28,False,False,Lê VOn Duyêt,1165,126,cua_so,0.947,79.1,18.77,16.97,14.49,11.82,False,False,LêVánDuyt,1201,126,1.6397180762852404
+I,le van thu,chinh_xac,1.0,21.3,,,,,False,False,Lê Van Thu,1179,142,cua_so,0.875,61.94,18.71,16.06,13.21,10.81,False,False,LêVànHu'u,1205,142,2.907981220657277
+I,le vinh huy,chinh_xac,1.0,31.72,16.13,14.15,12.87,10.56,False,False,Lê Vinh Huy,1181,44,cua_so,0.842,8.34,17.74,,14.16,,False,False,ILeVinh Uuy,1217,44,0.2629255989911728
+I,liem lac 19,cua_so,0.941,6.79,,,,,False,False,Lim Lac 19,1200,7,cua_so,0.8,10.56,,,,,False,False,JLieni Lac 19,1236,7,1.5552282768777614
+I,lo giang 1,cua_so,0.933,10.02,,,,,False,False,L Giáng 1,1207,3,cua_so,0.875,14.71,,,,,False,False,LGiáng11,1253,3,1.468063872255489
+I,lo giang 10,cua_so,0.941,9.22,,,,,False,False,L Giàng 10,1216,2,cua_so,0.941,14.71,,,,,False,False,LGiáng10,1252,2,1.5954446854663775
+I,lo giang 11,cua_so,0.941,9.22,,,,,False,False,L Giáng 11,1217,2,cua_so,0.941,14.71,,,,,False,False,LGiáng11,1253,2,1.5954446854663775
+I,lo giang 12,cua_so,0.941,8.78,,,,,False,False,L Giáng 12,1218,1,cua_so,0.941,13.93,,,,,False,False,L Giãng 12,1254,1,1.5865603644646926
+I,lo giang 14,cua_so,0.824,8.78,,,,,False,False,L Ciáng 14,1219,5,cua_so,0.824,13.93,,,,,False,False,LCiáng14,1255,5,1.5865603644646926
+I,lo giang 15,cua_so,0.824,8.78,,,,,False,False,L Ciáng 15,1220,1,cua_so,0.824,13.98,,,,,False,False,L Ciáng 15,1256,1,1.5922551252847381
+I,lo giang 18,cua_so,0.941,8.78,,,,,False,False,L Giáng 18,1223,1,cua_so,0.941,13.93,,,,,False,False,L Giáng 18,1259,1,1.5865603644646926
+I,lo giang 2,cua_so,0.933,10.02,,,,,False,False,L Giáng 2,1208,1,cua_so,0.875,13.93,,,,,False,False,L Giãng 12,1254,1,1.3902195608782435
+I,lo giang 20,cua_so,0.824,8.66,,,,,False,False,L Ciáng 20,1225,1,cua_so,0.824,13.8,,,,,False,False,L GiOng 20,1261,1,1.5935334872979214
+I,lo giang 21,cua_so,0.824,8.54,,,,,False,False,L Ciáng 21,1226,2,cua_so,0.842,13.57,,,,,False,False,LtiGiáng21,1262,2,1.588992974238876
+I,lo giang 24,cua_so,0.941,8.54,,,,,False,False,L Giáng 24,1229,4,cua_so,0.824,13.54,,,,,False,False,L GiOng 24,1265,4,1.585480093676815
+I,lo giang 6,cua_so,0.933,9.22,,,,,False,False,L Giáng 6,1212,7,cua_so,0.933,14.71,,,,,False,False,LGiáng6,1248,7,1.5954446854663775
+I,lo giang 9,cua_so,0.8,9.22,,,,,False,False,L Ciáng 9,1215,3,cua_so,0.875,14.71,,,,,False,False,LiGiáng9,1251,3,1.5954446854663775
+I,loc ninh,chinh_xac,1.0,8.97,,,,,False,False,Lôc Ninh,1230,8,chinh_xac,1.0,14.89,,,,,False,False,Lôc Ninh,1266,8,1.6599777034559642
+I,loseby,chinh_xac,1.0,102.02,,,,,False,False,Loseby,1206,65,chinh_xac,1.0,140.73,,,,,False,False,Loseby,1242,65,1.3794354048225839
+I,lu giang,cua_so,0.8,10.23,,,,,False,False,Lir Giang,1232,31,chinh_xac,1.0,19.42,,,,,False,False,LuGiang,268,31,1.8983382209188662
+I,luong dinh cua,cua_so,0.88,23.39,8.81,7.84,6.4,5.23,False,False,LworngDinh Cüa,1234,8,cua_so,0.818,35.17,10.13,9.02,7.36,6.01,False,False,Lung Dnh COa,1270,8,1.503634031637452
+I,luong huu khanh,cua_so,0.889,25.3,,,,,False,False,Lirong Hüu Khánh,1235,6,cua_so,0.846,33.12,,,,,False,False,LuongH&uKhanlj,1271,6,1.3090909090909089
+I,luong khac ninh,cua_so,0.846,7.41,,,,,False,False,Lirong Khc Ninh,1237,28,chinh_xac,1.0,14.09,,,,,False,False,Luong Khãc Ninh,1273,28,1.9014844804318487
+I,luong khanh thien,cua_so,0.867,14.28,,,,,False,False,Luffng Khánh Thin,1236,16,cua_so,0.897,22.5,,,,,False,False,LuongKhanhThje,1272,16,1.5756302521008405
+I,luong the vinh,cua_so,0.957,31.47,18.62,15.71,12.43,10.13,False,False,Luong Th Vinh,1240,168,cua_so,0.957,41.04,21.41,18.07,14.29,11.65,False,False,Luong Th Vinh,1276,168,1.304099142040038
+I,luong thuc ky,cua_so,0.818,16.21,,,,,False,False,Lirong Thüc K)',1241,86,cua_so,0.857,23.92,,,,,False,False,Luong ThOc K,1277,86,1.4756323257248611
+I,luong truc dam,cua_so,0.8,18.3,,,,,False,False,Lirong Trñc Dam,1242,9,cua_so,0.833,27.26,,,,,False,False,LuongTrOcDOm,1278,9,1.4896174863387979
+I,luong van can,cua_so,0.87,16.18,6.92,5.64,4.62,3.77,False,False,Lirong Van Can,1243,36,cua_so,0.952,25.63,7.96,6.49,5.31,4.34,False,False,Lung Van Can,1279,36,1.584054388133498
+I,ly chinh thang,cua_so,0.909,12.84,,,,,False,False,L Chinh Thng,1253,9,cua_so,0.87,10.49,,,,,False,False,L' Chinh Thing,1289,9,0.8169781931464175
+I,ly thanh tong,cua_so,0.857,50.02,,,,,False,False,L Thmnh Tong,1263,89,cua_so,0.857,69.56,,,,,False,False,L Thinh TOng,1299,89,1.3906437425029987
+I,ly thuong kiet,cua_so,0.87,87.84,31.37,27.24,22.22,18.12,False,False,L Thuüng Kiêt,1264,32,cua_so,0.87,104.23,,,,,False,False,L' Thu'Ong Kiêr,1300,32,1.1865892531876139
+I,mai am,chinh_xac,1.0,37.15,15.2,13.43,11.41,9.93,False,False,Mai Am,1274,15,chinh_xac,1.0,44.82,,,,,False,False,Mai Am,1310,15,1.2064602960969044
+I,mai anh tuan,chinh_xac,1.0,10.09,,,,,False,False,Mai Anh Tuãn,1275,5,cua_so,0.8,15.78,,,,,False,False,Mal AnhTujn,1311,5,1.5639246778989098
+I,mai van ngoc,cua_so,0.9,7.98,,,,,False,False,Mai Van Ngyc,1282,37,cua_so,0.842,11.54,,,,,False,False,MaiVOnNg9c,1318,37,1.4461152882205512
+I,mai xuan thuong,chinh_xac,1.0,37.46,15.32,13.29,10.54,7.7,False,False,Mai Xuãn Thuöng,1283,14,cua_so,0.833,47.28,6.85,4.62,11.59,8.47,False,False,Mai XnnThu-6-ng,1319,14,1.2621462893753337
+I,man quang 12,chinh_xac,1.0,15.61,,,,,False,False,Man Quang 12,1296,6,cua_so,0.9,18.61,,,,,False,False,MOnQuang12,1332,6,1.1921844971172326
+I,man quang 15,chinh_xac,1.0,15.61,,,,,False,False,Man Quang 15,1298,1,cua_so,0.8,18.53,,,,,False,False,MnQtiang15,1334,1,1.1870595771941064
+I,man quang 16,chinh_xac,1.0,15.61,,,,,False,False,Man Quang 16,1299,4,cua_so,0.9,18.61,,,,,False,False,MOnQuang16,1335,4,1.1921844971172326
+I,man quang 2,chinh_xac,1.0,16.18,,,,,False,False,Man Quang 2,1286,3,cua_so,0.941,19.3,,,,,False,False,Mn Quang2,1322,3,1.19283065512979
+I,man quang 3,chinh_xac,1.0,16.18,,,,,False,False,Man Quang 3,1287,5,cua_so,0.842,19.3,,,,,False,False,MflnQuang3,1323,5,1.19283065512979
+I,man quang 4,chinh_xac,1.0,16.18,12.28,10.6,8.7,7.12,False,False,Man Quang 4,1288,3,chinh_xac,1.0,19.3,14.12,12.19,10.01,8.19,False,False,MânQuang4,1324,3,1.19283065512979
+I,man quang 8,chinh_xac,1.0,20.19,11.16,9.64,8.34,7.22,False,False,Man Quang 8,1292,14,cua_so,0.889,26.59,12.83,11.09,9.59,8.3,False,False,MOn Quang 8,1328,14,1.316988608221892
+I,man thien,chinh_xac,1.0,42.35,,,,,False,False,Man Thiên,1284,22,cua_so,0.933,54.16,,,,,False,False,Man Thin,1320,22,1.278866587957497
+I,me nhu,cua_so,0.8,25.29,10.76,9.24,7.37,5.47,False,False,Mc Nhu,1303,12,cua_so,0.8,31.16,11.84,10.16,8.11,6.02,False,False,MçNhu,1340,12,1.23210755239225
+I,moc bai 6,cua_so,0.857,15.95,,,,,False,False,Moe Bài 6,1314,4,chinh_xac,1.0,22.12,,,,,False,False,MOcBãi6,1351,4,1.3868338557993731
+I,moc bai 7,chinh_xac,1.0,12.14,,,,,False,False,Môc Bài 7,1315,8,chinh_xac,1.0,16.31,,,,,False,False,MOcBãi7,1352,8,1.3434925864909388
+I,moc son 2,cua_so,0.8,17.32,,,,,False,False,MOc Sign 2,1319,4,chinh_xac,1.0,29.16,,,,,False,False,MOcSon2,1356,4,1.6836027713625865
+I,moc son 4,chinh_xac,1.0,25.58,,,,,False,False,Môc Son 4,1321,3,cua_so,0.857,43.33,,,,,False,False,MOcSoi4,1358,3,1.6939014855355747
+I,moc son 5,cua_so,0.857,17.32,5.81,4.99,4.08,3.33,False,False,Moe Son 5,1322,10,cua_so,0.8,28.17,6.39,,4.49,3.66,False,False,IM Mc Son 5 •,1359,10,1.626443418013857
+I,morrison,chinh_xac,1.0,66.87,18.72,16.0,13.05,10.64,False,False,Morrison,1308,17,cua_so,0.941,92.13,21.53,,,12.24,False,False,Morrison i,1345,17,1.3777478689995513
+I,my an 14,cua_so,0.909,21.91,,,,,False,False,M An 14,1337,2,cua_so,0.909,37.04,,,,,False,False,MAn14,1374,2,1.690552259242355
+I,my an 16,cua_so,0.909,21.91,,,,,False,False,M An 16,1339,4,cua_so,0.909,37.04,,,,,False,False,M5An16,1376,4,1.690552259242355
+I,my an 17,cua_so,0.909,26.78,,,,,False,False,M' An 17,1340,9,cua_so,0.909,41.41,,,,,False,False,MAn17,1377,9,1.5463032113517547
+I,my an 18,cua_so,0.909,19.71,,,,,False,False,M An 18,1341,9,cua_so,0.833,31.81,,,,,False,False,MS'An18,1378,9,1.6139015728056822
+I,my an 20,cua_so,0.909,19.71,,,,,False,False,M An 20,1343,1,cua_so,0.909,33.48,,,,,False,False,MAn20,1380,1,1.698630136986301
+I,my an 22,cua_so,0.909,19.71,,,,,False,False,M An 22,1345,9,cua_so,0.909,33.48,,,,,False,False,MAn22,1382,9,1.698630136986301
+I,my an 25,cua_so,0.909,19.71,,,,,False,False,M An 25,1348,3,cua_so,0.909,33.48,,,,,False,False,M5'An25,1385,3,1.698630136986301
+I,my an 5,cua_so,0.889,23.69,,,,,False,False,M An 5,1329,5,cua_so,0.889,40.11,,,,,False,False,M An 5,1366,5,1.6931194596876318
+I,my an 6,cua_so,0.889,23.69,,,,,False,False,M An 6,1330,14,cua_so,0.889,40.11,,,,,False,False,M5An6,1367,14,1.6931194596876318
+I,my an 7,cua_so,0.889,23.69,,,,,False,False,M An 7,1331,12,cua_so,0.889,40.11,,,,,False,False,M An 7,1368,12,1.6931194596876318
+I,my da dong 10,cua_so,0.842,29.51,16.06,13.87,11.39,9.33,False,False,M Pa Bong 10,1359,5,cua_so,0.9,49.59,17.67,15.26,12.53,10.26,False,False,iM Ba BOng 10,1396,5,1.6804473059979668
+I,my da dong 4,cua_so,0.941,21.63,,,,,False,False,M Ba Bong 4,1353,2,cua_so,0.824,34.39,,,,,False,False,M Da Bong 4,1390,2,1.589921405455386
+I,my da dong 5,cua_so,0.824,29.51,,,,,False,False,M Pa BOng 5,1354,17,cua_so,0.824,49.59,,,,,False,False,M Da Bong 5,1391,17,1.6804473059979668
+I,my da dong 7,cua_so,0.941,21.63,,,,,False,False,MBaBOng7,1356,8,cua_so,0.941,36.45,,,,,False,False,M9DaDông7,1393,8,1.6851595006934814
+I,my da dong 9,cua_so,0.941,24.71,,,,,False,False,M Ba Bong 9,1358,11,cua_so,0.941,41.59,,,,,False,False,M5'DaDong9,1395,11,1.6831242411978957
+I,my da tay 1,cua_so,0.933,20.95,,,,,False,False,M Ba Tãy 1,1362,5,cua_so,0.8,30.43,,,,,False,False,M3DaTly1,1399,5,1.4525059665871123
+I,my da tay 2,cua_so,0.875,20.0,,,,,False,False,M Ba Tãy 12,1373,1,cua_so,0.8,30.87,,,,,False,False,M5'DaTly2,1400,1,1.5435
+I,my da tay 3,cua_so,0.933,20.95,,,,,False,False,M Ba Tãy 3,1364,5,cua_so,0.875,30.87,,,,,False,False,McBaTay3,1401,5,1.473508353221957
+I,nai hien dong 9,cua_so,0.96,18.17,,,,,False,False,Nai Hiên Bong 19,1401,3,cua_so,0.833,17.97,,,,,False,False,Ni Hiêii DOng 9,1428,3,0.988992845349477
+I,nai nghia 1,cua_so,0.941,12.64,,,,,False,False,Ni Nghia 1,1413,5,cua_so,0.941,16.56,,,,,False,False,N9i Nghia 1,1449,5,1.310126582278481
+I,nai nghia 3,cua_so,0.941,12.64,,,,,False,False,Ni Nghia 3,1415,10,cua_so,0.941,16.48,,,,,False,False,NiNghia3,1451,10,1.3037974683544304
+I,nai nghia 4,cua_so,0.941,12.64,,,,,False,False,Ni Nghia 4,1416,6,cua_so,0.941,16.17,,,,,False,False,N9iNghia4,1452,6,1.2792721518987342
+I,nai nghia 5,cua_so,0.941,12.64,,,,,False,False,Ni Nghia 5,1417,1,cua_so,0.941,16.56,,,,,False,False,NiNghia5,1453,1,1.310126582278481
+I,nai nghia 7,cua_so,0.941,12.64,,,,,False,False,Ni Nghia 7,1419,2,cua_so,0.941,16.73,,,,,False,False,N9i Nghia 7,1455,2,1.3235759493670887
+I,nai thinh 10,chinh_xac,1.0,16.97,,,,,False,False,Nai Thinh 10,1433,1,chinh_xac,1.0,22.75,,,,,False,False,Nai Thinh 10,1469,1,1.340601060695345
+I,nai thinh 3,chinh_xac,1.0,15.8,,,,,False,False,Nai Thinh 3,1426,1,cua_so,0.889,20.73,,,,,False,False,Nai Thjnh3,1462,1,1.312025316455696
+I,nai thinh 5,chinh_xac,1.0,16.97,,,,,False,False,Nai Thinh 5,1428,7,chinh_xac,1.0,22.75,,,,,False,False,NaiThinh5,1464,7,1.340601060695345
+I,nai thinh 6,cua_so,0.824,16.97,,,,,False,False,Ni Thjnh 6,1429,2,chinh_xac,1.0,22.75,,,,,False,False,NaiThinh6,1465,2,1.340601060695345
+I,nai thinh 7,chinh_xac,1.0,16.97,,,,,False,False,Nai Thinh 7,1430,3,chinh_xac,1.0,22.75,,,,,False,False,Nai Thinh 7,1466,3,1.340601060695345
+I,nam son 3,chinh_xac,1.0,28.93,,,,,False,False,Nam Son 3,1440,3,chinh_xac,1.0,35.1,,,,,False,False,NamSon3,1478,3,1.2132734185966125
+I,nam son 4,chinh_xac,1.0,29.06,,,,,False,False,Nam Son 4,1441,3,cua_so,0.857,35.24,,,,,False,False,NamSoi4,1479,3,1.2126634549208535
+I,nam tho 2,chinh_xac,1.0,18.77,,,,,False,False,Nam Tho 2,1445,21,cua_so,0.8,22.42,,,,,False,False,NarnTho2,1483,21,1.1944592434736283
+I,nam tho 3,chinh_xac,1.0,18.77,12.28,10.6,8.7,7.12,False,False,Nam Tho 3,1446,2,cua_so,0.8,22.42,14.12,12.19,10.01,8.19,False,False,Narn Tho 3,1484,2,1.1944592434736283
+I,nam tho 4,cua_so,0.857,18.77,,,,,False,False,Nam ThQ 4,1447,17,cua_so,0.857,23.3,,,,,False,False,Nam Thç 4,1485,17,1.241342567927544
+I,ngo chi lan,chinh_xac,1.0,25.91,14.95,13.25,11.2,9.63,False,False,Ngô Chi Lan,1469,5,cua_so,0.824,21.91,8.26,7.25,6.1,4.95,False,False,NgC Th Lan,1518,5,0.8456194519490544
+I,ngo huy dien,cua_so,0.947,18.8,,,,,False,False,Ngô Huy Din,1473,53,cua_so,0.947,32.28,,,,,False,False,NgôHuyDin,1511,53,1.7170212765957447
+I,ngo may,cua_so,0.909,9.81,,,,,False,False,Ngô My,1474,2,cua_so,0.909,15.21,,,,,False,False,Ng6Mây,1512,2,1.5504587155963303
+I,ngo nham tinh,cua_so,0.909,13.4,7.18,6.3,5.3,4.3,False,False,Ngo Nhân Tinh,1475,6,cua_so,0.909,17.83,8.26,7.25,6.1,4.95,False,False,NgôNhânTinh,1513,6,1.330597014925373
+I,ngo tat to,cua_so,0.933,45.58,,,,,False,False,Ngo Tt To,1479,24,cua_so,0.8,58.44,,,,,False,False,NgOTitT,1517,24,1.282141290039491
+I,ngo the lan,cua_so,0.941,15.34,7.18,6.3,5.3,4.3,False,False,Ngô Th Lan,1480,2,cua_so,0.824,21.91,8.26,7.25,6.1,4.95,False,False,NgC Th Lan,1518,2,1.4282920469361147
+I,ngo the vinh,cua_so,0.947,30.24,,,,,False,False,Ngo Th Vinh,1481,17,cua_so,0.947,37.01,,,,,False,False,NgôThVinh,1519,17,1.2238756613756614
+I,ngo thi huong,chinh_xac,1.0,15.82,,,,,False,False,Ngô ThI Huong,1483,13,chinh_xac,1.0,20.21,,,,,False,False,NgôThiHu'ong,1521,13,1.277496839443742
+I,ngo thi tri,chinh_xac,1.0,13.74,,,,,False,False,Ngo ThI TrI,1486,10,cua_so,0.857,17.82,,,,,False,False,NgôThiTri TOn,1524,10,1.296943231441048
+I,ngo viet huu,cua_so,0.947,8.47,3.56,3.07,2.52,2.06,False,False,Ngo Vit HUu,1491,2,cua_so,0.8,14.08,3.92,3.38,2.77,2.27,False,False,NgO VitHfru,1529,2,1.6623376623376622
+I,ngoc han,cua_so,0.923,35.18,,,,,False,False,Ng9c Han,1465,13,cua_so,0.8,21.91,8.26,7.25,6.1,4.95,False,False,NgC Th Lan,1518,13,0.6227970437748721
+I,ngu hanh son,cua_so,0.952,46.54,17.82,15.16,12.4,10.13,False,False,Ngu Hành Sorn,1493,115,cua_so,0.9,71.28,19.6,16.68,13.64,11.14,False,False,NgO Hành So'n,1531,115,1.531585732703051
+I,nguyen an,chinh_xac,1.0,14.85,,,,,False,False,Nguyn An,1495,23,chinh_xac,1.0,25.59,,,,,False,False,Nguyn An,1533,23,1.7232323232323232
+I,nguyen an ninh,chinh_xac,1.0,18.8,7.46,6.43,5.24,4.25,False,False,Nguyn An Ninh,1494,33,chinh_xac,1.0,27.03,8.58,7.39,6.03,4.89,False,False,Nguyn An Ninh,1532,33,1.4377659574468085
+I,nguyen ba hoc,cua_so,0.909,47.9,,,,,False,False,Nguyn Ba Hyc,1496,5,cua_so,0.818,60.48,,,,,False,False,NguyCn BI Hoc,1534,5,1.2626304801670145
+I,nguyen binh,chinh_xac,1.0,19.61,6.39,5.58,4.79,3.87,False,True,Nguyn BInh / Nguyn Binh,1501 / 1502,19,chinh_xac,1.0,14.94,7.35,6.42,5.51,4.45,False,False,Nguyn Binh,1540,19,0.76185619581846
+I,nguyen binh khiem,chinh_xac,1.0,35.18,,,,,False,False,Nguyn Binh Khiêm,1503,12,chinh_xac,1.0,44.73,,,,,False,False,Nguyn Binh Khiêm,1541,12,1.271461057418988
+I,nguyen canh chan,chinh_xac,1.0,25.52,,,,,False,False,Nguyn Cãnh Chân,1504,1,cua_so,0.929,33.4,,,,,False,False,Nguyn Clnh Chãn,1542,1,1.3087774294670846
+I,nguyen canh di,chinh_xac,1.0,18.01,,,,,False,False,Nguyn Cãnh DI,1505,7,cua_so,0.833,21.85,,,,,False,False,NguyCn Cinh Di,1543,7,1.2132148806218768
+I,nguyen cao,chinh_xac,1.0,21.02,9.02,7.65,6.42,4.94,False,False,Nguyn Cao,1506,2,chinh_xac,1.0,27.14,9.92,8.42,7.06,5.43,False,False,NguynCao,1544,2,1.291151284490961
+I,nguyen cao luyen,cua_so,0.929,42.28,,,,,False,False,Nguyn Cao Luyçn,1507,20,cua_so,0.963,55.57,,,,,False,False,Nguyn Cao Luyn,1545,20,1.314333017975402
+I,nguyen chanh,chinh_xac,1.0,17.65,7.52,6.46,5.29,4.31,False,False,Nguyn Chánh,1516,153,chinh_xac,1.0,25.52,8.65,7.43,6.08,4.96,False,False,NguynChánh,1554,153,1.4458923512747877
+I,nguyen chich,chinh_xac,1.0,16.83,7.7,6.6,5.4,4.41,False,False,Nguyn ChIch,1521,44,chinh_xac,1.0,22.73,8.86,7.59,6.21,5.07,False,False,NguynChIch,1559,44,1.3505644682115272
+I,nguyen co thach,cua_so,0.96,28.87,,,,,False,False,Nguyn Co Thch,1513,114,chinh_xac,1.0,45.07,,,,,False,False,Nguyn Co Thach,1551,114,1.5611361274679598
+I,nguyen dang tuyen,cua_so,0.966,26.53,,,,,False,False,Nguyn Bang Tuyn,1533,24,cua_so,0.966,35.08,,,,,False,False,NguynDàngTuyn,1572,24,1.3222766679231057
+I,nguyen dinh hien,cua_so,0.929,10.5,,,,,False,False,Nguyn Binh lien,1537,17,cua_so,0.963,19.96,,,,,False,False,NguynDinhHin,1576,17,1.900952380952381
+I,nguyen dinh tran,chinh_xac,1.0,28.64,,,,,False,False,Nguyn DInh Trãn,1542,52,chinh_xac,1.0,42.48,,,,,False,False,Nguyn DinhTrãn,1581,52,1.483240223463687
+I,nguyen dinh trong,cua_so,0.897,28.64,,,,,False,False,Nguyn DInh Trãn,1542,6,cua_so,0.897,42.48,,,,,False,False,Nguyn DinhTrãn,1581,6,1.483240223463687
+I,nguyen du,chinh_xac,1.0,82.58,31.37,26.06,23.17,18.96,False,False,Nguyn Du,1523,25,chinh_xac,1.0,99.07,34.51,28.67,25.49,20.86,False,False,NguynDu,1561,25,1.199685153790264
+I,nguyen duy,chinh_xac,1.0,17.83,,,,,False,False,Nguyn Duy,1525,6,chinh_xac,1.0,23.07,,,,,False,False,NguynDuy,1563,6,1.2938867077958498
+I,nguyen gian thanh,chinh_xac,1.0,20.35,,,,,False,False,Nguyn Giãn Thanh,1558,6,cua_so,0.8,24.99,,,,,False,False,NguyênHanh,1599,6,1.228009828009828
+I,nguyen hanh,chinh_xac,1.0,29.215,,,,,False,True,Nguyn Hanh / Nguyn Hành,1561 / 1562,27,chinh_xac,1.0,24.99,,,,,False,False,NguyênHanh,1599,27,0.8553825089851104
+I,nguyen hien,chinh_xac,1.0,15.44,,,,,False,False,Nguyn Hiên,1563,8,cua_so,0.947,19.93,,,,,False,False,NguynHin,1600,8,1.29080310880829
+I,nguyen huu cau,cua_so,0.88,19.52,,,,,False,False,Nguyn Hfru Càu,1574,48,cua_so,0.87,29.16,,,,,False,False,Nguyn HOu Cu,1611,48,1.4938524590163935
+I,nguyen huu hao,cua_so,0.833,15.91,,,,,False,False,Nguyn HUn HOo,1576,15,cua_so,0.917,26.68,,,,,False,False,NguynHOuHào,1613,15,1.6769327467001884
+I,nguyen huu thong,cua_so,0.929,46.19,,,,,False,False,Nguyn HO-u Thông,1580,6,cua_so,0.929,61.53,,,,,False,False,NguynHQuThOng,1617,6,1.3321065165620265
+I,nguyen huy chuong,chinh_xac,1.0,59.49,,,,,False,False,Nguyn Huy Chuong,1567,65,chinh_xac,1.0,80.59,,,,,False,False,NguyënHuyChuong,1604,65,1.354681459068751
+I,nguyen khac can,cua_so,0.917,16.48,,,,,False,False,Nguyn Khc Cn,1585,4,cua_so,0.917,22.4,,,,,False,False,NguynKhcCn,1622,4,1.3592233009708736
+I,nguyen khac vien,cua_so,0.923,37.64,6.92,5.93,4.85,3.96,False,False,Nguyn Khc Vin,1587,79,cua_so,0.963,55.8,7.61,6.52,5.34,4.36,False,False,Nguyn Khc Viên ..,1624,79,1.4824654622741764
+I,nguyen khanh toan,chinh_xac,1.0,36.87,,,,,False,False,Nguyn Khánh Toãn,1584,33,chinh_xac,1.0,44.2,,,,,False,False,NguynKhánhToàn,1621,33,1.1988066178464878
+I,nguyen khoai,chinh_xac,1.0,41.47,,,,,False,False,Nguyn Khoái,1589,1,cua_so,0.909,19.85,7.61,6.74,5.52,4.5,False,False,NguynKhoaj,1626,1,0.4786592717627201
+I,nguyen khuyen,cua_so,0.957,14.92,6.62,5.86,4.8,3.91,False,False,Nguyn Khuyn,1590,15,cua_so,0.87,20.12,,,,,False,False,Nguyn Khuyi,1627,15,1.3485254691689008
+I,nguyen lai,chinh_xac,1.0,15.58,,,,,False,False,Nguyn Lai,1591,13,cua_so,0.889,45.47,,,,,False,False,Nguyen Lam,1629,13,2.918485237483954
+I,nguyen lam,chinh_xac,1.0,25.1,,,,,False,False,Nguyn Lam,1592,37,chinh_xac,1.0,45.47,,,,,False,False,Nguyen Lam,1629,37,1.8115537848605576
+I,nguyen lo trach,cua_so,0.96,29.51,,,,,False,False,Nguyn Lô Tr?ch,1593,32,cua_so,0.917,32.74,,,,,False,False,Nguyn L Trch,1630,32,1.1094544222297527
+I,nguyen lu,chinh_xac,1.0,22.0,,,,,False,False,Nguyn Lu,1594,22,cua_so,0.933,15.54,,,,,False,False,NguynL,1633,22,0.7063636363636363
+I,nguyen ly,cua_so,0.933,9.34,,,,,False,False,Nguyn L,1596,16,cua_so,0.933,15.54,,,,,False,False,NguynL,1633,16,1.6638115631691648
+I,nguyen mau kien,cua_so,0.917,10.49,,,,,False,False,Nguyn Mu Kin,1597,3,cua_so,0.917,8.65,,,,,False,False,Nguyn Mu Kin,1634,3,0.8245948522402288
+I,nguyen mau tai,cua_so,0.957,17.71,,,,,False,False,Nguyn Mu Tài,1598,36,cua_so,0.917,12.57,5.3,4.74,3.78,3.09,False,False,NguynMauTaj,1635,36,0.709768492377188
+I,nguyen minh chan,chinh_xac,1.0,9.0,4.61,4.12,3.29,2.69,False,False,Nguyn Minh Chãn,1599,13,cua_so,0.929,16.13,,,,,False,False,Nguyn Minh Chãu,1637,13,1.7922222222222222
+I,nguyen minh chau,chinh_xac,1.0,8.77,,,,,False,False,Nguyn Minh Châu,1600,26,chinh_xac,1.0,16.13,,,,,False,False,Nguyn Minh Chãu,1637,26,1.839224629418472
+I,nguyen my,cua_so,0.933,16.54,,,,,False,False,Nguyn M,1603,26,cua_so,0.933,40.59,14.47,11.68,9.99,6.91,False,False,Nguyen M,1640,26,2.454050785973398
+I,nguyen nhan,cua_so,0.842,19.55,7.66,6.82,5.57,4.55,False,False,Nguyh Nhàn,1606,28,chinh_xac,1.0,21.84,,,,,False,False,Nguyen Nhàn,1643,28,1.1171355498721227
+I,nguyen pham,cua_so,0.947,32.16,,,,,False,False,Nguyn Phm,1615,1,cua_so,0.947,39.2,,,,,False,False,Nguyn Phm,1652,1,1.218905472636816
+I,nguyen phan chanh,chinh_xac,1.0,11.74,,,,,False,False,Nguyn Phan Chánh,1613,14,cua_so,0.828,41.31,14.94,12.8,10.51,8.61,False,False,NguynPhanVinh,1651,14,3.5187393526405453
+I,nguyen phan vinh,chinh_xac,1.0,31.43,12.99,11.13,9.14,7.49,False,False,Nguyn Phan Vinh,1614,95,chinh_xac,1.0,41.31,14.94,12.8,10.51,8.61,False,False,NguynPhanVinh,1651,95,1.3143493477569201
+I,nguyen phi khanh,chinh_xac,1.0,46.59,,,,,False,False,Nguyn Phi Khanh,1616,1,chinh_xac,1.0,60.42,,,,,False,False,NguynPhiKhanh,1653,1,1.2968448164842241
+I,nguyen phong sac,cua_so,0.963,26.42,10.41,8.95,6.91,5.64,False,False,Nguyn Phong Sc,1617,26,cua_so,0.963,37.44,11.97,10.29,7.95,6.49,False,False,Nguyn Phong Sc,1654,26,1.4171082513247537
+I,nguyen phu huong,chinh_xac,1.0,6.09,4.32,3.7,3.03,2.47,False,False,Nguyn Phü Huong,1618,14,chinh_xac,1.0,8.39,4.97,4.26,3.48,2.84,False,False,Nguyn Phü Huô'ng,1655,14,1.3776683087027917
+I,nguyen phuc,chinh_xac,1.0,24.26,,,,,False,False,Nguyn Phuc,1619,3,cua_so,0.9,33.1,,,,,False,False,NguynPhic,1656,3,1.3643858202802968
+I,nguyen phuoc chu,chinh_xac,1.0,7.17,3.39,2.9,2.37,1.93,False,False,Nguyn Phuóc Chu,1620,12,cua_so,0.897,10.25,3.9,3.34,2.73,2.22,False,False,Nguyn Phtróc Chu,1657,12,1.4295676429567643
+I,nguyen phuoc tan,chinh_xac,1.0,23.36,,,,,False,False,Nguyn Phuó'c Tan,1623,26,cua_so,0.857,31.29,,,,,False,False,NguynPhufrcTn,1660,26,1.3394691780821917
+I,nguyen quang bich,chinh_xac,1.0,42.22,,,,,False,False,Nguyn Quang Bich,1625,12,chinh_xac,1.0,51.15,,,,,False,False,Nguyn Quang BIch,1662,12,1.2115111321648508
+I,nguyen que anh,cua_so,0.957,11.13,,,,,False,False,Nguyn Qu Anh,1630,16,cua_so,0.957,20.91,,,,,False,False,NguynQu'Anh,1667,16,1.8787061994609162
+I,nguyen quoc tri,cua_so,0.846,22.0,,,,,False,False,Nguyn Quec Trj,1629,7,cua_so,0.96,32.28,,,,,False,False,NguynQucTri,1666,7,1.4672727272727273
+I,nguyen quyen,cua_so,0.952,12.32,7.18,6.3,5.3,4.3,False,False,Nguyn Quyn,1633,11,cua_so,0.952,17.02,8.26,7.25,6.1,4.95,False,False,Nguyn Quyn,1670,11,1.3814935064935063
+I,nguyen sac kim,cua_so,0.957,12.06,,,,,False,False,Nguyn Sc Kim,1635,54,cua_so,0.957,21.18,,,,,False,False,NguynScKim,1672,54,1.7562189054726367
+I,nguyen sang,chinh_xac,1.0,47.65,,,,,False,False,Nguyn Sang,1634,41,chinh_xac,1.0,64.55,19.98,16.3,13.56,11.65,False,False,NguynSáng,1671,41,1.3546694648478488
+I,nguyen sinh sac,cua_so,0.96,41.24,,,,,False,False,Nguyn Sinh Sc,1637,274,cua_so,0.96,58.48,,,,,False,False,NguynSinhSc,1674,274,1.4180407371483994
+I,nguyen son,chinh_xac,1.0,31.77,,,,,False,False,Nguyn Son,1638,32,chinh_xac,1.0,40.36,,,,,False,False,NguynSon,1675,32,1.270380862448851
+I,nguyen suy,cua_so,0.889,29.02,,,,,False,False,Nguyn Say,1641,2,chinh_xac,1.0,36.55,,,,,False,False,NguynSüy,1678,2,1.2594762232942798
+I,nguyen sy co,cua_so,0.842,29.02,,,,,False,False,Nguyn Say,1641,4,cua_so,0.842,36.55,,,,,False,False,NguynSüy,1678,4,1.2594762232942798
+I,nguyen thai binh,cua_so,0.929,17.17,,,,,False,False,Nguyn Thai Bmnh,1649,14,cua_so,0.897,21.59,,,,,False,False,Nguyn Thai Birth,1686,14,1.2574257425742572
+I,nguyen thai hoc,chinh_xac,1.0,138.32,40.67,33.4,28.15,22.34,False,False,Nguyn Thai Hoc,1650,1,cua_so,0.96,164.17,44.74,36.74,30.97,24.57,False,False,Nguyn Thai H9c,1687,1,1.1868854829381146
+I,nguyen than hien,cua_so,0.923,25.12,,,,,False,False,Nguyn Thn Hin,1654,55,cua_so,0.929,29.16,16.95,14.6,11.59,9.99,False,False,Nguyn Thãnh I-Em,1688,55,1.160828025477707
+I,nguyen the ky,cua_so,0.952,20.02,,,,,False,False,Nguyn The K,1655,7,cua_so,0.9,22.57,,,,,False,False,NguynTh6y,1710,7,1.1273726273726274
+I,nguyen thi bay,chinh_xac,1.0,20.7,,,,,False,False,Nguyn Thi Bay,1660,5,cua_so,0.957,26.25,,,,,False,False,NguynThBãy,1698,5,1.2681159420289856
+I,nguyen thien thuat,chinh_xac,1.0,62.21,28.85,24.89,21.55,18.64,False,False,Nguyen Thiên Thuãt,1668,9,cua_so,0.933,76.53,31.74,27.38,23.71,20.5,False,False,Nguyn Thin Thut,1706,9,1.230188072657129
+I,nguyen thiep,cua_so,0.952,27.0,17.77,15.41,10.41,8.95,False,False,Nguyn Thip,1669,1,cua_so,0.952,35.39,20.44,17.72,11.97,10.29,False,False,NguynThip,1707,1,1.3107407407407408
+I,nguyen thong,chinh_xac,1.0,46.89,20.48,17.66,11.2,9.29,False,False,Nguyn Thông,1670,23,cua_so,0.952,61.74,23.55,20.31,2.88,10.68,False,False,NguynThng,1708,23,1.3166986564299425
+I,nguyen thuc duong,cua_so,0.812,25.58,,,,,False,False,Nguyn Thtrc Birông,1673,53,cua_so,0.933,43.33,,,,,False,False,NguynThücDu'à'ng,1711,53,1.6939014855355747
+I,nguyen thuong hien,cua_so,0.812,16.05,,,,,False,False,Nguyn Thirqng Hin,1675,2,cua_so,0.933,21.12,,,,,False,False,NguynThungHin,1713,2,1.3158878504672897
+I,nguyen trac,chinh_xac,1.0,30.24,,,,,False,False,Nguyn Trác,1676,18,chinh_xac,1.0,37.13,,,,,False,False,NguynTrác,1714,18,1.2278439153439156
+I,nguyen trai,chinh_xac,1.0,74.14,32.36,27.68,23.78,20.7,False,False,Nguyn Trãi,1677,3,chinh_xac,1.0,91.86,35.6,30.45,26.16,22.77,False,False,NguyênTrãi,1715,3,1.2390072835176693
+I,nguyen trong hop,cua_so,0.889,8.87,,,,,False,False,Nguyn Tr9ng Hçp,1679,10,cua_so,0.857,17.16,,,,,False,False,NguynTrpngHç'p,1717,10,1.934611048478016
+I,nguyen trong nghia,cua_so,0.938,27.85,12.91,10.52,8.61,7.04,False,False,Nguyn TrQng Nghia,1680,46,cua_so,0.903,36.87,14.85,12.1,9.9,8.1,False,False,Nguyn Tr9ng Nghla,1718,46,1.3238779174147215
+I,nguyen truong to,cua_so,0.897,41.1,24.75,22.41,19.15,16.35,False,False,Nguyn Trirong To,1684,15,cua_so,0.923,50.77,27.23,24.65,21.07,17.99,False,False,NguynTru*ngT,1722,15,1.235279805352798
+I,nguyen van huong,chinh_xac,1.0,12.82,,,,,False,False,Nguyn Van HuOng,1690,4,cua_so,0.929,24.92,,,,,False,False,Nguyn V6n Phuong,1732,4,1.9438377535101405
+I,nguyen van nguyen,chinh_xac,1.0,42.25,8.42,7.27,5.99,4.93,False,False,Nguyn Van Nguyn,1693,30,cua_so,0.857,63.02,9.26,8.0,6.59,5.42,False,False,Nguyn \'An .\gt&yên,1731,30,1.4915976331360947
+I,nguyen van sieu,chinh_xac,1.0,37.15,,,,,False,False,Nguyn Van Siêu,1695,18,chinh_xac,1.0,46.53,,,,,False,False,Nguyn Van Siêu,1733,18,1.2524899057873486
+I,nguyen van to,chinh_xac,1.0,22.975,7.83,6.97,5.71,4.65,False,True,Nguyn Van To / Nguyn Van To,1696 / 1698,5,cua_so,0.88,27.24,9.0,8.02,6.57,5.35,False,False,Nguyn Van Tao Do,1734,5,1.1856365614798692
+I,nguyen xi,cua_so,0.941,27.48,,,,,False,False,Nguyn Xin,1706,62,chinh_xac,1.0,26.57,,,,,False,False,Nguyen Xi,1743,62,0.9668850072780204
+I,nguyen xien,cua_so,0.947,27.48,,,,,False,False,Nguyn Xin,1706,136,chinh_xac,1.0,38.35,,,,,False,False,NguynXiên,1744,136,1.3955604075691412
+I,nguyen xuan huu,chinh_xac,1.0,10.84,6.54,5.73,4.67,3.81,False,False,Nguyn Xuãn Huu,1707,31,cua_so,0.846,13.66,7.52,6.59,5.37,4.38,False,False,Nguyn Xuimn H&u,1745,31,1.260147601476015
+I,nguyen xuan nhi,chinh_xac,1.0,38.73,16.92,14.94,12.13,9.22,False,False,Nguyn Xuãn Nhi,1710,25,cua_so,0.889,48.29,18.61,16.43,13.34,10.14,False,False,Nguyn Xuimn Nhi,1748,25,1.2468370772011361
+I,nguyen xuan on,chinh_xac,1.0,42.33,,,,,False,False,Nguyn Xuãn On,1711,14,cua_so,0.957,51.42,,,,,False,False,NguynXu6nOn,1749,14,1.2147413182140328
+I,nhan hoa 4,cua_so,0.824,7.95,,,,,False,False,Nliân HOa 4,1715,3,cua_so,0.875,12.93,,,,,False,False,Nhân HOn 4,1753,3,1.6264150943396225
+I,nhan hoa 5,chinh_xac,1.0,7.95,,,,,False,False,Nhân HOa 5,1716,7,cua_so,0.857,12.66,,,,,False,False,Nhân}-10a5,1754,7,1.5924528301886793
+I,nhan hoa 6,cua_so,0.875,7.95,,,,,False,False,Nhân HOn 6,1717,9,cua_so,0.875,13.37,7.14,,,4.16,False,False,Nhon Hôa 6,1765,9,1.681761006289308
+I,nhan hoa 7,cua_so,0.875,7.95,,,,,False,False,Nhân HOn 7,1718,1,cua_so,0.824,12.66,,,,,False,False,NhiinHôa7,1756,1,1.5924528301886793
+I,nhon hoa 6,chinh_xac,1.0,10.02,6.21,5.47,4.46,3.62,False,False,Nhon HOa 6,1727,5,chinh_xac,1.0,13.37,7.14,,,4.16,False,False,Nhon Hôa 6,1765,5,1.3343313373253494
+I,nhon hoa xuan,cua_so,0.957,8.06,,,,,False,False,Nhorn HOa Xuân,1747,9,chinh_xac,1.0,13.08,,,,,False,False,Nhon Hôa Xuãn,1785,9,1.6228287841191067
+I,pasteur,chinh_xac,1.0,118.56,35.39,26.65,23.54,20.88,False,False,Pasteur,1751,11,chinh_xac,1.0,144.2,38.93,29.32,25.89,22.97,False,False,Pasteur,1789,11,1.2162618083670713
+I,pham bang,cua_so,0.933,27.07,11.74,10.11,8.3,6.8,False,False,Phm Bang,1753,1,cua_so,0.933,39.6,13.5,11.63,9.55,7.82,False,False,Phm BAng,1791,1,1.462874030291836
+I,pham cu luong,cua_so,0.818,34.59,19.59,16.22,13.99,10.79,False,False,Pham CILuQng,1755,141,cua_so,0.842,45.06,22.53,18.65,16.09,12.41,False,False,Ph9mC11Lu'9'ng,1793,141,1.3026886383347789
+I,pham huy thong,chinh_xac,1.0,21.28,,,,,False,False,Pham Huy Thông,1761,27,cua_so,0.957,30.78,,,,,False,False,PhmHuyThông,1799,27,1.4464285714285714
+I,pham kiet,cua_so,0.875,36.82,15.14,12.98,10.58,8.58,False,False,Pham Kjêt,1765,55,cua_so,0.933,56.69,16.65,14.28,11.64,9.44,False,False,Pham Kit,1803,55,1.539652362846279
+I,pham ngoc thach,cua_so,0.88,33.61,,,,,False,False,Pham Ngçc Thch,1769,7,cua_so,0.917,41.27,,,,,False,False,Pham Ng9c Th9ch,1807,7,1.2279083606069623
+I,pham nhu hien,cua_so,0.818,6.52,,,,,False,False,Pham NhirHin,1771,6,cua_so,0.9,10.81,,,,,False,False,PhmNhuHin,1809,6,1.6579754601226995
+I,pham nhu tang,cua_so,0.9,41.6,15.32,13.29,10.54,7.7,False,False,Phm Nh& Tang,1772,45,cua_so,0.833,54.35,16.85,14.62,11.59,8.47,False,False,Phm Nhu'Tang Ton,1810,45,1.3064903846153846
+I,pham phu tiet,cua_so,0.857,32.8,,,,,False,False,Pham Phñ Tit,1774,13,cua_so,0.909,46.65,,,,,False,False,PhamPhüTiAt,1812,13,1.4222560975609757
+I,pham van dong,cua_so,0.857,138.32,25.74,22.1,18.45,15.13,False,False,Pham Van fng,1786,132,cua_so,0.857,197.18,29.6,25.42,21.22,7.4,False,False,Pham \'in Dông,1824,132,1.425534991324465
+I,phan ba phien,cua_so,0.952,25.32,12.91,11.12,9.13,7.48,False,False,Phan Ba Phin,1796,164,cua_so,0.857,30.36,14.85,12.79,10.5,8.6,False,False,Phan BO Phin,1834,164,1.1990521327014219
+I,phan dinh phung,chinh_xac,1.0,118.56,44.74,36.74,30.97,24.57,False,False,Phan Dinh Phüng,1804,4,chinh_xac,1.0,145.15,49.21,40.41,34.07,27.03,False,False,PhanDinh Phüng,1842,4,1.224274628879892
+I,phan dinh thong,chinh_xac,1.0,14.75,,,,,False,False,Phan DInh Thông,1805,32,chinh_xac,1.0,24.88,,,,,False,False,PhanDinhThông,1843,32,1.686779661016949
+I,phan hanh son,chinh_xac,1.0,46.33,17.01,14.6,12.01,9.83,False,False,Phan Hành Son,1806,13,chinh_xac,1.0,71.46,18.71,16.06,13.21,10.81,False,False,Phan Hành Son,1844,13,1.5424131232462766
+I,phan huy ich,chinh_xac,1.0,27.0,,,,,False,False,Phan Huy Ich,1809,11,cua_so,0.9,34.56,,,,,False,False,Phan Huv Ich,1847,11,1.28
+I,phan huy on,chinh_xac,1.0,25.83,17.78,15.32,13.23,10.8,False,False,Phan Huy On,1810,6,chinh_xac,1.0,31.42,19.56,16.85,14.55,11.88,False,False,PhanHuyOn,1848,6,1.2164150212930702
+I,phan huy thuc,cua_so,0.909,18.13,,,,,False,False,Phan Hay Thuc,1811,5,cua_so,0.87,24.34,,,,,False,False,Phan Huy Thtrc,1849,5,1.342526199669057
+I,phan ke binh,cua_so,0.889,32.49,16.31,14.89,13.33,12.04,False,False,Phan K B'nh,1812,28,cua_so,0.947,38.56,17.94,16.38,14.66,13.24,False,False,Phan K Binh,1851,28,1.1868267159125885
+I,phan lang 7,cua_so,0.941,21.0,10.73,8.7,7.1,5.5,False,False,Phn Lang 7,1844,1,cua_so,0.941,26.53,11.8,9.57,7.61,6.05,False,False,PhnLäng7,1883,1,1.2633333333333334
+I,phan liem,chinh_xac,1.0,66.67,,,,,False,False,Phan Liêm,1815,18,cua_so,0.824,109.99,,,,,False,False,Phan Liêni,1854,18,1.6497675116244186
+I,phan phu tien,chinh_xac,1.0,21.6,9.02,7.65,6.42,4.94,False,False,Phan Phu Tiên,1818,9,cua_so,0.857,28.78,9.92,8.42,7.06,5.43,False,False,PhanPhuTjn,1857,9,1.3324074074074073
+I,phan thanh,chinh_xac,1.0,94.26,32.73,28.12,22.0,14.92,False,False,Phan Thanh,1824,102,cua_so,0.8,17.21,,,,,False,False,PhanTn,1861,102,0.1825800976023764
+I,phan tong,chinh_xac,1.0,17.76,,,,,False,False,Phan Tong,1820,58,cua_so,0.933,67.48,,,,,False,True,PhanTOn / Phan Ton,1859 / 1860,58,3.7995495495495493
+I,phan tu,chinh_xac,1.0,53.52,16.06,13.87,11.39,9.33,False,False,Phan Tü,1823,128,chinh_xac,1.0,98.15,17.67,15.26,12.53,10.26,False,False,Phan Tü',1862,128,1.8338938714499253
+I,phan van dat,chinh_xac,1.0,12.67,,,,,False,False,Phan Van Dat,1831,12,chinh_xac,1.0,18.23,,,,,False,False,PhanVanDat,1870,12,1.4388318863456986
+I,phan van dinh,cua_so,0.909,13.75,7.46,6.43,5.24,4.25,False,False,Phan Van Diuh,1832,173,cua_so,0.909,19.98,8.58,7.39,6.03,4.89,False,False,Phan Van Djnh,1871,173,1.4530909090909092
+I,phan van thuat,chinh_xac,1.0,14.08,,,,,False,False,Phan Van Thuât,1834,21,cua_so,0.818,18.23,,,,,False,False,PhanVanDat,1870,21,1.2947443181818181
+I,phan van tri,cua_so,0.842,15.89,7.62,6.21,5.08,4.16,False,False,Phan Van Tn,1835,11,cua_so,0.8,18.23,,,,,False,False,PhanVanDat,1870,11,1.1472624292007552
+I,phan van truong,cua_so,0.923,13.8,,,,,False,False,Phan Van Trubng,1836,28,cua_so,0.96,7.1,,,,,False,False,Phan V6n TruOng,1875,28,0.5144927536231884
+I,phu loc 10,chinh_xac,1.0,21.0,9.02,7.65,6.42,4.94,False,False,Phü Lôc 10,1886,3,cua_so,0.824,26.28,9.92,8.42,7.06,5.43,False,False,Phil Löc 10,1933,3,1.2514285714285716
+I,phu loc 11,cua_so,0.824,22.29,,,,,False,False,PIIÜ Lôc 11,1887,6,cua_so,0.824,27.9,,,,,False,False,Phil Löc 11,1934,6,1.2516823687752354
+I,phu loc 18,cua_so,0.824,16.31,,,,,False,False,Phil Lôc 18,1893,2,cua_so,0.875,23.03,,,,,False,False,PhñLôc18,1940,2,1.4120171673819744
+I,phu loc 2,cua_so,0.8,19.1,,,,,False,False,Phil Lôc 2,1878,1,cua_so,0.8,23.89,,,,,False,False,IPhOLôc2,1925,1,1.250785340314136
+I,phu loc 20,cua_so,0.875,15.53,,,,,False,False,PhO Lôc 20,1895,3,cua_so,0.824,21.44,,,,,False,False,Phil Löc 20,1942,3,1.380553766902769
+I,phu loc 3,chinh_xac,1.0,20.0,,,,,False,False,Phü Lôc 3,1879,1,cua_so,0.8,25.22,,,,,False,False,PliüLöc3,1926,1,1.261
+I,phu loc 9,chinh_xac,1.0,21.0,,,,,False,False,Phü Lôc 9,1885,3,cua_so,0.8,26.28,,,,,False,False,PhilLôc 9,1932,3,1.2514285714285716
+I,phu thanh 1,cua_so,0.842,12.54,,,,,False,False,Phil Thanh 1,1898,1,cua_so,0.889,16.84,,,,,False,False,PhñThanh 1,1945,1,1.342902711323764
+I,phu thanh 3,cua_so,0.889,12.54,,,,,False,False,Phñ Thanh 3,1900,4,chinh_xac,1.0,16.84,,,,,False,False,PhüThanh3,1947,4,1.342902711323764
+I,phu thanh 4,chinh_xac,1.0,12.54,,,,,False,False,Phü Thanh 4,1901,1,cua_so,0.842,16.84,,,,,False,False,PhtiThanh4,1948,1,1.342902711323764
+I,phu xuan 1,cua_so,0.875,15.41,,,,,False,False,Phá Xuân 1,1908,1,cua_so,0.875,21.4,,,,,False,False,PhO Xuân 1,1955,1,1.388708630759247
+I,phung chi kien,cua_so,0.917,20.6,,,,,False,False,Phñng ChI Kiên,1918,12,cua_so,0.87,25.33,,,,,False,False,Ph6ng Chi KiCn,1965,12,1.2296116504854366
+I,phung hung,chinh_xac,1.0,29.51,11.95,9.74,7.76,5.79,False,False,Phüng Hung,1919,106,chinh_xac,1.0,41.63,13.15,10.71,,6.37,False,False,Phüng Hung,1966,106,1.4107082344967807
+I,phuoc ly 14,cua_so,0.941,9.83,,,,,False,False,Phuóc L 14,1940,14,cua_so,0.875,14.62,,,,,False,False,Phu6cL' 14,1987,14,1.4872838250254323
+I,phuoc ly 2,chinh_xac,1.0,8.1,,,,,False,False,Phuóc Ly 2,1929,11,cua_so,0.8,31.52,,,,,False,False,PhuócM2,1997,11,3.891358024691358
+I,phuoc my 1,cua_so,0.875,31.82,,,,,False,False,Phuóc M5' 1,1949,7,cua_so,0.933,41.84,,,,,False,False,Phuóc M 1,1996,7,1.3148962916404778
+I,phuoc my 3,cua_so,0.875,27.34,,,,,False,False,Phuóc M53,1951,1,cua_so,0.8,35.33,,,,,False,False,PhuácM3,1998,1,1.2922457937088514
+I,phuoc truong 17,cua_so,0.846,33.04,11.5,9.89,8.12,6.65,False,False,Phu*c Trirong 17,1983,20,chinh_xac,1.0,43.75,13.23,11.37,,,False,False,Phuó'c Truö'ng 17,2030,20,1.3241525423728815
+I,phuoc tuong 11,cua_so,0.8,7.77,,,,,False,False,Phróc Tirông 11,1963,10,cua_so,0.957,10.0,,,,,False,False,PhuócTuôn 11,2010,10,1.287001287001287
+I,phuoc tuong 15,cua_so,0.88,7.37,,,,,False,False,Phiró'c Tuông 15,1966,7,cua_so,0.917,9.51,,,,,False,False,Phuóc Tuôig 15,2013,7,1.2903663500678426
+I,phuoc tuong 16,cua_so,0.957,6.99,,,,,False,False,Phuóc Tu*ng 16,1967,6,chinh_xac,1.0,11.24,,,,,False,False,PhuócTuông 16,2014,6,1.608011444921316
+I,phuoc tuong 2,cua_so,0.857,9.1,,,,,False,False,Phu&c Thông 2,1954,5,chinh_xac,1.0,11.13,,,,,False,False,PhuócTuông2,2001,5,1.2230769230769232
+I,quang dung,chinh_xac,1.0,60.2,19.56,15.93,13.03,10.66,False,False,Quang Dung,1998,2,chinh_xac,1.0,74.9,21.52,,,,False,False,Quang Dung,2045,2,1.244186046511628
+I,quang trung,chinh_xac,1.0,118.56,41.33,33.82,25.87,21.16,False,False,Quang Trung,2001,35,cua_so,0.842,74.9,21.52,,,,False,False,Quang Dung,2045,35,0.6317476383265858
+I,son thuy 1,chinh_xac,1.0,16.93,,,,,False,False,Son Thüy 1,2005,6,cua_so,0.8,24.98,,,,,False,False,"Srn Thü,' 1",2052,6,1.4754873006497342
+I,son thuy 12,chinh_xac,1.0,13.55,,,,,False,False,Son Thuy 12,2016,5,cua_so,0.889,20.0,,,,,False,False,Son ThOy 12,2063,5,1.4760147601476015
+I,son thuy 3,cua_so,0.875,15.83,,,,,False,False,So'n Thñy 3,2007,49,cua_so,0.875,24.61,,,,,False,False,Son ThOy 3,2054,49,1.554643082754264
+I,son thuy 4,cua_so,0.941,14.09,,,,,False,False,Sorn Thüy 4,2008,25,cua_so,0.875,20.75,,,,,False,False,Son ThOy 4,2055,25,1.4726756564939674
+I,son thuy dong 3,cua_so,1.0,24.24,,,,,False,False,Son Thüy Bong 3,2019,22,cua_so,0.917,36.0,,,,,False,False,Son ThOy Dông 3,2066,22,1.4851485148514851
+I,son thuy dong 4,cua_so,1.0,24.36,,,,,False,False,Son Thüy Bong 4,2020,21,cua_so,0.917,36.25,,,,,False,False,Son ThOy Dông 4,2067,21,1.4880952380952381
+I,suong nguyet anh,cua_so,0.857,38.79,,,,,False,False,Sirong Nguyt Anh,2027,11,cua_so,0.857,51.37,,,,,False,False,SrongNguvêtAnh,2074,11,1.3243103892755865
+I,tan an 2,cua_so,0.833,26.81,,,,,False,False,TOn An 2,2034,9,cua_so,0.923,32.84,,,,,False,False,Tan An 1 2(181 TânAn2 2(182 Tan An 3,2080,9,1.224916076091011
+I,tan an 4,cua_so,0.833,29.49,,,,,False,False,TOn An 4,2036,1,chinh_xac,1.0,35.97,,,,,False,False,TanAn4,2083,1,1.219735503560529
+I,tan hoa 7,chinh_xac,1.0,28.28,,,,,False,False,Tan Hôa 7,2043,1,cua_so,0.8,25.48,,,,,False,False,TânTháj7,2105,1,0.900990099009901
+I,tan hoa 8,chinh_xac,1.0,28.28,,,,,False,False,Tan Hôa 8,2044,2,cua_so,0.857,37.61,,,,,False,False,TOnHOa8,2091,2,1.3299151343705797
+I,tan hoa 9,chinh_xac,1.0,28.28,,,,,False,False,Tan Hôa 9,2045,5,cua_so,0.8,37.61,,,,,False,False,TimnHOa9,2092,5,1.3299151343705797
+I,tan thai 3,chinh_xac,1.0,23.99,,,,,False,False,Tan Thai 3,2054,11,cua_so,0.8,14.03,,,,,False,False,Tan HOa 3,2086,11,0.5848270112546895
+I,tan thai 4,chinh_xac,1.0,23.99,,,,,False,False,Tan Thai 4,2055,4,cua_so,0.8,14.03,,,,,False,False,TanHôa4,2087,4,0.5848270112546895
+I,tan thai 6,chinh_xac,1.0,23.99,,,,,False,False,Tan Thai 6,2057,3,cua_so,0.875,30.8,,,,,False,False,TãnTháj6,2104,3,1.283868278449354
+I,tan thai 7,chinh_xac,1.0,19.7,,,,,False,False,Tan Thai 7,2058,6,cua_so,0.875,25.48,,,,,False,False,TânTháj7,2105,6,1.2934010152284265
+I,tan thai 8,chinh_xac,1.0,19.7,,,,,False,False,Tan Thai 8,2059,5,chinh_xac,1.0,25.48,,,,,False,False,TânThái8,2106,5,1.2934010152284265
+I,tay son,chinh_xac,1.0,10.46,,,,,False,False,Tây Son,2065,9,cua_so,0.857,17.25,,,,,False,False,Tày Son Vn,2112,9,1.6491395793499042
+I,thach lam,chinh_xac,1.0,32.58,16.85,14.67,11.17,9.63,False,False,Thach Lam,2121,84,cua_so,0.875,48.5,19.38,16.87,,,False,False,Thach Law,2166,84,1.4886433394720688
+I,thach son 1,cua_so,0.941,6.79,,,,,False,False,Thach Sn 1,2122,14,chinh_xac,1.0,9.64,,,,,False,False,Thach Son 1,2167,14,1.4197349042709868
+I,thach son 2,chinh_xac,1.0,6.79,,,,,False,False,Thach Son 2,2123,7,cua_so,0.889,9.3,,,,,False,False,Fhach Son 2,2168,7,1.369661266568483
+I,thach son 6,chinh_xac,1.0,6.79,,,,,False,False,Thach Son 6,2127,7,cua_so,0.842,9.9,,,,,False,False,Thach Soit 6,2172,7,1.4580265095729015
+I,thach son 7,chinh_xac,1.0,6.79,,,,,False,False,Thach Son 7,2128,30,chinh_xac,1.0,9.0,,,,,False,False,ThachSon7,2173,30,1.3254786450662739
+I,thai van lung,chinh_xac,1.0,14.85,,,,,False,False,Thai Van Lung,2132,19,cua_so,0.8,25.07,,,,,False,False,Th6i VOn [.ung,2177,19,1.6882154882154883
+I,than nhan trung,cua_so,0.846,32.65,,,,,False,False,ThOn NhOn Trung,2203,6,cua_so,0.96,41.26,,,,,False,False,ThânNhnTrung,2250,6,1.2637059724349158
+I,thanh duyen,chinh_xac,1.0,41.4,,,,,False,False,Thanh Duyên,2133,1,cua_so,0.8,49.59,,,,,False,False,Thanh DuvOn,2179,1,1.1978260869565218
+I,thanh huy 1,chinh_xac,1.0,33.35,13.15,10.71,8.54,6.37,False,False,Thanh Huy 1,2137,3,chinh_xac,1.0,41.89,14.47,11.78,9.39,7.01,False,False,Thanh Huy 1,2183,3,1.256071964017991
+I,thanh huy 2,chinh_xac,1.0,33.35,11.22,9.05,7.65,5.36,False,False,Thanh Huy 2,2138,1,chinh_xac,1.0,41.89,12.34,9.96,8.42,5.9,False,False,Thanh Huy2,2184,1,1.256071964017991
+I,thanh khe 6,cua_so,0.941,33.05,11.95,9.74,7.76,5.79,False,False,Thanh Kh 6,2140,1,cua_so,0.875,43.63,13.15,10.71,8.54,6.37,False,False,"Than!, Kh 6",2186,1,1.320121028744327
+I,thanh long,chinh_xac,1.0,47.06,18.87,15.77,12.66,10.27,False,False,Thanh Long,2141,22,chinh_xac,1.0,56.52,20.76,17.35,13.93,11.3,False,False,Thanh Long,2187,22,1.2010199745006376
+I,thanh son,chinh_xac,1.0,52.99,18.87,15.77,12.66,10.27,False,False,Thanh Son,2174,17,chinh_xac,1.0,64.05,,17.35,13.93,11.3,False,False,Thanh Son,2220,17,1.2087186261558784
+I,thanh thai,chinh_xac,1.0,21.38,8.42,7.48,6.12,4.99,False,False,Thành Thai,2177,19,cua_so,0.889,30.43,9.68,,,,False,False,ThànhTháj,2224,19,1.4232927970065483
+I,thanh tinh,chinh_xac,1.0,18.32,,,,,False,False,Thanh Tinh,2176,16,cua_so,0.889,27.44,,,,,False,False,ThanhTjnh,2223,16,1.497816593886463
+I,thanh vinh 10,chinh_xac,1.0,4.51,2.9,2.67,2.29,1.73,False,False,Thanh Vinh 10,2188,13,chinh_xac,1.0,6.32,3.34,3.07,2.63,1.99,False,False,Thanh Vinh 10,2235,13,1.401330376940133
+I,thanh vinh 3,chinh_xac,1.0,12.225,11.37,9.61,8.0,6.65,False,True,Thanh Vinh 3 / Thành Vinh 3,2181 / 2197,16,chinh_xac,1.0,6.23,,,,,False,False,Thanh Vinh 3,2228,16,0.5096114519427404
+I,thanh vinh 4,chinh_xac,1.0,19.94,11.37,9.61,8.0,6.65,False,False,Thành Vinh 4,2198,11,chinh_xac,1.0,6.44,,3.07,2.63,,False,False,Thanh Vinh 4,2229,11,0.3229689067201605
+I,thanh vinh 5,cua_so,0.9,4.51,2.9,2.67,2.29,1.73,False,False,Thanh Vjnh 5,2183,9,chinh_xac,1.0,6.27,,3.07,2.63,,False,False,Thanh Vinh 5,2230,9,1.3902439024390243
+I,thi sach,chinh_xac,1.0,40.26,22.29,19.2,15.17,13.08,False,False,Thi Sách,2206,28,chinh_xac,1.0,51.84,24.52,21.12,16.69,14.39,False,False,ThiSách,2254,28,1.2876304023845009
+I,thich phuoc hue,chinh_xac,1.0,8.87,,,,,False,False,ThIch Phuóc Hue,2207,13,cua_so,0.923,16.27,,,,,False,False,Thich Phurc Hue,2255,13,1.834272829763247
+I,thich quang duc,cua_so,0.815,15.82,,,,,False,False,ThIch QuOng Dfrc,2208,9,cua_so,0.846,22.99,,,,,False,False,ThichQuãugDrc,2256,9,1.4532237673830593
+I,thich thien chieu,chinh_xac,1.0,19.96,,,,,False,False,ThIch Thiên Chiêu,2209,28,chinh_xac,1.0,25.7,,,,,False,False,Thich Thiên Chiêu,2257,28,1.2875751503006012
+I,tho son 2,cua_so,0.923,14.47,6.49,5.57,4.55,3.72,False,False,Th So'n 2,2212,7,chinh_xac,1.0,21.42,7.14,6.13,5.01,4.09,False,False,ThöSo'n2,2260,7,1.4803040774015204
+I,thu khoa huan,chinh_xac,1.0,24.06,18.28,15.19,12.41,10.07,False,False,Thu Khoa Huân,2215,40,chinh_xac,1.0,32.22,21.02,17.47,14.27,11.58,False,False,ThU Khoa Huãn,2263,40,1.339152119700748
+I,thuan an 3,chinh_xac,1.0,23.42,,,,,False,False,Thuân An 3,2218,2,chinh_xac,1.0,29.19,,,,,False,False,ThuânAn3,2266,2,1.2463706233988043
+I,thuy son 2,chinh_xac,1.0,24.68,,,,,False,False,Thuy Son 2,2225,6,cua_so,0.824,36.63,,,,,False,False,ThCiySo'n2,2273,6,1.48419773095624
+I,thuy son 3,cua_so,0.875,24.68,,,,,False,False,Thay Son 3,2226,45,chinh_xac,1.0,36.63,,,,,False,False,ThUySon3,2274,45,1.48419773095624
+I,thuy son 5,chinh_xac,1.0,26.72,,,,,False,False,Thüy Son 5,2228,40,chinh_xac,1.0,39.94,,,,,False,False,ThUySo'n5,2276,40,1.4947604790419162
+I,tien son 4,chinh_xac,1.0,30.97,,,,,False,False,Tiên Son 4,2070,2,chinh_xac,1.0,8.96,,,,,False,False,TiênSon4,2117,2,0.2893122376493381
+I,tra khe 3,chinh_xac,1.0,14.03,,,,,False,False,Trà Khê 3,2233,8,chinh_xac,1.0,22.8,,,,,False,False,Trà Khê3,2281,8,1.625089094796864
+I,tra khe 4,chinh_xac,1.0,12.07,,,,,False,False,Trà Khê 4,2234,1,chinh_xac,1.0,19.51,,,,,False,False,TrãKhê4,2282,1,1.6164043082021542
+I,tra khe 5,cua_so,0.857,18.9,,,,,False,False,Ira Khê 5,2235,4,chinh_xac,1.0,30.64,,,,,False,False,TrãKhê5,2283,4,1.6211640211640213
+I,tra khe 6,chinh_xac,1.0,14.75,,,,,False,False,Trà Khê 6,2236,2,chinh_xac,1.0,24.02,,,,,False,False,TràKhê6,2284,2,1.6284745762711863
+I,tra khe 7,chinh_xac,1.0,14.03,,,,,False,False,Trà Khê 7,2237,10,chinh_xac,1.0,22.8,,,,,False,False,TràKhê7,2285,10,1.625089094796864
+I,tra khe 8,chinh_xac,1.0,12.07,,,,,False,False,Trâ Khê 8,2238,1,chinh_xac,1.0,19.51,,,,,False,False,TràKhê8,2286,1,1.6164043082021542
+I,tra na 1,chinh_xac,1.0,6.72,3.64,3.02,2.44,1.93,False,False,Trà Na 1,2241,5,chinh_xac,1.0,9.75,4.19,3.47,2.81,,False,False,Trà Na 1,2289,5,1.4508928571428572
+I,tra na 2,chinh_xac,1.0,6.72,,,,,False,False,Trà Na 2,2242,11,cua_so,0.923,9.75,,,,,False,False,jTra Na 2,2290,11,1.4508928571428572
+I,tra na 3,chinh_xac,1.0,7.08,3.64,3.02,2.44,1.93,False,False,Trã Na 3,2243,2,cua_so,0.923,10.6,4.19,3.47,,2.22,False,False,ITraNa3,2291,2,1.4971751412429377
+I,tran bich san,chinh_xac,1.0,9.56,,,,,False,False,Trn Bich San,2247,24,chinh_xac,1.0,14.54,,,,,False,False,Trãn Bich San,2295,24,1.52092050209205
+I,tran dinh dan,cua_so,0.909,50.28,17.74,15.23,12.42,10.11,False,False,Trn Dinh Bàn,2256,57,cua_so,0.818,14.54,,,,,False,False,Trãn Bich San,2295,57,0.2891805887032617
+I,tran huu do,chinh_xac,1.0,26.0,,,,,False,False,Trn Hüu Do,2269,7,cua_so,0.842,86.27,,,,,False,False,Trn H&u Tu'Oc,2318,7,3.318076923076923
+I,tran huu trang,cua_so,0.957,25.83,,,,,False,False,Trn H&u Trang,2271,11,cua_so,0.8,32.7,,,,,False,False,Trn FLOu Trang,2319,11,1.2659698025551687
+I,tran huu tuoc,cua_so,0.8,26.0,,,,,False,False,Trn Hüu Do,2269,18,cua_so,0.952,86.27,,,,,False,False,Trn H&u Tu'Oc,2318,18,3.318076923076923
+I,tran ke xuong,cua_so,0.952,74.87,32.36,27.68,23.78,20.01,False,False,Trn K Xuong,2272,1,cua_so,0.952,93.83,35.6,30.45,26.16,22.01,False,False,Trn K Xu'ong,2320,1,1.2532389475090155
+I,tran mai ninh,cua_so,0.909,15.08,,,,,False,False,Trn Mal Ninh,2279,1,cua_so,0.8,19.96,,,,,False,False,"Trr, Mai inh",2327,1,1.323607427055703
+I,tran phu,cua_so,0.8,167.96,36.21,30.31,25.27,20.64,False,False,Trn Phil,2291,47,cua_so,0.857,41.94,12.7,10.83,8.37,6.83,False,False,Trn Hun,2312,47,0.24970231007382707
+I,tran quang dieu,cua_so,0.96,39.69,20.54,17.67,12.29,9.71,False,False,Trn Quang Diu,2293,8,cua_so,0.96,52.24,23.62,0.32,14.13,11.17,False,False,Trn Quang Diu,2338,8,1.3162005542957924
+I,tran quang khai,chinh_xac,1.0,21.73,13.39,11.3,9.24,7.56,False,False,Trn Quang Khâi,2294,71,chinh_xac,1.0,28.42,15.4,13.0,,,False,False,Trn Quang Khãi,2339,71,1.3078693051081454
+I,tran quoc toan,chinh_xac,1.0,118.56,44.74,36.74,30.97,24.57,False,False,TrAn Quôc Toãn,2297,5,cua_so,0.957,148.74,49.21,40.41,34.07,27.03,False,False,Trn Qu6c Toãn,2342,5,1.2545546558704455
+I,tran quy cap,cua_so,0.947,79.85,27.6,23.54,20.19,17.35,False,False,Trn Qu Cap,2300,10,cua_so,0.947,95.52,30.36,25.89,22.21,9.09,False,False,Trân Qu Cap,2345,10,1.1962429555416405
+I,tran quy khoach,cua_so,0.96,14.08,,,,,False,False,Trn Qu Khoách,2302,44,cua_so,0.96,19.0,,,,,False,False,Trn Qu Khoách,2347,44,1.3494318181818181
+I,tran sam,chinh_xac,1.0,18.17,,,,,False,False,Trn Sam,2303,65,chinh_xac,1.0,26.83,,,,,False,False,Trn Sam,2349,65,1.4766097963676388
+I,tran tan,chinh_xac,1.0,9.32,,,,,False,False,Trân Tan,2304,21,cua_so,0.933,56.43,21.52,17.52,14.33,11.73,False,False,Trãn Tang,2352,21,6.054721030042918
+I,tran thai tong,chinh_xac,1.0,15.31,8.95,7.41,5.96,4.61,False,False,Trn Thai Tong,2307,13,cua_so,0.8,56.43,21.52,17.52,14.33,11.73,False,False,Trãn Tang,2352,13,3.6858262573481384
+I,tran trong khiem,chinh_xac,1.0,26.06,11.82,10.13,8.29,6.76,False,False,Trân Trong Khiêm,2317,11,cua_so,0.889,30.14,13.0,11.14,9.12,7.44,False,False,TrnTrong KhiCm,2362,11,1.1565617805065236
+I,tran van dan,chinh_xac,1.0,19.97,,,,,False,False,Trn Van Dan,2320,26,cua_so,0.9,21.95,,,,,False,False,TrnVànDang,2366,26,1.099148723084627
+I,tran van giang,chinh_xac,1.0,15.63,,,,,False,False,Trãn Van Giang,2322,81,cua_so,0.87,26.38,,,,,False,False,TrnVänGiing,2367,81,1.6877799104286626
+I,tran van giap,chinh_xac,1.0,31.37,,,,,False,False,Trn Van Giáp,2323,11,cua_so,0.857,38.46,,,,,False,False,TrnVàn Giip,2368,11,1.2260121134842206
+I,trieu viet vuong,cua_so,0.815,54.45,20.48,17.66,11.2,9.29,False,False,Triu Vit Virong,2337,15,cua_so,0.846,85.55,23.55,20.31,12.88,10.68,False,False,TniuVitVu-o-ng,2383,15,1.5711662075298438
+I,trinh khac lap,cua_so,0.909,8.64,,,,,False,False,Trinh Khc Lp,2343,30,cua_so,0.833,13.75,,,,,False,False,Trinh Khiic L6p,2389,30,1.5914351851851851
+I,trung hoa 1,chinh_xac,1.0,7.3,,,,,False,False,Trung Hôa 1,2345,29,cua_so,0.941,14.73,,,,,False,False,Trun Hôa 1,2391,29,2.0178082191780824
+I,trung hoa 2,chinh_xac,1.0,7.39,,,,,False,False,Trung Hôa 2,2346,2,cua_so,0.941,14.84,,,,,False,False,Trun Hôa 2,2392,2,2.0081190798376185
+I,trung hoa 3,cua_so,0.889,7.45,,,,,False,False,Trung Hon 3,2347,6,chinh_xac,1.0,14.92,,,,,False,False,Trung Hôa 3 -,2393,6,2.002684563758389
+I,trung nghia 4,chinh_xac,1.0,13.36,7.93,6.81,5.57,4.55,False,False,Trung Nghia 4,2372,7,cua_so,0.909,7.65,9.12,7.83,6.41,5.23,False,False,Trung Nghin 4,2435,7,0.5726047904191617
+I,trung nghia 5,chinh_xac,1.0,12.97,,,,,False,False,Trung Nghia 5,2373,1,chinh_xac,1.0,17.7,,,,,False,False,Trung Nghia 5,2436,1,1.3646877409406322
+I,trung nghia 6,chinh_xac,1.0,13.36,7.93,6.81,5.57,4.55,False,False,Trung Nghia 6,2374,2,chinh_xac,1.0,17.65,9.12,7.83,6.41,5.23,False,False,Trung Nghia 6,2437,2,1.3211077844311376
+I,trung nghia 7,chinh_xac,1.0,13.36,,,,,False,False,Trung Nghia 7,2375,4,chinh_xac,1.0,17.65,,,,,False,False,Trung Nghia 7,2438,4,1.3211077844311376
+I,trung nghia 8,chinh_xac,1.0,13.36,,,,,False,False,Trung Nghia 8,2376,9,chinh_xac,1.0,17.65,,,,,False,False,Trung Nghia 8,2439,9,1.3211077844311376
+I,trung nghia 9,chinh_xac,1.0,16.09,,,,,False,False,Trung Nghia 9,2377,9,chinh_xac,1.0,21.29,,,,,False,False,Trung Nghia 9,2440,9,1.3231821006836544
+I,trung nhi,cua_so,0.933,43.1,22.46,17.94,15.45,12.66,False,False,Trung Nh,2380,12,chinh_xac,1.0,50.26,24.71,19.73,17.0,13.93,False,False,Tru'ng Nhi,2443,12,1.1661252900232018
+I,truong van da,cua_so,0.87,17.93,,,,,False,False,Tru'oiig Van Da,2405,15,cua_so,0.909,23.24,,,,,False,False,TruongVOnDa,2471,15,1.2961517010596764
+I,truong vinh ky,cua_so,0.8,6.79,,,,,False,False,Truong Van Linh,2407,1,cua_so,0.87,2.53,,,,,False,False,Truong Minh K,2457,1,0.3726067746686303
+I,vo duy duong,chinh_xac,1.0,10.01,,,,,False,False,VO Duy Duong,2424,34,chinh_xac,1.0,13.09,,,,,False,False,VO Duy Duong,2490,34,1.3076923076923077
+I,vo duy ninh,chinh_xac,1.0,28.97,12.79,10.95,8.92,7.24,False,False,VO Duy Ninh,2425,66,cua_so,0.889,35.08,14.71,2.59,,8.33,False,False,VO Duv Ninh,2491,66,1.2109078356920953
+I,vu lap,cua_so,0.889,10.34,,,,,False,False,VU Lp,2449,11,cua_so,0.889,14.98,,,,,False,False,VüLp,2514,11,1.448742746615087
+I,vu thanh,chinh_xac,1.0,8.11,,,,,False,False,VU Thanh,2456,5,chinh_xac,1.0,14.19,,,,,False,False,VüThanh,2521,5,1.749691738594328
+I,vu tong phan,chinh_xac,1.0,22.08,12.79,10.95,8.92,7.24,False,False,VU Tong Phan,2455,8,cua_so,0.857,30.3,14.71,12.59,10.26,8.33,False,False,VüTOng Phaii,2520,8,1.3722826086956523
+I,vu trong phung,cua_so,0.909,27.76,,,,,False,False,VU Tr9ng Phng,2459,29,cua_so,0.87,38.51,,,,,False,False,VüTrQngPh9ng,2524,29,1.3872478386167146
+I,xuan dan 2,chinh_xac,1.0,24.35,,,,,False,False,Xuân Dan 2,2495,1,cua_so,0.933,30.29,15.9,14.38,1.98,9.93,False,False,Xu6n Bàn 2,2561,1,1.24394250513347
+I,xuan dan 3,chinh_xac,1.0,31.34,14.45,13.07,10.89,9.03,False,False,Xuân Dan 3,2496,2,chinh_xac,1.0,38.96,15.9,14.38,1.98,9.93,False,False,Xuân Dan 3 .,2562,2,1.2431397574984047
+I,xuan hoa 2,cua_so,0.875,29.1,10.87,9.05,7.65,5.36,False,False,XuUn Hôa 2,2498,3,cua_so,0.933,37.41,11.96,9.96,8.42,5.9,False,False,Xuân}!ôa2,2564,3,1.2855670103092782
+I,xuan thieu 1,cua_so,0.842,9.36,,,,,False,False,XuUn Thiu 1,2503,1,cua_so,0.8,12.79,,,,,False,False,XuanTliju 1,2569,1,1.3664529914529915
+I,xuan thieu 10,cua_so,0.952,9.52,,,,,False,False,Xuãn Thiu 10,2512,7,chinh_xac,1.0,12.55,,,,,False,False,XuanThieu 10,2578,7,1.31827731092437
+I,xuan thieu 12,cua_so,0.952,9.52,,,,,False,False,Xuãn Thiu 12,2514,6,cua_so,0.952,12.83,,,,,False,False,Xuân Thiu 12,2580,6,1.3476890756302522
+I,xuan thieu 14,cua_so,0.952,9.52,,,,,False,False,Xuân Thiu 14,2515,18,cua_so,0.857,13.03,,,,,False,False,Xuãn Thju 14,2581,18,1.3686974789915967
+I,xuan thieu 16,cua_so,0.952,9.36,,,,,False,False,Xuân Thiu 16,2517,3,cua_so,0.857,12.79,,,,,False,False,Xuân Thju 16,2583,3,1.3664529914529915
+I,xuan thieu 17,chinh_xac,1.0,9.36,,,,,False,False,Xuân Thiéu 17,2518,1,cua_so,0.87,12.79,,,,,False,False,Xuftn Thiêu 17,2584,1,1.3664529914529915
+I,xuan thieu 19,chinh_xac,1.0,6.65,,,,,False,False,Xuãn Thiêu 19,2520,2,cua_so,0.857,9.09,,,,,False,False,Xuãn Thju 19,2586,2,1.3669172932330826
+I,xuan thieu 21,cua_so,0.857,5.54,,,,,False,False,Xuân Thju 21,2522,74,cua_so,0.952,7.55,,,,,False,False,Xuân Thiu 21,2588,74,1.3628158844765343
+I,xuan thieu 22,cua_so,0.952,6.43,,,,,False,False,Xuân Thiu 22,2523,2,cua_so,0.952,9.99,,,,,False,False,Xuan Thiu 22,2589,2,1.5536547433903578
+I,xuan thieu 23,cua_so,0.952,6.43,,,,,False,False,Xuân Thiu 23,2524,5,cua_so,0.952,8.82,,,,,False,False,XuãnThiu 23,2590,5,1.3716951788491447
+I,xuan thieu 24,cua_so,0.857,8.25,,,,,False,False,Xuãn Thju 24,2525,3,chinh_xac,1.0,11.31,,,,,False,False,XuânThiêu24,2591,3,1.370909090909091
+I,xuan thieu 3,chinh_xac,1.0,11.3,,,,,False,False,Xuân Thiéu 3,2505,3,cua_so,0.842,15.42,,,,,False,False,XuânT1iju3,2571,3,1.3646017699115043
+I,xuan thieu 33,chinh_xac,1.0,7.07,,,,,False,False,Xuân Thiéu 33,2534,3,cua_so,0.952,9.21,,,,,False,False,Xuãn Thiu 33,2600,3,1.3026874115983027
+I,xuan thuy,chinh_xac,1.0,32.2,,,,,False,False,Xuan Thüy,2540,12,cua_so,0.875,46.87,,,,,False,False,XuanThuv,2606,12,1.455590062111801
+I,y lan nguyen phi,chinh_xac,1.0,48.7,22.79,19.66,16.99,14.13,False,False,Y Lan Nguyen Phi,2541,45,cua_so,0.846,59.58,25.07,21.63,18.69,15.54,False,False,I YLanNguvn Phi,2607,45,1.2234086242299793
+II,bau cau 3,gan_dung_pl2,0.923,7.2,,,,,False,False,Bàu Cu 3,13,2,gan_dung_pl2,0.933,12.12,,,,,False,False,BàuCâu23,32,2,1.6833333333333331

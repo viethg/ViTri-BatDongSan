@@ -1,0 +1,118 @@
+
+===== geo_c đầy đủ bắt đầu 2026-12-05 21:47:14 =====
+Phần CV: 8,553 tin, 2,017 đơn vị, 110 phường; ln(giá/m²) trung bình 3.562
+Position (số tin): {'Đường chính': 3612, 'không khai': 2800, 'Trong hẻm': 2141}
+  goc (B,U): R² 0.8343
+  goc (B+D,U): R² 0.8599
+  goc (B,E_xáo): R² 0.8450
+  goc (B+D,E_xáo): R² 0.8632
+  nạp OSM xong (43 s)
+R0_s42: đặc trưng 34 cột; độ dịch trung vị 0.0 m, max 0.0 m; trung vị kc_khong_hem 51.3 m, tỉ lệ gan_hem 0.289 (56 s)
+  KIỂM R = 0: lệch tuyệt đối lớn nhất so với kg5_osm_E 0, so với vi mô kg3 0 → TRÙNG
+R0_s42: R² (B,E) 0.8601, (B,E+) 0.8764, (B+D,E) 0.8755, (B+D,E+) 0.8850 (76 s; tổng 99 s)
+
+===== geo_c đầy đủ bắt đầu 2026-12-05 21:49:23 =====
+Phần CV: 8,553 tin, 2,017 đơn vị, 110 phường; ln(giá/m²) trung bình 3.562
+Position (số tin): {'Đường chính': 3612, 'không khai': 2800, 'Trong hẻm': 2141}
+goc: đã có, bỏ qua
+R0_s42: đã có OOF, bỏ qua
+  nạp OSM xong (17 s)
+R10_s42: đặc trưng 34 cột; độ dịch trung vị 7.1 m, max 10.0 m; trung vị kc_khong_hem 51.4 m, tỉ lệ gan_hem 0.291 (43 s)
+R10_s42: R² (B,E) 0.8600, (B,E+) 0.8763, (B+D,E) 0.8754, (B+D,E+) 0.8845 (58 s; tổng 59 s)
+R10_s43: đặc trưng 34 cột; độ dịch trung vị 7.1 m, max 10.0 m; trung vị kc_khong_hem 51.4 m, tỉ lệ gan_hem 0.291 (26 s)
+R10_s43: R² (B,E) 0.8600, (B,E+) 0.8751, (B+D,E) 0.8749, (B+D,E+) 0.8848 (41 s; tổng 100 s)
+R10_s44: đặc trưng 34 cột; độ dịch trung vị 7.1 m, max 10.0 m; trung vị kc_khong_hem 51.3 m, tỉ lệ gan_hem 0.290 (26 s)
+R10_s44: R² (B,E) 0.8609, (B,E+) 0.8756, (B+D,E) 0.8754, (B+D,E+) 0.8847 (40 s; tổng 140 s)
+R25_s42: đặc trưng 34 cột; độ dịch trung vị 17.6 m, max 25.0 m; trung vị kc_khong_hem 51.2 m, tỉ lệ gan_hem 0.294 (24 s)
+R25_s42: R² (B,E) 0.8595, (B,E+) 0.8739, (B+D,E) 0.8751, (B+D,E+) 0.8843 (38 s; tổng 179 s)
+R25_s43: đặc trưng 34 cột; độ dịch trung vị 17.7 m, max 25.0 m; trung vị kc_khong_hem 51.1 m, tỉ lệ gan_hem 0.291 (25 s)
+R25_s43: R² (B,E) 0.8611, (B,E+) 0.8753, (B+D,E) 0.8764, (B+D,E+) 0.8842 (39 s; tổng 218 s)
+R25_s44: đặc trưng 34 cột; độ dịch trung vị 17.7 m, max 25.0 m; trung vị kc_khong_hem 51.8 m, tỉ lệ gan_hem 0.295 (26 s)
+R25_s44: R² (B,E) 0.8617, (B,E+) 0.8753, (B+D,E) 0.8754, (B+D,E+) 0.8839 (41 s; tổng 259 s)
+R50_s42: đặc trưng 34 cột; độ dịch trung vị 35.3 m, max 50.0 m; trung vị kc_khong_hem 51.0 m, tỉ lệ gan_hem 0.295 (25 s)
+R50_s42: R² (B,E) 0.8612, (B,E+) 0.8739, (B+D,E) 0.8753, (B+D,E+) 0.8838 (40 s; tổng 299 s)
+R50_s43: đặc trưng 34 cột; độ dịch trung vị 35.4 m, max 50.0 m; trung vị kc_khong_hem 51.8 m, tỉ lệ gan_hem 0.295 (24 s)
+R50_s43: R² (B,E) 0.8615, (B,E+) 0.8747, (B+D,E) 0.8751, (B+D,E+) 0.8849 (43 s; tổng 342 s)
+R50_s44: đặc trưng 34 cột; độ dịch trung vị 35.4 m, max 50.0 m; trung vị kc_khong_hem 51.9 m, tỉ lệ gan_hem 0.298 (35 s)
+R50_s44: R² (B,E) 0.8611, (B,E+) 0.8737, (B+D,E) 0.8766, (B+D,E+) 0.8839 (56 s; tổng 398 s)
+R100_s42: đặc trưng 34 cột; độ dịch trung vị 70.5 m, max 100.0 m; trung vị kc_khong_hem 55.7 m, tỉ lệ gan_hem 0.289 (25 s)
+R100_s42: R² (B,E) 0.8603, (B,E+) 0.8714, (B+D,E) 0.8747, (B+D,E+) 0.8824 (40 s; tổng 438 s)
+R100_s43: đặc trưng 34 cột; độ dịch trung vị 70.9 m, max 100.0 m; trung vị kc_khong_hem 55.7 m, tỉ lệ gan_hem 0.292 (35 s)
+R100_s43: R² (B,E) 0.8597, (B,E+) 0.8715, (B+D,E) 0.8744, (B+D,E+) 0.8823 (60 s; tổng 498 s)
+R100_s44: đặc trưng 34 cột; độ dịch trung vị 70.7 m, max 100.0 m; trung vị kc_khong_hem 56.4 m, tỉ lệ gan_hem 0.293 (29 s)
+R100_s44: R² (B,E) 0.8603, (B,E+) 0.8695, (B+D,E) 0.8754, (B+D,E+) 0.8813 (44 s; tổng 543 s)
+R200_s42: đặc trưng 34 cột; độ dịch trung vị 141.0 m, max 200.0 m; trung vị kc_khong_hem 60.5 m, tỉ lệ gan_hem 0.283 (26 s)
+R200_s42: R² (B,E) 0.8575, (B,E+) 0.8648, (B+D,E) 0.8735, (B+D,E+) 0.8783 (41 s; tổng 584 s)
+R200_s43: đặc trưng 34 cột; độ dịch trung vị 141.7 m, max 200.0 m; trung vị kc_khong_hem 61.7 m, tỉ lệ gan_hem 0.283 (27 s)
+R200_s43: R² (B,E) 0.8582, (B,E+) 0.8668, (B+D,E) 0.8743, (B+D,E+) 0.8790 (43 s; tổng 626 s)
+R200_s44: đặc trưng 34 cột; độ dịch trung vị 141.4 m, max 200.0 m; trung vị kc_khong_hem 62.3 m, tỉ lệ gan_hem 0.290 (28 s)
+R200_s44: R² (B,E) 0.8595, (B,E+) 0.8643, (B+D,E) 0.8751, (B+D,E+) 0.8790 (42 s; tổng 669 s)
+R500_s42: đặc trưng 34 cột; độ dịch trung vị 352.5 m, max 500.0 m; trung vị kc_khong_hem 68.9 m, tỉ lệ gan_hem 0.259 (29 s)
+R500_s42: R² (B,E) 0.8490, (B,E+) 0.8549, (B+D,E) 0.8685, (B+D,E+) 0.8711 (49 s; tổng 718 s)
+R500_s43: đặc trưng 34 cột; độ dịch trung vị 354.3 m, max 500.0 m; trung vị kc_khong_hem 68.5 m, tỉ lệ gan_hem 0.263 (28 s)
+R500_s43: R² (B,E) 0.8510, (B,E+) 0.8530, (B+D,E) 0.8701, (B+D,E+) 0.8700 (41 s; tổng 759 s)
+R500_s44: đặc trưng 34 cột; độ dịch trung vị 353.5 m, max 500.0 m; trung vị kc_khong_hem 69.2 m, tỉ lệ gan_hem 0.265 (26 s)
+R500_s44: R² (B,E) 0.8512, (B,E+) 0.8563, (B+D,E) 0.8704, (B+D,E+) 0.8730 (40 s; tổng 799 s)
+Có 19 lần (R, seed): R0:1, R10:3, R25:3, R50:3, R100:3, R200:3, R500:3
+
+Mốc: B: R² E_xáo 0.8450, U 0.8343, MdAPE E_xáo 24.32, U 24.37; B+D: R² E_xáo 0.8632, U 0.8599, MdAPE E_xáo 21.66, U 21.61
+
+Bảng theo R (trung bình các lần rút):
+ ho  R_m  n_lan   R2_E  R2_E+  R2_E+_min  R2_E+_max  MdAPE_E  MdAPE_E+  dR2_E+_vs_xao  dR2_E+_vs_U  dMdAPE_E+_vs_xao  con_lai_R2_pct  con_lai_R2_min  con_lai_R2_max  con_lai_MdAPE_pct  con_lai_E_R2_pct
+  B    0      1 0.8601 0.8764     0.8764     0.8764  23.2704   21.6685         0.0314       0.0421           -2.6518        100.0000        100.0000        100.0000           100.0000          100.0000
+  B   10      3 0.8603 0.8757     0.8751     0.8763  23.1968   21.5888         0.0307       0.0414           -2.7314         97.7347         95.9978         99.7241           103.0041          100.9063
+  B   25      3 0.8608 0.8748     0.8739     0.8753  23.1582   21.6355         0.0299       0.0405           -2.6847         95.0759         92.0135         96.6393           101.2427          104.1194
+  B   50      3 0.8613 0.8741     0.8737     0.8747  23.1093   22.3958         0.0291       0.0398           -1.9244         92.7276         91.5239         94.5998            72.5716          107.5755
+  B  100      3 0.8601 0.8708     0.8695     0.8715  23.4259   22.6751         0.0259       0.0365           -1.6451         82.3214         78.2666         84.3957            62.0387           99.8826
+  B  200      3 0.8584 0.8653     0.8643     0.8668  23.7987   23.4471         0.0204       0.0311           -0.8731         64.8879         61.7288         69.6344            32.9258           88.5304
+  B  500      3 0.8504 0.8547     0.8530     0.8563  24.0836   23.9566         0.0098       0.0205           -0.3636         31.1209         25.5873         36.1869            13.7118           35.7760
+B+D    0      1 0.8755 0.8850     0.8850     0.8850  20.8190   20.0899         0.0218       0.0251           -1.5652        100.0000        100.0000        100.0000           100.0000          100.0000
+B+D   10      3 0.8752 0.8847     0.8845     0.8848  20.8445   20.0750         0.0215       0.0248           -1.5802         98.5722         97.8744         98.9843           100.9574           97.7652
+B+D   25      3 0.8757 0.8841     0.8839     0.8843  20.8486   20.1998         0.0209       0.0242           -1.4554         95.9916         95.0779         96.6968            92.9839          101.2353
+B+D   50      3 0.8757 0.8842     0.8838     0.8849  21.0301   20.4032         0.0210       0.0243           -1.2519         96.3227         94.4471         99.5667            79.9839          101.3674
+B+D  100      3 0.8748 0.8820     0.8813     0.8824  21.0414   20.7460         0.0188       0.0221           -0.9091         86.3312         83.0258         88.2630            58.0849           94.5876
+B+D  200      3 0.8743 0.8788     0.8783     0.8790  21.1169   21.2210         0.0156       0.0189           -0.4341         71.4370         69.3092         72.5097            27.7377           90.3802
+B+D  500      3 0.8697 0.8714     0.8700     0.8730  21.6973   21.5788         0.0082       0.0115           -0.0763         37.4893         31.2387         45.1992             4.8768           52.5388
+
+KTC 95% bootstrap theo đơn vị (R = 0, 25, 50, 100):
+ ho  R_m  dR2_Ep_xao_lo  dR2_Ep_xao_hi  dMdAPE_Ep_xao_lo  dMdAPE_Ep_xao_hi  dR2_Ep_U_lo  dR2_Ep_U_hi  con_lai_R2_lo  con_lai_R2_hi  dR2_Ep_R_tru_0_lo  dR2_Ep_R_tru_0_hi
+  B    0         0.0245         0.0383           -3.4091           -1.9732       0.0308       0.0526            NaN            NaN                NaN                NaN
+  B   25         0.0229         0.0366           -3.4125           -1.9699       0.0289       0.0504        90.3666        98.9964            -0.0028            -0.0003
+  B   50         0.0224         0.0355           -2.5779           -1.2853       0.0285       0.0496        88.0408        97.1621            -0.0038            -0.0008
+  B  100         0.0193         0.0321           -2.2797           -0.9746       0.0255       0.0466        74.9725        88.4812            -0.0079            -0.0035
+B+D    0         0.0157         0.0275           -2.2244           -1.0413       0.0171       0.0327            NaN            NaN                NaN                NaN
+B+D   25         0.0152         0.0265           -2.0474           -0.9177       0.0167       0.0313        90.4211       102.3500            -0.0022             0.0005
+B+D   50         0.0157         0.0265           -1.8379           -0.7371       0.0168       0.0313        90.3637       104.0076            -0.0021             0.0008
+B+D  100         0.0134         0.0242           -1.4641           -0.4175       0.0145       0.0287        78.7642        93.9964            -0.0049            -0.0011
+
+C2: MdAPE (%) của (·,E+_R) theo Position (trung bình các lần rút; chỉ báo số):
+ ho    Position  n_tin  MdAPE_xao  MdAPE_U  E+_R0  E+_R10  E+_R25  E+_R50  E+_R100  E+_R200  E+_R500
+  B Đường chính   3612      24.66    24.87  21.46   21.69   21.62   22.52    22.99    24.07    24.35
+  B   Trong hẻm   2141      17.41    16.71  15.72   15.65   15.76   16.22    16.33    16.84    16.78
+  B  không khai   2800      30.95    31.28  27.60   27.31   27.58   28.03    28.67    29.33    30.60
+B+D Đường chính   3612      22.37    22.62  20.35   20.32   20.37   20.67    21.20    21.91    21.88
+B+D   Trong hẻm   2141      14.43    13.70  13.68   13.89   14.05   14.11    13.95    13.97    14.46
+B+D  không khai   2800      29.63    29.88  26.73   27.06   27.01   27.73    27.96    28.24    29.52
+
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\Desktop\New folder\src\geo\c2_tong_hop.py", line 110, in <module>
+    ax.set_xscale("log"); ax.set_xticks(UOC.keys(), [str(r) for r in UOC]); ax.minorticks_off()
+                          ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\miniconda3\Lib\site-packages\matplotlib\axes\_base.py", line 74, in wrapper
+    return get_method(self)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\miniconda3\Lib\site-packages\matplotlib\axis.py", line 2218, in set_ticks
+    result = self._set_tick_locations(ticks, minor=minor)
+  File "C:\Users\ADMIN\miniconda3\Lib\site-packages\matplotlib\axis.py", line 2159, in _set_tick_locations
+    locator = mticker.FixedLocator(ticks)  # validate ticks early.
+  File "C:\Users\ADMIN\miniconda3\Lib\site-packages\matplotlib\ticker.py", line 1781, in __init__
+    _api.check_shape((None,), locs=self.locs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\miniconda3\Lib\site-packages\matplotlib\_api\__init__.py", line 176, in check_shape
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: 'locs' must be 1D with shape (N,), but your input has shape ()
+
+Bước lỗi: ['tong_hop']
+===== geo_c kết thúc 2026-12-05 22:02:56, 813 s =====

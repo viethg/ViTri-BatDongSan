@@ -1,0 +1,12 @@
+Regex bản 2, 50 tin MỚI phần CV (seed 44); văn bản = tiêu đề + 1.500 ký tự đầu của mô tả
+đặc trưng    nhãn=1 regex=1  TP precision  recall kết luận
+ph_50nam          0       0   0       nan     nan BỎ (regex không bắt tin nào)
+ph_hdmb           1       0   0       nan    0.00 BỎ (regex không bắt tin nào)
+nt_day_du         8       8   7      0.88    0.88 GIỮ
+studio            3       7   3      0.43    1.00 BỎ
+duplex            3       6   3      0.50    1.00 BỎ
+cho_thue          1       0   0       nan    0.00 BỎ (regex không bắt tin nào)
+tang_so          10      14   8      0.57    0.80 BỎ
+tang_nhom        16      22  14      0.64    0.88 BỎ
+Giữ (bản 2): nt_day_du | Bỏ: ph_50nam, ph_hdmb, studio, duplex, cho_thue, tang_so, tang_nhom
+Đã ghi cache/w4/chung_cu/cc_regex_v2_doc_cheo_10.txt

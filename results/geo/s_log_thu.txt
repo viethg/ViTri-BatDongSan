@@ -1,0 +1,15 @@
+
+===== s_cham S3 s42 THỬ 2026-12-07 00:20:52 (pid 27212) =====
+2,888 tin, 671 đơn vị, 3 vùng; cột E++ (họ B, chưa gồm mức giá phường): 66
+  S3 s42_f0: nền MdAPE 31.92%; p -0.59 điểm % (2 s)
+s_cham S3 s42 xong (4 s)
+
+===== s_cham S1 s42 THỬ 2026-12-07 00:21:39 (pid 8404) =====
+2,888 tin, 671 đơn vị, 3 vùng; cột E++ (họ B, chưa gồm mức giá phường): 66
+    K=20: epoch tốt 19/24, val 0.1349 → 0.1265, α 0.476, α bản đơn giản -0.235, có tin so sánh 0.830 (9 s)
+    K=40: epoch tốt 15/20, val 0.1350 → 0.1269, α 0.468, α bản đơn giản -0.233, có tin so sánh 0.830 (3 s)
+  S1 s42_f0: nền MdAPE 31.92%; p_K20 -1.06; p_K40 +0.63; idw_K20 +0.43; idw_K40 +0.21 điểm % (15 s)
+s_cham S1 s42 xong (16 s)
+
+===== s_cham S1 s42 THỬ 2026-12-07 00:23:12 (pid 29760) =====
+2,888 tin, 671 đơn vị, 3 vùng; cột E++ (họ B, chưa gồm mức giá phường): 66

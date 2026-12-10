@@ -1,0 +1,10 @@
+ASSERT 1 (bộ phân loại chưa đổi), chạy lại trên 43.187 tin phần CV so với W2/vi_tri_vi_mo_p1.parquet: vi_tri khớp True (0 tin lệch); do_sau_hem_m khớp True; mt_kem_so khớp True (0 tin lệch)
+ASSERT 2 (chưa có nhãn nào trong g2_vi_tri_nhan.csv): 0 ô có giá trị trong 150 dòng → True
+150 tin cũ: tầng MT 50, KIET 50, KHONG_RO 50; trong đó nhóm A (MT và mt_kem_so): 5
+Nhóm A phần CV: 4.474 tin; trong vùng rút (ngoài vùng phát triển 8.652 tin và ngoài 491 tin trong file đọc tay cũ): 3.546 tin; trong đó đã có trong 150 tin cũ 5; còn lại để rút: 3.541
+
+Đã ghi 195 tin (111.803 ký tự trong g2_vi_tri_doc.txt).
+Số tin theo tang_mau trong file khóa: MT 50, KIET 50, KHONG_RO 50, A_them 45 (phải 50, 50, 50, 45)
+Số tin nhóm A tổng cộng trong 195 tin: 50 (phải 50); trong đó từ 150 tin cũ 5, từ đợt mới 45
+Kiểm hai file cho người đọc: g2_vi_tri_nhan.csv chỉ có id và 4 cột nhãn trống; g2_vi_tri_doc.txt chỉ có id, tiêu đề, mô tả (đúng 3 trường mỗi tin); cùng thứ tự id với file khóa; không chứa lớp dự đoán, cờ mt_kem_so hay tầng mẫu; không tin nào của tập kiểm tra cuối.
+Kiểm xáo trộn: số lần tang_mau đổi giữa hai tin liền nhau 154/194. Không in nội dung tin nào.

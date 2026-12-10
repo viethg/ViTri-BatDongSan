@@ -1,0 +1,115 @@
+===== 2026-12-06 02:11 | H2 ['S1'] | thử=False | git affab83b5b2418dc960b6ab4429ab3fb801f2c55+sua_chua_commit | 16 biến thể =====
+
+--- S1 có lịch sử giá (đơn vị chưa thấy) (chọn cụm lồng) ---
+  Ridge S1 h2 fold 0: 16 biến thể, 138 giây
+  Ridge S1 h2 fold 1: 16 biến thể, 124 giây
+  Ridge S1 h2 fold 2: 16 biến thể, 146 giây
+  Ridge S1 h2 fold 3: 16 biến thể, 144 giây
+  Ridge S1 h2 fold 4: 16 biến thể, 141 giây
+Kiểm: điểm Ridge 'đủ' so với a_diem/S1__a1 (geo_a): lệch lớn nhất 0.00e+00
+  h2_v7                        S1     R² 0.8469 MdAPE 13.45% (115 cột, 166 giây)
+  h2_day_du                    S1     R² 0.8642 MdAPE 12.84% (116 cột, 159 giây)
+  h2_chi_2000                  S1     R² 0.8617 MdAPE 12.98% (116 cột, 161 giây)
+  h2_chi_vi_mo                 S1     R² 0.8512 MdAPE 13.35% (116 cột, 187 giây)
+  h2_bo_vi_mo                  S1     R² 0.8637 MdAPE 12.89% (116 cột, 178 giây)
+  h2_chi_dia_danh              S1     R² 0.8524 MdAPE 13.30% (116 cột, 301 giây)
+  h2_bo_dia_danh               S1     R² 0.8612 MdAPE 12.90% (116 cột, 323 giây)
+  h2_chi_cau_truc              S1     R² 0.8499 MdAPE 13.37% (116 cột, 307 giây)
+  h2_bo_cau_truc               S1     R² 0.8639 MdAPE 12.85% (116 cột, 347 giây)
+  h2_chi_phap_ly               S1     R² 0.8471 MdAPE 13.45% (116 cột, 252 giây)
+  h2_bo_phap_ly                S1     R² 0.8642 MdAPE 12.90% (116 cột, 180 giây)
+  h2_chi_tinh_trang            S1     R² 0.8477 MdAPE 13.40% (116 cột, 172 giây)
+  h2_bo_tinh_trang             S1     R² 0.8642 MdAPE 12.81% (116 cột, 172 giây)
+  h2_chi_tiep_thi              S1     R² 0.8491 MdAPE 13.41% (116 cột, 163 giây)
+  h2_bo_tiep_thi               S1     R² 0.8641 MdAPE 12.86% (116 cột, 163 giây)
+  h2_chi_khac                  S1     R² 0.8513 MdAPE 13.38% (116 cột, 159 giây)
+  h2_bo_khac                   S1     R² 0.8639 MdAPE 12.85% (116 cột, 160 giây)
+Kiểm: v7 n_jobs 2 so với a_oof/a1_v7 (n_jobs 6): lệch dự đoán lớn nhất 0.00e+00; R² 0.8469 so với 0.8469
+Kiểm: day_du n_jobs 2 so với a_oof/a1_day_du (n_jobs 6): lệch dự đoán lớn nhất 0.00e+00; R² 0.8642 so với 0.8642
+  day_du           ΔR² +0.0173 [+0.0130; +0.0225] | ΔMdAPE -0.60 [-0.80; -0.40] | tỉ trọng R² 100% | tăng giữa +0.0116 trong +0.0058 (33% trong)
+  chi_2000         ΔR² +0.0149 [+0.0104; +0.0202] | ΔMdAPE -0.47 [-0.68; -0.26] | tỉ trọng R² 86% | tăng giữa +0.0116 trong +0.0033 (22% trong)
+  chi_vi_mo        ΔR² +0.0043 [+0.0024; +0.0065] | ΔMdAPE -0.10 [-0.24; +0.07] | tỉ trọng R² 25% | tăng giữa +0.0042 trong +0.0001 (3% trong)
+  bo_vi_mo         ΔR² +0.0168 [+0.0126; +0.0218] | ΔMdAPE -0.56 [-0.75; -0.34] | tỉ trọng R² 97% | tăng giữa +0.0113 trong +0.0055 (33% trong)
+  chi_dia_danh     ΔR² +0.0055 [+0.0030; +0.0085] | ΔMdAPE -0.15 [-0.28; -0.02] | tỉ trọng R² 32% | tăng giữa +0.0057 trong -0.0002 (-4% trong)
+  bo_dia_danh      ΔR² +0.0144 [+0.0113; +0.0179] | ΔMdAPE -0.55 [-0.73; -0.35] | tỉ trọng R² 83% | tăng giữa +0.0090 trong +0.0054 (37% trong)
+  chi_cau_truc     ΔR² +0.0031 [+0.0018; +0.0045] | ΔMdAPE -0.08 [-0.22; +0.05] | tỉ trọng R² 18% | tăng giữa +0.0015 trong +0.0015 (50% trong)
+  bo_cau_truc      ΔR² +0.0170 [+0.0129; +0.0220] | ΔMdAPE -0.60 [-0.79; -0.39] | tỉ trọng R² 98% | tăng giữa +0.0114 trong +0.0056 (33% trong)
+  chi_phap_ly      ΔR² +0.0002 [-0.0004; +0.0007] | ΔMdAPE +0.00 [-0.10; +0.10] | tỉ trọng R² 1% | tăng giữa +0.0000 trong +0.0002 (82% trong)
+  bo_phap_ly       ΔR² +0.0174 [+0.0130; +0.0225] | ΔMdAPE -0.54 [-0.75; -0.36] | tỉ trọng R² 100% | tăng giữa +0.0115 trong +0.0058 (34% trong)
+  chi_tinh_trang   ΔR² +0.0008 [+0.0002; +0.0015] | ΔMdAPE -0.05 [-0.15; +0.06] | tỉ trọng R² 5% | tăng giữa +0.0006 trong +0.0003 (34% trong)
+  bo_tinh_trang    ΔR² +0.0174 [+0.0131; +0.0225] | ΔMdAPE -0.64 [-0.84; -0.44] | tỉ trọng R² 100% | tăng giữa +0.0115 trong +0.0058 (34% trong)
+  chi_tiep_thi     ΔR² +0.0022 [+0.0014; +0.0033] | ΔMdAPE -0.04 [-0.14; +0.08] | tỉ trọng R² 13% | tăng giữa +0.0012 trong +0.0010 (46% trong)
+  bo_tiep_thi      ΔR² +0.0173 [+0.0129; +0.0226] | ΔMdAPE -0.59 [-0.78; -0.39] | tỉ trọng R² 100% | tăng giữa +0.0116 trong +0.0057 (33% trong)
+  chi_khac         ΔR² +0.0044 [+0.0021; +0.0068] | ΔMdAPE -0.07 [-0.23; +0.10] | tỉ trọng R² 25% | tăng giữa +0.0038 trong +0.0006 (14% trong)
+  bo_khac          ΔR² +0.0170 [+0.0128; +0.0220] | ΔMdAPE -0.60 [-0.79; -0.41] | tỉ trọng R² 98% | tăng giữa +0.0112 trong +0.0058 (34% trong)
+  Cũ (chọn trên toàn CV) → mới (chọn lồng): day_du +0.0173→+0.0173; chi_2000 +0.0199→+0.0149; chi_vi_mo +0.0047→+0.0043; bo_vi_mo +0.0166→+0.0168; chi_dia_danh +0.0064→+0.0055; bo_dia_danh +0.0136→+0.0144; chi_cau_truc +0.0034→+0.0031; bo_cau_truc +0.0166→+0.0170; chi_phap_ly +0.0004→+0.0002; bo_phap_ly +0.0174→+0.0174; chi_tinh_trang +0.0006→+0.0008; bo_tinh_trang +0.0173→+0.0174; chi_tiep_thi +0.0022→+0.0022; bo_tiep_thi +0.0171→+0.0173; chi_khac +0.0061→+0.0044; bo_khac +0.0160→+0.0170
+  (70.9 phút)
+Xong H2.
+===== 2026-12-06 03:22 | H2 ['S2'] | thử=False | git affab83b5b2418dc960b6ab4429ab3fb801f2c55+sua_chua_commit | 16 biến thể =====
+
+--- S2 khu chưa có tin (phường chưa thấy) (chọn cụm lồng) ---
+  Ridge S2 h2 fold 0: 16 biến thể, 161 giây
+  Ridge S2 h2 fold 1: 16 biến thể, 153 giây
+  Ridge S2 h2 fold 2: 16 biến thể, 169 giây
+  Ridge S2 h2 fold 3: 16 biến thể, 154 giây
+  Ridge S2 h2 fold 4: 16 biến thể, 158 giây
+Kiểm: điểm Ridge 'đủ' so với a_diem/S2__a1 (geo_a): lệch lớn nhất 0.00e+00
+  h2_v7                        S2     R² 0.8158 MdAPE 15.84% (115 cột, 141 giây)
+  h2_day_du                    S2     R² 0.8375 MdAPE 15.05% (116 cột, 130 giây)
+  h2_chi_2000                  S2     R² 0.8345 MdAPE 15.33% (116 cột, 130 giây)
+  h2_chi_vi_mo                 S2     R² 0.8212 MdAPE 15.60% (116 cột, 132 giây)
+  h2_bo_vi_mo                  S2     R² 0.8363 MdAPE 15.05% (116 cột, 129 giây)
+  h2_chi_dia_danh              S2     R² 0.8203 MdAPE 15.73% (116 cột, 129 giây)
+  h2_bo_dia_danh               S2     R² 0.8348 MdAPE 15.12% (116 cột, 128 giây)
+  h2_chi_cau_truc              S2     R² 0.8205 MdAPE 15.74% (116 cột, 132 giây)
+  h2_bo_cau_truc               S2     R² 0.8368 MdAPE 15.05% (116 cột, 136 giây)
+  h2_chi_phap_ly               S2     R² 0.8157 MdAPE 15.82% (116 cột, 131 giây)
+  h2_bo_phap_ly                S2     R² 0.8372 MdAPE 15.06% (116 cột, 129 giây)
+  h2_chi_tinh_trang            S2     R² 0.8158 MdAPE 15.89% (116 cột, 128 giây)
+  h2_bo_tinh_trang             S2     R² 0.8375 MdAPE 15.01% (116 cột, 134 giây)
+  h2_chi_tiep_thi              S2     R² 0.8174 MdAPE 15.83% (116 cột, 129 giây)
+  h2_bo_tiep_thi               S2     R² 0.8372 MdAPE 14.98% (116 cột, 128 giây)
+  h2_chi_khac                  S2     R² 0.8213 MdAPE 15.68% (116 cột, 130 giây)
+  h2_bo_khac                   S2     R² 0.8359 MdAPE 15.11% (116 cột, 131 giây)
+Kiểm: v7 n_jobs 2 so với a_oof/a1_v7 (n_jobs 6): lệch dự đoán lớn nhất 0.00e+00; R² 0.8158 so với 0.8158
+Kiểm: day_du n_jobs 2 so với a_oof/a1_day_du (n_jobs 6): lệch dự đoán lớn nhất 0.00e+00; R² 0.8375 so với 0.8375
+  day_du           ΔR² +0.0217 [+0.0116; +0.0404] | ΔMdAPE -0.79 [-1.36; -0.27] | tỉ trọng R² 100% | tăng giữa +0.0164 trong +0.0052 (24% trong)
+  chi_2000         ΔR² +0.0187 [+0.0078; +0.0389] | ΔMdAPE -0.50 [-1.09; +0.05] | tỉ trọng R² 86% | tăng giữa +0.0155 trong +0.0032 (17% trong)
+  chi_vi_mo        ΔR² +0.0054 [+0.0028; +0.0089] | ΔMdAPE -0.24 [-0.45; +0.01] | tỉ trọng R² 25% | tăng giữa +0.0052 trong +0.0002 (3% trong)
+  bo_vi_mo         ΔR² +0.0205 [+0.0109; +0.0384] | ΔMdAPE -0.79 [-1.31; -0.29] | tỉ trọng R² 95% | tăng giữa +0.0151 trong +0.0055 (27% trong)
+  chi_dia_danh     ΔR² +0.0045 [+0.0003; +0.0100] | ΔMdAPE -0.10 [-0.36; +0.12] | tỉ trọng R² 21% | tăng giữa +0.0049 trong -0.0005 (-10% trong)
+  bo_dia_danh      ΔR² +0.0190 [+0.0111; +0.0339] | ΔMdAPE -0.72 [-1.13; -0.37] | tỉ trọng R² 88% | tăng giữa +0.0132 trong +0.0057 (30% trong)
+  chi_cau_truc     ΔR² +0.0047 [+0.0021; +0.0088] | ΔMdAPE -0.10 [-0.38; +0.12] | tỉ trọng R² 22% | tăng giữa +0.0032 trong +0.0015 (32% trong)
+  bo_cau_truc      ΔR² +0.0210 [+0.0109; +0.0399] | ΔMdAPE -0.78 [-1.34; -0.28] | tỉ trọng R² 97% | tăng giữa +0.0162 trong +0.0048 (23% trong)
+  chi_phap_ly      ΔR² -0.0001 [-0.0015; +0.0016] | ΔMdAPE -0.02 [-0.17; +0.10] | tỉ trọng R² -0% | tăng giữa +0.0000 trong -0.0001 (128% trong)
+  bo_phap_ly       ΔR² +0.0214 [+0.0113; +0.0404] | ΔMdAPE -0.77 [-1.33; -0.26] | tỉ trọng R² 99% | tăng giữa +0.0163 trong +0.0051 (24% trong)
+  chi_tinh_trang   ΔR² +0.0000 [-0.0014; +0.0017] | ΔMdAPE +0.06 [-0.13; +0.17] | tỉ trọng R² 0% | tăng giữa +0.0001 trong -0.0000 (-123% trong)
+  bo_tinh_trang    ΔR² +0.0217 [+0.0117; +0.0403] | ΔMdAPE -0.83 [-1.39; -0.29] | tỉ trọng R² 100% | tăng giữa +0.0166 trong +0.0051 (23% trong)
+  chi_tiep_thi     ΔR² +0.0016 [-0.0004; +0.0039] | ΔMdAPE -0.01 [-0.17; +0.17] | tỉ trọng R² 7% | tăng giữa +0.0009 trong +0.0007 (45% trong)
+  bo_tiep_thi      ΔR² +0.0214 [+0.0113; +0.0394] | ΔMdAPE -0.86 [-1.35; -0.34] | tỉ trọng R² 99% | tăng giữa +0.0164 trong +0.0050 (23% trong)
+  chi_khac         ΔR² +0.0055 [+0.0018; +0.0114] | ΔMdAPE -0.15 [-0.42; +0.08] | tỉ trọng R² 25% | tăng giữa +0.0046 trong +0.0009 (16% trong)
+  bo_khac          ΔR² +0.0201 [+0.0106; +0.0380] | ΔMdAPE -0.73 [-1.25; -0.23] | tỉ trọng R² 93% | tăng giữa +0.0153 trong +0.0047 (24% trong)
+  Cũ (chọn trên toàn CV) → mới (chọn lồng): day_du +0.0217→+0.0217; chi_2000 +0.0261→+0.0187; chi_vi_mo +0.0059→+0.0054; bo_vi_mo +0.0200→+0.0205; chi_dia_danh +0.0049→+0.0045; bo_dia_danh +0.0180→+0.0190; chi_cau_truc +0.0049→+0.0047; bo_cau_truc +0.0203→+0.0210; chi_phap_ly +0.0003→-0.0001; bo_phap_ly +0.0217→+0.0214; chi_tinh_trang +0.0001→+0.0000; bo_tinh_trang +0.0216→+0.0217; chi_tiep_thi +0.0028→+0.0016; bo_tiep_thi +0.0206→+0.0214; chi_khac +0.0066→+0.0055; bo_khac +0.0190→+0.0201
+  Bản có ΔR² > 0,02 (kiểm rò rỉ): ['day_du', 'bo_vi_mo', 'bo_cau_truc', 'bo_phap_ly', 'bo_tinh_trang', 'bo_tiep_thi', 'bo_khac']
+  (1) quét từ vựng (trong cụm đã chọn của từng fold): 85 cụm có từ chỉ giá/tiền hoặc chữ số → h2_S2_kiem_quet.csv
+  (2) gần trùng: 0.4% tin kiểm tra có tin học gần trùng; day_du co_gan_trung +0.0559; day_du khong_gan_trung +0.0216; bo_vi_mo co_gan_trung +0.0520; bo_vi_mo khong_gan_trung +0.0205; bo_cau_truc co_gan_trung +0.0545; bo_cau_truc khong_gan_trung +0.0209; bo_phap_ly co_gan_trung +0.0525; bo_phap_ly khong_gan_trung +0.0214; bo_tinh_trang co_gan_trung +0.0565; bo_tinh_trang khong_gan_trung +0.0216; bo_tiep_thi co_gan_trung +0.0521; bo_tiep_thi khong_gan_trung +0.0213; bo_khac co_gan_trung +0.0492; bo_khac khong_gan_trung +0.0200
+  Ridge S2 h2_xao fold 0: 6 biến thể, 77 giây
+  Ridge S2 h2_xao fold 1: 6 biến thể, 77 giây
+  Ridge S2 h2_xao fold 2: 6 biến thể, 76 giây
+  Ridge S2 h2_xao fold 3: 6 biến thể, 76 giây
+  Ridge S2 h2_xao fold 4: 6 biến thể, 77 giây
+  h2_xao_bo_vi_mo              S2     R² 0.8158 MdAPE 15.81% (116 cột, 126 giây)
+  (3) phép giả bo_vi_mo: ΔR² -0.0000 [-0.0013; +0.0015] (đạt nếu KTC chứa 0 hoặc âm)
+  h2_xao_bo_cau_truc           S2     R² 0.8158 MdAPE 15.80% (116 cột, 131 giây)
+  (3) phép giả bo_cau_truc: ΔR² +0.0000 [-0.0015; +0.0019] (đạt nếu KTC chứa 0 hoặc âm)
+  h2_xao_bo_phap_ly            S2     R² 0.8155 MdAPE 15.88% (116 cột, 129 giây)
+  (3) phép giả bo_phap_ly: ΔR² -0.0003 [-0.0016; +0.0014] (đạt nếu KTC chứa 0 hoặc âm)
+  h2_xao_bo_tinh_trang         S2     R² 0.8158 MdAPE 15.79% (116 cột, 128 giây)
+  (3) phép giả bo_tinh_trang: ΔR² +0.0000 [-0.0013; +0.0020] (đạt nếu KTC chứa 0 hoặc âm)
+  h2_xao_bo_tiep_thi           S2     R² 0.8155 MdAPE 15.85% (116 cột, 133 giây)
+  (3) phép giả bo_tiep_thi: ΔR² -0.0003 [-0.0018; +0.0017] (đạt nếu KTC chứa 0 hoặc âm)
+  h2_xao_bo_khac               S2     R² 0.8154 MdAPE 15.85% (116 cột, 129 giây)
+  (3) phép giả bo_khac: ΔR² -0.0004 [-0.0020; +0.0018] (đạt nếu KTC chứa 0 hoặc âm)
+  (3) phép giả bản 'đủ': không đổi so với geo_a (a1b_S2_kiem_gia.csv), không chạy lại
+  (69.9 phút)
+Xong H2.

@@ -1,0 +1,96 @@
+===== w5 kiểm chứng đợt 2 — phần kiem_chung (2026-12-05 11:29) =====
+  cấu hình results/w5/c2b_cau_hinh_dot2.json md5 d413f66cc8a7063dbb1a26b6db73059e (da_khoa = True); script md5 0dc0d58839728b31795fbdd893a248cc; do_dot2_lib md5 3063bbe6638aceeb81a9846480556a2c; do_dot1_lib md5 28cbad80ead53ba3002b0cb164517c27; bảng biến dự án md5 7516df1e0fb46ebce151e1346bbcbd2b
+  Mẫu: 61,974 tin phần kiem_chung có dự án; {'Hà Nội': 352, 'Hồ Chí Minh': 293} dự án; 536 khu
+  30 lượt cấp căn + giữa dự án (6 đặc tả); 2000 lần bootstrap theo khu, seed 42; 3 tiến trình
+  có phép so trong phường (P3 cấp tin): nạp thêm mọi tin của phần, kể cả tin không có dự án; nhóm FE = phường, bootstrap riêng theo nhom_chia
+  xong 1559 s
+
+--- Kết luận (8 giả thuyết quyết định, Holm; dòng 'chung') ---
+  A6    quyet_dinh diện tích gấp đôi → giá/m² (2^β − 1), không phòng ngủ              - | -3.181 [-5.281; -1.045] | p 0.004 hạng 3.0 p_Holm 0.024 KTC hc [-5.865; -0.443] → xác nhận
+  A8    quyet_dinh nội thất đầy đủ + cao cấp so với thô + cơ bản (không rõ: cờ riêng) + | -0.241 [-1.056; 0.572] | p 0.5857 hạng 8.0 p_Holm 0.8396 KTC hc [-1.056; 0.572] → không đủ dữ liệu
+  A9    quyet_dinh có sổ so với HĐMB + chờ sổ (không rõ: cờ riêng)                    + | -1.627 [-4.198; 1.378] | p 0.2909 hạng 7.0 p_Holm 0.8396 KTC hc [-4.374; 1.832] → không đủ dữ liệu
+  A10   quyet_dinh chủ đầu tư đăng so với bán lại, bỏ quang_cao (không rõ: cờ riêng)  ± | 1.261 [-0.62; 3.295] | p 0.2329 hạng 6.0 p_Holm 0.8396 KTC hc [-1.0; 3.8] → không đủ dữ liệu
+  B3    quyet_dinh chủ đầu tư lớn (không V) so với vừa/nhỏ, mẫu B3 ∪ V, cùng mô hình  + | 21.802 [-13.433; 70.991] | p 0.1679 hạng 4.0 p_Holm 0.8396 KTC hc [-37.343; 99.639] → không đủ dữ liệu
+  B5    quyet_dinh khu lớn — cách (i) đại đô thị (khu ≥ 3 dự án)                      + | 11.248 [-5.189; 23.702] | p 0.1799 hạng 5.0 p_Holm 0.8396 KTC hc [-9.737; 27.939] → không đủ dữ liệu
+  D1    quyet_dinh V so với mọi dự án khác                                            + | 43.208 [24.528; 89.35] | p 0.002 hạng 1.0 p_Holm 0.016 KTC hc [0.0; 141.456] → xác nhận
+  P1    quyet_dinh nhà ở xã hội, dự án ≥ 5 tin                                        - | -27.021 [-42.42; -13.866] | p 0.002 hạng 2.0 p_Holm 0.016 KTC hc [-47.713; -5.709] → xác nhận
+  A11   phu        có ưu đãi                                                          + | 0.801 [-0.866; 2.446] | p 0.3988 hạng nan p_Holm nan KTC hc [-0.866; 2.446] → (phụ) không đủ dữ liệu
+  P6    phu        đang xây so với đã bàn giao (không rõ: cờ riêng)                   - | -1.345 [-3.445; 0.635] | p 0.2069 hạng nan p_Holm nan KTC hc [-3.445; 0.635] → (phụ) không đủ dữ liệu
+  A6    phu        diện tích gấp đôi, có phòng ngủ                                    - | -7.036 [-9.375; -4.656] | p 0.001 hạng nan p_Holm nan KTC hc [-9.375; -4.656] → (phụ) xác nhận
+  A10   phu        chủ đầu tư so với bán lại, có quang_cao                            ± | 1.914 [0.155; 3.781] | p 0.032 hạng nan p_Holm nan KTC hc [0.155; 3.781] → (phụ) xác nhận (+)
+  B5    phu        (ii) diện tích vùng OSM gấp đôi                                    + | 1.563 [-0.257; 3.915] | p 0.1049 hạng nan p_Holm nan KTC hc [-0.257; 3.915] → (phụ) không đủ dữ liệu
+  D1    phu        V so với vừa/nhỏ, mẫu B3 ∪ V, cùng mô hình với cdt_lon             + | 34.116 [-1.681; 80.622] | p 0.072 hạng nan p_Holm nan KTC hc [-1.681; 80.622] → (phụ) không đủ dữ liệu
+  CHUNG phu        đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): B3        + | 21.497 [7.147; 40.346] | p 0.007 hạng nan p_Holm nan KTC hc [7.147; 40.346] → (phụ) xác nhận
+  CHUNG phu        đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): D1        + | 43.125 [20.609; 83.887] | p 0.005 hạng nan p_Holm nan KTC hc [20.609; 83.887] → (phụ) xác nhận
+  CHUNG phu        đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): B5(i)     + | -1.699 [-12.999; 12.001] | p 0.9215 hạng nan p_Holm nan KTC hc [-12.999; 12.001] → (phụ) không đủ dữ liệu
+  CHUNG phu        đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): P1        - | -22.74 [-40.302; -8.784] | p 0.009 hạng nan p_Holm nan KTC hc [-40.302; -8.784] → (phụ) xác nhận
+  CHUNG phu        đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): P5        - | -35.788 [-42.609; 0.0] | p 0.3638 hạng nan p_Holm nan KTC hc [-42.609; 0.0] → (phụ) không đủ dữ liệu
+  P5    phu        cấp tin trong dự án: cờ officetel / condotel / 50 năm (regex)      - | -3.728 [-10.003; 2.223] | p 0.2849 hạng nan p_Holm nan KTC hc [-10.003; 2.223] → (phụ) không đủ dữ liệu
+  P3    phu        cấp tin so trong phường: tin tập thể (có hoặc không dự án) so với  ± | -16.711 [-19.805; -10.478] | p 0.001 hạng nan p_Holm nan KTC hc [-19.805; -10.478] → (phụ) xác nhận (−)
+
+--- Chi tiết theo tỉnh ---
+  A6     Hà Nội       diện tích gấp đôi → giá/m² (2^β − 1), không phòng ngủ             : -4.333 [-6.633; -1.573] % khi gấp đôi | tin 36,295, dự án 352, dự án có cả hai nhóm 324
+  A6     Hồ Chí Minh  diện tích gấp đôi → giá/m² (2^β − 1), không phòng ngủ             : -1.726 [-5.14; 1.392] % khi gấp đôi | tin 25,679, dự án 293, dự án có cả hai nhóm 259
+  A6     chung        diện tích gấp đôi → giá/m² (2^β − 1), không phòng ngủ             : -3.181 [-5.281; -1.045] % khi gấp đôi | tin 61,974, dự án 645, dự án có cả hai nhóm 583
+  A8     Hà Nội       nội thất đầy đủ + cao cấp so với thô + cơ bản (không rõ: cờ riêng): 0.395 [-0.415; 1.139] % | tin 36,295, dự án 352, dự án có cả hai nhóm 273
+  A8     Hồ Chí Minh  nội thất đầy đủ + cao cấp so với thô + cơ bản (không rõ: cờ riêng): -1.33 [-2.906; 0.29] % | tin 25,679, dự án 293, dự án có cả hai nhóm 213
+  A8     chung        nội thất đầy đủ + cao cấp so với thô + cơ bản (không rõ: cờ riêng): -0.241 [-1.056; 0.572] % | tin 61,974, dự án 645, dự án có cả hai nhóm 486
+  A9     Hà Nội       có sổ so với HĐMB + chờ sổ (không rõ: cờ riêng)                   : 1.579 [-2.129; 6.312] % | tin 36,295, dự án 352, dự án có cả hai nhóm 101
+  A9     Hồ Chí Minh  có sổ so với HĐMB + chờ sổ (không rõ: cờ riêng)                   : -5.208 [-8.319; -2.308] % | tin 25,679, dự án 293, dự án có cả hai nhóm 114
+  A9     chung        có sổ so với HĐMB + chờ sổ (không rõ: cờ riêng)                   : -1.627 [-4.198; 1.378] % | tin 61,974, dự án 645, dự án có cả hai nhóm 215
+  A10    Hà Nội       chủ đầu tư đăng so với bán lại, bỏ quang_cao (không rõ: cờ riêng) : -1.462 [-3.086; -0.112] % | tin 36,295, dự án 352, dự án có cả hai nhóm 177
+  A10    Hồ Chí Minh  chủ đầu tư đăng so với bán lại, bỏ quang_cao (không rõ: cờ riêng) : 4.156 [0.665; 8.003] % | tin 25,679, dự án 293, dự án có cả hai nhóm 144
+  A10    chung        chủ đầu tư đăng so với bán lại, bỏ quang_cao (không rõ: cờ riêng) : 1.261 [-0.62; 3.295] % | tin 61,974, dự án 645, dự án có cả hai nhóm 321
+  B3     Hà Nội       chủ đầu tư lớn (không V) so với vừa/nhỏ, mẫu B3 ∪ V, cùng mô hình : 19.925 [-33.679; 2975.708] % | tin 15,258, dự án 41, dự án biến = 1 / 0: 10 / 31
+  B3     Hồ Chí Minh  chủ đầu tư lớn (không V) so với vừa/nhỏ, mẫu B3 ∪ V, cùng mô hình : 33.797 [-89.46; 1888.294] % | tin 10,123, dự án 25, dự án biến = 1 / 0: 16 / 9
+  B3     chung        chủ đầu tư lớn (không V) so với vừa/nhỏ, mẫu B3 ∪ V, cùng mô hình : 21.802 [-13.433; 70.991] % | tin 25,381, dự án 66, dự án biến = 1 / 0: 26 / 40
+  B5     Hà Nội       khu lớn — cách (i) đại đô thị (khu ≥ 3 dự án)                     : 3.036 [-17.253; 15.797] % | tin 35,672, dự án 254, dự án biến = 1 / 0: 47 / 207
+  B5     Hồ Chí Minh  khu lớn — cách (i) đại đô thị (khu ≥ 3 dự án)                     : 14.318 [-12.067; 42.379] % | tin 25,082, dự án 193, dự án biến = 1 / 0: 33 / 160
+  B5     chung        khu lớn — cách (i) đại đô thị (khu ≥ 3 dự án)                     : 11.248 [-5.189; 23.702] % | tin 60,754, dự án 447, dự án biến = 1 / 0: 80 / 367
+  D1     Hà Nội       V so với mọi dự án khác                                           : 26.221 [11.536; 53.487] % | tin 35,672, dự án 254, dự án biến = 1 / 0: 12 / 242
+  D1     Hồ Chí Minh  V so với mọi dự án khác                                           : 101.638 [0.0; 166.1] % | tin 25,082, dự án 193, dự án biến = 1 / 0: 2 / 191 | không đủ dữ liệu
+  D1     chung        V so với mọi dự án khác                                           : 43.208 [24.528; 89.35] % | tin 60,754, dự án 447, dự án biến = 1 / 0: 14 / 433
+  P1     Hà Nội       nhà ở xã hội, dự án ≥ 5 tin                                       : -24.714 [-44.666; -8.823] % | tin 36,199, dự án 300, dự án biến = 1 / 0: 9 / 291
+  P1     Hồ Chí Minh  nhà ở xã hội, dự án ≥ 5 tin                                       : -36.015 [-63.159; 32.512] % | tin 25,588, dự án 240, dự án biến = 1 / 0: 3 / 237 | không đủ dữ liệu
+  P1     chung        nhà ở xã hội, dự án ≥ 5 tin                                       : -27.021 [-42.42; -13.866] % | tin 61,787, dự án 540, dự án biến = 1 / 0: 12 / 528
+  A11    Hà Nội       có ưu đãi                                                         : 0.014 [-1.473; 1.573] % | tin 36,295, dự án 352, dự án có cả hai nhóm 223
+  A11    Hồ Chí Minh  có ưu đãi                                                         : 1.445 [-1.605; 4.339] % | tin 25,679, dự án 293, dự án có cả hai nhóm 174
+  A11    chung        có ưu đãi                                                         : 0.801 [-0.866; 2.446] % | tin 61,974, dự án 645, dự án có cả hai nhóm 397
+  P6     Hà Nội       đang xây so với đã bàn giao (không rõ: cờ riêng)                  : -1.213 [-3.523; 1.291] % | tin 36,295, dự án 352, dự án có cả hai nhóm 90
+  P6     Hồ Chí Minh  đang xây so với đã bàn giao (không rõ: cờ riêng)                  : -0.925 [-4.857; 2.087] % | tin 25,679, dự án 293, dự án có cả hai nhóm 39
+  P6     chung        đang xây so với đã bàn giao (không rõ: cờ riêng)                  : -1.345 [-3.445; 0.635] % | tin 61,974, dự án 645, dự án có cả hai nhóm 129
+  A6     Hà Nội       diện tích gấp đôi, có phòng ngủ                                   : -6.465 [-9.428; -3.596] % khi gấp đôi | tin 36,295, dự án 352, dự án có cả hai nhóm 324
+  A6     Hồ Chí Minh  diện tích gấp đôi, có phòng ngủ                                   : -8.563 [-12.29; -4.808] % khi gấp đôi | tin 25,679, dự án 293, dự án có cả hai nhóm 259
+  A6     chung        diện tích gấp đôi, có phòng ngủ                                   : -7.036 [-9.375; -4.656] % khi gấp đôi | tin 61,974, dự án 645, dự án có cả hai nhóm 583
+  A10    Hà Nội       chủ đầu tư so với bán lại, có quang_cao                           : 0.58 [-1.036; 2.133] % | tin 36,295, dự án 352, dự án có cả hai nhóm 177
+  A10    Hồ Chí Minh  chủ đầu tư so với bán lại, có quang_cao                           : 3.297 [0.211; 6.768] % | tin 25,679, dự án 293, dự án có cả hai nhóm 144
+  A10    chung        chủ đầu tư so với bán lại, có quang_cao                           : 1.914 [0.155; 3.781] % | tin 61,974, dự án 645, dự án có cả hai nhóm 321
+  B5     Hà Nội       (ii) diện tích vùng OSM gấp đôi                                   : -0.12 [-1.424; 1.758] % khi gấp đôi | tin 16,910, dự án 112
+  B5     Hồ Chí Minh  (ii) diện tích vùng OSM gấp đôi                                   : 3.85 [-0.264; 7.837] % khi gấp đôi | tin 18,441, dự án 130
+  B5     chung        (ii) diện tích vùng OSM gấp đôi                                   : 1.563 [-0.257; 3.915] % khi gấp đôi | tin 35,351, dự án 242
+  D1     Hà Nội       V so với vừa/nhỏ, mẫu B3 ∪ V, cùng mô hình với cdt_lon            : 23.088 [-6.993; 74.134] % | tin 15,258, dự án 41, dự án biến = 1 / 0: 12 / 29
+  D1     Hồ Chí Minh  V so với vừa/nhỏ, mẫu B3 ∪ V, cùng mô hình với cdt_lon            : 69.799 [-0.0; 1947.076] % | tin 10,123, dự án 25, dự án biến = 1 / 0: 2 / 23 | không đủ dữ liệu
+  D1     chung        V so với vừa/nhỏ, mẫu B3 ∪ V, cùng mô hình với cdt_lon            : 34.116 [-1.681; 80.622] % | tin 25,381, dự án 66, dự án biến = 1 / 0: 14 / 52
+  CHUNG  Hà Nội       đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): B3       : 20.055 [-2.611; 44.565] % | tin 35,672, dự án 254, dự án biến = 1 / 0: 10 / 244
+  CHUNG  Hồ Chí Minh  đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): B3       : 12.554 [-24.031; 70.249] % | tin 25,082, dự án 193, dự án biến = 1 / 0: 16 / 177
+  CHUNG  chung        đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): B3       : 21.497 [7.147; 40.346] % | tin 60,754, dự án 447, dự án biến = 1 / 0: 26 / 421
+  CHUNG  Hà Nội       đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): D1       : 34.328 [12.806; 55.579] % | tin 35,672, dự án 254, dự án biến = 1 / 0: 12 / 242
+  CHUNG  Hồ Chí Minh  đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): D1       : 84.712 [-0.0; 204.161] % | tin 25,082, dự án 193, dự án biến = 1 / 0: 2 / 191 | không đủ dữ liệu
+  CHUNG  chung        đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): D1       : 43.125 [20.609; 83.887] % | tin 60,754, dự án 447, dự án biến = 1 / 0: 14 / 433
+  CHUNG  Hà Nội       đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): B5(i)    : -4.76 [-17.189; 11.405] % | tin 35,672, dự án 254, dự án biến = 1 / 0: 47 / 207
+  CHUNG  Hồ Chí Minh  đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): B5(i)    : -0.767 [-23.174; 24.825] % | tin 25,082, dự án 193, dự án biến = 1 / 0: 33 / 160
+  CHUNG  chung        đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): B5(i)    : -1.699 [-12.999; 12.001] % | tin 60,754, dự án 447, dự án biến = 1 / 0: 80 / 367
+  CHUNG  Hà Nội       đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): P1       : -23.19 [-43.393; -6.759] % | tin 35,672, dự án 254, dự án biến = 1 / 0: 8 / 246
+  CHUNG  Hồ Chí Minh  đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): P1       : -26.642 [-34.674; 0.0] % | tin 25,082, dự án 193, dự án biến = 1 / 0: 1 / 192 | không đủ dữ liệu
+  CHUNG  chung        đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): P1       : -22.74 [-40.302; -8.784] % | tin 60,754, dự án 447, dự án biến = 1 / 0: 9 / 438
+  CHUNG  Hà Nội       đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): P5       : nan [nan; nan] % | tin 35,672, dự án 254, dự án biến = 1 / 0: 0 / 254 | không đủ dữ liệu
+  CHUNG  Hồ Chí Minh  đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): P5       : -34.084 [-42.61; 0.0] % | tin 25,082, dự án 193, dự án biến = 1 / 0: 1 / 192 | không đủ dữ liệu
+  CHUNG  chung        đo chung (mọi dự án ≥ 20 tin, cờ ngoài bảng chủ đầu tư): P5       : -35.788 [-42.609; 0.0] % | tin 60,754, dự án 447, dự án biến = 1 / 0: 1 / 446 | không đủ dữ liệu
+  P5     Hà Nội       cấp tin trong dự án: cờ officetel / condotel / 50 năm (regex)     : -12.408 [-26.161; 6.027] % | tin 36,295, dự án 352, dự án có cả hai nhóm 39
+  P5     Hồ Chí Minh  cấp tin trong dự án: cờ officetel / condotel / 50 năm (regex)     : -1.252 [-5.095; 3.537] % | tin 25,679, dự án 293, dự án có cả hai nhóm 47
+  P5     chung        cấp tin trong dự án: cờ officetel / condotel / 50 năm (regex)     : -3.728 [-10.003; 2.223] % | tin 61,974, dự án 645, dự án có cả hai nhóm 86
+  P3     Hà Nội       cấp tin so trong phường: tin tập thể (có hoặc không dự án) so với : -17.182 [-20.395; -10.858] % | tin 40,873, dự án 170, dự án có cả hai nhóm 86
+  P3     Hồ Chí Minh  cấp tin so trong phường: tin tập thể (có hoặc không dự án) so với : -21.755 [-39.037; 2.813] % | tin 27,153, dự án 188, dự án có cả hai nhóm 11
+  P3     chung        cấp tin so trong phường: tin tập thể (có hoặc không dự án) so với : -16.711 [-19.805; -10.478] % | tin 68,026, dự án 358, dự án có cả hai nhóm 97
+
+  Ghi results/w5/c2b_ket_luan_kiem_chung.csv md5 9bb124f0447dc865fbd0b8d7f99cb66c; results/w5/c2b_chi_tiet_kiem_chung.csv md5 0974f1c3c92ffe8e345738fa0348bc93; tổng 1561 s

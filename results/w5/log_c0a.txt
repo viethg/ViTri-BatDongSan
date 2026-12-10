@@ -1,0 +1,69 @@
+===== w5 Bước 0a: phễu chung cư Hà Nội + TP. HCM (phễu + luật C của luồng vin) =====
+Cột gốc đọc: 19
+Bộ dữ liệu gốc: 3,500,744 tin
+df_scope_vin: 18,243 id; theo tỉnh (suy từ chỉ số dòng toàn cục): Hà Nội 11,519; Hồ Chí Minh 6,055; tỉnh khác 669
+
+--- Hà Nội: phễu ---
+  0 căn hộ chung cư toàn tỉnh: 303,589
+  1 bỏ tin thuê: trước 303,589 → sau 303,576, loại 13 (0.00%); lý do: tiêu đề bắt đầu bằng cho thuê/cần thuê/thuê và không có bán/sang nhượng/chuyển nhượng (L.is_rent)
+  2 giá > 0 và diện tích > 0: trước 303,576 → sau 257,633, loại 45,943 (15.13%); lý do: giá hoặc diện tích trống, không đọc được số, hoặc ≤ 0
+  3 có phường và (đường hoặc tên dự án): trước 257,633 → sau 203,613, loại 54,020 (20.97%); lý do: thiếu phường, hoặc thiếu cả đường lẫn tên dự án
+  4 giá/m² trong [0,5; 1.500] triệu: trước 203,613 → sau 203,526, loại 87 (0.04%); lý do: giá/m² ngoài khoảng (nhập sai đơn vị, giá thỏa thuận ...)
+  5 khử trùng lặp luật C: trước 203,526 → sau 102,509, loại 101,017 (49.63%); lý do: cùng nhóm luật C (tiêu đề+giá+dt; mô tả ≥ 50 ký tự + dt hai cách làm tròn; đơn vị/dự án+giá+dt): giữ tin đăng sau cùng
+  Sau luật C: 102,509 tin; nhóm luật C có ≥ 2 bản: 47,267 (46.1%)
+  'vinhome' theo luật dòng 79 (cột dự án, hoặc tiêu đề khi cột trống): 11,024
+  la_V (id có trong df_scope_vin): 11,519; trong đó vin_ten 10,995, không vin_ten 524; vin_ten nhưng không la_V 29
+  la_V trên bản trước khử trùng lặp: 11,519 (tin bản sao của nhóm có tin V được giữ không tự mang cờ)
+  Có tên dự án (du_an_tin khác rỗng): 90,875 (88.7%); số du_an_tin khác nhau 847
+  Tháng đăng: 10 tháng (2025-06 → 2026-03); thiếu ngày đăng 0
+  Cờ quảng cáo: 9,298 (9.1%)
+  Trung vị giá/m² toàn tỉnh (kiểm phễu): 79.7 triệu đồng/m²
+  id df_scope_vin thuộc Hà Nội mà không có trong bản sau luật C: 0
+
+--- Hồ Chí Minh: phễu ---
+  0 căn hộ chung cư toàn tỉnh: 279,948
+  1 bỏ tin thuê: trước 279,948 → sau 279,894, loại 54 (0.02%); lý do: tiêu đề bắt đầu bằng cho thuê/cần thuê/thuê và không có bán/sang nhượng/chuyển nhượng (L.is_rent)
+  2 giá > 0 và diện tích > 0: trước 279,894 → sau 265,005, loại 14,889 (5.32%); lý do: giá hoặc diện tích trống, không đọc được số, hoặc ≤ 0
+  3 có phường và (đường hoặc tên dự án): trước 265,005 → sau 180,725, loại 84,280 (31.80%); lý do: thiếu phường, hoặc thiếu cả đường lẫn tên dự án
+  4 giá/m² trong [0,5; 1.500] triệu: trước 180,725 → sau 180,648, loại 77 (0.04%); lý do: giá/m² ngoài khoảng (nhập sai đơn vị, giá thỏa thuận ...)
+  5 khử trùng lặp luật C: trước 180,648 → sau 70,300, loại 110,348 (61.08%); lý do: cùng nhóm luật C (tiêu đề+giá+dt; mô tả ≥ 50 ký tự + dt hai cách làm tròn; đơn vị/dự án+giá+dt): giữ tin đăng sau cùng
+  Sau luật C: 70,300 tin; nhóm luật C có ≥ 2 bản: 34,175 (48.6%)
+  'vinhome' theo luật dòng 79 (cột dự án, hoặc tiêu đề khi cột trống): 6,056
+  la_V (id có trong df_scope_vin): 6,055; trong đó vin_ten 6,055, không vin_ten 0; vin_ten nhưng không la_V 1
+  la_V trên bản trước khử trùng lặp: 6,055 (tin bản sao của nhóm có tin V được giữ không tự mang cờ)
+  Có tên dự án (du_an_tin khác rỗng): 66,705 (94.9%); số du_an_tin khác nhau 751
+  Tháng đăng: 10 tháng (2025-06 → 2026-03); thiếu ngày đăng 0
+  Cờ quảng cáo: 9,147 (13.0%)
+  Trung vị giá/m² toàn tỉnh (kiểm phễu): 66.0 triệu đồng/m²
+  id df_scope_vin thuộc Hồ Chí Minh mà không có trong bản sau luật C: 0
+
+--- Kiểm tiêu chí (mục 5 file giao việc) ---
+  Hà Nội: 102,509 (cần 102.509), vinhome 11,024 (cần 11.024) → ĐẠT
+  TP. HCM: 70,300 (khoảng 70.300; lệch +0.00%, ngưỡng ±0,5%) → ĐẠT
+  Cờ V: Hà Nội 11,519 (BAO_CAO_VIN: 11.519), TP. HCM 6,055 (6.055) → ĐẠT
+  Tổng sau luật C: 172,809; trước khử trùng lặp: 384,174
+
+--- Tiêu đề có 'chung cư mini' hoặc 'ccmn' (bỏ dấu; trước phễu), loại bất động sản khác 'Căn hộ chung cư' ---
+  Hà Nội: tổng 21,683
+    Nhà: 19,356 / 549,408 tin của loại (3.52%)
+    Đất: 2,302 / 181,534 tin của loại (1.27%)
+    Biệt thự/Nhà liền kề: 25 / 92,936 tin của loại (0.03%)
+    (tham khảo) trong 'Căn hộ chung cư': 105 / 303,589 tin
+  Hồ Chí Minh: tổng 143
+    Nhà: 138 / 842,922 tin của loại (0.02%)
+    Đất: 5 / 162,110 tin của loại (0.00%)
+    (tham khảo) trong 'Căn hộ chung cư': 4 / 279,948 tin
+  (tham khảo) trong bản chung cư sau luật C: Hà Nội 64; Hồ Chí Minh 3
+
+--- Bảng tên dự án thô: 1,598 dòng (Hà Nội 847; TP. HCM 751) ---
+  Hà Nội: dự án ≥ 30 tin 546 (phủ 88,037 tin); ≥ 10 tin 668; 1 tin 62; quận chính < 80% số tin: 0
+  Hồ Chí Minh: dự án ≥ 30 tin 423 (phủ 63,475 tin); ≥ 10 tin 561; 1 tin 79; quận chính < 80% số tin: 3
+
+Cột (38): name, description, property_type_name, province_name, district_name, ward_name, street_name, project_name, price, area, floor_count, frontage_width, house_depth, road_width, bedroom_count, bathroom_count, house_direction, balcony_direction, published_at, g, chi_so_tinh, price_vnd, ppm, k, vt, street_key, du_an_tin, don_vi_tin, nhom_C, n_ban_sao, id, tinh, quan, y, thang, quang_cao, la_V, vin_ten
+
+--- md5 đầu ra ---
+  bed29976fbdad403e06f68a561eb529e  data/processed/w5/df_cc_hn_hcm.parquet  (85,027,198 byte)
+  e42c78bf3381ae567adf55a64c174e39  data/processed/w5/df_cc_hn_hcm_nodedup.parquet  (190,251,078 byte)
+  1cd5693fc52e5040eb4d1e4faaafa05a  results/w5/c0a_ten_du_an.csv  (184,376 byte)
+  b990d3ca9f6d293442bff9ae3f0d1863  results/w5/c0a_pheu.csv  (1,840 byte)
+  351bc419c8f57f9c3f0c920265cd7dfb  src/w5/c0a_pheu_cc.py  (15,059 byte)

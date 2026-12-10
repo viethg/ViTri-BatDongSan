@@ -1,0 +1,7 @@
+﻿trang,tp,n_mau,n_co_toa,n_trong_tp,n_ngoai_tp,n_co_ten_duong,n_do_kc_duong,kc_duong_trung_vi_m,ty_le_kc_le_50m,ty_le_kc_le_100m,ty_le_kc_le_200m,n_trong_nhom_cung_duong_phuong,n_trung_trong_nhom,ty_le_trung_cung_duong_phuong,ty_le_trung_bat_ky,n_do_tam_phuong,ty_le_trong_dung_phuong_dem200m,kc_duong_trung_vi_m_tin_dung_phuong,ty_le_kc_le_50m_tin_dung_phuong,n_trung_tam_phuong_100m,so_toa_khac_nhau,n_toa_lap_nhieu_nhat,n_ngoai_tp_cung_mot_diem,dat_kc,dat_trung
+cafeland,DN,30.0,30.0,27.0,3.0,7.0,7.0,21.1,0.714,0.857,0.857,2.0,0.0,0.0,0.148,0.0,,,,0.0,25.0,2.0,1.0,True,True
+cafeland,HCM,26.0,25.0,22.0,3.0,7.0,5.0,0.7,1.0,1.0,1.0,0.0,0.0,,0.227,11.0,0.636,0.0,1.0,0.0,19.0,3.0,1.0,True,False
+cafeland,HN,30.0,30.0,17.0,13.0,3.0,1.0,10.9,1.0,1.0,1.0,0.0,0.0,,0.588,7.0,0.286,10.9,1.0,1.0,10.0,13.0,13.0,True,False
+guland,DN,28.0,28.0,28.0,0.0,28.0,27.0,74.0,0.444,0.556,0.63,16.0,0.0,0.0,0.0,25.0,1.0,69.0,0.48,0.0,28.0,1.0,0.0,False,True
+guland,HCM,29.0,29.0,29.0,0.0,28.0,24.0,63.5,0.5,0.583,0.583,14.0,0.0,0.0,0.0,19.0,0.895,22.5,0.571,0.0,29.0,1.0,0.0,True,True
+guland,HN,27.0,27.0,27.0,0.0,24.0,21.0,539.0,0.19,0.238,0.381,13.0,5.0,0.385,0.296,15.0,0.8,539.0,0.182,0.0,22.0,4.0,0.0,False,False

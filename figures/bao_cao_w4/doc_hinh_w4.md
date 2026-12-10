@@ -1,0 +1,23 @@
+# Hình cho báo cáo tóm tắt (figures/bao_cao_w4/)
+
+Dựng bằng `figures/bao_cao_w4/ve_hinh_bao_cao_w4.py`: chỉ đọc csv kết quả, không học mô hình. PNG 200 dpi, phông Times New Roman. Bảng số đã vẽ (kèm KTC): `figures/bao_cao_w4/so_da_ve.md`.
+
+| Hình | File | Nguồn số | Hình cho thấy gì |
+|---|---|---|---|
+| H1 | `H1_bac_thang_da_nang.png` | `results/w6/tap_khoa/cv_canh_khoa.csv`, các dòng `tap = nhà đất`, `nhom` trống, `mo_hinh` v1, v3, v6, v7, v8 (cột `R2_*`, `MdAPE_*` của `_cv` và `_khoa`) | Mỗi bậc v1 → v8 đều tăng R² và giảm MdAPE ở cả CV lẫn tập khóa: R² 0,726 → 0,865 (CV) và 0,756 → 0,898 (tập khóa); tập khóa luôn cao hơn CV khoảng 0,03. |
+| H2 | `H2_ba_thanh_pho.png` | Đà Nẵng v6, v8; TP. HCM h8s; Hà Nội hn_nen, hn_7e: `results/w6/tap_khoa/cv_canh_khoa.csv`. TP. HCM h2p (chỉ CV): `results/w4/hcm_thang.csv`, dòng `fold_don_vi_s42`, `h2p` | Thêm văn bản tăng R² ở cả ba thành phố và ở cả CV lẫn tập khóa: Đà Nẵng +0,024 / +0,026, TP. HCM +0,056 (chỉ CV), Hà Nội +0,063 / +0,062 (hiệu hai điểm). Mức tăng ở Đà Nẵng nhỏ hơn vì nền v6 đã có tọa độ và OSM. |
+| H3 | `H3_shapley_vi_tri.png` | `results/w6/shapley/shapley_vi_tri.csv` (cột `ti_le_pct`, `ti_le_lo`, `ti_le_hi`; dòng "tổng vị trí v(K1234)") | Ở kịch bản chính, bốn dạng vị trí chia gần đều (23–27% mỗi dạng); khi phường chưa thấy, mức giá khu vực mất hẳn vai trò (−0,8%) và OSM gánh phần lớn nhất (42,8%). |
+| H4 | `H4_van_ban_giam_sai_so.png` | `results/w6/7e_phan_ra_hieu.csv` (kịch bản chính), `results/w6/7e_ngau_nhien_phan_ra_hieu.csv` (chia ngẫu nhiên); vẽ mức giảm = −`d_giua`, −`d_trong` | Khi đoạn đường chưa thấy, văn bản giảm sai số chủ yếu ở mức giá chung của đoạn đường (66% mức giảm); khi đoạn đường đã thấy, nó giảm chủ yếu chênh lệch giữa các tin trên cùng đoạn đường (86%). |
+| H5 | `H5_tin_tuong_lai.png` | `results/w6/tuong_lai/tuong_lai_v8_thang.csv`, các dòng `tap = T_sạch (đính chính, bỏ 272 tin)` | Học trên tin đến 12/2025, cả ba mô hình đoán thấp hơn giá rao ngày càng nhiều: MdPE từ −2,5% đến −2,8% (01/2026) xuống −4,7% đến −5,3% (03/2026); văn bản (v7, v8) không sửa được độ lệch theo thời gian này. |
+| H6 | `H6_duong_cong_do_thua.png` | Mức 50%–2% và K5 − K1 mọi mức: `results/w6/thua/duong_cong_thua.csv`; mức 100% của K1…K5 − L0: `results/w4/w4_2a.csv` (dòng `fold_don_vi_s42`; script kiểm khớp `results/w6/thua/chi_so_tung_bac.csv`); số tin học mỗi fold: `results/w6/thua/muc.csv` (seed 42) | Khi dữ liệu giá còn nhiều, tọa độ, OSM, ảnh chỉ thêm khoảng +0,045 R² vào mức giá khu vực; khi chỉ còn 2% nhóm đơn vị có giá, phần thêm này tăng lên +0,201 [0,152; 0,248]. |
+| H7 | `H7_cc_gia_theo_du_an.png` | Vẽ lại `figures/fig_w4_cc_chan_doan_gia_du_an.png` bằng `figures/bao_cao_w4/ve_hinh_h7_cc.py`: giá/m² từng tin = exp(`y`), phần CV của `data/processed/df_scope_cc.parquet`, 32 dự án ≥ 30 tin; script kiểm số tin và trung vị theo dự án khớp `results/w4/cc_chan_doan_d4_du_an.csv` | Trung vị giá/m² giữa 32 dự án trải từ 34,4 đến 203,8 triệu/m² (gấp khoảng 6 lần), còn hộp p25–p75 trong từng dự án hẹp hơn nhiều. Vì vậy với dự án chưa có trong dữ liệu học, sai số chủ yếu là sai mức giá chung của dự án. |
+
+## Ghi chú
+
+- **H2:** h2p không được chấm trên tập khóa (tập khóa TP. HCM chỉ có h7 và h8s), nên ô TP. HCM chỉ có điểm CV cho mô hình nền. KTC của h2p lấy từ `hcm_thang.csv` (bootstrap 1.000 lần theo nhóm đơn vị, cùng fold s42 với phần CV của tập khóa). Các mức tăng ghi ở cột "Hình cho thấy gì" là hiệu hai điểm, không có KTC cho hiệu v8 − v6.
+- **H3:** Shapley chạy với cấu hình rẻ (400 cây, learning_rate 0,05, 63 lá; xem `results/w6/shapley/log_shapley.txt`). KTC của phường chưa thấy rộng (ví dụ ảnh vệ tinh 13,5–34,4%).
+- **H4:** đơn vị trục là phần phương sai ln(giá/m²), tức cùng đơn vị với R². Tổng mức giảm: 0,0179 (kịch bản chính), 0,0097 (chia ngẫu nhiên).
+- **H5:** dùng tập kiểm tra đã bỏ 272 tin có bản đăng lại cùng tài sản trong phần học (bản đính chính). Tập đủ (`T (đủ)`) cho số gần như trùng.
+- **H6:** vẽ lại `figures/fig_w6_thua_duong_cong.png` từ csv, giữ nguyên màu, nhãn, cỡ hình; chỉ đổi phông. Hình gốc không nằm ở `figures/_nhap_w4/` như ghi trong yêu cầu. Script gốc `src/w6/duong_cong_thua.py` không chạy lại vì nó học lại mô hình.
+- **H7:** dữ liệu, kiểu hình hộp, trục log, đường trung vị chung giữ như bản gốc. Tên dự án được thay bằng mã DA01–DA32 theo trung vị giá/m² giảm dần (DA01 cao nhất, nằm trên cùng); bỏ số tin trong ngoặc. Không lưu bảng đối chiếu mã ↔ tên ở đâu.
+- "Ảnh vệ tinh" trên H3, H6 là tên nhóm đặc trưng tính từ ảnh (dạng K4; K5 = cả năm dạng = v5). Ảnh chỉ có trong các phép K4, K5 và v5; v5 không được giữ, nên v6 = v4 + tham số chỉnh (`src/lib/features.py`: `V6 = V4`), và v6, v7, v8 không có ảnh. Không hình nào chứa ảnh vệ tinh hay tên dự án.

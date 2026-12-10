@@ -1,0 +1,53 @@
+
+===== hb2a lọc đường sắp có 2026-12-09 14:52:07 =====
+highway=construction: 1299 way, trong đó có construction= thuộc C 605, không có thẻ construction= 338; proposed/proposal: 201, thuộc C 92; railway sắp có 82
+Đà Nẵng: đường sắp có giao ranh nới 1 km: 58 way, 94.4 km (trong ranh 78.2 km)
+TP. HCM cũ: đường sắp có giao ranh nới 1 km: 468 way, 1250.0 km (trong ranh 781.2 km)
+Chiều dài theo cấp:
+        tp       cap trang_thai  so_way  dai_km  dai_trong_ranh_km
+   Đà Nẵng duong_sat  quy hoạch      20    55.6               40.2
+   Đà Nẵng  motorway  quy hoạch       2     0.1                0.1
+   Đà Nẵng  motorway   đang xây      13     6.5                6.5
+   Đà Nẵng   primary  quy hoạch       1     0.3                0.3
+   Đà Nẵng   primary   đang xây       2     2.1                2.1
+   Đà Nẵng secondary   đang xây       5     7.2                6.9
+   Đà Nẵng  tertiary   đang xây       8     5.3                5.3
+   Đà Nẵng     trunk   đang xây       7    17.4               16.8
+TP. HCM cũ duong_sat  quy hoạch      41   578.9              365.1
+TP. HCM cũ duong_sat   đang xây      13    35.1               32.6
+TP. HCM cũ  motorway  quy hoạch      37    13.0               10.8
+TP. HCM cũ  motorway   đang xây     104   296.4              146.9
+TP. HCM cũ   primary  quy hoạch      14    21.1               21.0
+TP. HCM cũ   primary   đang xây     105   177.8              118.8
+TP. HCM cũ secondary  quy hoạch       8     1.4                0.3
+TP. HCM cũ secondary   đang xây      36    51.8               19.5
+TP. HCM cũ  tertiary  quy hoạch       3     2.4                2.4
+TP. HCM cũ  tertiary   đang xây      28    10.8                3.3
+TP. HCM cũ     trunk  quy hoạch       2     1.0                1.0
+TP. HCM cũ     trunk   đang xây      77    60.2               59.5
+Mẫu kiểm tay (2 Đà Nẵng, 18 TP. HCM cũ) → results/geo/hb_h2_kiem_tay.csv
+
+===== hb2 H2 hồi quy 2026-12-09 14:55:29 | RAM trống 1.5 GB =====
+Đà Nẵng: 37,002 tin (1,816 tọa độ khác nhau); khoảng cách tới đường sắp có: trung vị 926 m; ≤ 300 m 6,342 tin, ≤ 500 m 10,800, ≤ 1.000 m 20,117; cấp gần nhất {'duong_sat': 29264, 'tertiary': 6034, 'secondary': 1172, 'motorway': 309, 'primary': 118, 'trunk': 105}; thiếu kc hiện có 0
+RAM trống 1.26 GB < 1.5 GB, chờ 3 phút
+  ≤ 500 m: -15.80% [-19.97; -11.68] (cụm [-19.83; -11.57]); 10,800 tin / 568 đơn vị gần; phường có cả hai 20 (89 s)
+  ≤ 300 m: -11.94% [-16.25; -7.56] (cụm [-16.31; -7.35]); 6,342 tin / 374 đơn vị gần; phường có cả hai 19 (86 s)
+  ≤ 1000 m: -2.53% [-7.66; +4.06] (cụm [-7.83; +3.07]); 20,117 tin / 943 đơn vị gần; phường có cả hai 26 (80 s)
+  phép giả 200 lần xong (57 s)
+  phép giả: β giả → % trung bình +0.82, khoảng 95% [-10.32; +13.26]; p một phía theo dấu 0.000
+TP. HCM cũ: 10,443 tin (10,259 tọa độ khác nhau); khoảng cách tới đường sắp có: trung vị 1544 m; ≤ 300 m 1,099 tin, ≤ 500 m 1,862, ≤ 1.000 m 3,592; cấp gần nhất {'duong_sat': 3441, 'motorway': 2328, 'primary': 1476, 'secondary': 1386, 'tertiary': 1212, 'trunk': 600}; thiếu kc hiện có 0
+  ≤ 500 m: +4.27% [-1.17; +9.77] (cụm [-0.97; +9.78]); 1,862 tin / 751 đơn vị gần; phường có cả hai 76 (9 s)
+  ≤ 300 m: +4.44% [-1.77; +10.31] (cụm [-1.54; +10.77]); 1,099 tin / 493 đơn vị gần; phường có cả hai 74 (9 s)
+  ≤ 1000 m: +2.21% [-2.50; +7.14] (cụm [-2.38; +7.01]); 3,592 tin / 1,217 đơn vị gần; phường có cả hai 70 (9 s)
+  phép giả 200 lần xong (159 s)
+  phép giả: β giả → % trung bình -0.21, khoảng 95% [-6.94; +7.33]; p một phía theo dấu 0.090
+đã ghi results/geo/hb_h2_he_so.csv, hb_h2_gia.csv
+
+===== hb2b tách đường sắt / đường bộ (thêm sau khi thấy số) 2026-12-09 15:07:34 =====
+Đà Nẵng: gần đường sắt sắp có 9,831 tin; gần đường bộ sắp có 969 tin; cả hai 0
+  gần đường sắt sắp có (≤ 500 m): -15.44% [-20.13; -10.73]; 9,831 tin / 512 đơn vị; phường có cả hai 15
+  gần đường bộ sắp có (≤ 500 m): -13.08% [-19.83; -6.55]; 969 tin / 56 đơn vị; phường có cả hai 5
+TP. HCM cũ: gần đường sắt sắp có 1,058 tin; gần đường bộ sắp có 1,106 tin; cả hai 302
+  gần đường sắt sắp có (≤ 500 m): +6.63% [-0.43; +13.50]; 1,058 tin / 486 đơn vị; phường có cả hai 61
+  gần đường bộ sắp có (≤ 500 m): +1.01% [-4.59; +5.92]; 1,106 tin / 430 đơn vị; phường có cả hai 51
+đã ghi results/geo/hb_h2_tach.csv

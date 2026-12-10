@@ -1,0 +1,14 @@
+{
+ "md5": {
+  "df_scope_cc.parquet": "d5f245fd46e16d91cb11a3516282c56b",
+  "cc_folds.parquet": "404387c1602df4cba7b1be9718d413ee",
+  "cc_regex_features.parquet": "61764f054e8672e37ef673bf038b8e80",
+  "cc_vi_tri_a.parquet": "abf24626c78f66a101996b846d6d6e97",
+  "cc_vi_tri_b.parquet": "c4aeab9651e36dc8caf53ba629195d7c",
+  "cc_lech_vi_tri.parquet": "066c682f8a3389bed2dc6370cc9b0619"
+ },
+ "md5_file_oof": "1f1659a515bf256601b3347de12e9b67",
+ "script": "src/w4/cc_mo_hinh_vi_tri.py",
+ "git_commit_script": "2e1b136904c63216a02ceaf83eb4a1f5b864cbd9",
+ "ghi_chu": "Ghi sau khi tạo OOF (25/11/2026, rà soát độc lập #7, decision_log điểm 336); md5 đầu vào lấy từ file hiện có trên đĩa."
+}

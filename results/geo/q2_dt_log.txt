@@ -1,0 +1,38 @@
+
+===== q2 đặc trưng ['G', 'D', 'E', 'A', 'B', 'C'] 2026-12-06 23:18:13 =====
+44,407 tin; lãnh thổ: {'hochiminh+binhduong+bariavungtau': 20247, 'daklak+phuyen': 4764, 'dongnai+binhphuoc': 4700, 'hanoi': 4610, 'lamdong+daknong+binhthuan': 2527, 'khanhhoa+ninhthuan': 2364, 'tayninh+longan': 2199, 'haiphong+haiduong': 1511, 'quangninh': 1485}
+Nhóm G: xong 7 cột (34 s); tỉ lệ thiếu lớn nhất 0.000; quá nặng: []
+  khối nhà OSM: 456,562 đa giác (3 s)
+Nhóm D: xong 6 cột (23 s); tỉ lệ thiếu lớn nhất 0.950; quá nặng: []
+Nhóm E: xong 16 cột (11 s); tỉ lệ thiếu lớn nhất 0.000; quá nặng: []
+  [A] daklak+phuyen: đồ thị 1,314,572 nút, 1,350,219 cạnh (4 s)
+  [A] dongnai+binhphuoc: đồ thị 2,228,612 nút, 2,341,888 cạnh (9 s)
+  [A] haiphong+haiduong: đồ thị 765,281 nút, 809,013 cạnh (3 s)
+  [A] hanoi: đồ thị 1,660,872 nút, 1,787,506 cạnh (8 s)
+  [A] hochiminh+binhduong+bariavungtau: đồ thị 2,704,613 nút, 2,843,012 cạnh (11 s)
+  [A] khanhhoa+ninhthuan: đồ thị 518,159 nút, 537,463 cạnh (2 s)
+  [A] lamdong+daknong+binhthuan: đồ thị 2,475,977 nút, 2,519,129 cạnh (8 s)
+  [A] quangninh: đồ thị 1,195,737 nút, 1,224,244 cạnh (4 s)
+  [A] tayninh+longan: đồ thị 1,644,913 nút, 1,737,220 cạnh (9 s)
+Nhóm A: xong 8 cột (88 s); tỉ lệ thiếu lớn nhất 0.002; quá nặng: []
+  [B] daklak+phuyen: xong (11 s)
+  [B] dongnai+binhphuoc: xong (26 s)
+  [B] haiphong+haiduong: xong (6 s)
+  [B] hanoi: xong (21 s)
+  [B] hochiminh+binhduong+bariavungtau: xong (42 s)
+  [B] khanhhoa+ninhthuan: xong (3 s)
+  [B] lamdong+daknong+binhthuan: xong (17 s)
+  [B] quangninh: xong (5 s)
+  [B] tayninh+longan: xong (11 s)
+Nhóm B: xong 6 cột (156 s); tỉ lệ thiếu lớn nhất 0.012; quá nặng: []
+  [C] daklak+phuyen: xong (11 s)
+  [C] dongnai+binhphuoc: xong (29 s)
+  [C] haiphong+haiduong: xong (7 s)
+  [C] hanoi: xong (26 s)
+  [C] hochiminh+binhduong+bariavungtau: xong (50 s)
+  [C] khanhhoa+ninhthuan: xong (6 s)
+  [C] lamdong+daknong+binhthuan: xong (35 s)
+  [C] quangninh: xong (11 s)
+  [C] tayninh+longan: xong (24 s)
+Nhóm C: xong 5 cột (200 s); tỉ lệ thiếu lớn nhất 0.000; quá nặng: []
+q2 đặc trưng xong 512 s

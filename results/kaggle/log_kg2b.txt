@@ -1,0 +1,15 @@
+Tỉ lệ tin có đường có tên gần nhất là 'Hẻm/Kiệt/Ngõ…' (n):
+                            mean  size
+Property Type Position                
+Nhà riêng     Trong hẻm    0.660  1841
+              Đường chính  0.295  1660
+Đất           Trong hẻm    0.322   846
+              Đường chính  0.094  2778
+
+Trung vị khoảng cách (m) tới đường có tên gần nhất, theo (Position, gần nhất là hẻm?):
+                        median  size
+Position    gan_la_hem              
+Trong hẻm   False         43.0  1200
+            True           8.7  1487
+Đường chính False         23.3  3689
+            True           9.8   749

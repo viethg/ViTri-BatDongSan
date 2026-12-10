@@ -1,0 +1,2074 @@
+% !TEX root = SLIDE_TONG_KET_chinh.tex
+% (dòng trên: LaTeX Workshop dựng bản chỉ slide chính khi lưu file này; xóa dòng đó để dựng bản đầy đủ)
+% ================================================================
+%  Slide báo cáo tổng kết (dựng từ lam_viec/KICH_BAN_SLIDE_nhap4.md, 02/12; lời thoại \note từ KICH_BAN_SLIDE_nhap5.md qua loi_thoai.py)
+%  Biên dịch trong thư mục này, chạy XeLaTeX 2 lần:
+%    xelatex SLIDE_TONG_KET.tex          -> bản chiếu (không hiện ghi chú)
+%    xelatex SLIDE_TONG_KET_ghichu.tex   -> bản có trang lời thoại (\note) sau mỗi slide chính
+%  Hình mới: python reports/final/slide/ve_hinh_slide.py (từ thư mục gốc) -> hinh/
+%  Nguồn số: T2, T3, T4 = báo cáo chi tiết tuần 2, 3, 4; TT4 = tóm tắt tuần 4 bản 30-11h;
+%            log_cham = results/w4/mo/log_cham.txt
+% ================================================================
+\documentclass[aspectratio=169]{beamer}
+\input{preamble}
+\ifdefined\GHICHU\setbeameroption{show notes}\fi
+\usepackage{appendixnumberbeamer}
+\usepackage{adjustbox}
+\usepackage{newunicodechar}
+\newunicodechar{≈}{\ensuremath{\approx}}
+\newunicodechar{≤}{\ensuremath{\le}}
+\newunicodechar{≥}{\ensuremath{\ge}}
+\newunicodechar{ρ}{\ensuremath{\rho}}
+
+\graphicspath{{hinh/}{../../../figures/bao_cao_w4/tom_tat_30-11h/}}
+\newcommand{\RR}{R\textsuperscript{2}}
+\newcommand{\DR}{ΔR\textsuperscript{2}}
+\newcommand{\mii}{m\textsuperscript{2}}
+
+% Nút nhảy tới phụ lục (nhãn frame = mã mục) và nút quay lại slide chính
+\newcommand{\nut}[1]{\hyperlink{#1}{\beamerbutton{→\,#1}}}
+\newcommand{\ve}[1]{\hyperlink{#1}{\beamerreturnbutton{#1}}}
+\newcommand{\mucluc}{\hyperlink{PL0}{\beamerbutton{Mục lục phụ lục}}}
+\newcommand{\nutapp}{\hyperlink{F1}{\beamerbutton{→\,F1 App thử nghiệm}}}
+\newcommand{\dongphuluc}{{\small Phụ lục A–F: chi tiết phương pháp, bảng số và các phép kiểm}\\[3mm]}
+% Bản chỉ slide chính (SLIDE_TONG_KET_chinh.tex đặt cờ CHINH): chỉ 17 khung chính, ẩn mọi nút sang phụ lục
+\ifdefined\CHINH
+  \includeonlyframes{M1,M2,M3,M4,M5,M6,M7,M8,M9,M10,M11,M12,M13,M14,M15,M16,END}
+  \renewcommand{\nut}[1]{}\renewcommand{\mucluc}{}\renewcommand{\nutapp}{}\renewcommand{\dongphuluc}{}
+\fi
+% Dải cuối slide: nguồn (trái) và các nút (phải)
+\newcommand{\chan}[2]{\par\vfill\noindent
+  \begin{minipage}[b]{0.60\textwidth}\raggedright\tiny\color{black!55}Nguồn: #1\end{minipage}\hfill
+  \begin{minipage}[b]{0.39\textwidth}\raggedleft\tiny #2\end{minipage}}
+% Ô số lớn
+\newcommand{\solon}[2]{\begin{minipage}[t]{\linewidth}\centering
+  {\Huge\bfseries\color{structure.fg}#1}\\[1mm]{\footnotesize #2}\end{minipage}}
+\setlength{\tabcolsep}{3pt}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+% Mốc thời gian (dùng trong tikzpicture ở B4)
+\newcommand{\moc}[3]{\fill[structure.fg] (0,#1) circle (0.07);
+  \node[anchor=west,font=\scriptsize\bfseries] at (0.15,#1) {#2};
+  \node[anchor=west,font=\tiny,text width=4.6cm] at (2.05,#1) {#3};}
+
+\title[Vị trí và giá bất động sản]{Phân tích ảnh hưởng của vị trí đến giá bất động sản\\và xây dựng mô hình học máy định giá}
+\subtitle{Báo cáo tổng kết: nhà đất Đà Nẵng, mở rộng sang TP. HCM, Hà Nội và căn hộ}
+\author{Lê Việt Hoàng}
+\date{[ngày trình bày]}
+
+\begin{document}
+
+% ================================================================
+%  PHẦN CHÍNH
+% ================================================================
+\begin{frame}[label=M1]
+  \titlepage
+  \note{
+    \textbf{[0,3 phút · 47 chữ]} Chào anh chị. [em/tôi] là Lê Việt Hoàng. Đề tài: phân tích ảnh hưởng của vị trí đến giá bất động sản và xây dựng mô hình học máy định giá. Dữ liệu: nhà đất Đà Nẵng, mở rộng sang TP. HCM, Hà Nội và căn hộ.\par\vspace{0.4mm}
+    \textbf{Nếu bị hỏi:} Dữ liệu lấy từ đâu, gồm những phần nào? → A1, A7.
+  }
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}[label=M2]{Bài toán: hai câu hỏi}
+  \centering
+  \begin{tikzpicture}[node distance=4mm]
+    \node[hbox,text width=0.43\textwidth] (q1) at (-3.9,2.45) {\textbf{1.} Vị trí ảnh hưởng đến giá ra sao?};
+    \node[hbox,text width=0.43\textwidth] (q2) at (3.9,2.45) {\textbf{2.} Mô hình đoán giá/\mii{} chính xác đến đâu, nhờ yếu tố gì?};
+    \node[box,text width=3.2cm,align=left] (tin) at (-5.4,0) {\textbf{Một tin rao, gồm:}\\[0.5mm]
+      \scriptsize tên đường, phường\\ loại hình, diện tích\\ các thông số chính\\ đoạn tin mô tả\\ \textcolor{red!60!black}{không có tọa độ chính xác}};
+    \node[box,text width=4.3cm] (nha) at (0,1.1) {\textbf{Căn nhà}: diện tích, mặt tiền, số tầng… (cột gốc + đọc từ mô tả)};
+    \node[hbox,text width=4.3cm] (vt) at (0,0) {\textbf{Vị trí}: mức giá khu vực, tọa độ, OSM, ảnh vệ tinh};
+    \node[box,text width=4.3cm] (vb) at (0,-1.1) {\textbf{Văn bản mô tả}};
+    \node[box,text width=2.3cm] (y) at (5.4,0) {LightGBM\\[0.5mm]\textbf{ln(giá/\mii)}\\[0.3mm]\scriptsize của từng tin};
+    \draw[arr] (tin.east) -- (nha.west); \draw[arr] (tin.east) -- (vt.west); \draw[arr] (tin.east) -- (vb.west);
+    \draw[arr] (nha.east) -- (y.west); \draw[arr] (vt.east) -- (y.west); \draw[arr] (vb.east) -- (y.west);
+    \node[lbl,text width=12cm] at (0,-2.15) {Đơn vị vị trí = \textbf{một tên đường trong một phường} (đơn vị).\\
+      Đề tài dựa trên nghiên cứu của Law và cộng sự (2019) về giá nhà ở London, với điều chỉnh: không dùng ảnh mặt đường , vẫn dùng ảnh vệ tinh, bổ sung dữ liệu OpenStreetMap và nội dung mô tả của tin rao.};
+  \end{tikzpicture}
+  \chan{T2 mục 3.3, 3.5.3}{\nut{C6}}
+  \note{
+    \textbf{[1 phút · 142 chữ]} Đề tài trả lời hai câu hỏi. Một: vị trí ảnh hưởng giá đến đâu, ở mức chi tiết nào. Hai: mô hình đoán giá/m\textsuperscript{2} chính xác đến đâu, nhờ gì.\par\vspace{0.4mm}
+    Đầu vào là một tin rao: tên đường, phường, loại hình, diện tích, vài thông số và đoạn mô tả. Tin không có tọa độ. Đơn vị vị trí là một tên đường trong một phường, gọi tắt là đơn vị.\par\vspace{0.4mm}
+    [em/tôi] lấy ba nhóm thông tin: căn nhà, từ cột gốc và đọc thêm từ mô tả; vị trí, gồm mức giá khu vực, tọa độ, OSM, ảnh vệ tinh; và văn bản mô tả. LightGBM dùng cả ba để đoán ln(giá/m\textsuperscript{2}) của từng tin.\par\vspace{0.4mm}
+    Đề tài kế thừa Law và cộng sự năm 2019 ở London: bỏ ảnh mặt đường, giữ ảnh vệ tinh, thêm OSM và văn bản.\par\vspace{0.4mm}
+    \textbf{Nếu bị hỏi:} Khác nghiên cứu gốc ở đâu, vì sao bỏ ảnh mặt đường? → C6. Đặc trưng căn nhà gồm những gì, đọc từ mô tả ra sao? → A5, A6.
+  }
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}[label=M3]{Dữ liệu}
+  \begin{columns}[T]
+    \column{0.47\textwidth}
+    \footnotesize\textbf{Phễu nhà đất Đà Nẵng} (6/2025–3/2026)\\[1.5mm]
+    \begin{tikzpicture}[x=0.32mm,y=1cm]
+      % độ dài thanh tỉ lệ với số tin (185.973 → 186 đơn vị)
+      \fill[black!40] (0,0) rectangle (186,-0.32);
+      \node[anchor=south west,font=\scriptsize,inner sep=1pt] at (0,0) {Toàn bộ tin Đà Nẵng: 185.973};
+      \fill[structure.fg!55] (0,-0.75) rectangle (100.9,-1.07);
+      \node[anchor=south west,font=\scriptsize,inner sep=1pt] at (0,-0.75) {Tin bán nhà đất có giá, đủ tên đường và phường: 100.934};
+      \fill[structure.fg] (0,-1.85) rectangle (51.5,-2.17);
+      \node[anchor=south west,font=\scriptsize,inner sep=1pt] at (0,-1.85) {Bỏ tin đăng lại (−49.153; chiếm 48,8\%): còn \textbf{51.511} tin};
+    \end{tikzpicture}\\[1mm]
+    \scriptsize
+    \begin{itemize}\setlength{\itemsep}{0.5mm}
+      \item 84,9\% số tin định vị được tọa độ đơn vị trên bản đồ OSM.
+      \item Chấm tay 80 đơn vị: 99,0\% số tin đã định vị được gán đúng.
+    \end{itemize}
+    \column{0.51\textwidth}
+    \scriptsize\textbf{Sáu phần dữ liệu}\\[1mm]
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lrrr@{}}
+      \toprule
+      Phần & Phần CV & Tập KT cuối & Giá/\mii{} tv \\
+      \midrule
+      Nhà đất Đà Nẵng & 43.187 & 8.324 & 86,0 \\
+      Chung cư Đà Nẵng & 7.848 & 1.585 & 69,2 \\
+      Nhà đất TP. HCM & 256.354 & 50.213 & 127,3 \\
+      Nhà đất Hà Nội & 227.281 & 41.458 & 239,1 \\
+      Căn hộ chủ đầu tư V & 9.549 & 1.865 & 71,7 \\
+      TP. HCM, bộ có tọa độ & 8.553 & 1.920 & 47,5 \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1mm]
+    {\tiny Giá/\mii{} tv: trung vị giá rao ở phần CV, tính theo triệu đồng/\mii. Tập KT cuối: tập kiểm tra cuối.}
+  \end{columns}
+  \chan{T2 Bảng 3, mục 3.3.1; T3 Bảng 4; TT4 Bảng 1}{\nut{A1} \nut{A2} \nut{A3} \nut{A4} \nut{A5} \nut{A6} \nut{A7}}
+  \note{
+    \textbf{[1 phút · 134 chữ]} Dữ liệu là tin rao từ tháng 6/2025 đến tháng 3/2026.\par\vspace{0.4mm}
+    Đà Nẵng có 185.973 tin. Giữ tin bán nhà đất có giá, đủ tên đường và phường thì còn 100.934 tin. Hai bước lọc nhỏ bỏ 270 tin. Khử tin đăng lại bỏ thêm 49.153 tin, tức 48,8\%. Còn lại 51.511 tin.\par\vspace{0.4mm}
+    84,9\% số tin định vị được tới đơn vị trên bản đồ OSM. [em/tôi] chấm tay 80 đơn vị: 99,0\% số tin đã định vị được gán đúng.\par\vspace{0.4mm}
+    Bảng bên phải là sáu phần dữ liệu. Ngoài nhà đất Đà Nẵng còn có chung cư, TP. HCM, Hà Nội và căn hộ chủ đầu tư V. Mỗi phần chia thành phần CV và tập kiểm tra cuối. Giá trung vị chênh nhiều: Đà Nẵng 86,0 triệu đồng/m\textsuperscript{2}, Hà Nội 239,1 triệu.\par\vspace{0.4mm}
+    \textbf{Nếu bị hỏi:} Vì sao khử tin đăng lại mất gần một nửa, có gộp nhầm không? → A3. Định vị tới đơn vị làm thế nào? → A4.
+  }
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}[label=M4]{Cách đánh giá mô hình}
+  \begin{columns}[T]
+    \column{0.5\textwidth}
+    \begin{tikzpicture}[x=1cm,y=1cm]
+      \foreach \i in {1,...,5}{
+        \node[box,minimum width=1.05cm,minimum height=1.5cm,font=\scriptsize,anchor=south] (f\i) at (\i*1.2,0) {};
+        \node[font=\scriptsize] at (\i*1.2,1.75) {Fold \i};
+        \foreach \j in {0,1,2}{ \fill[structure.fg!60] (\i*1.2-0.35+\j*0.35-0.13,0.3) rectangle ++(0.26,0.26);
+                               \fill[structure.fg!60] (\i*1.2-0.35+\j*0.35-0.13,0.8) rectangle ++(0.26,0.26);}
+      }
+      \node[lbl,text width=6cm] at (3.6,-0.45) {mỗi ô vuông là một đơn vị; mọi tin thuộc cùng đơn vị nằm chung một fold};
+      \draw[arr] (0.6,-1.4) -- (6.6,-1.4);
+      \node[font=\scriptsize,align=center] at (1.4,-1.05) {12/11\\khóa};
+      \node[font=\scriptsize,align=center] at (5.8,-1.05) {26/11\\mở một lần};
+      \node[lbl,text width=6.2cm] at (3.6,-1.95) {Tập kiểm tra cuối: 8.324 tin (16,2\% tổng số tin)};
+    \end{tikzpicture}
+    \column{0.48\textwidth}
+    \small
+    \begin{itemize}\setlength{\itemsep}{2mm}
+      \item \textbf{Kịch bản chính: đơn vị chưa thấy.} Mô hình phải dự đoán cho những đơn vị chưa có tin nào trong tập huấn luyện (xác thực chéo 5 fold).
+      \item \textbf{KTC 95\%} được tạo bằng cách thực hiện bootstrap 1.000 lần.
+      \item \textbf{Quy tắc giữ hướng cải tiến được xác định trước:} KTC của \DR{} nằm hẳn trên 0; thành phần tốn kém cần thêm \DR{} ≥ 0,005.
+      \item \textbf{96 phép thử nghiệm} được ghi ra từ trước kèm mức tăng kỳ vọng.
+    \end{itemize}
+  \end{columns}
+  \chan{TT4 mục 2.1.3; T4 mục 3.2; T2 mục 3.6}{\nut{B1} \nut{B2} \nut{B3} \nut{B4} \nut{B5}}
+  \note{
+    \textbf{[1,2 phút · 164 chữ]} Trước khi vào kết quả, [em/tôi] nói cách đánh giá.\par\vspace{0.4mm}
+    Kịch bản chính là đơn vị chưa thấy. Mô hình phải đoán cho đơn vị chưa có giá nào trong dữ liệu học. Ở hình bên trái, mỗi ô vuông là một nhóm đơn vị. Mọi tin của một nhóm nằm chung một fold. Nhờ vậy, khi chấm một tin, mô hình không thấy giá của các tin cùng đơn vị.\par\vspace{0.4mm}
+    Khoảng tin cậy 95\% tính bằng bootstrap theo nhóm đơn vị, 1.000 lần.\par\vspace{0.4mm}
+    Quy tắc giữ được ghi trước khi chạy. Một thành phần chỉ được giữ khi khoảng tin cậy của ΔR\textsuperscript{2} nằm hẳn trên 0. Thành phần tốn kém còn phải thêm ít nhất 0,005.\par\vspace{0.4mm}
+    Tính từ tuần 3, có 96 phép thử được ghi trước, đếm và công khai, kể cả phép thất bại.\par\vspace{0.4mm}
+    Cuối cùng là tập kiểm tra cuối: 8.324 tin, 16,2\%, chọn theo đơn vị. Tập này khóa ngày 12/11 và chỉ mở một lần ngày 26/11.\par\vspace{0.4mm}
+    \textbf{Nếu bị hỏi:} Vì sao chia theo nhóm đơn vị mà không chia ngẫu nhiên? → B1. Tập kiểm tra cuối được giữ kín thế nào? → B4.
+  }
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}[label=M5]{Vị trí giải thích phần lớn chênh lệch giá}
+  \centering
+  \includegraphics[width=0.86\textwidth]{m5_phan_ra.png}\\[2mm]
+  \begin{columns}[T]
+    \column{0.42\textwidth}
+    \solon{0,445 → 0,835}{}
+    \column{0.52\textwidth}
+    \small
+    Khi thêm thông tin vị trí, R² của mô hình tăng từ 0,445 (baseline: chỉ dùng thông số của BĐS) lên 0,835.
+  \end{columns}
+  \chan{T2 mục 3.3.2; T4 mục 4.1; TT4 mục 1}{\nut{C1} \nut{C3}}
+  \note{
+    \textbf{[1 phút · 138 chữ]} Phần 1: vị trí ảnh hưởng giá đến đâu.\par\vspace{0.4mm}
+    Thanh ngang là phân rã phương sai của ln(giá/m\textsuperscript{2}), sau khi đã trừ diện tích và loại hình. Quận chiếm 42,2\%. Phường thêm 19,6\%. Đơn vị thêm 14,2\%. Cộng lại, vị trí giải thích 76\%, tức khoảng 3/4. Phần còn lại, 24,0\%, là chênh lệch giữa các tin trong cùng đơn vị.\par\vspace{0.4mm}
+    Cách đo thứ hai là qua mô hình. Mô hình chỉ có đặc trưng căn nhà đạt R\textsuperscript{2} 0,445. Thêm mọi dạng vị trí, R\textsuperscript{2} lên 0,835. Vị trí giải thích thêm khoảng 39 điểm \%.\par\vspace{0.4mm}
+    Hai cách đo cho cùng một kết luận: vị trí là phần lớn của giá. Nói cách khác, biết căn nằm ở đâu đã cho biết phần lớn giá. Câu hỏi tiếp theo: trong thông tin vị trí, nguồn nào quan trọng?\par\vspace{0.4mm}
+    \textbf{Nếu bị hỏi:} Phân rã phương sai làm thế nào? → C1. Mô hình 0,445 và 0,835 gồm những gì? → C3.
+  }
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}[label=M6]{Các nguồn thông tin vị trí phần lớn trùng nhau}
+  \begin{columns}[T]
+    \column{0.58\textwidth}
+    \includegraphics[width=\linewidth]{m6_shapley.png}\\
+    \scriptsize Mỗi nguồn thông tin đứng riêng vẫn đạt 88–98\% mức cải thiện so với khi kết hợp cả bốn nguồn. Ở phường chưa có tin nào, giá trung bình khu vực là mức giá của quận (vốn mang ít thông tin), khi đó tọa độ và OSM đóng vai trò chính
+  
+    \column{0.40\textwidth}
+    \begin{block}{Ảnh vệ tinh}
+      \small
+      \begin{itemize}\setlength{\itemsep}{1mm}
+        \item Khi mô hình chưa có tọa độ: ảnh tăng R² thêm 0,036.
+        \item Khi đã có tọa độ và OSM: không tăng.
+        \item Thử 8 phép xử lý ảnh khi mô hình đã có tọa độ và OSM (ResNet50, DINOv3, ảnh 0,6 m, chỉ số phổ, địa hình): không cách nào cải thiện rõ ràng.
+      \end{itemize}
+    \end{block}
+    \scriptsize Nghiên cứu gốc không có tọa độ và dữ liệu bản đồ để so sánh, nên ảnh ở nghiên cứu đó có tác dụng rõ hơn.
+  \end{columns}
+  \chan{TT4 Bảng 3; T3 Bảng 7–8; T2 Bảng 11}{\nut{C3} \nut{C5} \nut{C6}}
+  \note{
+    \textbf{[1,2 phút · 162 chữ]} Vị trí có bốn dạng: mức giá khu vực, tọa độ, OSM và ảnh vệ tinh. Hình bên trái chia giá trị vị trí cho từng dạng bằng giá trị Shapley.\par\vspace{0.4mm}
+    Thanh xanh: đơn vị chưa thấy. Bốn dạng chia gần đều, mỗi dạng từ 23 đến 27\%. Mỗi dạng đứng riêng đã lấy 88 đến 98\% giá trị của cả nhóm. Nghĩa là các nguồn thay được cho nhau.\par\vspace{0.4mm}
+    Thanh cam là khi cả phường chưa có giá. Mức giá khu vực mất tác dụng, còn −1\%. OSM lên 43\%, tọa độ 31\%: hai nguồn này thay vai trò đó.\par\vspace{0.4mm}
+    Bên phải là ảnh vệ tinh. Khi chưa có tọa độ, ảnh thêm 0,036 R\textsuperscript{2}, ngang chính tọa độ. Khi đã có tọa độ và OSM, ảnh chỉ còn −0,001. Cả 8 phép thử ảnh trên nền này đều không khác 0.\par\vspace{0.4mm}
+    Đây là chỗ khác nghiên cứu gốc: ảnh được đo khi mô hình đã có tọa độ và OSM.\par\vspace{0.4mm}
+    \textbf{Nếu bị hỏi:} Vì sao kết quả về ảnh khác nghiên cứu gốc? → C6. Đã thử những loại ảnh và encoder nào? → C5.
+  }
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}[label=M7]{Tọa độ và bản đồ tiện ích có ích nhất ở khu vực ít tin rao}
+  \begin{columns}[T]
+    \column{0.60\textwidth}
+    \includegraphics[width=\linewidth]{m7_do_thua.png}
+    \column{0.38\textwidth}
+    \small
+    Thí nghiệm: giảm dần số đơn vị có tin trong dữ liệu học (từ 100\% xuống 2\%), giữ nguyên tập cần dự đoán.\\[2mm]
+    \begin{itemize}\setlength{\itemsep}{1.5mm}
+      \item Khi đủ dữ liệu: tọa độ, OSM và ảnh vệ tinh chỉ tăng R² thêm 0,046. Khi chỉ còn 2\% đơn vị: tăng thêm 0,20.
+      \item Nội dung mô tả chỉ bù được khoảng 1/5 mức tăng đó.
+    \end{itemize}
+  \end{columns}
+  \chan{TT4 mục 2.2.2, Bảng 4; T4 Bảng 17}{\nut{C2} \nut{C4} \nut{C11}}
+  \note{
+    \textbf{[1,1 phút · 151 chữ]} Bản đồ đáng giá nhất ở nơi ít dữ liệu giá.\par\vspace{0.4mm}
+    [em/tôi] giả lập thị trường ít tin rao. Chỉ giữ một phần nhóm đơn vị có giá trong dữ liệu học. Phần cần đoán giữ đủ 43.187 tin. Trục ngang đi từ 100\% xuống 2\% nhóm đơn vị còn tin rao.\par\vspace{0.4mm}
+    Đường xám là mô hình có đặc trưng căn nhà và mức giá khu vực. Đường xanh thêm tọa độ, OSM, ảnh và hai cờ vị trí.\par\vspace{0.4mm}
+    Khi đủ dữ liệu, khoảng cách hai đường chỉ +0,046: mức giá khu vực đã làm gần hết việc. Khi chỉ còn 2\% nhóm đơn vị, khoảng cách lên +0,201, khoảng tin cậy từ 0,152 đến 0,248.\par\vspace{0.4mm}
+    Đường cam nét đứt là đường xám cộng văn bản. So với phần bản đồ thêm, văn bản chỉ bù khoảng 1/5: 21\% ở lần rút chính, 19 đến 44\% qua các lần rút khác.\par\vspace{0.4mm}
+    \textbf{Nếu bị hỏi:} Rút bớt nhóm đơn vị thế nào, kết quả có bền qua các lần rút không? → C4. Khi cả phường chưa thấy thì sao? → C2, C11.
+  }
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}[label=M8]{Sai số còn lại chủ yếu nằm giữa các BĐS trong cùng đơn vị}
+  \begin{columns}[T]
+    \column{0.62\textwidth}
+    \includegraphics[width=\linewidth]{H8_sai_so_giua_trong.png}
+    \column{0.36\textwidth}
+    \vspace{6mm}
+    \solon{84\%}{sai số còn lại của mô hình cuối là chênh lệch giữa các căn nằm \textbf{trong} cùng một đơn vị}\\[5mm]
+    \small Thêm thông tin vị trí ở mức đơn vị chủ yếu giảm sai số giữa các đơn vị; muốn giảm tiếp cần thông tin riêng của từng căn.
+  \end{columns}
+  \chan{TT4 Bảng 5, Bảng 9}{\nut{C7} \nut{C8}}
+  \note{
+    \textbf{[1 phút · 136 chữ]} Quay lại trường hợp đủ dữ liệu. Ở mức đơn vị, vị trí đã gần cạn.\par\vspace{0.4mm}
+    Hình này tách sai số còn lại của từng mô hình thành hai phần. Phần xanh là giữa các đơn vị: mức giá của cả đơn vị bị đoán lệch. Phần cam là trong đơn vị: chênh lệch giữa các tin cùng đơn vị.\par\vspace{0.4mm}
+    Khi đưa tọa độ và OSM từ cấp phường lên cấp đơn vị, sai số giảm chủ yếu ở phần giữa, 2,9 điểm. Phần trong chỉ giảm 0,8.\par\vspace{0.4mm}
+    Với mô hình cuối v8, sai số còn 13,5 điểm \%. Trong đó 11,4 điểm nằm trong đơn vị, tức 84\%.\par\vspace{0.4mm}
+    Vì vậy, thêm một nguồn vị trí cấp đơn vị nữa không chạm được phần trong. Muốn giảm tiếp, phải biết thêm về từng căn trong đơn vị.\par\vspace{0.4mm}
+    \textbf{Nếu bị hỏi:} Tách sai số giữa và trong đơn vị bằng cách nào? → C7. Từ phường lên đơn vị thay đổi những gì? → C8.
+  }
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}[label=M9]{Vị trí cụ thể của từng căn ảnh hưởng rõ đến giá}
+  \begin{columns}[T]
+    \column{0.40\textwidth}
+    \solon{−37\%}{trong cùng đơn vị, nhà trong kiệt có giá/\mii{}\\thấp hơn nhà mặt tiền khoảng 37\%\\(đã tính đến diện tích, số tầng…)}\\[5mm]
+    \solon{1/3}{số tin không ghi rõ mặt tiền hay trong kiệt}
+    \column{0.58\textwidth}
+    \small\textbf{Bộ tin rao thứ hai (TP. HCM), có tọa độ từng tin}\\[1mm]
+    \footnotesize
+    \begin{tabular}{@{}p{0.66\linewidth}cc@{}}
+      \toprule
+      Mô hình & \RR{} & MdAPE \\
+      \midrule
+      Chỉ biết vị trí ở mức đơn vị (tọa độ hoán đổi giữa các tin cùng đơn vị) & 0,847 & 23,8\% \\
+      Tọa độ đúng của từng tin & 0,865 & 23,2\% \\
+      Thêm đặc trưng vị trí chi tiết (gần hẻm, cách đường lớn) & \textbf{0,879} & 21,7\% \\
+      \bottomrule
+    \end{tabular}\\[2mm]
+    \scriptsize Đo trên tập kiểm tra riêng của bộ này. Biết tọa độ từng căn tăng R² thêm 0,018. Con số 37\% chỉ mang tính mô tả vì việc đọc kiệt/mặt tiền từ mô tả mới đúng 72–86\%.
+  \end{columns}
+  \chan{TT4 Bảng 7, Bảng 8, mục 2.4.2}{\nut{C9} \nut{C10}}
+  \note{
+    \textbf{[1,2 phút · 156 chữ]} Phần trong đơn vị là gì? Một phần là vị trí của từng căn.\par\vspace{0.4mm}
+    Trong cùng một đơn vị, tin trong kiệt có giá/m\textsuperscript{2} thấp hơn tin mặt tiền khoảng 37\%. Với đất là −36,9\%, với nhà là −37,3\%. Nhưng khoảng 1/3 số tin, tức 32,9\%, không cho biết căn nằm mặt tiền hay trong kiệt.\par\vspace{0.4mm}
+    Để kiểm trực tiếp, [em/tôi] dùng bộ tin rao thứ hai ở TP. HCM, có tọa độ từng tin. Bảng bên phải so ba mô hình. Xáo tọa độ giữa các tin cùng đơn vị: R\textsuperscript{2} 0,847. Gắn tọa độ thật của từng tin: R\textsuperscript{2} lên 0,865. Thêm đặc trưng vi mô từ bản đồ: lên 0,879.\par\vspace{0.4mm}
+    Gắn đúng tọa độ thêm +0,018, khoảng tin cậy từ 0,008 đến 0,028. Toàn bộ phần tăng nằm ở sai số trong đơn vị.\par\vspace{0.4mm}
+    Lưu ý: con số kiệt là số mô tả. Bộ đọc vị trí từ mô tả chưa đạt ngưỡng.\par\vspace{0.4mm}
+    \textbf{Nếu bị hỏi:} Chênh lệch kiệt và mặt tiền tính thế nào? → C9. Bộ tin rao có tọa độ là bộ nào, khác bộ chính thế nào? → C10.
+  }
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}[label=M10]{Độ chính xác qua các phiên bản mô hình (nhà đất Đà Nẵng)}
+  \centering
+  \includegraphics[width=\textwidth]{H1b_bac_thang_cot.png}\\[1mm]
+  \small R² tăng từ 0,726 lên 0,865 khi xác thực chéo và đạt 0,898 trên tập kiểm tra cuối. Sai số phần trăm trung vị (MdAPE) giảm từ 20,6\% xuống 12,8\% (11,2\% trên tập kiểm tra cuối).
+  \chan{T2 Bảng 11; T4 Bảng 25; TT4 Bảng 10}{\nut{D1} \nut{D2} \nut{E1}}
+  \note{
+    \textbf{[1 phút · 146 chữ]} Phần 2: mô hình định giá.\par\vspace{0.4mm}
+    Đây là bậc thang mô hình nhà đất Đà Nẵng. Mỗi bậc thêm một nhóm thông tin, riêng v6 là tinh chỉnh tham số. Cột xanh là phần CV, cột cam là tập kiểm tra cuối.\par\vspace{0.4mm}
+    Bậc đầu, v1, có cột gốc và mức giá khu vực: R\textsuperscript{2} 0,726 trên phần CV. v3 thêm đặc trưng đọc từ mô tả và tọa độ: 0,823. v6 thêm OSM và tinh chỉnh: 0,841. v7 thêm vector câu: 0,847. v8 thêm điểm Ridge trên TF-IDF: 0,865.\par\vspace{0.4mm}
+    Bước tăng lớn nhất là từ v1 lên v3: đọc thêm từ mô tả và tọa độ (hình gộp hai bậc v2, v3). Trên tập kiểm tra cuối, R\textsuperscript{2} đi từ 0,756 lên 0,898.\par\vspace{0.4mm}
+    Sai số phần trăm trung vị, MdAPE, giảm từ 20,6\% xuống 12,8\% trên phần CV, và còn 11,2\% trên tập kiểm tra cuối.\par\vspace{0.4mm}
+    \textbf{Nếu bị hỏi:} Mỗi bậc thêm đặc trưng gì? → D1. Nhóm đặc trưng nào đóng góp nhiều nhất? → D2.
+  }
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}[label=M11]{Nội dung mô tả tin rao giúp tăng độ chính xác}
+  \begin{columns}[T]
+    \column{0.50\textwidth}
+    \begin{tikzpicture}[node distance=2.6mm]
+      \node[sbox,text width=4.6cm] (a) {Tiêu đề và mô tả, đã xóa mọi con số xuất hiện};
+      \node[sbox,text width=4.6cm,below=of a] (b) {Biểu diễn bằng TF-IDF (khoảng 50.000 cụm từ)};
+      \node[sbox,text width=4.6cm,below=of b] (c) {Hồi quy Ridge ước tính giá từ văn bản mô tả};
+      \node[hbox,font=\scriptsize,text width=4.6cm,below=of c] (d) {Thêm cột giá ước tính từ mô tả};
+      \node[sbox,text width=4.6cm,below=of d] (e) {Tiếp tục huấn luyện mô hình LightGBM để được phiên bản v8};
+      \draw[arr] (a)--(b); \draw[arr] (b)--(c); \draw[arr] (c)--(d); \draw[arr] (d)--(e);
+    \end{tikzpicture}
+    \column{0.48\textwidth}
+    \solon{+0,018}{\RR{} (v7 → v8), KTC [+0,013; +0,023]}\\[3mm]
+    \scriptsize
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}L{0.62\linewidth}r@{}}
+      \toprule
+      Kiểm tra rò rỉ dữ liệu & Mức tăng R² \\
+      \midrule
+      Bỏ 2.339 cụm từ có thể chứa thông tin giá rồi học lại & +0,017 \\
+      Gán ngẫu nhiên mô tả của tin khác (phép thử đối chứng) & +0,0004 \\
+      Bỏ 289 tin có bản gần giống trong dữ liệu học & +0,018 \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1.5mm]
+    Văn bản mang cả thông tin vị trí (tên khu, gần biển) lẫn đặc điểm căn (tầng, kiệt, kinh doanh).
+  \end{columns}
+  \chan{TT4 Bảng 6, mục 2.4.1; T4 Bảng 12, 14}{\nut{D3} \nut{D3b} \nut{D4} \nut{D5} \nut{D6}}
+  \note{
+    \textbf{[1,2 phút · 162 chữ]} Bước tăng cuối, v8, đến từ văn bản mô tả. Khi đã có vị trí, đây là nguồn duy nhất còn thêm được đáng kể.\par\vspace{0.4mm}
+    Lấy tiêu đề và mô tả, che mọi con số, đơn vị giá và diện tích. Chuyển thành TF-IDF. Một mô hình Ridge học ln(giá/m\textsuperscript{2}), chỉ trên tin học của từng fold. Kết quả là một cột “giá ước từ mô tả”, cộng 15 cột từ cụm từ ghi trước. Đưa vào LightGBM, được v8.\par\vspace{0.4mm}
+    Mức tăng là +0,018 R\textsuperscript{2}, khoảng tin cậy từ 0,013 đến 0,023.\par\vspace{0.4mm}
+    Có rò rỉ giá không? [em/tôi] kiểm ba cách. Bỏ 2.339 cụm có thể liên quan giá rồi học lại: còn +0,017. Phép thử giả (placebo), xáo văn bản giữa các tin: chỉ +0,0004. Bỏ 289 tin cần đoán có bản gần trùng ở phần học: vẫn +0,018.\par\vspace{0.4mm}
+    Văn bản mang cả thông tin vị trí, như tên khu, gần biển, lẫn đặc điểm căn, như tầng, kiệt, kinh doanh.\par\vspace{0.4mm}
+    \textbf{Nếu bị hỏi:} Che số có đủ chặn rò rỉ không? → D5. Sao v7 không dùng Ridge như v8? → D3b.
+  }
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}[label=M12]{Thay đổi thuật toán khó cải thiện thêm}
+  \centering
+  \includegraphics[width=0.93\textwidth]{m12_phep_thu.png}\\[1mm]
+  \small Đã thử XGBoost, kết hợp nhiều mô hình, lọc bớt đặc trưng và 50 ý tưởng khác: không thay đổi nào đạt quy tắc giữ lại. Chỉ các ý liên quan đến mô tả có cải thiện, nhưng gộp vào v8 chỉ thêm 0,003.
+  \chan{TT4 mục 2.4.3, Hình 2}{\nut{D7} \nut{D8}}
+  \note{
+    \textbf{[0,6 phút · 80 chữ]} Đổi thuật toán có giúp không? Không.\par\vspace{0.4mm}
+    Hình này tổng hợp các phép quyết định: thanh xanh là giữ, thanh xám là không giữ, thanh cam là làm kém đi. Dùng XGBoost thay LightGBM, ghép mô hình, lọc bớt đặc trưng: đều không qua quy tắc giữ. [em/tôi] còn khai phá 50 ý, 41 ý chạy được. Chỉ các ý đọc văn bản qua. Gộp chúng vào v8 chỉ thêm +0,0028, dưới ngưỡng 0,005. Thuật toán không phải nút thắt.\par\vspace{0.4mm}
+    \textbf{Nếu bị hỏi:} Đã tinh chỉnh những gì? → D7. 50 ý khai phá gồm những gì? → D8.
+  }
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}[label=M13]{Kết quả trên tập kiểm tra cuối và ở TP. HCM, Hà Nội}
+  \framesubtitle{Độ chính xác giảm dần với tin đăng các tháng sau}
+  \begin{columns}[T]
+    \column{0.50\textwidth}
+    \scriptsize\textbf{Tập kiểm tra cuối (chấm một lần)}\\[1mm]
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lccc@{}}
+      \toprule
+      & Đà Nẵng & TP. HCM & Hà Nội \\
+
+      \midrule
+      \RR & 0,898 & 0,849 & 0,828 \\
+      Sai số \% trung vị (MdAPE) & 11,2\% & 14,9\% & 14,5\% \\
+      Sai số trung vị, tr/\mii & 8,9 & 17,5 & 33,4 \\
+      Giá/\mii{} trung vị (tr/\mii) & 84,0 & 129,6 & 250,0 \\
+      \midrule
+      R² tăng nhờ mô tả, phần CV & +0,018 & +0,041 & +0,063 \\
+      R² tăng nhờ mô tả, tập KT cuối & +0,019 & +0,043 & +0,062 \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1.5mm]
+    Mức cải thiện nhờ mô tả gần như giống nhau ở kiểm tra chéo và tập kiểm tra cuối, ở cả ba thành phố.
+    \column{0.48\textwidth}
+    \includegraphics[width=\linewidth]{H5b_tin_tuong_lai.png}\\
+    \scriptsize Mô hình học trên tin đến 12/2025. Với tin tháng 1, 2, 3/2026, giá dự đoán thấp hơn giá rao 2,8\%, 3,4\%, 5,2\% (trung vị).
+  \end{columns}
+  \chan{TT4 Bảng 1, Bảng 10, mục 2.5.3; log\_cham (sai số trung vị)}{\nut{E1} \nut{E2} \nut{E3} \nut{E4} \nut{E5} \nut{E5b} \nut{E6}}
+  \note{
+    \textbf{[1,2 phút · 154 chữ]} Mô hình có đứng vững không? [em/tôi] kiểm hai hướng: thành phố khác và dữ liệu chưa thấy.\par\vspace{0.4mm}
+    Bảng bên trái là tập kiểm tra cuối, chấm một lần. Đà Nẵng với v8: R\textsuperscript{2} 0,898, MdAPE 11,2\%, sai số trung vị 8,9 triệu đồng/m\textsuperscript{2}. TP. HCM: 0,849 và 14,9\%. Hà Nội: 0,828 và 14,5\%. Sai số trung vị ở hai thành phố này lớn hơn, vì giá cũng cao hơn: trung vị 129,6 và 250,0 triệu đồng/m\textsuperscript{2}.\par\vspace{0.4mm}
+    Hai dòng cuối là kết quả vững nhất. Mức tăng nhờ văn bản lặp lại gần như y hệt giữa phần CV và tập kiểm tra cuối. Đà Nẵng +0,018 và +0,019. TP. HCM +0,041 và +0,043. Hà Nội +0,063 và +0,062.\par\vspace{0.4mm}
+    Điểm yếu là thời gian. Học đến tháng 12/2025, đoán tin tháng 1 đến 3/2026: v8 đoán thấp dần, −2,8\%, rồi −3,4\%, rồi −5,2\%. Hình bên phải cho thấy độ lệch lớn dần theo tháng.\par\vspace{0.4mm}
+    \textbf{Nếu bị hỏi:} Vì sao đoán thấp dần, dùng chỉ số nào? → E5b. Vì sao tập kiểm tra cuối tốt hơn phần CV? → E2.
+  }
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}[label=M14]{Căn hộ: giá phụ thuộc chủ yếu vào dự án}
+  \begin{columns}[T]
+    \column{0.60\textwidth}
+    \includegraphics[width=\linewidth]{m14_can_ho.png}
+    \column{0.38\textwidth}
+    \scriptsize
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lr@{}}
+      \toprule
+      Trường hợp & MdAPE \\
+      \midrule
+      \multicolumn{2}{@{}l}{\textit{Chung cư Đà Nẵng (phần CV)}}\\
+      Dự án đã có tin & 8,7\% \\
+      Dự án mới & 18,6\% \\
+      \midrule
+      \multicolumn{2}{@{}l}{\textit{Căn hộ V, phân khu mới (tập KT cuối)}}\\
+      Phân khu mới thuộc đại đô thị đã có tin (4 PK) & 11,2\% \\
+      Phân khu mới thuộc đại đô thị chưa có tin (8 PK) & 17,2\% \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[2mm]
+    Với dự án chưa có tin rao, sai số tăng khoảng gấp đôi. Muốn cải thiện cần thông tin về dự án (năm bàn giao, phân khúc, tiện ích), không phải thêm thông tin vị trí.
+  \end{columns}
+  \chan{TT4 mục 2.6, Bảng 11, 13; results/w4/log\_vin\_do\_nhanh.txt; results/vin/log\_vin\_phan\_ra\_pv.txt}{\nut{E7} \nut{E8}}
+  \note{
+    \textbf{[0,8 phút · 111 chữ]} Với căn hộ, giá do dự án quyết định.\par\vspace{0.4mm}
+    Ở chung cư Đà Nẵng, 67,6\% phương sai của ln(giá/m\textsuperscript{2}) nằm giữa các dự án. Với căn hộ chủ đầu tư V, 71,2\% nằm giữa các đại đô thị. Giữa các phân khu cùng đại đô thị chỉ 1,1\%. Trong phân khu là 27,6\%.\par\vspace{0.4mm}
+    Chung cư Đà Nẵng: dự án đã có tin, MdAPE 8,7\%; dự án mới, 18,6\%. Căn hộ V ở phân khu mới: đại đô thị đã có tin rao, 11,2\%; đại đô thị chưa thấy, 17,2\%.\par\vspace{0.4mm}
+    Khi dự án mới, sai số tăng gấp đôi. Cần dữ liệu cấp dự án, không phải thêm đặc trưng vị trí.\par\vspace{0.4mm}
+    \textbf{Nếu bị hỏi:} Kịch bản dự án chưa thấy ở chung cư Đà Nẵng làm thế nào? → E7. Dữ liệu căn hộ chủ đầu tư V và thang mô hình? → E8.
+  }
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}[label=M15]{Khả năng ứng dụng và hạn chế}
+  \begin{columns}[T]
+    \column{0.55\textwidth}
+    \small
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}L{0.47\linewidth}L{0.47\linewidth}@{}}
+      \toprule
+      \textcolor{green!40!black}{\textbf{Dùng được}} & \textcolor{red!60!black}{\textbf{Chưa dùng được}} \\
+      \midrule
+      Tham khảo nhanh mặt bằng giá/\mii, kèm khoảng giá (sai số trung vị 11–15\%) & Thay thế thẩm định giá cho từng căn \\[1mm]
+      Căn hộ ở dự án đã có tin & Căn hộ ở dự án mới \\[1mm]
+      & Khu vực ít tin rao (độ chính xác còn thấp) \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}
+    \column{0.42\textwidth}
+    \begin{block}{Để cải thiện cần}
+      \small
+      \begin{enumerate}\setlength{\itemsep}{1mm}
+        \item Giá giao dịch thật thay cho giá rao.
+        \item Địa chỉ hoặc tọa độ từng căn.
+        \item Cập nhật theo thời gian (huấn luyện lại định kỳ).
+      \end{enumerate}
+    \end{block}
+    \vspace{2mm}\centering\nutapp
+  \end{columns}
+  \chan{TT4 mục 2.5.2, mục 4; T4 mục 7.5}{\nut{F1} \nut{F2} \nut{F3}}
+  \note{
+    \textbf{[1 phút · 130 chữ]} Vậy mô hình dùng được đến đâu?\par\vspace{0.4mm}
+    Dùng được: tham khảo nhanh mặt bằng giá/m\textsuperscript{2}, kèm khoảng giá, với sai số trung vị từ 11 đến 15\%. Căn hộ ở dự án đã có tin cũng dùng được.\par\vspace{0.4mm}
+    Chưa dùng được: định giá từng căn, thay cho thẩm định. Căn hộ ở dự án mới. Khu vực ít dữ liệu thì mới có hướng, nhờ bản đồ.\par\vspace{0.4mm}
+    Thứ còn thiếu là dữ liệu. Cần ba thứ. Một: giá giao dịch thay cho giá rao. Hai: địa chỉ hoặc tọa độ từng căn, để chạm vào phần sai số trong đơn vị. Ba: cập nhật theo thời gian, tức học lại định kỳ.\par\vspace{0.4mm}
+    [em/tôi] có làm một app thử nghiệm. Nếu anh chị muốn xem, [em/tôi] mở ở phụ lục F1.\par\vspace{0.4mm}
+    \textbf{Nếu bị hỏi:} App hoạt động thế nào, có dùng thật được không? → F1. Giới hạn chính của đề tài? → F4.
+  }
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}[label=M16]{Kết luận}
+  \begin{enumerate}\setlength{\itemsep}{4mm}
+    \item \textbf{Vị trí giải thích phần lớn chênh lệch giá/m²}, Các nguồn thông tin vị trí phần lớn trùng nhau; tọa độ và bản đồ có ích nhất ở nơi ít tin rao
+    \item \textbf{Sai số còn lại chủ yếu là chênh lệch giữa các căn trong cùng đơn vị}; muốn giảm sai số hơn nữa cần vị trí và đặc điểm của từng căn.
+    \item \textbf{Mô hình cuối có sai số phần trăm trung vị (MdAPE) 11\%} trên dữ liệu chưa dùng để học, và kết quả ổn định ở cả ba thành phố lớn.
+  \end{enumerate}
+  \note{
+    \textbf{[0,5 phút · 73 chữ]} Tóm lại.\par\vspace{0.4mm}
+    Một: vị trí quyết định phần lớn giá/m\textsuperscript{2}; các nguồn vị trí thay được cho nhau; bản đồ đáng giá nhất ở nơi ít dữ liệu giá.\par\vspace{0.4mm}
+    Hai: ở mức đơn vị, vị trí đã khai thác gần hết; phần còn lại nằm ở từng căn.\par\vspace{0.4mm}
+    Ba: mô hình cuối đạt MdAPE 11 đến 15\% trên dữ liệu chưa thấy ở ba thành phố; văn bản là bước tăng vững nhất.\par\vspace{0.4mm}
+    \textbf{Nếu bị hỏi:} Bước tiếp theo là gì? → F5. Đã đính chính những gì so với báo cáo tuần? → F6.
+  }
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}[label=END]
+  \centering\vspace{1.2cm}
+  {\huge\bfseries\color{structure.fg} Cảm ơn anh chị đã lắng nghe}\\[1cm]
+  \dongphuluc
+  \mucluc
+  \note{
+    \textbf{[hỏi đáp · 14 chữ]} [em/tôi] xin cảm ơn anh chị đã lắng nghe. [em/tôi] xin nghe câu hỏi.\par\vspace{0.4mm}
+    \textbf{Nếu bị hỏi:} Cần tra mục khác → nút “Mục lục phụ lục” (PL0). Tài liệu tham khảo → F7.
+  }
+\end{frame}
+
+% ================================================================
+%  PHỤ LỤC
+% ================================================================
+\appendix
+
+\begin{frame}[label=PL0]{Phụ lục: mục lục}
+  \tiny
+  \begin{columns}[T]
+    \column{0.32\textwidth}
+    \textbf{A. Dữ liệu và định vị}\\
+    \hyperlink{A1}{A1. Phễu 7 bước}\\
+    \hyperlink{A2}{A2. Ngưỡng giá/\mii{} thay p1–p99}\\
+    \hyperlink{A3}{A3. Khử tin đăng lại, diện tích sàn}\\
+    \hyperlink{A4}{A4. Ranh giới phường và định vị}\\
+    \hyperlink{A5}{A5. Regex}\\
+    \hyperlink{A6}{A6. Danh sách đặc trưng}\\
+    \hyperlink{A7}{A7. Sáu phần dữ liệu}\\[2mm]
+    \textbf{B. Thiết kế đánh giá}\\
+    \hyperlink{B1}{B1. Bốn kịch bản}\\
+    \hyperlink{B2}{B2. Chỉ số và KTC}\\
+    \hyperlink{B3}{B3. Quy tắc giữ và ghi trước}\\
+    \hyperlink{B4}{B4. Tập kiểm tra cuối}\\
+    \hyperlink{B5}{B5. Độ ổn định}
+    \column{0.32\textwidth}
+    \textbf{C. Vị trí}\\
+    \hyperlink{C1}{C1. Phân rã phương sai}\\
+    \hyperlink{C2}{C2. Tọa độ và OSM theo kịch bản}\\
+    \hyperlink{C3}{C3. L0 và giá trị Shapley}\\
+    \hyperlink{C4}{C4. Đường cong độ thưa}\\
+    \hyperlink{C5}{C5. Ảnh vệ tinh}\\
+    \hyperlink{C6}{C6. So với nghiên cứu gốc}\\
+    \hyperlink{C7}{C7. Tách sai số giữa / trong đơn vị}\\
+    \hyperlink{C8}{C8. Phường → đơn vị}\\
+    \hyperlink{C9}{C9. Kiệt và mặt tiền}\\
+    \hyperlink{C10}{C10. Bộ tin rao có tọa độ}\\
+    \hyperlink{C11}{C11. TP. HCM khi phường chưa thấy}\\[2mm]
+    \textbf{D. Mô hình}\\
+    \hyperlink{D1}{D1. Bậc thang v0–v8}\\
+    \hyperlink{D2}{D2. Đóng góp nhóm đặc trưng, SHAP}\\
+    \hyperlink{D3}{D3. v7: vector câu}\\
+    \hyperlink{D3b}{D3b. Vector câu + Ridge so với TF-IDF + Ridge}\\
+    \hyperlink{D4}{D4. v8: TF-IDF và Ridge}\\
+    \hyperlink{D5}{D5. Kiểm rò rỉ}\\
+    \hyperlink{D6}{D6. Văn bản giúp ở đâu}\\
+    \hyperlink{D7}{D7. Các phép tinh chỉnh}\\
+    \hyperlink{D8}{D8. Khai phá 50 ý}\\
+    \hyperlink{D9}{D9. Phân tích lỗi}
+    \column{0.32\textwidth}
+    \textbf{E. Đứng vững}\\
+    \hyperlink{E1}{E1. Phần CV và tập kiểm tra cuối}\\
+    \hyperlink{E2}{E2. Vì sao tập kiểm tra cuối cao hơn; số xấu}\\
+    \hyperlink{E3}{E3. Sai số trên thang giá gốc}\\
+    \hyperlink{E4}{E4. Khoảng dự đoán}\\
+    \hyperlink{E5}{E5. Tin tương lai}\\
+    \hyperlink{E5b}{E5b. Giá rao tăng trong cùng đơn vị}\\
+    \hyperlink{E6}{E6. TP. HCM và Hà Nội}\\
+    \hyperlink{E7}{E7. Chung cư Đà Nẵng}\\
+    \hyperlink{E8}{E8. Căn hộ chủ đầu tư V}\\[2mm]
+    \textbf{F. Ứng dụng và tổng kết}\\
+    \hyperlink{F1}{F1. App thử nghiệm}\\
+    \hyperlink{F2}{F2. Dùng được đến đâu}\\
+    \hyperlink{F3}{F3. Dữ liệu còn thiếu}\\
+    \hyperlink{F4}{F4. Giới hạn}\\
+    \hyperlink{F5}{F5. Hướng tiếp theo}\\
+    \hyperlink{F6}{F6. Quy trình, bài học, đính chính}\\
+    \hyperlink{F7}{F7. Tài liệu tham khảo}\\[3mm]
+    \hyperlink{M1}{\beamerreturnbutton{Về đầu phần chính}}
+  \end{columns}
+  \vfill{\tiny\color{black!55} Viết tắt nguồn: T2, T3, T4 = báo cáo chi tiết tuần 2, 3, 4; TT4 = báo cáo tóm tắt tuần 4 (bản 30/11); log\_cham = results/w4/mo/log\_cham.txt.}
+\end{frame}
+
+% ======================= A. DỮ LIỆU ==============================
+\begin{frame}[label=A1]{A1. Phễu lọc 7 bước (nhà đất Đà Nẵng)}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.58\textwidth}
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}clrr@{}}
+      \toprule
+      Bước & Quy tắc (lý do) & Còn lại & Bị loại \\
+      \midrule
+      0 & Toàn bộ tin Đà Nẵng & 185.973 & – \\
+      1 & Loại tin cho thuê (chất lượng) & 185.968 & 5 \\
+      2 & Loại căn hộ chung cư (phạm vi) & 155.239 & 30.729 \\
+      3 & Giá > 0 và diện tích > 0 (chất lượng) & 144.876 & 10.363 \\
+      4 & Có đủ tên đường và phường (phạm vi) & 100.934 & 43.942 \\
+      5 & Giá/\mii{} trong [0,5; 1.500] tr/\mii{} (chất lượng) & 100.866 & 68 \\
+      6 & Loại tin nhà ghi diện tích sàn (chất lượng) & 100.664 & 202 \\
+      7 & Khử tin đăng lại, giữ tin mới nhất (chất lượng) & 51.511 & 49.153 \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1mm]
+    Còn 22.860 tin nhóm nhà và 28.651 tin đất. Hai bước mất nhiều nhất: bước 4 (30,3\%) và bước 7 (48,8\%).
+    \column{0.40\textwidth}
+    \textbf{Nguyên tắc lọc.} Chỉ loại vì \textit{chất lượng} (không có hoặc sai giá/\mii) hoặc \textit{phạm vi} (ngoài câu hỏi);
+    với phạm vi thì đo mẫu lệch về đâu. Vấn đề khác chỉ gắn cờ.\\[2mm]
+    \textbf{Mẫu lệch ở bước 4.} So với tập giữ lại, tin thiếu tên đường có giá/\mii{} trung vị:
+    \begin{itemize}
+      \item thấp hơn khoảng 16\% (nhà, đất, biệt thự); cao hơn 39\% (shophouse);
+      \item thấp hơn 30\% ở Hòa Vang, 26\% ở Ngũ Hành Sơn.
+    \end{itemize}
+    → Kết quả chỉ áp dụng cho tin có ghi tên đường.
+  \end{columns}
+  \chan{T2 Bảng 3, mục 3.2.1–3.2.2}{\ve{M3} \mucluc}
+\end{frame}
+
+\begin{frame}[label=A2]{A2. Ngưỡng giá/\mii{} thay cho cắt p1–p99}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.55\textwidth}
+    \textbf{Vì sao cần lọc:} một tin lệch 1.000 lần có sai số ln(1.000) ≈ 6,9; sau bình phương nặng ngang khoảng 2.000 tin bình thường khi tính \RR.\\[1.5mm]
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lrrl@{}}
+      \toprule
+      Cách lọc & Bị cắt & Ở Hòa Vang & Đọc mẫu tin bị cắt \\
+      \midrule
+      p1–p99 theo loại hình (tuần 1) & 2.014 & 673 & 37/40 là giá thật \\
+      Hàng rào IQR (thang log) & 1.811 & 1.312 & 10/10 là giá thật \\
+      \textbf{Ngưỡng [0,5; 1.500] tr/\mii} & \textbf{68} & 12 & 17/20 là lỗi nhập \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1.5mm]
+    Hai cách thống kê cắt chủ yếu đất vườn, đất vùng ven (3–14 tr/\mii), khách sạn và đất mặt biển: mẫu lệch về trung tâm.
+    \column{0.42\textwidth}
+    \textbf{Chọn ngưỡng bằng đọc tay.} Quy tắc đặt trước: cắt một khoảng giá nếu ≥ 8/10 tin đọc là lỗi nhập.\\[1mm]
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lrr@{}}
+      \toprule
+      Giá/\mii{} (tr đồng) & Số tin & Lỗi / đọc \\
+      \midrule
+      < 0,5 & 40 & 8/10 \\
+      0,5–1 & 23 & 2/10 \\
+      1–5 & 173 & 0 \\
+      600–800 & 22 & 2/10 \\
+      800–1.000 & 17 & 1/10 \\
+      1.000–1.500 & 18 & 6/10 \\
+      > 1.500 & 28 & 9/10 \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1mm]
+    Hai vùng sát ngưỡng được giữ và gắn cờ (32 tin).
+  \end{columns}
+  \chan{T2 Bảng 4–5, mục 3.2.3}{\ve{M3} \mucluc}
+\end{frame}
+
+\begin{frame}[label=A3]{A3. Khử tin đăng lại và tin ghi diện tích sàn}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.52\textwidth}
+    \textbf{Quy tắc khử tin đăng lại.} Hai tin là bản đăng lại khi (a) mô tả giống hệt sau chuẩn hóa (giữ chữ số; mô tả ≥ 50 ký tự),
+    \textbf{hoặc} (b) trùng cả tên đường, phường, giá và diện tích. Nối thành nhóm (A–B, B–C → một nhóm), giữ tin mới nhất.\\[1mm]
+    Chỉ dùng (a): còn 89.120 tin thay vì 51.511 (giữ khoảng 37.600 bản nghi trùng, vì tin đăng lại thường viết lại mô tả).\\[1.5mm]
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lrrr@{}}
+      \toprule
+      Mẫu đọc tay & Cùng BĐS & Khác BĐS & Không rõ \\
+      \midrule
+      20 nhóm gộp “Nhà” với “Đất” & 15 & 0 & 5 \\
+      10 nhóm lớn nhất & 4 & 3 & 3 \\
+      10 nhóm thông số lệch & 7 & 1 & 2 \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1mm]
+    Ước 1–2,5\% tập cuối là lô khác nhau bị gộp nhầm (lô tiêu chuẩn trong khu quy hoạch, căn dự án); các tin này cùng giá/\mii.
+    Bản đăng lại còn sót được xếp chung một fold.
+    \column{0.45\textwidth}
+    \textbf{Tin nhà ghi diện tích sàn thay diện tích đất.} Nhận diện khi cột diện tích bằng số sau nhãn sàn (“DT sàn”, “DTSD”)
+    hoặc bằng số tầng × một số \mii{} khác, và khác số sau nhãn đất.\\[1mm]
+    \begin{itemize}
+      \item Loại 202 tin: Nhà 93/36.025 (0,26\%); Biệt thự/Nhà liền kề 17/2.729 (0,62\%); Shophouse 92/1.515 (6,07\%).
+      \item Kiểm chéo: 95,7\% của 3.849 tin nhà có ghi diện tích đất trong mô tả khớp cột diện tích; đọc 20 tin bị đánh dấu, 2 tin nhầm.
+      \item Loại thay vì sửa: bỏ nhóm này chỉ đổi \RR{} +0,0024 [−0,0002; +0,0050].
+    \end{itemize}
+  \end{columns}
+  \chan{T2 mục 3.2.4–3.2.5, Bảng 6}{\ve{M3} \mucluc}
+\end{frame}
+
+\begin{frame}[label=A4]{A4. Ranh giới phường và định vị đơn vị (1/2)}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.42\textwidth}
+    \textbf{Hệ hành chính.} Tên phường theo Nghị quyết 1251 (hiệu lực 01/01/2025): 47 phường, xã; cả 10 tháng dữ liệu dùng đúng 47 tên.\\[1mm]
+    \textbf{Ranh giới.} OSM hiện tại theo hệ sau 7/2025 nên không khớp. Dùng Kontur 2023 (56 phường cũ, dựng từ OSM), gộp về 47 theo bảng quy đổi.
+    Tổng diện tích 985,4 km\textsuperscript{2}, không chồng lấn.\\[1mm]
+    \textbf{Tìm đơn vị.} Chuẩn hóa được 1.931 tên đường, 3.986 đơn vị. Chỉ nhận đường cùng tên nằm trong phường hoặc cách dưới 300 m.
+    Không dùng khớp tên gần đúng: 48/93 cặp sai chữ số (“Bàu Mạc 20” → “Bàu Mạc 2”).\\[1mm]
+    \textbf{Tọa độ đơn vị} = trung bình các điểm cách nhau 250 m dọc đường (6.357 điểm). Tin chỉ biết phường nhận tâm phường.
+    \column{0.55\textwidth}
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lrl@{}}
+      \toprule
+      Kết quả tìm kiếm & Số tin & Có vị trí? \\
+      \midrule
+      Khớp đúng tên, đường nằm trong phường & 41.213 & Có \\
+      Đường cách phường dưới 300 m & 2.090 & Có \\
+      Khớp số hiệu đường (ĐT 601, QL 1A…) & 413 & Có \\
+      Cùng tên nhưng cách phường ≥ 300 m & 4.414 & Chỉ biết phường \\
+      Không tìm thấy đường trên OSM & 3.377 & Chỉ biết phường \\
+      Đường đánh số trùng tên trong phường & 4 & Chỉ biết phường \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1.5mm]
+    2.467 đơn vị định vị được, chứa 43.716 tin (\textbf{84,9\%} của 51.511 tin; 85,7\% của phần CV).
+    14,3\% tin phần CV chỉ biết phường: MdAPE 17,7\% so với 12,9\% ở tin định vị được (v6).
+  \end{columns}
+  \chan{T2 Bảng 7, mục 3.3.1, Bảng 13; T3 mục 3.2, mục 4}{\ve{M3} \mucluc}
+\end{frame}
+
+\begin{frame}{A4. Ranh giới phường và định vị đơn vị (2/2)}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.52\textwidth}
+    \textbf{Chấm tay 80 đơn vị} theo 4 tầng, thẻ mù (không biết tầng), xác nhận tên đường trên Google Maps, phường trên viền của thẻ.
+    Ngưỡng đặt trước: sai ≥ 10\% hoặc cận trên KTC ≥ 15\% là đáng kể.\\[1mm]
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}llrrrr@{}}
+      \toprule
+      Tầng & Nội dung & Đúng & Một phần & Sai & Đơn vị đúng \\
+      \midrule
+      A & Khớp tên, liền một cụm & 47 & 1 & 0 & 97,9\% \\
+      B & Có mảnh cách xa > 500 m & 5 & 2 & 0 & 71,4\% \\
+      C & Giáp ranh (< 300 m) & 14 & 1 & 0 & 93,3\% \\
+      D & Khớp số hiệu đường & 9 & 0 & 1 & 90,0\% \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1mm]
+    Có trọng số theo tầng và số tin: \textbf{đúng 99,0\% [96,9; 100]} số tin đã định vị; sai 1,0\%, cận trên 3,1\%.
+    Thẻ sai duy nhất: Quốc lộ 1A ở Hòa Hiệp Bắc (1 tin) bị gán đường đèo Hải Vân.
+    \column{0.45\textwidth}
+    \textbf{Nếu ranh giới phường lệch} (ranh giới chỉ dùng ở bước tìm đường):\\[1mm]
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}L{0.62\linewidth}rr@{}}
+      \toprule
+      Tình huống & Tin & \% \\
+      \midrule
+      Đường cùng tên cách viền 200–400 m & 655 & 1,5 \\
+      Phần đường trong phường dài < 100 m & 620 & 1,4 \\
+      Thuộc 4 phường có điều chỉnh một phần chưa thể hiện (cận trên) & 4.421 & 10,2 \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1mm]
+    (43.187 tin phần CV.) Chấm tay không kiểm được tin có thật nằm trên đường đó không (tin không có số nhà).
+  \end{columns}
+  \chan{T3 Bảng 3–4, mục 3.2}{\ve{M3} \mucluc}
+\end{frame}
+
+\begin{frame}[label=A5]{A5. Đọc đặc trưng từ mô tả bằng regex}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.45\textwidth}
+    \textbf{Hợp nhất:} lấy cột gốc trước, regex bổ sung khi cột gốc trống hoặc không hợp lệ (ví dụ chiều sâu lô < 3 m; cột gốc mất dấu phẩy “7,1 m” → 71).
+    Bộ regex có 79 test.\\[1mm]
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lll@{}}
+      \toprule
+      Tỉ lệ có giá trị & Nhà (\%) & Đất (\%) \\
+      \midrule
+      Mặt tiền & 71,9 → 81,9 & 79,7 → 89,0 \\
+      Độ rộng đường & 18,4 → 56,4 & 38,0 → 74,6 \\
+      Số tầng & 31,7 → 86,1 & – \\
+      Phòng ngủ & 66,0 → 74,1 & – \\
+      Phòng tắm & 62,3 → 67,1 & – \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}
+    \column{0.52\textwidth}
+    \textbf{Chấm mù 50 tin} (25 nhà, 25 đất; chưa dùng khi viết regex; người gán không thấy giá trị regex). Ngưỡng đạt: đúng ≥ 90\%.\\[1mm]
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lrlrr@{}}
+      \toprule
+      Trường & Chấm & Đọc đúng [KTC] & Bỏ sót & Đọc thừa \\
+      \midrule
+      Mặt tiền & 49 & 96,8\% [83,8; 99,4] & 2/33 & 0/16 \\
+      Độ rộng đường & 47 & 93,1\% [78,0; 98,1] & 3/32 & 1/15 \\
+      Số tầng (không lửng) & 22 & 100\% [81,6; 100] & 2/19 & 2/3 \\
+      Phòng ngủ & 23 & 100\% [75,8; 100] & 0/12 & 1/11 \\
+      Phòng vệ sinh & 24 & 100\% [70,1; 100] & 0/9 & 1/15 \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1mm]
+    Cả 5 trường đạt. Giá trị hợp nhất mà mô hình dùng khớp nhãn 77,8–93,5\%; chênh lệch chủ yếu do cách đo của nhãn, nên giữ thứ tự cột gốc trước (T4 mục 7.1).
+  \end{columns}
+  \chan{T2 Bảng 8, mục 3.4.1; T3 Bảng 10, mục 3.8; T4 mục 7.1}{\ve{M3} \mucluc}
+\end{frame}
+
+\begin{frame}[label=A6]{A6. Danh sách đặc trưng}
+  \scriptsize
+  \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}L{0.2\textwidth}L{0.5\textwidth}L{0.24\textwidth}@{}}
+    \toprule
+    Nhóm & Nội dung & Vào mô hình từ \\
+    \midrule
+    Căn nhà & ln(diện tích), loại hình, mặt tiền/√diện tích, ln(độ rộng đường), số tầng, phòng ngủ, phòng tắm, hướng nhà, tháng đăng; 13 cờ 0/1 đọc từ mô tả (lô góc, nhà cấp 4, có sổ, trong kiệt…) và cờ tòa căn hộ & v1 (cột gốc), v2 (regex, cờ) \\
+    Mức giá khu vực & trung bình ln(giá/\mii) của quận, phường, đơn vị, co về cấp trên khi ít tin; tính lại trong từng fold chỉ từ tin học. Ở kịch bản chính thực chất là mức giá phường & v1 \\
+    Tọa độ & 2 cột tọa độ đơn vị (tin chỉ biết phường: tâm phường) & v3 \\
+    OSM & 53 cột: khoảng cách 15, tiện ích 20, công trình 6, sử dụng đất 4, đường 5, phường 3 (gồm cờ tin chỉ biết phường) & v4 \\
+    Ảnh vệ tinh & 55 cột Sentinel-2 10 m: 32 thành phần PCA của vector ResNet50, 19 chỉ số phổ, 4 địa hình & v5 (bị bỏ) \\
+    Văn bản, vector câu & 32 thành phần PCA của vector 768 chiều (PhoBERT, mô tả đã che số) & v7 \\
+    Văn bản, từ vựng & 1 cột điểm Ridge trên TF-IDF + 15 cột ghi trước: 13 cờ cụm từ và 2 số đo (độ sâu lô, diện tích sàn) & v8 \\
+    \bottomrule
+  \end{tabular}\end{adjustbox}\\[1.5mm]
+  Mô hình: LightGBM; v6 chọn tham số trên 40 cấu hình rút trước (tốc độ học 0,01; 2.000 cây; 63 lá).
+  \chan{T2 Bảng 9, Bảng 11, mục 3.5; T3 Phụ lục A; TT4 Bảng 2; T4 Bảng 2}{\ve{M3} \mucluc}
+\end{frame}
+
+\begin{frame}[label=A7]{A7. Sáu phần dữ liệu}
+  \scriptsize
+  \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}L{0.2\textwidth}rrccp{0.25\textwidth}@{}}
+    \toprule
+    Phần & Phần CV & Tập KT cuối & Giá/\mii{} CV & Giá/\mii{} tập KT & Vị trí trong mô hình cuối \\
+    \midrule
+    Nhà đất Đà Nẵng (gồm shophouse) & 43.187 & 8.324 & 86,0 / 108,2 & 84,0 / 104,2 & mức giá khu vực, tọa độ, OSM \\
+    Chung cư Đà Nẵng & 7.848 & 1.585 & 69,2 / 76,0 & 64,1 / 76,4 & tọa độ dự án \\
+    Nhà đất TP. HCM & 256.354 & 50.213 & 127,3 / 159,8 & 129,6 / 161,6 & mức giá khu vực \\
+    Nhà đất Hà Nội & 227.281 & 41.458 & 239,1 / 269,6 & 250,0 / 285,1 & mức giá khu vực \\
+    Căn hộ chủ đầu tư V & 9.549 & 1.865 & 71,7 / 79,9 & 88,6 / 97,2 & OSM tại điểm phân khu \\
+    TP. HCM, bộ tin rao thứ hai & 8.553 & 1.920 & 47,5 / 68,6 & 51,0 / 73,6 & tọa độ từng tin, đặc trưng vi mô \\
+    \bottomrule
+  \end{tabular}\end{adjustbox}\\[1.5mm]
+  Giá/\mii: trung vị / trung bình giá rao, triệu đồng/\mii. Trung bình cao hơn trung vị vì phân bố lệch phải, nên MdAPE nên đọc theo trung vị.
+  Tin rao TP. HCM và Hà Nội không có tọa độ và đơn vị chưa được gắn lên bản đồ, nên h8s và hn\_7e không có tọa độ hay OSM.
+  Ảnh vệ tinh đã thử ở Đà Nẵng nhưng không vào mô hình cuối.
+  \chan{TT4 Bảng 1}{\ve{M3} \mucluc}
+\end{frame}
+
+% ======================= B. ĐÁNH GIÁ =============================
+\begin{frame}[label=B1]{B1. Bốn kịch bản đánh giá}
+  \scriptsize
+  \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}llp{0.35\textwidth}L{0.3\textwidth}@{}}
+    \toprule
+    Kịch bản & Vai trò & Cách xếp tin vào fold & Câu hỏi trả lời \\
+    \midrule
+    Đơn vị chưa thấy & Chính & Mọi tin của một nhóm đơn vị nằm chung một fold & Đoán cho đơn vị chưa có tin nào trong dữ liệu học \\
+    Ngẫu nhiên & Phụ & Xếp ngẫu nhiên theo nhóm bất động sản & Đoán khi đơn vị đã có tin khác \\
+    Phường chưa thấy & Phụ & Mọi tin của một phường nằm chung một fold (47 phường) & Đoán cho cả một phường mới \\
+    Tin tương lai & Phụ & Học tin đến 12/2025, kiểm tra tin từ 01/2026 & Đoán cho tin đăng sau \\
+    \bottomrule
+  \end{tabular}\end{adjustbox}\\[2mm]
+  \begin{itemize}\setlength{\itemsep}{1mm}
+    \item \textbf{Vì sao kịch bản chính là đơn vị chưa thấy:} câu hỏi là OSM, ảnh có thêm thông tin về một vị trí mà mô hình chưa biết giá không.
+          Khi chia ngẫu nhiên, mô hình đã thấy giá các tin cùng đơn vị nên phần đóng góp của OSM, ảnh khó thể hiện.
+    \item \textbf{Vì sao không chọn chia theo phường làm chính:} chỉ 47 nhóm, kết quả dao động mạnh (KTC của mô hình mốc trên dữ liệu cũ [−0,22; 0,64]).
+    \item Bản đăng lại gần giống của cùng một bất động sản luôn nằm chung một fold. Cách chia s42, mỗi fold 8.600–8.755 tin.
+  \end{itemize}
+  \chan{T2 Bảng 10, mục 3.6}{\ve{M4} \mucluc}
+\end{frame}
+
+\begin{frame}[label=B2]{B2. Chỉ số và khoảng tin cậy}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.5\textwidth}
+    \textbf{Thang log:} \RR, \DR, MSE trên ln(giá/\mii). Mọi quyết định giữ / bỏ dùng thang này.\\
+    \RR{} = 1 − MSE / Var(y), Var(y) = 0,5235 ở phần CV, nên MSE = (1 − \RR) × 0,5235. \DR{} +0,01 = giải thích thêm 1 điểm \% phương sai.\\[1.5mm]
+    \textbf{Thang gốc:} MdAPE, MdPE, MAE, MdAE, RMSE (triệu đồng/\mii). Giá dự đoán = e mũ dự đoán log, không hiệu chỉnh khi đổi thang.\\[1.5mm]
+    Mọi chỉ số tính trên \textbf{dự đoán ngoài fold} (out-of-fold): mỗi tin được đoán bởi mô hình học trên 4 fold còn lại.
+    \column{0.47\textwidth}
+    \textbf{KTC 95\% bootstrap theo nhóm đơn vị:}
+    \begin{itemize}
+      \item rút có hoàn lại 2.973 nhóm (từ 3.060 đơn vị phần CV), mỗi nhóm kéo theo mọi tin của nó; 1.000 lần, lấy phân vị 2,5\% và 97,5\%;
+      \item rút theo nhóm vì tin cùng đơn vị có sai số giống nhau;
+      \item so hai mô hình dùng cùng mẫu rút, nên KTC của hiệu hẹp hơn KTC của từng \RR;
+      \item không học lại mô hình (dao động do học lại kiểm riêng ở B5).
+    \end{itemize}
+    “Không phân biệt được với 0” (KTC chứa 0) \textbf{không} có nghĩa là bằng 0; nó cho biết đóng góp khó vượt cận trên.
+  \end{columns}
+  \chan{T3 mục 3.1; TT4 mục 2.1.3}{\ve{M4} \mucluc}
+\end{frame}
+
+\begin{frame}[label=B3]{B3. Quy tắc giữ, ghi trước và đếm phép thử}
+  \scriptsize
+  \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}L{0.16\textwidth}L{0.38\textwidth}L{0.38\textwidth}@{}}
+    \toprule
+    & Phép quyết định & Phép phân tích \\
+    \midrule
+    Mục đích & Có đổi mô hình cuối hay không & Hiểu một nhóm cột đóng góp bao nhiêu, trùng thông tin với nhóm nào \\
+    Nền so sánh & Mô hình cuối hiện tại (v6, rồi v7, v8) & v2, v3 hoặc v4 \\
+    Tham số & Giữ nguyên tham số đã tinh chỉnh & Tham số cố định của tuần 2 \\
+    Tiêu chí & KTC của \DR{} nằm hẳn trên 0; thành phần tốn kém (ảnh, LLM, văn bản, dữ liệu mới) cần thêm \DR{} ≥ 0,005 & Đọc theo cách ghi trước; không đổi mô hình cuối \\
+    \bottomrule
+  \end{tabular}\end{adjustbox}\\[2mm]
+  \begin{itemize}\setlength{\itemsep}{1mm}
+    \item \textbf{Ghi trước:} mỗi phép thử được ghi vào nhật ký trước khi chạy, kèm ngưỡng và ước đoán; ước đoán sai vẫn được báo.
+    \item \textbf{Đếm:} 96 phép tính từ tuần 3 (12 ở tuần 3, 84 ở tuần 4). Phép đo, chẩn đoán và lượt khai phá không tính vào số này.
+    \item \textbf{Bộ kiểm rò rỉ:} phép văn bản có \DR{} > 0,02 phải dừng để chạy bốn phép kiểm (quét từ vựng, bỏ tin gần trùng, bỏ tin mẫu, phép thử giả) trước khi áp quy tắc giữ.
+    \item Ngưỡng đặt trước để không kéo kết quả cho đẹp sau khi thấy số, và vì với 96 phép, vài phép sẽ “qua” do may.
+  \end{itemize}
+  \chan{T3 Bảng 2, mục 3.1; T4 mục 3.2; TT4 mục 2.1.3}{\ve{M4} \mucluc}
+\end{frame}
+
+\begin{frame}[label=B4]{B4. Tập kiểm tra cuối}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.5\textwidth}
+    \begin{tikzpicture}[x=1cm,y=0.75cm]
+      \draw[arr] (0,0.2) -- (0,-5.4);
+      \moc{0}{12/11}{Khóa 8.324 tin (16,2\%) nhà đất Đà Nẵng: chọn theo nguyên đơn vị, rải đều theo phường (8,3–19,8\% mỗi phường)}
+      \moc{-1.3}{trước 26/11}{Rà soát lại toàn bộ mã, số, câu chữ bằng một phiên AI riêng (không phải người thứ hai): không lỗi nào đổi số hay kết luận}
+      \moc{-2.6}{trước 26/11}{Đóng băng mô hình, danh sách chấm và mã bằng một commit}
+      \moc{-3.9}{26/11}{Mở và chấm một lần (Đà Nẵng, chung cư, TP. HCM, Hà Nội)}
+      \moc{-5.0}{29/11}{Tập kiểm tra cuối riêng của căn hộ chủ đầu tư V}
+    \end{tikzpicture}
+    \column{0.47\textwidth}
+    \textbf{Bốn cam kết ghi trước khi mở:}
+    \begin{enumerate}
+      \item không đổi mô hình hay bậc cuối sau khi mở;
+      \item chỉ sửa lỗi cơ học của phần chấm và phải ghi rõ (thực tế không có lỗi nào);
+      \item báo mọi số, kể cả số xấu;
+      \item kết quả của c3\_7e không dùng để đổi bậc cuối chung cư.
+    \end{enumerate}
+    \vspace{1mm}
+    TP. HCM 50.213 tin (16,4\%), Hà Nội 41.458 tin (15,4\%), chung cư 1.585 tin: đều khóa trước mọi mô hình.\\[1mm]
+    Các phép bổ sung 28–30/11 làm sau khi mở, chỉ để mô tả, không đổi mô hình cuối nào.
+  \end{columns}
+  \chan{T2 mục 3.6; T4 mục 6.2, 6.3, 7.1–7.2; TT4 mục 2.1.3}{\ve{M4} \mucluc}
+\end{frame}
+
+\begin{frame}[label=B5]{B5. Độ ổn định của kết quả}
+  \small
+  \begin{itemize}\setlength{\itemsep}{2mm}
+    \item \textbf{Cách chia fold:} 5 cách xếp đơn vị vào fold (s42–s46): \RR{} của v6 nằm trong 0,838–0,842 (MdAPE 13,3–13,5\%);
+          mức tăng của OSM +0,011 đến +0,014; cấu hình v6 chọn trên s42 vẫn tăng trung bình +0,0058 so với v4 ở 4 cách chia còn lại.
+    \item \textbf{Hạt giống mô hình} (42, 43, 44): \RR{} dao động 0,0022 với v4 và 0,0006 với v6. Vì dao động nhỏ hơn độ rộng KTC, từ tuần 3 chỉ dùng s42.
+    \item \textbf{Kiểm lại mốc trước tuần 3:} mã băm md5 của 10 file dữ liệu khớp; chạy lại v6 ra đúng \RR{} 0,8409741560, dự đoán lệch 0.
+    \item \textbf{Văn bản:} mức tăng của v7 ở 4 lần chia dự phòng: +0,0057, +0,0063, +0,0064, +0,0051; của v8: +0,0159 đến +0,0203 qua 5 cách chia.
+  \end{itemize}
+  \chan{T2 mục 3.7.2; T3 mục 3.1; T4 mục 5.2, 5.4.2}{\ve{M4} \mucluc}
+\end{frame}
+
+% ======================= C. VỊ TRÍ ===============================
+\begin{frame}[label=C1]{C1. Phân rã phương sai của ln(giá/\mii)}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.5\textwidth}
+    \textbf{Cách làm.} Trừ phần chênh lệch do diện tích và loại hình; chia phần còn lại cho chênh lệch giữa quận, giữa phường trong quận,
+    giữa đơn vị trong phường, và phần riêng của từng tin. Phần sinh ra ngẫu nhiên do nhiều đơn vị chỉ có 1–2 tin đã được ước và trừ.\\[2mm]
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lr@{}}
+      \toprule
+      Cấp & Phần phương sai \\
+      \midrule
+      Quận & 42,2\% \\
+      Phường (trong quận) & 19,6\% \\
+      Đơn vị (trong phường) & 14,2\% \\
+      Phần riêng từng tin & 24,0\% \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}
+    \column{0.47\textwidth}
+    \textbf{\RR{} điều chỉnh khi thêm lần lượt từng cấp}\\[1mm]
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lr@{}}
+      \toprule
+      Mô hình & \RR{} điều chỉnh \\
+      \midrule
+      Diện tích + loại hình & 0,0629 \\
+      + quận & 0,4581 \\
+      + phường & 0,6420 \\
+      + tên đường & 0,7623 \\
+      + đơn vị (đường × phường) & 0,7750 \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[2mm]
+    Vị trí giải thích khoảng 76\% sau khi trừ diện tích và loại hình; cấp đơn vị vẫn thêm 14 điểm \% sau khi đã biết phường,
+    nên đơn vị được dùng để lấy tọa độ, OSM và ảnh.
+  \end{columns}
+  \chan{T2 mục 3.3.2}{\ve{M5} \mucluc}
+\end{frame}
+
+\begin{frame}[label=C2]{C2. Tọa độ và OSM theo kịch bản}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.5\textwidth}
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lll@{}}
+      \toprule
+      Kịch bản & Tọa độ (v3 − v2) & OSM (v4 − v3) \\
+      \midrule
+      Đơn vị chưa thấy & +0,032 [+0,026; +0,040] & +0,0124 [+0,0076; +0,0173] \\
+      Ngẫu nhiên & +0,0045 & +0,0048 \\
+      Tin tương lai & +0,0017 (KTC chứa 0) & +0,0024 \\
+      Phường chưa thấy & +0,372 [+0,111; +0,601] & +0,075 [+0,023; +0,146] \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1mm]
+    Phường chưa thấy: \RR{} 0,36 → 0,73 → 0,81 (KTC rộng vì chỉ 47 phường).
+    Ở kịch bản chính, tọa độ giảm MAE 2,95 tr/\mii, OSM giảm thêm 1,11.\\[1.5mm]
+    \textbf{Bỏ mức giá khu vực khỏi v3:} kịch bản chính gần như không đổi (−0,0004 [−0,0045; +0,0031]), nhưng giảm 0,0145 khi chia ngẫu nhiên:
+    với đơn vị chưa có tin, tọa độ thay được mức giá khu vực.
+    \column{0.47\textwidth}
+    \textbf{Vì sao tọa độ thêm được khi tin đã có tên đường và phường?}
+    \begin{itemize}
+      \item Mô hình không có cột tên đường; vị trí chỉ vào qua mức giá khu vực. Ở kịch bản chính, mức giá đơn vị co hẳn về mức giá phường.
+      \item Tên của một đơn vị chưa có tin không cho biết đường nào gần đường nào.
+      \item Tọa độ có thứ tự trong không gian: cây quyết định chia theo x, y, nên đơn vị mới nhận mức giá của các đơn vị lân cận đã có trong dữ liệu học.
+    \end{itemize}
+    Giá trị của tọa độ, OSM phụ thuộc việc đã có dữ liệu giá xung quanh hay chưa.
+  \end{columns}
+  \chan{T2 mục 3.7.2, 3.7.4; T3 mục 3.3}{\ve{M7} \mucluc}
+\end{frame}
+
+\begin{frame}[label=C3]{C3. Mô hình nội tại L0 và giá trị Shapley}
+  \scriptsize
+  \textbf{L0:} LightGBM chỉ có 22 cột đặc trưng căn nhà (cột của v2, bỏ hai cờ vị trí đọc từ mô tả, không có mức giá khu vực): \RR{} 0,445.
+  Thêm mọi dạng vị trí: 0,835. Vì các dạng trùng thông tin, dạng nào vào trước nhận gần hết công; giá trị Shapley lấy trung bình qua mọi thứ tự.\\[1mm]
+  \textit{Ví dụ hai dạng:} mức giá đứng riêng +0,342, tọa độ +0,376, cả hai +0,375. Shapley: mức giá (0,342 − 0,001)/2 = 0,171; tọa độ (0,033 + 0,376)/2 = 0,204; tổng 0,375.
+  Với bốn dạng: 24 thứ tự, tính từ \RR{} của 16 tổ hợp (cấu hình rẻ 400 cây, tốc độ học 0,05).\\[1.5mm]
+  \centering
+  \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lllll@{}}
+    \toprule
+    Dạng vị trí & Đứng riêng (\DR{} so với L0) & Shapley, đơn vị chưa thấy & Shapley, phường chưa thấy & Kết luận \\
+    \midrule
+    Mức giá khu vực & +0,342 & +0,088 (23\%) & −0,004 (−1\%) & mất tác dụng khi phường chưa có tin \\
+    Tọa độ & +0,376 & +0,097 (25\%) & +0,127 (31\%) & dùng được ở cả hai \\
+    OSM & +0,380 & +0,105 (27\%) & +0,176 (43\%) & quan trọng nhất khi phường chưa có giá \\
+    Ảnh vệ tinh & +0,371 & +0,095 (25\%) & +0,112 (27\%) & dùng được ở cả hai \\
+    Cả bốn dạng & +0,385 & +0,385 & +0,411 & \\
+    \bottomrule
+  \end{tabular}\end{adjustbox}\\[1.5mm]
+  \raggedright
+  “Cả bốn dạng +0,385” (cấu hình rẻ) khác “0,445 → 0,835” (+0,390, cả năm dạng gồm hai cờ vị trí, tham số tuần 2): hai phép khác nhau.
+  Shapley là cách chia để mô tả, không phải đóng góp nhân quả.
+  \chan{TT4 mục 2.2.1, Bảng 3; T4 mục 4.1–4.2}{\ve{M5} \ve{M6} \mucluc}
+\end{frame}
+
+\begin{frame}[label=C4]{C4. Đường cong độ thưa}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.5\textwidth}
+    \textbf{Cách làm (4 bước).} (1) Xáo một lần 2.973 nhóm đơn vị; ở mức p chỉ giữ p\% nhóm đầu danh sách (mức 2\%: 60 nhóm), các mức lồng nhau.
+    (2) Trong mỗi fold, mọi thứ học từ giá chỉ dùng tin học thuộc nhóm được giữ; tọa độ, OSM, ảnh giữ cho mọi tin.
+    (3) Phần cần đoán giữ đủ 43.187 tin, nên hiệu số so theo cặp.
+    (4) So K1 = L0 + mức giá khu vực với K5 = K1 + tọa độ, OSM, ảnh, hai cờ vị trí; thêm văn bản (cấu hình v8, không vector câu) vào K1.\\[1mm]
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lllllll@{}}
+      \toprule
+      Mức & 100\% & 50\% & 25\% & 10\% & 5\% & 2\% \\
+      \midrule
+      L0 & 0,445 & 0,417 & 0,353 & 0,294 & 0,240 & 0,120 \\
+      K1 & 0,789 & 0,769 & 0,750 & 0,687 & 0,617 & 0,418 \\
+      K5 & 0,835 & 0,814 & 0,793 & 0,757 & 0,693 & 0,620 \\
+      K5 − K1 & +0,046 & +0,045 & +0,044 & +0,070 & +0,076 & +0,201 \\
+      Văn bản & +0,047 & – & +0,036 & +0,048 & +0,048 & +0,043 \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[0.5mm]
+    {\tiny KTC của K5 − K1 ở mức 2\%: [0,152; 0,248]. Hai seed rút khác: +0,180, +0,188 (2\%); +0,028, +0,035 (10\%, không bền).}
+    \column{0.47\textwidth}
+    \textbf{Phần tăng khi thưa đến từ đâu?} Chỉ dựa trên đo \textit{riêng từng dạng} so với L0, không phải tách K5 − K1 theo dạng.
+    Độ dốc (mức 2\% trừ 100\%): tọa độ +0,153 [+0,100; +0,212]; OSM +0,085 [+0,024; +0,143]; ảnh +0,042 [−0,064; +0,121] (chứa 0).
+    Cơ chế: ở mức 2\%, 19\% tin cần đoán ở phường không còn tin học nào, nên mức giá khu vực chỉ còn mức quận.\\[1mm]
+    \textbf{Văn bản bù được bao nhiêu:} ở mức 2\% bù 21\% [16; 28] phần của dữ liệu vị trí ngoài (19–44\% qua ba lần rút):
+    Ridge học “chữ → giá” từ tin học nên yếu đi khi ít tin (\RR{} riêng của điểm Ridge 0,73 → 0,35).\\[1mm]
+    \textbf{Tự đánh giá:} bỏ ngẫu nhiên khác thiếu dữ liệu thật (thường cả vùng cùng trống); ít tin cũng làm mô hình khó học tác động của diện tích, số tầng;
+    tham số chỉnh ở dữ liệu đầy đủ. Chiều đáng tin; độ lớn chỉ là ước lượng cho tình huống “ít tin rao, rải đều”.
+  \end{columns}
+  \chan{TT4 mục 2.2.2, Bảng 4; T4 Bảng 5–6, 17; results/w4/do\_abc/BAO\_CAO\_ABC.md mục C}{\ve{M7} \mucluc}
+\end{frame}
+
+\begin{frame}[label=C5]{C5. Ảnh vệ tinh (1/2): thêm gì khi đã có tọa độ và OSM}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.52\textwidth}
+    \textbf{Nguồn ảnh.} Esri bị loại vì điều khoản cấm tải, lưu và huấn luyện máy học. Dùng Sentinel-2 L2A 10 m: 20 cảnh 3–7/2025, trung vị bỏ mây;
+    cửa sổ 2,24 × 2,24 km quanh mỗi điểm lấy mẫu. Thử thêm bộ ảnh 0,6 m (chỉ dùng cục bộ).\\[1mm]
+    \textbf{Bảy phép trên nền v4} (tham số tuần 2):\\[0.5mm]
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lll@{}}
+      \toprule
+      Mã & Thêm vào v4 & \DR{} [KTC 95\%] \\
+      \midrule
+      M1 & 32 cột ResNet50, Sentinel-2 & −0,0010 [−0,0034; +0,0010] \\
+      D1 & 32 cột DINOv3, Sentinel-2 & −0,0022 [−0,0060; +0,0004] \\
+      E1 & 32 cột DINOv3, ảnh 0,6 m & −0,0026 [−0,0060; +0,0003] \\
+      D2 & DINOv3 thay ResNet50 & −0,0013 [−0,0035; +0,0008] \\
+      E2 & Ảnh 0,6 m thay Sentinel-2 & −0,0003 [−0,0023; +0,0017] \\
+      M2 & 19 cột chỉ số phổ & −0,0013 [−0,0037; +0,0006] \\
+      M3 & 4 cột địa hình & −0,0010 [−0,0027; +0,0006] \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[0.5mm]
+    Cả bảy đều chứa 0; cộng với v5 tuần 2 (cả 55 cột: −0,0011) là 8 phép.
+    \column{0.45\textwidth}
+    \textbf{Vì sao không huấn luyện lại bộ mã hóa theo giá?}
+    \begin{itemize}
+      \item Phần CV chỉ có 1.925 đơn vị định vị được, mọi tin của một đơn vị chung một vector: khoảng 1.900 mẫu cho mạng 25 triệu (ResNet50) hay 303 triệu tham số (DINOv3).
+      \item Dễ học thuộc giá từng đơn vị; phải huấn luyện riêng trong từng fold để không lộ giá.
+      \item Đặc trưng cấp đơn vị chỉ còn tranh phần sai số giữa các đơn vị (trần khoảng 0,036 ở v6, xem C7).
+    \end{itemize}
+    Phép quyết định cho DINOv3 và ảnh 0,6 m so với v6 không chạy, đúng điều kiện ghi trước (chỉ chạy nếu phép trên v4 dương).
+  \end{columns}
+  \chan{T2 mục 3.5.2; T3 Bảng 6–7, mục 3.5.1–3.5.2}{\ve{M6} \mucluc}
+\end{frame}
+
+\begin{frame}{C5. Ảnh vệ tinh (2/2): thông tin đã có trong tọa độ và OSM}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.5\textwidth}
+    \textbf{Cả 55 cột ảnh trên ba nền} (tham số tuần 2):\\[1mm]
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lll@{}}
+      \toprule
+      Mã & So sánh & \DR{} [KTC 95\%] \\
+      \midrule
+      v5 & v4 + ảnh so với v4 & −0,0011 [−0,0046; +0,0014] \\
+      M4 & v3 + ảnh so với v3 & +0,0035 [−0,0011; +0,0080] \\
+      M6 & v2 + ảnh so với v2 & \textbf{+0,0359} [+0,0264; +0,0460] \\
+      M5 & v2 + ảnh so với v3 & +0,0035 [−0,0014; +0,0082] \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1mm]
+    Trên nền v2, ảnh thêm ngang chính tọa độ (+0,032). \RR{} của v3 + ảnh và v2 + ảnh gần như bằng nhau (0,826726 và 0,826742):
+    khi đã có ảnh, tọa độ gần như không thêm gì. M5: chưa xác định được ảnh có tương đương tọa độ (KTC vượt biên ±0,005).
+    \column{0.47\textwidth}
+    \textbf{Vector ảnh không rỗng} (tương quan hạng Spearman với chỉ số phổ, qua 1.925 đơn vị):
+    \begin{itemize}
+      \item DINOv3 trên Sentinel-2, thành phần 1: ρ = −0,91 với tỉ lệ nước ô 3 km, +0,77 với NDVI ô 3 km.
+      \item ResNet50, thành phần 1: +0,68 với tỉ lệ xây dựng ô 1 km; thành phần 2: +0,85 với tỉ lệ nước ô 3 km.
+      \item Ảnh 0,6 m, thành phần 2: +0,75 đến +0,79 với tỉ lệ xây dựng ở ba cỡ ô.
+    \end{itemize}
+    → Ảnh mang thông tin nước, cây xanh, xây dựng quanh đơn vị; có ích khi mô hình chưa biết vị trí, nhưng đã có sẵn trong tọa độ và OSM.
+    Đổi bộ mã hóa hay độ phân giải không đổi kết luận.
+  \end{columns}
+  \chan{T3 Bảng 8, mục 3.5.2–3.5.3}{\ve{M6} \mucluc}
+\end{frame}
+
+\begin{frame}[label=C6]{C6. So với nghiên cứu gốc (Law và cộng sự, 2019)}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.5\textwidth}
+    \textbf{Nghiên cứu gốc:} 130.557 giao dịch ở London, gán về 40.470 con đường. Mỗi con đường một ảnh Street View và một ảnh trên không (khoảng 0,3 m);
+    CNN kiểu VGG huấn luyện theo giá. Mô hình so sánh không có tọa độ hay mức giá khu vực.
+    \begin{itemize}
+      \item Học chung (kết quả chính): \RR{} 80,74\% → 83,10–84,67\% (chia ngẫu nhiên); giữ riêng quận Southwark: 68,96\% → 72,81–76,51\%.
+      \item Hai bước (để diễn giải): mạng ảnh học phần dư của mô hình thuộc tính.
+    \end{itemize}
+    \textbf{Ba điểm khác của đề tài:} mô hình so sánh có tọa độ và mức giá khu vực; ảnh 10 m (và 0,6 m) thay ảnh 0,3 m và ảnh mặt đường;
+    chỉ khoảng 2.500 đơn vị định vị được nên giữ nguyên trọng số bộ mã hóa. Các khác biệt chưa được tách riêng để kiểm.
+    \column{0.47\textwidth}
+    \textbf{Học chung và hai bước} (OSM trên nền v3):\\[1mm]
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lrrl@{}}
+      \toprule
+      Kịch bản & Đưa thẳng & Hai bước & Chênh [KTC] \\
+      \midrule
+      Đơn vị chưa thấy & 0,8357 & 0,8286 & −0,0071 [−0,0113; −0,0030] \\
+      Ngẫu nhiên & 0,8784 & 0,8749 & −0,0036 [−0,0044; −0,0028] \\
+      Phường chưa thấy & 0,8080 & 0,7355 & −0,0725 [−0,1019; −0,0452] \\
+      Tin tương lai & 0,8738 & 0,8713 & −0,0025 [−0,0041; −0,0011] \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1mm]
+    Hai bước kém ở cả bốn kịch bản: ở bước hai, OSM chỉ thấy phần sai số mà không thấy đặc điểm căn nhà.
+  \end{columns}
+  \chan{T2 mục 3.5.3, 3.7.3, Bảng 12}{\ve{M2} \ve{M6} \mucluc}
+\end{frame}
+
+\begin{frame}[label=C7]{C7. Tách sai số còn lại thành phần giữa và phần trong đơn vị}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.52\textwidth}
+    Phần dư r\textsubscript{i} = y\textsubscript{i} − ŷ\textsubscript{i} (ngoài fold); N = 43.187 tin, J = 3.060 đơn vị; r̄\textsubscript{j} là phần dư trung bình của đơn vị j.
+    \begin{enumerate}
+      \item Tách đúng: Σ r\textsubscript{i}\textsuperscript{2} = G + T, G = Σ\textsubscript{j} n\textsubscript{j} r̄\textsubscript{j}\textsuperscript{2} (sai số chung của đơn vị), T = Σ (r\textsubscript{i} − r̄\textsubscript{j})\textsuperscript{2} (độ lệch quanh trung bình đơn vị).
+      \item Hiệu chỉnh nhiễu do đơn vị ít tin: s\textsuperscript{2} = T/(N − J); G* = G − J·s\textsuperscript{2}.
+      \item Chia cho N·Var(y): phần giữa + phần trong = 1 − \RR.
+    \end{enumerate}
+    v6: G = 1.011,5; T = 2.583,6; s\textsuperscript{2} = 0,0644; J·s\textsuperscript{2} = 197,0; phần giữa 0,036, phần trong 0,123, tổng 0,159.\\[1mm]
+    \textit{Ví dụ 2 đơn vị × 2 tin:} A có +0,3, +0,1 (r̄ = +0,2); B có −0,2, −0,4 (r̄ = −0,3). Σr\textsuperscript{2} = 0,30 = G 0,26 + T 0,04.\\[1mm]
+    Phần giữa là số điểm \RR{} tối đa một đặc trưng cấp đơn vị hoàn hảo thêm được (xấp xỉ, vì mô hình cây có thể tác động khác nhau lên các tin).
+    \column{0.45\textwidth}
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lrrr@{}}
+      \toprule
+      Bậc & Sai số còn lại & Giữa & Trong \\
+      \midrule
+      A\_P (tọa độ, OSM cấp phường) & 20,1\% & 6,6 & 13,5 \\
+      v4 (cấp đơn vị) & 16,4\% & 3,7 & 12,7 \\
+      v6 (+ tinh chỉnh) & 15,9\% & 3,6 & 12,3 \\
+      v7 (+ vector câu) & 15,3\% & 3,3 & 12,0 \\
+      \textbf{v8} (+ điểm Ridge) & \textbf{13,5\%} & \textbf{2,1} & \textbf{11,4} \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1mm]
+    {\tiny \% phương sai ln(giá/\mii); hai cột sau là điểm \%; phần CV, kịch bản chính.}\\[1mm]
+    Sau v8, phần trong đơn vị là 11,4 điểm, tức 84\% sai số còn lại.
+  \end{columns}
+  \chan{T3 mục 3.4; TT4 mục 2.3, Bảng 5}{\ve{M8} \mucluc}
+\end{frame}
+
+\begin{frame}[label=C8]{C8. Từ cấp phường lên cấp đơn vị, và mức giảm theo từng loại thông tin}
+  \scriptsize
+  Giữ nguyên v4, chỉ thay tọa độ và OSM của mọi tin bằng giá trị của cả phường (A\_P): \RR{} 0,836 → 0,799.
+  Đưa lên cấp đơn vị thêm \textbf{+0,037 [+0,028; +0,046]}, MdAPE −2,8 điểm; bằng 82\% giá trị của tọa độ + OSM.
+  \textbf{79\%} phần giảm nằm giữa các đơn vị. Phường chưa thấy: +0,128 [+0,058; +0,266]. Ước đoán ghi trước +0,025 đến +0,040: đúng.\\[1.5mm]
+  \centering
+  \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}llllp{0.23\textwidth}@{}}
+    \toprule
+    Thay đổi & Dữ liệu & Giảm phần giữa & Giảm phần trong & Kết luận \\
+    \midrule
+    Tọa độ, OSM: phường → đơn vị (A\_P → v4) & Đà Nẵng & −2,9 [−3,7; −2,2] & −0,8 [−0,9; −0,6] & 79\% giảm ở phần giữa \\
+    Vector câu (v6 → v7) & Đà Nẵng & −0,3 [−0,6; −0,1] & −0,3 [−0,4; −0,2] & chia đều \\
+    Điểm Ridge (v7 → v8) & Đà Nẵng & −1,2 [−1,6; −0,8] & −0,6 [−0,8; −0,4] & 66\% ở phần giữa \\
+    Điểm Ridge (h7 → h8s) & TP. HCM & −0,8 [−1,0; −0,7] & −3,3 [−3,5; −3,0] & 79\% ở phần trong \\
+    Văn bản (hn\_nen → hn\_7e) & Hà Nội & −2,2 [−2,9; −1,6] & −4,2 [−4,5; −3,8] & 66\% ở phần trong \\
+    Tọa độ thật so với xáo trong đơn vị & TP. HCM, bộ 2 & +0,2 [−0,1; +0,5] & −1,7 [−2,3; −1,2] & toàn bộ ở phần trong \\
+    + đặc trưng vi mô, so với xáo & TP. HCM, bộ 2 & −0,4 & −2,8 [−3,4; −2,2] & 88\% ở phần trong \\
+    \bottomrule
+  \end{tabular}\end{adjustbox}\\[1mm]
+  \raggedright{\tiny Điểm \% phương sai ln(giá/\mii), phần CV, kịch bản chính của từng bộ. Các bộ có phương sai và cách dựng đơn vị khác nhau: chỉ so chiều và tỉ lệ.}
+  \chan{T4 mục 4.5; TT4 Bảng 9; results/w4/do\_abc/BAO\_CAO\_ABC.md mục A}{\ve{M8} \mucluc}
+\end{frame}
+
+\begin{frame}[label=C9]{C9. Mặt tiền hay trong kiệt (Đà Nẵng, phép mô tả)}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.52\textwidth}
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lll@{}}
+      \toprule
+      Nhóm (mốc: mặt tiền cùng đơn vị) & Đất & Nhà \\
+      \midrule
+      Trong kiệt, mọi tin & −36,9\% [−40,1; −33,6] & −37,3\% [−39,5; −35,0] \\
+      Kiệt hẹp nhất (đất < 4,5 m; nhà < 3 m) & −45,2\% [−48,9; −41,2] & −44,1\% [−46,8; −41,1] \\
+      Kiệt từ 4,5 m & −30,1\% [−33,5; −26,4] & −31,7\% [−34,4; −28,9] \\
+      Không rõ vị trí & −12,5\% [−15,2; −9,8] & −15,4\% [−18,1; −12,6] \\
+      Số đơn vị / số tin & 206 / 8.589 & 238 / 8.970 \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1mm]
+    \textbf{Cách tính bằng lời:} hồi quy chỉ so các tin trong cùng một đơn vị, mỗi đơn vị một mức giá nền (fixed effects),
+    sau khi tính đến diện tích, chiều ngang, lô góc, sổ, tháng đăng (nhà thêm số tầng, phòng ngủ, loại nhà). Vị trí lấy từ lời người đăng tự ghi.
+    \column{0.45\textwidth}
+    \begin{itemize}\setlength{\itemsep}{1mm}
+      \item Gộp đất và nhà (375 đơn vị): kiệt dưới 3 m rẻ hơn kiệt từ 4,5 m thêm 22,4\% [18,9; 25,8]; vào sâu từ 50 m không rẻ hơn rõ (−1,3\% [−9,6; +7,6]).
+      \item Theo quận (Wald p = 0,002): từ −31,9\% (Liên Chiểu) đến −44,3\% (Hải Châu).
+      \item Khối vị trí giải thích 16,6\% (đất) và 22,0\% (nhà) phương sai trong đơn vị còn lại.
+      \item \textbf{Giới hạn:} 32,9\% tin không cho biết vị trí; bộ đọc vị trí đúng 86\% (mặt tiền), 72\% (trong kiệt), dưới ngưỡng 90\%.
+            Sai phân loại kéo mức chênh về 0; hiệu chỉnh đẩy lên khoảng −55\%. Với nhà, mức chênh còn lẫn giá trị công trình. Chưa đưa vào mô hình.
+    \end{itemize}
+  \end{columns}
+  \chan{TT4 Bảng 8, mục 2.4.2; T4 mục 5.7; số liệu: results/w4/do\_abc/BAO\_CAO\_ABC.md mục B}{\ve{M9} \mucluc}
+\end{frame}
+
+\begin{frame}[label=C10]{C10. Bộ tin rao thứ hai có tọa độ từng tin (TP. HCM)}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.55\textwidth}
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lllll@{}}
+      \toprule
+      Mô hình & \RR{} CV & MdAPE CV & \RR{} KT riêng & MdAPE KT riêng \\
+      \midrule
+      Tọa độ tâm đơn vị & 0,834 & 24,4\% & 0,849 & 24,0\% \\
+      Tọa độ thật, xáo trong đơn vị (mốc) & 0,845 & 24,3\% & 0,847 & 23,8\% \\
+      Tọa độ thật của từng tin & 0,860 & 23,3\% & 0,865 & 23,2\% \\
+      + đặc trưng vi mô từ bản đồ & 0,876 & 21,7\% & 0,879 & 21,7\% \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1mm]
+    8.553 tin phần CV, 1.920 tin tập kiểm tra riêng (505 đơn vị, giữ từ trước mọi mô hình, mở một lần). Không dùng ô khai báo “trong hẻm” của bộ dữ liệu.
+    \column{0.42\textwidth}
+    \textbf{Thiết kế:} đơn vị = đường có tên (không phải hẻm) gần nhất trong 300 m, ghép với phường. Mốc là cùng các tọa độ thật nhưng xáo giữa các tin trong cùng đơn vị:
+    hai bên cùng tập điểm, chỉ khác điểm nào gắn cho tin nào.
+    \begin{itemize}
+      \item Tọa độ thật hơn mốc: +0,015 [+0,009; +0,021] (CV), +0,018 [+0,008; +0,028] (KT riêng), toàn bộ ở phần trong đơn vị.
+      \item Vi mô (đường gần nhất là hẻm hay không, khoảng cách tới đường chính, đường lớn): thêm +0,014 [+0,007; +0,024] (KT riêng).
+      \item \textbf{Giới hạn:} đổi thiết kế ba lần sau khi thấy số (đều ghi nhật ký); khoảng một tháng dữ liệu; bộ nghèo cột hơn nên MdAPE chung cao.
+    \end{itemize}
+  \end{columns}
+  \chan{TT4 Bảng 7, mục 2.4.2; T4 Bảng 7, mục 4.5}{\ve{M9} \mucluc}
+\end{frame}
+
+\begin{frame}[label=C11]{C11. TP. HCM khi phường chưa thấy}
+  \small
+  \begin{columns}[T]
+    \column{0.45\textwidth}
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lrrr@{}}
+      \toprule
+      & Kịch bản chính & Phường chưa thấy & Mất \\
+      \midrule
+      TP. HCM h1 & 0,710 & 0,648 & 0,062 \\
+      TP. HCM h2 & 0,777 & 0,728 & 0,049 \\
+      Đà Nẵng v1 & 0,726 & 0,222 & 0,504 \\
+      Đà Nẵng v2 & 0,791 & 0,362 & 0,429 \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}
+    \column{0.52\textwidth}
+    \begin{itemize}\setlength{\itemsep}{2mm}
+      \item Mỗi quận của TP. HCM có khoảng 12 phường: bỏ một phường, mức giá cấp quận vẫn còn sát.
+      \item Đà Nẵng chỉ 47 phường, giá trong một quận chênh nhiều: mất 0,43–0,50 \RR.
+      \item → Dữ liệu vị trí ngoài quan trọng ở Đà Nẵng hơn ở TP. HCM; văn bản giúp ở cả hai nơi.
+    \end{itemize}
+  \end{columns}
+  \chan{T4 Bảng 19, mục 6.2}{\ve{M7} \mucluc}
+\end{frame}
+
+% ======================= D. MÔ HÌNH ==============================
+\begin{frame}[label=D1]{D1. Bậc thang v0–v8 (nhà đất Đà Nẵng, phần CV, kịch bản chính)}
+  \scriptsize
+  \centering
+  \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}llllrrl@{}}
+    \toprule
+    Bậc & Thành phần & \RR{} [KTC 95\%] & \DR{} so với bậc trước [KTC] & MdAPE & MAE & Kết luận \\
+    \midrule
+    v0 & Hồi quy tuyến tính: ln(diện tích), loại hình & 0,052 [0,036; 0,064] & – & 41,4\% & 52,05 & – \\
+    v1 & LightGBM: cột gốc, tháng đăng, mức giá khu vực & 0,726 [0,695; 0,751] & +0,674 [+0,645; +0,702] & 20,6\% & 30,64 & Giữ \\
+    v2 & + đặc trưng đọc từ mô tả, cờ, hướng nhà & 0,791 [0,766; 0,810] & +0,065 [+0,057; +0,075] & 17,2\% & 26,18 & Giữ \\
+    v3 & + tọa độ đơn vị & 0,823 [0,803; 0,840] & +0,032 [+0,026; +0,040] & 14,9\% & 23,22 & Giữ \\
+    v4 & + 53 cột OSM & 0,836 [0,817; 0,852] & +0,0124 [+0,0076; +0,0173] & 14,0\% & 22,12 & Giữ \\
+    v5 & + 55 cột ảnh Sentinel-2 & 0,835 [0,815; 0,851] & −0,0011 [−0,0046; +0,0014] & 13,9\% & 22,16 & Bỏ \\
+    v6 & v4 + tinh chỉnh tham số & 0,841 [0,822; 0,857] & +0,0053 [+0,0034; +0,0074] (so v4) & 13,4\% & 21,50 & Giữ \\
+    v7 & + 32 cột vector câu & 0,847 & +0,0059 [+0,0036; +0,0089] & 13,45\% & 21,24 & Giữ \\
+    \textbf{v8} & + điểm Ridge trên TF-IDF, 15 cột ghi trước & \textbf{0,865} & \textbf{+0,0179 [+0,0134; +0,0233]} & \textbf{12,84\%} & \textbf{19,83} & \textbf{Mô hình cuối} \\
+    \bottomrule
+  \end{tabular}\end{adjustbox}\\[1.5mm]
+  \raggedright
+  MAE: triệu đồng/\mii; giá/\mii{} rao ở phần CV có trung vị 86,0, trung bình 108,2. \RR{} của v7, v8 không có KTC riêng trong kết quả đã lưu (chỉ có KTC của hiệu).
+  Tập kiểm tra cuối: xem E1.
+  \chan{T3 Bảng 5; TT4 Bảng 6; T4 Bảng 25, 27}{\ve{M10} \mucluc}
+\end{frame}
+
+\begin{frame}[label=D2]{D2. Đóng góp của từng nhóm đặc trưng và SHAP}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.5\textwidth}
+    \textbf{Bỏ từng nhóm (phép mô tả, không đổi mô hình):}
+    \begin{itemize}
+      \item Đặc trưng căn nhà (v2): bỏ cờ từ mô tả −0,026; độ rộng đường −0,025; tháng đăng −0,015; số tầng −0,010; mặt tiền −0,006. Số phòng, hướng nhà gần như không đóng góp.
+      \item OSM (bỏ từng nhóm khỏi v4): tiện ích −0,0060 [−0,0104; −0,0023]; đường −0,0049 [−0,0074; −0,0026]; khoảng cách −0,0026 [−0,0055; −0,0001].
+            Thêm riêng từng nhóm vào v3 thì không nhóm nào khác 0, dù cả 53 cột cùng lúc thêm 0,012.
+      \item Mức giá khu vực: bỏ khỏi v3 ở kịch bản chính −0,0004 (không đổi), nhưng −0,0145 khi chia ngẫu nhiên.
+    \end{itemize}
+    \column{0.47\textwidth}
+    \textbf{SHAP} (trung bình |SHAP| trên tin kiểm tra):
+    \begin{itemize}
+      \item v6: mức giá phường 0,145 và khoảng cách tới trung tâm 0,139, gần gấp đôi đặc trưng thứ ba; trong đặc trưng căn nhà: độ rộng đường, số tầng, diện tích, cờ trong kiệt.
+      \item Mức giá đơn vị đứng thứ 3 theo gain nhưng thứ 14 theo SHAP (0,025): ở kịch bản chính đơn vị cần đoán không có tin học.
+      \item v8: điểm Ridge áp đảo (0,273, gần gấp bốn đặc trưng thứ hai); thứ hai là tháng đăng (tăng đều từ khoảng −0,2 ở 6/2025 lên +0,1 ở 3/2026: giá rao tăng trong mẫu).
+    \end{itemize}
+  \end{columns}
+  \chan{T2 mục 3.7.4; T4 mục 5.4.3}{\ve{M10} \mucluc}
+\end{frame}
+
+\begin{frame}[label=D3]{D3. v7: vector câu của mô tả}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.5\textwidth}
+    \begin{enumerate}
+      \item \textbf{Che nhãn:} mọi con số, đơn vị tiền, diện tích và số viết bằng chữ quanh đơn vị được thay bằng ký hiệu. Qua 4 cổng kiểm;
+            cổng thứ ba tìm ra một chỗ lộ thật (“sáu mươi ba mét”), luật được mở rộng và chạy lại còn 0. Đọc lại 50 + 10 tin đã che: không tin nào lộ.
+      \item \textbf{Nhúng:} \texttt{vietnamese-embedding} (PhoBERT-base), vector 768 chiều; 6,5\% tin dài hơn 256 token bị cắt (ngưỡng ghi trước 20\%).
+      \item \textbf{Nén:} PCA 32 thành phần (giữ 64,1–64,2\% phương sai), khớp trong từng fold chỉ trên tin học.
+    \end{enumerate}
+    \textbf{Tín hiệu ở chữ, không ở con số:} trên 5.000 tin, vector chưa che / đã che đoán ln(giá/\mii) với \RR{} 0,518 / 0,511,
+    trong khi khả năng đoán ln(diện tích) giảm 0,446 → 0,350.
+    \column{0.47\textwidth}
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}llll@{}}
+      \toprule
+      Phép & \RR{} nền → mới & \DR{} [KTC] & Kết luận \\
+      \midrule
+      v6 + 32 PCA & 0,8410 → 0,8469 & +0,0059 [+0,0036; +0,0089] & giữ: v7 \\
+      v2 + 32 PCA & 0,7908 → 0,8041 & +0,0133 [+0,0100; +0,0170] & có đóng góp \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1.5mm]
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}llll@{}}
+      \toprule
+      Thành phần & v6 & v7 & v7 − v6 \\
+      \midrule
+      Giữa đơn vị & 0,0360 & 0,0328 & −0,0032 [−0,0060; −0,0012] \\
+      Trong đơn vị & 0,1230 & 0,1203 & −0,0027 [−0,0038; −0,0016] \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1mm]
+    Lần đầu một đặc trưng giảm được phần sai số trong đơn vị (54\% giữa / 46\% trong). Nhưng MdAPE nhích 13,38\% → 13,45\%: v7 chủ yếu sửa tin sai lớn.
+  \end{columns}
+  \chan{T4 mục 5.2, Bảng 9–10, Phụ lục A}{\ve{M11} \mucluc}
+\end{frame}
+
+\begin{frame}[label=D3b]{D3b. Vector câu + Ridge so với TF-IDF + Ridge}
+  \framesubtitle{phân tích sau khi mở tập kiểm tra cuối, không đổi mô hình}
+  \small
+  \centering
+  \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}llr@{}}
+    \toprule
+    Thị trường (phần CV) & Phép & \DR{} [KTC 95\%] \\
+    \midrule
+    Đà Nẵng & T04: Ridge trên vector câu 768 chiều, thêm vào v7 & +0,0047 [+0,0025; +0,0070] \\
+    Đà Nẵng & v8: TF-IDF + Ridge, thêm vào v7 & \textbf{+0,0179} [+0,013; +0,023] \\
+    \midrule
+    Hà Nội & Vector câu đứng riêng & +0,025 \\
+    Hà Nội & Vector câu thêm sau TF-IDF + Ridge & +0,005 \\
+    \bottomrule
+  \end{tabular}\end{adjustbox}\\[4mm]
+  \raggedright
+  \textbf{TF-IDF chứa gần hết thông tin của vector câu, chiều ngược lại thì không.}\\[2mm]
+  \footnotesize v7 đã có 32 thành phần PCA của vector câu (D3), nên hai dòng Đà Nẵng cùng đo phần thêm trên nền đó.
+  \chan{experiments/khai\_pha/BAO\_CAO\_KHAI\_PHA.md (T04); T4 Bảng 25 (v8); results\_summary.md mục Hà Nội (hn\_pca)}{\ve{M11} \mucluc}
+\end{frame}
+
+\begin{frame}[label=D4]{D4. v8: đọc toàn bộ từ vựng bằng TF-IDF và Ridge}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.5\textwidth}
+    \textbf{Vì sao:} từng cụm từ riêng lẻ tương quan rất yếu với phần dư của v7 (mọi |ρ| ≤ 0,045); câu hỏi là dùng toàn bộ từ vựng có giám sát theo giá.
+    \begin{enumerate}
+      \item Mô tả đã che → TF-IDF: cụm 1–3 âm tiết, có ở ít nhất 20 tin và không quá nửa số tin, tối đa 50.000 cụm.
+      \item Ridge (alpha 3) học ln(giá/\mii) trên tin học của fold; tin học nhận điểm từ 5 fold trong lồng nhau, nên không tin nào được chấm bởi mô hình đã học giá của chính nó.
+      \item Thêm 1 cột điểm Ridge + 15 cột ghi trước (13 cờ cụm từ: hẻm xe hơi, nở hậu, lô góc, sổ riêng…; 2 số đo: độ sâu lô, diện tích sàn) vào v7; giữ 32 cột vector câu.
+    \end{enumerate}
+    Ước đoán ghi trước: +0,002 đến +0,006. Kết quả gấp ba.
+    \column{0.47\textwidth}
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lll@{}}
+      \toprule
+      Phép & \RR{} & \DR{} so với v7 [KTC] \\
+      \midrule
+      7e (= v8) & 0,8648 & +0,0179 [+0,0134; +0,0233] \\
+      Chỉ điểm Ridge & 0,8642 & +0,0173 [+0,0130; +0,0225] \\
+      Chỉ 15 cột ghi trước & 0,8474 & +0,0005 [−0,0004; +0,0014] \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1.5mm]
+    v8 so với v7: MdAPE −0,61 điểm, MAE −1,41 tr/\mii, tỉ lệ tin sai < 20\% +2,24 điểm; nhóm giá cao bớt bị đoán thấp (−4,3\% còn −3,1\%).
+    Riêng điểm Ridge đoán ln(giá/\mii) với \RR{} ngoài fold 0,735, ít nhạy với alpha (0,736 với alpha 1; 0,707 với alpha 10).
+  \end{columns}
+  \chan{TT4 mục 2.4.1, Bảng 6; T4 mục 5.4.1, Bảng 2, 12}{\ve{M11} \mucluc}
+\end{frame}
+
+\begin{frame}[label=D5]{D5. Bộ kiểm rò rỉ (bốn thị trường)}
+  \tiny
+  \centering
+  \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}L{0.13\textwidth}L{0.22\textwidth}L{0.19\textwidth}L{0.17\textwidth}L{0.2\textwidth}@{}}
+    \toprule
+    Phép kiểm & Đà Nẵng (v7 → v8) & TP. HCM (h8s) & Hà Nội (hn\_7e) & Chung cư (c3\_7e) \\
+    \midrule
+    Mức tăng \DR & +0,0179 [+0,0134; +0,0233] & +0,0410 [+0,0373; +0,0450] & +0,0634 [+0,0532; +0,0764] & +0,0737 [+0,0125; +0,1701] \\
+    Quét từ vựng & Không cụm nào chứa tỷ, triệu, nghìn; 2.339 cụm bị đánh dấu (4,1\% tổng |hệ số|); bỏ hết, học lại: còn +0,0172 & Không còn cụm số liền đơn vị giá & Không có cụm số liền đơn vị giá & Không có cụm giá; cụm mạnh nhất là tên dự án \\
+    Tin gần trùng & 289 tin, 1,3\% phần giảm; còn +0,0178 & 1.920 tin, 0,8\%; còn +0,0410 & 261 tin, 0\% & 0 tin \\
+    Tin mẫu & 6 tin, 0,1\% & – & 53 tin, 0\% & 0 tin \\
+    Tiếng lóng chỉ giá & khoảng 130 lần (“tỏi”, “củ”, “k”); không bỏ & 906 tin (0,35\%); bỏ khỏi từ vựng & 306 tin (0,13\%); bỏ & bỏ như TP. HCM \\
+    Phép thử giả (placebo), cần |\DR| ≤ 0,002 & +0,0004 [−0,0001; +0,0010], đạt & −0,0002, đạt & +0,0000, đạt & −0,0033 [−0,0354; +0,0258], \textbf{không đạt} \\
+    Kết luận & Giữ (v8) & Giữ (h8s) & Giữ & Không giữ \\
+    \bottomrule
+  \end{tabular}\end{adjustbox}\\[1.5mm]
+  \raggedright\scriptsize
+  Đà Nẵng thêm: mức tăng cùng chiều ở 5 cách chia (+0,0159 đến +0,0203); kiểm toán mã riêng (chỉ đọc mã và log) xác nhận từ vựng và Ridge chỉ khớp trên tin học,
+  văn bản là bản đã che, 15 cột ghi trước không dùng giá, không chỗ nào đọc tập kiểm tra cuối.
+  Ở TP. HCM, bộ kiểm bắt được tiếng lóng giá (“tỏi” 636 lần) lọt qua bước che số. Bộ kiểm chỉ loại được các kiểu rò rỉ đã nêu.
+  \chan{T4 Bảng 14, mục 5.4.2, 6.2; TT4 mục 2.4.1}{\ve{M11} \mucluc}
+\end{frame}
+
+\begin{frame}[label=D6]{D6. Văn bản giúp ở đâu}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.5\textwidth}
+    \textbf{Cụm nặng nhất} (khớp Ridge một lần trên toàn phần CV để đọc hệ số):
+    tăng giá: biển, Hoàng Sa, Hồ Nghinh, Nguyễn Văn Linh, Phạm Văn Đồng, Hải Châu, Sơn Trà; tầng, mặt tiền, góc, kinh doanh, khách sạn.
+    Giảm giá: Hòa Vang, Hòa Tiến, Hòa Bắc, thôn, xã, quốc lộ, khu công nghiệp; vườn, kiệt, trọ, đất ở. Không cụm nặng nào chứa chữ số hay đơn vị giá.\\[1.5mm]
+    \textbf{Có phải chỉ là mức giá theo tên đường?}\\[0.5mm]
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lrl@{}}
+      \toprule
+      Phép & n tin & \DR{} [KTC] \\
+      \midrule
+      v8 − v7, tên đường đã có ở tin học & 32.112 & +0,0210 [+0,0156; +0,0282] \\
+      v8 − v7, tên đường chưa xuất hiện & 11.075 & +0,0076 [+0,0041; +0,0119] \\
+      v7 + mức giá theo tên đường & 43.187 & +0,0012 [−0,0002; +0,0027] \\
+      v8 + mức giá theo tên đường & 43.187 & +0,0005 [−0,0001; +0,0012] \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[0.5mm]
+    Cột mức giá theo tên đường chỉ lấy lại khoảng 7\% mức tăng của điểm Ridge.
+    \column{0.47\textwidth}
+    \textbf{Ở kịch bản nào:}\\[0.5mm]
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lll@{}}
+      \toprule
+      & Đơn vị chưa thấy & Chia ngẫu nhiên \\
+      \midrule
+      \RR{} v7 → v8 & 0,8469 → 0,8648 & 0,8875 → 0,8972 \\
+      \DR & +0,0179 & +0,0097 [+0,0080; +0,0116] \\
+      Δ phần giữa & −0,0119 & −0,0014 \\
+      Δ phần trong & −0,0060 & −0,0083 \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1mm]
+    Khi đơn vị đã thấy, phần giảm giữa các đơn vị gần như biến mất; 86\% phần giảm nằm trong đơn vị.
+    → Văn bản vừa bù thông tin vị trí khi đơn vị chưa có giá, vừa mô tả khác biệt giữa các căn.
+    Giả thuyết bằng số (ngưỡng ghi trước +0,009) bị bác sát ngưỡng; vai trò “bù vị trí” mới suy ra gián tiếp.
+  \end{columns}
+  \chan{TT4 mục 2.4.1; T4 mục 5.4.3, Bảng 15–16}{\ve{M11} \mucluc}
+\end{frame}
+
+\begin{frame}[label=D7]{D7. Các phép tinh chỉnh trên dữ liệu đang có}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.55\textwidth}
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lll@{}}
+      \toprule
+      Phép quyết định & \DR{} [KTC 95\%] & Kết luận \\
+      \midrule
+      \multicolumn{3}{@{}l}{\textit{Tuần 3, nền v6}}\\
+      XGBoost thay LightGBM (40 cấu hình) & −0,0014 [−0,0028; −0,0002] & kém v6 \\
+      OSM ở 4 bán kính (+39 cột) & −0,0001 [−0,0021; +0,0018] & không khác \\
+      \midrule
+      \multicolumn{3}{@{}l}{\textit{Tuần 4, nền v7 (\RR{} 0,8469)}}\\
+      7a: sửa định nghĩa OSM, gộp hướng nhà & −0,0007 [−0,0016; +0,0001] & không giữ \\
+      7b: lọc bớt đặc trưng & −0,0029 [−0,0061; −0,0010] & làm kém \\
+      7c: ghép LightGBM, XGBoost, Ridge & +0,0001 [−0,0007; +0,0007] & không giữ \\
+      7d: giá 10 đơn vị lân cận & +0,0008 [−0,0016; +0,0035] & không giữ \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}
+    \column{0.42\textwidth}
+    \begin{itemize}\setlength{\itemsep}{1mm}
+      \item XGBoost chỉ hơn LightGBM ở 2/40 cặp cấu hình tương ứng; trung vị hiệu −0,0015.
+      \item Định nghĩa OSM cũ sai thật: ở An Thượng, nhóm “chợ/siêu thị” đếm 56–57 đối tượng, gần như toàn cửa hàng tiện lợi; định nghĩa mới: 0 chợ, 2–3 siêu thị.
+            Sửa đúng nghĩa vẫn không thêm gì vào dự báo.
+      \item Định vị: 6.185 tin phần CV (14,3\%) chỉ biết phường; v7 sai hơn ở nhóm này (MdAPE 17,2\% so với 12,9\%, hiệu +4,3 điểm). Cứu được ước khoảng 1.884 tin, lợi tối đa khoảng 0,2 điểm MdAPE (ước thô).
+    \end{itemize}
+  \end{columns}
+  \chan{T3 mục 3.6–3.7; T4 mục 5.3, Bảng 11}{\ve{M12} \mucluc}
+\end{frame}
+
+\begin{frame}[label=D8]{D8. Khai phá rộng 50 ý}
+  \small
+  \begin{itemize}\setlength{\itemsep}{2mm}
+    \item \textbf{50 ý, bốn nhóm:} văn bản; đặc trưng từ cột có sẵn; mô hình; mẫu học. Chạy trên nền v7, song song với v8.
+    \item \textbf{Ba bước:} (1) chạy nhanh cấu hình rẻ (400 cây, tốc độ học 0,05): 41 ý chạy được; (2) luật lọc ghi trước (\DR{} ≥ +0,001 và dương ở ít nhất 3/5 fold): còn 10;
+          (3) chạy đủ quy trình chuẩn, KTC nới theo Holm–Bonferroni; ý đề xuất phải dương ở cả 4 lần chia dự phòng: còn 3.
+    \item \textbf{Hiệu chuẩn:} cấu hình rẻ cho phép v6 → v7 đã biết +0,0052, đúng khoảng.
+    \item \textbf{Kết quả:} cả 3 ý qua đều đọc văn bản qua TF-IDF (trên v7: +0,008 đến +0,012). Gộp vào v8 thành v9: +0,0028 [+0,0014; +0,0043], dưới ngưỡng 0,005: không giữ.
+    \item \textbf{Giới hạn:} lọc và xác nhận cùng dùng phần CV, nên ý thắng có xu hướng trông tốt hơn thực tế; điểm yếu này chỉ làm đẹp kết luận dương, còn kết luận ở đây là âm.
+  \end{itemize}
+  \chan{TT4 mục 2.4.3; T4 mục 5.5, Phụ lục D; experiments/khai\_pha/BAO\_CAO\_KHAI\_PHA.md}{\ve{M12} \mucluc}
+\end{frame}
+
+\begin{frame}[label=D9]{D9. Phân tích lỗi}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.45\textwidth}
+    \textbf{v6 theo nhóm} (phần CV, kịch bản chính):\\[0.5mm]
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lrrr@{}}
+      \toprule
+      Nhóm & Số tin & \RR & MdAPE \\
+      \midrule
+      Nhà, biệt thự/liền kề & 18.476 & 0,784 & 13,2\% \\
+      Đất & 23.881 & 0,858 & 13,3\% \\
+      Shophouse & 830 & 0,485 & 23,1\% \\
+      Tin định vị được & 37.002 & 0,834 & 12,9\% \\
+      Tin chỉ biết phường & 6.185 & 0,842 & 17,7\% \\
+      Huyện Hòa Vang & 1.499 & 0,674 & 20,5\% \\
+      Tin đăng lại từ 11 lần & 433 & 0,898 & 10,3\% \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[0.5mm]
+    {\tiny \RR{} trong nhóm tính với trung bình riêng của nhóm.}
+    \column{0.52\textwidth}
+    \begin{itemize}\setlength{\itemsep}{1mm}
+      \item \textbf{Shophouse} phần lớn là tin dự án, giá ghi là giá cọc hoặc giá “chỉ từ” (9/10 tin sai nhất).
+      \item \textbf{30 tin sai nhất:} 18 lỗi nhập giá hoặc diện tích (lệch 10–200 lần), 5 loại chưa có đặc trưng (đất nông nghiệp, khách sạn lớn), 2 tin nhiều lô, 1 tin dự án, 1 gắn sai vị trí, 3 không rõ.
+      \item \textbf{Theo mức giá:} chia theo giá rao sẽ thấy “hồi quy về trung bình” do cách chia; chia theo giá dự đoán thì MdPE của 10 nhóm chỉ −5,1\% đến +1,4\% (v6).
+            v8 thu hẹp còn +0,2\% đến −3,1\%.
+      \item \textbf{Không gian:} Moran's I của sai số theo đơn vị 0,010 (p = 0,27): sai số không thành cụm; lệch nhỏ ở vài phường (Mân Thái, Thọ Quang khoảng −6\%).
+    \end{itemize}
+  \end{columns}
+  \chan{T2 mục 3.7.5, Bảng 13; T3 mục 3.9; T4 mục 7.3}{\mucluc}
+\end{frame}
+
+% ======================= E. ĐỨNG VỮNG ============================
+\begin{frame}[label=E1]{E1. Phần CV và tập kiểm tra cuối (chấm một lần)}
+  \tiny
+  \centering
+  \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}llrllll@{}}
+    \toprule
+    Khu vực & Mô hình & n CV / tập KT & \RR{} CV & \RR{} tập KT [KTC] & MdAPE CV & MdAPE tập KT [KTC] \\
+    \midrule
+    Đà Nẵng nhà đất & v1 & 43.187 / 8.324 & 0,7260 & 0,7563 [0,7224; 0,7849] & 20,59\% & 19,65\% [18,36; 20,77] \\
+    & v3 & & 0,8232 & 0,8564 [0,8322; 0,8755] & 14,90\% & 13,24\% [12,40; 14,12] \\
+    & v6 & & 0,8410 & 0,8725 [0,8534; 0,8878] & 13,38\% & 11,89\% [11,15; 12,61] \\
+    & v7 & & 0,8469 & 0,8799 [0,8631; 0,8938] & 13,45\% & 11,67\% [10,95; 12,50] \\
+    & \textbf{v8} & & 0,8648 & \textbf{0,8984 [0,8846; 0,9094]} & 12,84\% & \textbf{11,17\% [10,63; 11,76]} \\
+    & v8 − v7 & & +0,0179 & +0,0185 [+0,0134; +0,0241] & −0,61 & −0,51 [−0,96; −0,07] \\
+    \midrule
+    Chung cư & mốc trung bình & 7.848 / 1.585 & −0,0190 & −0,0027 [−0,3330; −0,0001] & 20,66\% & 28,85\% [20,63; 40,24] \\
+    & \textbf{c3} & & 0,1982 & \textbf{0,5056 [−0,0422; 0,6681]} & 18,59\% & \textbf{19,14\% [14,95; 27,95]} \\
+    & c3\_7e (mô tả) & & 0,2719 & 0,5936 [0,2045; 0,7067] & 17,81\% & 16,92\% [13,26; 23,90] \\
+    \midrule
+    TP. HCM & h7 & 256.354 / 50.213 & 0,8004 & 0,8056 [0,7903; 0,8205] & 16,54\% & 16,62\% [16,01; 17,25] \\
+    & \textbf{h8s} & & 0,8414 & \textbf{0,8486 [0,8372; 0,8590]} & 15,04\% & \textbf{14,88\% [14,42; 15,33]} \\
+    & h8s − h7 & & +0,0410 & +0,0429 [+0,0378; +0,0485] & −1,50 & −1,74 [−2,03; −1,47] \\
+    \midrule
+    Hà Nội & hn\_nen & 227.281 / 41.458 & 0,7508 & 0,7661 [0,7389; 0,7900] & 17,72\% & 17,55\% [17,12; 18,07] \\
+    & \textbf{hn\_7e} & & 0,8142 & \textbf{0,8283 [0,8083; 0,8459]} & 14,82\% & \textbf{14,52\% [14,21; 14,85]} \\
+    & hn\_7e − hn\_nen & & +0,0634 & +0,0622 [+0,0536; +0,0721] & −2,90 & −3,03 [−3,37; −2,72] \\
+    \bottomrule
+  \end{tabular}\end{adjustbox}\\[1mm]
+  \raggedright\scriptsize Bậc cuối in đậm. Hàng hiệu: MdAPE tính bằng điểm \%. Tập kiểm tra cuối riêng của căn hộ V: xem E8.
+  \chan{T4 Bảng 25, mục 7.2}{\ve{M10} \ve{M13} \mucluc}
+\end{frame}
+
+\begin{frame}[label=E2]{E2. Vì sao Đà Nẵng trên tập kiểm tra cuối cao hơn phần CV; các số xấu}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.55\textwidth}
+    \textbf{\RR{} tập kiểm tra cuối cao hơn khoảng 0,03 ở mọi bậc.} Kiểm lần lượt:
+    \begin{itemize}
+      \item Không do tách sai: ở cả ba thành phố, không tin nào của tập kiểm tra cuối có đơn vị nằm trong phần CV.
+      \item Không do phương sai: Var(y) tập kiểm tra cuối 0,456, còn thấp hơn phần CV 0,524 (kéo \RR{} xuống). Chênh nằm ở sai số: MSE của v8 0,046 so với 0,071.
+      \item Khoảng 1/5 do cách chọn: tập kiểm tra cuối không có nhóm đơn vị nào trên 300 tin, chỉ 4,4\% tin ở nhóm 101–300 (phần CV: 20,8\% và 7,8\%); nhóm lớn khó đoán hơn.
+            Gần như không có shophouse (9 tin so với 830), nhưng yếu tố này giải thích rất ít.
+      \item Bỏ 82 tin gần trùng: \RR{} v8 0,8984 → 0,8978. Phần còn lại hợp với việc mô hình học trên toàn phần CV (nhiều hơn mỗi fold 25\%) cộng biến động mẫu.
+    \end{itemize}
+    → Báo theo khoảng: \RR{} 0,865–0,898, MdAPE 11–13\%.
+    \column{0.42\textwidth}
+    \textbf{Tỉ lệ sai số nằm giữa các đơn vị:}\\[0.5mm]
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}llrl@{}}
+      \toprule
+      Khu vực & Mô hình & CV & Tập KT [KTC] \\
+      \midrule
+      Đà Nẵng & v6 & 22,7\% & 35,3\% [29,9; 41,7] \\
+      & v7 & 21,4\% & 32,7\% [27,7; 38,3] \\
+      & v8 & 15,5\% & 24,1\% [19,8; 29,1] \\
+      Chung cư & c3 & 56,7\% & 60,0\% [39,1; 76,6] \\
+      TP. HCM & h8s & 10,4\% & 13,5\% [11,7; 15,3] \\
+      Hà Nội & hn\_7e & 12,9\% & 12,6\% [10,3; 15,0] \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1mm]
+    \textbf{Số xấu:} phần giữa các đơn vị ở Đà Nẵng tăng trên tập kiểm tra cuối (v8: 24,1\% so với 15,5\%); MdPE của v8 dương (+0,6\%), khác dấu với phần CV.
+    Chung cư: \RR{} 0,51 với KTC [−0,04; 0,67]: không kết luận được; MdAPE ổn định quanh 19\%.
+  \end{columns}
+  \chan{T4 mục 7.2, Bảng 26}{\ve{M13} \mucluc}
+\end{frame}
+
+\begin{frame}[label=E3]{E3. Sai số trên thang giá gốc (triệu đồng/\mii)}
+  \tiny
+  \begin{columns}[T]
+    \column{0.52\textwidth}
+    \textbf{\scriptsize Phần CV}\\[0.5mm]
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lrrrrrrr@{}}
+      \toprule
+      Mô hình & MAE & MdAE & RMSE & MdAPE & MdPE & < 10\% & < 20\% \\
+      \midrule
+      ĐN v6 & 21,50 & 10,80 & 43,68 & 13,38\% & −0,63\% & 39,4\% & 66,0\% \\
+      ĐN v7 & 21,24 & 10,83 & 42,91 & 13,45\% & −0,37\% & 39,1\% & 66,2\% \\
+      \textbf{ĐN v8} & 19,83 & 10,36 & 40,11 & 12,84\% & −0,33\% & 40,7\% & 68,5\% \\
+      HCM h2p & 38,73 & 19,91 & 74,81 & 16,80\% & −1,36\% & 32,0\% & 57,0\% \\
+      HCM h7 & 37,60 & 19,62 & 72,58 & 16,54\% & −1,21\% & 32,4\% & 57,8\% \\
+      \textbf{HCM h8s} & 33,78 & 17,59 & 66,15 & 15,04\% & −0,56\% & 35,4\% & 61,9\% \\
+      HN hn\_nen & 63,14 & 39,39 & 100,54 & 17,72\% & +0,64\% & 30,2\% & 55,1\% \\
+      \textbf{HN hn\_7e} & 52,05 & 32,72 & 83,47 & 14,82\% & +0,33\% & 35,6\% & 62,9\% \\
+      \textbf{Chung cư c3} & 20,77 & 12,25 & 36,47 & 18,59\% & −1,67\% & 29,4\% & 53,0\% \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}
+    \column{0.45\textwidth}
+    \textbf{\scriptsize Tập kiểm tra cuối (bậc cuối)}\\[0.5mm]
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lrrrrrr@{}}
+      \toprule
+      Mô hình & MAE & MdAE & RMSE & MdAPE & < 10\% & < 20\% \\
+      \midrule
+      ĐN v8 & 16,45 & 8,93 & 28,74 & 11,17\% & 45,9\% & 74,0\% \\
+      HCM h8s & 34,30 & 17,46 & 69,79 & 14,88\% & 35,7\% & 62,3\% \\
+      HN hn\_7e & 54,17 & 33,43 & 88,29 & 14,52\% & 35,9\% & 63,8\% \\
+      Chung cư c3 & 19,00 & 13,35 & 33,67 & 19,14\% & 30,0\% & 52,0\% \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1.5mm]
+    \scriptsize
+    \textbf{Theo mức giá dự đoán} (10 nhóm): Đà Nẵng bị đoán thấp ở nhóm giá cao: MdPE +1,4\% → −5,1\% (v6), +1,3\% → −4,3\% (v7), v8 thu hẹp còn +0,2\% → −3,1\%.
+    TP. HCM lệch ít và đều hơn. Chung cư bị đoán quá cao mạnh ở hai nhóm cao nhất (+20,7\%, +34,5\%).\\[1mm]
+    v7 chỉ giảm sai số lớn (MAE, RMSE); v8 cải thiện cả tin điển hình (MdAE −0,47 [−0,64; −0,29]).
+  \end{columns}
+  \chan{T4 Bảng 27, mục 7.3, Hình 14; log\_cham (tập kiểm tra cuối)}{\ve{M13} \mucluc}
+\end{frame}
+
+\begin{frame}[label=E4]{E4. Khoảng dự đoán 90\% và 80\%}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.55\textwidth}
+    \tiny
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lllrlr@{}}
+      \toprule
+      Mô hình & Cách & Mức & Phủ CV & Phủ tập KT [KTC] & Rộng CV / tập KT \\
+      \midrule
+      v6 & T0 & 90\% & 83,7\% & 87,0\% [84,5; 88,9] & 67,7 / 67,6 \\
+      v6 & U0 & 90\% & 90,9\% & 92,3\% [90,5; 93,7] & 92,8 / 90,0 \\
+      \textbf{v8} & T0 & 90\% & 85,5\% & 89,0\% [87,3; 90,3] & 65,8 / \textbf{65,3} \\
+      \textbf{v8} & U0 & 90\% & 90,7\% & 93,2\% [91,8; 94,2] & 82,7 / \textbf{80,7} \\
+      v8 & T0 & 80\% & 73,0\% & 78,3\% [76,2; 80,1] & 45,6 / 45,6 \\
+      v8 & U0 & 80\% & 81,4\% & 84,7\% [82,8; 86,2] & 57,9 / 56,3 \\
+      HCM h8s & ngoài fold & 90\% & 90,0\% & 90,0\% [89,2; 90,7] & 94,1 / 94,1 \\
+      HCM h8s & ngoài fold & 80\% & 80,0\% & 80,1\% [79,0; 81,1] & 65,7 / 65,7 \\
+      HN hn\_7e & ngoài fold & 90\% & 90,0\% & 90,4\% [89,7; 91,1] & 86,9 / 86,9 \\
+      HN hn\_7e & ngoài fold & 80\% & 80,0\% & 80,7\% [79,7; 81,5] & 62,1 / 62,1 \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[0.5mm]
+    Rộng: độ rộng trung vị, \% giá đoán.
+    \column{0.42\textwidth}
+    \textbf{Cách lập:} giá đoán × exp(phân vị 5\% và 95\% của sai số log ngoài fold), cùng độ rộng tương đối cho mọi tin.
+    T0 lấy sai số từ một vòng chia ngẫu nhiên trong tập học; U0 từ vòng chia theo nhóm đơn vị (khớp kịch bản chính).\\[1mm]
+    \textbf{v8, mức 90\%, tập kiểm tra cuối:} phủ 89,0–93,2\%, \textbf{rộng 65–81\% giá đoán} (T0 65,3\%, U0 80,7\%).
+    Ví dụ: tin đoán 50 triệu/\mii{} → khoảng 90\% trải từ khoảng 33 đến 76 triệu.\\[1mm]
+    Đủ để sàng lọc tin lệch xa mặt bằng; chưa đủ để định giá từng căn. Không cho biết tin nào khó đoán hơn tin nào; độ phủ chỉ bảo đảm cho tin cùng giai đoạn.
+  \end{columns}
+  \chan{T4 Bảng 28–29, mục 7.3}{\ve{M13} \mucluc}
+\end{frame}
+
+\begin{frame}[label=E5]{E5. Tin tương lai: học đến 12/2025, đoán 1–3/2026}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.45\textwidth}
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lrrrr@{}}
+      \toprule
+      Mô hình & \RR & MdAPE & < 10\% & < 20\% \\
+      \midrule
+      v6 & 0,8818 & 11,41\% & 45,4\% & 73,1\% \\
+      v7 & 0,8807 & 11,93\% & 43,1\% & 71,9\% \\
+      v8 & 0,8895 & 11,55\% & 44,7\% & 73,2\% \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1mm]
+    11.273 tin kiểm tra (đã bỏ 272 tin có bản sao ở phần học).\\[1mm]
+    v8 − v7 +0,0087 [+0,0060; +0,0121] (kịch bản chính: +0,0179); v7 − v6 không phân biệt được với 0.
+    \column{0.52\textwidth}
+    \begin{itemize}\setlength{\itemsep}{1mm}
+      \item Kịch bản dễ hơn kịch bản chính: mô hình thường đã thấy giá của chính đơn vị (tỉ lệ chưa đo).
+      \item \textbf{Đoán thấp dần:} v8 MdPE −2,8\% (1/2026), −3,4\% (2/2026), −5,2\% (3/2026), vì giá rao tăng đều trong mẫu; văn bản không sửa được.
+      \item Dùng thật cần học lại hằng tháng, hoặc cộng chỉ số xu hướng giá.
+      \item \textbf{Đính chính tuần 3:} R² kịch bản này từng tính gồm cả 272 tin có bản sao ở phần học; bỏ ra, R² mọi bậc giảm khoảng 0,002, mức tăng của tọa độ, OSM không đổi.
+      \item Giới hạn: chỉ 3 tháng; KTC tháng 1 và 2 chồng nhau; ước đoán ghi trước đặt sau khi đã thấy kịch bản chia ngẫu nhiên.
+    \end{itemize}
+  \end{columns}
+  \chan{T4 Bảng 30–31, mục 7.4, mục 8; TT4 mục 2.5.3}{\ve{M13} \mucluc}
+\end{frame}
+
+\begin{frame}[label=E5b]{E5b. Giá rao tăng trong cùng đơn vị}
+  \framesubtitle{phân tích sau khi mở tập kiểm tra cuối, không đổi mô hình}
+  \scriptsize
+  \centering
+  \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lrrrrrrrrrr@{}}
+    \toprule
+    Tháng & 6/25 & 7/25 & 8/25 & 9/25 & 10/25 & 11/25 & 12/25 & 1/26 & 2/26 & 3/26 \\
+    \midrule
+    Lệch giá/\mii & −10,7\% & −6,2\% & 0,0\% & +0,6\% & +2,5\% & +3,5\% & +6,2\% & \textbf{+11,2\%} & \textbf{+14,9\%} & \textbf{+16,4\%} \\
+    Số tin & 3.932 & 5.635 & 5.229 & 4.559 & 4.389 & 3.833 & 4.065 & 2.830 & 2.504 & 5.816 \\
+    \bottomrule
+  \end{tabular}\end{adjustbox}\\[1mm]
+  \raggedright
+  {\tiny Lệch: trung vị độ lệch giá/\mii{} của từng tin so với trung vị giá/\mii{} của chính đơn vị đó trong 6–12/2025. Phần CV nhà đất Đà Nẵng, 42.792 tin thuộc đơn vị có giá trong 6–12/2025.}\\[2mm]
+  \begin{columns}[T]
+    \column{0.55\textwidth}
+    \textbf{Ba giả thuyết cho việc v8 đoán thấp dần} (E5: −2,8\% → −3,4\% → −5,2\%)
+    \begin{enumerate}\setlength{\itemsep}{1mm}
+      \item[(a)] Giá rao tăng, và mô hình cây không ngoại suy được theo thời gian.
+      \item[(b)] Khử tin đăng lại giữ tin mới nhất, nên tháng sau dồn các tin đã nâng giá (chưa kiểm).
+      \item[(c)] Dữ liệu chưa đủ một năm, chưa tách được xu hướng và mùa vụ.
+    \end{enumerate}
+    \column{0.42\textwidth}
+    \begin{block}{Chỉ số cho trôi theo thời gian}
+      \textbf{MdPE} (sai số \% trung vị, có dấu), vì câu hỏi là lệch về phía nào. MdAPE che mất hướng lệch.
+    \end{block}
+  \end{columns}
+  \chan{docs/BAN\_GIAO\_KIEN\_TRUC.md mục 5; đủ 10 tháng tính lại: reports/final/slide/log\_kiem\_lech\_thang.txt}{\ve{M13} \mucluc}
+\end{frame}
+
+\begin{frame}[label=E6]{E6. Nhà đất TP. HCM và Hà Nội}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.55\textwidth}
+    \textbf{\scriptsize TP. HCM} (phần CV 256.354 tin; phễu khoảng 1,36 triệu → 306.567 tin)\\[0.5mm]
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}llll@{}}
+      \toprule
+      Bậc & \RR{} & MdAPE & \DR{} [KTC] \\
+      \midrule
+      h0 tuyến tính & 0,203 & 36,2\% & – \\
+      h1 cột gốc + mức giá khu vực & 0,710 & 19,5\% & +0,507 (mô tả) \\
+      h2 + regex, cờ & 0,777 & 17,3\% & +0,067 [+0,061; +0,072] \\
+      h2p tham số v6 & 0,786 & 16,8\% & +0,009 [+0,008; +0,010] \\
+      h7 + 32 PCA văn bản & 0,800 & 16,5\% & +0,0146 [+0,0132; +0,0161] \\
+      h8 + cấu hình v8 & 0,8415 & 15,0\% & +0,0411 [+0,0373; +0,0450] \\
+      \textbf{h8s} = h8 bỏ tiếng lóng giá & 0,8414 & 15,0\% & +0,0410 [+0,0373; +0,0450] \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[0.5mm]
+    87\% sai số của h2p nằm trong đơn vị (Đà Nẵng 77\%); 79\% phần giảm của bước v8 ở phần trong. Regex chấm lại 50 tin; cờ mặt tiền, khu đô thị không đạt nên bỏ.
+    \column{0.42\textwidth}
+    \textbf{\scriptsize Hà Nội} (phần CV 227.281 tin)\\[0.5mm]
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lrrl@{}}
+      \toprule
+      Mô hình & \RR & MdAPE & Phần giữa \\
+      \midrule
+      hn\_nen & 0,7508 & 17,72\% & 18,3\% \\
+      hn\_pca (mô tả) & 0,7754 & 16,67\% & 16,2\% \\
+      \textbf{hn\_7e} & 0,8142 & 14,82\% & 12,9\% \\
+      hn\_pca\_7e (mô tả) & 0,8191 & 14,57\% & 12,0\% \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[0.5mm]
+    hn\_7e − hn\_nen +0,0634 [+0,0532; +0,0764]. Vector câu +0,025 nhưng trùng TF-IDF (+0,005 khi đã có 7e); phép thử giả của vector câu −0,0029: không đạt (lệch âm, không phải rò rỉ).\\[1mm]
+    \textbf{Đủ hai bậc văn bản} (từ nền không văn bản): +0,024 (Đà Nẵng), +0,056 (TP. HCM), +0,068 (Hà Nội). Lớn hơn ở hai nơi không có tọa độ, OSM;
+    nhưng ba nơi còn khác cỡ mẫu, phương sai (0,524 / 0,569 / 0,477) và cấu trúc sai số.
+  \end{columns}
+  \chan{T4 Bảng 18, 20, 21, mục 6.2–6.3}{\ve{M13} \mucluc}
+\end{frame}
+
+\begin{frame}[label=E7]{E7. Chung cư Đà Nẵng (kịch bản dự án chưa thấy)}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.52\textwidth}
+    \tiny
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}llll@{}}
+      \toprule
+      Bậc & \RR{} [KTC] & MdAPE & \DR{} [KTC], kết luận \\
+      \midrule
+      c0 cột gốc & −0,109 [−0,358; +0,027] & 26,5\% & – \\
+      c1 + regex & −0,049 & 24,6\% & +0,059 [−0,006; +0,132], không giữ \\
+      c2 + mức giá khu vực & +0,091 & 20,0\% & +0,140 [−0,056; +0,350], không giữ \\
+      \textbf{c3} cột gốc + tọa độ dự án & +0,198 [−0,165; +0,397] & 18,6\% & +0,307 [+0,075; +0,506] so c0, \textbf{giữ} \\
+      c4 + OSM & +0,068 & 25,7\% & −0,130 [−0,384; +0,107], không giữ \\
+      c5 + ảnh (phân tích) & −0,059 & 27,8\% & −0,127 [−0,318; +0,035] \\
+      c6 = c4, tham số v6 & +0,071 & 25,6\% & +0,002, không giữ \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1mm]
+    \scriptsize
+    Tọa độ dự án thay vị trí cấp đường/phường (tập dự án bậc 1, 2; 6.408 tin): +0,005 [−0,172; +0,150]: chưa phải vị trí chính xác giúp, mà là có thông tin vị trí.
+    \column{0.45\textwidth}
+    \begin{itemize}\setlength{\itemsep}{1mm}
+      \item Pipeline riêng: luật khử trùng riêng; gán 93,7\% tin vào 85 dự án; tọa độ dự án dò theo tên trên OSM (30\% tin), giao lộ nhắc trong tin (47\%), còn lại cấp đường/phường.
+      \item c0 có \RR{} âm: đã kiểm pipeline không lỗi; đọc 20 tin của 5 dự án sai nhất: không tin nào sai số liệu.
+      \item \textbf{Cái khó ở dự án:} 67,6\% phương sai ln(giá/\mii) nằm giữa các dự án; trung vị giá/\mii{} của 32 dự án lớn chênh khoảng 6 lần.
+      \item Dự án đã có tin: MdAPE 8,7\%, \RR{} 0,683. Dự án mới: 18,6\%.
+      \item Văn bản (c3\_7e) +0,074 [+0,013; +0,170] nhưng không giữ: phép thử giả không đạt (với 58 dự án, không đủ nhạy).
+    \end{itemize}
+  \end{columns}
+  \chan{T4 Bảng 22–23, mục 6.4; TT4 mục 2.6.1, Bảng 13; results/w4/log\_vin\_do\_nhanh.txt (67,6\%)}{\ve{M14} \mucluc}
+\end{frame}
+
+\begin{frame}[label=E8]{E8. Căn hộ chủ đầu tư V (1/2): dữ liệu và thang mô hình}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.5\textwidth}
+    \textbf{Câu hỏi} (góc nhìn chủ đầu tư): mở bán một phân khu mới trong đại đô thị đã có tin rao thứ cấp, tin rao các phân khu khác giúp ước giá/\mii{} chính xác đến đâu?
+    Tên thật thay bằng mã ĐT (đại đô thị), PK (phân khu).\\[1mm]
+    \textbf{Dữ liệu:} quét 762.800 tin căn hộ toàn quốc → 18.243 tin của V ở Hà Nội (11.519), TP. HCM (6.055), Hưng Yên (669); 23 đại đô thị, 48 nhóm phân khu.
+    37,8\% tin chỉ ghi tên đại đô thị, nên kịch bản chính chỉ dùng tin ghi rõ phân khu: 38 phân khu (26 phần CV, 12 tập kiểm tra cuối).\\[1mm]
+    \textbf{Phương sai ln(giá/\mii):} giữa đại đô thị 71,2\%, giữa phân khu cùng đại đô thị 1,1\%, trong phân khu 27,6\%.
+    Ước đoán ghi trước cho phần giữa phân khu là 10–25\%: sai hẳn.
+    \column{0.47\textwidth}
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lrrl@{}}
+      \toprule
+      Bậc & MdAPE & \RR & \DR{} so với nền [KTC] \\
+      \midrule
+      c0 đặc trưng căn hộ & 15,6\% & 0,350 & – \\
+      c1 + mức giá khu vực & 17,0\% & 0,183 & −0,166 [−0,577; +0,100] \\
+      c2 + tọa độ phân khu & 9,6\% & 0,538 & +0,188 [−0,033; +0,482] \\
+      \textbf{c3} c0 + OSM & 10,8\% & 0,602 & +0,252 [+0,096; +0,529] \\
+      c4 c3 + tinh chỉnh & 9,9\% & 0,623 & +0,021 [−0,034; +0,081] \\
+      c5 c3 + văn bản & 11,1\% & 0,594 & −0,008 [−0,040; +0,013] \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1mm]
+    Phần CV 9.549 tin, kịch bản phân khu chưa thấy. Chỉ OSM tại điểm phân khu qua quy tắc giữ (c3).
+    Giới hạn: ít phân khu nên KTC rất rộng; ba lần sửa mã sau khi thấy số (đều ghi nhật ký); giá là giá rao.
+  \end{columns}
+  \chan{T4 mục 6.6, Bảng 24; TT4 mục 2.6.2; results/vin/log\_vin\_phan\_ra\_pv.txt}{\ve{M14} \mucluc}
+\end{frame}
+
+\begin{frame}{E8. Căn hộ chủ đầu tư V (2/2): độ chính xác theo tình huống}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.5\textwidth}
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}llrr@{}}
+      \toprule
+      Tình huống & Mô hình chưa thấy & MdAPE & \RR \\
+      \midrule
+      Căn mới, phân khu đã có tin & căn đó & 6,4\% & 0,79 \\
+      Phân khu mới, phần CV & cả phân khu & 10,8\% & 0,60 \\
+      Phân khu mới, tập KT cuối (12 PK) & cả phân khu & 13,3\% & 0,02 \\
+      \quad trong đó ĐT đã có tin (4 PK) & & 11,2\% & – \\
+      \quad trong đó ĐT chưa thấy (8 PK) & & 17,2\% & – \\
+      Đại đô thị mới, phần CV & cả ĐT & 24,9\% & 0,24 \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1mm]
+    Tập kiểm tra cuối (1.865 tin, mở 29/11): MdAPE 13,3\% [9,9; 18,7]; đoán thấp có hệ thống khoảng 9\%; \RR{} 0,02 [−0,56; 0,39]; khoảng 90\% chỉ phủ 84\%.
+    8 phân khu thuộc đại đô thị chưa thấy chiếm 71\% tổng bình phương sai số; \textbf{có phân khu sai trung vị tới 60\%}
+    (PK24: MdAPE 60,0\%, đoán thấp; PK45: 58,6\%, đoán cao). Tách theo đại đô thị làm sau khi mở (mô tả).
+    \column{0.47\textwidth}
+    \textbf{Vì sao OSM giúp? (kiểm 30/11, mô tả sau khi mở)}\\[0.5mm]
+    \tiny
+    \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lrrrrr@{}}
+      \toprule
+      Nhóm PK cần đoán (CV) & c0 & c1 & c2 & c3 & Giá TB của ĐT \\
+      \midrule
+      ĐT đã có tin (14 PK) & 14,3\% & 15,4\% & 7,6\% & 9,6\% & 9,7\% \\
+      ĐT chưa có tin (12 PK) & 22,7\% & 22,9\% & 26,1\% & 16,2\% & – \\
+      \bottomrule
+    \end{tabular}\end{adjustbox}\\[1mm]
+    \scriptsize
+    Khi đại đô thị đã có tin, OSM chỉ tốt ngang cách đoán thô bằng giá trung bình của đại đô thị (chủ yếu cho biết phân khu thuộc ĐT nào);
+    khi ĐT chưa có tin, OSM vẫn giảm sai số rõ còn tọa độ thì không. Theo luật ghi trước: \textbf{chưa rõ} (59\%, giữa ngưỡng 50\% và 70\%).\\[1mm]
+    → Phân khu mới trong ĐT đã có tin: giá trung bình của ĐT là điểm xuất phát đơn giản, tốt ngang mô hình.
+  \end{columns}
+  \chan{TT4 Bảng 11–12, mục 2.6.2; T4 mục 6.6; results/vin/log\_vin\_tap\_khoa\_mo\_ta.txt}{\ve{M14} \mucluc}
+\end{frame}
+
+% ======================= F. ỨNG DỤNG, TỔNG KẾT ==================
+\begin{frame}[label=F1]{F1. App thử nghiệm (chạy cục bộ)}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.55\textwidth}
+    Ứng dụng web Streamlit chạy trên máy, không cần mạng, đóng gói đúng ba mô hình đã chấm: v8 (Đà Nẵng), h8s (TP. HCM), hn\_7e (Hà Nội).\\[1mm]
+    \textbf{Định giá một tin:} chọn quận, phường, đường; nhập loại hình, diện tích; dán mô tả. App trả về:
+    \begin{itemize}
+      \item \textbf{giá rao ước tính}/\mii{} và tổng (mô hình chỉ học giá rao, không phải giá giao dịch), khoảng 90\%;
+      \item khối \textbf{So với khu vực}: khoảng giá rao phổ biến (p10–p90) của phường × loại hình từ phần CV, vị trí của tin trên thanh;
+            phép tách SHAP vì sao giá rao ước tính khác mức điển hình của khu vực; lịch sử giá rao theo tháng;
+      \item lý do chính theo SHAP, cụm từ ảnh hưởng nhiều nhất, sai số trung vị của phường, cảnh báo đầu vào hiếm.
+    \end{itemize}
+    Thêm: tra tin tập kiểm tra cuối (không hiện văn bản tin); bảng độ tin cậy theo phường.
+    \column{0.42\textwidth}
+    \textbf{Kiểm:}
+    \begin{itemize}
+      \item Dựng lại dự đoán cho toàn bộ tập kiểm tra cuối qua đường nhập một tin của app: lệch ≤ 1e-6 trên thang log.
+      \item 900 đầu vào biên (300 mỗi thành phố): không lỗi làm app dừng.
+    \end{itemize}
+    \textbf{Giới hạn:} chỉ đoán cho đơn vị đã có trong dữ liệu; đoán giá rao; không tự cập nhật; không dùng cho thẩm định.\\[2mm]
+    \textbf{Chạy:}\\
+    \texttt{python -m streamlit run poc/app.py}\\[2mm]
+    \href{http://localhost:8501}{\beamerbutton{Mở app đang chạy (localhost:8501)}}\\[2mm]
+    \hyperlink{F1b}{\beamerbutton{→\,Kịch bản Đà Nẵng}} \hyperlink{F1e}{\beamerbutton{→\,Kịch bản Hà Nội}}
+  \end{columns}
+  \chan{T4 mục 7.6; poc/BAO\_CAO\_DEM.md; docs/app/SPEC\_POC.md; decision\_log điểm 423–425}{\ve{M15} \mucluc}
+\end{frame}
+
+\begin{frame}[label=F1b]{F1. Kịch bản minh họa: nhà trong kiệt, Đà Nẵng (1/3)}
+  \begin{columns}[T]
+    \column{0.36\textwidth}\centering
+    \includegraphics[width=\linewidth]{app_da_nang_kiet_1.png}
+    \column{0.62\textwidth}\centering
+    \includegraphics[width=\linewidth]{app_da_nang_kiet_2.png}\\[1mm]
+    \scriptsize Giá rao ước tính, khoảng 90\% và khối \textbf{So với khu vực}: khoảng giá rao phổ biến (p10–p90) của phường × loại hình và vị trí của tin trên thanh.
+  \end{columns}
+  \chan{ảnh chụp app (results/w4/poc/chup\_man\_hinh/); kịch bản nhập tay để minh họa, không phải phép thử}{\hyperlink{F1}{\beamerreturnbutton{F1}} \mucluc}
+\end{frame}
+
+\begin{frame}[label=F1c]{F1. Kịch bản minh họa: nhà trong kiệt, Đà Nẵng (2/3)}
+  \centering
+  \includegraphics[width=0.70\textwidth]{app_da_nang_kiet_3.png}\\[1mm]
+  \scriptsize Vì sao giá rao ước tính khác mức điển hình của khu vực: phép tách SHAP, tổng các thanh bằng đúng mức chênh.
+  \chan{ảnh chụp app (results/w4/poc/chup\_man\_hinh/); kịch bản nhập tay để minh họa, không phải phép thử}{\hyperlink{F1}{\beamerreturnbutton{F1}} \mucluc}
+\end{frame}
+
+\begin{frame}[label=F1d]{F1. Kịch bản minh họa: nhà trong kiệt, Đà Nẵng (3/3)}
+  \begin{columns}[T]
+    \column{0.42\textwidth}\centering
+    \includegraphics[width=\linewidth]{app_da_nang_kiet_4.png}\\[1mm]
+    \scriptsize Lịch sử giá: trung vị giá rao theo tháng của khu vực.
+    \column{0.56\textwidth}\centering
+    \includegraphics[width=\linewidth]{app_da_nang_kiet_5.png}\\[1mm]
+    \scriptsize Lý do chính, cụm từ ảnh hưởng nhiều nhất, sai số trung vị của phường.
+  \end{columns}
+  \chan{ảnh chụp app (results/w4/poc/chup\_man\_hinh/); kịch bản nhập tay để minh họa, không phải phép thử}{\hyperlink{F1}{\beamerreturnbutton{F1}} \mucluc}
+\end{frame}
+
+\begin{frame}[label=F1e]{F1. Kịch bản minh họa: biệt thự trong đại đô thị, Hà Nội (1/3)}
+  \begin{columns}[T]
+    \column{0.36\textwidth}\centering
+    \includegraphics[width=\linewidth]{app_ha_noi_biet_thu_1.png}
+    \column{0.62\textwidth}\centering
+    \includegraphics[width=\linewidth]{app_ha_noi_biet_thu_2.png}\\[1mm]
+    \scriptsize Tên dự án thật trong mô tả đã được che. Giá rao ước tính thấp hơn khoảng giá rao phổ biến của khu vực; giá rao nhập vào nằm trong khoảng.
+  \end{columns}
+  \chan{ảnh chụp app (results/w4/poc/chup\_man\_hinh/), đã che tên dự án thật; kịch bản nhập tay để minh họa, không phải phép thử}{\hyperlink{F1}{\beamerreturnbutton{F1}} \mucluc}
+\end{frame}
+
+\begin{frame}[label=F1f]{F1. Kịch bản minh họa: biệt thự trong đại đô thị, Hà Nội (2/3)}
+  \centering
+  \includegraphics[width=0.70\textwidth]{app_ha_noi_biet_thu_3.png}\\[1mm]
+  \scriptsize Vì sao giá rao ước tính khác mức điển hình của khu vực (phép tách SHAP).
+  \chan{ảnh chụp app (results/w4/poc/chup\_man\_hinh/); kịch bản nhập tay để minh họa, không phải phép thử}{\hyperlink{F1}{\beamerreturnbutton{F1}} \mucluc}
+\end{frame}
+
+\begin{frame}[label=F1g]{F1. Kịch bản minh họa: biệt thự trong đại đô thị, Hà Nội (3/3)}
+  \begin{columns}[T]
+    \column{0.42\textwidth}\centering
+    \includegraphics[width=\linewidth]{app_ha_noi_biet_thu_4.png}\\[1mm]
+    \scriptsize Lịch sử giá: trung vị giá rao theo tháng của khu vực.
+    \column{0.56\textwidth}\centering
+    \includegraphics[width=\linewidth]{app_ha_noi_biet_thu_5.png}\\[1mm]
+    \scriptsize Hai cụm từ là tên dự án thật trong bảng cụm từ đã được che.
+  \end{columns}
+  \chan{ảnh chụp app (results/w4/poc/chup\_man\_hinh/), đã che tên dự án thật; kịch bản nhập tay để minh họa, không phải phép thử}{\hyperlink{F1}{\beamerreturnbutton{F1}} \mucluc}
+\end{frame}
+
+\begin{frame}[label=F2]{F2. Dùng được đến đâu, theo mục đích}
+  \scriptsize
+  \centering
+  \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}L{0.3\textwidth}L{0.18\textwidth}L{0.46\textwidth}@{}}
+    \toprule
+    Mục đích & Đánh giá & Dẫn chứng \\
+    \midrule
+    Tham khảo nhanh mặt bằng giá/\mii{} & \textbf{Dùng được}, kèm khoảng giá & MdAPE 11–15\% trên tập kiểm tra cuối; khoảng 90\% phủ 89–93\% \\
+    Căn hộ ở dự án đã có tin & Dùng được để tham khảo & MdAPE 8,7\% (phần CV) \\
+    Gợi ý giá cho người đăng, hỗ trợ môi giới & Chưa & Khoảng còn rộng (65–81\% giá đoán); mục tiêu là giá rao \\
+    Mở rộng sang khu vực ít dữ liệu & Chưa, có hướng & Còn 2\% nhóm đơn vị có giá: \RR{} K5 0,620 so với 0,835; văn bản bù khoảng 1/5 \\
+    Định giá từng căn thay thẩm định & \textbf{Không} & Khoảng rộng; giá rao, không phải giá giao dịch; trôi theo thời gian \\
+    Căn hộ ở dự án mới & \textbf{Không} & MdAPE 18,6\% (CV), 19,1\% (tập kiểm tra cuối) \\
+    V: phân khu mới trong ĐT đã có tin & Dùng được để tham khảo & MdAPE 9,6\% (CV), 11,2\% (tập kiểm tra cuối, 4 PK); KTC rộng \\
+    V: đại đô thị mới & \textbf{Không} & MdAPE 16,2\% (CV), 17,2\% (tập KT cuối), 24,9\% (kịch bản ĐT chưa thấy); có phân khu sai trung vị tới 60\% \\
+    \bottomrule
+  \end{tabular}\end{adjustbox}
+  \chan{TT4 Bảng 4, 10, 11, 12, 13, mục 2.5.2; T4 Bảng 29, mục 7.5; results/vin/log\_vin\_tap\_khoa\_mo\_ta.txt}{\ve{M15} \mucluc}
+\end{frame}
+
+\begin{frame}[label=F3]{F3. Dữ liệu còn thiếu và bằng chứng}
+  \scriptsize
+  \centering
+  \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}L{0.22\textwidth}L{0.24\textwidth}L{0.48\textwidth}@{}}
+    \toprule
+    Thứ còn thiếu & Ảnh hưởng & Bằng chứng từ đề tài \\
+    \midrule
+    Giá giao dịch thay giá rao & Đúng mục tiêu; bớt nhiễu do rao cao, rao ảo & Tháng đăng là đặc trưng thứ hai của v8: giá rao tăng đều trong mẫu \\
+    Địa chỉ hoặc tọa độ từng căn & Phân biệt mặt tiền, kiệt, vị trí trong đơn vị & 84\% sai số còn lại của v8 nằm trong đơn vị; tin chỉ biết phường sai thêm 4,3 điểm MdAPE; kiệt −37\% nhưng 1/3 tin không cho biết; ở bộ có tọa độ, tọa độ từng tin + vi mô thêm +0,032 \RR{} trên tập kiểm tra riêng \\
+    Thông tin cấp dự án, cấp căn (căn hộ) & Đoán được dự án mới; phân biệt căn trong dự án & 67,6\% phương sai chung cư nằm giữa dự án \\
+    Tên phân khu ghi đúng & Dùng được giá các căn cùng phân khu & 37,8\% tin V chỉ ghi tên đại đô thị; khi thêm các tin này vào phần học, \RR{} của c1 lên 0,65 (so với 0,18) \\
+    Cập nhật liên tục & Không trôi theo thời gian & Đoán thấp dần −2,8\% → −5,2\% trong 3 tháng \\
+    \bottomrule
+  \end{tabular}\end{adjustbox}
+  \chan{TT4 Bảng 5, 7, 8, mục 2.5.3, 2.6; T4 mục 5.3, 5.4.3, 6.6; results/w4/log\_vin\_do\_nhanh.txt (67,6\%)}{\ve{M15} \mucluc}
+\end{frame}
+
+\begin{frame}[label=F4]{F4. Giới hạn}
+  \scriptsize
+  \begin{columns}[T]
+    \column{0.5\textwidth}
+    \begin{itemize}\setlength{\itemsep}{1mm}
+      \item \textbf{Giá rao, không phải giá giao dịch:} mọi độ chính xác là so với giá rao.
+      \item \textbf{Mẫu lệch:} loại tin thiếu tên đường (nhóm này rẻ hơn khoảng 16\%); kết quả chỉ áp cho tin có tên đường.
+      \item \textbf{Khử trùng lặp} có thể gộp nhầm lô tiêu chuẩn (ước 1–2,5\%).
+      \item \textbf{Ranh giới phường} chưa đối chiếu nguồn chính thức; hai điều chỉnh một phần chưa thể hiện.
+      \item \textbf{Thiếu thông tin từng căn:} 84\% sai số còn lại nằm trong đơn vị; không tin nào có tọa độ; khoảng 1/3 tin không cho biết mặt tiền hay kiệt.
+      \item \textbf{Khoảng dự đoán rộng}; nhóm giá cao nhất vẫn bị đoán thấp khoảng 3\%.
+    \end{itemize}
+    \column{0.47\textwidth}
+    \begin{itemize}\setlength{\itemsep}{1mm}
+      \item \textbf{TP. HCM, Hà Nội} không có tọa độ, OSM, ảnh trong mô hình chính; Hà Nội chưa đo độ chính xác regex.
+      \item \textbf{Văn bản:} bộ kiểm chỉ loại được các kiểu rò rỉ đã nêu, không chứng minh không có rò rỉ.
+      \item \textbf{Tham số} chỉnh một lần (v6); các phép quyết định sau giữ nguyên để so được, nên có thể thấp hơn mức tốt nhất.
+      \item \textbf{Rà soát} trước khi mở tập kiểm tra cuối do một phiên AI riêng làm, không phải người thứ hai; nhiều nhãn tay chỉ một người gán.
+      \item \textbf{Phép bổ sung 28–30/11} làm sau khi mở tập kiểm tra cuối chính; bộ đọc vị trí trong đơn vị chưa đạt ngưỡng; một số phép sửa mã hoặc đổi thiết kế sau khi thấy số (đã ghi nhật ký).
+      \item \textbf{Tập kiểm tra cuối Đà Nẵng dễ hơn phần CV} một phần do cách chọn; chia theo đơn vị nên không đo được độ trôi theo thời gian.
+    \end{itemize}
+  \end{columns}
+  \chan{TT4 mục 4; T4 mục 9; T2, T3 mục 5}{\mucluc}
+\end{frame}
+
+\begin{frame}[label=F5]{F5. Hướng tiếp theo}
+  \small
+  \begin{enumerate}\setlength{\itemsep}{2mm}
+    \item \textbf{Dữ liệu trước thuật toán:} giá giao dịch hoặc giá chào bán đã xác minh; địa chỉ chính xác từng căn;
+          thông tin cấp dự án và cấp căn cho chung cư; tên phân khu ghi đúng.
+    \item \textbf{Giao thức kiểm 7 bước} khi có tọa độ từng căn (tài liệu kèm): tính trước phần sai số còn sửa được; đo bằng thang từ mô hình nội tại và giá trị Shapley;
+          so tọa độ thật với tọa độ xáo trong đơn vị (không so với tâm đơn vị); chấm theo kịch bản và độ thưa; tính đặc trưng vi mô từ bản đồ.
+    \item \textbf{Căn hộ trong đại đô thị:} lấy giá trung bình của đại đô thị làm điểm xuất phát; gom thêm phân khu để KTC hẹp lại.
+    \item \textbf{Dùng thật:} học lại định kỳ hoặc cộng chỉ số xu hướng giá; theo dõi sai số theo phường; cảnh báo khi đơn vị hoặc phường ít dữ liệu.
+    \item \textbf{Văn bản sâu hơn:} tách phần vị trí và phần đặc điểm căn trong văn bản.
+  \end{enumerate}
+  \chan{T4 mục 4.5; TT4 mục 2.4.2, 2.5.3, 2.6.2, mục 4}{\mucluc}
+\end{frame}
+
+\begin{frame}[label=F6]{F6. Quy trình và bài học}
+  \small
+  \begin{itemize}\setlength{\itemsep}{2.5mm}
+    \item \textbf{Ghi trước và tập kiểm tra cuối} giữ kết quả không bị “chọn theo số đẹp”: 96 phép thử từ tuần 3 đều ghi trước; tập kiểm tra cuối mở một lần.
+    \item \textbf{Kết quả âm có giá trị:} ảnh vệ tinh, tinh chỉnh thuật toán, khai phá rộng đều âm, và chính chúng chỉ ra nút thắt nằm ở dữ liệu.
+    \item \textbf{Kiểm khi kết quả bất ngờ:} mức tăng của v8 gấp ba ước đoán nên được kiểm rò rỉ trước khi giữ; ở TP. HCM bộ kiểm bắt được tiếng lóng chỉ giá lọt qua bước che số.
+    \item \textbf{Ước đoán sai vẫn được báo:} phương sai giữa phân khu (ước 10–25\%, đo 1,1\%); văn bản khi dữ liệu thưa (ước bù 30–80\%, đo 21\%).
+    \item \textbf{Đính chính công khai} ở mọi báo cáo tuần (trang sau).
+  \end{itemize}
+  \chan{T4 mục 3.2, 5.4, 5.7, 6.2, 6.6; TT4 mục 2.1.3}{\hyperlink{F6b}{\beamerbutton{→\,Đính chính}} \mucluc}
+\end{frame}
+
+\begin{frame}[label=F6b]{F6. Các đính chính qua từng tuần}
+  \tiny
+  \centering
+  \begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}L{0.14\textwidth}L{0.36\textwidth}L{0.42\textwidth}@{}}
+    \toprule
+    Ở đâu & Đã viết & Đúng là \\
+    \midrule
+    Tuần 1 (sửa ở T2) & 89,93\% tin tìm được đường trên OSM & 84,9\%, sau khi bắt buộc đường nằm trong phường và bỏ khớp tên gần đúng \\
+    Tuần 1 (sửa ở T2) & Lọc p1–p99, còn 50.537 tin & Ngưỡng [0,5; 1.500] tr/\mii, thêm bước diện tích sàn: còn 51.511 tin \\
+    Tuần 1 (sửa ở T2) & Phân rã: quận 38,3\%, phường 21,1\%, đơn vị 16,0\% & 42,2\%, 19,6\%, 14,2\% (kết luận định tính không đổi) \\
+    Tuần 1 (sửa ở T2) & Nghiên cứu gốc dùng hai bước; đề tài giữ cách này & Kết quả chính của nghiên cứu gốc từ học chung; hai bước kém ở cả 4 kịch bản \\
+    Tuần 2 (sửa ở T3) & Bootstrap “theo đơn vị” & Theo nhóm đơn vị (2.973 nhóm); chỉ lời mô tả, số không đổi \\
+    Tuần 2 (sửa ở T3) & Khoảng cách tới điểm gần nhất; nhóm “chợ” & Đo tới tâm khung bao với đối tượng dạng vùng; “chợ và siêu thị” 409/518 là cửa hàng tiện lợi \\
+    Tuần 3 (sửa ở T4) & \RR{} tin tương lai gồm cả 272 tin có bản sao ở phần học & Bỏ ra, \RR{} mọi bậc giảm khoảng 0,002; kết luận không đổi \\
+    Tuần 4 (trong tuần) & Mức tăng của v8 chủ yếu là mức giá theo tên đường & Bị bác: cột mức giá theo tên đường chỉ lấy lại khoảng 7\% \\
+    Tuần 4 (TT4) & Khai báo phép thử TP. HCM sót điều khoản kiểm rò rỉ & Lỗi được ghi lại; điều khoản vẫn được áp trước khi giữ \\
+    \textbf{TT4 (phát hiện 02/12)} & Độ rộng khoảng 90\% của v8 “67–80\% giá đoán” & \textbf{65–81\%} (tập kiểm tra cuối: T0 65,3\%, U0 80,7\%; T4 Bảng 29) \\
+    \textbf{TT4 (phát hiện 02/12)} & Cả 15 cột thêm cùng điểm Ridge là “cờ cụm từ” & \textbf{13 cờ cụm từ và 2 số đo} (độ sâu lô, diện tích sàn; T4 Bảng 2) \\
+    \bottomrule
+  \end{tabular}\end{adjustbox}
+  \chan{T2 mục 4, Bảng 14; T3 mục 4, Bảng 13; T4 mục 8; TT4 mục 3, Bảng 14}{\hyperlink{F6}{\beamerreturnbutton{F6}} \mucluc}
+\end{frame}
+
+\begin{frame}[label=F7]{F7. Tài liệu tham khảo}
+  \scriptsize
+  \begin{enumerate}\setlength{\itemsep}{0.8mm}
+    \item Law, S., Paige, B., \& Russell, C. (2019). Take a look around: Using street view and satellite images to estimate house prices. \textit{ACM Transactions on Intelligent Systems and Technology}, 10(5), 1–19.
+    \item TiniX AI. (2026). \textit{Tinix Vietnam Real Estate Listings 2025-2026} [Bộ dữ liệu]. Hugging Face.
+    \item Wang, Y., Braham, N. A. A., Xiong, Z., Liu, C., Albrecht, C. M., \& Zhu, X. X. (2022). SSL4EO-S12: A large-scale multi-modal, multi-temporal dataset for self-supervised learning in Earth observation. arXiv:2211.07044.
+    \item Nguyen, D. Q., \& Nguyen, A. T. (2020). PhoBERT: Pre-trained language models for Vietnamese. \textit{Findings of EMNLP 2020}, 1037–1042.
+    \item Shen, L., \& Ross, S. (2021). Information value of property description: A machine learning approach. \textit{Journal of Urban Economics}, 121, 103299.
+    \item Baur, K., Rosenfelder, M., \& Lutz, B. (2023). Automated real estate valuation with machine learning models using property descriptions. \textit{Expert Systems with Applications}, 213, 119147.
+    \item Lundberg, S. M., \& Lee, S.-I. (2017). A unified approach to interpreting model predictions. \textit{NeurIPS 30}, 4765–4774.
+    \item Shapley, L. S. (1953). A value for n-person games. In \textit{Contributions to the Theory of Games II}, 307–317. Princeton University Press.
+    \item Holm, S. (1979). A simple sequentially rejective multiple test procedure. \textit{Scandinavian Journal of Statistics}, 6(2), 65–70.
+  \end{enumerate}
+  Dữ liệu và công cụ khác: OpenStreetMap; Kontur Boundaries for Vietnam (2023); Sentinel-2 L2A và Copernicus DEM (AWS Open Data);
+  \texttt{vietnamese-embedding} (PhoBERT-base); DINOv3 (Meta, giấy phép DINOv3 License; chỉ trích đặc trưng trên máy); LightGBM; XGBoost; bộ tin rao thứ hai trên Kaggle; bộ ảnh 0,6 m chỉ dùng cục bộ.
+  \chan{TT4 mục 6; T4 mục 11; T2, T3 mục 7}{\mucluc}
+\end{frame}
+
+\end{document}

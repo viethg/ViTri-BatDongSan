@@ -1,0 +1,24 @@
+Phần CV TP. HCM: 256,354 tin; 6,504 nhóm đơn vị; 272 phường; phương sai y 0.5692
+h1: 9 cột + mức giá khu vực; h2: 22 cột + mức giá khu vực (bỏ: ['co_mat_tien', 'co_khu_do_thi'])
+  h0 fold_don_vi_s42: R² 0.2030
+  h1 fold_don_vi_s42: R² 0.7103
+  h2 fold_don_vi_s42: R² 0.7769
+  h2p fold_don_vi_s42: R² 0.7858
+  h1 fold_phuong: R² 0.6479
+  h2 fold_phuong: R² 0.7281
+
+=== Thang TP. HCM ===
+  fold_don_vi_s42 h0: R² 0.2030 [0.1745; 0.2289] | MdAPE 36.19% | RMSE log 0.6736
+  fold_don_vi_s42 h1: R² 0.7103 [0.6894; 0.7291] | MdAPE 19.47% | RMSE log 0.4061 | mô tả: h1 − h0 = +0.5073 [+0.4891; +0.5289] 
+  fold_don_vi_s42 h2: R² 0.7769 [0.7613; 0.7916] | MdAPE 17.25% | RMSE log 0.3564 | QĐ: h2 − h1 = +0.0666 [+0.0614; +0.0723] → GIỮ
+  fold_don_vi_s42 h2p: R² 0.7858 [0.7705; 0.7999] | MdAPE 16.80% | RMSE log 0.3492 | QĐ: h2p − h2 = +0.0089 [+0.0080; +0.0098] → GIỮ
+  fold_phuong h1: R² 0.6479 [0.6031; 0.6848] | MdAPE 21.55% | RMSE log 0.4477
+  fold_phuong h2: R² 0.7281 [0.6950; 0.7583] | MdAPE 18.90% | RMSE log 0.3934 | PT: h2 − h1 = +0.0802 [+0.0705; +0.0924] → có đóng góp
+Mức mất (h1): R² chính 0.7103 → phường chưa thấy 0.6479, mất 0.0624
+Mức mất (h2): R² chính 0.7769 → phường chưa thấy 0.7281, mất 0.0488
+Đà Nẵng v0: fold_don_vi_s42 0.0523 | fold_phuong 0.0234
+Đà Nẵng v1: fold_don_vi_s42 0.7260 | fold_phuong 0.2220
+Đà Nẵng v2: fold_don_vi_s42 0.7908 | fold_phuong 0.3615
+Đà Nẵng v6: fold_don_vi_s42 0.8410 | fold_phuong 0.8106
+Bậc cuối TP. HCM theo chuỗi h1 → h2 → h2p: h2p
+Phân rã h2p: 6,740 đơn vị; 1 − R² 0.2142 = giữa 0.0277 [0.0241; 0.0318] + trong 0.1865; phần giữa 13.0% [11.5; 14.5], phần trong 87.0%

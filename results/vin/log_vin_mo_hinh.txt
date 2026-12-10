@@ -1,0 +1,179 @@
+
+===== 2026-11-29 15:45 | vin_mo_hinh.py c0c2 =====
+Phần CV: 16,378 tin; kịch bản chính 9,549; cột c0 (15): ln_dien_tich, so_phong_ngu, so_phong_tam, huong_nha, huong_ban_cong, thang_idx, tinh, tang_so, tang_nhom, ph_so, ph_hdmb, nt_day_du, nt_co_ban, can_goc, cho_thue
+  c0     [chinh] n 9,549 | MdAPE 15.59% [13.41; 18.88] | MdPE +3.33% | PPE10 32.5% [26.0; 38.1] | PPE20 61.5% | MAE 17.26 tr/m² | R² 0.3498 [-0.0100; 0.5221] | RMSE log 0.2725
+  c0     [dt   ] n 16,378 | MdAPE 32.71% [18.11; 104.35] | MdPE +22.18% | PPE10 13.6% [6.0; 26.8] | PPE20 30.3% | MAE 43.03 tr/m² | R² -0.8166 [-2.8728; 0.0820] | RMSE log 0.5598
+  c0     [ts   ] n 16,378 | MdAPE 12.58% [11.11; 14.55] | MdPE +2.24% | PPE10 41.3% [35.9; 46.0] | PPE20 69.5% | MAE 17.27 tr/m² | R² 0.5428 [0.3862; 0.6014] | RMSE log 0.2808
+  c0     [nhay ] n 9,549 | MdAPE 15.47% [13.50; 18.44] | MdPE +7.19% | PPE10 33.1% [27.9; 37.5] | PPE20 61.0% | MAE 17.48 tr/m² | R² 0.3002 [-0.0381; 0.4476] | RMSE log 0.2827
+  c1     [chinh] n 9,549 | MdAPE 15.69% [9.38; 34.14] | MdPE +4.46% | PPE10 36.8% [22.9; 52.6] | PPE20 57.6% | MAE 38.00 tr/m² | R² -1.4923 [-5.3132; 0.5150] | RMSE log 0.5336
+  c1     [dt   ] n 16,378 | MdAPE 47.18% [22.91; 74.96] | MdPE +44.01% | PPE10 10.0% [4.7; 24.5] | PPE20 18.8% | MAE 42.49 tr/m² | R² -0.5808 [-2.0187; 0.0025] | RMSE log 0.5222
+  c1     [ts   ] n 16,378 | MdAPE 6.57% [5.75; 7.46] | MdPE +0.05% | PPE10 67.5% [62.1; 72.8] | PPE20 90.2% | MAE 9.02 tr/m² | R² 0.7942 [0.6152; 0.8825] | RMSE log 0.1884
+  c1     [nhay ] n 9,549 | MdAPE 9.79% [7.50; 13.54] | MdPE +0.32% | PPE10 50.9% [38.5; 61.5] | PPE20 77.8% | MAE 12.28 tr/m² | R² 0.6110 [0.4435; 0.6924] | RMSE log 0.2108
+  c2     [chinh] n 9,549 | MdAPE 10.98% [8.46; 14.80] | MdPE +2.06% | PPE10 46.5% [34.4; 57.0] | PPE20 75.5% | MAE 13.31 tr/m² | R² 0.5690 [0.3726; 0.6811] | RMSE log 0.2219
+  c2     [dt   ] n 16,378 | MdAPE 53.31% [25.40; 73.30] | MdPE +42.74% | PPE10 8.0% [4.1; 18.9] | PPE20 16.6% | MAE 45.24 tr/m² | R² -0.8761 [-2.4581; 0.0369] | RMSE log 0.5688
+  c2     [ts   ] n 16,378 | MdAPE 6.51% [5.67; 7.42] | MdPE +0.04% | PPE10 67.5% [62.1; 72.9] | PPE20 90.5% | MAE 8.99 tr/m² | R² 0.7954 [0.6174; 0.8834] | RMSE log 0.1878
+  c2     [nhay ] n 9,549 | MdAPE 7.85% [6.48; 10.32] | MdPE +0.14% | PPE10 59.4% [48.9; 68.0] | PPE20 84.3% | MAE 10.65 tr/m² | R² 0.6832 [0.5673; 0.7447] | RMSE log 0.1902
+Phép so:
+  QĐ c1 − c0 [chinh]: ΔR² -1.8421 [-5.3339; +0.0353] → KTC chứa 0 → không giữ
+  QĐ c2 − c0 [chinh]: ΔR² +0.2192 [+0.0656; +0.4973] → GIỮ
+  PT c1 − c0 [dt]: ΔR² +0.2358 [-0.6252; +1.0257] → (phân tích) chứa 0
+  PT c2 − c0 [dt]: ΔR² -0.0595 [-1.5356; +0.9280] → (phân tích) chứa 0
+  PT c1 − c0 [ts]: ΔR² +0.2514 [+0.1987; +0.3135] → (phân tích) trên 0
+  PT c2 − c0 [ts]: ΔR² +0.2526 [+0.2014; +0.3146] → (phân tích) trên 0
+Nền của c3: c2
+
+===== 2026-11-29 15:47 | vin_mo_hinh.py c0c2 =====
+Phần CV: 16,378 tin; kịch bản chính 9,549; cột c0 (15): ln_dien_tich, so_phong_ngu, so_phong_tam, huong_nha, huong_ban_cong, thang_idx, tinh, tang_so, tang_nhom, ph_so, ph_hdmb, nt_day_du, nt_co_ban, can_goc, cho_thue
+  c0     [chinh] n 9,549 | MdAPE 15.59% [13.41; 18.88] | MdPE +3.33% | PPE10 32.5% [26.0; 38.1] | PPE20 61.5% | MAE 17.26 tr/m² | R² 0.3498 [-0.0100; 0.5221] | RMSE log 0.2725
+  c0     [dt   ] n 16,378 | MdAPE 32.71% [18.11; 104.35] | MdPE +22.18% | PPE10 13.6% [6.0; 26.8] | PPE20 30.3% | MAE 43.03 tr/m² | R² -0.8166 [-2.8728; 0.0820] | RMSE log 0.5598
+  c0     [ts   ] n 16,378 | MdAPE 12.58% [11.11; 14.55] | MdPE +2.24% | PPE10 41.3% [35.9; 46.0] | PPE20 69.5% | MAE 17.27 tr/m² | R² 0.5428 [0.3862; 0.6014] | RMSE log 0.2808
+  c0     [nhay ] n 9,549 | MdAPE 15.47% [13.50; 18.44] | MdPE +7.19% | PPE10 33.1% [27.9; 37.5] | PPE20 61.0% | MAE 17.48 tr/m² | R² 0.3002 [-0.0381; 0.4476] | RMSE log 0.2827
+  c1     [chinh] n 9,549 | MdAPE 15.58% [9.67; 33.74] | MdPE +5.58% | PPE10 36.2% [22.8; 51.4] | PPE20 58.1% | MAE 36.68 tr/m² | R² -1.3464 [-5.0773; 0.5880] | RMSE log 0.5177
+  c1     [dt   ] n 16,378 | MdAPE 48.08% [22.59; 75.21] | MdPE +44.94% | PPE10 10.0% [4.9; 25.4] | PPE20 18.8% | MAE 43.08 tr/m² | R² -0.6137 [-2.0626; -0.0244] | RMSE log 0.5276
+  c1     [ts   ] n 16,378 | MdAPE 6.57% [5.70; 7.54] | MdPE -0.05% | PPE10 67.1% [61.6; 72.5] | PPE20 90.4% | MAE 9.04 tr/m² | R² 0.7938 [0.6161; 0.8816] | RMSE log 0.1886
+  c1     [nhay ] n 9,549 | MdAPE 8.85% [6.57; 12.84] | MdPE -0.92% | PPE10 54.3% [41.3; 66.1] | PPE20 79.5% | MAE 11.43 tr/m² | R² 0.6288 [0.4632; 0.7105] | RMSE log 0.2059
+  c2     [chinh] n 9,549 | MdAPE 8.53% [6.63; 11.71] | MdPE -0.86% | PPE10 56.4% [43.8; 66.3] | PPE20 81.0% | MAE 12.04 tr/m² | R² 0.6053 [0.3860; 0.7167] | RMSE log 0.2123
+  c2     [dt   ] n 16,378 | MdAPE 52.98% [26.85; 71.47] | MdPE +43.19% | PPE10 7.5% [3.7; 18.2] | PPE20 15.5% | MAE 45.32 tr/m² | R² -0.8669 [-2.3983; 0.0162] | RMSE log 0.5675
+  c2     [ts   ] n 16,378 | MdAPE 6.53% [5.71; 7.54] | MdPE -0.14% | PPE10 67.3% [61.6; 72.9] | PPE20 90.3% | MAE 9.03 tr/m² | R² 0.7942 [0.6163; 0.8825] | RMSE log 0.1884
+  c2     [nhay ] n 9,549 | MdAPE 11.75% [8.29; 16.12] | MdPE +3.98% | PPE10 44.2% [31.8; 56.8] | PPE20 73.5% | MAE 13.03 tr/m² | R² 0.6036 [0.4017; 0.7085] | RMSE log 0.2128
+Phép so:
+  QĐ c1 − c0 [chinh]: ΔR² -1.6962 [-5.0940; +0.1382] → KTC chứa 0 → không giữ
+  QĐ c2 − c0 [chinh]: ΔR² +0.2555 [+0.0844; +0.5620] → GIỮ
+  PT c1 − c0 [dt]: ΔR² +0.2029 [-0.6865; +1.0072] → (phân tích) chứa 0
+  PT c2 − c0 [dt]: ΔR² -0.0503 [-1.5698; +0.9681] → (phân tích) chứa 0
+  PT c1 − c0 [ts]: ΔR² +0.2510 [+0.2007; +0.3129] → (phân tích) trên 0
+  PT c2 − c0 [ts]: ΔR² +0.2513 [+0.2005; +0.3142] → (phân tích) trên 0
+Nền của c3: c2
+
+===== 2026-11-29 15:48 | vin_mo_hinh.py c0c2 =====
+Phần CV: 16,378 tin; kịch bản chính 9,549; cột c0 (15): ln_dien_tich, so_phong_ngu, so_phong_tam, huong_nha, huong_ban_cong, thang_idx, tinh, tang_so, tang_nhom, ph_so, ph_hdmb, nt_day_du, nt_co_ban, can_goc, cho_thue
+  c0     [chinh] n 9,549 | MdAPE 15.59% [13.41; 18.88] | MdPE +3.33% | PPE10 32.5% [26.0; 38.1] | PPE20 61.5% | MAE 17.26 tr/m² | R² 0.3498 [-0.0100; 0.5221] | RMSE log 0.2725
+  c0     [dt   ] n 16,378 | MdAPE 32.71% [18.11; 104.35] | MdPE +22.18% | PPE10 13.6% [6.0; 26.8] | PPE20 30.3% | MAE 43.03 tr/m² | R² -0.8166 [-2.8728; 0.0820] | RMSE log 0.5598
+  c0     [ts   ] n 16,378 | MdAPE 12.58% [11.11; 14.55] | MdPE +2.24% | PPE10 41.3% [35.9; 46.0] | PPE20 69.5% | MAE 17.27 tr/m² | R² 0.5428 [0.3862; 0.6014] | RMSE log 0.2808
+  c0     [nhay ] n 9,549 | MdAPE 15.47% [13.50; 18.44] | MdPE +7.19% | PPE10 33.1% [27.9; 37.5] | PPE20 61.0% | MAE 17.48 tr/m² | R² 0.3002 [-0.0381; 0.4476] | RMSE log 0.2827
+  c1     [chinh] n 9,549 | MdAPE 16.97% [10.14; 31.22] | MdPE +6.66% | PPE10 33.9% [20.3; 49.5] | PPE20 55.2% | MAE 20.56 tr/m² | R² 0.1833 [-0.4960; 0.5461] | RMSE log 0.3054
+  c1     [dt   ] n 16,378 | MdAPE 50.71% [26.01; 107.00] | MdPE +46.35% | PPE10 7.6% [3.8; 19.1] | PPE20 16.7% | MAE 51.04 tr/m² | R² -1.1311 [-3.2848; -0.2256] | RMSE log 0.6063
+  c1     [ts   ] n 16,378 | MdAPE 6.59% [5.68; 7.56] | MdPE -0.07% | PPE10 67.0% [61.6; 72.4] | PPE20 90.3% | MAE 9.06 tr/m² | R² 0.7944 [0.6171; 0.8821] | RMSE log 0.1883
+  c1     [nhay ] n 9,549 | MdAPE 8.76% [6.65; 12.18] | MdPE -0.53% | PPE10 55.2% [42.6; 66.7] | PPE20 80.8% | MAE 10.86 tr/m² | R² 0.6548 [0.4964; 0.7313] | RMSE log 0.1986
+  c2     [chinh] n 9,549 | MdAPE 8.96% [6.77; 12.93] | MdPE -2.10% | PPE10 54.2% [41.0; 64.5] | PPE20 78.6% | MAE 14.01 tr/m² | R² 0.5229 [0.1707; 0.6896] | RMSE log 0.2334
+  c2     [dt   ] n 16,378 | MdAPE 48.07% [30.36; 74.35] | MdPE +39.31% | PPE10 6.3% [3.0; 14.5] | PPE20 14.8% | MAE 44.93 tr/m² | R² -0.8660 [-2.4617; 0.0457] | RMSE log 0.5673
+  c2     [ts   ] n 16,378 | MdAPE 6.58% [5.75; 7.49] | MdPE -0.21% | PPE10 67.2% [61.6; 72.7] | PPE20 90.2% | MAE 9.05 tr/m² | R² 0.7941 [0.6169; 0.8827] | RMSE log 0.1884
+  c2     [nhay ] n 9,549 | MdAPE 11.00% [7.85; 14.98] | MdPE +4.05% | PPE10 46.5% [33.6; 59.2] | PPE20 75.7% | MAE 13.15 tr/m² | R² 0.5956 [0.3061; 0.7276] | RMSE log 0.2149
+Phép so:
+  QĐ c1 − c0 [chinh]: ΔR² -0.1664 [-0.5766; +0.1001] → KTC chứa 0 → không giữ
+  QĐ c2 − c0 [chinh]: ΔR² +0.1732 [-0.0862; +0.4850] → KTC chứa 0 → không giữ
+  PT c1 − c0 [dt]: ΔR² -0.3145 [-0.8723; +0.0266] → (phân tích) chứa 0
+  PT c2 − c0 [dt]: ΔR² -0.0494 [-1.6151; +0.7778] → (phân tích) chứa 0
+  PT c1 − c0 [ts]: ΔR² +0.2515 [+0.2003; +0.3128] → (phân tích) trên 0
+  PT c2 − c0 [ts]: ΔR² +0.2513 [+0.1996; +0.3142] → (phân tích) trên 0
+Nền của c3: c0
+
+===== 2026-11-29 15:50 | vin_mo_hinh.py c0c2 =====
+Phần CV: 16,378 tin; kịch bản chính 9,549; cột c0 (15): ln_dien_tich, so_phong_ngu, so_phong_tam, huong_nha, huong_ban_cong, thang_idx, tinh, tang_so, tang_nhom, ph_so, ph_hdmb, nt_day_du, nt_co_ban, can_goc, cho_thue
+  c0     [chinh] n 9,549 | MdAPE 15.59% [13.41; 18.88] | MdPE +3.33% | PPE10 32.5% [26.0; 38.1] | PPE20 61.5% | MAE 17.26 tr/m² | R² 0.3498 [-0.0100; 0.5221] | RMSE log 0.2725
+  c0     [dt   ] n 16,378 | MdAPE 32.71% [18.11; 104.35] | MdPE +22.18% | PPE10 13.6% [6.0; 26.8] | PPE20 30.3% | MAE 43.03 tr/m² | R² -0.8166 [-2.8728; 0.0820] | RMSE log 0.5598
+  c0     [ts   ] n 16,378 | MdAPE 12.58% [11.11; 14.55] | MdPE +2.24% | PPE10 41.3% [35.9; 46.0] | PPE20 69.5% | MAE 17.27 tr/m² | R² 0.5428 [0.3862; 0.6014] | RMSE log 0.2808
+  c0     [nhay ] n 9,549 | MdAPE 15.47% [13.50; 18.44] | MdPE +7.19% | PPE10 33.1% [27.9; 37.5] | PPE20 61.0% | MAE 17.48 tr/m² | R² 0.3002 [-0.0381; 0.4476] | RMSE log 0.2827
+  c1     [chinh] n 9,549 | MdAPE 16.97% [10.14; 31.22] | MdPE +6.66% | PPE10 33.9% [20.3; 49.5] | PPE20 55.2% | MAE 20.56 tr/m² | R² 0.1833 [-0.4960; 0.5461] | RMSE log 0.3054
+  c1     [dt   ] n 16,378 | MdAPE 50.71% [26.01; 107.00] | MdPE +46.35% | PPE10 7.6% [3.8; 19.1] | PPE20 16.7% | MAE 51.04 tr/m² | R² -1.1311 [-3.2848; -0.2256] | RMSE log 0.6063
+  c1     [ts   ] n 16,378 | MdAPE 6.59% [5.68; 7.56] | MdPE -0.07% | PPE10 67.0% [61.6; 72.4] | PPE20 90.3% | MAE 9.06 tr/m² | R² 0.7944 [0.6171; 0.8821] | RMSE log 0.1883
+  c1     [nhay ] n 9,549 | MdAPE 8.76% [6.65; 12.18] | MdPE -0.53% | PPE10 55.2% [42.6; 66.7] | PPE20 80.8% | MAE 10.86 tr/m² | R² 0.6548 [0.4964; 0.7313] | RMSE log 0.1986
+Phép so:
+  QĐ c1 − c0 [chinh]: ΔR² -0.1664 [-0.5766; +0.1001] → KTC chứa 0 → không giữ
+  c2     [chinh] n 9,549 | MdAPE 9.59% [6.98; 15.66] | MdPE -0.59% | PPE10 51.7% [35.6; 64.2] | PPE20 74.9% | MAE 13.97 tr/m² | R² 0.5379 [0.2567; 0.6813] | RMSE log 0.2298
+  c2     [dt   ] n 16,378 | MdAPE 47.89% [31.52; 74.20] | MdPE +40.05% | PPE10 6.2% [3.0; 14.6] | PPE20 14.3% | MAE 44.67 tr/m² | R² -0.8324 [-2.4360; 0.0444] | RMSE log 0.5622
+  c2     [ts   ] n 16,378 | MdAPE 6.60% [5.70; 7.51] | MdPE +0.08% | PPE10 67.3% [61.7; 72.8] | PPE20 89.9% | MAE 9.08 tr/m² | R² 0.7936 [0.6148; 0.8820] | RMSE log 0.1887
+  c2     [nhay ] n 9,549 | MdAPE 8.20% [7.01; 9.91] | MdPE +2.34% | PPE10 58.4% [50.6; 64.5] | PPE20 86.6% | MAE 10.01 tr/m² | R² 0.7113 [0.6026; 0.7770] | RMSE log 0.1816
+  QĐ c2 − c0 [chinh]: ΔR² +0.1881 [-0.0330; +0.4818] → KTC chứa 0 → không giữ
+  PT c1 − c0 [dt]: ΔR² -0.3145 [-0.8723; +0.0266] → (phân tích) chứa 0
+  PT c2 − c0 [dt]: ΔR² -0.0158 [-1.6195; +0.8479] → (phân tích) chứa 0
+  PT c1 − c0 [ts]: ΔR² +0.2515 [+0.2003; +0.3128] → (phân tích) trên 0
+  PT c2 − c0 [ts]: ΔR² +0.2507 [+0.1996; +0.3131] → (phân tích) trên 0
+Nền của c3: c0
+
+===== 2026-11-29 16:40 | vin_mo_hinh.py c3 =====
+Phần CV: 16,378 tin; kịch bản chính 9,549; cột c0 (15): ln_dien_tich, so_phong_ngu, so_phong_tam, huong_nha, huong_ban_cong, thang_idx, tinh, tang_so, tang_nhom, ph_so, ph_hdmb, nt_day_du, nt_co_ban, can_goc, cho_thue
+c3 = c0 + 39 cột OSM (kc_metro_m bản (i)); nền c0
+  c3     [chinh] n 9,549 | MdAPE 10.76% [8.06; 14.86] | MdPE -0.49% | PPE10 47.2% [34.5; 58.8] | PPE20 75.8% | MAE 11.99 tr/m² | R² 0.6019 [0.4412; 0.6715] | RMSE log 0.2133
+  c3     [dt   ] n 16,378 | MdAPE 24.86% [15.19; 35.52] | MdPE +10.28% | PPE10 18.1% [12.8; 32.9] | PPE20 40.0% | MAE 25.57 tr/m² | R² 0.2432 [-0.3879; 0.4867] | RMSE log 0.3613
+  c3     [ts   ] n 16,378 | MdAPE 6.43% [5.58; 7.39] | MdPE +0.03% | PPE10 67.7% [61.9; 73.5] | PPE20 90.2% | MAE 8.97 tr/m² | R² 0.7949 [0.6147; 0.8849] | RMSE log 0.1881
+  c3     [nhay ] n 9,549 | MdAPE 14.14% [10.74; 20.12] | MdPE +6.66% | PPE10 36.3% [25.0; 46.8] | PPE20 65.5% | MAE 14.58 tr/m² | R² 0.5197 [0.1767; 0.7397] | RMSE log 0.2342
+  QĐ c3 − c0 [chinh]: ΔR² +0.2521 [+0.0962; +0.5285] → GIỮ
+  PT c3 − c0 [dt]: ΔR² +1.0598 [-0.0244; +2.8854] → (phân tích) chứa 0
+  PT c3 − c0 [ts]: ΔR² +0.2521 [+0.1999; +0.3163] → (phân tích) trên 0
+  c3_metro_ii [chinh] n 9,549 | MdAPE 10.76% [8.11; 14.84] | MdPE -1.46% | PPE10 47.5% [34.8; 59.0] | PPE20 75.9% | MAE 11.99 tr/m² | R² 0.6020 [0.4441; 0.6719] | RMSE log 0.2132
+  PT-mô tả c3_metro_ii − c3 (độ nhạy) [chinh]: ΔR² +0.0002 [-0.0065; +0.0071] → (phân tích) chứa 0
+Nền của c4: c3
+
+===== 2026-11-29 16:41 | vin_mo_hinh.py c4 =====
+Phần CV: 16,378 tin; kịch bản chính 9,549; cột c0 (15): ln_dien_tich, so_phong_ngu, so_phong_tam, huong_nha, huong_ban_cong, thang_idx, tinh, tang_so, tang_nhom, ph_so, ph_hdmb, nt_day_du, nt_co_ban, can_goc, cho_thue
+c4: 40 cấu hình trên cột của c3 (54 cột, mức giá khu vực không)
+    v6_thu_01: R² 0.5673 | MdAPE 11.70% | 9 s
+    v6_thu_02: R² 0.5976 | MdAPE 10.76% | 3 s
+    v6_thu_03: R² 0.6047 | MdAPE 11.00% | 22 s
+    v6_thu_04: R² 0.6050 | MdAPE 10.74% | 6 s
+    v6_thu_05: R² 0.6010 | MdAPE 10.19% | 2 s
+    v6_thu_06: R² 0.5988 | MdAPE 10.88% | 53 s
+    v6_thu_07: R² 0.5924 | MdAPE 11.44% | 23 s
+    v6_thu_08: R² 0.6109 | MdAPE 10.00% | 4 s
+    v6_thu_09: R² 0.6081 | MdAPE 10.73% | 9 s
+    v6_thu_10: R² 0.6165 | MdAPE 9.89% | 11 s
+    v6_thu_11: R² 0.6048 | MdAPE 10.49% | 10 s
+    v6_thu_12: R² 0.5992 | MdAPE 10.78% | 3 s
+    v6_thu_13: R² 0.6030 | MdAPE 10.80% | 12 s
+    v6_thu_14: R² 0.6123 | MdAPE 10.30% | 11 s
+    v6_thu_15: R² 0.5997 | MdAPE 10.80% | 10 s
+    v6_thu_16: R² 0.5977 | MdAPE 10.47% | 5 s
+    v6_thu_17: R² 0.6021 | MdAPE 11.20% | 8 s
+    v6_thu_18: R² 0.5970 | MdAPE 11.33% | 12 s
+    v6_thu_19: R² 0.6227 | MdAPE 10.88% | 6 s
+    v6_thu_20: R² 0.6033 | MdAPE 11.71% | 13 s
+    v6_thu_21: R² 0.6194 | MdAPE 9.97% | 11 s
+    v6_thu_22: R² 0.6087 | MdAPE 10.22% | 16 s
+    v6_thu_23: R² 0.6230 | MdAPE 9.86% | 9 s
+    v6_thu_24: R² 0.5922 | MdAPE 11.03% | 31 s
+    v6_thu_25: R² 0.5892 | MdAPE 11.46% | 20 s
+    v6_thu_26: R² 0.6227 | MdAPE 10.38% | 13 s
+    v6_thu_27: R² 0.5959 | MdAPE 12.10% | 13 s
+    v6_thu_28: R² 0.5853 | MdAPE 11.71% | 16 s
+    v6_thu_29: R² 0.6127 | MdAPE 10.28% | 27 s
+    v6_thu_30: R² 0.6110 | MdAPE 10.16% | 8 s
+    v6_thu_31: R² 0.5913 | MdAPE 11.24% | 22 s
+    v6_thu_32: R² 0.6219 | MdAPE 10.05% | 6 s
+    v6_thu_33: R² 0.5693 | MdAPE 11.94% | 11 s
+    v6_thu_34: R² 0.6130 | MdAPE 10.19% | 20 s
+    v6_thu_35: R² 0.5898 | MdAPE 11.44% | 15 s
+    v6_thu_36: R² 0.5912 | MdAPE 11.73% | 20 s
+    v6_thu_37: R² 0.5962 | MdAPE 10.75% | 21 s
+    v6_thu_38: R² 0.5931 | MdAPE 10.89% | 7 s
+    v6_thu_39: R² 0.6062 | MdAPE 10.64% | 10 s
+    v6_thu_40: R² 0.5967 | MdAPE 10.26% | 4 s
+  Chọn v6_thu_23 (R² cao nhất ở kịch bản chính; số này lạc quan vì chọn trên chính nó)
+  c4     [chinh] n 9,549 | MdAPE 9.86% [7.47; 13.57] | MdPE +0.41% | PPE10 50.5% [37.5; 61.3] | PPE20 78.1% | MAE 11.71 tr/m² | R² 0.6230 [0.4868; 0.6939] | RMSE log 0.2075
+  c4     [dt   ] n 16,378 | MdAPE 23.70% [15.56; 33.99] | MdPE +9.58% | PPE10 18.8% [13.2; 32.6] | PPE20 41.1% | MAE 24.03 tr/m² | R² 0.2934 [-0.1663; 0.4394] | RMSE log 0.3491
+  c4     [ts   ] n 16,378 | MdAPE 6.40% [5.49; 7.38] | MdPE -0.00% | PPE10 67.9% [62.1; 73.7] | PPE20 90.2% | MAE 8.97 tr/m² | R² 0.7952 [0.6191; 0.8837] | RMSE log 0.1880
+  c4     [nhay ] n 9,549 | MdAPE 11.53% [9.01; 15.10] | MdPE +6.04% | PPE10 44.4% [33.4; 54.4] | PPE20 75.4% | MAE 11.56 tr/m² | R² 0.6503 [0.4305; 0.7786] | RMSE log 0.1999
+  QĐ c4 − c3 [chinh]: ΔR² +0.0211 [-0.0341; +0.0814] → KTC chứa 0 → không giữ
+  PT c4 − c3 [dt]: ΔR² +0.0502 [-0.1346; +0.3341] → (phân tích) chứa 0
+  PT c4 − c3 [ts]: ΔR² +0.0002 [-0.0030; +0.0045] → (phân tích) chứa 0
+Nền của c5: c3
+
+===== 2026-11-29 16:51 | vin_mo_hinh.py c5 =====
+Phần CV: 16,378 tin; kịch bản chính 9,549; cột c0 (15): ln_dien_tich, so_phong_ngu, so_phong_tam, huong_nha, huong_ban_cong, thang_idx, tinh, tang_so, tang_nhom, ph_so, ph_hdmb, nt_day_du, nt_co_ban, can_goc, cho_thue
+c5 = c3 + điểm Ridge TF-IDF (7e, lồng trong fold) + 6 cờ; tham số PARAMS_V4; tỉ lệ cờ (phần CV): dc_chinh_chu 13.1%, dc_ban_gap 12.2%, dc_kinh_doanh 1.7%, dc_view 11.4%, dc_phap_ly_yeu 0.7%, dc_dong_tien 5.2%
+  c5     [chinh] n 9,549 | MdAPE 11.08% [8.23; 15.53] | MdPE -1.56% | PPE10 45.9% [33.2; 57.5] | PPE20 75.0% | MAE 12.23 tr/m² | R² 0.5936 [0.4198; 0.6757] | RMSE log 0.2155
+  c5     [dt   ] n 16,378 | MdAPE 24.04% [15.43; 33.73] | MdPE +11.12% | PPE10 18.2% [12.7; 32.7] | PPE20 40.6% | MAE 24.59 tr/m² | R² 0.2939 [-0.3139; 0.5529] | RMSE log 0.3490
+  c5     [ts   ] n 16,378 | MdAPE 6.34% [5.47; 7.30] | MdPE -0.07% | PPE10 68.8% [63.1; 74.5] | PPE20 91.0% | MAE 8.76 tr/m² | R² 0.8038 [0.6370; 0.8880] | RMSE log 0.1839
+  c5     [nhay ] n 9,549 | MdAPE 13.86% [10.61; 19.88] | MdPE +6.89% | PPE10 36.9% [25.0; 47.5] | PPE20 65.9% | MAE 14.89 tr/m² | R² 0.5137 [0.1632; 0.7413] | RMSE log 0.2357
+Bộ kiểm rò rỉ (mô tả):
+  (1) 30 cụm dương lớn nhất: metropolis; skylake; vinhomes metropolis; liễu giai; giai; royal; liễu; vinhomes skylake; royal city; hồ tây; symphony; metropolis liễu giai; metropolis liễu; phạm hùng; nguyễn chí; westpoint; studio; nguyễn chí thanh; hùng; ba; chí thanh; ba đình; west; metropolis <số>; phạm; sky; city; <số> ngủ; point; vinhomes metropolis liễu
+      30 cụm âm lớn nhất: rainbow; origami; park; grand; grand park; hồ bơi; the rainbow; vinhomes grand; vinhomes grand park; mơ; solari; sổ hồng; ocean; ocean park; <số> net; mộng; beverly solari; chỉ <số>; quận <số>; rainbow vinhomes; the origami; hồng; căn <số> <số>; vinhomes ocean park; rainbow vinhomes grand; <số> vinhomes grand; vinhomes ocean; thấp; vay; trung tâm <số>
+      cụm còn chữ số: 0
+  (2) văn bản đã che giống hệt trải ≥ 2 fold: 3 văn bản, 8 tin
+  (3) tin mẫu (văn bản lặp ≥ 5 lần): 0 tin (0.0%); bỏ khỏi phép chấm: ΔR² c5 − c3 = -0.0083 (toàn bộ: -0.0083)
+  c5_gia [chinh] n 9,549 | MdAPE 11.36% [8.54; 15.72] | MdPE -1.87% | PPE10 45.1% [32.5; 56.4] | PPE20 74.4% | MAE 12.35 tr/m² | R² 0.5850 [0.4135; 0.6629] | RMSE log 0.2177
+  (4) phép giả: ΔR² (c5 giả − c3) = -0.0169 → KHÔNG ĐẠT (ngưỡng |ΔR²| ≤ 0,002)
+  QĐ c5 − c3 [chinh]: ΔR² -0.0083 [-0.0403; +0.0126] → KTC chứa 0 → không giữ
+  PT c5 − c3 [dt]: ΔR² +0.0507 [-0.0210; +0.1402] → (phân tích) chứa 0
+  PT c5 − c3 [ts]: ΔR² +0.0089 [+0.0024; +0.0223] → (phân tích) trên 0
+Bậc cuối: c3

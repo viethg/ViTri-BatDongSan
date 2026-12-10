@@ -1,0 +1,68 @@
+
+===== 2026-11-25 20:24 | quet (điểm 350) =====
+Từ vựng: 49,598 cụm; cụm chứa từ giá / số bằng chữ: 2,339
+  'ba':    8 cụm, |hệ số| lớn nhất 0.177
+  'bảy':    0 cụm, |hệ số| lớn nhất 0.000
+  'bẩy':    5 cụm, |hệ số| lớn nhất 0.022
+  'bốn':    8 cụm, |hệ số| lớn nhất 0.057
+  'chín':    0 cụm, |hệ số| lớn nhất 0.000
+  'củ':    1 cụm, |hệ số| lớn nhất 0.057
+  'giá': 1479 cụm, |hệ số| lớn nhất 0.623
+  'hai':   33 cụm, |hệ số| lớn nhất 0.209
+  'lăm':    0 cụm, |hệ số| lớn nhất 0.000
+  'mươi':    0 cụm, |hệ số| lớn nhất 0.000
+  'mười':    0 cụm, |hệ số| lớn nhất 0.000
+  'mốt':    0 cụm, |hệ số| lớn nhất 0.000
+  'một':  105 cụm, |hệ số| lớn nhất 0.198
+  'nghìn':    0 cụm, |hệ số| lớn nhất 0.000
+  'ngàn':    0 cụm, |hệ số| lớn nhất 0.000
+  'năm':  145 cụm, |hệ số| lớn nhất 0.310
+  'rưỡi':    3 cụm, |hệ số| lớn nhất 0.049
+  'sáu':    6 cụm, |hệ số| lớn nhất 0.193
+  'tr':    0 cụm, |hệ số| lớn nhất 0.000
+  'triệu':    0 cụm, |hệ số| lớn nhất 0.000
+  'trăm':    4 cụm, |hệ số| lớn nhất 0.038
+  'tám':    3 cụm, |hệ số| lớn nhất 0.060
+  'tư':  492 cụm, |hệ số| lớn nhất 0.340
+  'tỉ':    0 cụm, |hệ số| lớn nhất 0.000
+  'tỷ':    0 cụm, |hệ số| lớn nhất 0.000
+  'thương lượng':   66 cụm, |hệ số| lớn nhất 0.183
+Tổng |hệ số| của các cụm này / tổng |hệ số| toàn từ vựng: 4.1%
+20 cụm có |hệ số| lớn nhất:
+    giá chỉ                        số tin  4,819  hệ số -0.623
+    giá chỉ từ                     số tin    227  hệ số -0.553
+    giá siêu                       số tin    564  hệ số -0.385
+    giá cực                        số tin  1,184  hệ số -0.380
+    chủ để tư                      số tin     40  hệ số -0.340
+    giá chỉ <số>                   số tin  4,181  hệ số -0.326
+    hàng năm                       số tin     30  hệ số -0.310
+    giá cực tốt                    số tin    475  hệ số -0.249
+    giá trị                        số tin  2,629  hệ số +0.247
+    đầu tư ở                       số tin     49  hệ số -0.239
+    tư ở                           số tin     49  hệ số -0.239
+    vang giá                       số tin     31  hệ số -0.238
+    còn <số> năm                   số tin     65  hệ số +0.237
+    để tư vấn                      số tin     76  hệ số -0.235
+    để tư                          số tin     76  hệ số -0.235
+    cây lâu năm                    số tin     54  hệ số -0.226
+    hỗ trợ tư                      số tin    481  hệ số +0.219
+    dài <số> giá                   số tin     73  hệ số +0.214
+    giá trị thương                 số tin     73  hệ số +0.213
+    năm mặt                        số tin     31  hệ số -0.212
+
+===== 2026-11-25 20:25 | bo_gia (điểm 350) =====
+fold 0 xong (135 giây)
+fold 1 xong (253 giây)
+fold 2 xong (390 giây)
+fold 3 xong (526 giây)
+fold 4 xong (657 giây)
+bo_gia − v7: ΔR² +0.0172 [+0.0128; +0.0226] | ΔMdAPE -0.52 điểm → không thấy rò rỉ giá (thấp hơn 7e-txt không quá 0,003)
+
+===== 2026-11-25 20:36 | gia (điểm 350) =====
+Đã xáo văn bản giữa các tin phần CV (seed 42); PCA văn bản của v7 giữ nguyên.
+fold 0 xong (137 giây)
+fold 1 xong (267 giây)
+fold 2 xong (405 giây)
+fold 3 xong (540 giây)
+fold 4 xong (676 giây)
+gia − v7: ΔR² +0.0004 [-0.0001; +0.0010] | ΔMdAPE +0.02 điểm → đạt (|ΔR²| ≤ 0,002)

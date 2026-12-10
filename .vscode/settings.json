@@ -1,0 +1,20 @@
+{
+  // LaTeX Workshop: dựng slide bằng XeLaTeX (MiKTeX), tự dựng khi lưu, xem PDF ở tab bên cạnh
+  "latex-workshop.latex.tools": [
+    {
+      "name": "xelatex",
+      "command": "C:/Users/ADMIN/AppData/Local/Programs/MiKTeX/miktex/bin/x64/xelatex.exe",
+      "args": ["-synctex=1", "-interaction=nonstopmode", "-file-line-error", "%DOC%"]
+    }
+  ],
+  "latex-workshop.latex.recipes": [
+    { "name": "xelatex (1 lần, nhanh)", "tools": ["xelatex"] },
+    { "name": "xelatex (2 lần, khi thêm/bớt slide hoặc nút)", "tools": ["xelatex", "xelatex"] }
+  ],
+  "latex-workshop.latex.recipe.default": "first",
+  "latex-workshop.latex.autoBuild.run": "onSave",
+  "latex-workshop.view.pdf.viewer": "tab",
+  // dọn file phụ sau khi dựng, giữ .synctex.gz để Ctrl+click giữa PDF và mã
+  "latex-workshop.latex.autoClean.run": "onBuilt",
+  "latex-workshop.latex.clean.fileTypes": ["*.aux", "*.nav", "*.out", "*.snm", "*.toc", "*.vrb", "*.fls", "*.fdb_latexmk"]
+}

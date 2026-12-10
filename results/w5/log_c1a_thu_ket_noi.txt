@@ -1,0 +1,20 @@
+===== w5 Bước 1a (3): thử kết nối LLM (2026-12-04 15:43) =====
+  Khóa: OPENROUTER_API_KEY có; DEEPSEEK_API_KEY có (không in giá trị)
+  15 tin phần giu_lai (seed 42); độ dài văn bản gửi (ký tự): trung vị 283, tối đa 1200
+
+--- OpenRouter: GET /api/v1/models → HTTP 200
+  Mô hình miễn phí (id kết thúc ':free'): 12 → results/w5/c1a_mo_hinh_free.csv
+  GET /api/v1/key → HTTP 200; lượt miễn phí trong ngày: {'used': 0, 'limit': 1000, 'remaining': 1000}; hạn mức tín dụng (limit) 1, còn 1; is_free_tier False; usage_daily 0
+  Mô hình chọn (theo thứ tự ưu tiên ['deepseek/', 'qwen/', 'meta-llama/llama-3.3-70b', 'google/gemma', 'mistralai/']): google/gemma-4-26b-a4b-it:free
+
+--- DeepSeek: GET /models → HTTP 200; mô hình: ['deepseek-flash', 'deepseek-v4-pro']
+    lượt: {'trang_thai': 'ok', 'so_tin': 5, 'so_dong_tra': 5, 'khop': 5, 'json_doc_duoc': True, 'giay': 1.6, 'token_vao': 1695, 'token_ra': 241, 'chi_phi_usd': 0.0007976999999999999, 'finish': 'stop'}
+    lượt: {'trang_thai': 'ok', 'so_tin': 5, 'so_dong_tra': 5, 'khop': 5, 'json_doc_duoc': True, 'giay': 1.38, 'token_vao': 1032, 'token_ra': 248, 'chi_phi_usd': 0.0006072, 'finish': 'stop'}
+    lượt: {'trang_thai': 'ok', 'so_tin': 5, 'so_dong_tra': 5, 'khop': 5, 'json_doc_duoc': True, 'giay': 1.16, 'token_vao': 1064, 'token_ra': 250, 'chi_phi_usd': 0.0006192, 'finish': 'stop'}
+
+--- Tóm tắt ---
+  openrouter (google/gemma-4-26b-a4b-it:free): 3 lượt POST (trần 3); lượt thành công 0; tin khớp 0/15; JSON đọc được 0/1; giây/lượt [None]; token vào 0, ra 0; chi phí 0.000000 USD
+  deepseek (deepseek-flash): 3 lượt POST (trần 3); lượt thành công 3; tin khớp 15/15; JSON đọc được 3/3; giây/lượt [1.6, 1.38, 1.16]; token vào 3791, ra 739; chi phí 0.002024 USD
+    trường có giá trị (không in nội dung tin): tang_so 2/15; tang_nhom 5/15; view 4/15; nguoi_dang 10/15
+
+  md5 results/w5/c1a_mo_hinh_free.csv: 811892cb31839fefb992bd819e68babf

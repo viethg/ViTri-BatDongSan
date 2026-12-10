@@ -1,0 +1,202 @@
+===== w5 Bước 1b (2): độ đúng regex so với nhãn điều phối (2026-12-04 16:52) =====
+  nhãn data/labels/w5/nhan_dieu_phoi.csv md5 8fc870449a88d8b895938b3f4494b478 (đạt); 150 tin: ngau_nhien 50, lam_giau 100; NHIEU_CAN 22 (không chấm cột của căn)
+  regex data/processed/w5/dac_diem_regex.parquet md5 ca9bb89a2267b4b5fe2590a587212988; regex_dac_diem.py md5 d8aaba5d3c663d598fb7f24fdee52af9
+  tin của mẫu có trong file regex: 150/150
+
+  cột             | ngẫu nhiên: P (n doc gán) R (n nhãn gán) khớp | làm giàu: P R khớp | 150: P R khớp
+  tang_so         | 0.50 (4) 0.67 (3) 0.96 | 0.50 (16) 0.67 (12) 0.85 | 0.50 (20) 0.67 (15) 0.89
+  tang_nhom       | 0.67 (6) 0.67 (6) 0.91 | 0.95 (20) 0.73 (26) 0.90 | 0.89 (26) 0.72 (32) 0.91
+  view            | 0.67 (6) 0.57 (7) 0.91 | 0.93 (28) 0.68 (38) 0.84 | 0.88 (34) 0.67 (45) 0.87
+  can_goc         | 1.00 (4) 0.67 (6) 0.96 | 0.95 (21) 0.87 (23) 0.95 | 0.96 (25) 0.83 (29) 0.95
+  loai_can        | 0.50 (2) 1.00 (1) 0.98 | 0.52 (21) 0.92 (12) 0.88 | 0.52 (23) 0.92 (13) 0.91
+  noi_that        | 0.94 (31) 0.85 (34) 0.89 | 0.94 (33) 0.70 (44) 0.84 | 0.94 (64) 0.77 (78) 0.86
+  so_hong         | 0.95 (19) 0.86 (21) 0.91 | 0.95 (39) 0.80 (46) 0.87 | 0.95 (58) 0.82 (67) 0.88
+  nguoi_dang      | 0.95 (20) 0.63 (30) 0.76 | 0.89 (47) 0.63 (67) 0.72 | 0.91 (67) 0.63 (97) 0.73
+  uu_dai          | 0.86 (7) 0.75 (8) 0.94 | 0.96 (27) 0.90 (29) 0.96 | 0.94 (34) 0.86 (37) 0.95
+  chiet_khau_pct  | 1.00 (2) 1.00 (2) 1.00 | 0.93 (15) 0.74 (19) 0.95 | 0.94 (17) 0.76 (21) 0.97
+  loai_hinh       | 0.00 (1)   -   (0) 0.98 | 0.82 (11) 0.90 (10) 0.97 | 0.75 (12) 0.90 (10) 0.97
+  tinh_trang      | 1.00 (5) 0.28 (18) 0.74 | 0.96 (26) 0.61 (41) 0.84 | 0.97 (31) 0.51 (59) 0.81
+  nam_ban_giao    | 1.00 (1) 0.33 (3) 0.96 | 0.86 (7) 0.38 (16) 0.90 | 0.88 (8) 0.37 (19) 0.92
+  nhieu_can       | 0.60 (5) 0.60 (5) 0.92 | 0.55 (20) 0.65 (17) 0.85 | 0.56 (25) 0.64 (22) 0.87
+
+  Ghi results/w5/c1b_do_dung.csv md5 e2e26c0c9868e221071dfcf77e7349c7
+
+===== w5 Bước 1b (3): thử LLM trên 150 tin (2026-12-04 16:56; UTC 09:56) =====
+  Khóa: DEEPSEEK_API_KEY có; OPENROUTER_API_KEY có (không in giá trị)
+  văn bản 'cau': ký tự trung vị 550, p90 1218, tối đa 2000; rỗng 0
+  văn bản 'full': ký tự trung vị 781, p90 1643, tối đa 2000; rỗng 0
+  prompt hệ thống 4502 ký tự; md5 llm_prompt_dac_diem.py 7ed421c39aaa255bf3cbf182e73ed98c
+
+--- D-cau-25: deepseek-flash, văn bản 'cau', 25 tin/lượt ---
+    D-cau-25 lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 3.21, 'token_vao': 9119, 'token_ra': 915, 'chi_phi_usd': 0.0038336999999999998, 'finish': 'stop'}
+    D-cau-25 lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 3.0, 'token_vao': 9184, 'token_ra': 870, 'chi_phi_usd': 0.0037992, 'finish': 'stop'}
+    D-cau-25 lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 3.4, 'token_vao': 12462, 'token_ra': 981, 'chi_phi_usd': 0.0049158, 'finish': 'stop'}
+    D-cau-25 lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 3.33, 'token_vao': 9447, 'token_ra': 1000, 'chi_phi_usd': 0.0040341, 'finish': 'stop'}
+    D-cau-25 lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 3.3, 'token_vao': 9617, 'token_ra': 1034, 'chi_phi_usd': 0.0041259, 'finish': 'stop'}
+    D-cau-25 lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 3.22, 'token_vao': 10292, 'token_ra': 1012, 'chi_phi_usd': 0.004301999999999999, 'finish': 'stop'}
+  D-cau-25: trung bình precision / recall (150 tin, 12 cột) = (np.float64(0.9459), np.float64(0.8178)); chi phí cộng dồn phép thử DeepSeek 0.0250 USD
+
+--- D-full-25: deepseek-flash, văn bản 'full', 25 tin/lượt ---
+    D-full-25 lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 2.97, 'token_vao': 12079, 'token_ra': 909, 'chi_phi_usd': 0.0047145, 'finish': 'stop'}
+    D-full-25 lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 3.22, 'token_vao': 11943, 'token_ra': 932, 'chi_phi_usd': 0.0047013, 'finish': 'stop'}
+    D-full-25 lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 3.31, 'token_vao': 15320, 'token_ra': 930, 'chi_phi_usd': 0.005712, 'finish': 'stop'}
+    D-full-25 lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 3.36, 'token_vao': 12423, 'token_ra': 1062, 'chi_phi_usd': 0.005001299999999999, 'finish': 'stop'}
+    D-full-25 lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 3.06, 'token_vao': 12143, 'token_ra': 1014, 'chi_phi_usd': 0.0048597, 'finish': 'stop'}
+    D-full-25 lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 3.34, 'token_vao': 13166, 'token_ra': 1041, 'chi_phi_usd': 0.005199, 'finish': 'stop'}
+  D-full-25: trung bình precision / recall (150 tin, 12 cột) = (np.float64(0.9346), np.float64(0.8235)); chi phí cộng dồn phép thử DeepSeek 0.0552 USD
+
+  Cách gửi tốt hơn: 'cau' (D-cau-25; luật: trung bình precision trên 150 tin qua 12 cột, hòa thì recall)
+
+--- D-best-50: deepseek-flash, văn bản 'cau', 50 tin/lượt ---
+    D-best-50 lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 50, 'khop': 50, 'json_doc_duoc': True, 'giay': 5.58, 'token_vao': 16151, 'token_ra': 1932, 'chi_phi_usd': 0.0071637, 'finish': 'stop'}
+    D-best-50 lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 50, 'khop': 50, 'json_doc_duoc': True, 'giay': 6.09, 'token_vao': 19757, 'token_ra': 2131, 'chi_phi_usd': 0.0084843, 'finish': 'stop'}
+    D-best-50 lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 50, 'khop': 50, 'json_doc_duoc': True, 'giay': 6.23, 'token_vao': 17757, 'token_ra': 2165, 'chi_phi_usd': 0.0079251, 'finish': 'stop'}
+  D-best-50: (np.float64(0.9293), np.float64(0.8409)); chi phí cộng dồn phép thử DeepSeek 0.0788 USD (trần 0.15)
+
+--- OpenRouter: GET /key → HTTP 200; lượt miễn phí trong ngày {'used': 0, 'limit': 1000, 'remaining': 1000}; usage_daily 0 ---
+  thăm dò baidu/ernie-5.5-flash-preview:free (1 lượt 25 tin; 429 hai lần liên tiếp → bỏ qua)
+    O-ernie-5.5-flash-preview lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 0, 'json_doc_duoc': False, 'giay': 32.41, 'token_vao': 6664, 'token_ra': 8000, 'chi_phi_usd': 0.0, 'finish': 'length'}
+  → bỏ qua baidu/ernie-5.5-flash-preview:free
+  thăm dò nvidia/nemotron-3.5-lightning:free (1 lượt 25 tin; 429 hai lần liên tiếp → bỏ qua)
+    O-nemotron-3.5-lightning lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 0, 'json_doc_duoc': False, 'giay': 60.01, 'token_vao': 7152, 'token_ra': 8000, 'chi_phi_usd': 0.0, 'finish': 'length'}
+  → bỏ qua nvidia/nemotron-3.5-lightning:free
+  thăm dò nvidia/nemotron-3-ultra-550b-a55b:free (1 lượt 25 tin; 429 hai lần liên tiếp → bỏ qua)
+    O-nemotron-3-ultra-550b-a55b lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 0, 'json_doc_duoc': False, 'giay': 140.53, 'token_vao': 7152, 'token_ra': 8000, 'chi_phi_usd': 0.0, 'finish': 'length'}
+  → bỏ qua nvidia/nemotron-3-ultra-550b-a55b:free
+  thăm dò nvidia/nemotron-3.5-super-vl:free (1 lượt 25 tin; 429 hai lần liên tiếp → bỏ qua)
+    O-nemotron-3.5-super-vl lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 0, 'json_doc_duoc': False, 'giay': 145.02, 'token_vao': 7152, 'token_ra': 8000, 'chi_phi_usd': 0.0, 'finish': 'length'}
+  → bỏ qua nvidia/nemotron-3.5-super-vl:free
+  thăm dò particle-ai/particle-1:free (1 lượt 25 tin; 429 hai lần liên tiếp → bỏ qua)
+    [lỗi] HTTP 429: openrouter/particle-ai/particle-1:free lần 1; {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"particle-ai/particle-1:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use 
+    [lỗi] HTTP 429: openrouter/particle-ai/particle-1:free lần 2; {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"particle-ai/particle-1:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use 
+    O-particle-1 lượt: {'trang_thai': '429 lặp lại', 'http': 429, 'so_tin': 25, 'khop': 0, 'json_doc_duoc': False, 'giay': 0.0, 'token_vao': 0, 'token_ra': 0, 'chi_phi_usd': 0.0, 'finish': None}
+  → bỏ qua particle-ai/particle-1:free
+  thăm dò google/gemma-4-31b-it:free (1 lượt 25 tin; 429 hai lần liên tiếp → bỏ qua)
+    [lỗi] HTTP 429: openrouter/google/gemma-4-31b-it:free lần 1; {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use y
+    [lỗi] HTTP 429: openrouter/google/gemma-4-31b-it:free lần 2; {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use y
+    O-gemma-4-31b-it lượt: {'trang_thai': '429 lặp lại', 'http': 429, 'so_tin': 25, 'khop': 0, 'json_doc_duoc': False, 'giay': 0.0, 'token_vao': 0, 'token_ra': 0, 'chi_phi_usd': 0.0, 'finish': None}
+  → bỏ qua google/gemma-4-31b-it:free
+  thăm dò google/gemma-4-26b-a4b-it:free (1 lượt 25 tin; 429 hai lần liên tiếp → bỏ qua)
+    [lỗi] HTTP 429: openrouter/google/gemma-4-26b-a4b-it:free lần 1; {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to u
+    [lỗi] HTTP 429: openrouter/google/gemma-4-26b-a4b-it:free lần 2; {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to u
+    O-gemma-4-26b-a4b-it lượt: {'trang_thai': '429 lặp lại', 'http': 429, 'so_tin': 25, 'khop': 0, 'json_doc_duoc': False, 'giay': 0.0, 'token_vao': 0, 'token_ra': 0, 'chi_phi_usd': 0.0, 'finish': None}
+  → bỏ qua google/gemma-4-26b-a4b-it:free
+  thăm dò recursive/flint-v1.1:free (1 lượt 25 tin; 429 hai lần liên tiếp → bỏ qua)
+    O-flint-v1.1 lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 0, 'json_doc_duoc': False, 'giay': 57.84, 'token_vao': 6366, 'token_ra': 994, 'chi_phi_usd': 0.0, 'finish': 'error'}
+  → bỏ qua recursive/flint-v1.1:free
+  OpenRouter: mô hình chạy đủ: []; tổng lượt miễn phí phép thử 11
+
+  D-cau-25: {'so_luot': 6, 'so_luot_loi': 0, 'giay_moi_luot_tb': np.float64(3.2), 'token_vao': 60121, 'token_ra': 5812, 'chi_phi_usd': 0.02501, 'luot_json_loi': 0, 'ti_le_tin_thieu': 0.0, 'gia_tri_la': 0}
+
+  D-full-25: {'so_luot': 6, 'so_luot_loi': 0, 'giay_moi_luot_tb': np.float64(3.2), 'token_vao': 77074, 'token_ra': 5888, 'chi_phi_usd': 0.03019, 'luot_json_loi': 0, 'ti_le_tin_thieu': 0.0, 'gia_tri_la': 0}
+
+  D-best-50: {'so_luot': 3, 'so_luot_loi': 0, 'giay_moi_luot_tb': np.float64(6.0), 'token_vao': 53665, 'token_ra': 6228, 'chi_phi_usd': 0.02357, 'luot_json_loi': 0, 'ti_le_tin_thieu': 0.0, 'gia_tri_la': 0}
+
+  precision trên nhóm ngẫu nhiên (n tin bộ đọc gán) / trên 150 tin:
+  tang_so         D-cau-25: 1.00 (2.0) / 1.00 | D-full-25: 0.67 (3.0) / 0.93 | D-best-50: 0.67 (3.0) / 0.92
+  tang_nhom       D-cau-25: 1.00 (5.0) / 1.00 | D-full-25: 1.00 (5.0) / 1.00 | D-best-50: 1.00 (6.0) / 1.00
+  view            D-cau-25: 0.71 (7.0) / 0.88 | D-full-25: 0.71 (7.0) / 0.86 | D-best-50: 0.86 (7.0) / 0.89
+  can_goc         D-cau-25: 1.00 (6.0) / 1.00 | D-full-25: 1.00 (6.0) / 1.00 | D-best-50: 1.00 (6.0) / 1.00
+  nguoi_dang      D-cau-25: 0.96 (25.0) / 0.91 | D-full-25: 0.84 (25.0) / 0.87 | D-best-50: 0.87 (30.0) / 0.83
+  noi_that        D-cau-25: 0.92 (36.0) / 0.90 | D-full-25: 0.91 (35.0) / 0.91 | D-best-50: 0.89 (37.0) / 0.91
+  so_hong         D-cau-25: 1.00 (20.0) / 0.98 | D-full-25: 0.95 (21.0) / 0.95 | D-best-50: 0.95 (21.0) / 0.94
+  loai_hinh       D-cau-25: - (0.0) / 1.00 | D-full-25: - (0.0) / 1.00 | D-best-50: - (0.0) / 1.00
+  tinh_trang      D-cau-25: 1.00 (3.0) / 1.00 | D-full-25: 1.00 (6.0) / 0.97 | D-best-50: 1.00 (5.0) / 0.94
+  uu_dai          D-cau-25: 0.83 (6.0) / 0.94 | D-full-25: 1.00 (6.0) / 0.97 | D-best-50: 1.00 (6.0) / 0.97
+  chiet_khau_pct  D-cau-25: 1.00 (2.0) / 0.95 | D-full-25: 1.00 (2.0) / 0.95 | D-best-50: 1.00 (2.0) / 0.95
+  nhieu_can       D-cau-25: 1.00 (5.0) / 0.79 | D-full-25: 1.00 (5.0) / 0.81 | D-best-50: 1.00 (5.0) / 0.81
+
+  Ghi results/w5/c1b_thu_llm.csv md5 88eb98a46f4196dc5d2d79ba7b488e16; results/w5/c1b_thu_llm_luot.csv md5 c3ee9cf6e3f4e22d316175219a245508
+  Chi phí DeepSeek của phép thử (cộng dồn file trạng thái): 0.0788 USD (trần 0.15)
+
+===== w5 Bước 1b (3, phụ): chẩn đoán OpenRouter, tắt reasoning (2026-12-04 17:05) =====
+  baidu/ernie-5.5-flash-preview:free: HTTP 200, 4.3 s; finish stop; ký tự content 1869, reasoning 0; token vào 6658, ra 874 (reasoning 0); cost 0; JSON đọc được True; số tin trả 25/25
+  nvidia/nemotron-3.5-lightning:free: HTTP 200, 18.7 s; finish stop; ký tự content 5154, reasoning 0; token vào 7152, ra 2502 (reasoning 0); cost 0; JSON đọc được True; số tin trả 25/25
+
+===== w5 Bước 1b (3): thử LLM trên 150 tin (2026-12-04 17:06; UTC 10:06) =====
+  Khóa: DEEPSEEK_API_KEY có; OPENROUTER_API_KEY có (không in giá trị)
+  văn bản 'cau': ký tự trung vị 550, p90 1218, tối đa 2000; rỗng 0
+  văn bản 'full': ký tự trung vị 781, p90 1643, tối đa 2000; rỗng 0
+  prompt hệ thống 4502 ký tự; md5 llm_prompt_dac_diem.py 7ed421c39aaa255bf3cbf182e73ed98c
+
+--- D-cau-25: deepseek-flash, văn bản 'cau', 25 tin/lượt ---
+  D-cau-25: trung bình precision / recall (150 tin, 12 cột) = (np.float64(0.9459), np.float64(0.8178)); chi phí cộng dồn phép thử DeepSeek 0.0788 USD
+
+--- D-full-25: deepseek-flash, văn bản 'full', 25 tin/lượt ---
+  D-full-25: trung bình precision / recall (150 tin, 12 cột) = (np.float64(0.9346), np.float64(0.8235)); chi phí cộng dồn phép thử DeepSeek 0.0788 USD
+
+  Cách gửi tốt hơn: 'cau' (D-cau-25; luật: trung bình precision trên 150 tin qua 12 cột, hòa thì recall)
+
+--- D-best-50: deepseek-flash, văn bản 'cau', 50 tin/lượt ---
+  D-best-50: (np.float64(0.9293), np.float64(0.8409)); chi phí cộng dồn phép thử DeepSeek 0.0788 USD (trần 0.15)
+
+--- OpenRouter: GET /key → HTTP 200; lượt miễn phí trong ngày {'used': 5, 'limit': 1000, 'remaining': 995}; usage_daily 0 ---
+  lượt :free phép thử đã dùng trước lần chạy này: 13
+  thăm dò baidu/ernie-5.5-flash-preview:free (1 lượt 25 tin; 429 hai lần liên tiếp → bỏ qua)
+    [lỗi] HTTP 429: openrouter/baidu/ernie-5.5-flash-preview:free lần 1; {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"baidu/ernie-5.5-flash-preview:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key 
+    O-ernie-5.5-flash-preview lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 3.94, 'token_vao': 6658, 'token_ra': 845, 'chi_phi_usd': 0.0, 'finish': 'stop'}
+    O-ernie-5.5-flash-preview lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 5.22, 'token_vao': 6712, 'token_ra': 1068, 'chi_phi_usd': 0.0, 'finish': 'stop'}
+    O-ernie-5.5-flash-preview lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 5.67, 'token_vao': 9064, 'token_ra': 1032, 'chi_phi_usd': 0.0, 'finish': 'stop'}
+    O-ernie-5.5-flash-preview lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 4.03, 'token_vao': 6808, 'token_ra': 978, 'chi_phi_usd': 0.0, 'finish': 'stop'}
+    O-ernie-5.5-flash-preview lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 5.52, 'token_vao': 7254, 'token_ra': 1202, 'chi_phi_usd': 0.0, 'finish': 'stop'}
+    [lỗi] HTTP 429: openrouter/baidu/ernie-5.5-flash-preview:free lần 1; {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"baidu/ernie-5.5-flash-preview:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key 
+    [lỗi] HTTP 429: openrouter/baidu/ernie-5.5-flash-preview:free lần 2; {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"baidu/ernie-5.5-flash-preview:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key 
+    [lỗi] HTTP 429: openrouter/baidu/ernie-5.5-flash-preview:free lần 3; {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"baidu/ernie-5.5-flash-preview:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key 
+    O-ernie-5.5-flash-preview lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 4.5, 'token_vao': 7477, 'token_ra': 933, 'chi_phi_usd': 0.0, 'finish': 'stop'}
+  O-ernie-5.5-flash-preview: (np.float64(0.8876), np.float64(0.8629)); lượt OpenRouter của phép thử đến giờ 23 (trần 60)
+  thăm dò nvidia/nemotron-3.5-lightning:free (1 lượt 25 tin; 429 hai lần liên tiếp → bỏ qua)
+    O-nemotron-3.5-lightning lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 16.97, 'token_vao': 7152, 'token_ra': 1924, 'chi_phi_usd': 0.0, 'finish': 'stop'}
+    O-nemotron-3.5-lightning lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 26.48, 'token_vao': 7285, 'token_ra': 2886, 'chi_phi_usd': 0.0, 'finish': 'stop'}
+    O-nemotron-3.5-lightning lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 33.39, 'token_vao': 9926, 'token_ra': 3164, 'chi_phi_usd': 0.0, 'finish': 'stop'}
+    O-nemotron-3.5-lightning lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 21.77, 'token_vao': 7419, 'token_ra': 2814, 'chi_phi_usd': 0.0, 'finish': 'stop'}
+    O-nemotron-3.5-lightning lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 19.21, 'token_vao': 7920, 'token_ra': 2100, 'chi_phi_usd': 0.0, 'finish': 'stop'}
+    O-nemotron-3.5-lightning lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 15.05, 'token_vao': 8108, 'token_ra': 1766, 'chi_phi_usd': 0.0, 'finish': 'stop'}
+  O-nemotron-3.5-lightning: (np.float64(0.4563), np.float64(0.5458)); lượt OpenRouter của phép thử đến giờ 29 (trần 60)
+  OpenRouter: mô hình chạy đủ: ['O-ernie-5.5-flash-preview', 'O-nemotron-3.5-lightning']; tổng lượt miễn phí phép thử 29
+
+  D-cau-25: {'so_luot': 6, 'so_luot_loi': 0, 'giay_moi_luot_tb': np.float64(3.2), 'token_vao': 60121, 'token_ra': 5812, 'chi_phi_usd': 0.02501, 'luot_json_loi': 0, 'ti_le_tin_thieu': 0.0, 'gia_tri_la': 0}
+
+  D-full-25: {'so_luot': 6, 'so_luot_loi': 0, 'giay_moi_luot_tb': np.float64(3.2), 'token_vao': 77074, 'token_ra': 5888, 'chi_phi_usd': 0.03019, 'luot_json_loi': 0, 'ti_le_tin_thieu': 0.0, 'gia_tri_la': 0}
+
+  D-best-50: {'so_luot': 3, 'so_luot_loi': 0, 'giay_moi_luot_tb': np.float64(6.0), 'token_vao': 53665, 'token_ra': 6228, 'chi_phi_usd': 0.02357, 'luot_json_loi': 0, 'ti_le_tin_thieu': 0.0, 'gia_tri_la': 0}
+
+  O-ernie-5.5-flash-preview: {'so_luot': 6, 'so_luot_loi': 0, 'giay_moi_luot_tb': np.float64(4.8), 'token_vao': 43973, 'token_ra': 6058, 'chi_phi_usd': 0.0, 'luot_json_loi': 0, 'ti_le_tin_thieu': 0.0, 'gia_tri_la': 0}
+
+  O-nemotron-3.5-lightning: {'so_luot': 6, 'so_luot_loi': 0, 'giay_moi_luot_tb': np.float64(22.1), 'token_vao': 47810, 'token_ra': 14654, 'chi_phi_usd': 0.0, 'luot_json_loi': 0, 'ti_le_tin_thieu': 0.0, 'gia_tri_la': 7}
+
+  precision trên nhóm ngẫu nhiên (n tin bộ đọc gán) / trên 150 tin:
+  tang_so         D-cau-25: 1.00 (2.0) / 1.00 | D-full-25: 0.67 (3.0) / 0.93 | D-best-50: 0.67 (3.0) / 0.92 | O-ernie-5.5-flash-preview: 1.00 (3.0) / 1.00 | O-nemotron-3.5-lightning: 0.67 (3.0) / 0.56
+  tang_nhom       D-cau-25: 1.00 (5.0) / 1.00 | D-full-25: 1.00 (5.0) / 1.00 | D-best-50: 1.00 (6.0) / 1.00 | O-ernie-5.5-flash-preview: 0.71 (7.0) / 0.93 | O-nemotron-3.5-lightning: 0.29 (7.0) / 0.38
+  view            D-cau-25: 0.71 (7.0) / 0.88 | D-full-25: 0.71 (7.0) / 0.86 | D-best-50: 0.86 (7.0) / 0.89 | O-ernie-5.5-flash-preview: 0.56 (9.0) / 0.77 | O-nemotron-3.5-lightning: 0.11 (35.0) / 0.28
+  can_goc         D-cau-25: 1.00 (6.0) / 1.00 | D-full-25: 1.00 (6.0) / 1.00 | D-best-50: 1.00 (6.0) / 1.00 | O-ernie-5.5-flash-preview: 1.00 (5.0) / 0.93 | O-nemotron-3.5-lightning: 0.40 (10.0) / 0.52
+  nguoi_dang      D-cau-25: 0.96 (25.0) / 0.91 | D-full-25: 0.84 (25.0) / 0.87 | D-best-50: 0.87 (30.0) / 0.83 | O-ernie-5.5-flash-preview: 0.96 (27.0) / 0.86 | O-nemotron-3.5-lightning: 0.20 (49.0) / 0.28
+  noi_that        D-cau-25: 0.92 (36.0) / 0.90 | D-full-25: 0.91 (35.0) / 0.91 | D-best-50: 0.89 (37.0) / 0.91 | O-ernie-5.5-flash-preview: 0.92 (36.0) / 0.91 | O-nemotron-3.5-lightning: 0.62 (37.0) / 0.51
+  so_hong         D-cau-25: 1.00 (20.0) / 0.98 | D-full-25: 0.95 (21.0) / 0.95 | D-best-50: 0.95 (21.0) / 0.94 | O-ernie-5.5-flash-preview: 0.95 (20.0) / 0.91 | O-nemotron-3.5-lightning: 0.46 (35.0) / 0.51
+  loai_hinh       D-cau-25: - (0.0) / 1.00 | D-full-25: - (0.0) / 1.00 | D-best-50: - (0.0) / 1.00 | O-ernie-5.5-flash-preview: 0.00 (1.0) / 0.82 | O-nemotron-3.5-lightning: 0.00 (3.0) / 0.10
+  tinh_trang      D-cau-25: 1.00 (3.0) / 1.00 | D-full-25: 1.00 (6.0) / 0.97 | D-best-50: 1.00 (5.0) / 0.94 | O-ernie-5.5-flash-preview: 0.86 (7.0) / 0.82 | O-nemotron-3.5-lightning: 0.28 (36.0) / 0.34
+  uu_dai          D-cau-25: 0.83 (6.0) / 0.94 | D-full-25: 1.00 (6.0) / 0.97 | D-best-50: 1.00 (6.0) / 0.97 | O-ernie-5.5-flash-preview: 0.73 (11.0) / 0.76 | O-nemotron-3.5-lightning: 0.62 (8.0) / 0.73
+  chiet_khau_pct  D-cau-25: 1.00 (2.0) / 0.95 | D-full-25: 1.00 (2.0) / 0.95 | D-best-50: 1.00 (2.0) / 0.95 | O-ernie-5.5-flash-preview: 1.00 (2.0) / 0.95 | O-nemotron-3.5-lightning: 0.67 (3.0) / 0.61
+  nhieu_can       D-cau-25: 1.00 (5.0) / 0.79 | D-full-25: 1.00 (5.0) / 0.81 | D-best-50: 1.00 (5.0) / 0.81 | O-ernie-5.5-flash-preview: 1.00 (4.0) / 1.00 | O-nemotron-3.5-lightning: 0.50 (2.0) / 0.67
+
+  Ghi results/w5/c1b_thu_llm.csv md5 7fc94efdd35084cfaedfbd8529da8f74; results/w5/c1b_thu_llm_luot.csv md5 06b39c97b12b52915d1742ccbb02cae2
+  Chi phí DeepSeek của phép thử (cộng dồn file trạng thái): 0.0788 USD (trần 0.15)
+
+===== w5 Bước 1b (4): chọn nguồn từng cột (2026-12-04 17:10) =====
+  tang_so         → O-ernie-5.5-flash-preview (tốt nhất O-ernie-5.5-flash-preview: P_nn 1.0 n=3, R_nn 1.0; P_150 1.0) | theo 150 tin: O-ernie-5.5-flash-preview 1.0 | nhóm ngẫu nhiên chỉ 3 tin được gán
+  tang_nhom       → D-best-50    (tốt nhất D-best-50: P_nn 1.0 n=6, R_nn 1.0; P_150 1.0) | theo 150 tin: D-best-50 1.0 | nhóm ngẫu nhiên chỉ 6 tin được gán
+  view            → khong_dat    (tốt nhất D-best-50: P_nn 0.857 n=7, R_nn 0.857; P_150 0.886) | theo 150 tin: khong_dat 0.886 | nhóm ngẫu nhiên chỉ 7 tin được gán
+  can_goc         → D-best-50    (tốt nhất D-best-50: P_nn 1.0 n=6, R_nn 1.0; P_150 1.0) | theo 150 tin: D-best-50 1.0 | nhóm ngẫu nhiên chỉ 6 tin được gán
+  loai_can        → khong_dat    (tốt nhất regex: P_nn 0.5 n=2, R_nn 1.0; P_150 0.522) | theo 150 tin: khong_dat 0.522 | nhóm ngẫu nhiên chỉ 2 tin được gán
+  noi_that        → regex        (tốt nhất regex: P_nn 0.935 n=31, R_nn 0.853; P_150 0.938) | theo 150 tin: regex 0.938 
+  so_hong         → D-cau-25     (tốt nhất D-cau-25: P_nn 1.0 n=20, R_nn 0.952; P_150 0.983) | theo 150 tin: D-cau-25 0.983 
+  nguoi_dang      → O-ernie-5.5-flash-preview (tốt nhất O-ernie-5.5-flash-preview: P_nn 0.963 n=27, R_nn 0.867; P_150 0.856) | theo 150 tin: D-cau-25 0.914 
+  uu_dai          → D-best-50    (tốt nhất D-best-50: P_nn 1.0 n=6, R_nn 0.75; P_150 0.968) | theo 150 tin: D-best-50 0.968 | nhóm ngẫu nhiên chỉ 6 tin được gán
+  chiet_khau_pct  → regex        (tốt nhất regex: P_nn 1.0 n=2, R_nn 1.0; P_150 0.941) | theo 150 tin: O-ernie-5.5-flash-preview 0.952 | nhóm ngẫu nhiên chỉ 2 tin được gán
+  loai_hinh       → khong_dat    (tốt nhất regex: P_nn 0.0 n=1, R_nn nan; P_150 0.75) | theo 150 tin: D-best-50 1.0 | nhóm ngẫu nhiên chỉ 1 tin được gán
+  tinh_trang      → D-full-25    (tốt nhất D-full-25: P_nn 1.0 n=6, R_nn 0.333; P_150 0.968) | theo 150 tin: D-cau-25 1.0 | nhóm ngẫu nhiên chỉ 6 tin được gán
+  nam_ban_giao    → regex        (tốt nhất regex: P_nn 1.0 n=1, R_nn 0.333; P_150 0.875) | theo 150 tin: khong_dat 0.875 | nhóm ngẫu nhiên chỉ 1 tin được gán
+  nhieu_can       → D-best-50    (tốt nhất D-best-50: P_nn 1.0 n=5, R_nn 1.0; P_150 0.81) | theo 150 tin: O-ernie-5.5-flash-preview 1.0 | nhóm ngẫu nhiên chỉ 5 tin được gán
+
+  Cột cần LLM (theo luật nhóm ngẫu nhiên): ['tang_so', 'tang_nhom', 'can_goc', 'so_hong', 'nguoi_dang', 'uu_dai', 'tinh_trang', 'nhieu_can']; thuộc đợt 1: ['tang_so', 'tang_nhom', 'can_goc']
+  Cấu hình chạy nền → results/w5/c1b_chay_cau_hinh.json: {'cot_can_llm': ['tang_so', 'tang_nhom', 'can_goc', 'so_hong', 'nguoi_dang', 'uu_dai', 'tinh_trang', 'nhieu_can'], 'chay_nen': True, 'cach_gui': 'cau', 'co_lo_deepseek': 25, 'mo_hinh_openrouter': 'O-ernie-5.5-flash-preview', 'precision_tb_150': {'D-best-50': np.float64(0.9293333333333332), 'D-cau-25': np.float64(0.9459166666666667), 'D-full-25': np.float64(0.9345833333333333), 'O-ernie-5.5-flash-preview': np.float64(0.8875833333333333), 'O-nemotron-3.5-lightning': np.float64(0.4563333333333333)}, 'mo_hinh_openrouter_id': 'baidu/ernie-5.5-flash-preview:free'}
+  Ghi results/w5/c1b_chon_nguon.csv md5 fa7764fd7f725c92a0626d096c7ce650

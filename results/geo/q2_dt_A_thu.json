@@ -1,0 +1,30 @@
+{
+ "nhom": "A",
+ "bat_dau": "2026-12-06 23:17:24",
+ "giay": 6,
+ "giay_tinh": {
+  "quangninh": 5
+ },
+ "trang_thai": "xong",
+ "cot": [
+  "A1__di_khong_hem_m",
+  "A2__so_lan_re",
+  "A3__hem_cut",
+  "A4__di_duong_lon_m",
+  "A5__quanh_co",
+  "A6__bac_nut",
+  "A7__dai_way_m",
+  "A8__loai_way"
+ ],
+ "ti_le_thieu": {
+  "A1__di_khong_hem_m": 0.0,
+  "A2__so_lan_re": 0.0,
+  "A3__hem_cut": 0.0,
+  "A4__di_duong_lon_m": 0.0,
+  "A5__quanh_co": 0.0,
+  "A6__bac_nut": 0.0,
+  "A7__dai_way_m": 0.0,
+  "A8__loai_way": 0.0
+ },
+ "ket_thuc": "2026-12-06 23:17:30"
+}

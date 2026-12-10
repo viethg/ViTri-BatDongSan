@@ -1,0 +1,38 @@
+
+===== 2026-11-26 14:19 | qd | điểm 370 | commit cfca3d4380d23b4164873854050dcfbe6d914bbe =====
+Phần CV Hà Nội: 227,281 tin; 4,576 nhóm đơn vị; 494 phường; phương sai y 0.4773; cột H2 22
+Kho đếm: 225,963 cụm (≥ 20 văn bản); loại 10 cụm lóng giá (235 giây)
+  hn_nen + hn_7e fold 0: xong (136 giây)
+  hn_nen + hn_7e fold 1: xong (274 giây)
+  hn_nen + hn_7e fold 2: xong (400 giây)
+  hn_nen + hn_7e fold 3: xong (521 giây)
+  hn_nen + hn_7e fold 4: xong (624 giây)
+hn_nen: R² 0.7508 | MdAPE 17.72%
+hn_7e: R² 0.8142 | MdAPE 14.82%
+hn_7e − hn_nen: R² 0.7508 → 0.8142 | ΔR² +0.0634 [+0.0532; +0.0764] | ΔMdAPE -2.90 [-3.19; -2.63] | ΔMAE -11.09 [-12.80; -9.74] | ΔPPE10 +5.38 [+4.95; +5.79] | ΔPPE20 +7.77 [+7.14; +8.41] → QUA LUẬT nhưng ΔR² > 0,02: chỉ GIỮ khi kiểm rò rỉ (chế độ kiem) đạt
+  hn_nen: giữa 0.0457 [0.0360; 0.0584] | trong 0.2035 [0.1931; 0.2155] | phần giữa 18.3%
+  hn_7e: giữa 0.0240 [0.0194; 0.0304] | trong 0.1618 [0.1533; 0.1712] | phần giữa 12.9%
+  hn_7e − hn_nen: Δgiữa -0.0217 [-0.0290; -0.0158] | Δtrong -0.0417 [-0.0454; -0.0382]
+Kết thúc 14:35
+
+===== 2026-11-26 14:35 | kiem | điểm 370 | commit cfca3d4380d23b4164873854050dcfbe6d914bbe+sua_chua_commit =====
+Phần CV Hà Nội: 227,281 tin; 4,576 nhóm đơn vị; 494 phường; phương sai y 0.4773; cột H2 22
+Kho đếm: 225,963 cụm (≥ 20 văn bản); loại 10 cụm lóng giá (236 giây)
+Quét: từ vựng 49,998 cụm; la_gia 2,000 (4.1% |hệ số|); có đơn vị giá 10 (0.02%); số liền đơn vị giá 0
+  20 cụm |hệ số| lớn nhất: ba vì -3.59; mặt phố +3.36; đất -3.20; mỹ đức -2.46; xuân mai -2.26; sóc sơn -2.20; yên bài -2.09; tùng thiện -2.01; đất nông nghiệp -1.96; đất nông -1.95; chương mỹ -1.93; sơn tây -1.87; xã -1.86; sóc -1.75; suối -1.68; xưởng -1.65; phú xuyên -1.65; đất vườn -1.60; quốc oai -1.58; sơn -1.56
+Gần trùng (văn bản đã che trùng + diện tích ±1%): 261 tin; tin mẫu: 53 tin
+  gần trùng: CÓ      n     261 | ΔR² +0.0186 [-0.0539; +0.1064] | phần giảm SSE 0.0%
+  gần trùng: KHÔNG   n 227,020 | ΔR² +0.0635 [+0.0530; +0.0777] | phần giảm SSE 100.0%
+  tin mẫu: CÓ        n      53 | ΔR² +0.0350 [+0.0172; +0.0840] | phần giảm SSE 0.0%
+  tin mẫu: KHÔNG     n 227,228 | ΔR² +0.0634 [+0.0532; +0.0764] | phần giảm SSE 100.0%
+gần trùng: nhóm KHÔNG ΔR² +0.0635; nhóm CÓ 0.0% phần giảm SSE → đạt
+tin mẫu: nhóm KHÔNG ΔR² +0.0634; nhóm CÓ 0.0% phần giảm SSE → đạt
+Phép giả: xáo văn bản giữa các tin (seed 42); chỉ điểm Ridge, không 15 cột điều chế.
+  hn_7e-giả fold 0: xong (113 giây)
+  hn_7e-giả fold 1: xong (225 giây)
+  hn_7e-giả fold 2: xong (334 giây)
+  hn_7e-giả fold 3: xong (456 giây)
+  hn_7e-giả fold 4: xong (581 giây)
+hn_7e-giả − hn_nen: R² 0.7508 → 0.7508 | ΔR² +0.0000 [-0.0006; +0.0009] → đạt (|ΔR²| ≤ 0,002)
+Kết luận kiểm rò rỉ: mọi mục đạt → GIỮ hn_7e, bậc cuối Hà Nội = hn_7e
+Kết thúc 15:04

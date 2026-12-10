@@ -1,0 +1,11 @@
+[22:48:18] ===== T9 chế độ mota | commit dd4e135 =====
+[22:48:39] w3_t9_v4_a06: 111 cột, R² 0.8331, MdAPE 14.02% (20 giây)
+[22:48:39] Kiểm: M1 tính lại -0.0010 [-0.0034; +0.0010] khớp W3/eval/t1_anh.csv
+[22:48:39] PCA ảnh 0,6 m (DINOv3, 3×3 ô): trên điểm phần CV, 32 chiều giữ 91.5% phương sai; 8 chiều đầu 78.9%
+[22:48:39] PCA Sentinel-2 (DINOv3, 2,24 km): trên điểm phần CV, 32 chiều giữ 80.5% phương sai; 8 chiều đầu 57.4%
+[22:48:39] M1 (T1, đặt cạnh): (v4 + 32 PCA ResNet50, Sentinel-2) − v4: ΔR² -0.0010 [-0.0034; +0.0010] (-2.7% của 0,036) → không phân biệt được với 0
+[22:48:39] D1 (T2, đặt cạnh): (v4 + 32 PCA DINOv3, Sentinel-2) − v4: ΔR² -0.0022 [-0.0060; +0.0004] (-6.2% của 0,036) → không phân biệt được với 0
+[22:48:39] E1: (v4 + 32 PCA DINOv3, ảnh 0,6 m) − v4: ΔR² -0.0026 [-0.0060; +0.0003] (-7.1% của 0,036) → không phân biệt được với 0
+[22:48:39] E2: (v4 + DINOv3 ảnh 0,6 m) − (v4 + DINOv3 Sentinel-2): ΔR² -0.0003 [-0.0023; +0.0017] (-0.9% của 0,036) → không phân biệt được
+[22:48:39] Điểm 178: KTC của E1 không nằm trên 0 → không chạy phép so với v6.
+[22:48:39] Số phép thử T9 đã chạy: 2. Điểm dừng 3.

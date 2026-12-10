@@ -1,0 +1,20 @@
+Đà Nẵng (phần CV df_scope_cc, không tính tập khóa): 7,848 tin; Vinhomes 0; chỉ nhắc 'vinhome' trong mô tả 9
+Hà Nội: căn hộ chung cư 303,589 → bỏ cho thuê 303,576 → giá, diện tích > 0 257,633 → có phường và (đường hoặc dự án) 203,613 → giá/m² [0,5; 1.500] 203,526 → khử trùng lặp luật C 102,509
+  Hà Nội: Vinhomes 11,024 tin (10.8%) [theo cột 10,911; theo tiêu đề khi cột trống 113]; chỉ nhắc trong mô tả (không tính) 4,002
+Hồ Chí Minh: căn hộ chung cư 279,948 → bỏ cho thuê 279,894 → giá, diện tích > 0 265,005 → có phường và (đường hoặc dự án) 180,725 → giá/m² [0,5; 1.500] 180,648 → khử trùng lặp luật C 70,300
+  Hồ Chí Minh: Vinhomes 6,056 tin (8.6%) [theo cột 6,040; theo tiêu đề khi cột trống 16]; chỉ nhắc trong mô tả (không tính) 720
+
+Đà Nẵng: 0 tin Vinhomes / 7,848 tin chung cư; 0 tên dự án Vinhomes (theo cột, chuẩn hóa). 5 lớn nhất: 
+
+Hà Nội: 11,024 tin Vinhomes / 102,509 tin chung cư; 34 tên dự án Vinhomes (theo cột, chuẩn hóa). 5 lớn nhất: vinhomes ocean park 1,690; zurich vinhomes ocean park 965; vinhomes smart city 858; vinhomes times city 629; sapphire 2 vinhomes ocean park 594
+
+Hồ Chí Minh: 6,056 tin Vinhomes / 70,300 tin chung cư; 12 tên dự án Vinhomes (theo cột, chuẩn hóa). 5 lớn nhất: vinhomes central park 1,271; beverly vinhomes grand park 1,017; origami vinhomes grand park 843; vinhomes golden river 747; vinhomes grand park 739
+
+=== Hà Nội (nhiều tin Vinhomes nhất): Vinhomes so với chung cư còn lại ===
+  Vinhomes: 11,024 tin, 34 dự án có tên, 71 nhóm (dự án hoặc đường|phường) | giá/m² trung vị 80.2 [p5 58.1; p95 138.0] triệu | phương sai ln 0.091 | phương sai giữa nhóm 60.7% | có phòng ngủ 91%, phòng tắm 88%, hướng 71%, tầng/mã căn trong văn bản 8% | quảng cáo 10%
+  chung cư còn lại: 91,485 tin, 813 dự án có tên, 2376 nhóm (dự án hoặc đường|phường) | giá/m² trung vị 79.7 [p5 48.1; p95 136.0] triệu | phương sai ln 0.136 | phương sai giữa nhóm 54.3% | có phòng ngủ 94%, phòng tắm 90%, hướng 56%, tầng/mã căn trong văn bản 10% | quảng cáo 9%
+  Khóa cho luật gán bản 2: 654 tên dự án ≥ 10 tin ở Hà Nội
+  Vinhomes: ước cột tên dự án sai 20.3%, trong đó lệch do tên lồng nhau 16.4%, sai thật 3.9% (mẫu 2,000 tin có cột; văn bản nhắc đúng 1 khóa ở 37%)
+  chung cư còn lại: ước cột tên dự án sai 11.6%, trong đó lệch do tên lồng nhau 3.2%, sai thật 8.3% (mẫu 2,000 tin có cột; văn bản nhắc đúng 1 khóa ở 47%)
+
+Đặt cạnh: chung cư Đà Nẵng phần CV 7,848 tin, phương sai ln 0.172, phương sai giữa nhóm 67.6%, phòng ngủ 91%, phòng tắm 85%, hướng 59%, tầng/mã căn 31%, quảng cáo 33%

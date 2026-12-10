@@ -1,0 +1,104 @@
+===== 2026-12-05 22:00 | A2(b) | thử=True =====
+satclip: 256 chiều, phủ 30.9% tin phần CV
+geoclip: 512 chiều, phủ 30.9% tin phần CV
+
+--- S1 có lịch sử giá (đơn vị chưa thấy) ---
+  a2_L1_osm                    S1     R² 0.3222 MdAPE 34.36% (79 cột, 1 giây)
+  a2_L1_satclip                S1     R² 0.3176 MdAPE 34.31% (58 cột, 1 giây)
+  a2_L1_osm_satclip            S1     R² 0.3213 MdAPE 34.52% (111 cột, 0 giây)
+  a2_L1_geoclip                S1     R² 0.3180 MdAPE 34.34% (58 cột, 0 giây)
+  a2_L1_osm_geoclip            S1     R² 0.3206 MdAPE 34.48% (111 cột, 1 giây)
+  L1                 R² 0.3135 | MdAPE 34.13% [30.09; 39.08] | PPE10 15.0%
+  L1_toa_do          R² 0.3231 | MdAPE 34.59% [30.30; 38.46] | PPE10 14.3%
+  L1_osm             R² 0.3222 | MdAPE 34.36% [30.37; 38.31] | PPE10 14.3%
+  L1_satclip         R² 0.3176 | MdAPE 34.31% [29.98; 39.08] | PPE10 14.9%
+  L1_osm_satclip     R² 0.3213 | MdAPE 34.52% [30.32; 38.03] | PPE10 13.9%
+  L1_geoclip         R² 0.3180 | MdAPE 34.34% [30.01; 38.79] | PPE10 15.0%
+  L1_osm_geoclip     R² 0.3206 | MdAPE 34.48% [30.22; 38.27] | PPE10 13.8%
+  L1_osm − L1                    ΔR² +0.0087 [-0.0104; +0.0281] | ΔMdAPE +0.23 [-1.31; +1.26] điểm %
+  L1_toa_do − L1                 ΔR² +0.0096 [+0.0013; +0.0192] | ΔMdAPE +0.45 [-0.74; +1.09] điểm %
+  L1_satclip − L1                ΔR² +0.0041 [-0.0002; +0.0099] | ΔMdAPE +0.18 [-0.60; +0.54] điểm %
+  L1_osm_satclip − L1_osm        ΔR² -0.0010 [-0.0054; +0.0029] | ΔMdAPE +0.16 [-0.50; +0.49] điểm %
+  L1_satclip − L1_osm            ΔR² -0.0046 [-0.0216; +0.0125] | ΔMdAPE -0.05 [-1.20; +1.11] điểm %
+  L1_satclip − L1_toa_do         ΔR² -0.0055 [-0.0118; +0.0005] | ΔMdAPE -0.28 [-0.97; +0.66] điểm %
+  L1_geoclip − L1                ΔR² +0.0045 [+0.0009; +0.0091] | ΔMdAPE +0.20 [-0.58; +0.64] điểm %
+  L1_osm_geoclip − L1_osm        ΔR² -0.0016 [-0.0057; +0.0022] | ΔMdAPE +0.12 [-0.52; +0.48] điểm %
+  L1_geoclip − L1_osm            ΔR² -0.0043 [-0.0212; +0.0132] | ΔMdAPE -0.02 [-1.18; +1.06] điểm %
+  L1_geoclip − L1_toa_do         ΔR² -0.0052 [-0.0111; +0.0007] | ΔMdAPE -0.25 [-0.90; +0.65] điểm %
+  (5 giây)
+
+--- S2 khu chưa có tin (phường chưa thấy) ---
+  a2_L1_osm                    S2     R² 0.1305 MdAPE 34.83% (79 cột, 1 giây)
+  a2_L1_satclip                S2     R² -0.0717 MdAPE 40.08% (58 cột, 0 giây)
+  a2_L1_osm_satclip            S2     R² 0.1283 MdAPE 34.83% (111 cột, 0 giây)
+  a2_L1_geoclip                S2     R² -0.0617 MdAPE 39.52% (58 cột, 0 giây)
+  a2_L1_osm_geoclip            S2     R² 0.1288 MdAPE 34.82% (111 cột, 1 giây)
+  L1                 R² -0.0983 | MdAPE 40.82% [21.96; 50.46] | PPE10 14.0%
+  L1_toa_do          R² 0.0239 | MdAPE 37.13% [22.62; 46.13] | PPE10 15.2%
+  L1_osm             R² 0.1305 | MdAPE 34.83% [22.30; 43.22] | PPE10 14.2%
+  L1_satclip         R² -0.0717 | MdAPE 40.08% [21.90; 49.78] | PPE10 14.3%
+  L1_osm_satclip     R² 0.1283 | MdAPE 34.83% [21.82; 43.51] | PPE10 14.4%
+  L1_geoclip         R² -0.0617 | MdAPE 39.52% [21.69; 49.37] | PPE10 14.3%
+  L1_osm_geoclip     R² 0.1288 | MdAPE 34.82% [21.82; 43.51] | PPE10 14.3%
+  L1_osm − L1                    ΔR² +0.2288 [-0.0755; +0.5428] | ΔMdAPE -5.99 [-8.69; +4.21] điểm %
+  L1_toa_do − L1                 ΔR² +0.1222 [-0.0302; +0.2908] | ΔMdAPE -3.69 [-5.01; +1.67] điểm %
+  L1_satclip − L1                ΔR² +0.0266 [-0.0022; +0.0599] | ΔMdAPE -0.74 [-1.46; +0.46] điểm %
+  L1_osm_satclip − L1_osm        ΔR² -0.0022 [-0.0071; +0.0061] | ΔMdAPE +0.00 [-0.97; +0.62] điểm %
+  L1_satclip − L1_osm            ΔR² -0.2022 [-0.4845; +0.0791] | ΔMdAPE +5.25 [-4.04; +7.80] điểm %
+  L1_satclip − L1_toa_do         ΔR² -0.0956 [-0.2312; +0.0300] | ΔMdAPE +2.95 [-1.53; +4.11] điểm %
+  L1_geoclip − L1                ΔR² +0.0366 [-0.0018; +0.0829] | ΔMdAPE -1.29 [-1.82; +0.57] điểm %
+  L1_osm_geoclip − L1_osm        ΔR² -0.0017 [-0.0064; +0.0059] | ΔMdAPE -0.01 [-1.01; +0.58] điểm %
+  L1_geoclip − L1_osm            ΔR² -0.1922 [-0.4619; +0.0777] | ΔMdAPE +4.70 [-4.38; +7.50] điểm %
+  L1_geoclip − L1_toa_do         ΔR² -0.0856 [-0.2085; +0.0296] | ΔMdAPE +2.39 [-1.39; +3.78] điểm %
+  (3 giây)
+
+--- S3 độ thưa 10% ---
+  a2_L1_osm                    S3_10  R² 0.1844 MdAPE 36.78% (79 cột, 1 giây)
+  a2_L1_satclip                S3_10  R² 0.1575 MdAPE 37.57% (58 cột, 0 giây)
+  a2_L1_osm_satclip            S3_10  R² 0.1882 MdAPE 36.51% (111 cột, 0 giây)
+  a2_L1_geoclip                S3_10  R² 0.1622 MdAPE 37.73% (58 cột, 0 giây)
+  a2_L1_osm_geoclip            S3_10  R² 0.1882 MdAPE 36.51% (111 cột, 0 giây)
+  L1                 R² 0.1548 | MdAPE 37.83% [32.91; 42.55] | PPE10 12.7%
+  L1_toa_do          R² 0.1722 | MdAPE 37.84% [33.22; 41.75] | PPE10 12.9%
+  L1_osm             R² 0.1844 | MdAPE 36.78% [33.11; 41.42] | PPE10 13.0%
+  L1_satclip         R² 0.1575 | MdAPE 37.57% [33.21; 41.89] | PPE10 13.3%
+  L1_osm_satclip     R² 0.1882 | MdAPE 36.51% [33.23; 41.08] | PPE10 12.8%
+  L1_geoclip         R² 0.1622 | MdAPE 37.73% [33.33; 42.29] | PPE10 13.3%
+  L1_osm_geoclip     R² 0.1882 | MdAPE 36.51% [33.23; 41.08] | PPE10 12.8%
+  L1_osm − L1                    ΔR² +0.0296 [+0.0025; +0.0615] | ΔMdAPE -1.05 [-2.45; +0.43] điểm %
+  L1_toa_do − L1                 ΔR² +0.0174 [-0.0012; +0.0395] | ΔMdAPE +0.00 [-1.13; +0.81] điểm %
+  L1_satclip − L1                ΔR² +0.0028 [-0.0036; +0.0113] | ΔMdAPE -0.26 [-1.33; +0.51] điểm %
+  L1_osm_satclip − L1_osm        ΔR² +0.0038 [-0.0003; +0.0084] | ΔMdAPE -0.27 [-0.68; +0.41] điểm %
+  L1_satclip − L1_osm            ΔR² -0.0269 [-0.0600; +0.0004] | ΔMdAPE +0.79 [-0.48; +1.95] điểm %
+  L1_satclip − L1_toa_do         ΔR² -0.0147 [-0.0378; +0.0057] | ΔMdAPE -0.26 [-1.27; +0.82] điểm %
+  L1_geoclip − L1                ΔR² +0.0074 [+0.0009; +0.0158] | ΔMdAPE -0.10 [-0.94; +0.63] điểm %
+  L1_osm_geoclip − L1_osm        ΔR² +0.0038 [-0.0003; +0.0084] | ΔMdAPE -0.27 [-0.68; +0.41] điểm %
+  L1_geoclip − L1_osm            ΔR² -0.0222 [-0.0520; +0.0035] | ΔMdAPE +0.95 [-0.31; +2.19] điểm %
+  L1_geoclip − L1_toa_do         ΔR² -0.0100 [-0.0310; +0.0082] | ΔMdAPE -0.11 [-0.92; +0.94] điểm %
+  (3 giây)
+
+--- S3 độ thưa 2% ---
+  a2_L1_osm                    S3_02  R² -0.1209 MdAPE 43.54% (79 cột, 0 giây)
+  a2_L1_satclip                S3_02  R² -0.1491 MdAPE 42.97% (58 cột, 0 giây)
+  a2_L1_osm_satclip            S3_02  R² -0.1165 MdAPE 43.59% (111 cột, 0 giây)
+  a2_L1_geoclip                S3_02  R² -0.1462 MdAPE 42.71% (58 cột, 0 giây)
+  a2_L1_osm_geoclip            S3_02  R² -0.1166 MdAPE 43.62% (111 cột, 0 giây)
+  L1                 R² -0.1804 | MdAPE 43.82% [39.33; 48.00] | PPE10 10.0%
+  L1_toa_do          R² -0.1526 | MdAPE 43.10% [38.91; 47.55] | PPE10 10.1%
+  L1_osm             R² -0.1209 | MdAPE 43.54% [39.76; 47.64] | PPE10 9.8%
+  L1_satclip         R² -0.1491 | MdAPE 42.97% [38.01; 47.13] | PPE10 9.5%
+  L1_osm_satclip     R² -0.1165 | MdAPE 43.59% [39.76; 47.50] | PPE10 9.5%
+  L1_geoclip         R² -0.1462 | MdAPE 42.71% [38.20; 47.22] | PPE10 9.5%
+  L1_osm_geoclip     R² -0.1166 | MdAPE 43.62% [39.76; 47.51] | PPE10 9.6%
+  L1_osm − L1                    ΔR² +0.0595 [+0.0104; +0.1184] | ΔMdAPE -0.29 [-1.34; +1.61] điểm %
+  L1_toa_do − L1                 ΔR² +0.0278 [-0.0016; +0.0590] | ΔMdAPE -0.72 [-1.82; +0.86] điểm %
+  L1_satclip − L1                ΔR² +0.0313 [+0.0173; +0.0492] | ΔMdAPE -0.85 [-1.60; -0.10] điểm %
+  L1_osm_satclip − L1_osm        ΔR² +0.0045 [-0.0006; +0.0107] | ΔMdAPE +0.05 [-0.41; +0.60] điểm %
+  L1_satclip − L1_osm            ΔR² -0.0281 [-0.0872; +0.0214] | ΔMdAPE -0.57 [-2.58; +0.55] điểm %
+  L1_satclip − L1_toa_do         ΔR² +0.0035 [-0.0237; +0.0345] | ΔMdAPE -0.13 [-1.72; +0.95] điểm %
+  L1_geoclip − L1                ΔR² +0.0342 [+0.0204; +0.0520] | ΔMdAPE -1.11 [-1.64; -0.12] điểm %
+  L1_osm_geoclip − L1_osm        ΔR² +0.0043 [-0.0008; +0.0105] | ΔMdAPE +0.08 [-0.42; +0.61] điểm %
+  L1_geoclip − L1_osm            ΔR² -0.0253 [-0.0813; +0.0219] | ΔMdAPE -0.83 [-2.53; +0.42] điểm %
+  L1_geoclip − L1_toa_do         ΔR² +0.0064 [-0.0199; +0.0348] | ΔMdAPE -0.39 [-1.75; +0.92] điểm %
+  (2 giây)
+Xong A2(b).

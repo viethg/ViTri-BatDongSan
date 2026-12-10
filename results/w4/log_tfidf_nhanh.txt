@@ -1,0 +1,12 @@
+
+===== 2026-11-26 11:25 | kiểm TF-IDF nhanh (điểm 362) =====
+Đếm toàn phần CV: 256,354 văn bản × 199,349 cụm (≥ 20 văn bản), nnz 67,528,633; 146 giây; bộ nhớ đỉnh 2.70 GB
+Fold ngoài 0 (6 lần khớp): 57 giây (cách cũ khoảng 420 giây). Lệch lớn nhất so với cách cũ: tin học 5.56e-04, tin kiểm tra 1.34e-04 → KHÔNG ĐẠT: không dùng cách mới
+
+===== 2026-11-26 11:40 | kiểm TF-IDF nhanh (điểm 362) =====
+Đếm toàn phần CV: 256,354 văn bản × 199,349 cụm (≥ 20 văn bản), nnz 67,528,633; 173 giây; bộ nhớ đỉnh 2.70 GB
+Fold ngoài 0 (6 lần khớp): 399 giây (cách cũ khoảng 420 giây). Lệch lớn nhất so với cách cũ: tin học 0.00e+00, tin kiểm tra 0.00e+00 → ĐẠT (≤ 1e-6)
+
+===== 2026-11-26 11:50 | kiểm TF-IDF nhanh (điểm 362) =====
+Nạp kho đếm đã lưu.
+Fold ngoài 0 (6 lần khớp): 78 giây (cách cũ khoảng 420 giây). Lệch lớn nhất so với cách cũ: tin học 0.00e+00, tin kiểm tra 0.00e+00 → ĐẠT (≤ 1e-6)

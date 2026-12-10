@@ -1,0 +1,69 @@
+
+====================================================================================================
+1'. ĐỐI CHIẾU SỐ CỦA BÁO CÁO (mục 1)
+====================================================================================================
+Báo cáo: 1.298 nhóm trộn loại, 6.418 tin. Đo lại:
+  quy tắc hiện tại (có điều kiện đường kiểu số): 1,277 nhóm, 6,615 tin
+  không có điều kiện đường kiểu số            : 1,294 nhóm, 6,693 tin
+  chỉ khóa (đường, phường, giá, diện tích), không union-find: 1,298 nhóm, 6,418 tin
+Bước 6 bỏ 48,383 / 98,920 = 48.91% (báo cáo: 48.383, 48,91%)
+
+Ví dụ nguyễn tất thành / xuân hà, 15.5 tỷ, 125 m²: 39 tin mang đúng khóa, thuộc 1 nhóm
+  nhóm cỡ 48 | loại {'Đất': 41, 'Nhà': 7} | số cặp (giá, diện tích) 3 | tin giữ: Đất, Nguyễn Tất Thành / Xuân Hà, 15.5 tỷ, 125 m² | tin giữ mang đúng khóa: True
+
+Ví dụ diên hồng / hòa xuân, 7 tỷ, 100 m²: 35 tin mang đúng khóa, thuộc 1 nhóm
+  nhóm cỡ 54 | loại {'Đất': 48, 'Nhà': 5, 'Biệt thự/Nhà liền kề': 1} | số cặp (giá, diện tích) 2 | tin giữ: Đất, Diên Hồng / Hòa Xuân, 7.5 tỷ, 100 m² | tin giữ mang đúng khóa: False
+Kiểu dữ liệu cột: {'frontage_width': 'float64', 'floor_count': 'float64', 'bedroom_count': 'float64'}
+Nhóm ≥2 tin có >1 giá trị frontage_width: bỏ qua thiếu 1,978; tính cả thiếu là một giá trị 5,782 (báo cáo 5.885)
+Nhóm ≥2 tin có >1 giá trị floor_count: bỏ qua thiếu 232; tính cả thiếu là một giá trị 5,806 (báo cáo 5.720)
+Nhóm ≥2 tin có >1 giá trị bedroom_count: bỏ qua thiếu 788; tính cả thiếu là một giá trị 2,966 (báo cáo 2.965)
+Nhắc lại 1a (log_audit_1111.txt): tin giữ là nguyên một dòng; đặc trưng của tin giữ là của chính tin đó, không lấy từ tin khác trong nhóm.
+
+====================================================================================================
+2. GẦN TRÙNG TRÊN df_scope VÀ FOLD
+====================================================================================================
+
+-- tiêu đề = name_raw (nguyên văn)
+(i) cùng (tiêu đề, giá, diện tích, phường), khác đường [street_raw]: 251 nhóm / 503 tin | vượt fold_unit: 195 nhóm / 391 tin
+(i) cùng (tiêu đề, giá, diện tích, phường), khác đường [street_key]: 247 nhóm / 495 tin | vượt fold_unit: 195 nhóm / 391 tin
+(ii) cùng (tiêu đề, giá, diện tích), khác phường: 24 nhóm / 48 tin | vượt fold_ward: 22 nhóm / 44 tin
+(iii) cùng (tiêu đề, diện tích, đơn vị), khác giá: 933 nhóm / 1,899 tin | vượt fold_time: 248 nhóm / 518 tin | vượt fold_random: 766 nhóm / 1,564 tin
+
+-- tiêu đề = name_n (NFC, chữ thường, gộp khoảng trắng)
+(i) cùng (tiêu đề, giá, diện tích, phường), khác đường [street_raw]: 325 nhóm / 652 tin | vượt fold_unit: 256 nhóm / 514 tin
+(i) cùng (tiêu đề, giá, diện tích, phường), khác đường [street_key]: 320 nhóm / 642 tin | vượt fold_unit: 256 nhóm / 514 tin
+(ii) cùng (tiêu đề, giá, diện tích), khác phường: 34 nhóm / 68 tin | vượt fold_ward: 32 nhóm / 64 tin
+(iii) cùng (tiêu đề, diện tích, đơn vị), khác giá: 1,129 nhóm / 2,297 tin | vượt fold_time: 283 nhóm / 591 tin | vượt fold_random: 929 nhóm / 1,896 tin
+Báo cáo: (i) 320 nhóm / 642 tin, 256 nhóm vượt fold_unit; (ii) 354 / 710; (iii) 1.141 / 2.321, 284 nhóm / 593 tin vượt fold_time, 938 nhóm vượt fold_random.
+
+-- Thử gộp unit_cv bằng liên kết gần trùng (i) và (ii) (tiêu đề chuẩn hóa name_n, như định nghĩa khớp số (i) của báo cáo) thành nhóm chia fold
+Đơn vị trước: 3,962; nhóm sau khi gộp: 3,825; số lần nối: 137
+Đơn vị nằm trong nhóm có ≥2 đơn vị: 259 đơn vị, thuộc 122 nhóm, chứa 9,815 tin
+Nhóm lớn nhất: 915 tin, 6 đơn vị, 2 phường; đơn vị lớn nhất trước khi gộp: 647 tin
+Top 5 nhóm theo số tin: 915 tin/6 đv/2 phường, 548 tin/4 đv/1 phường, 462 tin/5 đv/2 phường, 400 tin/3 đv/3 phường, 384 tin/4 đv/1 phường
+
+====================================================================================================
+3. REGEX "m2" (W2/regex_extract.py dòng 11)
+====================================================================================================
+Dòng 11 hiện tại: _M = rf"{NUM}\s*m(?:ét|et)?(?:(\d{{1,2}})(?![\d²m]))?(?![²2\w])"   # 7m, 7,5m, 7m5, 10m50 (không nhận m2)
+Bản so sánh (chỉ dùng trong audit, không sửa file): thay (?:(\d{{1,2}})(?![\d²m]))? bằng (?:(?!2(?![\d²m]))(\d{{1,2}})(?![\d²m]))?
+Kiểm nhanh: 'ngang 5m2' → 5.2 (hiện tại) / nan (so sánh); 'ngang 4,5m2' → 4.7 / nan ; 'ngang 7m5' → 7.5 / 7.5
+
+mặt tiền: regex hiện tại khớp re_frontage trong tab_features.parquet: True | giá trị khác giữa hai bản: 181 tin
+
+độ rộng đường: regex hiện tại khớp re_road_width trong tab_features.parquet: True | giá trị khác giữa hai bản: 61 tin
+Giá trị nguồn (cột *_nguon) của các tin khác: {('mặt tiền', 'goc'): 148, ('mặt tiền', 'regex'): 32, ('mặt tiền', 'thieu'): 1, ('độ rộng đường', 'goc'): 22, ('độ rộng đường', 'regex'): 39}
+Báo cáo: 188 mặt tiền + 22 độ rộng đường sai; 49 vào mô hình. Đo lại: 181 + 61; vào mô hình (cột gốc trống, giá trị mô hình = regex hiện tại): mặt tiền 32, độ rộng đường 39
+Phần lẻ đọc được sau 'm' ở các tin khác: {'2': 230, '': 12}
+Quy tắc x10 đã dùng regex thay cột gốc: mặt tiền 5 tin, độ rộng đường 1 tin; trong đó thuộc nhóm 'm2': 0
+Đã in 20 ca: W2/audit/m2_20_ca.txt; toàn bộ: W2/audit/m2_tat_ca.csv; ca vào mô hình: W2/audit/m2_vao_mo_hinh.csv
+
+====================================================================================================
+6'. TIN THUÊ: DỰNG LẠI BƯỚC 1–5 TỪ danang_raw
+====================================================================================================
+Dựng lại: bước 1 loại 5; còn sau bước 4: 100,934; sau bước 5: 98,920 (funnel.csv: 100.934 và 98.920)
+Tên có chữ thuê, không có chữ bán (quy tắc v1 của notebook): toàn bộ 1,824 (báo cáo 1.072) | bị bước 1 loại 5 | còn sau bước 4: 684 | bước 5 loại vì < p1: 7, > p99: 16 | còn sau bước 5: 661
+  bị loại vì < p1: giá (tỷ) trung vị 3.390, nhỏ nhất 0.008; giá < 1 tỷ: 2; giá ≤ 100 triệu: 2
+  còn sau bước 5: giá (tỷ) trung vị 13.700, nhỏ nhất 2.820; giá < 1 tỷ: 0; giá ≤ 100 triệu: 0
+Tin v1 có trong df_scope (nối qua W2/scope_ids.csv): 377 (báo cáo nêu 377 tin 'thuê không bán', không rõ trên tập nào)
+Giá nhỏ nhất của tin v1 trong df_scope: 2.820 tỷ

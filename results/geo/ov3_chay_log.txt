@@ -1,0 +1,76 @@
+
+===== ov3 2026-12-09 14:12:19 (pid 29848) | RAM trống 3.0 GB =====
+Tin phát triển: 38,480; TP. HCM cũ 10,473, ngoài 28,007
+Kiểm tái tạo 22 cột tiện ích so với q1_osm_E: lệch lớn nhất 0
+Overture khung lon 105.259–109.596, lat 9.800–21.688: 1,621,807 điểm; thuộc 7 nhóm 406,518; nguồn OSM 0
+  ≥ 0.5: Overture 306,607; có OSM cùng nhóm trong 50 m 45,665; thêm 260,942; OSM 7 nhóm 42,129 | thêm theo nhóm {'an_uong': 180883, 'truong': 30950, 'benh_vien_phong_kham': 21060, 'sieu_thi_chtl': 19893, 'ngan_hang_atm': 5626, 'cong_vien': 1892, 'cho': 638}
+  gop05: POI 357,422 (OSM 96,480); nhóm cột gốc {'giao_duc': 39368, 'y_te': 25286, 'cho_sieu_thi': 29509, 'an_uong': 196511, 'tai_chinh': 9917, 'du_lich': 8238, 'giai_tri': 14335, 'ton_giao': 5338, 'cua_hang': 39976}; n_poi_500m trung vị 5 (OSM 1)
+  ≥ 0.8: Overture 113,902; có OSM cùng nhóm trong 50 m 20,202; thêm 93,700; OSM 7 nhóm 42,129 | thêm theo nhóm {'an_uong': 63560, 'truong': 15813, 'benh_vien_phong_kham': 6873, 'sieu_thi_chtl': 5735, 'ngan_hang_atm': 1303, 'cong_vien': 326, 'cho': 90}
+  gop08: POI 190,180 (OSM 96,480); nhóm cột gốc {'giao_duc': 24231, 'y_te': 11099, 'cho_sieu_thi': 14803, 'an_uong': 79188, 'tai_chinh': 5594, 'du_lich': 8238, 'giai_tri': 12769, 'ton_giao': 5338, 'cua_hang': 25818}; n_poi_500m trung vị 2 (OSM 1)
+[fold 42] goc (OSM): (B,E+) MdAPE 26.453% (20 s)
+ĐIỂM DỪNG 1: (B,E+) 26.453% so với 26,453% → lệch 0.000 điểm %; lệch dự đoán lớn nhất so OOF geo_q 0.00e+00
+[fold 42] bo_poi: (B,E+) MdAPE 26.678% (21 s; tổng 113 s)
+[fold 42] gop05: (B,E+) MdAPE 26.115% (19 s; tổng 132 s)
+[fold 42] gop08: (B,E+) MdAPE 26.266% (18 s; tổng 150 s)
+[fold 43] goc (OSM): (B,E+) MdAPE 26.238% (23 s)
+[fold 43] bo_poi: (B,E+) MdAPE 26.626% (18 s; tổng 251 s)
+[fold 43] gop05: (B,E+) MdAPE 25.841% (22 s; tổng 273 s)
+[fold 43] gop08: (B,E+) MdAPE 25.971% (28 s; tổng 301 s)
+ov3 xong (301 s)
+
+===== ov3 tổng hợp =====
+[fold 42] Gộp               OSM ∪ Overture (≥ 0,5) − OSM: ΔMdAPE -0.338 [-0.701; +0.061] | ΔPPE10 +0.62 [+0.10; +1.14]
+[fold 42] Gộp               OSM ∪ Overture (≥ 0,8) − OSM: ΔMdAPE -0.187 [-0.554; +0.124] | ΔPPE10 +0.66 [+0.15; +1.13]
+[fold 42] Gộp               OSM − bỏ cột tiện ích: ΔMdAPE -0.225 [-0.579; +0.138] | ΔPPE10 -0.29 [-0.85; +0.31]
+[fold 42] TP. HCM cũ        OSM ∪ Overture (≥ 0,5) − OSM: ΔMdAPE -0.678 [-1.208; -0.207] | ΔPPE10 +0.85 [-0.02; +1.75]
+[fold 42] TP. HCM cũ        OSM ∪ Overture (≥ 0,8) − OSM: ΔMdAPE -0.222 [-0.775; +0.200] | ΔPPE10 +0.23 [-0.57; +0.97]
+[fold 42] TP. HCM cũ        OSM − bỏ cột tiện ích: ΔMdAPE +0.417 [-0.007; +0.737] | ΔPPE10 -1.08 [-2.13; +0.04]
+[fold 42] Ngoài TP. HCM cũ  OSM ∪ Overture (≥ 0,5) − OSM: ΔMdAPE -0.364 [-0.797; +0.140] | ΔPPE10 +0.53 [-0.08; +1.11]
+[fold 42] Ngoài TP. HCM cũ  OSM ∪ Overture (≥ 0,8) − OSM: ΔMdAPE -0.368 [-0.777; +0.049] | ΔPPE10 +0.82 [+0.31; +1.40]
+[fold 42] Ngoài TP. HCM cũ  OSM − bỏ cột tiện ích: ΔMdAPE -0.394 [-0.880; +0.027] | ΔPPE10 +0.01 [-0.59; +0.70]
+[fold 43] Gộp               OSM ∪ Overture (≥ 0,5) − OSM: ΔMdAPE -0.397 [-0.772; -0.071] | ΔPPE10 +0.28 [-0.29; +0.88]
+[fold 43] Gộp               OSM ∪ Overture (≥ 0,8) − OSM: ΔMdAPE -0.267 [-0.609; +0.041] | ΔPPE10 +0.06 [-0.40; +0.55]
+[fold 43] Gộp               OSM − bỏ cột tiện ích: ΔMdAPE -0.388 [-0.735; -0.053] | ΔPPE10 +0.11 [-0.38; +0.65]
+[fold 43] TP. HCM cũ        OSM ∪ Overture (≥ 0,5) − OSM: ΔMdAPE -0.568 [-1.106; -0.218] | ΔPPE10 +1.39 [+0.47; +2.43]
+[fold 43] TP. HCM cũ        OSM ∪ Overture (≥ 0,8) − OSM: ΔMdAPE -0.334 [-0.713; +0.125] | ΔPPE10 +0.47 [-0.38; +1.26]
+[fold 43] TP. HCM cũ        OSM − bỏ cột tiện ích: ΔMdAPE +0.281 [-0.169; +0.774] | ΔPPE10 -0.75 [-1.70; +0.07]
+[fold 43] Ngoài TP. HCM cũ  OSM ∪ Overture (≥ 0,5) − OSM: ΔMdAPE -0.236 [-0.680; +0.205] | ΔPPE10 -0.14 [-0.85; +0.52]
+[fold 43] Ngoài TP. HCM cũ  OSM ∪ Overture (≥ 0,8) − OSM: ΔMdAPE -0.134 [-0.550; +0.280] | ΔPPE10 -0.09 [-0.72; +0.45]
+[fold 43] Ngoài TP. HCM cũ  OSM − bỏ cột tiện ích: ΔMdAPE -0.576 [-1.038; -0.125] | ΔPPE10 +0.44 [-0.25; +1.09]
+đã ghi results/geo/ov3_bang.csv (30 dòng)
+đã ghi figures/fig_geo_ov3_hieu.png
+
+===== ov3 2026-12-09 14:25:29 (pid 12488) | RAM trống 2.9 GB =====
+Tin phát triển: 38,480; TP. HCM cũ 10,473, ngoài 28,007
+Kiểm tái tạo 22 cột tiện ích so với q1_osm_E: lệch lớn nhất 0
+[fold 44] goc (OSM): (B,E+) MdAPE 26.265% (24 s)
+[fold 44] bo_poi: (B,E+) MdAPE 26.415% (21 s; tổng 95 s)
+[fold 44] gop05: (B,E+) MdAPE 25.915% (23 s; tổng 117 s)
+[fold 44] gop08: (B,E+) MdAPE 25.973% (28 s; tổng 146 s)
+[fold 45] goc (OSM): (B,E+) MdAPE 26.321% (25 s)
+[fold 45] bo_poi: (B,E+) MdAPE 26.438% (20 s; tổng 246 s)
+[fold 45] gop05: (B,E+) MdAPE 25.849% (34 s; tổng 280 s)
+[fold 45] gop08: (B,E+) MdAPE 25.876% (31 s; tổng 311 s)
+[fold 46] goc (OSM): (B,E+) MdAPE 26.631% (22 s)
+[fold 46] bo_poi: (B,E+) MdAPE 27.017% (23 s; tổng 422 s)
+[fold 46] gop05: (B,E+) MdAPE 26.181% (20 s; tổng 442 s)
+[fold 46] gop08: (B,E+) MdAPE 26.193% (16 s; tổng 458 s)
+ov3 xong (458 s)
+
+===== ov3 độ ổn định 5 seed (điểm 507, chỉ mô tả) =====
+  Gộp               OSM ∪ Overture (≥ 0,5) − OSM: s42 -0.338 [-0.701; +0.061] | s43 -0.397 [-0.772; -0.071] | s44 -0.350 [-0.685; -0.026] | s45 -0.471 [-0.787; -0.124] | s46 -0.450 [-0.838; -0.171] → 5/5 seed âm, 4/5 KTC không chứa 0 (trong đó dương 0); TB -0.401
+  Gộp               OSM ∪ Overture (≥ 0,8) − OSM: s42 -0.187 [-0.554; +0.124] | s43 -0.267 [-0.609; +0.041] | s44 -0.292 [-0.611; +0.030] | s45 -0.445 [-0.723; -0.153] | s46 -0.438 [-0.792; -0.157] → 5/5 seed âm, 2/5 KTC không chứa 0 (trong đó dương 0); TB -0.326
+  Gộp               OSM − bỏ cột tiện ích: s42 -0.225 [-0.579; +0.138] | s43 -0.388 [-0.735; -0.053] | s44 -0.150 [-0.555; +0.291] | s45 -0.118 [-0.470; +0.243] | s46 -0.386 [-0.688; -0.014] → 5/5 seed âm, 2/5 KTC không chứa 0 (trong đó dương 0); TB -0.253
+  Gộp               OSM ∪ Overture (≥ 0,5) − bỏ cột tiện ích: s42 -0.563 [-0.933; -0.150] | s43 -0.785 [-1.164; -0.464] | s44 -0.500 [-0.923; -0.083] | s45 -0.589 [-0.967; -0.218] | s46 -0.836 [-1.223; -0.457] → 5/5 seed âm, 5/5 KTC không chứa 0 (trong đó dương 0); TB -0.655
+  Gộp               OSM ∪ Overture (≥ 0,8) − bỏ cột tiện ích: s42 -0.411 [-0.836; -0.074] | s43 -0.655 [-1.057; -0.296] | s44 -0.442 [-0.819; -0.072] | s45 -0.562 [-0.943; -0.180] | s46 -0.824 [-1.191; -0.459] → 5/5 seed âm, 5/5 KTC không chứa 0 (trong đó dương 0); TB -0.579
+  TP. HCM cũ        OSM ∪ Overture (≥ 0,5) − OSM: s42 -0.678 [-1.208; -0.207] | s43 -0.568 [-1.106; -0.218] | s44 -0.435 [-0.797; +0.122] | s45 -0.474 [-0.899; +0.177] | s46 -0.505 [-0.929; -0.037] → 5/5 seed âm, 3/5 KTC không chứa 0 (trong đó dương 0); TB -0.532
+  TP. HCM cũ        OSM ∪ Overture (≥ 0,8) − OSM: s42 -0.222 [-0.775; +0.200] | s43 -0.334 [-0.713; +0.125] | s44 -0.279 [-0.626; +0.228] | s45 +0.014 [-0.477; +0.620] | s46 -0.270 [-0.674; +0.120] → 4/5 seed âm, 0/5 KTC không chứa 0 (trong đó dương 0); TB -0.218
+  TP. HCM cũ        OSM − bỏ cột tiện ích: s42 +0.417 [-0.007; +0.737] | s43 +0.281 [-0.169; +0.774] | s44 -0.028 [-0.548; +0.414] | s45 +0.326 [-0.387; +0.988] | s46 +0.276 [-0.178; +0.657] → 1/5 seed âm, 0/5 KTC không chứa 0 (trong đó dương 0); TB +0.254
+  TP. HCM cũ        OSM ∪ Overture (≥ 0,5) − bỏ cột tiện ích: s42 -0.261 [-0.804; +0.151] | s43 -0.287 [-0.839; +0.088] | s44 -0.463 [-0.852; +0.030] | s45 -0.148 [-0.621; +0.444] | s46 -0.229 [-0.641; +0.222] → 5/5 seed âm, 0/5 KTC không chứa 0 (trong đó dương 0); TB -0.278
+  TP. HCM cũ        OSM ∪ Overture (≥ 0,8) − bỏ cột tiện ích: s42 +0.195 [-0.408; +0.601] | s43 -0.054 [-0.497; +0.494] | s44 -0.307 [-0.737; +0.159] | s45 +0.340 [-0.158; +0.875] | s46 +0.006 [-0.448; +0.468] → 2/5 seed âm, 0/5 KTC không chứa 0 (trong đó dương 0); TB +0.036
+  Ngoài TP. HCM cũ  OSM ∪ Overture (≥ 0,5) − OSM: s42 -0.364 [-0.797; +0.140] | s43 -0.236 [-0.680; +0.205] | s44 -0.340 [-0.750; +0.012] | s45 -0.389 [-0.789; -0.016] | s46 -0.383 [-0.867; +0.106] → 5/5 seed âm, 1/5 KTC không chứa 0 (trong đó dương 0); TB -0.342
+  Ngoài TP. HCM cũ  OSM ∪ Overture (≥ 0,8) − OSM: s42 -0.368 [-0.777; +0.049] | s43 -0.134 [-0.550; +0.280] | s44 -0.338 [-0.765; +0.138] | s45 -0.438 [-0.866; -0.051] | s46 -0.570 [-1.012; -0.172] → 5/5 seed âm, 2/5 KTC không chứa 0 (trong đó dương 0); TB -0.369
+  Ngoài TP. HCM cũ  OSM − bỏ cột tiện ích: s42 -0.394 [-0.880; +0.027] | s43 -0.576 [-1.038; -0.125] | s44 -0.155 [-0.674; +0.511] | s45 -0.331 [-0.814; +0.113] | s46 -0.564 [-0.986; -0.087] → 5/5 seed âm, 2/5 KTC không chứa 0 (trong đó dương 0); TB -0.404
+  Ngoài TP. HCM cũ  OSM ∪ Overture (≥ 0,5) − bỏ cột tiện ích: s42 -0.758 [-1.304; -0.276] | s43 -0.812 [-1.250; -0.343] | s44 -0.495 [-1.074; +0.134] | s45 -0.720 [-1.180; -0.247] | s46 -0.947 [-1.474; -0.344] → 5/5 seed âm, 4/5 KTC không chứa 0 (trong đó dương 0); TB -0.747
+  Ngoài TP. HCM cũ  OSM ∪ Overture (≥ 0,8) − bỏ cột tiện ích: s42 -0.762 [-1.339; -0.279] | s43 -0.710 [-1.216; -0.216] | s44 -0.493 [-1.003; +0.129] | s45 -0.769 [-1.359; -0.275] | s46 -1.134 [-1.684; -0.588] → 5/5 seed âm, 4/5 KTC không chứa 0 (trong đó dương 0); TB -0.774
+đã ghi results/geo/ov3_bang_seed.csv (75 dòng)

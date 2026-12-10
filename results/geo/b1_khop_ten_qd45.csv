@@ -1,0 +1,1972 @@
+﻿pl,key,kieu,diem,gia_vt1,gia_vt2,gia_vt3,gia_vt4,gia_vt5,nhieu_doan,trung_ten,ten_ocr,stt,n_tin
+I,10,khong,0.0,,,,,,False,False,,,62
+I,11b,khong,0.0,,,,,,False,False,,,3
+I,14b,khong,0.0,,,,,,False,False,,,1
+I,2,khong,0.25,,,,,,False,False,,,3
+I,2 thang 9,khong,0.0,,,,,,False,False,,,272
+I,22,khong,0.0,,,,,,False,False,,,1
+I,27,khong,0.0,,,,,,False,False,,,9
+I,29 thang 3,khong,0.0,,,,,,False,False,,,116
+I,3,khong,0.25,,,,,,False,False,,,1
+I,3 thang 2,khong,0.0,,,,,,False,False,,,54
+I,30 thang 4,chinh_xac,1.0,102.16,,,,,False,False,30Tháng4,4,56
+I,4,khong,0.0,,,,,,False,False,,,17
+I,5,khong,0.0,,,,,,False,False,,,661
+I,7,khong,0.0,,,,,,False,False,,,22
+I,9,khong,0.0,,,,,,False,False,,,1
+I,a10,khong,0.0,,,,,,False,False,,,3
+I,a2,khong,0.571,,,,,,False,False,,,2
+I,ac03,khong,0.0,,,,,,False,False,,,3
+I,an bac 1,cua_so,0.909,24.12,,,,,False,False,An Bc 1,5,4
+I,an bac 2,khong,0.727,,,,,,False,False,,,1
+I,an bac 4,khong,0.727,,,,,,False,False,,,14
+I,an bac 5,khong,0.667,,,,,,False,False,,,1
+I,an cu,khong,0.0,,,,,,False,False,,,19
+I,an cu 1,cua_so,0.8,24.12,,,,,False,False,An Bc 1,5,3
+I,an cu 2,chinh_xac,1.0,50.47,,,,,False,False,An Cu 2,11,10
+I,an cu 4,cua_so,0.8,48.1,,,,,False,False,AnCr4,13,21
+I,an cu 5,chinh_xac,1.0,48.07,,,,,False,False,An Cu 5,14,19
+I,an cu 6,chinh_xac,1.0,48.07,,,,,False,False,AnCu6,15,2
+I,an cu 7,chinh_xac,1.0,46.96,,,,,False,False,AnCu7,16,37
+I,an don,khong,0.6,,,,,,False,False,,,43
+I,an don 2,chinh_xac,1.0,48.97,,,,,False,False,AnDôn2,20,1
+I,an don 3,chinh_xac,1.0,66.74,,,,,False,False,AnDôn3,21,3
+I,an don 4,khong,0.769,,,,,,False,False,,,10
+I,an don 5,khong,0.0,,,,,,False,False,,,63
+I,an duong vuong,cua_so,0.833,61.25,,,,,False,False,AnDuongVuflg,17,100
+I,an hai 1,khong,0.714,,,,,,False,False,,,4
+I,an hai 11,khong,0.0,,,,,,False,False,,,4
+I,an hai 15,khong,0.0,,,,,,False,False,,,8
+I,an hai 16,khong,0.0,,,,,,False,False,,,4
+I,an hai 17,khong,0.0,,,,,,False,False,,,10
+I,an hai 18,khong,0.0,,,,,,False,False,,,4
+I,an hai 19,cua_so,0.857,27.64,,,,,False,False,AnHãj 19,42,1
+I,an hai 20,khong,0.0,,,,,,False,False,,,1
+I,an hai 3,cua_so,0.833,21.29,,,,,False,False,An HOa 3,57,3
+I,an hai 6,khong,0.615,,,,,,False,False,,,8
+I,an hai 8,cua_so,0.833,21.29,,,,,False,False,An Hàa 8,62,2
+I,an hai 9,khong,0.769,,,,,,False,False,,,3
+I,an hai bac 1,cua_so,0.824,25.16,,,,,False,False,AnH6jBäc1,46,4
+I,an hai bac 2,khong,0.625,,,,,,False,False,,,2
+I,an hai bac 3,khong,0.667,,,,,,False,False,,,1
+I,an hai bac 5,khong,0.0,,,,,,False,False,,,1
+I,an hai bac 6,khong,0.5,,,,,,False,False,,,1
+I,an hai bac 7,khong,0.667,,,,,,False,False,,,7
+I,an hai bac 8,cua_so,0.8,21.29,,,,,False,False,An Hàa 8,62,2
+I,an hai dong 1,khong,0.556,,,,,,False,False,,,35
+I,an hoa,khong,0.667,,,,,,False,False,,,2
+I,an hoa 10,cua_so,0.857,17.47,8.35,6.97,5.68,4.63,False,False,An Hon 10,64,7
+I,an hoa 11,khong,0.0,,,,,,False,False,,,3
+I,an hoa 12,chinh_xac,1.0,26.9,,,,,False,False,AnHôa12,66,14
+I,an hoa 4,mo_ho,0.8,,,,,,False,False,,,7
+I,an hoa 5,khong,0.0,,,,,,False,False,,,1
+I,an hoa 6,khong,0.769,,,,,,False,False,,,2
+I,an hoa 7,cua_so,0.833,31.62,,,,,False,False,An Haj 7,31,2
+I,an hoa 9,cua_so,0.833,26.9,,,,,False,False,An1-jôa9,63,1
+I,an my,cua_so,0.857,49.86,,,,,False,False,An M,72,27
+I,an my 2,khong,0.667,,,,,,False,False,,,2
+I,an my 7,cua_so,0.8,38.72,,,,,False,False,AnMS'7,78,1
+I,an nhon,khong,0.556,,,,,,False,False,,,19
+I,an nhon 1,khong,0.0,,,,,,False,False,,,12
+I,an nhon 10,khong,0.0,,,,,,False,False,,,7
+I,an nhon 11,khong,0.0,,,,,,False,False,,,3
+I,an nhon 12,chinh_xac,1.0,34.47,15.67,13.46,11.37,9.46,False,False,AnNho'n 12,92,25
+I,an nhon 15,chinh_xac,1.0,34.47,,,,,False,False,AnNhon15,94,3
+I,an nhon 2,khong,0.714,,,,,,False,False,,,6
+I,an nhon 3,chinh_xac,1.0,44.01,15.67,13.46,11.37,9.46,False,False,An Nhon 3,83,32
+I,an nhon 5,khong,0.0,,,,,,False,False,,,3
+I,an nhon 6,khong,0.0,,,,,,False,False,,,1
+I,an nhon 7,khong,0.0,,,,,,False,False,,,6
+I,an nhon 8,khong,0.0,,,,,,False,False,,,12
+I,an nhon 9,chinh_xac,1.0,34.47,15.67,13.46,11.37,9.46,False,False,An Nhon 9,89,3
+I,an nong,khong,0.588,,,,,,False,False,,,8
+I,an thuong,cua_so,0.824,187.58,,,,,False,False,AnThuqngl,96,311
+I,an thuong 1,khong,0.0,,,,,,False,False,,,50
+I,an thuong 10,cua_so,0.857,51.3,,,,,False,False,AnThu'oiig 10,105,25
+I,an thuong 11,khong,0.762,,,,,,False,False,,,46
+I,an thuong 12,khong,0.0,,,,,,False,False,,,11
+I,an thuong 13,khong,0.0,,,,,,False,False,,,1
+I,an thuong 14,chinh_xac,1.0,39.19,,,,,False,False,An Thu'o'ng 14,108,34
+I,an thuong 15,cua_so,0.857,37.28,,,,,False,False,An Thu'ono 15 F,109,24
+I,an thuong 16,chinh_xac,1.0,37.19,,,,,False,False,AnThu'ong 16,110,32
+I,an thuong 17,cua_so,0.857,41.77,,,,,False,False,AnThu'rnig 17,111,39
+I,an thuong 18,cua_so,0.8,37.3,,14.56,,9.81,False,False,An Thtrog 18,112,34
+I,an thuong 19,chinh_xac,1.0,7.51,,,,,False,False,An Thu'o'ng 19,113,20
+I,an thuong 2,cua_so,0.941,165.45,,,,,False,False,An Thu9ng 2,97,40
+I,an thuong 20,khong,0.0,,,,,,False,False,,,36
+I,an thuong 21,khong,0.667,,,,,,False,False,,,88
+I,an thuong 22,chinh_xac,1.0,46.96,17.94,5.33,2.57,0.32,False,False,An Thu'ong 22,116,61
+I,an thuong 23,khong,0.0,,,,,,False,False,,,4
+I,an thuong 24,khong,0.0,,,,,,False,False,,,61
+I,an thuong 26,khong,0.0,,,,,,False,False,,,30
+I,an thuong 27,khong,0.0,,,,,,False,False,,,24
+I,an thuong 28,khong,0.0,,,,,,False,False,,,11
+I,an thuong 29,khong,0.0,,,,,,False,False,,,92
+I,an thuong 3,cua_so,0.889,147.23,,,,,False,False,An Thuqng 3,98,29
+I,an thuong 30,khong,0.0,,,,,,False,False,,,28
+I,an thuong 31,chinh_xac,1.0,93.6,,,,,False,False,An Thuo'ng 31,124,23
+I,an thuong 32,cua_so,0.857,93.6,,,,,False,False,An Thu'oiig 32,125,48
+I,an thuong 33,chinh_xac,1.0,93.6,,,,,False,False,An Thuong 33,126,22
+I,an thuong 34,khong,0.0,,,,,,False,False,,,65
+I,an thuong 35,khong,0.0,,,,,,False,False,,,9
+I,an thuong 36,cua_so,0.9,105.48,,,,,False,False,An Thuona 36,129,12
+I,an thuong 37,cua_so,0.9,83.4,,,,,False,False,An Thu'o'nu 37,130,25
+I,an thuong 38,chinh_xac,1.0,84.93,,,,,False,False,An Thu'ong 38,131,19
+I,an thuong 39,khong,0.0,,,,,,False,False,,,19
+I,an thuong 4,chinh_xac,1.0,133.36,,,,,False,False,An Thuong 4,99,9
+I,an thuong 40,cua_so,0.857,77.68,,,,,False,False,An Thuoiig 40,133,6
+I,an thuong 5,khong,0.778,,,,,,False,False,,,16
+I,an thuong 6,khong,0.778,,,,,,False,False,,,35
+I,an thuong 7,chinh_xac,1.0,40.17,,,,,False,False,An Thu'ong 7,102,18
+I,an thuong 8,khong,0.706,,,,,,False,False,,,13
+I,an thuong 9,khong,0.0,,,,,,False,False,,,15
+I,an trung,khong,0.0,,,,,,False,False,,,11
+I,an trung 1,chinh_xac,1.0,51.48,22.11,17.8,14.54,11.17,False,False,An Trung 1,134,11
+I,an trung 14,chinh_xac,1.0,27.91,,,,,False,False,AnTrung14,146,1
+I,an trung 16,chinh_xac,1.0,27.91,,,,,False,False,AnTrung16,148,6
+I,an trung 2,chinh_xac,1.0,51.48,,,,,False,False,AnTrung2,135,2
+I,an trung 3,chinh_xac,1.0,70.12,,,,,False,False,AnTrung3,136,1
+I,an trung 4,chinh_xac,1.0,34.28,,,,,False,False,AnTrung4,137,8
+I,an trung 5,khong,0.0,,,,,,False,False,,,1
+I,an trung 6,chinh_xac,1.0,27.91,,,,,False,False,AnTrung6,139,10
+I,an trung 7,chinh_xac,1.0,27.91,,,,,False,False,AnTrung7,140,3
+I,an trung dong 1,khong,0.0,,,,,,False,False,,,18
+I,an trung dong 5,chinh_xac,1.0,40.83,,,,,False,False,An Trung Dông 5,153,1
+I,an trung dong 6,chinh_xac,1.0,40.83,,,,,False,False,AnTrung Dông 6,154,7
+I,an trung dong 7,chinh_xac,1.0,40.83,21.41,18.07,14.29,11.65,False,False,An Trung Dông 7,155,31
+I,an tu cong chua,khong,0.556,,,,,,False,False,,,17
+I,an xuan,cua_so,0.923,25.87,,,,,False,False,AnXuânl,158,2
+I,an xuan 1,khong,0.0,,,,,,False,False,,,3
+I,anh tho,chinh_xac,1.0,32.95,,,,,False,False,AnhTho,160,41
+I,ap bac,khong,0.417,,,,,,False,False,,,5
+I,au co,khong,0.4,,,,,,False,False,,,135
+I,au duong lan,khong,0.556,,,,,,False,False,,,1
+I,b3,khong,0.444,,,,,,False,False,,,1
+I,ba bang nhan,khong,0.556,,,,,,False,False,,,52
+I,ba dinh,khong,0.615,,,,,,False,False,,,15
+I,ba giang,cua_so,0.857,15.03,,,,,False,False,Ba Gián I,185,2
+I,ba giang 1,khong,0.5,,,,,,False,False,,,1
+I,ba giang 12,khong,0.0,,,,,,False,False,,,3
+I,ba giang 4,khong,0.75,,,,,,False,False,,,1
+I,ba giang 5,khong,0.625,,,,,,False,False,,,2
+I,ba giang 6,chinh_xac,1.0,16.44,,,,,False,False,BáGiáng6,190,7
+I,ba giang 7,chinh_xac,1.0,6.44,,,,,False,False,BáGiáng7,191,6
+I,ba huyen thanh quan,khong,0.4,,,,,,False,False,,,164
+I,ba tung 1,khong,0.737,,,,,,False,False,,,1
+I,ba tung 3,khong,0.7,,,,,,False,False,,,3
+I,bac dau,khong,0.0,,,,,,False,False,,,22
+I,bac son,khong,0.0,,,,,,False,False,,,33
+I,bach dang,khong,0.455,,,,,,False,False,,,70
+I,bach thai buoi,khong,0.385,,,,,,False,False,,,1
+I,bai say,khong,0.727,,,,,,False,False,,,4
+I,bang lang,khong,0.0,,,,,,False,False,,,9
+I,bang lang 1,khong,0.0,,,,,,False,False,,,3
+I,bang lang 2,khong,0.5,,,,,,False,False,,,3
+I,bang lang 3,khong,0.5,,,,,,False,False,,,6
+I,bang lang 4,khong,0.0,,,,,,False,False,,,1
+I,bat nan cong chua,cua_so,0.857,23.9,,,,,False,False,BltNànCôngChOa,202,52
+I,bau cau 1,khong,0.632,,,,,,False,False,,,2
+I,bau cau 11,khong,0.0,,,,,,False,False,,,6
+I,bau cau 12,khong,0.0,,,,,,False,False,,,6
+I,bau cau 15,khong,0.0,,,,,,False,False,,,1
+I,bau cau 9,khong,0.0,,,,,,False,False,,,3
+I,bau gia thuong 1,cua_so,0.96,13.66,7.89,6.87,5.59,4.54,False,False,Bàu GiaThu'ng 1,204,13
+I,bau gia thuong 2,cua_so,0.8,13.66,,,,,False,False,Blu Cia Thung 2,205,8
+I,bau gia thuong 3,khong,0.769,,,,,,False,False,,,6
+I,bau gia thuong 4,khong,0.72,,,,,,False,False,,,3
+I,bau hac,khong,0.4,,,,,,False,False,,,19
+I,bau hac 1,khong,0.615,,,,,,False,False,,,20
+I,bau hac 2,cua_so,0.857,39.11,,,,,False,False,BluHac2,209,22
+I,bau hac 3,chinh_xac,1.0,37.59,,,,,False,False,Bàu Hac3,210,3
+I,bau hac 4,cua_so,0.857,16.25,,,,,False,False,BauMac4,220,3
+I,bau hac 5,cua_so,0.857,36.64,15.9,13.18,10.03,7.77,False,False,BluHac5,212,4
+I,bau hac 6,cua_so,0.857,41.01,18.45,15.08,11.31,8.67,False,False,Blu Hac 6,213,3
+I,bau hat 1,khong,0.0,,,,,,False,False,,,1
+I,bau hat 2,khong,0.714,,,,,,False,False,,,1
+I,bau lang,khong,0.714,,,,,,False,False,,,7
+I,bau mac,khong,0.769,,,,,,False,False,,,83
+I,bau mac 11,khong,0.0,,,,,,False,False,,,1
+I,bau mac 12,cua_so,0.875,17.01,6.3,5.46,4.46,3.62,False,False,Bui Mac 12,228,3
+I,bau mac 14,chinh_xac,1.0,15.15,6.3,5.46,4.46,3.62,False,False,Bau Mac 14,229,5
+I,bau mac 15,khong,0.0,,,,,,False,False,,,1
+I,bau mac 16,khong,0.75,,,,,,False,False,,,2
+I,bau mac 2,cua_so,0.857,16.67,,,,,False,False,BluMac2,218,4
+I,bau mac 20,chinh_xac,1.0,14.71,,,,,False,False,Bâu Mac 20,235,33
+I,bau mac 3,mo_ho,0.857,,,,,,False,False,,,19
+I,bau mac 4,chinh_xac,1.0,16.25,,,,,False,False,BauMac4,220,12
+I,bau mac 5,cua_so,0.857,16.99,,,,,False,False,BluMac5,221,31
+I,bau mac 6,chinh_xac,1.0,16.63,,,,,False,False,Bàu Mac 6,222,40
+I,bau mac 7,khong,0.769,,,,,,False,False,,,26
+I,bau mac 8,khong,0.769,,,,,,False,False,,,16
+I,bau mac 9,khong,0.769,,,,,,False,False,,,3
+I,bau nang,khong,0.533,,,,,,False,False,,,6
+I,bau nang 1,cua_so,0.824,23.51,10.2,7.83,6.48,5.45,False,False,Bãu Tráng 1,262,16
+I,bau nang 10,khong,0.0,,,,,,False,False,,,1
+I,bau nang 11,cua_so,0.824,20.86,8.8,7.53,6.16,5.21,False,False,Bñu Nng 11,249,7
+I,bau nang 12,khong,0.0,,,,,,False,False,,,11
+I,bau nang 2,khong,0.667,,,,,,False,False,,,1
+I,bau nang 3,cua_so,0.824,25.16,,,,,False,False,Bati Nãng 3,241,6
+I,bau nang 5,cua_so,0.941,22.33,,,,,False,False,BãuNãng 15,252,4
+I,bau nang 6,khong,0.0,,,,,,False,False,,,2
+I,bau nang 7,khong,0.0,,,,,,False,False,,,4
+I,bau nang 8,khong,0.0,,,,,,False,False,,,6
+I,bau nang 9,cua_so,0.933,22.71,,,,,False,False,Bãu N6ng 9,247,12
+I,bau tram,cua_so,0.933,33.72,,,,,False,False,BAu Tram I,258,1
+I,bau tram 1,cua_so,0.824,23.51,10.2,7.83,6.48,5.45,False,False,Bãu Tráng 1,262,6
+I,bau tram 2,cua_so,0.933,34.27,,,,,False,False,Bàu Tr6m 2,259,1
+I,bau tram 3,khong,0.588,,,,,,False,False,,,4
+I,bau tram trung,khong,0.7,,,,,,False,False,,,3
+I,bau trang 1,chinh_xac,1.0,23.51,10.2,7.83,6.48,5.45,False,False,Bãu Tráng 1,262,3
+I,bau trang 2,khong,0.0,,,,,,False,False,,,2
+I,bau trang 4,cua_so,0.889,25.21,,,,,False,False,BñuTrãng4,265,2
+I,bau trang 6,chinh_xac,1.0,25.8,,,,,False,False,BauTrang6,267,5
+I,bau trang 7,cua_so,0.889,21.81,10.2,7.83,6.48,5.45,False,False,BiuTrãng7,268,3
+I,bau vang 1,khong,0.0,,,,,,False,False,,,3
+I,bau vang 3,chinh_xac,1.0,17.79,,,,,False,False,BàuVàng3,274,5
+I,bau vang 4,chinh_xac,1.0,17.79,,,,,False,False,BãuVàng4,275,1
+I,bau vang 5,cua_so,0.933,17.79,,,,,False,False,B6uVàng5,276,19
+I,bau vang 6,chinh_xac,1.0,17.79,,,,,False,False,BàuVàng6,277,9
+I,be van dan,khong,0.0,,,,,,False,False,,,20
+I,bich khe,khong,0.0,,,,,,False,False,,,6
+I,binh an,khong,0.0,,,,,,False,False,,,81
+I,binh an 2,chinh_xac,1.0,31.29,,,,,False,False,BinhAn2,283,6
+I,binh an 4,chinh_xac,1.0,31.29,,,,,False,False,Binh An 4,285,8
+I,binh an 6,khong,0.0,,,,,,False,False,,,2
+I,binh hoa,cua_so,0.8,17.47,,,,,False,False,BinhHàal,290,8
+I,binh hoa 10,cua_so,0.889,28.77,,,,,False,False,BInh Hon 10,299,7
+I,binh hoa 11,khong,0.737,,,,,,False,False,,,10
+I,binh hoa 14,khong,0.0,,,,,,False,False,,,1
+I,binh hoa 15,chinh_xac,1.0,8.71,,,,,False,False,BinhHôa 15,303,14
+I,binh hoa 2,chinh_xac,1.0,17.47,,,,,False,False,Binh Hôa 2,291,10
+I,binh hoa 5,chinh_xac,1.0,17.47,,,,,False,False,Binh Hôa 5,294,11
+I,binh hoa 9,chinh_xac,1.0,17.76,,,,,False,False,BInh Hôa 9,298,1
+I,binh ky,khong,0.556,,,,,,False,False,,,135
+I,binh minh,khong,0.7,,,,,,False,False,,,17
+I,binh minh 1,khong,0.0,,,,,,False,False,,,10
+I,binh minh 2,khong,0.0,,,,,,False,False,,,11
+I,binh minh 3,khong,0.0,,,,,,False,False,,,7
+I,binh thai 1,khong,0.0,,,,,,False,False,,,8
+I,binh thai 2,khong,0.0,,,,,,False,False,,,16
+I,binh thai 3,khong,0.0,,,,,,False,False,,,1
+I,binh thai 4,khong,0.0,,,,,,False,False,,,71
+I,binh than,khong,0.6,,,,,,False,False,,,10
+I,bui binh uyen,khong,0.588,,,,,,False,False,,,66
+I,bui cam ho,khong,0.571,,,,,,False,False,,,4
+I,bui chat,khong,0.615,,,,,,False,False,,,17
+I,bui cong trung,khong,0.5,,,,,,False,False,,,6
+I,bui duong lich,khong,0.636,,,,,,False,False,,,8
+I,bui giang,khong,0.714,,,,,,False,False,,,16
+I,bui hien,cua_so,0.923,20.89,7.87,6.89,5.7,4.65,False,False,Büi Hin,338,23
+I,bui huu nghia,cua_so,0.87,34.41,,,,,False,False,BÜI Flüu Nghia,340,33
+I,bui huy bich,chinh_xac,1.0,21.23,,,,,False,False,BüiHuyBich,339,10
+I,bui huy dap,khong,0.737,,,,,,False,False,,,1
+I,bui ky,khong,0.545,,,,,,False,False,,,22
+I,bui lam,cua_so,0.833,28.24,,,,,False,False,B' L UI am,342,6
+I,bui quoc hung,cua_so,0.87,50.19,,,,,False,False,BüiQuocHtrng,343,3
+I,bui ta han,chinh_xac,1.0,56.82,14.56,12.52,10.24,8.34,False,False,Büi Ta Han,345,89
+I,bui tan dien,cua_so,0.9,18.55,,,,,False,False,Büi Tan DiCn,346,43
+I,bui the my,khong,0.714,,,,,,False,False,,,12
+I,bui thi xuan,chinh_xac,1.0,52.24,22.11,17.8,14.54,11.17,False,False,BÜI Thi Xuãn,348,20
+I,bui thien ngo,cua_so,0.9,25.81,,,,,False,False,BüiThinNg,349,49
+I,bui trang chuoc,cua_so,0.96,32.46,,,,,False,False,BüiTrangChu&c - ..,350,52
+I,bui vien,chinh_xac,1.0,34.2,,,,,False,False,Büi Viên,352,22
+I,bui vinh,cua_so,0.857,34.2,,,,,False,False,Büi Viên,352,23
+I,bui xuan phai,khong,0.636,,,,,,False,False,,,4
+I,bui xuan trach,khong,0.72,,,,,,False,False,,,1
+I,bui xuong trach,cua_so,0.846,19.97,7.96,6.49,5.31,4.34,False,False,Büi XirongTrch,356,33
+I,bui xuong tu,cua_so,0.857,19.1,7.91,6.97,5.68,4.63,False,False,Büi Xuo'ng Tii,355,1
+I,ca van thinh,khong,0.5,,,,,,False,False,,,27
+I,cach mang thang tam,khong,0.0,,,,,,False,False,,,118
+I,cam ba thuoc,khong,0.526,,,,,,False,False,,,17
+I,cam bac,khong,0.6,,,,,,False,False,,,6
+I,cam bac 1,khong,0.667,,,,,,False,False,,,8
+I,cam bac 10,khong,0.588,,,,,,False,False,,,1
+I,cam bac 11,khong,0.444,,,,,,False,False,,,1
+I,cam bac 12,khong,0.75,,,,,,False,False,,,1
+I,cam bac 3,khong,0.533,,,,,,False,False,,,5
+I,cam bac 4,khong,0.5,,,,,,False,False,,,2
+I,cam bac 5,khong,0.462,,,,,,False,False,,,18
+I,cam bac 7,khong,0.5,,,,,,False,False,,,1
+I,cam bac 9,khong,0.667,,,,,,False,False,,,6
+I,cam chanh 1,khong,0.556,,,,,,False,False,,,1
+I,cam chanh 2,khong,0.588,,,,,,False,False,,,3
+I,cam chanh 5,khong,0.667,,,,,,False,False,,,8
+I,cam nam,khong,0.571,,,,,,False,False,,,21
+I,cam nam 1,khong,0.615,,,,,,False,False,,,4
+I,cam nam 2,cua_so,0.933,20.11,,,,,False,False,CâmNam12,405,1
+I,cam nam 5,khong,0.615,,,,,,False,False,,,2
+I,cam nam 6,khong,0.615,,,,,,False,False,,,1
+I,cam nam 7,khong,0.667,,,,,,False,False,,,1
+I,cam nam 8,khong,0.667,,,,,,False,False,,,4
+I,cam nam 9,khong,0.625,,,,,,False,False,,,3
+I,can giuoc,khong,0.593,,,,,,False,False,,,6
+I,cao ba dat,cua_so,0.875,28.93,,,,,False,False,Cao Ba Nba,360,1
+I,cao ba quat,chinh_xac,1.0,48.27,,,,,False,False,Cao Ba Quát,361,28
+I,cao hong lanh,cua_so,0.952,22.83,,,,,False,False,CaoHngLãnh,362,27
+I,cao lo,cua_so,0.889,25.54,,,,,False,False,CaoL,363,3
+I,cao son 3,khong,0.625,,,,,,False,False,,,5
+I,cao son 4,khong,0.625,,,,,,False,False,,,9
+I,cao son 5,cua_so,0.8,23.61,,,,,False,False,Ca o Soii 5,368,7
+I,cao son 6,khong,0.769,,,,,,False,False,,,8
+I,cao son 7,khong,0.667,,,,,,False,False,,,30
+I,cao son 8,khong,0.667,,,,,,False,False,,,21
+I,cao son phao,cua_so,0.842,28.26,10.67,8.92,7.46,6.07,False,False,Can Son Ph6o,372,15
+I,cao thang,khong,0.667,,,,,,False,False,,,5
+I,cao xuan duc,cua_so,0.842,9.76,,,,,False,False,Cao XuOn Du,374,19
+I,cao xuan huy,cua_so,0.9,39.96,,,,,False,False,Cao XuOn Huy,375,32
+I,cau do tuy loan,khong,0.545,,,,,,False,False,,,29
+I,chau thi vinh te,cua_so,0.88,17.94,,,,,False,False,ChOu Thi Vinh T,458,191
+I,chau thuong van,khong,0.522,,,,,,False,False,,,31
+I,chau van liem,khong,0.522,,,,,,False,False,,,2
+I,che lan vien,khong,0.737,,,,,,False,False,,,239
+I,chon tam,khong,0.571,,,,,,False,False,,,24
+I,chon tam 12,khong,0.706,,,,,,False,False,,,10
+I,chon tam 2,khong,0.667,,,,,,False,False,,,2
+I,chon tam 5,khong,0.588,,,,,,False,False,,,14
+I,chon tam 6,khong,0.667,,,,,,False,False,,,3
+I,chon tam 7,khong,0.706,,,,,,False,False,,,6
+I,chon tam 8,khong,0.75,,,,,,False,False,,,10
+I,chu huy man,khong,0.692,,,,,,False,False,,,36
+I,chu lai,chinh_xac,1.0,13.54,,,,,False,False,ChuLai,479,16
+I,chu manh trinh,chinh_xac,1.0,39.96,,,,,False,False,ChuManh Trinh,480,9
+I,chu van an,chinh_xac,1.0,87.27,28.39,25.72,22.04,18.89,False,False,Chu Van An,481,5
+I,chuc dong,khong,0.706,,,,,,False,False,,,7
+I,chuong duong,cua_so,0.8,75.66,,,,,False,False,Chiro'ng Du'o'ng cu,483,140
+I,co bac,khong,0.5,,,,,,False,False,,,1
+I,co giang,chinh_xac,1.0,80.03,29.51,25.37,20.76,16.91,False,False,Co Giang,409,20
+I,co man 1,khong,0.0,,,,,,False,False,,,1
+I,co man 3,khong,0.0,,,,,,False,False,,,1
+I,co man 8,khong,0.0,,,,,,False,False,,,2
+I,co man cuc,khong,0.625,,,,,,False,False,,,2
+I,co man cuc 1,khong,0.0,,,,,,False,False,,,2
+I,co man cuc 3,khong,0.0,,,,,,False,False,,,1
+I,co man cuc 4,khong,0.0,,,,,,False,False,,,1
+I,co man lan 1,khong,0.0,,,,,,False,False,,,10
+I,co man lan 2,khong,0.0,,,,,,False,False,,,4
+I,co man lan 3,khong,0.0,,,,,,False,False,,,3
+I,co man lan 4,khong,0.0,,,,,,False,False,,,2
+I,co man mai 1,khong,0.0,,,,,,False,False,,,5
+I,co man mai 2,khong,0.0,,,,,,False,False,,,6
+I,co man mai 3,khong,0.0,,,,,,False,False,,,7
+I,co man mai 4,khong,0.0,,,,,,False,False,,,5
+I,co man mai 5,khong,0.0,,,,,,False,False,,,4
+I,con dau 1,khong,0.0,,,,,,False,False,,,6
+I,con dau 10,khong,0.0,,,,,,False,False,,,1
+I,con dau 2,khong,0.0,,,,,,False,False,,,125
+I,con dau 3,khong,0.0,,,,,,False,False,,,3
+I,con dau 4,khong,0.0,,,,,,False,False,,,1
+I,con dau 6,khong,0.0,,,,,,False,False,,,2
+I,con dau 7,khong,0.0,,,,,,False,False,,,4
+I,con dau 8,khong,0.0,,,,,,False,False,,,1
+I,con dau 9,chinh_xac,1.0,14.81,,,,,False,False,COnDãu9,440,5
+I,cong quynh,khong,0.522,,,,,,False,False,,,1
+I,cu chinh lan,khong,0.455,,,,,,False,False,,,127
+I,da man,khong,0.364,,,,,,False,False,,,27
+I,da man 11,khong,0.0,,,,,,False,False,,,2
+I,da man 12,khong,0.769,,,,,,False,False,,,6
+I,da man 2,khong,0.75,,,,,,False,False,,,4
+I,da man 3,khong,0.625,,,,,,False,False,,,5
+I,da man 4,khong,0.667,,,,,,False,False,,,3
+I,da man 5,khong,0.0,,,,,,False,False,,,8
+I,da man 6,khong,0.333,,,,,,False,False,,,11
+I,da man 7,khong,0.0,,,,,,False,False,,,8
+I,da man 8,khong,0.0,,,,,,False,False,,,7
+I,da man 9,khong,0.0,,,,,,False,False,,,1
+I,da man dong 1,cua_so,0.947,21.9,,,,,False,False,Da MnDOng 1,529,21
+I,da man dong 2,cua_so,0.9,23.17,,,,,False,False,Da Man DOug 2,530,34
+I,da man dong 3,cua_so,0.8,18.93,11.33,9.79,7.99,6.49,False,False,DaMOn Ddng 3,531,5
+I,da man dong 4,cua_so,0.947,20.96,11.33,9.79,7.99,6.49,False,False,Da Mn DOng 4,532,20
+I,da man dong 5,khong,0.0,,,,,,False,False,,,9
+I,da moc,khong,0.727,,,,,,False,False,,,1
+I,da moc 1,cua_so,0.833,16.46,7.14,6.29,5.13,4.16,False,False,Dá Moe 1,533,5
+I,da moc 5,khong,0.0,,,,,,False,False,,,2
+I,da my tay 8,khong,0.0,,,,,,False,False,,,1
+I,da phuoc,khong,0.462,,,,,,False,False,,,4
+I,da phuoc 10,khong,0.632,,,,,,False,False,,,2
+I,da phuoc 2,chinh_xac,1.0,31.46,,,,,False,False,DaPhuO'c2,539,5
+I,da phuoc 4,chinh_xac,1.0,30.33,,,,,False,False,DaPhu'ó'c4,541,6
+I,da phuoc 5,khong,0.0,,,,,,False,False,,,1
+I,da phuoc 6,chinh_xac,1.0,29.71,,,,,False,False,Da Phu'óc 6,543,6
+I,da phuoc 8,khong,0.0,,,,,,False,False,,,14
+I,da phuoc 9,chinh_xac,1.0,30.33,,,,,False,False,DaPhu'O'c9,546,7
+I,da son,khong,0.727,,,,,,False,False,,,62
+I,da son 2,cua_so,0.833,9.05,3.68,3.13,2.58,2.02,False,False,DO So'n 2,549,19
+I,da tuong,cua_so,0.923,43.4,14.85,12.1,9.9,8.1,False,False,Dä Tu'ng,484,5
+I,dai an 1,chinh_xac,1.0,15.11,,,,,False,False,DaiAn 1,556,8
+I,dai an 2,chinh_xac,1.0,15.11,,,,,False,False,DaiAn2,557,3
+I,dai an 3,khong,0.0,,,,,,False,False,,,15
+I,dai lo thang long,khong,0.609,,,,,,False,False,,,20
+I,dai lo trung luong,khong,0.5,,,,,,False,False,,,2
+I,dam quang trung,chinh_xac,1.0,8.96,5.19,4.51,3.86,3.16,False,False,Dam QuangTrung,561,8
+I,dam rong 2,cua_so,0.933,42.55,21.08,17.05,,11.3,False,False,Dm Rong 2,625,30
+I,dam thanh 1,khong,0.8,,,,,,False,False,,,2
+I,dam thanh 2,cua_so,0.889,10.6,,,,,False,False,DOm Thanh 2,563,2
+I,dam thanh 3,cua_so,0.889,10.24,,,,,False,False,DOmThanh3,564,1
+I,dam thanh 4,khong,0.737,,,,,,False,False,,,3
+I,dam thanh 5,cua_so,0.842,10.6,,,,,False,False,Darn Thanh 5,566,1
+I,dam thanh 6,khong,0.737,,,,,,False,False,,,1
+I,dam thanh 7,cua_so,0.842,10.6,,,,,False,False,Darn Thanh 7,568,21
+I,dam van le,khong,0.588,,,,,,False,False,,,15
+I,dang chat,cua_so,0.8,9.81,3.69,3.07,2.63,1.99,False,False,Dng Chit,596,8
+I,dang chiem,khong,0.75,,,,,,False,False,,,4
+I,dang dinh van,cua_so,0.857,33.28,,,,,False,False,Dng Oinh Van,600,9
+I,dang doan bang,cua_so,0.909,39.94,,,,,False,False,DngDoànBng,599,21
+I,dang dung,khong,0.667,,,,,,False,False,,,9
+I,dang hoa,cua_so,0.923,20.11,,,,,False,False,DngHôa,602,7
+I,dang huy ta,khong,0.667,,,,,,False,False,,,22
+I,dang huy tru,khong,0.609,,,,,,False,False,,,53
+I,dang minh khiem,khong,0.769,,,,,,False,False,,,2
+I,dang nguyen can,cua_so,0.846,34.45,,,,,False,False,Dng Nguyen Cfln,607,5
+I,dang nhon,cua_so,0.933,19.92,,,,,False,False,DngNhon,608,1
+I,dang nhu lam,khong,0.737,,,,,,False,False,,,8
+I,dang nhu mai,cua_so,0.947,17.86,8.26,7.25,6.1,4.95,False,False,Dng NhuMai,610,3
+I,dang phuc thong,cua_so,0.88,14.87,,,,,False,False,Dng PhOc Thông,611,12
+I,dang tat,cua_so,0.923,22.42,,,,,False,False,DngTat,612,5
+I,dang thai mai,khong,0.727,,,,,,False,False,,,4
+I,dang thai than,cua_so,0.957,19.32,7.14,6.13,5.01,4.09,False,False,D9ng Thai Than,615,81
+I,dang thuy tram,khong,0.783,,,,,,False,False,,,11
+I,dang tu kinh,khong,0.696,,,,,,False,False,,,9
+I,dang van ba,cua_so,0.941,18.31,,,,,False,False,DngVànBà,618,12
+I,dang van chung,cua_so,0.957,20.58,,,,,False,False,DngVànChung,620,7
+I,dang van ngu,cua_so,0.842,33.64,9.68,8.6,7.04,5.74,False,False,DngVAnNg0,619,27
+I,dang vu hy,khong,0.571,,,,,,False,False,,,147
+I,dang xuan thieu,cua_so,0.917,26.32,,,,,False,False,Dng Xuãn Thiu,623,15
+I,dao cam moc,khong,0.737,,,,,,False,False,,,10
+I,dao cong chinh,cua_so,0.917,14.59,7.96,6.49,5.31,4.34,False,False,Dào Cãng Chinh,576,3
+I,dao cong soan,khong,0.609,,,,,,False,False,,,28
+I,dao doan dich,khong,0.609,,,,,,False,False,,,8
+I,dao duy ky,khong,0.357,,,,,,False,False,,,10
+I,dao duy tu,khong,0.476,,,,,,False,False,,,6
+I,dao duy tung,khong,0.609,,,,,,False,False,,,18
+I,dao nghiem,khong,0.667,,,,,,False,False,,,9
+I,dao nguyen pho,khong,0.583,,,,,,False,False,,,11
+I,dao quang pho,khong,0.636,,,,,,False,False,,,12
+I,dao su tich,khong,0.526,,,,,,False,False,,,13
+I,dao tan,khong,0.667,,,,,,False,False,,,2
+I,dao tri,khong,0.533,,,,,,False,False,,,14
+I,dau quang linh,cua_so,0.957,25.81,,,,,False,False,DuQuangLinh,626,21
+I,dien bien phu,khong,0.5,,,,,,False,False,,,435
+I,dien hong,cua_so,0.875,30.97,,,,,False,False,DiCn Hông,485,57
+I,diep minh chau,cua_so,0.957,25.81,,,,,False,False,DipMinhChâu,486,28
+I,dinh chau,khong,0.706,,,,,,False,False,,,6
+I,dinh cong trang,cua_so,0.846,39.87,,,,,False,False,Dinh Cong Tr6iig,628,9
+I,dinh cong tru,cua_so,0.833,39.87,,,,,False,False,Dinh Cong Tr6iig,628,29
+I,dinh dat,chinh_xac,1.0,47.51,13.97,11.97,9.82,8.05,False,False,Dinh Dat,631,84
+I,dinh duc thien,cua_so,0.833,26.52,,,,,False,False,Dinh DOt 'fhiën,632,66
+I,dinh gia khanh,khong,0.526,,,,,,False,False,,,8
+I,dinh gia trinh,cua_so,0.8,22.68,5.36,4.38,3.05,2.38,False,False,Dirih Cia Trinh,634,11
+I,dinh le,chinh_xac,1.0,28.03,,,,,False,False,Dinh Lê,635,1
+I,dinh liet,mo_ho,0.875,,,,,,False,False,,,12
+I,dinh nhat tan,cua_so,0.818,13.12,7.14,,5.13,4.16,False,False,Dinh Nh1it TOn,638,10
+I,dinh nhat than,khong,0.783,,,,,,False,False,,,14
+I,dinh nup,khong,0.667,,,,,,False,False,,,7
+I,dinh tan kiet,khong,0.632,,,,,,False,False,,,1
+I,dinh thi hoa,chinh_xac,1.0,70.96,20.4,,14.28,,False,False,Dinh Thi HOa,641,71
+I,dinh thi van,cua_so,0.8,70.96,20.4,,14.28,,False,False,Dinh Thi HOa,641,7
+I,dinh tien hoang,khong,0.783,,,,,,False,False,,,21
+I,dinh van chap,khong,0.588,,,,,,False,False,,,18
+I,do anh han,khong,0.615,,,,,,False,False,,,15
+I,do ba,khong,0.571,,,,,,False,False,,,303
+I,do bi,cua_so,0.857,104.19,29.52,24.07,20.02,16.42,False,False,DBi,658,28
+I,do dang de,cua_so,0.857,32.77,,,,,False,False,D Dãng D,659,14
+I,do dang tuyen,cua_so,0.8,22.95,,,,,False,False,D Dãng TuCn,660,7
+I,do doc bao,khong,0.667,,,,,,False,False,,,7
+I,do doc lan,cua_so,0.8,27.93,,,,,False,False,DO DOc Le,664,40
+I,do doc loc,cua_so,0.8,27.93,,,,,False,False,DO DOc Le,664,32
+I,do doc tuyet,cua_so,0.947,20.17,,,,,False,False,DODOcTuyt,665,22
+I,do duc duc,khong,0.714,,,,,,False,False,,,1
+I,do hanh,khong,0.727,,,,,,False,False,,,5
+I,do huy uyen,khong,0.706,,,,,,False,False,,,18
+I,do nang te,khong,0.714,,,,,,False,False,,,7
+I,do ngoc du,cua_so,0.857,33.33,12.34,9.96,,5.9,False,False,D goc Du,670,10
+I,do nhuan,khong,0.667,,,,,,False,False,,,16
+I,do quang,cua_so,0.923,69.88,33.39,,21.27,15.73,False,False,D Quang,673,37
+I,do the chap,cua_so,0.8,92.85,,,,,False,False,D Th Chp,675,64
+I,do thuc tinh,cua_so,0.842,30.97,10.83,10.29,7.22,6.49,False,False,D ThOc Tinh,676,25
+I,do tu,khong,0.75,,,,,,False,False,,,15
+I,do xuan cat,cua_so,0.889,43.31,23.82,21.07,17.97,15.33,False,False,DC Xuãn Cat,677,16
+I,do xuan hop,khong,0.778,,,,,,False,False,,,5
+I,doan huu trung,khong,0.593,,,,,,False,False,,,17
+I,doan ke thien,cua_so,0.952,31.58,,,,,False,False,DoãnKThiên,487,4
+I,doan khue,khong,0.75,,,,,,False,False,,,93
+I,doan ngoc nhac,khong,0.571,,,,,,False,False,,,20
+I,doan nguyen tuan,cua_so,0.828,13.64,,,,,False,False,DoOn Nguyn Tuiin,647,2
+I,doan nhu hai,khong,0.6,,,,,,False,False,,,4
+I,doan phu tu,khong,0.632,,,,,,False,False,,,6
+I,doan quy phi,cua_so,0.842,39.11,,,,,False,False,BoOn Qu Phi,651,9
+I,doan tran nghiep,khong,0.69,,,,,,False,False,,,1
+I,doan uan,cua_so,0.824,36.17,13.0,11.14,9.12,7.44,False,False,Doan Un Trn,489,28
+I,doan van cu,khong,0.737,,,,,,False,False,,,6
+I,doi can,khong,0.727,,,,,,False,False,,,7
+I,dong bai 1,cua_so,0.875,25.84,,,,,False,False,DOug Bài 1,682,14
+I,dong bai 3,khong,0.75,,,,,,False,False,,,11
+I,dong da,khong,0.769,,,,,,False,False,,,112
+I,dong du,cua_so,0.833,7.15,,,,,False,False,DOug Du,687,2
+I,dong giang,khong,0.588,,,,,,False,False,,,14
+I,dong hai,khong,0.667,,,,,,False,False,,,44
+I,dong hai 1,khong,0.75,,,,,,False,False,,,10
+I,dong hai 10,khong,0.0,,,,,,False,False,,,14
+I,dong hai 11,khong,0.778,,,,,,False,False,,,9
+I,dong hai 12,khong,0.0,,,,,,False,False,,,23
+I,dong hai 14,khong,0.0,,,,,,False,False,,,8
+I,dong hai 2,khong,0.75,,,,,,False,False,,,9
+I,dong hai 3,khong,0.75,,,,,,False,False,,,1
+I,dong hai 4,khong,0.75,,,,,,False,False,,,5
+I,dong hai 5,khong,0.0,,,,,,False,False,,,24
+I,dong hai 6,khong,0.533,,,,,,False,False,,,6
+I,dong hai 7,khong,0.0,,,,,,False,False,,,3
+I,dong hai 8,khong,0.0,,,,,,False,False,,,10
+I,dong hai 9,khong,0.0,,,,,,False,False,,,6
+I,dong ke,khong,0.667,,,,,,False,False,,,59
+I,dong khoi,khong,0.75,,,,,,False,False,,,9
+I,dong kinh nghia thuc,cua_so,0.857,74.17,,17.51,14.28,11.63,False,False,BOng Kiuli Nghia Thuc,704,96
+I,dong loi 4,cua_so,1.0,26.46,,,,,False,False,BOng Loi 4,709,4
+I,dong phuoc huyen,cua_so,0.857,16.21,,,,,False,False,Bong PhirOc Huyn,711,6
+I,dong thanh 3,cua_so,0.947,22.13,,,,,False,False,DôngThnh3,714,11
+I,dong tra,khong,0.769,,,,,,False,False,,,11
+I,dong tra 1,cua_so,0.933,12.9,,,,,False,False,ôngTrà 1,715,3
+I,dong tra 2,chinh_xac,1.0,12.9,,,,,False,False,DôngTrã2,716,12
+I,dong tra 4,chinh_xac,1.0,13.55,,,,,False,False,DôngTrà4,718,5
+I,dong tra 5,chinh_xac,1.0,12.9,,,,,False,False,DôngTrà5,719,1
+I,dong tri 1,khong,0.667,,,,,,False,False,,,1
+I,dong tri 2,khong,0.667,,,,,,False,False,,,1
+I,dong tri 3,chinh_xac,1.0,13.05,7.61,6.74,5.24,4.5,False,False,DOngTri 3,725,10
+I,dong tri 4,chinh_xac,1.0,11.79,,,,,False,False,DôngTri4,726,12
+I,dong tri 5,chinh_xac,1.0,12.35,,,,,False,False,DOngTri5,727,16
+I,dong tri 6,chinh_xac,1.0,14.52,,,,,False,False,DOngTri6,728,10
+I,dong xoai,khong,0.75,,,,,,False,False,,,15
+I,dt 602,khong,0.0,,,,,,False,False,,,1
+I,duc loi 1,cua_so,0.8,40.26,,,,,False,False,Dirc Loi 1,732,1
+I,duc loi 2,cua_so,0.857,42.97,23.3,20.66,17.97,15.33,False,False,Dic Loi 2,733,3
+I,dung si,khong,0.667,,,,,,False,False,,,11
+I,dung si thanh khe,khong,0.52,,,,,,False,False,,,174
+I,duong ba cung,chinh_xac,1.0,12.66,,,,,False,False,Du'o'ng Ba Cung,492,6
+I,duong ba trac,cua_so,0.818,38.67,20.32,17.4,14.23,11.65,False,False,Dtrong Ba Trc,493,23
+I,duong bich lien,chinh_xac,1.0,27.42,,,,,False,False,Du'ong BichLiên,495,18
+I,duong cat loi,khong,0.667,,,,,,False,False,,,1
+I,duong dinh nghe,cua_so,0.8,81.83,22.46,18.16,14.85,12.12,False,False,Duo'ng Dinh Ngh Chinh,497,372
+I,duong duc hien,cua_so,0.8,27.42,,,,,False,False,Du'ong BichLiên,495,14
+I,duong khue,cua_so,0.8,73.95,,,,,False,False,Duong KhuC Ho,500,31
+I,duong lam,khong,0.6,,,,,,False,False,,,14
+I,duong loan,khong,0.667,,,,,,False,False,,,45
+I,duong quang ham,cua_so,0.815,0.25,,,,,False,False,Dirang Quãng Ham,503,3
+I,duong thac,khong,0.727,,,,,,False,False,,,26
+I,duong thanh,khong,0.727,,,,,,False,False,,,3
+I,duong thi xuan quy,cua_so,0.8,7.39,,,,,False,False,Duong TliI Xuln Qu,510,28
+I,duong thuong,khong,0.783,,,,,,False,False,,,7
+I,duong ton hai,khong,0.696,,,,,,False,False,,,42
+I,duong tri trach,cua_so,0.923,53.22,,,,,False,False,Duong TrI Track,512,83
+I,duong tu giang,khong,0.667,,,,,,False,False,,,30
+I,duong tu minh,khong,0.75,,,,,,False,False,,,54
+I,duong tu quan,khong,0.696,,,,,,False,False,,,16
+I,duong van an,khong,0.636,,,,,,False,False,,,4
+I,duong van nga,khong,0.609,,,,,,False,False,,,27
+I,duy tan,khong,0.5,,,,,,False,False,,,18
+I,gia tron 1,khong,0.75,,,,,,False,False,,,21
+I,gia tron 2,cua_so,0.875,11.67,,,,,False,False,Gin TrOn 2,736,4
+I,gia tron 5,cua_so,0.875,11.67,,,,,False,False,Gin Trôn 5,739,8
+I,giang chau 1,cua_so,0.857,31.5,,,,,False,False,GiangChiIu 1,740,13
+I,giang chau 3,chinh_xac,1.0,31.5,,,,,False,False,GiangChãu3,742,2
+I,giang van minh,chinh_xac,1.0,37.53,16.95,14.6,11.59,9.99,False,False,Giang Van Minh,743,14
+I,giap hai,khong,0.769,,,,,,False,False,,,4
+I,giap van cuong,cua_so,0.833,22.21,,,,,False,False,Giáp Vim Cu'o'ng,755,48
+I,go nay,khong,0.364,,,,,,False,False,,,9
+I,go nay 11,khong,0.0,,,,,,False,False,,,1
+I,go nay 12,khong,0.0,,,,,,False,False,,,1
+I,go nay 2,khong,0.0,,,,,,False,False,,,2
+I,go nay 4,khong,0.471,,,,,,False,False,,,5
+I,go nay 5,khong,0.471,,,,,,False,False,,,3
+I,go nay 9,khong,0.0,,,,,,False,False,,,2
+I,ha bong,chinh_xac,1.0,0.13,29.18,,,17.4,False,False,Ha Bong,757,274
+I,ha chuong,cua_so,0.824,128.51,27.67,23.82,20.22,16.57,False,False,Him Chu'o'ng,758,23
+I,ha dac,khong,0.727,,,,,,False,False,,,13
+I,ha dong 1,khong,0.267,,,,,,False,False,,,3
+I,ha dong 2,khong,0.0,,,,,,False,False,,,1
+I,ha dong 3,cua_so,0.8,30.29,11.18,9.05,7.5,5.15,False,False,Him DOng 3,763,7
+I,ha duy phien,khong,0.762,,,,,,False,False,,,13
+I,ha hoi,khong,0.667,,,,,,False,False,,,3
+I,ha huy giap,khong,0.5,,,,,,False,False,,,38
+I,ha huy tap,khong,0.462,,,,,,False,False,,,212
+I,ha khe,khong,0.727,,,,,,False,False,,,7
+I,ha ky ngo,khong,0.615,,,,,,False,False,,,123
+I,ha muc,khong,0.545,,,,,,False,False,,,1
+I,ha thi than,khong,0.6,,,,,,False,False,,,20
+I,ha tong huan,cua_so,0.857,33.83,,,,,False,False,Ha TOng Huimn,770,29
+I,ha tong quyen,cua_so,0.9,6.78,9.68,8.6,7.04,5.74,False,False,H Tong Quyn,771,14
+I,ha van tinh,khong,0.778,,,,,,False,False,,,4
+I,ha van tri,khong,0.706,,,,,,False,False,,,9
+I,hai ho,khong,0.727,,,,,,False,False,,,71
+I,hai phong,khong,0.714,,,,,,False,False,,,134
+I,hai son,khong,0.667,,,,,,False,False,,,8
+I,hai trieu,cua_so,0.8,25.47,7.37,6.33,5.13,4.22,False,False,Hal Triu,780,290
+I,ham nghi,chinh_xac,1.0,17.71,40.3,34.38,24.83,18.82,False,False,HàmNghi,781,33
+I,ham trung 2,chinh_xac,1.0,10.85,,,,,False,False,HàmTrung2,784,2
+I,ham trung 4,chinh_xac,1.0,10.0,,,,,False,False,HàmTrung4,786,6
+I,ham trung 6,chinh_xac,1.0,11.61,,,,,False,False,HàmTrung6,788,4
+I,ham trung 7,chinh_xac,1.0,9.59,,,,,False,False,HàmTrung7,789,9
+I,ham trung 9,cua_so,0.857,9.55,,,,,False,False,HàmTrung9 Eo9n,791,7
+I,ham tu,khong,0.667,,,,,,False,False,,,38
+I,han mac tu,cua_so,0.933,38.05,16.45,14.58,,,False,False,Han Mac T&,792,35
+I,han thuyen,cua_so,0.889,58.51,20.61,17.79,14.55,11.88,False,False,HànThuyCn,793,126
+I,hang dua,khong,0.571,,,,,,False,False,,,4
+I,hang phuong nu sy,cua_so,0.828,17.49,,,,,False,False,HangPhu'crngNUST,794,17
+I,ho ba on,khong,0.615,,,,,,False,False,,,8
+I,ho bieu chanh,khong,0.556,,,,,,False,False,,,21
+I,ho dac di,khong,0.429,,,,,,False,False,,,4
+I,ho han thuong,khong,0.75,,,,,,False,False,,,58
+I,ho hoc lam,khong,0.6,,,,,,False,False,,,24
+I,ho huan nghiep,khong,0.56,,,,,,False,False,,,21
+I,ho nghinh,khong,0.667,,,,,,False,False,,,459
+I,ho nguyen trung,khong,0.643,,,,,,False,False,,,22
+I,ho phi tich,khong,0.545,,,,,,False,False,,,11
+I,ho quy ly,khong,0.526,,,,,,False,False,,,36
+I,ho si phan,cua_so,0.933,28.89,,,,,False,False,HO SiPhn,1013,18
+I,ho si tan,cua_so,0.857,25.49,,,,,False,False,HOSTTãn,1014,17
+I,ho sy dong,khong,0.7,,,,,,False,False,,,6
+I,ho sy duong,khong,0.762,,,,,,False,False,,,105
+I,ho sy tan,cua_so,0.857,25.49,,,,,False,False,HOSTTãn,1014,3
+I,ho thau,khong,0.615,,,,,,False,False,,,79
+I,ho tong thoc,cua_so,0.947,51.2,,,,,False,False,HTOngThOc,1015,2
+I,ho trung luong,cua_so,0.833,27.52,,,,,False,False,HTrungLung LC,1010,16
+I,ho truong 1,khong,0.737,,,,,,False,False,,,6
+I,ho tung mau,khong,0.667,,,,,,False,False,,,149
+I,ho tuong,cua_so,0.875,15.75,,,,,False,False,HOTruôngl,1021,4
+I,ho ty,khong,0.545,,,,,,False,False,,,9
+I,ho xuan huong,khong,0.727,,,,,,False,False,,,217
+I,hoa an,cua_so,0.909,20.02,,,,,False,False,HOaAnl,795,3
+I,hoa an 1,cua_so,0.923,15.61,,,,,False,False,HOa An 11,805,1
+I,hoa an 16,cua_so,0.857,14.17,8.26,7.25,6.1,4.95,False,False,HOn An 16,809,7
+I,hoa an 17,cua_so,0.857,14.17,8.26,7.25,6.1,4.95,False,False,HOn An 17,810,1
+I,hoa an 19,khong,0.0,,,,,,False,False,,,12
+I,hoa an 24,khong,0.0,,,,,,False,False,,,2
+I,hoa an 25,khong,0.0,,,,,,False,False,,,10
+I,hoa an 5,cua_so,0.923,14.17,8.26,,6.1,4.95,False,False,HOa An 15,808,2
+I,hoa an 7,khong,0.769,,,,,,False,False,,,1
+I,hoa an 9,khong,0.714,,,,,,False,False,,,4
+I,hoa binh 1,khong,0.824,,,,,,False,False,,,3
+I,hoa binh 4,khong,0.667,,,,,,False,False,,,10
+I,hoa binh 6,khong,0.714,,,,,,False,False,,,1
+I,hoa binh 7,khong,0.75,,,,,,False,False,,,5
+I,hoa cuong,khong,0.571,,,,,,False,False,,,1
+I,hoa hiep 3,khong,0.571,,,,,,False,False,,,15
+I,hoa hiep 4,khong,0.533,,,,,,False,False,,,6
+I,hoa hong 1,khong,0.667,,,,,,False,False,,,2
+I,hoa hong 2,khong,0.714,,,,,,False,False,,,1
+I,hoa hong 4,khong,0.533,,,,,,False,False,,,9
+I,hoa khanh,khong,0.714,,,,,,False,False,,,17
+I,hoa lien 5,khong,0.667,,,,,,False,False,,,15
+I,hoa lu,cua_so,0.8,21.78,,,,,False,False,Hon Lu,827,18
+I,hoa minh 1,cua_so,0.941,19.29,,,,,False,False,Hôa Minh 11,838,6
+I,hoa minh 10,cua_so,0.889,19.73,,,,,False,False,Han Minh 10,837,67
+I,hoa minh 11,chinh_xac,1.0,19.29,,,,,False,False,Hôa Minh 11,838,33
+I,hoa minh 12,chinh_xac,1.0,19.39,,,,,False,False,Hôa Minh 12,839,8
+I,hoa minh 14,khong,0.0,,,,,,False,False,,,41
+I,hoa minh 15,cua_so,0.889,19.17,,,,,False,False,HOaMjnh15,841,26
+I,hoa minh 16,chinh_xac,1.0,19.73,,,,,False,False,Hôa Minh 16,842,8
+I,hoa minh 17,cua_so,0.889,19.73,,,,,False,False,Hon Minh 17,843,6
+I,hoa minh 18,khong,0.0,,,,,,False,False,,,1
+I,hoa minh 19,chinh_xac,1.0,19.88,,,,,False,False,HOa Minh 19,845,31
+I,hoa minh 2,cua_so,0.941,19.39,,,,,False,False,Hôa Minh 12,839,2
+I,hoa minh 20,khong,0.737,,,,,,False,False,,,18
+I,hoa minh 21,cua_so,0.889,19.73,,,,,False,False,HOn Minh 21,847,10
+I,hoa minh 22,chinh_xac,1.0,20.29,,,,,False,False,HOa Minh 22,848,7
+I,hoa minh 23,cua_so,0.842,19.73,,,,,False,False,HOa Mirth 23,849,9
+I,hoa minh 3,khong,0.714,,,,,,False,False,,,18
+I,hoa minh 4,khong,0.667,,,,,,False,False,,,12
+I,hoa minh 5,khong,0.667,,,,,,False,False,,,7
+I,hoa minh 7,khong,0.667,,,,,,False,False,,,101
+I,hoa minh 8,cua_so,0.875,22.09,,,,,False,False,}lôa Minh 8,835,2
+I,hoa my,cua_so,0.889,24.95,,,,,False,False,HóaM,911,3
+I,hoa my 2,khong,0.667,,,,,,False,False,,,3
+I,hoa my 3,khong,0.625,,,,,,False,False,,,3
+I,hoa my 4,khong,0.533,,,,,,False,False,,,20
+I,hoa my 5,khong,0.429,,,,,,False,False,,,3
+I,hoa my 6,cua_so,0.833,14.3,,,,,False,False,HoaMc6,862,3
+I,hoa my 8,khong,0.533,,,,,,False,False,,,9
+I,hoa nam 1,khong,0.714,,,,,,False,False,,,4
+I,hoa nam 11,khong,0.625,,,,,,False,False,,,1
+I,hoa nam 2,cua_so,0.8,17.64,,,,,False,False,HOa Nain 2,867,7
+I,hoa nam 4,khong,0.625,,,,,,False,False,,,5
+I,hoa nam 6,khong,0.769,,,,,,False,False,,,1
+I,hoa nam 7,khong,0.75,,,,,,False,False,,,2
+I,hoa nam 9,khong,0.533,,,,,,False,False,,,26
+I,hoa phuong 1,khong,0.706,,,,,,False,False,,,1
+I,hoa phuong 2,khong,0.778,,,,,,False,False,,,9
+I,hoa son 1,chinh_xac,1.0,34.07,,,,,False,False,Hóa Son 1,944,13
+I,hoa son 2,khong,0.714,,,,,,False,False,,,28
+I,hoa son 3,chinh_xac,1.0,36.26,,,,,False,False,HóaSon3,946,35
+I,hoa son 4,cua_so,0.8,33.25,,,,,False,False,FlóaSon4,947,3
+I,hoa son 6,cua_so,0.8,34.98,,,,,False,False,FIóa Son 6,949,18
+I,hoa son 8,khong,0.0,,,,,,False,False,,,1
+I,hoa son 9,khong,0.0,,,,,,False,False,,,4
+I,hoa tho dong,khong,0.526,,,,,,False,False,,,42
+I,hoa xuan 2,khong,0.533,,,,,,False,False,,,7
+I,hoai thanh,khong,0.696,,,,,,False,False,,,99
+I,hoang bat dat,khong,0.5,,,,,,False,False,,,24
+I,hoang bich son,cua_so,0.917,73.41,20.4,17.51,,11.63,False,False,HoOng Bich Son,961,97
+I,hoang binh chinh,khong,0.692,,,,,,False,False,,,99
+I,hoang chau ky,khong,0.583,,,,,,False,False,,,8
+I,hoang co thach,khong,0.64,,,,,,False,False,,,2
+I,hoang cong chat,khong,0.615,,,,,,False,False,,,53
+I,hoang dao thuy,khong,0.629,,,,,,False,False,,,16
+I,hoang dieu,khong,0.667,,,,,,False,False,,,261
+I,hoang dinh ai,khong,0.783,,,,,,False,False,,,27
+I,hoang du khuong,khong,0.64,,,,,,False,False,,,34
+I,hoang duc luong,khong,0.692,,,,,,False,False,,,12
+I,hoang hiep,cua_so,0.889,25.81,,,,,False,False,HoOng Hiêp,971,22
+I,hoang hoa tham,khong,0.72,,,,,,False,False,,,31
+I,hoang ke thien,khong,0.667,,,,,,False,False,,,2
+I,hoang ke viem,khong,0.6,,,,,,False,False,,,75
+I,hoang minh giam,chinh_xac,1.0,14.02,,,,,False,False,Hoàng Minh Giám,975,14
+I,hoang minh thao,chinh_xac,1.0,18.07,5.31,4.74,3.78,3.09,False,False,Hoàng Minh Thâo,976,24
+I,hoang ngan,chinh_xac,1.0,19.92,,,,,False,False,Hoàng Ngân,978,9
+I,hoang ngoc phach,khong,0.696,,,,,,False,False,,,2
+I,hoang quoc viet,khong,0.522,,,,,,False,False,,,24
+I,hoang sa,cua_so,0.933,15.94,,,,,False,False,Hoàng SAm,982,227
+I,hoang sam,chinh_xac,1.0,15.94,,,,,False,False,Hoàng SAm,982,4
+I,hoang si khai,cua_so,0.952,62.42,18.24,15.67,12.82,10.44,False,False,HoàngSKhAi,983,9
+I,hoang tang bi,khong,0.727,,,,,,False,False,,,7
+I,hoang the thien,cua_so,0.88,25.82,,,,,False,False,HoIngThThiên,986,19
+I,hoang thi ai,cua_so,0.857,19.92,,,,,False,False,HoAng Thj Ai H,987,1
+I,hoang thi loan,cua_so,0.833,24.0,,,,,False,False,Hoàng Thiu Hon,989,127
+I,hoang thieu hoa,cua_so,0.88,24.0,,,,,False,False,Hoàng Thiu Hon,989,34
+I,hoang thuc tram,cua_so,0.846,53.64,28.0,23.78,19.18,15.63,False,False,HoIng ThOc TrAm,990,36
+I,hoang tich tri,cua_so,0.917,32.35,,,,,False,False,HoàngTiehTri,985,9
+I,hoang trong mau,cua_so,0.88,37.22,,,,,False,False,HoàngTrçngMu,991,27
+I,hoang trung thong,chinh_xac,1.0,21.34,,,,,False,False,HoAngTrungThông,992,22
+I,hoang van hoe,khong,0.615,,,,,,False,False,,,17
+I,hoang van thai,khong,0.737,,,,,,False,False,,,162
+I,hoang van thu,khong,0.727,,,,,,False,False,,,44
+I,hoang xuan han,khong,0.667,,,,,,False,False,,,3
+I,hoang xuan nhi,cua_so,0.8,42.2,,,,,False,False,HoOng Xuiin Nhi,999,27
+I,hon phuoc,khong,0.533,,,,,,False,False,,,21
+I,hong phuoc,khong,0.778,,,,,,False,False,,,94
+I,hung hoa,khong,0.667,,,,,,False,False,,,8
+I,hung hoa 1,khong,0.375,,,,,,False,False,,,2
+I,hung hoa 3,cua_so,0.875,39.17,,,,,False,False,Hung Hon 3,1050,10
+I,hung hoa 4,khong,0.471,,,,,,False,False,,,8
+I,hung hoa 5,khong,0.0,,,,,,False,False,,,18
+I,hung hoa 6,khong,0.0,,,,,,False,False,,,1
+I,hung hoa 7,khong,0.0,,,,,,False,False,,,1
+I,hung vuong,khong,0.667,,,,,,False,False,,,69
+I,huong hai thien su,khong,0.522,,,,,,False,False,,,18
+I,huy can,khong,0.556,,,,,,False,False,,,51
+I,huy du,chinh_xac,1.0,55.01,,,,,False,False,HuyDu,1031,6
+I,huyen quang,khong,0.588,,,,,,False,False,,,3
+I,huyen tran cong chua,khong,0.615,,,,,,False,False,,,7
+I,huynh ba chanh,khong,0.526,,,,,,False,False,,,10
+I,huynh lam,khong,0.769,,,,,,False,False,,,37
+I,huynh ly,cua_so,0.833,49.84,,,,,False,False,Hu5'nhL,1037,6
+I,huynh man dat,khong,0.556,,,,,,False,False,,,6
+I,huynh ngoc du,khong,0.667,,,,,,False,False,,,19
+I,huynh ngoc hue,khong,0.632,,,,,,False,False,,,117
+I,huynh tan phat,khong,0.552,,,,,,False,False,,,66
+I,huynh thi bao hoa,khong,0.455,,,,,,False,False,,,10
+I,huynh thi mot,khong,0.526,,,,,,False,False,,,34
+I,huynh thuc khang,khong,0.632,,,,,,False,False,,,9
+I,huynh tinh cua,khong,0.6,,,,,,False,False,,,9
+I,huynh van gam,khong,0.667,,,,,,False,False,,,10
+I,huynh van nghe,khong,0.632,,,,,,False,False,,,58
+I,huynh xuan nhi,khong,0.64,,,,,,False,False,,,16
+I,k20,khong,0.0,,,,,,False,False,,,30
+I,kha van can,khong,0.444,,,,,,False,False,,,6
+I,khai dong 1,khong,0.588,,,,,,False,False,,,1
+I,khai dong 3,cua_so,0.889,12.9,,,,,False,False,KhCi Dông 3,1070,13
+I,khai dong 4,chinh_xac,1.0,12.9,,,,,False,False,KháiDông4,1071,29
+I,khai tay,khong,0.0,,,,,,False,False,,,118
+I,khanh an 1,chinh_xac,1.0,12.87,,,,,False,False,Khánh An 1,1078,4
+I,khanh an 2,cua_so,0.824,12.27,,,,,False,False,Kharih An 2,1079,7
+I,khanh an 3,chinh_xac,1.0,10.55,,,,,False,False,Khãnh An 3,1080,51
+I,khuc hao,khong,0.375,,,,,,False,False,,,104
+I,khuc thua du,khong,0.4,,,,,,False,False,,,28
+I,khue bac 1,khong,0.5,,,,,,False,False,,,6
+I,khue bac 3,khong,0.5,,,,,,False,False,,,3
+I,khue dong,khong,0.471,,,,,,False,False,,,7
+I,khue my dong,khong,0.421,,,,,,False,False,,,76
+I,khue my dong 1,khong,0.696,,,,,,False,False,,,40
+I,khue my dong 10,cua_so,0.833,59.13,,,,,False,False,KhueMc' DOug 10,1105,12
+I,khue my dong 11,khong,0.833,,,,,,False,False,,,8
+I,khue my dong 12,cua_so,0.87,50.33,,,,,False,False,KhuCMDOng12,1107,24
+I,khue my dong 14,khong,0.636,,,,,,False,False,,,81
+I,khue my dong 15,khong,0.696,,,,,,False,False,,,36
+I,khue my dong 2,khong,0.818,,,,,,False,False,,,2
+I,khue my dong 3,khong,0.667,,,,,,False,False,,,14
+I,khue my dong 4,khong,0.571,,,,,,False,False,,,9
+I,khue my dong 5,khong,0.636,,,,,,False,False,,,13
+I,khue my dong 6,khong,0.762,,,,,,False,False,,,16
+I,khue my dong 7,khong,0.615,,,,,,False,False,,,32
+I,khue my dong 8,khong,0.769,,,,,,False,False,,,2
+I,khue my dong 9,khong,0.762,,,,,,False,False,,,7
+I,khuong huu dung,khong,0.435,,,,,,False,False,,,7
+I,kieu oanh mau,khong,0.48,,,,,,False,False,,,6
+I,kieu phung,khong,0.348,,,,,,False,False,,,44
+I,kim dong,khong,0.353,,,,,,False,False,,,75
+I,kim lien,khong,0.4,,,,,,False,False,,,3
+I,kim lien 2,chinh_xac,1.0,7.43,,,,,False,False,Kim Lien 2,1064,8
+I,kim lien 3,khong,0.375,,,,,,False,False,,,1
+I,kinh bac,khong,0.429,,,,,,False,False,,,22
+I,kinh duong vuong,khong,0.435,,,,,,False,False,,,149
+I,ky dong,khong,0.375,,,,,,False,False,,,55
+I,la hoi,khong,0.571,,,,,,False,False,,,7
+I,la xuan oai,khong,0.556,,,,,,False,False,,,5
+I,lac long quan,cua_so,0.857,20.61,7.12,6.36,5.21,4.26,False,False,Lc Long QuIn,1113,32
+I,lam hoanh,khong,0.533,,,,,,False,False,,,64
+I,lam nhi,khong,0.615,,,,,,False,False,,,9
+I,lam quang thu,khong,0.72,,,,,,False,False,,,5
+I,le a,chinh_xac,1.0,14.67,,,,,False,False,LeA,1117,1
+I,le am,cua_so,0.857,14.67,,,,,False,False,LeA,1117,31
+I,le anh xuan,cua_so,0.842,24.44,,,,,False,False,LêCãnhTuân,1123,1
+I,le ba trinh,khong,0.526,,,,,,False,False,,,10
+I,le binh,khong,0.6,,,,,,False,False,,,13
+I,le boi,cua_so,0.889,38.41,13.23,11.37,9.34,7.65,False,False,L6BÔi,1122,45
+I,le canh tuan,chinh_xac,1.0,24.44,,,,,False,False,LêCãnhTuân,1123,3
+I,le cao lang,cua_so,0.818,16.42,,,,,False,False,LeCao Lang Doan,1124,12
+I,le chan,chinh_xac,1.0,34.56,,,,,False,False,LêChân,1127,33
+I,le co,chinh_xac,1.0,30.97,17.74,15.57,13.94,11.62,False,False,Lê Co,1126,15
+I,le cong kieu,khong,0.783,,,,,,False,False,,,8
+I,le dai,chinh_xac,1.0,38.26,,,,,False,False,LêDai,1132,14
+I,le dai hanh,mo_ho,0.824,,,,,,False,False,,,68
+I,le dinh,chinh_xac,1.0,15.18,,,,,False,False,LêDinh,1134,20
+I,le dinh chinh,cua_so,0.818,18.31,,,,,False,False,L Dinli Chinh,1135,29
+I,le dinh dien,khong,0.75,,,,,,False,False,,,2
+I,le dinh duong,cua_so,0.952,135.42,42.47,37.31,31.55,24.98,False,False,LDinhDuong,1137,32
+I,le dinh ky,cua_so,0.857,15.18,,,,,False,False,LêDinh,1134,35
+I,le dinh ly,cua_so,0.857,15.18,,,,,False,False,LêDinh,1134,102
+I,le dinh tham,chinh_xac,1.0,81.61,30.43,26.47,22.53,19.15,False,False,LêDinhThám,1140,23
+I,le do,khong,0.5,,,,,,False,False,,,56
+I,le doan nha,khong,0.556,,,,,,False,False,,,12
+I,le duan,khong,0.667,,,,,,False,False,,,150
+I,le duc tho,khong,0.556,,,,,,False,False,,,66
+I,le duy dinh,chinh_xac,1.0,44.66,23.51,18.17,14.56,,False,False,LêDuyDinh,1130,12
+I,le duy luong,chinh_xac,1.0,20.38,,,,,False,False,LêDuyLu'ong,1131,6
+I,le hien mai,cua_so,0.824,16.31,,,,,False,False,LêHinMaj,1143,10
+I,le hong phong,cua_so,0.952,122.06,42.47,37.31,31.55,24.98,False,False,LêHngPhong,1144,24
+I,le huu khanh,cua_so,0.857,33.78,,,,,False,False,LêHfruKhánh,1147,16
+I,le huu kieu,khong,0.778,,,,,,False,False,,,3
+I,le huu trac,cua_so,0.842,41.82,22.85,18.69,15.03,12.22,False,False,LêHfruTrác,1148,256
+I,le huy cat,cua_so,0.8,33.6,12.32,10.58,8.66,7.05,False,False,LéHy Cit,1150,3
+I,le hy,khong,0.727,,,,,,False,False,,,2
+I,le hy cat,cua_so,0.857,33.6,12.32,10.58,8.66,7.05,False,False,LéHy Cit,1150,11
+I,le khac can,khong,0.6,,,,,,False,False,,,3
+I,le khoi,khong,0.615,,,,,,False,False,,,2
+I,le kim lang,cua_so,0.889,25.85,,,,,False,False,LIKimLang,1151,22
+I,le lai,khong,0.5,,,,,,False,False,,,15
+I,le lam,khong,0.533,,,,,,False,False,,,35
+I,le lo,khong,0.5,,,,,,False,False,,,47
+I,le loi,khong,0.5,,,,,,False,False,,,14
+I,le manh trinh,khong,0.667,,,,,,False,False,,,92
+I,le ngan,khong,0.714,,,,,,False,False,,,11
+I,le ngo cat,cua_so,0.875,54.1,20.63,,14.51,12.33,False,False,LI Ngö Cat,1164,3
+I,le nhu ho,khong,0.588,,,,,,False,False,,,111
+I,le ninh,khong,0.625,,,,,,False,False,,,51
+I,le no,khong,0.667,,,,,,False,False,,,1
+I,le phu tran,cua_so,0.889,29.05,,,,,False,False,Là Phu Tr.n,1165,6
+I,le phung hieu,khong,0.6,,,,,,False,False,,,22
+I,le quang ba,khong,0.7,,,,,,False,False,,,2
+I,le quang chi,khong,0.571,,,,,,False,False,,,98
+I,le quang dao,khong,0.667,,,,,,False,False,,,133
+I,le quang dinh,khong,0.571,,,,,,False,False,,,10
+I,le quang hoa,khong,0.762,,,,,,False,False,,,37
+I,le quang sung,khong,0.632,,,,,,False,False,,,11
+I,le quat,khong,0.5,,,,,,False,False,,,2
+I,le quy don,khong,0.5,,,,,,False,False,,,5
+I,le sao,cua_so,0.8,15.69,,,,,False,False,LISao,1175,6
+I,le sat,khong,0.6,,,,,,False,False,,,6
+I,le tan toan,cua_so,0.842,88.03,42.76,34.61,30.0,23.71,False,False,LêThánhTôn,1184,42
+I,le tan trung,khong,0.7,,,,,,False,False,,,95
+I,le thach,khong,0.706,,,,,,False,False,,,46
+I,le than,khong,0.75,,,,,,False,False,,,3
+I,le thanh nghi,khong,0.762,,,,,,False,False,,,128
+I,le thanh ton,chinh_xac,1.0,88.03,42.76,34.61,30.0,23.71,False,False,LêThánhTôn,1184,1
+I,le thi hong gam,cua_so,0.857,42.4,,,,,False,False,LêThHngGm,1186,17
+I,le thi rieng,cua_so,0.889,23.9,,,,,False,False,LêThRing,1188,18
+I,le thi tinh,cua_so,0.889,30.51,15.27,12.44,10.18,7.93,False,False,LêThjTInh,1189,16
+I,le thi xuyen,cua_so,0.842,38.7,15.9,14.38,11.98,9.93,False,False,LêThj Xuyn,1190,3
+I,le thien tri,cua_so,0.947,13.73,,,,,False,False,LêThinTri,1191,25
+I,le thiet,cua_so,0.923,20.77,,,,,False,False,LêThit,1192,28
+I,le thiet hung,cua_so,0.952,19.86,,,,,False,False,Lê Thit Hung,1193,5
+I,le thuoc,cua_so,0.8,12.04,,,,,False,False,LêThuong,1195,70
+I,le thuong,chinh_xac,1.0,12.04,,,,,False,False,LêThuong,1195,33
+I,le trong tan,khong,0.7,,,,,,False,False,,,21
+I,le trung dinh,chinh_xac,1.0,13.16,,,,,False,False,LêTrungDInh - .,1199,23
+I,le tu nhat thong,khong,0.609,,,,,,False,False,,,5
+I,le van an,khong,0.75,,,,,,False,False,,,4
+I,le van duyet,cua_so,0.947,79.1,18.77,16.97,14.49,11.82,False,False,LêVánDuyt,1201,126
+I,le van hien,khong,0.737,,,,,,False,False,,,229
+I,le van huan,mo_ho,0.824,,,,,,False,False,,,57
+I,le van huu,chinh_xac,1.0,61.94,18.71,16.06,13.21,10.81,False,False,LêVànHu'u,1205,56
+I,le van linh,chinh_xac,1.0,20.98,8.76,7.14,5.84,4.78,False,False,Lê Van Linh,1206,4
+I,le van long,cua_so,0.842,47.87,21.08,17.05,13.93,11.3,False,False,LeVanLoiig,1207,3
+I,le van luong,cua_so,0.8,47.87,21.08,17.05,13.93,11.3,False,False,LeVanLoiig,1207,43
+I,le van men,khong,0.706,,,,,,False,False,,,1
+I,le van mien,khong,0.778,,,,,,False,False,,,29
+I,le van quy,khong,0.75,,,,,,False,False,,,123
+I,le van sy,khong,0.667,,,,,,False,False,,,16
+I,le van tam,khong,0.625,,,,,,False,False,,,52
+I,le van thiem,khong,0.667,,,,,,False,False,,,4
+I,le van thinh,mo_ho,0.842,,,,,,False,False,,,27
+I,le van thu,cua_so,0.875,61.94,18.71,16.06,13.21,10.81,False,False,LêVànHu'u,1205,142
+I,le vinh huy,cua_so,0.842,8.34,17.74,,14.16,,False,False,ILeVinh Uuy,1217,44
+I,liem lac,khong,0.625,,,,,,False,False,,,6
+I,liem lac 1,khong,0.4,,,,,,False,False,,,8
+I,liem lac 10,khong,0.737,,,,,,False,False,,,4
+I,liem lac 12,khong,0.0,,,,,,False,False,,,2
+I,liem lac 14,khong,0.0,,,,,,False,False,,,2
+I,liem lac 15,khong,0.0,,,,,,False,False,,,1
+I,liem lac 16,khong,0.0,,,,,,False,False,,,5
+I,liem lac 18,khong,0.6,,,,,,False,False,,,3
+I,liem lac 19,cua_so,0.8,10.56,,,,,False,False,JLieni Lac 19,1236,7
+I,liem lac 2,khong,0.0,,,,,,False,False,,,3
+I,liem lac 20,khong,0.0,,,,,,False,False,,,2
+I,liem lac 21,khong,0.0,,,,,,False,False,,,4
+I,liem lac 25,khong,0.737,,,,,,False,False,,,2
+I,liem lac 3,khong,0.0,,,,,,False,False,,,10
+I,liem lac 6,khong,0.0,,,,,,False,False,,,1
+I,lo giang 1,cua_so,0.875,14.71,,,,,False,False,LGiáng11,1253,3
+I,lo giang 10,cua_so,0.941,14.71,,,,,False,False,LGiáng10,1252,2
+I,lo giang 11,cua_so,0.941,14.71,,,,,False,False,LGiáng11,1253,2
+I,lo giang 12,cua_so,0.941,13.93,,,,,False,False,L Giãng 12,1254,1
+I,lo giang 14,cua_so,0.824,13.93,,,,,False,False,LCiáng14,1255,5
+I,lo giang 15,cua_so,0.824,13.98,,,,,False,False,L Ciáng 15,1256,1
+I,lo giang 16,khong,0.0,,,,,,False,False,,,7
+I,lo giang 18,cua_so,0.941,13.93,,,,,False,False,L Giáng 18,1259,1
+I,lo giang 2,cua_so,0.875,13.93,,,,,False,False,L Giãng 12,1254,1
+I,lo giang 20,cua_so,0.824,13.8,,,,,False,False,L GiOng 20,1261,1
+I,lo giang 21,cua_so,0.842,13.57,,,,,False,False,LtiGiáng21,1262,2
+I,lo giang 22,khong,0.0,,,,,,False,False,,,7
+I,lo giang 23,khong,0.706,,,,,,False,False,,,1
+I,lo giang 24,cua_so,0.824,13.54,,,,,False,False,L GiOng 24,1265,4
+I,lo giang 6,cua_so,0.933,14.71,,,,,False,False,LGiáng6,1248,7
+I,lo giang 7,mo_ho,0.875,,,,,,False,False,,,2
+I,lo giang 9,cua_so,0.875,14.71,,,,,False,False,LiGiáng9,1251,3
+I,loc ninh,chinh_xac,1.0,14.89,,,,,False,False,Lôc Ninh,1266,8
+I,loc phuoc,khong,0.533,,,,,,False,False,,,5
+I,loc phuoc 1,khong,0.667,,,,,,False,False,,,6
+I,loseby,chinh_xac,1.0,140.73,,,,,False,False,Loseby,1242,65
+I,lu giang,chinh_xac,1.0,19.42,,,,,False,False,LuGiang,268,31
+I,luong dinh cua,cua_so,0.818,35.17,10.13,9.02,7.36,6.01,False,False,Lung Dnh COa,1270,8
+I,luong huu khanh,cua_so,0.846,33.12,,,,,False,False,LuongH&uKhanlj,1271,6
+I,luong khac ninh,chinh_xac,1.0,14.09,,,,,False,False,Luong Khãc Ninh,1273,28
+I,luong khanh thien,cua_so,0.897,22.5,,,,,False,False,LuongKhanhThje,1272,16
+I,luong ngoc quyen,khong,0.583,,,,,,False,False,,,5
+I,luong nhu hoc,khong,0.762,,,,,,False,False,,,35
+I,luong the vinh,cua_so,0.957,41.04,21.41,18.07,14.29,11.65,False,False,Luong Th Vinh,1276,168
+I,luong thuc ky,cua_so,0.857,23.92,,,,,False,False,Luong ThOc K,1277,86
+I,luong truc dam,cua_so,0.833,27.26,,,,,False,False,LuongTrOcDOm,1278,9
+I,luong van can,cua_so,0.952,25.63,7.96,6.49,5.31,4.34,False,False,Lung Van Can,1279,36
+I,luu dinh chat,khong,0.783,,,,,,False,False,,,5
+I,luu huu phuoc,khong,0.7,,,,,,False,False,,,5
+I,luu nhan chu,khong,0.667,,,,,,False,False,,,2
+I,luu quang thuan,khong,0.72,,,,,,False,False,,,80
+I,luu quang vu,khong,0.7,,,,,,False,False,,,113
+I,luu quy ky,khong,0.471,,,,,,False,False,,,26
+I,luu trong lu,khong,0.696,,,,,,False,False,,,16
+I,luu van lang,khong,0.7,,,,,,False,False,,,39
+I,ly chinh thang,cua_so,0.87,10.49,,,,,False,False,L' Chinh Thing,1289,9
+I,ly dao thanh,khong,0.571,,,,,,False,False,,,39
+I,ly nam de,khong,0.444,,,,,,False,False,,,2
+I,ly nhan tong,khong,0.7,,,,,,False,False,,,29
+I,ly nhat quang,khong,0.727,,,,,,False,False,,,48
+I,ly te xuyen,khong,0.75,,,,,,False,False,,,6
+I,ly thai to,khong,0.667,,,,,,False,False,,,46
+I,ly thai tong,cua_so,0.8,69.56,,,,,False,False,L Thinh TOng,1299,74
+I,ly thanh tong,cua_so,0.857,69.56,,,,,False,False,L Thinh TOng,1299,89
+I,ly thien bao,khong,0.6,,,,,,False,False,,,11
+I,ly thuong kiet,cua_so,0.87,104.23,,,,,False,False,L' Thu'Ong Kiêr,1300,32
+I,ly trien,khong,0.615,,,,,,False,False,,,58
+I,ly tu tan,khong,0.615,,,,,,False,False,,,35
+I,ly tu trong,khong,0.636,,,,,,False,False,,,69
+I,ly van phuc,khong,0.526,,,,,,False,False,,,83
+I,ly van to,khong,0.556,,,,,,False,False,,,36
+I,mac cuu,khong,0.375,,,,,,False,False,,,3
+I,mac dang doanh,khong,0.455,,,,,,False,False,,,20
+I,mac dang dung,khong,0.571,,,,,,False,False,,,10
+I,mac thi buoi,khong,0.476,,,,,,False,False,,,2
+I,mac thien tich,khong,0.455,,,,,,False,False,,,7
+I,mai am,chinh_xac,1.0,44.82,,,,,False,False,Mai Am,1310,15
+I,mai anh tuan,cua_so,0.8,15.78,,,,,False,False,Mal AnhTujn,1311,5
+I,mai dang chon,khong,0.6,,,,,,False,False,,,159
+I,mai di,khong,0.615,,,,,,False,False,,,21
+I,mai hac de,khong,0.615,,,,,,False,False,,,26
+I,mai lao bang,khong,0.69,,,,,,False,False,,,51
+I,mai van ngoc,cua_so,0.842,11.54,,,,,False,False,MaiVOnNg9c,1318,37
+I,mai xuan thuong,cua_so,0.833,47.28,6.85,4.62,11.59,8.47,False,False,Mai XnnThu-6-ng,1319,14
+I,man quang,cua_so,0.824,19.3,,,,,False,False,MOnQuangi,1321,7
+I,man quang 1,khong,0.0,,,,,,False,False,,,6
+I,man quang 10,khong,0.0,,,,,,False,False,,,5
+I,man quang 11,khong,0.0,,,,,,False,False,,,4
+I,man quang 12,cua_so,0.9,18.61,,,,,False,False,MOnQuang12,1332,6
+I,man quang 14,khong,0.0,,,,,,False,False,,,1
+I,man quang 15,cua_so,0.8,18.53,,,,,False,False,MnQtiang15,1334,1
+I,man quang 16,cua_so,0.9,18.61,,,,,False,False,MOnQuang16,1335,4
+I,man quang 18,khong,0.0,,,,,,False,False,,,2
+I,man quang 2,cua_so,0.941,19.3,,,,,False,False,Mn Quang2,1322,3
+I,man quang 3,cua_so,0.842,19.3,,,,,False,False,MflnQuang3,1323,5
+I,man quang 4,chinh_xac,1.0,19.3,14.12,12.19,10.01,8.19,False,False,MânQuang4,1324,3
+I,man quang 6,mo_ho,0.889,,,,,,False,False,,,4
+I,man quang 8,cua_so,0.889,26.59,12.83,11.09,9.59,8.3,False,False,MOn Quang 8,1328,14
+I,man quang 9,khong,0.737,,,,,,False,False,,,1
+I,man thien,cua_so,0.933,54.16,,,,,False,False,Man Thin,1320,22
+I,me hien,khong,0.545,,,,,,False,False,,,1
+I,me linh,khong,0.545,,,,,,False,False,,,98
+I,me nhu,cua_so,0.8,31.16,11.84,10.16,8.11,6.02,False,False,MçNhu,1340,12
+I,me thu,khong,0.6,,,,,,False,False,,,61
+I,minh mang,khong,0.556,,,,,,False,False,,,302
+I,moc bai 1,khong,0.0,,,,,,False,False,,,3
+I,moc bai 2,khong,0.471,,,,,,False,False,,,2
+I,moc bai 4,khong,0.375,,,,,,False,False,,,7
+I,moc bai 5,khong,0.5,,,,,,False,False,,,1
+I,moc bai 6,chinh_xac,1.0,22.12,,,,,False,False,MOcBãi6,1351,4
+I,moc bai 7,chinh_xac,1.0,16.31,,,,,False,False,MOcBãi7,1352,8
+I,moc bai 8,khong,0.0,,,,,,False,False,,,7
+I,moc son,khong,0.571,,,,,,False,False,,,2
+I,moc son 2,chinh_xac,1.0,29.16,,,,,False,False,MOcSon2,1356,4
+I,moc son 3,khong,0.615,,,,,,False,False,,,15
+I,moc son 4,cua_so,0.857,43.33,,,,,False,False,MOcSoi4,1358,3
+I,moc son 5,cua_so,0.8,28.17,6.39,,4.49,3.66,False,False,IM Mc Son 5 •,1359,10
+I,morrison,cua_so,0.941,92.13,21.53,,,12.24,False,False,Morrison i,1345,17
+I,my an,khong,0.75,,,,,,False,False,,,50
+I,my an 1,khong,0.8,,,,,,False,False,,,7
+I,my an 12,khong,0.533,,,,,,False,False,,,13
+I,my an 14,cua_so,0.909,37.04,,,,,False,False,MAn14,1374,2
+I,my an 15,khong,0.0,,,,,,False,False,,,1
+I,my an 16,cua_so,0.909,37.04,,,,,False,False,M5An16,1376,4
+I,my an 17,cua_so,0.909,41.41,,,,,False,False,MAn17,1377,9
+I,my an 18,cua_so,0.833,31.81,,,,,False,False,MS'An18,1378,9
+I,my an 19,khong,0.0,,,,,,False,False,,,22
+I,my an 2,khong,0.8,,,,,,False,False,,,2
+I,my an 20,cua_so,0.909,33.48,,,,,False,False,MAn20,1380,1
+I,my an 21,khong,0.0,,,,,,False,False,,,3
+I,my an 22,cua_so,0.909,33.48,,,,,False,False,MAn22,1382,9
+I,my an 23,cua_so,0.833,33.48,,,,,False,False,McAn23,1383,27
+I,my an 24,cua_so,0.909,33.48,,,,,False,False,MAn24,1384,5
+I,my an 25,cua_so,0.909,33.48,,,,,False,False,M5'An25,1385,3
+I,my an 3,khong,0.727,,,,,,False,False,,,19
+I,my an 4,khong,0.8,,,,,,False,False,,,14
+I,my an 5,cua_so,0.889,40.11,,,,,False,False,M An 5,1366,5
+I,my an 6,cua_so,0.889,40.11,,,,,False,False,M5An6,1367,14
+I,my an 7,cua_so,0.889,40.11,,,,,False,False,M An 7,1368,12
+I,my da dong,mo_ho,0.889,,,,,,False,False,,,41
+I,my da dong 1,khong,0.571,,,,,,False,False,,,7
+I,my da dong 10,cua_so,0.9,49.59,17.67,15.26,12.53,10.26,False,False,iM Ba BOng 10,1396,5
+I,my da dong 11,khong,0.667,,,,,,False,False,,,3
+I,my da dong 12,khong,0.526,,,,,,False,False,,,194
+I,my da dong 3,khong,0.533,,,,,,False,False,,,6
+I,my da dong 4,cua_so,0.824,34.39,,,,,False,False,M Da Bong 4,1390,2
+I,my da dong 5,cua_so,0.824,49.59,,,,,False,False,M Da Bong 5,1391,17
+I,my da dong 7,cua_so,0.941,36.45,,,,,False,False,M9DaDông7,1393,8
+I,my da dong 8,khong,0.615,,,,,,False,False,,,66
+I,my da dong 9,cua_so,0.941,41.59,,,,,False,False,M5'DaDong9,1395,11
+I,my da tay,khong,0.714,,,,,,False,False,,,18
+I,my da tay 1,cua_so,0.8,30.43,,,,,False,False,M3DaTly1,1399,5
+I,my da tay 10,khong,0.706,,,,,,False,False,,,15
+I,my da tay 16,khong,0.571,,,,,,False,False,,,1
+I,my da tay 2,cua_so,0.8,30.87,,,,,False,False,M5'DaTly2,1400,1
+I,my da tay 3,cua_so,0.875,30.87,,,,,False,False,McBaTay3,1401,5
+I,my da tay 4,khong,0.5,,,,,,False,False,,,3
+I,my da tay 5,khong,0.714,,,,,,False,False,,,38
+I,my da tay 8,khong,0.5,,,,,,False,False,,,2
+I,my da tay 9,khong,0.75,,,,,,False,False,,,24
+I,my khe,khong,0.333,,,,,,False,False,,,147
+I,my khe 1,khong,0.727,,,,,,False,False,,,29
+I,my khe 2,khong,0.667,,,,,,False,False,,,17
+I,my khe 3,khong,0.727,,,,,,False,False,,,4
+I,my khe 4,khong,0.727,,,,,,False,False,,,36
+I,my khe 5,khong,0.4,,,,,,False,False,,,41
+I,nai hien dong,cua_so,0.818,17.97,,,,,False,False,NiHiCnDongi,1420,22
+I,nai hien dong 10,khong,0.769,,,,,,False,False,,,2
+I,nai hien dong 11,khong,0.69,,,,,,False,False,,,11
+I,nai hien dong 12,khong,0.273,,,,,,False,False,,,2
+I,nai hien dong 14,khong,0.333,,,,,,False,False,,,1
+I,nai hien dong 15,khong,0.0,,,,,,False,False,,,1
+I,nai hien dong 17,khong,0.333,,,,,,False,False,,,5
+I,nai hien dong 18,khong,0.316,,,,,,False,False,,,3
+I,nai hien dong 9,cua_so,0.833,17.97,,,,,False,False,Ni Hiêii DOng 9,1428,3
+I,nai hung 1,khong,0.706,,,,,,False,False,,,2
+I,nai nam,khong,0.769,,,,,,False,False,,,46
+I,nai nghia 1,cua_so,0.941,16.56,,,,,False,False,N9i Nghia 1,1449,5
+I,nai nghia 3,cua_so,0.941,16.48,,,,,False,False,NiNghia3,1451,10
+I,nai nghia 4,cua_so,0.941,16.17,,,,,False,False,N9iNghia4,1452,6
+I,nai nghia 5,cua_so,0.941,16.56,,,,,False,False,NiNghia5,1453,1
+I,nai nghia 7,cua_so,0.941,16.73,,,,,False,False,N9i Nghia 7,1455,2
+I,nai thinh,khong,0.667,,,,,,False,False,,,6
+I,nai thinh 10,chinh_xac,1.0,22.75,,,,,False,False,Nai Thinh 10,1469,1
+I,nai thinh 3,cua_so,0.889,20.73,,,,,False,False,Nai Thjnh3,1462,1
+I,nai thinh 5,chinh_xac,1.0,22.75,,,,,False,False,NaiThinh5,1464,7
+I,nai thinh 6,chinh_xac,1.0,22.75,,,,,False,False,NaiThinh6,1465,2
+I,nai thinh 7,chinh_xac,1.0,22.75,,,,,False,False,Nai Thinh 7,1466,3
+I,nai tu,khong,0.615,,,,,,False,False,,,8
+I,nai tu 1,khong,0.0,,,,,,False,False,,,11
+I,nai tu 3,khong,0.0,,,,,,False,False,,,2
+I,nam cao,khong,0.667,,,,,,False,False,,,49
+I,nam ky khoi nghia,khong,0.71,,,,,,False,False,,,120
+I,nam son,chinh_xac,1.0,42.75,19.68,16.85,14.55,11.88,False,False,Nam Son!,1476,1
+I,nam son 1,khong,0.0,,,,,,False,False,,,1
+I,nam son 3,chinh_xac,1.0,35.1,,,,,False,False,NamSon3,1478,3
+I,nam son 4,cua_so,0.857,35.24,,,,,False,False,NamSoi4,1479,3
+I,nam son 5,khong,0.0,,,,,,False,False,,,11
+I,nam tho,cua_so,0.923,22.21,,,,,False,False,Nam Tho I,1482,12
+I,nam tho 1,khong,0.148,,,,,,False,False,,,10
+I,nam tho 2,cua_so,0.8,22.42,,,,,False,False,NarnTho2,1483,21
+I,nam tho 3,cua_so,0.8,22.42,14.12,12.19,10.01,8.19,False,False,Narn Tho 3,1484,2
+I,nam tho 4,cua_so,0.857,23.3,,,,,False,False,Nam Thç 4,1485,17
+I,nam tho 5,khong,0.0,,,,,,False,False,,,8
+I,nam tho 7,khong,0.0,,,,,,False,False,,,11
+I,nam tran,khong,0.75,,,,,,False,False,,,39
+I,nghiem xuan yem,khong,0.556,,,,,,False,False,,,17
+I,ngo cao lang,khong,0.667,,,,,,False,False,,,20
+I,ngo chan luu,khong,0.667,,,,,,False,False,,,33
+I,ngo chi lan,cua_so,0.824,21.91,8.26,7.25,6.1,4.95,False,False,NgC Th Lan,1518,5
+I,ngo duc ke,khong,0.471,,,,,,False,False,,,21
+I,ngo gia kham,khong,0.526,,,,,,False,False,,,1
+I,ngo gia tu,khong,0.667,,,,,,False,False,,,6
+I,ngo huy dien,cua_so,0.947,32.28,,,,,False,False,NgôHuyDin,1511,53
+I,ngo may,cua_so,0.909,15.21,,,,,False,False,Ng6Mây,1512,2
+I,ngo nham tinh,cua_so,0.909,17.83,8.26,7.25,6.1,4.95,False,False,NgôNhânTinh,1513,6
+I,ngo quang huy,khong,0.6,,,,,,False,False,,,25
+I,ngo quyen,khong,0.706,,,,,,False,False,,,327
+I,ngo si lien,khong,0.556,,,,,,False,False,,,16
+I,ngo tat to,cua_so,0.8,58.44,,,,,False,False,NgOTitT,1517,24
+I,ngo the lan,cua_so,0.824,21.91,8.26,7.25,6.1,4.95,False,False,NgC Th Lan,1518,2
+I,ngo the vinh,cua_so,0.947,37.01,,,,,False,False,NgôThVinh,1519,17
+I,ngo thi hieu,khong,0.762,,,,,,False,False,,,4
+I,ngo thi huong,chinh_xac,1.0,20.21,,,,,False,False,NgôThiHu'ong,1521,13
+I,ngo thi lieu,khong,0.667,,,,,,False,False,,,2
+I,ngo thi nham,khong,0.783,,,,,,False,False,,,27
+I,ngo thi si,khong,0.727,,,,,,False,False,,,93
+I,ngo thi tri,cua_so,0.857,17.82,,,,,False,False,NgôThiTri TOn,1524,10
+I,ngo tri hoa,khong,0.762,,,,,,False,False,,,7
+I,ngo tu ha,cua_so,0.923,10.58,,,,,False,False,NgôTu'H,1526,11
+I,ngo van so,khong,0.778,,,,,,False,False,,,16
+I,ngo viet huu,cua_so,0.8,14.08,3.92,3.38,2.77,2.27,False,False,NgO VitHfru,1529,2
+I,ngo xuan thu,khong,0.625,,,,,,False,False,,,48
+I,ngoc han,cua_so,0.8,21.91,8.26,7.25,6.1,4.95,False,False,NgC Th Lan,1518,13
+I,ngoc hoi,khong,0.625,,,,,,False,False,,,18
+I,ngu hanh son,cua_so,0.9,71.28,19.6,16.68,13.64,11.14,False,False,NgO Hành So'n,1531,115
+I,nguyen an,chinh_xac,1.0,25.59,,,,,False,False,Nguyn An,1533,23
+I,nguyen an ninh,chinh_xac,1.0,27.03,8.58,7.39,6.03,4.89,False,False,Nguyn An Ninh,1532,33
+I,nguyen ba hoc,cua_so,0.818,60.48,,,,,False,False,NguyCn BI Hoc,1534,5
+I,nguyen ba lan,mo_ho,0.842,,,,,,False,False,,,11
+I,nguyen ba ngoc,cua_so,0.87,24.0,,,,,False,False,Nguyn BI Ng9c,1536,12
+I,nguyen ba phat,khong,0.727,,,,,,False,False,,,3
+I,nguyen bao,cua_so,0.824,25.59,,,,,False,False,Nguyn An,1533,12
+I,nguyen binh,chinh_xac,1.0,14.94,7.35,6.42,5.51,4.45,False,False,Nguyn Binh,1540,19
+I,nguyen binh khiem,chinh_xac,1.0,44.73,,,,,False,False,Nguyn Binh Khiêm,1541,12
+I,nguyen canh chan,cua_so,0.929,33.4,,,,,False,False,Nguyn Clnh Chãn,1542,1
+I,nguyen canh di,cua_so,0.833,21.85,,,,,False,False,NguyCn Cinh Di,1543,7
+I,nguyen cao,chinh_xac,1.0,27.14,9.92,8.42,7.06,5.43,False,False,NguynCao,1544,2
+I,nguyen cao luyen,cua_so,0.963,55.57,,,,,False,False,Nguyn Cao Luyn,1545,20
+I,nguyen chanh,chinh_xac,1.0,25.52,8.65,7.43,6.08,4.96,False,False,NguynChánh,1554,153
+I,nguyen che nghia,cua_so,0.963,20.94,,,,,False,False,NguynChNghia,1556,15
+I,nguyen chi dieu,khong,0.783,,,,,,False,False,,,5
+I,nguyen chi thanh,mo_ho,0.88,,,,,,False,False,,,50
+I,nguyen chich,chinh_xac,1.0,22.73,8.86,7.59,6.21,5.07,False,False,NguynChIch,1559,44
+I,nguyen chu si,cua_so,0.952,10.57,,,,,False,False,NguynChuS,1560,11
+I,nguyen co thach,chinh_xac,1.0,45.07,,,,,False,False,Nguyn Co Thach,1551,114
+I,nguyen cong hang,khong,0.667,,,,,,False,False,,,10
+I,nguyen cong hoan,khong,0.727,,,,,,False,False,,,78
+I,nguyen cong sau,khong,0.696,,,,,,False,False,,,36
+I,nguyen cong trieu,khong,0.64,,,,,,False,False,,,14
+I,nguyen cong tru,khong,0.696,,,,,,False,False,,,177
+I,nguyen cu trinh,khong,0.75,,,,,,False,False,,,14
+I,nguyen cuu van,khong,0.727,,,,,,False,False,,,4
+I,nguyen dang,chinh_xac,1.0,25.77,11.13,,6.72,5.23,False,False,NguynDàng,1568,8
+I,nguyen dang dao,chinh_xac,1.0,36.51,,,,,False,False,NguynDàngDao,1569,5
+I,nguyen dang giai,mo_ho,0.857,,,,,,False,False,,,60
+I,nguyen dang tuyen,cua_so,0.966,35.08,,,,,False,False,NguynDàngTuyn,1572,24
+I,nguyen dinh,mo_ho,0.909,,,,,,False,False,,,97
+I,nguyen dinh chieu,mo_ho,0.857,,,,,,False,False,,,114
+I,nguyen dinh hien,cua_so,0.963,19.96,,,,,False,False,NguynDinhHin,1576,17
+I,nguyen dinh hoan,mo_ho,0.889,,,,,,False,False,,,53
+I,nguyen dinh tran,chinh_xac,1.0,42.48,,,,,False,False,Nguyn DinhTrãn,1581,52
+I,nguyen dinh trong,cua_so,0.897,42.48,,,,,False,False,Nguyn DinhTrãn,1581,6
+I,nguyen dinh tu,mo_ho,0.88,,,,,,False,False,,,152
+I,nguyen dinh tuu,mo_ho,0.846,,,,,,False,False,,,31
+I,nguyen do cung,khong,0.667,,,,,,False,False,,,8
+I,nguyen do muc,khong,0.667,,,,,,False,False,,,1
+I,nguyen doa,khong,0.737,,,,,,False,False,,,16
+I,nguyen don tiet,khong,0.692,,,,,,False,False,,,8
+I,nguyen dong chi,khong,0.727,,,,,,False,False,,,10
+I,nguyen du,chinh_xac,1.0,99.07,34.51,28.67,25.49,20.86,False,False,NguynDu,1561,25
+I,nguyen duc,mo_ho,0.941,,,,,,False,False,,,8
+I,nguyen duc an,khong,0.762,,,,,,False,False,,,225
+I,nguyen duc canh,khong,0.783,,,,,,False,False,,,6
+I,nguyen duc thieu,khong,0.696,,,,,,False,False,,,12
+I,nguyen duc thong,khong,0.696,,,,,,False,False,,,2
+I,nguyen duc thuan,khong,0.75,,,,,,False,False,,,37
+I,nguyen duc trung,khong,0.714,,,,,,False,False,,,29
+I,nguyen duy,chinh_xac,1.0,23.07,,,,,False,False,NguynDuy,1563,6
+I,nguyen duy cung,khong,0.762,,,,,,False,False,,,12
+I,nguyen duy hieu,khong,0.762,,,,,,False,False,,,105
+I,nguyen duy trinh,khong,0.727,,,,,,False,False,,,164
+I,nguyen gia tri,khong,0.692,,,,,,False,False,,,7
+I,nguyen gian thanh,cua_so,0.8,24.99,,,,,False,False,NguyênHanh,1599,6
+I,nguyen ham ninh,cua_so,0.87,24.99,,,,,False,False,NguyênHanh,1599,13
+I,nguyen hang,mo_ho,0.9,,,,,,False,False,,,4
+I,nguyen hang chi,cua_so,0.87,24.99,,,,,False,False,NguyênHanh,1599,7
+I,nguyen hanh,chinh_xac,1.0,24.99,,,,,False,False,NguyênHanh,1599,27
+I,nguyen hien,cua_so,0.947,19.93,,,,,False,False,NguynHin,1600,8
+I,nguyen hien le,cua_so,0.857,19.93,,,,,False,False,NguynHin,1600,38
+I,nguyen hoang,cua_so,0.952,41.26,,,,,False,False,Nguyen Hông,1603,203
+I,nguyen huu an,mo_ho,0.833,,,,,,False,False,,,57
+I,nguyen huu cau,cua_so,0.87,29.16,,,,,False,False,Nguyn HOu Cu,1611,48
+I,nguyen huu dat,khong,0.783,,,,,,False,False,,,18
+I,nguyen huu hao,cua_so,0.917,26.68,,,,,False,False,NguynHOuHào,1613,15
+I,nguyen huu than,mo_ho,0.815,,,,,,False,False,,,6
+I,nguyen huu tho,mo_ho,0.846,,,,,,False,False,,,303
+I,nguyen huu thong,cua_so,0.929,61.53,,,,,False,False,NguynHQuThOng,1617,6
+I,nguyen huu thuan,khong,0.786,,,,,,False,False,,,1
+I,nguyen huu tien,khong,0.769,,,,,,False,False,,,2
+I,nguyen huy chuong,chinh_xac,1.0,80.59,,,,,False,False,NguyënHuyChuong,1604,65
+I,nguyen huy lieu,khong,0.769,,,,,,False,False,,,1
+I,nguyen huy luong,mo_ho,0.897,,,,,,False,False,,,17
+I,nguyen huy tu,mo_ho,0.818,,,,,,False,False,,,32
+I,nguyen huy tuong,mo_ho,0.897,,,,,,False,False,,,24
+I,nguyen khac can,cua_so,0.917,22.4,,,,,False,False,NguynKhcCn,1622,4
+I,nguyen khac nhu,mo_ho,0.833,,,,,,False,False,,,7
+I,nguyen khac vien,cua_so,0.963,55.8,7.61,6.52,5.34,4.36,False,False,Nguyn Khc Viên ..,1624,79
+I,nguyen khang,mo_ho,0.857,,,,,,False,False,,,12
+I,nguyen khanh toan,chinh_xac,1.0,44.2,,,,,False,False,NguynKhánhToàn,1621,33
+I,nguyen khoa chiem,chinh_xac,1.0,20.38,,,,,False,False,- Nguyen Khoa Chiem,162,20
+I,nguyen khoai,cua_so,0.909,19.85,7.61,6.74,5.52,4.5,False,False,NguynKhoaj,1626,1
+I,nguyen khuyen,cua_so,0.87,20.12,,,,,False,False,Nguyn Khuyi,1627,15
+I,nguyen kieu,khong,0.783,,,,,,False,False,,,11
+I,nguyen kim,mo_ho,0.8,,,,,,False,False,,,14
+I,nguyen lai,cua_so,0.889,45.47,,,,,False,False,Nguyen Lam,1629,13
+I,nguyen lam,chinh_xac,1.0,45.47,,,,,False,False,Nguyen Lam,1629,37
+I,nguyen lo trach,cua_so,0.917,32.74,,,,,False,False,Nguyn L Trch,1630,32
+I,nguyen lu,cua_so,0.933,15.54,,,,,False,False,NguynL,1633,22
+I,nguyen luong bang,khong,0.788,,,,,,False,False,,,386
+I,nguyen ly,cua_so,0.933,15.54,,,,,False,False,NguynL,1633,16
+I,nguyen mau kien,cua_so,0.917,8.65,,,,,False,False,Nguyn Mu Kin,1634,3
+I,nguyen mau tai,cua_so,0.917,12.57,5.3,4.74,3.78,3.09,False,False,NguynMauTaj,1635,36
+I,nguyen minh chan,cua_so,0.929,16.13,,,,,False,False,Nguyn Minh Chãu,1637,13
+I,nguyen minh chau,chinh_xac,1.0,16.13,,,,,False,False,Nguyn Minh Chãu,1637,26
+I,nguyen minh khong,khong,0.759,,,,,,False,False,,,22
+I,nguyen mong tuan,khong,0.75,,,,,,False,False,,,17
+I,nguyen my,cua_so,0.933,40.59,14.47,11.68,9.99,6.91,False,False,Nguyen M,1640,26
+I,nguyen nghiem,mo_ho,0.833,,,,,,False,False,,,60
+I,nguyen nhan,chinh_xac,1.0,21.84,,,,,False,False,Nguyen Nhàn,1643,28
+I,nguyen nho tuy,khong,0.727,,,,,,False,False,,,5
+I,nguyen nhu dai,cua_so,0.818,21.84,,,,,False,False,Nguyen Nhàn,1643,22
+I,nguyen nhu do,khong,0.762,,,,,,False,False,,,20
+I,nguyen nhu hanh,cua_so,0.87,21.84,,,,,False,False,Nguyen Nhàn,1643,80
+I,nguyen nhuoc phap,khong,0.72,,,,,,False,False,,,26
+I,nguyen pham,cua_so,0.947,39.2,,,,,False,False,Nguyn Phm,1652,1
+I,nguyen pham tuan,khong,0.783,,,,,,False,False,,,51
+I,nguyen phan chanh,cua_so,0.828,41.31,14.94,12.8,10.51,8.61,False,False,NguynPhanVinh,1651,14
+I,nguyen phan vinh,chinh_xac,1.0,41.31,14.94,12.8,10.51,8.61,False,False,NguynPhanVinh,1651,95
+I,nguyen phi khanh,chinh_xac,1.0,60.42,,,,,False,False,NguynPhiKhanh,1653,1
+I,nguyen phong sac,cua_so,0.963,37.44,11.97,10.29,7.95,6.49,False,False,Nguyn Phong Sc,1654,26
+I,nguyen phu huong,chinh_xac,1.0,8.39,4.97,4.26,3.48,2.84,False,False,Nguyn Phü Huô'ng,1655,14
+I,nguyen phuc,cua_so,0.9,33.1,,,,,False,False,NguynPhic,1656,3
+I,nguyen phuoc chu,cua_so,0.897,10.25,3.9,3.34,2.73,2.22,False,False,Nguyn Phtróc Chu,1657,12
+I,nguyen phuoc lan,khong,0.786,,,,,,False,False,,,98
+I,nguyen phuoc nguyen,khong,0.774,,,,,,False,False,,,173
+I,nguyen phuoc tan,cua_so,0.857,31.29,,,,,False,False,NguynPhufrcTn,1660,26
+I,nguyen phuoc thai,cua_so,0.897,37.73,11.8,9.57,7.81,6.05,False,False,NguynPhr&cThái -,1661,2
+I,nguyen quang bich,chinh_xac,1.0,51.15,,,,,False,False,Nguyn Quang BIch,1662,12
+I,nguyen quang dieu,mo_ho,0.882,,,,,,False,False,,,25
+I,nguyen quang lam,mo_ho,0.8,,,,,,False,False,,,38
+I,nguyen quang trung,cua_so,0.875,24.76,,,,,False,False,NguynQuangChung,1663,8
+I,nguyen que anh,cua_so,0.957,20.91,,,,,False,False,NguynQu'Anh,1667,16
+I,nguyen quoc tri,cua_so,0.96,32.28,,,,,False,False,NguynQucTri,1666,7
+I,nguyen quy duc,mo_ho,0.833,,,,,,False,False,,,7
+I,nguyen quyen,cua_so,0.952,17.02,8.26,7.25,6.1,4.95,False,False,Nguyn Quyn,1670,11
+I,nguyen sac kim,cua_so,0.957,21.18,,,,,False,False,NguynScKim,1672,54
+I,nguyen sang,chinh_xac,1.0,64.55,19.98,16.3,13.56,11.65,False,False,NguynSáng,1671,41
+I,nguyen sinh sac,cua_so,0.96,58.48,,,,,False,False,NguynSinhSc,1674,274
+I,nguyen son,chinh_xac,1.0,40.36,,,,,False,False,NguynSon,1675,32
+I,nguyen son ha,chinh_xac,1.0,30.32,,,,,False,False,NguynSonHà,1676,11
+I,nguyen son tra,mo_ho,0.87,,,,,,False,False,,,4
+I,nguyen suy,chinh_xac,1.0,36.55,,,,,False,False,NguynSüy,1678,2
+I,nguyen sy co,cua_so,0.842,36.55,,,,,False,False,NguynSüy,1678,4
+I,nguyen tao,mo_ho,0.842,,,,,,False,False,,,24
+I,nguyen tat thanh,khong,0.786,,,,,,False,False,,,570
+I,nguyen thai binh,cua_so,0.897,21.59,,,,,False,False,Nguyn Thai Birth,1686,14
+I,nguyen thai hoc,cua_so,0.96,164.17,44.74,36.74,30.97,24.57,False,False,Nguyn Thai H9c,1687,1
+I,nguyen than hien,cua_so,0.929,29.16,16.95,14.6,11.59,9.99,False,False,Nguyn Thãnh I-Em,1688,55
+I,nguyen thanh,mo_ho,0.88,,,,,,False,False,,,11
+I,nguyen thanh han,mo_ho,0.857,,,,,,False,False,,,17
+I,nguyen thanh nam,mo_ho,0.857,,,,,,False,False,,,2
+I,nguyen thanh y,mo_ho,0.87,,,,,,False,False,,,57
+I,nguyen the ky,cua_so,0.9,22.57,,,,,False,False,NguynTh6y,1710,7
+I,nguyen the loc,cua_so,0.917,62.49,18.24,15.67,12.82,10.44,False,False,NguynThiLoc,1695,9
+I,nguyen thi,mo_ho,0.947,,,,,,False,False,,,41
+I,nguyen thi ba,mo_ho,0.909,,,,,,False,False,,,11
+I,nguyen thi bay,cua_so,0.957,26.25,,,,,False,False,NguynThBãy,1698,5
+I,nguyen thi can,mo_ho,0.87,,,,,,False,False,,,8
+I,nguyen thi dinh,mo_ho,0.88,,,,,,False,False,,,29
+I,nguyen thi hong,mo_ho,0.87,,,,,,False,False,,,13
+I,nguyen thi minh khai,khong,0.71,,,,,,False,False,,,15
+I,nguyen thi sau,cua_so,0.957,25.65,,,,,False,False,NguynThSáu,1703,19
+I,nguyen thi thap,mo_ho,0.917,,,,,,False,False,,,24
+I,nguyen thien ke,mo_ho,0.815,,,,,,False,False,,,110
+I,nguyen thien thuat,cua_so,0.933,76.53,31.74,27.38,23.71,20.5,False,False,Nguyn Thin Thut,1706,9
+I,nguyen thiep,cua_so,0.952,35.39,20.44,17.72,11.97,10.29,False,False,NguynThip,1707,1
+I,nguyen thong,cua_so,0.952,61.74,23.55,20.31,2.88,10.68,False,False,NguynThng,1708,23
+I,nguyen thuat,mo_ho,0.857,,,,,,False,False,,,8
+I,nguyen thuc duong,cua_so,0.933,43.33,,,,,False,False,NguynThücDu'à'ng,1711,53
+I,nguyen thuc tu,mo_ho,0.833,,,,,,False,False,,,51
+I,nguyen thuong hien,cua_so,0.933,21.12,,,,,False,False,NguynThungHin,1713,2
+I,nguyen thuy,mo_ho,0.947,,,,,,False,False,,,64
+I,nguyen trac,chinh_xac,1.0,37.13,,,,,False,False,NguynTrác,1714,18
+I,nguyen trai,chinh_xac,1.0,91.86,35.6,30.45,26.16,22.77,False,False,NguyênTrãi,1715,3
+I,nguyen tri phuong,mo_ho,0.828,,,,,,False,False,,,130
+I,nguyen trong hop,cua_so,0.857,17.16,,,,,False,False,NguynTrpngHç'p,1717,10
+I,nguyen trong nghia,cua_so,0.903,36.87,14.85,12.1,9.9,8.1,False,False,Nguyn Tr9ng Nghla,1718,46
+I,nguyen truc,mo_ho,0.9,,,,,,False,False,,,44
+I,nguyen trung duc,cua_so,0.846,50.77,27.23,24.65,21.07,17.99,False,False,NguynTru*ngT,1722,2
+I,nguyen trung ngan,mo_ho,0.875,,,,,,False,False,,,8
+I,nguyen trung truc,cua_so,0.889,50.77,27.23,24.65,21.07,17.99,False,False,NguynTru*ngT,1722,20
+I,nguyen truong to,cua_so,0.923,50.77,27.23,24.65,21.07,17.99,False,False,NguynTru*ngT,1722,15
+I,nguyen tu gian,khong,0.75,,,,,,False,False,,,18
+I,nguyen tuan,mo_ho,0.818,,,,,,False,False,,,4
+I,nguyen tuan thien,khong,0.786,,,,,,False,False,,,30
+I,nguyen tuong pho,khong,0.769,,,,,,False,False,,,16
+I,nguyen tuyen,cua_so,0.833,63.02,9.26,8.0,6.59,5.42,False,False,Nguyn \'An .\gt&yên,1731,14
+I,nguyen van bong,cua_so,0.815,24.92,,,,,False,False,Nguyn V6n Phuong,1732,6
+I,nguyen van cu,mo_ho,0.833,,,,,,False,False,,,48
+I,nguyen van hue,mo_ho,0.8,,,,,,False,False,,,34
+I,nguyen van huong,cua_so,0.929,24.92,,,,,False,False,Nguyn V6n Phuong,1732,4
+I,nguyen van huyen,mo_ho,0.815,,,,,,False,False,,,9
+I,nguyen van linh,khong,0.769,,,,,,False,False,,,206
+I,nguyen van ngoc,khong,0.774,,,,,,False,False,,,23
+I,nguyen van nguyen,cua_so,0.857,63.02,9.26,8.0,6.59,5.42,False,False,Nguyn \'An .\gt&yên,1731,30
+I,nguyen van sieu,chinh_xac,1.0,46.53,,,,,False,False,Nguyn Van Siêu,1733,18
+I,nguyen van tao,cua_so,0.923,27.24,9.0,8.02,6.57,5.35,False,False,Nguyn Van Tao Do,1734,35
+I,nguyen van thoai,khong,0.786,,,,,,False,False,,,736
+I,nguyen van thu,mo_ho,0.8,,,,,,False,False,,,5
+I,nguyen van to,cua_so,0.88,27.24,9.0,8.02,6.57,5.35,False,False,Nguyn Van Tao Do,1734,5
+I,nguyen van ty,cua_so,0.8,27.24,9.0,8.02,6.57,5.35,False,False,Nguyn Van Tao Do,1734,9
+I,nguyen van xuan,cua_so,0.87,18.25,,,,,False,False,uyen \an Xuan,1741,2
+I,nguyen viet xuan,khong,0.75,,,,,,False,False,,,16
+I,nguyen xi,chinh_xac,1.0,26.57,,,,,False,False,Nguyen Xi,1743,62
+I,nguyen xien,chinh_xac,1.0,38.35,,,,,False,False,NguynXiên,1744,136
+I,nguyen xuan huu,cua_so,0.846,13.66,7.52,6.59,5.37,4.38,False,False,Nguyn Xuimn H&u,1745,31
+I,nguyen xuan khoat,khong,0.769,,,,,,False,False,,,93
+I,nguyen xuan nhi,cua_so,0.889,48.29,18.61,16.43,13.34,10.14,False,False,Nguyn Xuimn Nhi,1748,25
+I,nguyen xuan on,cua_so,0.957,51.42,,,,,False,False,NguynXu6nOn,1749,14
+I,nguyen xuan yem,khong,0.75,,,,,,False,False,,,4
+I,nhan hoa 1,khong,0.706,,,,,,False,False,,,1
+I,nhan hoa 2,khong,0.588,,,,,,False,False,,,13
+I,nhan hoa 3,khong,0.706,,,,,,False,False,,,6
+I,nhan hoa 4,cua_so,0.875,12.93,,,,,False,False,Nhân HOn 4,1753,3
+I,nhan hoa 5,cua_so,0.857,12.66,,,,,False,False,Nhân}-10a5,1754,7
+I,nhan hoa 6,cua_so,0.875,13.37,7.14,,,4.16,False,False,Nhon Hôa 6,1765,9
+I,nhan hoa 7,cua_so,0.824,12.66,,,,,False,False,NhiinHôa7,1756,1
+I,nhan hoa 8,khong,0.778,,,,,,False,False,,,9
+I,nhat chi mai,khong,0.333,,,,,,False,False,,,36
+I,nhon hoa,khong,0.333,,,,,,False,False,,,3
+I,nhon hoa 1,khong,0.588,,,,,,False,False,,,10
+I,nhon hoa 10,khong,0.0,,,,,,False,False,,,10
+I,nhon hoa 11,khong,0.6,,,,,,False,False,,,5
+I,nhon hoa 12,khong,0.737,,,,,,False,False,,,3
+I,nhon hoa 14,khong,0.632,,,,,,False,False,,,6
+I,nhon hoa 17,khong,0.0,,,,,,False,False,,,5
+I,nhon hoa 18,khong,0.706,,,,,,False,False,,,3
+I,nhon hoa 19,khong,0.5,,,,,,False,False,,,2
+I,nhon hoa 2,khong,0.588,,,,,,False,False,,,2
+I,nhon hoa 20,khong,0.0,,,,,,False,False,,,6
+I,nhon hoa 22,khong,0.0,,,,,,False,False,,,6
+I,nhon hoa 3,khong,0.588,,,,,,False,False,,,13
+I,nhon hoa 4,khong,0.625,,,,,,False,False,,,2
+I,nhon hoa 5,khong,0.714,,,,,,False,False,,,10
+I,nhon hoa 6,chinh_xac,1.0,13.37,7.14,,,4.16,False,False,Nhon Hôa 6,1765,5
+I,nhon hoa 7,khong,0.0,,,,,,False,False,,,1
+I,nhon hoa 8,khong,0.706,,,,,,False,False,,,3
+I,nhon hoa 9,khong,0.421,,,,,,False,False,,,2
+I,nhon hoa phuoc,khong,0.696,,,,,,False,False,,,2
+I,nhon hoa phuoc 1,khong,0.417,,,,,,False,False,,,1
+I,nhon hoa xuan,chinh_xac,1.0,13.08,,,,,False,False,Nhon Hôa Xuãn,1785,9
+I,nhu nguyet,khong,0.4,,,,,,False,False,,,9
+I,ninh ton,khong,0.444,,,,,,False,False,,,10
+I,no trang long,khong,0.364,,,,,,False,False,,,9
+I,non nuoc,khong,0.444,,,,,,False,False,,,10
+I,nui thanh,khong,0.5,,,,,,False,False,,,362
+I,nuoc man,khong,0.444,,,,,,False,False,,,12
+I,nuoc man 1,khong,0.0,,,,,,False,False,,,7
+I,nuoc man 2,khong,0.0,,,,,,False,False,,,15
+I,nuoc man 3,khong,0.0,,,,,,False,False,,,1
+I,nuoc man 5,khong,0.0,,,,,,False,False,,,10
+I,nuoc man 6,khong,0.0,,,,,,False,False,,,3
+I,ong bich khiem,khong,0.457,,,,,,False,False,,,1
+I,ong ich khiem,khong,0.471,,,,,,False,False,,,111
+I,pasteur,chinh_xac,1.0,144.2,38.93,29.32,25.89,22.97,False,False,Pasteur,1789,11
+I,pham bang,cua_so,0.933,39.6,13.5,11.63,9.55,7.82,False,False,Phm BAng,1791,1
+I,pham cu luong,cua_so,0.842,45.06,22.53,18.65,16.09,12.41,False,False,Ph9mC11Lu'9'ng,1793,141
+I,pham cuc luong,cua_so,0.8,45.06,22.53,18.65,16.09,12.41,False,False,Ph9mC11Lu'9'ng,1793,1
+I,pham dinh ho,mo_ho,0.8,,,,,,False,False,,,28
+I,pham duc nam,khong,0.667,,,,,,False,False,,,41
+I,pham hung,khong,0.75,,,,,,False,False,,,46
+I,pham huu kinh,khong,0.7,,,,,,False,False,,,49
+I,pham huu nhat,khong,0.783,,,,,,False,False,,,9
+I,pham huy thong,cua_so,0.957,30.78,,,,,False,False,PhmHuyThông,1799,27
+I,pham khiem ich,khong,0.632,,,,,,False,False,,,54
+I,pham kiem ich,khong,0.667,,,,,,False,False,,,36
+I,pham kiet,cua_so,0.933,56.69,16.65,14.28,11.64,9.44,False,False,Pham Kit,1803,55
+I,pham ngoc mau,khong,0.636,,,,,,False,False,,,9
+I,pham ngoc thach,cua_so,0.917,41.27,,,,,False,False,Pham Ng9c Th9ch,1807,7
+I,pham ngu lao,khong,0.636,,,,,,False,False,,,4
+I,pham nhu hien,cua_so,0.9,10.81,,,,,False,False,PhmNhuHin,1809,6
+I,pham nhu tang,cua_so,0.833,54.35,16.85,14.62,11.59,8.47,False,False,Phm Nhu'Tang Ton,1810,45
+I,pham nhu xuong,khong,0.7,,,,,,False,False,,,55
+I,pham noi,khong,0.769,,,,,,False,False,,,4
+I,pham phu thu,cua_so,0.947,160.6,44.74,36.74,30.97,24.57,False,False,Pham Ph6Thü,1813,2
+I,pham phu tiet,cua_so,0.909,46.65,,,,,False,False,PhamPhüTiAt,1812,13
+I,pham quang anh,chinh_xac,1.0,36.56,21.02,18.31,14.27,11.58,False,False,PhamQuangAnh,1814,106
+I,pham than duat,khong,0.7,,,,,,False,False,,,21
+I,pham the hien,khong,0.737,,,,,,False,False,,,2
+I,pham thi lam anh,khong,0.667,,,,,,False,False,,,5
+I,pham thieu,cua_so,0.941,50.96,,,,,False,False,Pham Thiu,1822,53
+I,pham tu,cua_so,0.857,50.96,,,,,False,False,Pham Thiu,1822,40
+I,pham tuan tai,khong,0.696,,,,,,False,False,,,13
+I,pham van,khong,0.667,,,,,,False,False,,,163
+I,pham van bach,khong,0.783,,,,,,False,False,,,20
+I,pham van dong,cua_so,0.857,197.18,29.6,25.42,21.22,7.4,False,False,Pham \'in Dông,1824,132
+I,pham van nghi,khong,0.696,,,,,,False,False,,,50
+I,pham van ngon,khong,0.667,,,,,,False,False,,,18
+I,pham van trang,khong,0.636,,,,,,False,False,,,12
+I,pham van xao,khong,0.636,,,,,,False,False,,,10
+I,pham viet chanh,khong,0.583,,,,,,False,False,,,28
+I,phan anh,khong,0.778,,,,,,False,False,,,12
+I,phan ba phien,cua_so,0.857,30.36,14.85,12.79,10.5,8.6,False,False,Phan BO Phin,1834,164
+I,phan ba vanh,khong,0.667,,,,,,False,False,,,38
+I,phan boi,cua_so,0.824,30.36,14.85,12.79,10.5,8.6,False,False,Phan BO Phin,1834,86
+I,phan boi chau,khong,0.667,,,,,,False,False,,,13
+I,phan canh phuc,khong,0.72,,,,,,False,False,,,6
+I,phan chau trinh,khong,0.609,,,,,,False,False,,,43
+I,phan chu trinh,khong,0.636,,,,,,False,False,,,35
+I,phan dang luu,khong,0.667,,,,,,False,False,,,103
+I,phan dinh giot,khong,0.72,,,,,,False,False,,,11
+I,phan dinh phung,chinh_xac,1.0,145.15,49.21,40.41,34.07,27.03,False,False,PhanDinh Phüng,1842,4
+I,phan dinh thong,chinh_xac,1.0,24.88,,,,,False,False,PhanDinhThông,1843,32
+I,phan hanh son,chinh_xac,1.0,71.46,18.71,16.06,13.21,10.81,False,False,Phan Hành Son,1844,13
+I,phan huy chu,mo_ho,0.8,,,,,,False,False,,,48
+I,phan huy ich,cua_so,0.9,34.56,,,,,False,False,Phan Huv Ich,1847,11
+I,phan huy on,chinh_xac,1.0,31.42,19.56,16.85,14.55,11.88,False,False,PhanHuyOn,1848,6
+I,phan huy thuc,cua_so,0.87,24.34,,,,,False,False,Phan Huy Thtrc,1849,5
+I,phan ke binh,cua_so,0.947,38.56,17.94,16.38,14.66,13.24,False,False,Phan K Binh,1851,28
+I,phan lang,khong,0.667,,,,,,False,False,,,4
+I,phan lang 11,khong,0.526,,,,,,False,False,,,5
+I,phan lang 12,khong,0.6,,,,,,False,False,,,1
+I,phan lang 14,khong,0.6,,,,,,False,False,,,2
+I,phan lang 16,khong,0.6,,,,,,False,False,,,2
+I,phan lang 18,khong,0.667,,,,,,False,False,,,5
+I,phan lang 19,khong,0.6,,,,,,False,False,,,1
+I,phan lang 2,khong,0.526,,,,,,False,False,,,7
+I,phan lang 3,khong,0.353,,,,,,False,False,,,1
+I,phan lang 7,cua_so,0.941,26.53,11.8,9.57,7.61,6.05,False,False,PhnLäng7,1883,1
+I,phan lang 8,khong,0.588,,,,,,False,False,,,2
+I,phan lang 9,khong,0.526,,,,,,False,False,,,7
+I,phan liem,cua_so,0.824,109.99,,,,,False,False,Phan Liêni,1854,18
+I,phan nhu,mo_ho,0.8,,,,,,False,False,,,1
+I,phan phu tien,cua_so,0.857,28.78,9.92,8.42,7.06,5.43,False,False,PhanPhuTjn,1857,9
+I,phan thanh,cua_so,0.8,17.21,,,,,False,False,PhanTn,1861,102
+I,phan thanh tai,khong,0.667,,,,,,False,False,,,19
+I,phan thi ne,cua_so,0.8,17.21,,,,,False,False,PhanTn,1861,61
+I,phan thuc duyen,khong,0.727,,,,,,False,False,,,55
+I,phan thuc truc,khong,0.75,,,,,,False,False,,,5
+I,phan ton,chinh_xac,1.0,67.48,,,,,False,True,PhanTOn / Phan Ton,1859 / 1860,100
+I,phan tong,cua_so,0.933,67.48,,,,,False,True,PhanTOn / Phan Ton,1859 / 1860,58
+I,phan trong tue,khong,0.737,,,,,,False,False,,,12
+I,phan tu,chinh_xac,1.0,98.15,17.67,15.26,12.53,10.26,False,False,Phan Tü',1862,128
+I,phan van dat,chinh_xac,1.0,18.23,,,,,False,False,PhanVanDat,1870,12
+I,phan van dinh,cua_so,0.909,19.98,8.58,7.39,6.03,4.89,False,False,Phan Van Djnh,1871,173
+I,phan van hon,khong,0.762,,,,,,False,False,,,2
+I,phan van thuat,cua_so,0.818,18.23,,,,,False,False,PhanVanDat,1870,21
+I,phan van tri,cua_so,0.8,18.23,,,,,False,False,PhanVanDat,1870,11
+I,phan van truong,cua_so,0.96,7.1,,,,,False,False,Phan V6n TruOng,1875,28
+I,pho duc chinh,khong,0.476,,,,,,False,False,,,182
+I,phu loc,cua_so,0.923,24.26,,,,,False,False,PhüLôcS,1931,63
+I,phu loc 1,khong,0.75,,,,,,False,False,,,14
+I,phu loc 10,cua_so,0.824,26.28,9.92,8.42,7.06,5.43,False,False,Phil Löc 10,1933,3
+I,phu loc 11,cua_so,0.824,27.9,,,,,False,False,Phil Löc 11,1934,6
+I,phu loc 14,khong,0.667,,,,,,False,False,,,4
+I,phu loc 15,khong,0.667,,,,,,False,False,,,8
+I,phu loc 16,khong,0.667,,,,,,False,False,,,1
+I,phu loc 17,chinh_xac,1.0,22.5,,,,,False,False,Phü Lôc 17,1939,7
+I,phu loc 18,cua_so,0.875,23.03,,,,,False,False,PhñLôc18,1940,2
+I,phu loc 19,cua_so,0.824,27.5,9.92,8.42,7.06,5.43,False,False,Phil Lôc 19,1941,18
+I,phu loc 2,cua_so,0.8,23.89,,,,,False,False,IPhOLôc2,1925,1
+I,phu loc 20,cua_so,0.824,21.44,,,,,False,False,Phil Löc 20,1942,3
+I,phu loc 21,khong,0.0,,,,,,False,False,,,1
+I,phu loc 3,cua_so,0.8,25.22,,,,,False,False,PliüLöc3,1926,1
+I,phu loc 5,khong,0.588,,,,,,False,False,,,5
+I,phu loc 6,khong,0.75,,,,,,False,False,,,1
+I,phu loc 9,cua_so,0.8,26.28,,,,,False,False,PhilLôc 9,1932,3
+I,phu thanh,khong,0.25,,,,,,False,False,,,3
+I,phu thanh 1,cua_so,0.889,16.84,,,,,False,False,PhñThanh 1,1945,1
+I,phu thanh 10,khong,0.0,,,,,,False,False,,,16
+I,phu thanh 3,chinh_xac,1.0,16.84,,,,,False,False,PhüThanh3,1947,4
+I,phu thanh 4,cua_so,0.842,16.84,,,,,False,False,PhtiThanh4,1948,1
+I,phu thanh 7,khong,0.0,,,,,,False,False,,,3
+I,phu xuan,khong,0.625,,,,,,False,False,,,5
+I,phu xuan 1,cua_so,0.875,21.4,,,,,False,False,PhO Xuân 1,1955,1
+I,phu xuan 2,khong,0.0,,,,,,False,False,,,14
+I,phu xuan 3,khong,0.706,,,,,,False,False,,,2
+I,phu xuan 4,khong,0.75,,,,,,False,False,,,1
+I,phu xuan 5,khong,0.526,,,,,,False,False,,,17
+I,phu xuan 7,khong,0.0,,,,,,False,False,,,11
+I,phu xuan 8,khong,0.0,,,,,,False,False,,,2
+I,phu xuan 9,khong,0.556,,,,,,False,False,,,13
+I,phuc dan,khong,0.5,,,,,,False,False,,,1
+I,phung chi kien,cua_so,0.87,25.33,,,,,False,False,Ph6ng Chi KiCn,1965,12
+I,phung hung,chinh_xac,1.0,41.63,13.15,10.71,,6.37,False,False,Phüng Hung,1966,106
+I,phung ta chu,cua_so,0.947,53.19,,,12.1,9.9,False,False,Ph6ng Ta Chu,1968,39
+I,phuoc ly 10,khong,0.0,,,,,,False,False,,,7
+I,phuoc ly 11,khong,0.0,,,,,,False,False,,,9
+I,phuoc ly 12,khong,0.0,,,,,,False,False,,,11
+I,phuoc ly 14,cua_so,0.875,14.62,,,,,False,False,Phu6cL' 14,1987,14
+I,phuoc ly 15,khong,0.75,,,,,,False,False,,,18
+I,phuoc ly 19,khong,0.0,,,,,,False,False,,,3
+I,phuoc ly 2,cua_so,0.8,31.52,,,,,False,False,PhuócM2,1997,11
+I,phuoc ly 26,khong,0.0,,,,,,False,False,,,6
+I,phuoc ly 3,khong,0.75,,,,,,False,False,,,5
+I,phuoc ly 4,khong,0.8,,,,,,False,False,,,6
+I,phuoc ly 6,cua_so,0.824,14.62,,,,,False,False,PhuocLfl6,1989,8
+I,phuoc ly 7,cua_so,0.857,12.07,,,,,False,False,Phuó L 7,1981,6
+I,phuoc ly 8,khong,0.0,,,,,,False,False,,,1
+I,phuoc ly 9,khong,0.625,,,,,,False,False,,,1
+I,phuoc my 1,cua_so,0.933,41.84,,,,,False,False,Phuóc M 1,1996,7
+I,phuoc my 2,cua_so,0.933,31.52,,,,,False,False,PhuócM2,1997,19
+I,phuoc my 3,cua_so,0.8,35.33,,,,,False,False,PhuácM3,1998,1
+I,phuoc truong,khong,0.5,,,,,,False,False,,,64
+I,phuoc truong 1,cua_so,0.909,11.36,,,,,False,False,Phuc Tuông 1,2000,13
+I,phuoc truong 10,khong,0.0,,,,,,False,False,,,26
+I,phuoc truong 11,khong,0.0,,,,,,False,False,,,10
+I,phuoc truong 12,khong,0.0,,,,,,False,False,,,56
+I,phuoc truong 14,khong,0.6,,,,,,False,False,,,12
+I,phuoc truong 15,khong,0.5,,,,,,False,False,,,14
+I,phuoc truong 17,chinh_xac,1.0,43.75,13.23,11.37,,,False,False,Phuó'c Truö'ng 17,2030,20
+I,phuoc truong 2,cua_so,0.957,11.13,,,,,False,False,PhuócTuông2,2001,7
+I,phuoc truong 3,khong,0.75,,,,,,False,False,,,20
+I,phuoc truong 4,chinh_xac,1.0,38.77,,,,,False,False,Phuôc Truông 4,2018,17
+I,phuoc truong 5,khong,0.421,,,,,,False,False,,,31
+I,phuoc truong 6,khong,0.571,,,,,,False,False,,,6
+I,phuoc truong 7,khong,0.556,,,,,,False,False,,,14
+I,phuoc truong 8,khong,0.0,,,,,,False,False,,,15
+I,phuoc truong 9,khong,0.4,,,,,,False,False,,,17
+I,phuoc tuong 11,cua_so,0.957,10.0,,,,,False,False,PhuócTuôn 11,2010,10
+I,phuoc tuong 15,cua_so,0.917,9.51,,,,,False,False,Phuóc Tuôig 15,2013,7
+I,phuoc tuong 16,chinh_xac,1.0,11.24,,,,,False,False,PhuócTuông 16,2014,6
+I,phuoc tuong 2,chinh_xac,1.0,11.13,,,,,False,False,PhuócTuông2,2001,5
+I,phuoc tuong 3,khong,0.783,,,,,,False,False,,,22
+I,quach thi trang,cua_so,0.96,24.19,,,,,False,False,Quáh Thi Trang,2031,21
+I,quach xan,khong,0.625,,,,,,False,False,,,3
+I,quan khai,khong,0.5,,,,,,False,False,,,1
+I,quan khai 1,khong,0.3,,,,,,False,False,,,3
+I,quan khai 2,khong,0.471,,,,,,False,False,,,8
+I,quan khai 3,khong,0.3,,,,,,False,False,,,48
+I,quan khai 4,khong,0.286,,,,,,False,False,,,1
+I,quan khai 5,khong,0.286,,,,,,False,False,,,4
+I,quan khai 6,khong,0.625,,,,,,False,False,,,7
+I,quan khai 7,khong,0.273,,,,,,False,False,,,14
+I,quan khai 8,khong,0.0,,,,,,False,False,,,2
+I,quan khai 9,khong,0.316,,,,,,False,False,,,9
+I,quang dung,chinh_xac,1.0,74.9,21.52,,,,False,False,Quang Dung,2045,2
+I,quang ham,khong,0.588,,,,,,False,False,,,1
+I,quang thanh 2,khong,0.4,,,,,,False,False,,,1
+I,quang trung,cua_so,0.842,74.9,21.52,,,,False,False,Quang Dung,2045,35
+I,quoc lo 1,khong,0.308,,,,,,False,False,,,6
+I,quoc lo 1a,khong,0.286,,,,,,False,False,,,2
+I,quy my,khong,0.286,,,,,,False,False,,,12
+I,son thuy,khong,0.4,,,,,,False,False,,,46
+I,son thuy 1,cua_so,0.8,24.98,,,,,False,False,"Srn Thü,' 1",2052,6
+I,son thuy 12,cua_so,0.889,20.0,,,,,False,False,Son ThOy 12,2063,5
+I,son thuy 2,khong,0.824,,,,,,False,False,,,25
+I,son thuy 3,cua_so,0.875,24.61,,,,,False,False,Son ThOy 3,2054,49
+I,son thuy 4,cua_so,0.875,20.75,,,,,False,False,Son ThOy 4,2055,25
+I,son thuy 5,khong,0.0,,,,,,False,False,,,8
+I,son thuy 6,khong,0.0,,,,,,False,False,,,2
+I,son thuy 7,khong,0.556,,,,,,False,False,,,1
+I,son thuy 8,khong,0.0,,,,,,False,False,,,30
+I,son thuy dong,khong,0.526,,,,,,False,False,,,7
+I,son thuy dong 1,khong,0.632,,,,,,False,False,,,24
+I,son thuy dong 2,khong,0.667,,,,,,False,False,,,45
+I,son thuy dong 3,cua_so,0.917,36.0,,,,,False,False,Son ThOy Dông 3,2066,22
+I,son thuy dong 4,cua_so,0.917,36.25,,,,,False,False,Son ThOy Dông 4,2067,21
+I,song hao,khong,0.533,,,,,,False,False,,,40
+I,su hy nhan,khong,0.706,,,,,,False,False,,,1
+I,suoi da 2,cua_so,0.923,31.26,,,,,False,False,SuiDá2,2069,5
+I,suoi da 3,chinh_xac,1.0,30.3,,,,,False,False,SuôiDá3,2070,23
+I,suong nguyet anh,cua_so,0.857,51.37,,,,,False,False,SrongNguvêtAnh,2074,11
+I,ta hien,khong,0.5,,,,,,False,False,,,11
+I,ta my duat,khong,0.4,,,,,,False,False,,,90
+I,tan an,khong,0.571,,,,,,False,False,,,3
+I,tan an 1,khong,0.769,,,,,,False,False,,,1
+I,tan an 2,cua_so,0.923,32.84,,,,,False,False,Tan An 1 2(181 TânAn2 2(182 Tan An 3,2080,9
+I,tan an 3,khong,0.308,,,,,,False,False,,,2
+I,tan an 4,chinh_xac,1.0,35.97,,,,,False,False,TanAn4,2083,1
+I,tan da,khong,0.6,,,,,,False,False,,,7
+I,tan hoa,khong,0.714,,,,,,False,False,,,1
+I,tan hoa 10,khong,0.0,,,,,,False,False,,,1
+I,tan hoa 7,cua_so,0.8,25.48,,,,,False,False,TânTháj7,2105,1
+I,tan hoa 8,cua_so,0.857,37.61,,,,,False,False,TOnHOa8,2091,2
+I,tan hoa 9,cua_so,0.8,37.61,,,,,False,False,TimnHOa9,2092,5
+I,tan luu,khong,0.769,,,,,,False,False,,,49
+I,tan phu 1,khong,0.769,,,,,,False,False,,,52
+I,tan phu 2,khong,0.667,,,,,,False,False,,,13
+I,tan thai,cua_so,0.8,36.91,,,,,False,False,TãnThOil,2099,25
+I,tan thai 1,khong,0.667,,,,,,False,False,,,29
+I,tan thai 10,khong,0.526,,,,,,False,False,,,2
+I,tan thai 2,khong,0.625,,,,,,False,False,,,14
+I,tan thai 3,cua_so,0.8,14.03,,,,,False,False,Tan HOa 3,2086,11
+I,tan thai 4,cua_so,0.8,14.03,,,,,False,False,TanHôa4,2087,4
+I,tan thai 6,cua_so,0.875,30.8,,,,,False,False,TãnTháj6,2104,3
+I,tan thai 7,cua_so,0.875,25.48,,,,,False,False,TânTháj7,2105,6
+I,tan thai 8,chinh_xac,1.0,25.48,,,,,False,False,TânThái8,2106,5
+I,tan thai 9,khong,0.609,,,,,,False,False,,,7
+I,tan thuan,khong,0.667,,,,,,False,False,,,14
+I,tan tra,khong,0.625,,,,,,False,False,,,98
+I,tay bac,khong,0.5,,,,,,False,False,,,1
+I,tay son,cua_so,0.857,17.25,,,,,False,False,Tày Son Vn,2112,9
+I,thach lam,cua_so,0.875,48.5,19.38,16.87,,,False,False,Thach Law,2166,84
+I,thach son 1,chinh_xac,1.0,9.64,,,,,False,False,Thach Son 1,2167,14
+I,thach son 2,cua_so,0.889,9.3,,,,,False,False,Fhach Son 2,2168,7
+I,thach son 3,khong,0.667,,,,,,False,False,,,18
+I,thach son 6,cua_so,0.842,9.9,,,,,False,False,Thach Soit 6,2172,7
+I,thach son 7,chinh_xac,1.0,9.0,,,,,False,False,ThachSon7,2173,30
+I,thai phien,khong,0.706,,,,,,False,False,,,12
+I,thai thi boi,khong,0.5,,,,,,False,False,,,81
+I,thai van a,khong,0.706,,,,,,False,False,,,7
+I,thai van lung,cua_so,0.8,25.07,,,,,False,False,Th6i VOn [.ung,2177,19
+I,than canh phuc,khong,0.583,,,,,,False,False,,,15
+I,than nhan trung,cua_so,0.96,41.26,,,,,False,False,ThânNhnTrung,2250,6
+I,thang long,khong,0.7,,,,,,False,False,,,137
+I,thanh duyen,cua_so,0.8,49.59,,,,,False,False,Thanh DuvOn,2179,1
+I,thanh hai,khong,0.556,,,,,,False,False,,,16
+I,thanh huy,khong,0.667,,,,,,False,False,,,1
+I,thanh huy 1,chinh_xac,1.0,41.89,14.47,11.78,9.39,7.01,False,False,Thanh Huy 1,2183,3
+I,thanh huy 2,chinh_xac,1.0,41.89,12.34,9.96,8.42,5.9,False,False,Thanh Huy2,2184,1
+I,thanh khe 6,cua_so,0.875,43.63,13.15,10.71,8.54,6.37,False,False,"Than!, Kh 6",2186,1
+I,thanh long,chinh_xac,1.0,56.52,20.76,17.35,13.93,11.3,False,False,Thanh Long,2187,22
+I,thanh son,chinh_xac,1.0,64.05,,17.35,13.93,11.3,False,False,Thanh Son,2220,17
+I,thanh tan,mo_ho,0.824,,,,,,False,False,,,8
+I,thanh thai,cua_so,0.889,30.43,9.68,,,,False,False,ThànhTháj,2224,19
+I,thanh thuy,khong,0.778,,,,,,False,False,,,31
+I,thanh tinh,cua_so,0.889,27.44,,,,,False,False,ThanhTjnh,2223,16
+I,thanh vinh,khong,0.778,,,,,,False,False,,,12
+I,thanh vinh 10,chinh_xac,1.0,6.32,3.34,3.07,2.63,1.99,False,False,Thanh Vinh 10,2235,13
+I,thanh vinh 11,khong,0.0,,,,,,False,False,,,1
+I,thanh vinh 12,khong,0.0,,,,,,False,False,,,14
+I,thanh vinh 14,khong,0.0,,,,,,False,False,,,8
+I,thanh vinh 15,khong,0.0,,,,,,False,False,,,2
+I,thanh vinh 16,khong,0.0,,,,,,False,False,,,14
+I,thanh vinh 2,khong,0.667,,,,,,False,False,,,27
+I,thanh vinh 3,chinh_xac,1.0,6.23,,,,,False,False,Thanh Vinh 3,2228,16
+I,thanh vinh 4,chinh_xac,1.0,6.44,,3.07,2.63,,False,False,Thanh Vinh 4,2229,11
+I,thanh vinh 5,chinh_xac,1.0,6.27,,3.07,2.63,,False,False,Thanh Vinh 5,2230,9
+I,thanh vinh 6,khong,0.0,,,,,,False,False,,,2
+I,thanh vinh 8,khong,0.0,,,,,,False,False,,,3
+I,the lu,cua_so,0.889,33.08,17.32,14.93,12.82,10.44,False,False,ThLU,2253,52
+I,thep moi,chinh_xac,1.0,27.89,,,,,False,False,Thep Moi,2252,27
+I,thi sach,chinh_xac,1.0,51.84,24.52,21.12,16.69,14.39,False,False,ThiSách,2254,28
+I,thich phuoc hue,cua_so,0.923,16.27,,,,,False,False,Thich Phurc Hue,2255,13
+I,thich quang duc,cua_so,0.846,22.99,,,,,False,False,ThichQuãugDrc,2256,9
+I,thich thien chieu,chinh_xac,1.0,25.7,,,,,False,False,Thich Thiên Chiêu,2257,28
+I,tho son 1,khong,0.714,,,,,,False,False,,,10
+I,tho son 2,chinh_xac,1.0,21.42,7.14,6.13,5.01,4.09,False,False,ThöSo'n2,2260,7
+I,thoi huu,cua_so,0.857,32.25,,,,,False,False,Thôi HO'u,2261,7
+I,thu khoa huan,chinh_xac,1.0,32.22,21.02,17.47,14.27,11.58,False,False,ThU Khoa Huãn,2263,40
+I,thuan an 3,chinh_xac,1.0,29.19,,,,,False,False,ThuânAn3,2266,2
+I,thuc te,khong,0.667,,,,,,False,False,,,23
+I,thuong duc,khong,0.6,,,,,,False,False,,,6
+I,thuy son,khong,0.769,,,,,,False,False,,,7
+I,thuy son 1,khong,0.0,,,,,,False,False,,,15
+I,thuy son 2,cua_so,0.824,36.63,,,,,False,False,ThCiySo'n2,2273,6
+I,thuy son 3,chinh_xac,1.0,36.63,,,,,False,False,ThUySon3,2274,45
+I,thuy son 4,khong,0.625,,,,,,False,False,,,42
+I,thuy son 5,chinh_xac,1.0,39.94,,,,,False,False,ThUySo'n5,2276,40
+I,tien son,khong,0.286,,,,,,False,False,,,29
+I,tien son 1,khong,0.0,,,,,,False,False,,,2
+I,tien son 10,khong,0.0,,,,,,False,False,,,6
+I,tien son 11,khong,0.0,,,,,,False,False,,,3
+I,tien son 15,khong,0.0,,,,,,False,False,,,3
+I,tien son 16,khong,0.0,,,,,,False,False,,,2
+I,tien son 17,khong,0.0,,,,,,False,False,,,5
+I,tien son 18,khong,0.0,,,,,,False,False,,,9
+I,tien son 2,khong,0.4,,,,,,False,False,,,23
+I,tien son 20,khong,0.0,,,,,,False,False,,,6
+I,tien son 4,chinh_xac,1.0,8.96,,,,,False,False,TiênSon4,2117,2
+I,tien son 7,khong,0.0,,,,,,False,False,,,9
+I,tien son 8,khong,0.0,,,,,,False,False,,,7
+I,tien son 9,khong,0.0,,,,,,False,False,,,3
+I,tieu la,khong,0.462,,,,,,False,False,,,139
+I,to hien thanh,khong,0.333,,,,,,False,False,,,203
+I,to hieu,khong,0.462,,,,,,False,False,,,166
+I,to huu,khong,0.333,,,,,,False,False,,,37
+I,ton dan,khong,0.353,,,,,,False,False,,,34
+I,ton duc thang,khong,0.364,,,,,,False,False,,,162
+I,ton quang phiet,khong,0.4,,,,,,False,False,,,13
+I,ton that dam,khong,0.476,,,,,,False,False,,,24
+I,ton that thiep,khong,0.316,,,,,,False,False,,,61
+I,ton that thuyet,khong,0.3,,,,,,False,False,,,2
+I,ton that tung,khong,0.455,,,,,,False,False,,,5
+I,tong duy tan,khong,0.381,,,,,,False,False,,,27
+I,tong phuoc pho,khong,0.348,,,,,,False,False,,,57
+I,tra khe,cua_so,0.923,19.51,,,,,False,False,TràKhêl,2279,4
+I,tra khe 1,khong,0.0,,,,,,False,False,,,9
+I,tra khe 3,chinh_xac,1.0,22.8,,,,,False,False,Trà Khê3,2281,8
+I,tra khe 4,chinh_xac,1.0,19.51,,,,,False,False,TrãKhê4,2282,1
+I,tra khe 5,chinh_xac,1.0,30.64,,,,,False,False,TrãKhê5,2283,4
+I,tra khe 6,chinh_xac,1.0,24.02,,,,,False,False,TràKhê6,2284,2
+I,tra khe 7,chinh_xac,1.0,22.8,,,,,False,False,TràKhê7,2285,10
+I,tra khe 8,chinh_xac,1.0,19.51,,,,,False,False,TràKhê8,2286,1
+I,tra lo,cua_so,0.8,29.16,,,,,False,False,TriLo,2288,37
+I,tra na 1,chinh_xac,1.0,9.75,4.19,3.47,2.81,,False,False,Trà Na 1,2289,5
+I,tra na 2,cua_so,0.923,9.75,,,,,False,False,jTra Na 2,2290,11
+I,tra na 3,cua_so,0.923,10.6,4.19,3.47,,2.22,False,False,ITraNa3,2291,2
+I,tran anh tong,khong,0.733,,,,,,False,False,,,62
+I,tran bach dang,khong,0.783,,,,,,False,False,,,142
+I,tran bich san,chinh_xac,1.0,14.54,,,,,False,False,Trãn Bich San,2295,24
+I,tran binh,mo_ho,0.8,,,,,,False,False,,,19
+I,tran binh trong,mo_ho,0.8,,,,,,False,False,,,5
+I,tran can,khong,0.778,,,,,,False,False,,,15
+I,tran cao van,khong,0.667,,,,,,False,False,,,315
+I,tran cu,khong,0.769,,,,,,False,False,,,7
+I,tran dai nghia,cua_so,0.8,24.35,,,,,False,False,Trân Ding,2302,49
+I,tran dang ninh,khong,0.7,,,,,,False,False,,,30
+I,tran dinh dan,cua_so,0.818,14.54,,,,,False,False,Trãn Bich San,2295,57
+I,tran dinh tri,khong,0.762,,,,,,False,False,,,89
+I,tran duc,khong,0.778,,,,,,False,False,,,2
+I,tran duc thao,khong,0.783,,,,,,False,False,,,4
+I,tran duc thong,cua_so,0.917,41.34,,,,,False,False,Trn DO'c Thông,2310,132
+I,tran hoanh,khong,0.75,,,,,,False,False,,,19
+I,tran hung dao,khong,0.778,,,,,,False,False,,,515
+I,tran huu do,cua_so,0.842,86.27,,,,,False,False,Trn H&u Tu'Oc,2318,7
+I,tran huu duc,mo_ho,0.8,,,,,,False,False,,,43
+I,tran huu trang,cua_so,0.8,32.7,,,,,False,False,Trn FLOu Trang,2319,11
+I,tran huu tuoc,cua_so,0.952,86.27,,,,,False,False,Trn H&u Tu'Oc,2318,18
+I,tran huy lieu,khong,0.667,,,,,,False,False,,,13
+I,tran ke xuong,cua_so,0.952,93.83,35.6,30.45,26.16,22.01,False,False,Trn K Xu'ong,2320,1
+I,tran khanh du,khong,0.696,,,,,,False,False,,,121
+I,tran khat chan,khong,0.75,,,,,,False,False,,,11
+I,tran kim xuyen,cua_so,0.87,24.86,,,,,False,False,Trn Kim Xuvn,2322,29
+I,tran mai ninh,cua_so,0.8,19.96,,,,,False,False,"Trr, Mai inh",2327,1
+I,tran nguyen dan,khong,0.667,,,,,,False,False,,,72
+I,tran nguyen han,khong,0.667,,,,,,False,False,,,13
+I,tran nhan tong,cua_so,0.828,65.79,,1.4,10.47,8.57,False,False,Tran Nhan Tong Cao Lo,2334,121
+I,tran nhat duat,khong,0.636,,,,,,False,False,,,18
+I,tran phu,cua_so,0.857,41.94,12.7,10.83,8.37,6.83,False,False,Trn Hun,2312,47
+I,tran quang dieu,cua_so,0.96,52.24,23.62,0.32,14.13,11.17,False,False,Trn Quang Diu,2338,8
+I,tran quang khai,chinh_xac,1.0,28.42,15.4,13.0,,,False,False,Trn Quang Khãi,2339,71
+I,tran quoc hoan,mo_ho,0.909,,,,,,False,False,,,91
+I,tran quoc thao,khong,0.783,,,,,,False,False,,,4
+I,tran quoc toan,cua_so,0.957,148.74,49.21,40.41,34.07,27.03,False,False,Trn Qu6c Toãn,2342,5
+I,tran quoc vuong,cua_so,0.815,19.09,,,,,False,False,TrAn Quôc Vtrqng,2344,24
+I,tran quy cap,cua_so,0.947,95.52,30.36,25.89,22.21,9.09,False,False,Trân Qu Cap,2345,10
+I,tran quy khoach,cua_so,0.96,19.0,,,,,False,False,Trn Qu Khoách,2347,44
+I,tran sam,chinh_xac,1.0,26.83,,,,,False,False,Trn Sam,2349,65
+I,tran tan,cua_so,0.933,56.43,21.52,17.52,14.33,11.73,False,False,Trãn Tang,2352,21
+I,tran tan moi,cua_so,0.857,57.54,,,,,False,False,Trn Thanh Mi,2354,19
+I,tran thai tong,cua_so,0.8,56.43,21.52,17.52,14.33,11.73,False,False,Trãn Tang,2352,13
+I,tran thanh trung,khong,0.727,,,,,,False,False,,,3
+I,tran thi ly,khong,0.7,,,,,,False,False,,,76
+I,tran thu do,chinh_xac,1.0,35.41,12.65,10.83,8.37,6.83,False,False,TrAn Thu Do,2358,8
+I,tran tong,khong,0.75,,,,,,False,False,,,15
+I,tran trieu luat,khong,0.667,,,,,,False,False,,,32
+I,tran trong khiem,cua_so,0.889,30.14,13.0,11.14,9.12,7.44,False,False,TrnTrong KhiCm,2362,11
+I,tran van dan,cua_so,0.9,21.95,,,,,False,False,TrnVànDang,2366,26
+I,tran van du,khong,0.778,,,,,,False,False,,,209
+I,tran van giang,cua_so,0.87,26.38,,,,,False,False,TrnVänGiing,2367,81
+I,tran van giap,cua_so,0.857,38.46,,,,,False,False,TrnVàn Giip,2368,11
+I,tran van hai,khong,0.762,,,,,,False,False,,,67
+I,tran van ky,khong,0.706,,,,,,False,False,,,37
+I,tran van thanh,khong,0.762,,,,,,False,False,,,89
+I,tran van tra,khong,0.737,,,,,,False,False,,,23
+I,tran van tru,khong,0.737,,,,,,False,False,,,13
+I,tran xuan hoa,khong,0.667,,,,,,False,False,,,30
+I,tran xuan le,khong,0.632,,,,,,False,False,,,88
+I,tran xuan soan,khong,0.645,,,,,,False,False,,,3
+I,trieu nu vuong,khong,0.727,,,,,,False,False,,,9
+I,trieu viet vuong,cua_so,0.846,85.55,23.55,20.31,12.88,10.68,False,False,TniuVitVu-o-ng,2383,15
+I,trinh cong son,khong,0.727,,,,,,False,False,,,10
+I,trinh dinh thao,khong,0.786,,,,,,False,False,,,12
+I,trinh hoai duc,khong,0.667,,,,,,False,False,,,5
+I,trinh khac lap,cua_so,0.833,13.75,,,,,False,False,Trinh Khiic L6p,2389,30
+I,trinh loi,khong,0.75,,,,,,False,False,,,19
+I,trung hoa,khong,0.556,,,,,,False,False,,,25
+I,trung hoa 1,cua_so,0.941,14.73,,,,,False,False,Trun Hôa 1,2391,29
+I,trung hoa 2,cua_so,0.941,14.84,,,,,False,False,Trun Hôa 2,2392,2
+I,trung hoa 3,chinh_xac,1.0,14.92,,,,,False,False,Trung Hôa 3 -,2393,6
+I,trung hoa 4,khong,0.706,,,,,,False,False,,,5
+I,trung hoa 5,mo_ho,0.824,,,,,,False,False,,,4
+I,trung nghia,khong,0.667,,,,,,False,False,,,6
+I,trung nghia 4,cua_so,0.909,7.65,9.12,7.83,6.41,5.23,False,False,Trung Nghin 4,2435,7
+I,trung nghia 5,chinh_xac,1.0,17.7,,,,,False,False,Trung Nghia 5,2436,1
+I,trung nghia 6,chinh_xac,1.0,17.65,9.12,7.83,6.41,5.23,False,False,Trung Nghia 6,2437,2
+I,trung nghia 7,chinh_xac,1.0,17.65,,,,,False,False,Trung Nghia 7,2438,4
+I,trung nghia 8,chinh_xac,1.0,17.65,,,,,False,False,Trung Nghia 8,2439,9
+I,trung nghia 9,chinh_xac,1.0,21.29,,,,,False,False,Trung Nghia 9,2440,9
+I,trung nhi,chinh_xac,1.0,50.26,24.71,19.73,17.0,13.93,False,False,Tru'ng Nhi,2443,12
+I,trung nu vuong,khong,0.6,,,,,,False,False,,,261
+I,truong chi cuong,khong,0.769,,,,,,False,False,,,76
+I,truong chinh,khong,0.737,,,,,,False,False,,,184
+I,truong cong hy,chinh_xac,1.0,29.21,,,,,False,False,Truo'ngCöngHy,2445,7
+I,truong dang que,khong,0.692,,,,,,False,False,,,45
+I,truong dinh,cua_so,0.857,2.53,,,,,False,False,Truong Minh K,2457,89
+I,truong minh giang,khong,0.769,,,,,,False,False,,,7
+I,truong quoc dung,khong,0.692,,,,,,False,False,,,6
+I,truong quyen,khong,0.636,,,,,,False,False,,,31
+I,truong sa,khong,0.737,,,,,,False,False,,,291
+I,truong son,mo_ho,0.8,,,,,,False,False,,,35
+I,truong van da,cua_so,0.909,23.24,,,,,False,False,TruongVOnDa,2471,15
+I,truong van linh,khong,0.75,,,,,,False,False,,,17
+I,truong vinh ky,cua_so,0.87,2.53,,,,,False,False,Truong Minh K,2457,1
+I,tu duc,khong,0.545,,,,,,False,False,,,34
+I,tu mo,khong,0.421,,,,,,False,False,,,1
+I,tu quy,khong,0.353,,,,,,False,False,,,13
+I,tung thien vuong,khong,0.417,,,,,,False,False,,,9
+I,tuy loan,khong,0.5,,,,,,False,False,,,1
+I,ung van khiem,khong,0.583,,,,,,False,False,,,21
+I,van can,khong,0.4,,,,,,False,False,,,23
+I,van cao,khong,0.333,,,,,,False,False,,,5
+I,van don,khong,0.5,,,,,,False,False,,,31
+I,van thanh 2,khong,0.526,,,,,,False,False,,,5
+I,van thanh 3,khong,0.4,,,,,,False,False,,,3
+I,van thanh 4,khong,0.588,,,,,,False,False,,,5
+I,vo duy duong,chinh_xac,1.0,13.09,,,,,False,False,VO Duy Duong,2490,34
+I,vo duy ninh,cua_so,0.889,35.08,14.71,2.59,,8.33,False,False,VO Duv Ninh,2491,66
+I,vo nguyen giap,khong,0.64,,,,,,False,False,,,1
+I,vo thi sau,khong,0.588,,,,,,False,False,,,10
+I,vo van tan,cua_so,0.933,106.93,17.44,14.95,12.87,11.12,False,False,Vö VänTn,2505,10
+I,vu huu,khong,0.615,,,,,,False,False,,,5
+I,vu huu loi,khong,0.706,,,,,,False,False,,,1
+I,vu huynh,khong,0.714,,,,,,False,False,,,2
+I,vu lap,cua_so,0.889,14.98,,,,,False,False,VüLp,2514,11
+I,vu ngoc phan,cua_so,0.842,34.14,,,,,False,False,VüNg9c Phnn,2518,3
+I,vu quynh,khong,0.706,,,,,,False,False,,,44
+I,vu thanh,chinh_xac,1.0,14.19,,,,,False,False,VüThanh,2521,5
+I,vu tong phan,cua_so,0.857,30.3,14.71,12.59,10.26,8.33,False,False,VüTOng Phaii,2520,8
+I,vu trong phung,cua_so,0.87,38.51,,,,,False,False,VüTrQngPh9ng,2524,29
+I,vuong thua vu,khong,0.636,,,,,,False,False,,,123
+I,xo viet nghe tinh,khong,0.48,,,,,,False,False,,,85
+I,xuan dan 1,khong,0.75,,,,,,False,False,,,1
+I,xuan dan 2,cua_so,0.933,30.29,15.9,14.38,1.98,9.93,False,False,Xu6n Bàn 2,2561,1
+I,xuan dan 3,chinh_xac,1.0,38.96,15.9,14.38,1.98,9.93,False,False,Xuân Dan 3 .,2562,2
+I,xuan dieu,khong,0.4,,,,,,False,False,,,3
+I,xuan hoa 2,cua_so,0.933,37.41,11.96,9.96,8.42,5.9,False,False,Xuân}!ôa2,2564,3
+I,xuan tam,chinh_xac,1.0,45.93,22.29,20.11,6.04,12.94,False,False,XuãnTãm,2568,6
+I,xuan thieu,cua_so,0.842,13.75,,,,,False,False,Xuan Thiu Ii,2579,103
+I,xuan thieu 1,cua_so,0.8,12.79,,,,,False,False,XuanTliju 1,2569,1
+I,xuan thieu 10,chinh_xac,1.0,12.55,,,,,False,False,XuanThieu 10,2578,7
+I,xuan thieu 11,khong,0.0,,,,,,False,False,,,18
+I,xuan thieu 12,cua_so,0.952,12.83,,,,,False,False,Xuân Thiu 12,2580,6
+I,xuan thieu 14,cua_so,0.857,13.03,,,,,False,False,Xuãn Thju 14,2581,18
+I,xuan thieu 16,cua_so,0.857,12.79,,,,,False,False,Xuân Thju 16,2583,3
+I,xuan thieu 17,cua_so,0.87,12.79,,,,,False,False,Xuftn Thiêu 17,2584,1
+I,xuan thieu 19,cua_so,0.857,9.09,,,,,False,False,Xuãn Thju 19,2586,2
+I,xuan thieu 2,khong,0.737,,,,,,False,False,,,7
+I,xuan thieu 21,cua_so,0.952,7.55,,,,,False,False,Xuân Thiu 21,2588,74
+I,xuan thieu 22,cua_so,0.952,9.99,,,,,False,False,Xuan Thiu 22,2589,2
+I,xuan thieu 23,cua_so,0.952,8.82,,,,,False,False,XuãnThiu 23,2590,5
+I,xuan thieu 24,chinh_xac,1.0,11.31,,,,,False,False,XuânThiêu24,2591,3
+I,xuan thieu 27,khong,0.0,,,,,,False,False,,,5
+I,xuan thieu 29,khong,0.0,,,,,,False,False,,,20
+I,xuan thieu 3,cua_so,0.842,15.42,,,,,False,False,XuânT1iju3,2571,3
+I,xuan thieu 33,cua_so,0.952,9.21,,,,,False,False,Xuãn Thiu 33,2600,3
+I,xuan thuy,cua_so,0.875,46.87,,,,,False,False,XuanThuv,2606,12
+I,y lan nguyen phi,cua_so,0.846,59.58,25.07,21.63,18.69,15.54,False,False,I YLanNguvn Phi,2607,45
+I,yen bai,khong,0.364,,,,,,False,False,,,1
+I,yen khe,khong,0.545,,,,,,False,False,,,6
+I,yen khe 1,khong,0.333,,,,,,False,False,,,3
+I,yen khe 2,khong,0.353,,,,,,False,False,,,15
+I,yen the,khong,0.727,,,,,,False,False,,,10
+I,yersin,khong,0.364,,,,,,False,False,,,11
+I,yet kieu,khong,0.333,,,,,,False,False,,,6
+II,11b,khong,0.4,,,,,,False,False,,,7
+II,14b,khong,0.364,,,,,,False,False,,,133
+II,14g,khong,0.364,,,,,,False,False,,,41
+II,2,khong,0.286,,,,,,False,False,,,3
+II,409,khong,0.207,,,,,,False,False,,,7
+II,5,khong,0.286,,,,,,False,False,,,49
+II,6,khong,0.286,,,,,,False,False,,,1
+II,601,khong,0.353,,,,,,False,False,,,32
+II,602,khong,0.0,,,,,,False,False,,,66
+II,605,khong,0.462,,,,,,False,False,,,78
+II,ah1,khong,0.444,,,,,,False,False,,,7
+II,an ngai dong,khong,0.632,,,,,,False,False,,,14
+II,au co,khong,0.5,,,,,,False,False,,,4
+II,au duong lan,khong,0.632,,,,,,False,False,,,2
+II,bau cau 1,khong,0.714,,,,,,False,False,,,10
+II,bau cau 11,khong,0.4,,,,,,False,False,,,3
+II,bau cau 12,gan_dung_pl2,0.941,12.12,,,,,False,False,IBauCau12,22,6
+II,bau cau 3,gan_dung_pl2,0.933,12.12,,,,,False,False,BàuCâu23,32,2
+II,bau cau 5,khong,0.857,,,,,,False,False,,,8
+II,bau cau 6,chinh_xac,1.0,12.12,,,,,False,False,BauCau6,16,1
+II,bau cau 9,gan_dung_pl2,0.933,12.12,,,,,False,False,BàuCãul9,28,2
+II,bui cam ho,khong,0.588,,,,,,False,False,,,3
+II,cam ne,khong,0.4,,,,,,False,False,,,10
+II,cam thoai tay,khong,0.522,,,,,,False,False,,,8
+II,cam toai trung,khong,0.571,,,,,,False,False,,,7
+II,cao ba dat,khong,0.375,,,,,,False,False,,,4
+II,con mun,khong,0.429,,,,,,False,False,,,3
+II,dai lo trung luong,khong,0.444,,,,,,False,False,,,2
+II,dang hoa,khong,0.625,,,,,,False,False,,,2
+II,dao trinh nhat,khong,0.636,,,,,,False,False,,,1
+II,dh2,khong,0.444,,,,,,False,False,,,58
+II,dh4,khong,0.444,,,,,,False,False,,,1
+II,dh409,khong,0.258,,,,,,False,False,,,9
+II,dh8,khong,0.2,,,,,,False,False,,,52
+II,dong thanh 1,khong,0.471,,,,,,False,False,,,1
+II,dt 601,khong,0.526,,,,,,False,False,,,42
+II,dt 602,khong,0.0,,,,,,False,False,,,81
+II,dt 604,khong,0.0,,,,,,False,False,,,5
+II,dt 605,khong,0.533,,,,,,False,False,,,65
+II,duong son,khong,0.889,,,,,,False,False,,,28
+II,go lang 5,khong,0.857,,,,,,False,False,,,14
+II,go lang 6,khong,0.714,,,,,,False,False,,,3
+II,hoa lien,khong,0.75,,,,,,False,False,,,18
+II,hoa lien 2,khong,0.667,,,,,,False,False,,,9
+II,hoa lien 3,khong,0.533,,,,,,False,False,,,35
+II,hoa lien 4,khong,0.75,,,,,,False,False,,,56
+II,hoa lien 5,khong,0.533,,,,,,False,False,,,33
+II,hoa ninh 1,khong,0.533,,,,,,False,False,,,9
+II,hoa ninh 2,khong,0.533,,,,,,False,False,,,12
+II,hoa son 2,khong,0.571,,,,,,False,False,,,1
+II,hoa son 6,khong,0.625,,,,,,False,False,,,32
+II,hoa son 7,khong,0.8,,,,,,False,False,,,5
+II,hoang sam,khong,0.588,,,,,,False,False,,,22
+II,hoang van thai,khong,0.64,,,,,,False,False,,,26
+II,huynh tinh cua,khong,0.519,,,,,,False,False,,,6
+II,kha van can,khong,0.706,,,,,,False,False,,,4
+II,kha vang can,khong,0.778,,,,,,False,False,,,3
+II,le dinh dien,khong,0.7,,,,,,False,False,,,1
+II,ly thien bao,khong,0.778,,,,,,False,False,,,1
+II,mai an tiem,khong,0.778,,,,,,False,False,,,2
+II,me thu,chinh_xac,1.0,8.25,,,,,False,False,MeThü,158,5
+II,nam ky khoi nghia,khong,0.786,,,,,,False,False,,,94
+II,nam son,khong,0.533,,,,,,False,False,,,10
+II,nguyen ba loan,khong,0.87,,,,,,False,False,,,2
+II,nguyen bao,khong,0.706,,,,,,False,False,,,1
+II,nguyen ham ninh,khong,0.769,,,,,,False,False,,,8
+II,nguyen hong anh,khong,0.88,,,,,,False,False,,,12
+II,nguyen kha trac,khong,0.8,,,,,,False,False,,,8
+II,nguyen luong bang,khong,0.667,,,,,,False,False,,,1
+II,nguyen tat thanh,khong,0.846,,,,,,False,False,,,35
+II,nguyen trieu luat,khong,0.727,,,,,,False,False,,,2
+II,nguyen van ty,khong,0.762,,,,,,False,False,,,2
+II,pham hung,khong,0.571,,,,,,False,False,,,8
+II,pham phu tiet,khong,0.5,,,,,,False,False,,,1
+II,phan khoi,khong,0.556,,,,,,False,False,,,3
+II,phan thuc truc,khong,0.455,,,,,,False,False,,,3
+II,phan van dang,khong,0.583,,,,,,False,False,,,7
+II,phong nam,khong,0.588,,,,,,False,False,,,25
+II,phu hoa 1,khong,0.6,,,,,,False,False,,,2
+II,quang chau,khong,0.545,,,,,,False,False,,,76
+II,quoc lo 1,khong,0.429,,,,,,False,False,,,59
+II,quoc lo 14b,khong,0.556,,,,,,False,False,,,69
+II,quoc lo 14g,khong,0.556,,,,,,False,False,,,28
+II,quoc lo 1a,khong,0.4,,,,,,False,False,,,52
+II,tran binh,khong,0.824,,,,,,False,False,,,8
+II,tran tu binh,khong,0.842,,,,,,False,False,,,7
+II,trinh quang xuan,khong,0.667,,,,,,False,False,,,3
+II,trung luong,khong,0.545,,,,,,False,False,,,3
+II,truong son,khong,0.737,,,,,,False,False,,,8
+II,tung lam 8,khong,0.533,,,,,,False,False,,,6
+II,tuy loan,chinh_xac,1.0,5.51,,,,,False,False,Tuy . Loan,8,25
+II,tuy loan 3,khong,0.533,,,,,,False,False,,,1
+II,vanh dai,khong,0.588,,,,,,False,False,,,38
+II,vu mien,khong,0.5,,,,,,False,False,,,3
+II,vu pham ham,khong,0.737,,,,,,False,False,,,2

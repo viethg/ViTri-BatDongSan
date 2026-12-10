@@ -1,0 +1,643 @@
+
+===== 2026-11-27 16:37:46 | kiểm sau khi sửa câu chữ giao diện (điểm 410) =====
+Nạp poc/data: md5 file, md5 đoạn mã lấy nguyên văn, phiên bản sklearn/lightgbm đều khớp MANIFEST_POC.csv
+    K0a nhóm cột 'Diện tích': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Loại hình': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Mặt tiền, hình dáng lô': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Đường trước nhà, kiệt/hẻm': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Số tầng, phòng, hiện trạng nhà': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Pháp lý': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Kinh doanh, cho thuê': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Cảnh quan, khu đô thị': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Tình trạng bán (gấp, chính chủ)': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Hướng nhà': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Thời gian đăng': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: tọa độ': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: tiện ích và môi trường xung quanh': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: mức giá khu vực': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Nội dung mô tả (văn bản)': lệch lớn nhất 0.000e+00
+  [ĐẠT] K0a | dự đoán một tin (vector đã lưu) | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt
+  [ĐẠT] hcm K0a (50 tin) | dự đoán một tin (vector câu đã lưu) | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt; từ chối 0
+  [ĐẠT] hn K0a (50 tin) | dự đoán một tin | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt; từ chối 0
+  [ĐẠT] tin mẫu dn | số trên màn Định giá = số kỳ vọng của checklist | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 70,1 triệu đồng/m² | 7,01 tỷ đồng | 48,2 – 104,8 triệu
+  [ĐẠT] quét chữ | dn màn Định giá (tin mẫu) | n 78 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 36 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | dn màn Định giá (nhiều cảnh báo) | n 83 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 41 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | dn màn Định giá (mặt tiền khác mô tả) | n 79 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 37 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | dn màn Định giá (Đường khác) | n 18 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 18 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | dn màn Độ tin cậy theo phường | n 350 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 14 câu/nhãn, 336 ô bảng
+  [ĐẠT] tin mẫu hcm | số trên màn Định giá = số kỳ vọng của checklist | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 168,3 triệu đồng/m² | 16,83 tỷ đồng | 106,4 – 264,7 triệu
+  [ĐẠT] quét chữ | hcm màn Định giá (tin mẫu) | n 77 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 35 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hcm màn Định giá (nhiều cảnh báo) | n 82 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 40 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hcm màn Định giá (mặt tiền khác mô tả) | n 78 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 36 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hcm màn Định giá (Đường khác) | n 18 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 18 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | hcm màn Độ tin cậy theo phường | n 1,903 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 13 câu/nhãn, 1890 ô bảng
+  [ĐẠT] tin mẫu hn | số trên màn Định giá = số kỳ vọng của checklist | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 32,0 triệu đồng/m² | 3,20 tỷ đồng | 21,1 – 49,0 triệu
+  [ĐẠT] quét chữ | hn màn Định giá (tin mẫu) | n 79 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 37 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hn màn Định giá (nhiều cảnh báo) | n 84 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 42 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hn màn Định giá (mặt tiền khác mô tả) | n 80 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 38 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hn màn Định giá (Đường khác) | n 18 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 18 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | hn màn Độ tin cậy theo phường | n 2,813 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 13 câu/nhãn, 2800 ô bảng
+  [ĐẠT] quét chữ | màn Tra tin tập kiểm tra cuối | n 41 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 41 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | màn Giới hạn | n 8 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 8 câu/nhãn, 0 ô bảng
+  Câu cảnh báo/từ chối/thông tin đã thấy (để đối chiếu):
+    [dn tin mẫu] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá đoán thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn nhiều cảnh báo] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá đoán thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn nhiều cảnh báo] Mặt tiền 45 m ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 3–24 m); giá đoán kém tin cậy hơn.
+    [dn nhiều cảnh báo] Diện tích 5.000 m² ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 31–602,7 m²); giá đoán kém tin cậy hơn.
+    [dn nhiều cảnh báo] Mô tả trống hoặc quá ngắn. Mô hình đọc nhiều thông tin từ mô tả, nên giá đoán có thể kém chính xác; hãy dán đầy đủ mô tả của tin.
+    [dn nhiều cảnh báo] Tin có dấu hiệu là căn hộ chung cư: mô hình này không dành cho chung cư.
+    [dn nhiều cảnh báo] Tin có dấu hiệu là tin cho thuê: mô hình đoán giá bán, không phải giá thuê.
+    [dn khác mô tả] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá đoán thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn khác mô tả] Mặt tiền bạn nhập (8 m) khác số trong mô tả (5 m). Mô hình dùng số bạn nhập; kiểm lại nếu nhập nhầm.
+    [dn từ chối] Chưa định giá được: đoạn đường này chưa có trong dữ liệu của mô hình. Hãy chọn một đường trong danh sách.
+    [hcm nhiều cảnh báo] Mặt tiền 45 m ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 2,7–27 m); giá đoán kém tin cậy hơn.
+    [hcm nhiều cảnh báo] Diện tích 5.000 m² ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 15–948,3 m²); giá đoán kém tin cậy hơn.
+    [hcm nhiều cảnh báo] Mô tả trống hoặc quá ngắn. Mô hình đọc nhiều thông tin từ mô tả, nên giá đoán có thể kém chính xác; hãy dán đầy đủ mô tả của tin.
+    [hcm nhiều cảnh báo] Tin có dấu hiệu là căn hộ chung cư: mô hình này không dành cho chung cư.
+    [hcm nhiều cảnh báo] Tin có dấu hiệu là tin cho thuê: mô hình đoán giá bán, không phải giá thuê.
+    [hcm khác mô tả] Mặt tiền bạn nhập (8 m) khác số trong mô tả (5 m). Mô hình dùng số bạn nhập; kiểm lại nếu nhập nhầm.
+    [hcm từ chối] Chưa định giá được: đoạn đường này chưa có trong dữ liệu của mô hình. Hãy chọn một đường trong danh sách.
+    [hcm phường] Chưa có bản đồ phường của thành phố này; hiện bảng xếp hạng.
+    [hn tin mẫu] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn tin mẫu] Giá đoán rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn nhiều cảnh báo] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn nhiều cảnh báo] Mặt tiền 45 m ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 3–21 m); giá đoán kém tin cậy hơn.
+    [hn nhiều cảnh báo] Diện tích 5.000 m² ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 18,1–415 m²); giá đoán kém tin cậy hơn.
+    [hn nhiều cảnh báo] Mô tả trống hoặc quá ngắn. Mô hình đọc nhiều thông tin từ mô tả, nên giá đoán có thể kém chính xác; hãy dán đầy đủ mô tả của tin.
+    [hn nhiều cảnh báo] Tin có dấu hiệu là căn hộ chung cư: mô hình này không dành cho chung cư.
+    [hn nhiều cảnh báo] Tin có dấu hiệu là tin cho thuê: mô hình đoán giá bán, không phải giá thuê.
+    [hn nhiều cảnh báo] Giá đoán rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn khác mô tả] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn khác mô tả] Giá đoán rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn khác mô tả] Mặt tiền bạn nhập (8 m) khác số trong mô tả (5 m). Mô hình dùng số bạn nhập; kiểm lại nếu nhập nhầm.
+    [hn từ chối] Chưa định giá được: đoạn đường này chưa có trong dữ liệu của mô hình. Hãy chọn một đường trong danh sách.
+    [hn phường] Chưa có bản đồ phường của thành phố này; hiện bảng xếp hạng.
+    [tra tin] Kiểm khớp: Dự đoán của app khớp mô hình đã chấm trên toàn bộ tập kiểm tra cuối.
+Kết quả: 23/23 mục đạt
+
+===== 2026-12-01 15:05:36 | kiểm sau khi sửa câu chữ giao diện (điểm 410) =====
+Nạp poc/data: md5 file, md5 đoạn mã lấy nguyên văn, phiên bản sklearn/lightgbm đều khớp MANIFEST_POC.csv
+    K0a nhóm cột 'Diện tích': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Loại hình': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Mặt tiền, hình dáng lô': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Đường trước nhà, kiệt/hẻm': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Số tầng, phòng, hiện trạng nhà': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Pháp lý': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Kinh doanh, cho thuê': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Cảnh quan, khu đô thị': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Tình trạng bán (gấp, chính chủ)': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Hướng nhà': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Thời gian đăng': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: tọa độ': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: tiện ích và môi trường xung quanh': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: mức giá khu vực': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Nội dung mô tả (văn bản)': lệch lớn nhất 0.000e+00
+  [ĐẠT] K0a | dự đoán một tin (vector đã lưu) | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt
+  [ĐẠT] hcm K0a (50 tin) | dự đoán một tin (vector câu đã lưu) | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt; từ chối 0
+  [ĐẠT] hn K0a (50 tin) | dự đoán một tin | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt; từ chối 0
+  [ĐẠT] tin mẫu dn | số trên màn Định giá = số kỳ vọng của checklist | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 70,1 triệu đồng/m² | 7,01 tỷ đồng | 48,2 – 104,8 triệu
+  [ĐẠT] quét chữ | dn màn Định giá (tin mẫu) | n 86 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 44 câu/nhãn, 42 ô bảng
+  [ĐẠT] tin mẫu dn | có khối So với khu vực (điểm 423) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng có
+  [ĐẠT] tin mẫu dn | nhập giá rao: số dự đoán không đổi, có câu so giá rao (điểm 423) | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 70,1 triệu đồng/m² | 7,01 tỷ đồng | 48,2 – 104,8 triệu
+  [ĐẠT] quét chữ | dn màn Định giá (tin mẫu, có giá rao) | n 87 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 45 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | dn màn Định giá (nhiều cảnh báo) | n 92 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 50 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | dn màn Định giá (mặt tiền khác mô tả) | n 88 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 46 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | dn màn Định giá (Đường khác) | n 18 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 18 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | dn màn Độ tin cậy theo phường | n 350 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 14 câu/nhãn, 336 ô bảng
+  [ĐẠT] tin mẫu hcm | số trên màn Định giá = số kỳ vọng của checklist | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 168,3 triệu đồng/m² | 16,83 tỷ đồng | 106,4 – 264,7 triệu
+  [ĐẠT] quét chữ | hcm màn Định giá (tin mẫu) | n 85 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 43 câu/nhãn, 42 ô bảng
+  [ĐẠT] tin mẫu hcm | có khối So với khu vực (điểm 423) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng có
+  [ĐẠT] tin mẫu hcm | nhập giá rao: số dự đoán không đổi, có câu so giá rao (điểm 423) | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 168,3 triệu đồng/m² | 16,83 tỷ đồng | 106,4 – 264,7 triệu
+  [ĐẠT] quét chữ | hcm màn Định giá (tin mẫu, có giá rao) | n 86 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 44 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hcm màn Định giá (nhiều cảnh báo) | n 91 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 49 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hcm màn Định giá (mặt tiền khác mô tả) | n 87 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 45 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hcm màn Định giá (Đường khác) | n 18 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 18 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | hcm màn Độ tin cậy theo phường | n 1,903 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 13 câu/nhãn, 1890 ô bảng
+  [ĐẠT] tin mẫu hn | số trên màn Định giá = số kỳ vọng của checklist | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 32,0 triệu đồng/m² | 3,20 tỷ đồng | 21,1 – 49,0 triệu
+  [ĐẠT] quét chữ | hn màn Định giá (tin mẫu) | n 81 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 39 câu/nhãn, 42 ô bảng
+  [KHÔNG ĐẠT] tin mẫu hn | có khối So với khu vực (điểm 423) | n 1 | lệch lớn nhất 1.000e+00 | ngưỡng có
+  [KHÔNG ĐẠT] tin mẫu hn | nhập giá rao: số dự đoán không đổi, có câu so giá rao (điểm 423) | n 3 | lệch lớn nhất 1.000e+00 | ngưỡng khớp | 32,0 triệu đồng/m² | 3,20 tỷ đồng | 21,1 – 49,0 triệu
+  [ĐẠT] quét chữ | hn màn Định giá (tin mẫu, có giá rao) | n 81 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 39 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hn màn Định giá (nhiều cảnh báo) | n 86 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 44 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hn màn Định giá (mặt tiền khác mô tả) | n 82 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 40 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hn màn Định giá (Đường khác) | n 18 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 18 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | hn màn Độ tin cậy theo phường | n 2,813 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 13 câu/nhãn, 2800 ô bảng
+  [ĐẠT] quét chữ | màn Tra tin tập kiểm tra cuối | n 41 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 41 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | màn Giới hạn | n 8 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 8 câu/nhãn, 0 ô bảng
+  Câu cảnh báo/từ chối/thông tin đã thấy (để đối chiếu):
+    [dn tin mẫu] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá đoán thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn có giá rao] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá đoán thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn nhiều cảnh báo] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá đoán thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn nhiều cảnh báo] Mặt tiền 45 m ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 3–24 m); giá đoán kém tin cậy hơn.
+    [dn nhiều cảnh báo] Diện tích 5.000 m² ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 31–602,7 m²); giá đoán kém tin cậy hơn.
+    [dn nhiều cảnh báo] Mô tả trống hoặc quá ngắn. Mô hình đọc nhiều thông tin từ mô tả, nên giá đoán có thể kém chính xác; hãy dán đầy đủ mô tả của tin.
+    [dn nhiều cảnh báo] Tin có dấu hiệu là căn hộ chung cư: mô hình này không dành cho chung cư.
+    [dn nhiều cảnh báo] Tin có dấu hiệu là tin cho thuê: mô hình đoán giá bán, không phải giá thuê.
+    [dn khác mô tả] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá đoán thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn khác mô tả] Mặt tiền bạn nhập (8 m) khác số trong mô tả (5 m). Mô hình dùng số bạn nhập; kiểm lại nếu nhập nhầm.
+    [dn từ chối] Chưa định giá được: đoạn đường này chưa có trong dữ liệu của mô hình. Hãy chọn một đường trong danh sách.
+    [hcm nhiều cảnh báo] Mặt tiền 45 m ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 2,7–27 m); giá đoán kém tin cậy hơn.
+    [hcm nhiều cảnh báo] Diện tích 5.000 m² ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 15–948,3 m²); giá đoán kém tin cậy hơn.
+    [hcm nhiều cảnh báo] Mô tả trống hoặc quá ngắn. Mô hình đọc nhiều thông tin từ mô tả, nên giá đoán có thể kém chính xác; hãy dán đầy đủ mô tả của tin.
+    [hcm nhiều cảnh báo] Tin có dấu hiệu là căn hộ chung cư: mô hình này không dành cho chung cư.
+    [hcm nhiều cảnh báo] Tin có dấu hiệu là tin cho thuê: mô hình đoán giá bán, không phải giá thuê.
+    [hcm khác mô tả] Mặt tiền bạn nhập (8 m) khác số trong mô tả (5 m). Mô hình dùng số bạn nhập; kiểm lại nếu nhập nhầm.
+    [hcm từ chối] Chưa định giá được: đoạn đường này chưa có trong dữ liệu của mô hình. Hãy chọn một đường trong danh sách.
+    [hcm phường] Chưa có bản đồ phường của thành phố này; hiện bảng xếp hạng.
+    [hn tin mẫu] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn tin mẫu] Giá đoán rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn tin mẫu] Chưa đủ tin ở khu vực này (kể cả khi gộp theo quận/huyện) để so sánh.
+    [hn có giá rao] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn có giá rao] Giá đoán rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn có giá rao] Chưa đủ tin ở khu vực này (kể cả khi gộp theo quận/huyện) để so sánh.
+    [hn nhiều cảnh báo] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn nhiều cảnh báo] Mặt tiền 45 m ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 3–21 m); giá đoán kém tin cậy hơn.
+    [hn nhiều cảnh báo] Diện tích 5.000 m² ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 18,1–415 m²); giá đoán kém tin cậy hơn.
+    [hn nhiều cảnh báo] Mô tả trống hoặc quá ngắn. Mô hình đọc nhiều thông tin từ mô tả, nên giá đoán có thể kém chính xác; hãy dán đầy đủ mô tả của tin.
+    [hn nhiều cảnh báo] Tin có dấu hiệu là căn hộ chung cư: mô hình này không dành cho chung cư.
+    [hn nhiều cảnh báo] Tin có dấu hiệu là tin cho thuê: mô hình đoán giá bán, không phải giá thuê.
+    [hn nhiều cảnh báo] Giá đoán rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn nhiều cảnh báo] Chưa đủ tin ở khu vực này (kể cả khi gộp theo quận/huyện) để so sánh.
+    [hn khác mô tả] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn khác mô tả] Giá đoán rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn khác mô tả] Mặt tiền bạn nhập (8 m) khác số trong mô tả (5 m). Mô hình dùng số bạn nhập; kiểm lại nếu nhập nhầm.
+    [hn khác mô tả] Chưa đủ tin ở khu vực này (kể cả khi gộp theo quận/huyện) để so sánh.
+    [hn từ chối] Chưa định giá được: đoạn đường này chưa có trong dữ liệu của mô hình. Hãy chọn một đường trong danh sách.
+    [hn phường] Chưa có bản đồ phường của thành phố này; hiện bảng xếp hạng.
+    [tra tin] Kiểm khớp: Dự đoán của app khớp mô hình đã chấm trên toàn bộ tập kiểm tra cuối.
+Kết quả: 30/32 mục đạt
+
+===== 2026-12-01 15:07:38 | kiểm sau khi sửa câu chữ giao diện (điểm 410) =====
+Nạp poc/data: md5 file, md5 đoạn mã lấy nguyên văn, phiên bản sklearn/lightgbm đều khớp MANIFEST_POC.csv
+    K0a nhóm cột 'Diện tích': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Loại hình': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Mặt tiền, hình dáng lô': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Đường trước nhà, kiệt/hẻm': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Số tầng, phòng, hiện trạng nhà': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Pháp lý': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Kinh doanh, cho thuê': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Cảnh quan, khu đô thị': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Tình trạng bán (gấp, chính chủ)': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Hướng nhà': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Thời gian đăng': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: tọa độ': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: tiện ích và môi trường xung quanh': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: mức giá khu vực': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Nội dung mô tả (văn bản)': lệch lớn nhất 0.000e+00
+  [ĐẠT] K0a | dự đoán một tin (vector đã lưu) | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt
+  [ĐẠT] hcm K0a (50 tin) | dự đoán một tin (vector câu đã lưu) | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt; từ chối 0
+  [ĐẠT] hn K0a (50 tin) | dự đoán một tin | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt; từ chối 0
+  [ĐẠT] tin mẫu dn | số trên màn Định giá = số kỳ vọng của checklist | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 70,1 triệu đồng/m² | 7,01 tỷ đồng | 48,2 – 104,8 triệu
+  [ĐẠT] quét chữ | dn màn Định giá (tin mẫu) | n 86 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 44 câu/nhãn, 42 ô bảng
+  [ĐẠT] tin mẫu dn | có khối So với khu vực: khoảng giá, hoặc câu chưa đủ tin (điểm 423) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng có | khoảng giá
+  [ĐẠT] tin mẫu dn | nhập giá rao: số dự đoán không đổi, có câu so giá rao khi có khoảng giá (điểm 423) | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 70,1 triệu đồng/m² | 7,01 tỷ đồng | 48,2 – 104,8 triệu
+  [ĐẠT] quét chữ | dn màn Định giá (tin mẫu, có giá rao) | n 87 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 45 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | dn màn Định giá (nhiều cảnh báo) | n 92 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 50 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | dn màn Định giá (mặt tiền khác mô tả) | n 88 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 46 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | dn màn Định giá (Đường khác) | n 18 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 18 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | dn màn Độ tin cậy theo phường | n 350 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 14 câu/nhãn, 336 ô bảng
+  [ĐẠT] tin mẫu hcm | số trên màn Định giá = số kỳ vọng của checklist | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 168,3 triệu đồng/m² | 16,83 tỷ đồng | 106,4 – 264,7 triệu
+  [ĐẠT] quét chữ | hcm màn Định giá (tin mẫu) | n 85 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 43 câu/nhãn, 42 ô bảng
+  [ĐẠT] tin mẫu hcm | có khối So với khu vực: khoảng giá, hoặc câu chưa đủ tin (điểm 423) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng có | khoảng giá
+  [ĐẠT] tin mẫu hcm | nhập giá rao: số dự đoán không đổi, có câu so giá rao khi có khoảng giá (điểm 423) | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 168,3 triệu đồng/m² | 16,83 tỷ đồng | 106,4 – 264,7 triệu
+  [ĐẠT] quét chữ | hcm màn Định giá (tin mẫu, có giá rao) | n 86 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 44 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hcm màn Định giá (nhiều cảnh báo) | n 91 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 49 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hcm màn Định giá (mặt tiền khác mô tả) | n 87 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 45 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hcm màn Định giá (Đường khác) | n 18 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 18 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | hcm màn Độ tin cậy theo phường | n 1,903 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 13 câu/nhãn, 1890 ô bảng
+  [ĐẠT] tin mẫu hn | số trên màn Định giá = số kỳ vọng của checklist | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 32,0 triệu đồng/m² | 3,20 tỷ đồng | 21,1 – 49,0 triệu
+  [ĐẠT] quét chữ | hn màn Định giá (tin mẫu) | n 81 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 39 câu/nhãn, 42 ô bảng
+  [ĐẠT] tin mẫu hn | có khối So với khu vực: khoảng giá, hoặc câu chưa đủ tin (điểm 423) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng có | chưa đủ tin
+  [ĐẠT] tin mẫu hn | nhập giá rao: số dự đoán không đổi, có câu so giá rao khi có khoảng giá (điểm 423) | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 32,0 triệu đồng/m² | 3,20 tỷ đồng | 21,1 – 49,0 triệu
+  [ĐẠT] quét chữ | hn màn Định giá (tin mẫu, có giá rao) | n 81 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 39 câu/nhãn, 42 ô bảng
+  [ĐẠT] khu vực đủ tin hn | có khoảng giá và câu so giá rao (điểm 424) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng có | quận Cầu Giấy
+  [ĐẠT] quét chữ | hn màn Định giá (khu vực đủ tin, có giá rao) | n 86 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 44 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hn màn Định giá (nhiều cảnh báo) | n 86 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 44 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hn màn Định giá (mặt tiền khác mô tả) | n 82 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 40 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hn màn Định giá (Đường khác) | n 18 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 18 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | hn màn Độ tin cậy theo phường | n 2,813 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 13 câu/nhãn, 2800 ô bảng
+  [ĐẠT] quét chữ | màn Tra tin tập kiểm tra cuối | n 41 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 41 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | màn Giới hạn | n 8 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 8 câu/nhãn, 0 ô bảng
+  Câu cảnh báo/từ chối/thông tin đã thấy (để đối chiếu):
+    [dn tin mẫu] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá đoán thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn có giá rao] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá đoán thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn nhiều cảnh báo] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá đoán thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn nhiều cảnh báo] Mặt tiền 45 m ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 3–24 m); giá đoán kém tin cậy hơn.
+    [dn nhiều cảnh báo] Diện tích 5.000 m² ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 31–602,7 m²); giá đoán kém tin cậy hơn.
+    [dn nhiều cảnh báo] Mô tả trống hoặc quá ngắn. Mô hình đọc nhiều thông tin từ mô tả, nên giá đoán có thể kém chính xác; hãy dán đầy đủ mô tả của tin.
+    [dn nhiều cảnh báo] Tin có dấu hiệu là căn hộ chung cư: mô hình này không dành cho chung cư.
+    [dn nhiều cảnh báo] Tin có dấu hiệu là tin cho thuê: mô hình đoán giá bán, không phải giá thuê.
+    [dn khác mô tả] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá đoán thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn khác mô tả] Mặt tiền bạn nhập (8 m) khác số trong mô tả (5 m). Mô hình dùng số bạn nhập; kiểm lại nếu nhập nhầm.
+    [dn từ chối] Chưa định giá được: đoạn đường này chưa có trong dữ liệu của mô hình. Hãy chọn một đường trong danh sách.
+    [hcm nhiều cảnh báo] Mặt tiền 45 m ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 2,7–27 m); giá đoán kém tin cậy hơn.
+    [hcm nhiều cảnh báo] Diện tích 5.000 m² ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 15–948,3 m²); giá đoán kém tin cậy hơn.
+    [hcm nhiều cảnh báo] Mô tả trống hoặc quá ngắn. Mô hình đọc nhiều thông tin từ mô tả, nên giá đoán có thể kém chính xác; hãy dán đầy đủ mô tả của tin.
+    [hcm nhiều cảnh báo] Tin có dấu hiệu là căn hộ chung cư: mô hình này không dành cho chung cư.
+    [hcm nhiều cảnh báo] Tin có dấu hiệu là tin cho thuê: mô hình đoán giá bán, không phải giá thuê.
+    [hcm khác mô tả] Mặt tiền bạn nhập (8 m) khác số trong mô tả (5 m). Mô hình dùng số bạn nhập; kiểm lại nếu nhập nhầm.
+    [hcm từ chối] Chưa định giá được: đoạn đường này chưa có trong dữ liệu của mô hình. Hãy chọn một đường trong danh sách.
+    [hcm phường] Chưa có bản đồ phường của thành phố này; hiện bảng xếp hạng.
+    [hn tin mẫu] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn tin mẫu] Giá đoán rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn tin mẫu] Chưa đủ tin ở khu vực này (kể cả khi gộp theo quận/huyện) để so sánh.
+    [hn có giá rao] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn có giá rao] Giá đoán rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn có giá rao] Chưa đủ tin ở khu vực này (kể cả khi gộp theo quận/huyện) để so sánh.
+    [hn nhiều cảnh báo] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn nhiều cảnh báo] Mặt tiền 45 m ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 3–21 m); giá đoán kém tin cậy hơn.
+    [hn nhiều cảnh báo] Diện tích 5.000 m² ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 18,1–415 m²); giá đoán kém tin cậy hơn.
+    [hn nhiều cảnh báo] Mô tả trống hoặc quá ngắn. Mô hình đọc nhiều thông tin từ mô tả, nên giá đoán có thể kém chính xác; hãy dán đầy đủ mô tả của tin.
+    [hn nhiều cảnh báo] Tin có dấu hiệu là căn hộ chung cư: mô hình này không dành cho chung cư.
+    [hn nhiều cảnh báo] Tin có dấu hiệu là tin cho thuê: mô hình đoán giá bán, không phải giá thuê.
+    [hn nhiều cảnh báo] Giá đoán rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn nhiều cảnh báo] Chưa đủ tin ở khu vực này (kể cả khi gộp theo quận/huyện) để so sánh.
+    [hn khác mô tả] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn khác mô tả] Giá đoán rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn khác mô tả] Mặt tiền bạn nhập (8 m) khác số trong mô tả (5 m). Mô hình dùng số bạn nhập; kiểm lại nếu nhập nhầm.
+    [hn khác mô tả] Chưa đủ tin ở khu vực này (kể cả khi gộp theo quận/huyện) để so sánh.
+    [hn từ chối] Chưa định giá được: đoạn đường này chưa có trong dữ liệu của mô hình. Hãy chọn một đường trong danh sách.
+    [hn phường] Chưa có bản đồ phường của thành phố này; hiện bảng xếp hạng.
+    [tra tin] Kiểm khớp: Dự đoán của app khớp mô hình đã chấm trên toàn bộ tập kiểm tra cuối.
+Kết quả: 34/34 mục đạt
+
+===== 2026-12-01 15:39:41 | kiểm sau khi sửa câu chữ giao diện (điểm 410) =====
+Nạp poc/data: md5 file, md5 đoạn mã lấy nguyên văn, phiên bản sklearn/lightgbm đều khớp MANIFEST_POC.csv
+    K0a nhóm cột 'Diện tích': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Loại hình': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Mặt tiền, hình dáng lô': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Đường trước nhà, kiệt/hẻm': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Số tầng, phòng, hiện trạng nhà': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Pháp lý': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Kinh doanh, cho thuê': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Cảnh quan, khu đô thị': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Tình trạng bán (gấp, chính chủ)': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Hướng nhà': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Thời gian đăng': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: tọa độ': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: tiện ích và môi trường xung quanh': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: mức giá khu vực': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Nội dung mô tả (văn bản)': lệch lớn nhất 0.000e+00
+  [ĐẠT] K0a | dự đoán một tin (vector đã lưu) | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt
+  [ĐẠT] hcm K0a (50 tin) | dự đoán một tin (vector câu đã lưu) | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt; từ chối 0
+  [ĐẠT] hn K0a (50 tin) | dự đoán một tin | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt; từ chối 0
+  [ĐẠT] tin mẫu dn | số trên màn Định giá = số kỳ vọng của checklist | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 70,1 triệu đồng/m² | 7,01 tỷ đồng | 48,2 – 104,8 triệu
+  [ĐẠT] quét chữ | dn màn Định giá (tin mẫu) | n 86 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 44 câu/nhãn, 42 ô bảng
+  [ĐẠT] tin mẫu dn | có khối So với khu vực: khoảng giá, hoặc câu chưa đủ tin (điểm 423) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng có | khoảng giá
+  [ĐẠT] tin mẫu dn | nhập giá rao: số dự đoán không đổi, có câu so giá rao khi có khoảng giá (điểm 423) | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 70,1 triệu đồng/m² | 7,01 tỷ đồng | 48,2 – 104,8 triệu
+  [ĐẠT] quét chữ | dn màn Định giá (tin mẫu, có giá rao) | n 87 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 45 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | dn màn Định giá (nhiều cảnh báo) | n 92 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 50 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | dn màn Định giá (mặt tiền khác mô tả) | n 88 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 46 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | dn màn Định giá (Đường khác) | n 18 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 18 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | dn màn Độ tin cậy theo phường | n 350 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 14 câu/nhãn, 336 ô bảng
+  [ĐẠT] tin mẫu hcm | số trên màn Định giá = số kỳ vọng của checklist | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 168,3 triệu đồng/m² | 16,83 tỷ đồng | 106,4 – 264,7 triệu
+  [ĐẠT] quét chữ | hcm màn Định giá (tin mẫu) | n 85 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 43 câu/nhãn, 42 ô bảng
+  [ĐẠT] tin mẫu hcm | có khối So với khu vực: khoảng giá, hoặc câu chưa đủ tin (điểm 423) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng có | khoảng giá
+  [ĐẠT] tin mẫu hcm | nhập giá rao: số dự đoán không đổi, có câu so giá rao khi có khoảng giá (điểm 423) | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 168,3 triệu đồng/m² | 16,83 tỷ đồng | 106,4 – 264,7 triệu
+  [ĐẠT] quét chữ | hcm màn Định giá (tin mẫu, có giá rao) | n 86 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 44 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hcm màn Định giá (nhiều cảnh báo) | n 91 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 49 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hcm màn Định giá (mặt tiền khác mô tả) | n 87 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 45 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hcm màn Định giá (Đường khác) | n 18 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 18 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | hcm màn Độ tin cậy theo phường | n 1,903 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 13 câu/nhãn, 1890 ô bảng
+  [ĐẠT] tin mẫu hn | số trên màn Định giá = số kỳ vọng của checklist | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 32,0 triệu đồng/m² | 3,20 tỷ đồng | 21,1 – 49,0 triệu
+  [ĐẠT] quét chữ | hn màn Định giá (tin mẫu) | n 81 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 39 câu/nhãn, 42 ô bảng
+  [ĐẠT] tin mẫu hn | có khối So với khu vực: khoảng giá, hoặc câu chưa đủ tin (điểm 423) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng có | chưa đủ tin
+  [ĐẠT] tin mẫu hn | nhập giá rao: số dự đoán không đổi, có câu so giá rao khi có khoảng giá (điểm 423) | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 32,0 triệu đồng/m² | 3,20 tỷ đồng | 21,1 – 49,0 triệu
+  [ĐẠT] quét chữ | hn màn Định giá (tin mẫu, có giá rao) | n 81 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 39 câu/nhãn, 42 ô bảng
+  [ĐẠT] khu vực đủ tin hn | có khoảng giá và câu so giá rao (điểm 424) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng có | quận Cầu Giấy
+  [ĐẠT] quét chữ | hn màn Định giá (khu vực đủ tin, có giá rao) | n 86 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 44 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hn màn Định giá (nhiều cảnh báo) | n 86 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 44 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hn màn Định giá (mặt tiền khác mô tả) | n 82 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 40 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hn màn Định giá (Đường khác) | n 18 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 18 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | hn màn Độ tin cậy theo phường | n 2,813 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 13 câu/nhãn, 2800 ô bảng
+  [ĐẠT] quét chữ | màn Tra tin tập kiểm tra cuối | n 41 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 41 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | màn Giới hạn | n 8 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 8 câu/nhãn, 0 ô bảng
+  Câu cảnh báo/từ chối/thông tin đã thấy (để đối chiếu):
+    [dn tin mẫu] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá đoán thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn có giá rao] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá đoán thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn nhiều cảnh báo] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá đoán thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn nhiều cảnh báo] Mặt tiền 45 m ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 3–24 m); giá đoán kém tin cậy hơn.
+    [dn nhiều cảnh báo] Diện tích 5.000 m² ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 31–602,7 m²); giá đoán kém tin cậy hơn.
+    [dn nhiều cảnh báo] Mô tả trống hoặc quá ngắn. Mô hình đọc nhiều thông tin từ mô tả, nên giá đoán có thể kém chính xác; hãy dán đầy đủ mô tả của tin.
+    [dn nhiều cảnh báo] Tin có dấu hiệu là căn hộ chung cư: mô hình này không dành cho chung cư.
+    [dn nhiều cảnh báo] Tin có dấu hiệu là tin cho thuê: mô hình đoán giá bán, không phải giá thuê.
+    [dn khác mô tả] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá đoán thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn khác mô tả] Mặt tiền bạn nhập (8 m) khác số trong mô tả (5 m). Mô hình dùng số bạn nhập; kiểm lại nếu nhập nhầm.
+    [dn từ chối] Chưa định giá được: đoạn đường này chưa có trong dữ liệu của mô hình. Hãy chọn một đường trong danh sách.
+    [hcm nhiều cảnh báo] Mặt tiền 45 m ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 2,7–27 m); giá đoán kém tin cậy hơn.
+    [hcm nhiều cảnh báo] Diện tích 5.000 m² ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 15–948,3 m²); giá đoán kém tin cậy hơn.
+    [hcm nhiều cảnh báo] Mô tả trống hoặc quá ngắn. Mô hình đọc nhiều thông tin từ mô tả, nên giá đoán có thể kém chính xác; hãy dán đầy đủ mô tả của tin.
+    [hcm nhiều cảnh báo] Tin có dấu hiệu là căn hộ chung cư: mô hình này không dành cho chung cư.
+    [hcm nhiều cảnh báo] Tin có dấu hiệu là tin cho thuê: mô hình đoán giá bán, không phải giá thuê.
+    [hcm khác mô tả] Mặt tiền bạn nhập (8 m) khác số trong mô tả (5 m). Mô hình dùng số bạn nhập; kiểm lại nếu nhập nhầm.
+    [hcm từ chối] Chưa định giá được: đoạn đường này chưa có trong dữ liệu của mô hình. Hãy chọn một đường trong danh sách.
+    [hcm phường] Chưa có bản đồ phường của thành phố này; hiện bảng xếp hạng.
+    [hn tin mẫu] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn tin mẫu] Giá đoán rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn tin mẫu] Chưa đủ tin ở khu vực này (kể cả khi gộp theo quận/huyện) để so sánh.
+    [hn có giá rao] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn có giá rao] Giá đoán rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn có giá rao] Chưa đủ tin ở khu vực này (kể cả khi gộp theo quận/huyện) để so sánh.
+    [hn nhiều cảnh báo] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn nhiều cảnh báo] Mặt tiền 45 m ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 3–21 m); giá đoán kém tin cậy hơn.
+    [hn nhiều cảnh báo] Diện tích 5.000 m² ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 18,1–415 m²); giá đoán kém tin cậy hơn.
+    [hn nhiều cảnh báo] Mô tả trống hoặc quá ngắn. Mô hình đọc nhiều thông tin từ mô tả, nên giá đoán có thể kém chính xác; hãy dán đầy đủ mô tả của tin.
+    [hn nhiều cảnh báo] Tin có dấu hiệu là căn hộ chung cư: mô hình này không dành cho chung cư.
+    [hn nhiều cảnh báo] Tin có dấu hiệu là tin cho thuê: mô hình đoán giá bán, không phải giá thuê.
+    [hn nhiều cảnh báo] Giá đoán rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn nhiều cảnh báo] Chưa đủ tin ở khu vực này (kể cả khi gộp theo quận/huyện) để so sánh.
+    [hn khác mô tả] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn khác mô tả] Giá đoán rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn khác mô tả] Mặt tiền bạn nhập (8 m) khác số trong mô tả (5 m). Mô hình dùng số bạn nhập; kiểm lại nếu nhập nhầm.
+    [hn khác mô tả] Chưa đủ tin ở khu vực này (kể cả khi gộp theo quận/huyện) để so sánh.
+    [hn từ chối] Chưa định giá được: đoạn đường này chưa có trong dữ liệu của mô hình. Hãy chọn một đường trong danh sách.
+    [hn phường] Chưa có bản đồ phường của thành phố này; hiện bảng xếp hạng.
+    [tra tin] Kiểm khớp: Dự đoán của app khớp mô hình đã chấm trên toàn bộ tập kiểm tra cuối.
+Kết quả: 34/34 mục đạt
+
+===== 2026-12-01 16:12:15 | kiểm sau khi sửa câu chữ giao diện (điểm 410) =====
+Nạp poc/data: md5 file, md5 đoạn mã lấy nguyên văn, phiên bản sklearn/lightgbm đều khớp MANIFEST_POC.csv
+    K0a nhóm cột 'Diện tích': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Loại hình': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Mặt tiền, hình dáng lô': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Đường trước nhà, kiệt/hẻm': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Số tầng, phòng, hiện trạng nhà': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Pháp lý': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Kinh doanh, cho thuê': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Cảnh quan, khu đô thị': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Tình trạng bán (gấp, chính chủ)': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Hướng nhà': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Thời gian đăng': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: tọa độ': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: tiện ích và môi trường xung quanh': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: mức giá khu vực': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Nội dung mô tả (văn bản)': lệch lớn nhất 0.000e+00
+  [ĐẠT] K0a | dự đoán một tin (vector đã lưu) | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt
+  [ĐẠT] hcm K0a (50 tin) | dự đoán một tin (vector câu đã lưu) | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt; từ chối 0
+  [ĐẠT] hn K0a (50 tin) | dự đoán một tin | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt; từ chối 0
+  [ĐẠT] tin mẫu dn | số trên màn Định giá = số kỳ vọng của checklist | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 70,1 triệu đồng/m² | 7,01 tỷ đồng | 48,2 – 104,8 triệu
+  [ĐẠT] quét chữ | dn màn Định giá (tin mẫu) | n 86 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 44 câu/nhãn, 42 ô bảng
+  [KHÔNG ĐẠT] tin mẫu dn | có khối So với khu vực: khoảng giá, hoặc câu chưa đủ tin (điểm 423) | n 1 | lệch lớn nhất 1.000e+00 | ngưỡng có | chưa đủ tin
+  [ĐẠT] tin mẫu dn | nhập giá rao: số dự đoán không đổi, có câu so giá rao khi có khoảng giá (điểm 423) | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 70,1 triệu đồng/m² | 7,01 tỷ đồng | 48,2 – 104,8 triệu
+  [ĐẠT] quét chữ | dn màn Định giá (tin mẫu, có giá rao) | n 87 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 45 câu/nhãn, 42 ô bảng
+  [KHÔNG ĐẠT] khu vực đủ tin dn | có khoảng giá và câu so giá rao (điểm 424) | n 1 | lệch lớn nhất 1.000e+00 | ngưỡng có | quận Thanh Khê
+  [ĐẠT] quét chữ | dn màn Định giá (khu vực đủ tin, có giá rao) | n 86 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 44 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | dn màn Định giá (nhiều cảnh báo) | n 92 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 50 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | dn màn Định giá (mặt tiền khác mô tả) | n 88 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 46 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | dn màn Định giá (Đường khác) | n 18 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 18 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | dn màn Độ tin cậy theo phường | n 350 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 14 câu/nhãn, 336 ô bảng
+  [ĐẠT] tin mẫu hcm | số trên màn Định giá = số kỳ vọng của checklist | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 168,3 triệu đồng/m² | 16,83 tỷ đồng | 106,4 – 264,7 triệu
+  [ĐẠT] quét chữ | hcm màn Định giá (tin mẫu) | n 85 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 43 câu/nhãn, 42 ô bảng
+  [KHÔNG ĐẠT] tin mẫu hcm | có khối So với khu vực: khoảng giá, hoặc câu chưa đủ tin (điểm 423) | n 1 | lệch lớn nhất 1.000e+00 | ngưỡng có | chưa đủ tin
+  [ĐẠT] tin mẫu hcm | nhập giá rao: số dự đoán không đổi, có câu so giá rao khi có khoảng giá (điểm 423) | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 168,3 triệu đồng/m² | 16,83 tỷ đồng | 106,4 – 264,7 triệu
+  [ĐẠT] quét chữ | hcm màn Định giá (tin mẫu, có giá rao) | n 86 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 44 câu/nhãn, 42 ô bảng
+  [KHÔNG ĐẠT] khu vực đủ tin hcm | có khoảng giá và câu so giá rao (điểm 424) | n 1 | lệch lớn nhất 1.000e+00 | ngưỡng có | quận Tân Phú
+  [ĐẠT] quét chữ | hcm màn Định giá (khu vực đủ tin, có giá rao) | n 87 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 45 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hcm màn Định giá (nhiều cảnh báo) | n 91 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 49 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hcm màn Định giá (mặt tiền khác mô tả) | n 87 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 45 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hcm màn Định giá (Đường khác) | n 18 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 18 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | hcm màn Độ tin cậy theo phường | n 1,903 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 13 câu/nhãn, 1890 ô bảng
+  [ĐẠT] tin mẫu hn | số trên màn Định giá = số kỳ vọng của checklist | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 32,0 triệu đồng/m² | 3,20 tỷ đồng | 21,1 – 49,0 triệu
+  [ĐẠT] quét chữ | hn màn Định giá (tin mẫu) | n 81 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 39 câu/nhãn, 42 ô bảng
+  [ĐẠT] tin mẫu hn | có khối So với khu vực: khoảng giá, hoặc câu chưa đủ tin (điểm 423) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng có | chưa đủ tin
+  [ĐẠT] tin mẫu hn | nhập giá rao: số dự đoán không đổi, có câu so giá rao khi có khoảng giá (điểm 423) | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 32,0 triệu đồng/m² | 3,20 tỷ đồng | 21,1 – 49,0 triệu
+  [ĐẠT] quét chữ | hn màn Định giá (tin mẫu, có giá rao) | n 81 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 39 câu/nhãn, 42 ô bảng
+  [KHÔNG ĐẠT] khu vực đủ tin hn | có khoảng giá và câu so giá rao (điểm 424) | n 1 | lệch lớn nhất 1.000e+00 | ngưỡng có | quận Cầu Giấy
+  [ĐẠT] quét chữ | hn màn Định giá (khu vực đủ tin, có giá rao) | n 86 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 44 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hn màn Định giá (nhiều cảnh báo) | n 86 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 44 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hn màn Định giá (mặt tiền khác mô tả) | n 82 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 40 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hn màn Định giá (Đường khác) | n 18 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 18 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | hn màn Độ tin cậy theo phường | n 2,813 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 13 câu/nhãn, 2800 ô bảng
+  [ĐẠT] quét chữ | màn Tra tin tập kiểm tra cuối | n 41 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 41 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | màn Giới hạn | n 8 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 8 câu/nhãn, 0 ô bảng
+  Câu cảnh báo/từ chối/thông tin đã thấy (để đối chiếu):
+    [dn tin mẫu] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá ước tính thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn có giá rao] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá ước tính thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn nhiều cảnh báo] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá ước tính thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn nhiều cảnh báo] Mặt tiền 45 m ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 3–24 m); giá ước tính kém tin cậy hơn.
+    [dn nhiều cảnh báo] Diện tích 5.000 m² ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 31–602,7 m²); giá ước tính kém tin cậy hơn.
+    [dn nhiều cảnh báo] Mô tả trống hoặc quá ngắn. Mô hình đọc nhiều thông tin từ mô tả, nên giá ước tính có thể kém chính xác; hãy dán đầy đủ mô tả của tin.
+    [dn nhiều cảnh báo] Tin có dấu hiệu là căn hộ chung cư: mô hình này không dành cho chung cư.
+    [dn nhiều cảnh báo] Tin có dấu hiệu là tin cho thuê: mô hình đoán giá bán, không phải giá thuê.
+    [dn khác mô tả] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá ước tính thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn khác mô tả] Mặt tiền bạn nhập (8 m) khác số trong mô tả (5 m). Mô hình dùng số bạn nhập; kiểm lại nếu nhập nhầm.
+    [dn từ chối] Chưa định giá được: đoạn đường này chưa có trong dữ liệu của mô hình. Hãy chọn một đường trong danh sách.
+    [hcm khu vực đủ tin] Đoạn đường này chưa có tin nào trong dữ liệu mô hình đã học; mức giá khu vực lấy theo cả phường.
+    [hcm nhiều cảnh báo] Mặt tiền 45 m ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 2,7–27 m); giá ước tính kém tin cậy hơn.
+    [hcm nhiều cảnh báo] Diện tích 5.000 m² ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 15–948,3 m²); giá ước tính kém tin cậy hơn.
+    [hcm nhiều cảnh báo] Mô tả trống hoặc quá ngắn. Mô hình đọc nhiều thông tin từ mô tả, nên giá ước tính có thể kém chính xác; hãy dán đầy đủ mô tả của tin.
+    [hcm nhiều cảnh báo] Tin có dấu hiệu là căn hộ chung cư: mô hình này không dành cho chung cư.
+    [hcm nhiều cảnh báo] Tin có dấu hiệu là tin cho thuê: mô hình đoán giá bán, không phải giá thuê.
+    [hcm khác mô tả] Mặt tiền bạn nhập (8 m) khác số trong mô tả (5 m). Mô hình dùng số bạn nhập; kiểm lại nếu nhập nhầm.
+    [hcm từ chối] Chưa định giá được: đoạn đường này chưa có trong dữ liệu của mô hình. Hãy chọn một đường trong danh sách.
+    [hcm phường] Chưa có bản đồ phường của thành phố này; hiện bảng xếp hạng.
+    [hn tin mẫu] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn tin mẫu] Giá ước tính rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn tin mẫu] Chưa đủ tin ở khu vực này (kể cả khi gộp theo quận/huyện) để so sánh.
+    [hn có giá rao] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn có giá rao] Giá ước tính rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn có giá rao] Chưa đủ tin ở khu vực này (kể cả khi gộp theo quận/huyện) để so sánh.
+    [hn nhiều cảnh báo] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn nhiều cảnh báo] Mặt tiền 45 m ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 3–21 m); giá ước tính kém tin cậy hơn.
+    [hn nhiều cảnh báo] Diện tích 5.000 m² ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 18,1–415 m²); giá ước tính kém tin cậy hơn.
+    [hn nhiều cảnh báo] Mô tả trống hoặc quá ngắn. Mô hình đọc nhiều thông tin từ mô tả, nên giá ước tính có thể kém chính xác; hãy dán đầy đủ mô tả của tin.
+    [hn nhiều cảnh báo] Tin có dấu hiệu là căn hộ chung cư: mô hình này không dành cho chung cư.
+    [hn nhiều cảnh báo] Tin có dấu hiệu là tin cho thuê: mô hình đoán giá bán, không phải giá thuê.
+    [hn nhiều cảnh báo] Giá ước tính rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn nhiều cảnh báo] Chưa đủ tin ở khu vực này (kể cả khi gộp theo quận/huyện) để so sánh.
+    [hn khác mô tả] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn khác mô tả] Giá ước tính rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn khác mô tả] Mặt tiền bạn nhập (8 m) khác số trong mô tả (5 m). Mô hình dùng số bạn nhập; kiểm lại nếu nhập nhầm.
+    [hn khác mô tả] Chưa đủ tin ở khu vực này (kể cả khi gộp theo quận/huyện) để so sánh.
+    [hn từ chối] Chưa định giá được: đoạn đường này chưa có trong dữ liệu của mô hình. Hãy chọn một đường trong danh sách.
+    [hn phường] Chưa có bản đồ phường của thành phố này; hiện bảng xếp hạng.
+    [tra tin] Kiểm khớp: Dự đoán của app khớp mô hình đã chấm trên toàn bộ tập kiểm tra cuối.
+Kết quả: 33/38 mục đạt
+
+===== 2026-12-01 16:13:43 | kiểm sau khi sửa câu chữ giao diện (điểm 410) =====
+Nạp poc/data: md5 file, md5 đoạn mã lấy nguyên văn, phiên bản sklearn/lightgbm đều khớp MANIFEST_POC.csv
+    K0a nhóm cột 'Diện tích': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Loại hình': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Mặt tiền, hình dáng lô': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Đường trước nhà, kiệt/hẻm': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Số tầng, phòng, hiện trạng nhà': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Pháp lý': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Kinh doanh, cho thuê': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Cảnh quan, khu đô thị': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Tình trạng bán (gấp, chính chủ)': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Hướng nhà': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Thời gian đăng': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: tọa độ': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: tiện ích và môi trường xung quanh': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: mức giá khu vực': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Nội dung mô tả (văn bản)': lệch lớn nhất 0.000e+00
+  [ĐẠT] K0a | dự đoán một tin (vector đã lưu) | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt
+  [ĐẠT] hcm K0a (50 tin) | dự đoán một tin (vector câu đã lưu) | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt; từ chối 0
+  [ĐẠT] hn K0a (50 tin) | dự đoán một tin | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt; từ chối 0
+  [ĐẠT] tin mẫu dn | số trên màn Định giá = số kỳ vọng của checklist | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 70,1 triệu đồng/m² | 7,01 tỷ đồng | 48,2 – 104,8 triệu
+  [ĐẠT] quét chữ | dn màn Định giá (tin mẫu) | n 86 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 44 câu/nhãn, 42 ô bảng
+  [ĐẠT] tin mẫu dn | có khối So với khu vực: khoảng giá, hoặc câu chưa đủ tin (điểm 423) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng có | khoảng giá
+  [ĐẠT] tin mẫu dn | nhập giá rao: số dự đoán không đổi, có câu so giá rao khi có khoảng giá (điểm 423) | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 70,1 triệu đồng/m² | 7,01 tỷ đồng | 48,2 – 104,8 triệu
+  [ĐẠT] quét chữ | dn màn Định giá (tin mẫu, có giá rao) | n 87 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 45 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | dn màn Định giá (nhiều cảnh báo) | n 92 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 50 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | dn màn Định giá (mặt tiền khác mô tả) | n 88 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 46 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | dn màn Định giá (Đường khác) | n 18 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 18 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | dn màn Độ tin cậy theo phường | n 350 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 14 câu/nhãn, 336 ô bảng
+  [ĐẠT] tin mẫu hcm | số trên màn Định giá = số kỳ vọng của checklist | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 168,3 triệu đồng/m² | 16,83 tỷ đồng | 106,4 – 264,7 triệu
+  [ĐẠT] quét chữ | hcm màn Định giá (tin mẫu) | n 85 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 43 câu/nhãn, 42 ô bảng
+  [ĐẠT] tin mẫu hcm | có khối So với khu vực: khoảng giá, hoặc câu chưa đủ tin (điểm 423) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng có | khoảng giá
+  [ĐẠT] tin mẫu hcm | nhập giá rao: số dự đoán không đổi, có câu so giá rao khi có khoảng giá (điểm 423) | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 168,3 triệu đồng/m² | 16,83 tỷ đồng | 106,4 – 264,7 triệu
+  [ĐẠT] quét chữ | hcm màn Định giá (tin mẫu, có giá rao) | n 86 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 44 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hcm màn Định giá (nhiều cảnh báo) | n 91 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 49 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hcm màn Định giá (mặt tiền khác mô tả) | n 87 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 45 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hcm màn Định giá (Đường khác) | n 18 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 18 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | hcm màn Độ tin cậy theo phường | n 1,903 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 13 câu/nhãn, 1890 ô bảng
+  [ĐẠT] tin mẫu hn | số trên màn Định giá = số kỳ vọng của checklist | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 32,0 triệu đồng/m² | 3,20 tỷ đồng | 21,1 – 49,0 triệu
+  [ĐẠT] quét chữ | hn màn Định giá (tin mẫu) | n 81 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 39 câu/nhãn, 42 ô bảng
+  [ĐẠT] tin mẫu hn | có khối So với khu vực: khoảng giá, hoặc câu chưa đủ tin (điểm 423) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng có | chưa đủ tin
+  [ĐẠT] tin mẫu hn | nhập giá rao: số dự đoán không đổi, có câu so giá rao khi có khoảng giá (điểm 423) | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 32,0 triệu đồng/m² | 3,20 tỷ đồng | 21,1 – 49,0 triệu
+  [ĐẠT] quét chữ | hn màn Định giá (tin mẫu, có giá rao) | n 81 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 39 câu/nhãn, 42 ô bảng
+  [ĐẠT] khu vực đủ tin hn | có khoảng giá và câu so giá rao (điểm 424) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng có | quận Cầu Giấy
+  [ĐẠT] quét chữ | hn màn Định giá (khu vực đủ tin, có giá rao) | n 86 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 44 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hn màn Định giá (nhiều cảnh báo) | n 86 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 44 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hn màn Định giá (mặt tiền khác mô tả) | n 82 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 40 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hn màn Định giá (Đường khác) | n 18 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 18 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | hn màn Độ tin cậy theo phường | n 2,813 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 13 câu/nhãn, 2800 ô bảng
+  [ĐẠT] quét chữ | màn Tra tin tập kiểm tra cuối | n 41 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 41 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | màn Giới hạn | n 8 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 8 câu/nhãn, 0 ô bảng
+  Câu cảnh báo/từ chối/thông tin đã thấy (để đối chiếu):
+    [dn tin mẫu] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá ước tính thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn có giá rao] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá ước tính thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn nhiều cảnh báo] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá ước tính thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn nhiều cảnh báo] Mặt tiền 45 m ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 3–24 m); giá ước tính kém tin cậy hơn.
+    [dn nhiều cảnh báo] Diện tích 5.000 m² ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 31–602,7 m²); giá ước tính kém tin cậy hơn.
+    [dn nhiều cảnh báo] Mô tả trống hoặc quá ngắn. Mô hình đọc nhiều thông tin từ mô tả, nên giá ước tính có thể kém chính xác; hãy dán đầy đủ mô tả của tin.
+    [dn nhiều cảnh báo] Tin có dấu hiệu là căn hộ chung cư: mô hình này không dành cho chung cư.
+    [dn nhiều cảnh báo] Tin có dấu hiệu là tin cho thuê: mô hình đoán giá bán, không phải giá thuê.
+    [dn khác mô tả] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá ước tính thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn khác mô tả] Mặt tiền bạn nhập (8 m) khác số trong mô tả (5 m). Mô hình dùng số bạn nhập; kiểm lại nếu nhập nhầm.
+    [dn từ chối] Chưa định giá được: đoạn đường này chưa có trong dữ liệu của mô hình. Hãy chọn một đường trong danh sách.
+    [hcm nhiều cảnh báo] Mặt tiền 45 m ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 2,7–27 m); giá ước tính kém tin cậy hơn.
+    [hcm nhiều cảnh báo] Diện tích 5.000 m² ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 15–948,3 m²); giá ước tính kém tin cậy hơn.
+    [hcm nhiều cảnh báo] Mô tả trống hoặc quá ngắn. Mô hình đọc nhiều thông tin từ mô tả, nên giá ước tính có thể kém chính xác; hãy dán đầy đủ mô tả của tin.
+    [hcm nhiều cảnh báo] Tin có dấu hiệu là căn hộ chung cư: mô hình này không dành cho chung cư.
+    [hcm nhiều cảnh báo] Tin có dấu hiệu là tin cho thuê: mô hình đoán giá bán, không phải giá thuê.
+    [hcm khác mô tả] Mặt tiền bạn nhập (8 m) khác số trong mô tả (5 m). Mô hình dùng số bạn nhập; kiểm lại nếu nhập nhầm.
+    [hcm từ chối] Chưa định giá được: đoạn đường này chưa có trong dữ liệu của mô hình. Hãy chọn một đường trong danh sách.
+    [hcm phường] Chưa có bản đồ phường của thành phố này; hiện bảng xếp hạng.
+    [hn tin mẫu] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn tin mẫu] Giá ước tính rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn tin mẫu] Chưa đủ tin ở khu vực này (kể cả khi gộp theo quận/huyện) để so sánh.
+    [hn có giá rao] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn có giá rao] Giá ước tính rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn có giá rao] Chưa đủ tin ở khu vực này (kể cả khi gộp theo quận/huyện) để so sánh.
+    [hn nhiều cảnh báo] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn nhiều cảnh báo] Mặt tiền 45 m ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 3–21 m); giá ước tính kém tin cậy hơn.
+    [hn nhiều cảnh báo] Diện tích 5.000 m² ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 18,1–415 m²); giá ước tính kém tin cậy hơn.
+    [hn nhiều cảnh báo] Mô tả trống hoặc quá ngắn. Mô hình đọc nhiều thông tin từ mô tả, nên giá ước tính có thể kém chính xác; hãy dán đầy đủ mô tả của tin.
+    [hn nhiều cảnh báo] Tin có dấu hiệu là căn hộ chung cư: mô hình này không dành cho chung cư.
+    [hn nhiều cảnh báo] Tin có dấu hiệu là tin cho thuê: mô hình đoán giá bán, không phải giá thuê.
+    [hn nhiều cảnh báo] Giá ước tính rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn nhiều cảnh báo] Chưa đủ tin ở khu vực này (kể cả khi gộp theo quận/huyện) để so sánh.
+    [hn khác mô tả] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn khác mô tả] Giá ước tính rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn khác mô tả] Mặt tiền bạn nhập (8 m) khác số trong mô tả (5 m). Mô hình dùng số bạn nhập; kiểm lại nếu nhập nhầm.
+    [hn khác mô tả] Chưa đủ tin ở khu vực này (kể cả khi gộp theo quận/huyện) để so sánh.
+    [hn từ chối] Chưa định giá được: đoạn đường này chưa có trong dữ liệu của mô hình. Hãy chọn một đường trong danh sách.
+    [hn phường] Chưa có bản đồ phường của thành phố này; hiện bảng xếp hạng.
+    [tra tin] Kiểm khớp: Dự đoán của app khớp mô hình đã chấm trên toàn bộ tập kiểm tra cuối.
+Kết quả: 34/34 mục đạt
+
+===== 2026-12-02 15:19:59 | kiểm sau khi sửa câu chữ giao diện (điểm 410) =====
+Nạp poc/data: md5 file, md5 đoạn mã lấy nguyên văn, phiên bản sklearn/lightgbm đều khớp MANIFEST_POC.csv
+    K0a nhóm cột 'Diện tích': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Loại hình': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Mặt tiền, hình dáng lô': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Đường trước nhà, kiệt/hẻm': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Số tầng, phòng, hiện trạng nhà': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Pháp lý': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Kinh doanh, cho thuê': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Cảnh quan, khu đô thị': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Tình trạng bán (gấp, chính chủ)': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Hướng nhà': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Thời gian đăng': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: tọa độ': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: tiện ích và môi trường xung quanh': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Vị trí: mức giá khu vực': lệch lớn nhất 0.000e+00
+    K0a nhóm cột 'Nội dung mô tả (văn bản)': lệch lớn nhất 0.000e+00
+  [ĐẠT] K0a | dự đoán một tin (vector đã lưu) | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt
+  [ĐẠT] hcm K0a (50 tin) | dự đoán một tin (vector câu đã lưu) | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt; từ chối 0
+  [ĐẠT] hn K0a (50 tin) | dự đoán một tin | n 50 | lệch lớn nhất 0.000e+00 | ngưỡng ≤ 1e-6 mọi tin | 50/50 tin đạt; từ chối 0
+  [ĐẠT] tin mẫu dn | số trên màn Định giá = số kỳ vọng của checklist | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 70,1 triệu đồng/m² | 7,01 tỷ đồng | 48,2 – 104,8 triệu
+  [ĐẠT] quét chữ | dn màn Định giá (tin mẫu) | n 86 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 44 câu/nhãn, 42 ô bảng
+  [ĐẠT] tin mẫu dn | có khối So với khu vực: khoảng giá, hoặc câu chưa đủ tin (điểm 423) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng có | khoảng giá
+  [ĐẠT] tin mẫu dn | nhập giá rao: số dự đoán không đổi, có câu so giá rao khi có khoảng giá (điểm 423) | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 70,1 triệu đồng/m² | 7,01 tỷ đồng | 48,2 – 104,8 triệu
+  [ĐẠT] quét chữ | dn màn Định giá (tin mẫu, có giá rao) | n 87 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 45 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | dn màn Định giá (nhiều cảnh báo) | n 92 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 50 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | dn màn Định giá (mặt tiền khác mô tả) | n 88 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 46 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | dn màn Định giá (Đường khác) | n 18 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 18 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | dn màn Độ tin cậy theo phường | n 350 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 14 câu/nhãn, 336 ô bảng
+  [ĐẠT] tin mẫu hcm | số trên màn Định giá = số kỳ vọng của checklist | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 168,3 triệu đồng/m² | 16,83 tỷ đồng | 106,4 – 264,7 triệu
+  [ĐẠT] quét chữ | hcm màn Định giá (tin mẫu) | n 85 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 43 câu/nhãn, 42 ô bảng
+  [ĐẠT] tin mẫu hcm | có khối So với khu vực: khoảng giá, hoặc câu chưa đủ tin (điểm 423) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng có | khoảng giá
+  [ĐẠT] tin mẫu hcm | nhập giá rao: số dự đoán không đổi, có câu so giá rao khi có khoảng giá (điểm 423) | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 168,3 triệu đồng/m² | 16,83 tỷ đồng | 106,4 – 264,7 triệu
+  [ĐẠT] quét chữ | hcm màn Định giá (tin mẫu, có giá rao) | n 86 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 44 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hcm màn Định giá (nhiều cảnh báo) | n 91 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 49 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hcm màn Định giá (mặt tiền khác mô tả) | n 87 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 45 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hcm màn Định giá (Đường khác) | n 18 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 18 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | hcm màn Độ tin cậy theo phường | n 1,903 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 13 câu/nhãn, 1890 ô bảng
+  [ĐẠT] tin mẫu hn | số trên màn Định giá = số kỳ vọng của checklist | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 32,0 triệu đồng/m² | 3,20 tỷ đồng | 21,1 – 49,0 triệu
+  [ĐẠT] quét chữ | hn màn Định giá (tin mẫu) | n 81 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 39 câu/nhãn, 42 ô bảng
+  [ĐẠT] tin mẫu hn | có khối So với khu vực: khoảng giá, hoặc câu chưa đủ tin (điểm 423) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng có | chưa đủ tin
+  [ĐẠT] tin mẫu hn | nhập giá rao: số dự đoán không đổi, có câu so giá rao khi có khoảng giá (điểm 423) | n 3 | lệch lớn nhất 0.000e+00 | ngưỡng khớp | 32,0 triệu đồng/m² | 3,20 tỷ đồng | 21,1 – 49,0 triệu
+  [ĐẠT] quét chữ | hn màn Định giá (tin mẫu, có giá rao) | n 81 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 39 câu/nhãn, 42 ô bảng
+  [ĐẠT] khu vực đủ tin hn | có khoảng giá và câu so giá rao (điểm 424) | n 1 | lệch lớn nhất 0.000e+00 | ngưỡng có | quận Cầu Giấy
+  [ĐẠT] quét chữ | hn màn Định giá (khu vực đủ tin, có giá rao) | n 86 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 44 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hn màn Định giá (nhiều cảnh báo) | n 86 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 44 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hn màn Định giá (mặt tiền khác mô tả) | n 82 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 40 câu/nhãn, 42 ô bảng
+  [ĐẠT] quét chữ | hn màn Định giá (Đường khác) | n 18 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 18 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | hn màn Độ tin cậy theo phường | n 2,813 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 13 câu/nhãn, 2800 ô bảng
+  [ĐẠT] quét chữ | màn Tra tin tập kiểm tra cuối | n 41 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 41 câu/nhãn, 0 ô bảng
+  [ĐẠT] quét chữ | màn Giới hạn | n 8 | lệch lớn nhất 0.000e+00 | ngưỡng 0 chữ cấm, 0 số dấu chấm, 0 lỗi | 8 câu/nhãn, 0 ô bảng
+  Câu cảnh báo/từ chối/thông tin đã thấy (để đối chiếu):
+    [dn tin mẫu] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá ước tính thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn có giá rao] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá ước tính thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn nhiều cảnh báo] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá ước tính thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn nhiều cảnh báo] Mặt tiền 45 m ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 3–24 m); giá ước tính kém tin cậy hơn.
+    [dn nhiều cảnh báo] Diện tích 5.000 m² ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 31–602,7 m²); giá ước tính kém tin cậy hơn.
+    [dn nhiều cảnh báo] Mô tả trống hoặc quá ngắn. Mô hình đọc nhiều thông tin từ mô tả, nên giá ước tính có thể kém chính xác; hãy dán đầy đủ mô tả của tin.
+    [dn nhiều cảnh báo] Tin có dấu hiệu là căn hộ chung cư: mô hình này không dành cho chung cư.
+    [dn nhiều cảnh báo] Tin có dấu hiệu là tin cho thuê: mô hình đoán giá bán, không phải giá thuê.
+    [dn khác mô tả] Chỉ biết tin nằm ở phường nào, không rõ đoạn đường, nên mô hình dùng vị trí và tiện ích trung bình của cả phường. Với các tin như vậy, giá ước tính thường lệch khoảng 13,7% (so với 10,7% khi biết đoạn đường).
+    [dn khác mô tả] Mặt tiền bạn nhập (8 m) khác số trong mô tả (5 m). Mô hình dùng số bạn nhập; kiểm lại nếu nhập nhầm.
+    [dn từ chối] Chưa định giá được: đoạn đường này chưa có trong dữ liệu của mô hình. Hãy chọn một đường trong danh sách.
+    [hcm nhiều cảnh báo] Mặt tiền 45 m ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 2,7–27 m); giá ước tính kém tin cậy hơn.
+    [hcm nhiều cảnh báo] Diện tích 5.000 m² ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 15–948,3 m²); giá ước tính kém tin cậy hơn.
+    [hcm nhiều cảnh báo] Mô tả trống hoặc quá ngắn. Mô hình đọc nhiều thông tin từ mô tả, nên giá ước tính có thể kém chính xác; hãy dán đầy đủ mô tả của tin.
+    [hcm nhiều cảnh báo] Tin có dấu hiệu là căn hộ chung cư: mô hình này không dành cho chung cư.
+    [hcm nhiều cảnh báo] Tin có dấu hiệu là tin cho thuê: mô hình đoán giá bán, không phải giá thuê.
+    [hcm khác mô tả] Mặt tiền bạn nhập (8 m) khác số trong mô tả (5 m). Mô hình dùng số bạn nhập; kiểm lại nếu nhập nhầm.
+    [hcm từ chối] Chưa định giá được: đoạn đường này chưa có trong dữ liệu của mô hình. Hãy chọn một đường trong danh sách.
+    [hcm phường] Chưa có bản đồ phường của thành phố này; hiện bảng xếp hạng.
+    [hn tin mẫu] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn tin mẫu] Giá ước tính rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn tin mẫu] Chưa đủ tin ở khu vực này (kể cả khi gộp theo quận/huyện) để so sánh.
+    [hn có giá rao] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn có giá rao] Giá ước tính rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn có giá rao] Chưa đủ tin ở khu vực này (kể cả khi gộp theo quận/huyện) để so sánh.
+    [hn nhiều cảnh báo] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn nhiều cảnh báo] Mặt tiền 45 m ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 3–21 m); giá ước tính kém tin cậy hơn.
+    [hn nhiều cảnh báo] Diện tích 5.000 m² ít gặp với loại hình này (99% tin mô hình đã học nằm trong khoảng 18,1–415 m²); giá ước tính kém tin cậy hơn.
+    [hn nhiều cảnh báo] Mô tả trống hoặc quá ngắn. Mô hình đọc nhiều thông tin từ mô tả, nên giá ước tính có thể kém chính xác; hãy dán đầy đủ mô tả của tin.
+    [hn nhiều cảnh báo] Tin có dấu hiệu là căn hộ chung cư: mô hình này không dành cho chung cư.
+    [hn nhiều cảnh báo] Tin có dấu hiệu là tin cho thuê: mô hình đoán giá bán, không phải giá thuê.
+    [hn nhiều cảnh báo] Giá ước tính rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn nhiều cảnh báo] Chưa đủ tin ở khu vực này (kể cả khi gộp theo quận/huyện) để so sánh.
+    [hn khác mô tả] Chưa đủ tin ở phường này để biết mô hình đoán chính xác đến đâu.
+    [hn khác mô tả] Giá ước tính rất cao hoặc rất thấp so với các tin cùng loại mô hình đã học, nên kém tin cậy hơn.
+    [hn khác mô tả] Mặt tiền bạn nhập (8 m) khác số trong mô tả (5 m). Mô hình dùng số bạn nhập; kiểm lại nếu nhập nhầm.
+    [hn khác mô tả] Chưa đủ tin ở khu vực này (kể cả khi gộp theo quận/huyện) để so sánh.
+    [hn từ chối] Chưa định giá được: đoạn đường này chưa có trong dữ liệu của mô hình. Hãy chọn một đường trong danh sách.
+    [hn phường] Chưa có bản đồ phường của thành phố này; hiện bảng xếp hạng.
+    [tra tin] Kiểm khớp: Dự đoán của app khớp mô hình đã chấm trên toàn bộ tập kiểm tra cuối.
+Kết quả: 34/34 mục đạt

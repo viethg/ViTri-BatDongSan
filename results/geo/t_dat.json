@@ -1,0 +1,29 @@
+{
+ "nhom_dat": [
+  "D"
+ ],
+ "goi_dat": true,
+ "cot": [
+  "TD__n_30",
+  "TD__cv_dt_30",
+  "TD__phu_30",
+  "TD__thuon_tb_30",
+  "TD__entropy_huong_30",
+  "TD__trung_vi_dt_30",
+  "TD__n_60",
+  "TD__cv_dt_60",
+  "TD__phu_60",
+  "TD__thuon_tb_60",
+  "TD__entropy_huong_60",
+  "TD__trung_vi_dt_60",
+  "TD__n_120",
+  "TD__cv_dt_120",
+  "TD__phu_120",
+  "TD__thuon_tb_120",
+  "TD__entropy_huong_120",
+  "TD__trung_vi_dt_120"
+ ],
+ "m_holm": 8,
+ "gia_trung_vi_trieu": 3600.0,
+ "luc": "2026-12-07 01:18:41"
+}

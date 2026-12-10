@@ -1,0 +1,483 @@
+% Bản ngắn v6 (dựng bằng lam_viec/tao_ban_ngan_v6.py). Biên dịch: xelatex SLIDE_TONG_KET_ngan_v6.tex (2 lần).
+\documentclass[aspectratio=169]{beamer}
+\input{preamble}
+\ifdefined\GHICHU\setbeameroption{show notes}\fi
+\usepackage{appendixnumberbeamer}
+\usepackage{adjustbox}
+\usepackage{newunicodechar}
+\newunicodechar{≈}{\ensuremath{\approx}}
+\newunicodechar{≤}{\ensuremath{\le}}
+\newunicodechar{≥}{\ensuremath{\ge}}
+\newunicodechar{ρ}{\ensuremath{\rho}}
+
+\graphicspath{{hinh/}{../../../figures/bao_cao_w4/tom_tat_30-11h/}}
+\newcommand{\RR}{R\textsuperscript{2}}
+\newcommand{\DR}{ΔR\textsuperscript{2}}
+\newcommand{\mii}{m\textsuperscript{2}}
+
+% Nút nhảy tới phụ lục (nhãn frame = mã mục) và nút quay lại slide chính
+\newcommand{\nut}[1]{\hyperlink{#1}{\beamerbutton{→\,#1}}}
+\newcommand{\ve}[1]{\hyperlink{#1}{\beamerreturnbutton{#1}}}
+\newcommand{\mucluc}{\hyperlink{PL0}{\beamerbutton{Mục lục phụ lục}}}
+\newcommand{\nutapp}{\hyperlink{F1}{\beamerbutton{→\,F1 App thử nghiệm}}}
+\newcommand{\dongphuluc}{{\small Phụ lục A–F: chi tiết phương pháp, bảng số và các phép kiểm}\\[3mm]}
+% Bản chỉ slide chính (SLIDE_TONG_KET_chinh.tex đặt cờ CHINH): chỉ 17 khung chính, ẩn mọi nút sang phụ lục
+% Dải cuối slide: nguồn (trái) và các nút (phải)
+\newcommand{\chan}[2]{\par\vfill\noindent
+  \begin{minipage}[b]{0.60\textwidth}\raggedright\tiny\color{black!55}Nguồn: #1\end{minipage}\hfill
+  \begin{minipage}[b]{0.39\textwidth}\raggedleft\tiny #2\end{minipage}}
+% Ô số lớn
+\newcommand{\solon}[2]{\begin{minipage}[t]{\linewidth}\centering
+  {\Huge\bfseries\color{structure.fg}#1}\\[1mm]{\footnotesize #2}\end{minipage}}
+\setlength{\tabcolsep}{3pt}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+% Mốc thời gian (dùng trong tikzpicture ở B4)
+\newcommand{\moc}[3]{\fill[structure.fg] (0,#1) circle (0.07);
+  \node[anchor=west,font=\scriptsize\bfseries] at (0.15,#1) {#2};
+  \node[anchor=west,font=\tiny,text width=4.6cm] at (2.05,#1) {#3};}
+
+\title[Vị trí và giá bất động sản]{Phân tích ảnh hưởng của vị trí đến giá bất động sản\\và xây dựng mô hình học máy định giá}
+\subtitle{Phạm vi: nhà đất Đà Nẵng, mở rộng sang TP. HCM, Hà Nội và căn hộ}
+\author{Lê Việt Hoàng}
+\date{}
+
+\renewcommand{\nut}[1]{}
+\graphicspath{{hinh/}{../../../figures/bao_cao_w4/tom_tat_30-11h/}{../../w4/nguon/figs/}}
+\colorlet{cam}{orange!85!black}
+\newcommand{\doc}[1]{\textcolor{cam}{\textbf{#1}}}
+\newcommand{\trong}[1]{\textcolor{red!65!black}{#1}}
+\newcommand{\so}{\textcolor{cam}{\textless số\textgreater}}
+\newcommand{\dv}{\textcolor{green!45!black}{\textless đv\textgreater}}
+\newcommand{\mucpl}[1]{{\footnotesize\bfseries\color{structure.fg}#1}\par\vspace{0.8mm}}
+\usepackage{multicol}\setlength{\columnsep}{7mm}
+\newcommand{\chupl}{\fontsize{6.6}{8}\selectfont}
+\AtBeginSection[]{}
+\newcommand{\sangpl}[2]{\hyperlink{#1}{\beamerbutton{→ #2}}}
+\newcommand{\vechinh}[2]{\hyperlink{#1}{\beamerreturnbutton{#2}}}
+% Thanh tiêu đề: tên phần nhỏ ở trên, tiêu đề slide ở dưới
+\setbeamertemplate{frametitle}{%
+  \nointerlineskip
+  \begin{beamercolorbox}[wd=\paperwidth,sep=0.16cm,leftskip=0.12cm,rightskip=0.12cm]{frametitle}%
+    \ifnum\value{section}>0{\fontsize{6.5}{7}\selectfont\color{white!78!structure.fg}\Roman{section}. \insertsection}\\[-0.2ex]\fi
+    \usebeamerfont{frametitle}\insertframetitle
+  \end{beamercolorbox}}
+\begin{document}
+
+\begin{frame}
+  \titlepage
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}{Nội dung}
+  \vspace{4mm}
+  \tableofcontents
+\end{frame}
+
+% ----------------------------------------------------------------
+\section{Bài toán và dữ liệu}
+\begin{frame}{Bài toán}
+  \centering
+  \begin{tikzpicture}
+    \node[hbox,text width=0.40\textwidth,font=\small] (q1) at (-3.6,2.7) {\textbf{1.} Vị trí ảnh hưởng đến giá ra sao?};
+    \node[hbox,text width=0.40\textwidth,font=\small] (q2) at (3.6,2.7) {\textbf{2.} Ngoài vị trí, thông tin nào trong tin rao giúp định giá chính xác hơn?};
+    \node[box,text width=1.8cm,font=\small] (tin) at (-5.4,-0.2) {Tin rao};
+    \node[box,text width=3.2cm,font=\small] (nha) at (-1.6,1.0) {Đặc điểm BĐS};
+    \node[hbox,text width=3.2cm,font=\small] (vt) at (-1.6,-0.2) {Vị trí cấp đơn vị};
+    \node[box,text width=3.2cm,font=\small] (vb) at (-1.6,-1.4) {Nội dung mô tả};
+    \node[box,text width=2.0cm,font=\small] (m) at (2.3,-0.2) {LightGBM};
+    \node[box,text width=2.6cm,font=\small] (y) at (5.5,-0.2) {ln(giá/\mii) dự đoán};
+    \draw[arr] (tin.east) -- (nha.west); \draw[arr] (tin.east) -- (vt.west); \draw[arr] (tin.east) -- (vb.west);
+    \draw[arr] (nha.east) -- (m.west); \draw[arr] (vt.east) -- (m.west); \draw[arr] (vb.east) -- (m.west);
+    \draw[arr] (m.east) -- (y.west);
+    \node[lbl] at (0,-2.5) {Đơn vị = \textbf{một tên đường trong một phường}};
+  \end{tikzpicture}
+  \chan{T2 mục 3.3, 3.5.3}{}
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}{Dữ liệu}
+  \begin{columns}[c]
+    \column{0.50\textwidth}
+    \footnotesize\textbf{Sáu phần dữ liệu}\\[1.5mm]
+    \footnotesize
+    \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+      \toprule
+      & Xác thực & Tập kiểm & Giá/\mii{} \\
+      Phần & chéo & tra cuối & trung vị \\
+      \midrule
+      Nhà đất Đà Nẵng & 43.187 & 8.324 & 86,0 \\
+      Chung cư Đà Nẵng & 7.848 & 1.585 & 69,2 \\
+      Nhà đất TP. HCM & 256.354 & 50.213 & 127,3 \\
+      Nhà đất Hà Nội & 227.281 & 41.458 & 239,1 \\
+      Căn hộ chủ đầu tư V & 9.549 & 1.865 & 71,7 \\
+      TP. HCM, bộ có tọa độ & 8.553 & 1.920 & 47,5 \\
+      \bottomrule
+    \end{tabular*}\\[0.5mm]
+    {\tiny Số tin; giá/\mii{} trung vị tính trên phần xác thực chéo, triệu đồng.}
+    \column{0.44\textwidth}
+    \footnotesize\textbf{Một tin rao trong dữ liệu}\\[2mm]
+    \fcolorbox{black!35}{black!3}{\parbox{0.95\linewidth}{\scriptsize
+      \textit{Tiêu đề:} Nhà \doc{2 tầng} \doc{kiệt} 18/42 Phan Kế Bính, Thuận Phước, Hải Châu, Đà Nẵng\\[1mm]
+      Loại hình: Nhà · Diện tích: 53,3 \mii\\
+      Giá: 3,93 tỷ đồng (73,7 triệu đồng/\mii)\\
+      Đường Phan Kế Bính, P. Thuận Phước, Q. Hải Châu\\
+      Mặt tiền: 5 m · Phòng ngủ: 3 · WC: 2\\
+      Hướng: Đông · Đăng: 6/2025\\
+      Số tầng: \trong{trống} · Độ rộng đường: \trong{trống}\\[1mm]
+      \textit{Mô tả:} Nhà \doc{2 tầng} \doc{kiệt} 18/42 Phan Kế Bính, Thuận Phước, Hải Châu, Đà Nẵng. Khu an ninh dân trí cao, kiệt thoáng mát. DT: 53.3m2, ngang 4.8m. Công năng: PK, bếp, 3 PN, 2 WC, phòng thờ… Giá: 3 tỷ 930 tr…}}\\[1mm]
+    {\tiny \trong{Đỏ}: cột bị trống. \doc{Cam}: thông tin đọc được từ mô tả (số tầng = 2, trong kiệt).}
+  \end{columns}
+  \chan{T2 Bảng 3, mục 3.3.1; T3 Bảng 4; TT4 Bảng 1; tin rao r5544}{}
+\end{frame}
+
+% ----------------------------------------------------------------
+\section{Phương pháp}
+\begin{frame}{Phương pháp và cách đánh giá}
+  \begin{columns}[T]
+    \column{0.50\textwidth}
+    \centering
+    \begin{tikzpicture}[node distance=2.6mm]
+      \node[sbox,text width=5.0cm] (a) {Lọc dữ liệu, xác định đơn vị (tên đường nằm trong phường) của từng tin};
+      \node[sbox,text width=5.0cm,below=of a] (b) {Mô hình baseline: LightGBM};
+      \node[sbox,text width=5.0cm,below=of b] (c) {Thêm một nhóm đặc trưng, hoặc thay đổi thuật toán, kỹ thuật};
+      \node[sbox,text width=5.0cm,below=of c] (d) {Huấn luyện lại, so sánh với phiên bản trước để cải tiến};
+      \node[hbox,font=\scriptsize,text width=5.0cm,below=of d] (e) {Mô hình cuối};
+      \draw[arr] (a)--(b); \draw[arr] (b)--(c); \draw[arr] (c)--(d); \draw[arr] (d)--(e);
+      \draw[arr] (d.east) -- ++(3mm,0) |- node[pos=0.25,right,font=\tiny,align=left]{lặp\\lại} (c.east);
+    \end{tikzpicture}
+    \column{0.46\textwidth}
+    \footnotesize\textbf{Chia dữ liệu (nhà đất Đà Nẵng)}\\[3mm]
+    \begin{tikzpicture}[f/.style={draw=white,line width=0.8pt,minimum height=0.7cm,minimum width=0.86cm,font=\tiny,align=center,inner sep=0pt}]
+      \foreach \i in {1,2,4,5} \node[f,fill=structure.fg!22] at (0.86*\i-0.86,0) {F\i\\học};
+      \node[f,fill=cam!45] at (0.86*2,0) {F3\\kiểm tra};
+      \node[f,fill=black!25,minimum width=1.3cm] at (4.95,0) {Tập kiểm\\tra cuối};
+      \draw[decorate,decoration={brace,amplitude=3pt}] (-0.43,0.45) -- (3.87,0.45) node[midway,above=2pt,font=\tiny] {Xác thực chéo: 43.187 tin};
+      \draw[decorate,decoration={brace,amplitude=3pt}] (4.3,0.45) -- (5.6,0.45) node[midway,above=2pt,font=\tiny] {8.324 tin};
+    \end{tikzpicture}\\[4mm]
+    \scriptsize
+    \begin{itemize}\setlength{\itemsep}{1.5mm}
+      \item GroupKFold theo đơn vị: tin của cùng một đơn vị nằm chung một fold.
+      \item Chỉ số chính: MdAPE (sai số phần trăm trung vị, tính trên giá gốc) và R².
+    \end{itemize}
+  \end{columns}
+  \chan{TT4 mục 2.1.3; T4 mục 3.2; T2 mục 3.6}{}
+\end{frame}
+
+% ----------------------------------------------------------------
+\section{Ảnh hưởng của vị trí}
+\begin{frame}[label=S4]{Vị trí là yếu tố ảnh hưởng lớn nhất đến giá/\mii}
+  \centering\vspace{-1mm}
+  \includegraphics[width=0.80\textwidth]{n_vi_tri.png}\\[-0.5mm]
+  \raggedright\scriptsize Giá/\mii{} trung vị: 86,0 triệu đồng.
+  \chan{T2 mục 3.3.2; TT4 Bảng 3; tính thêm MdAPE từ dữ liệu và dự đoán out-of-fold đã có (03/12)}{\sangpl{PLA}{Phụ lục A: cách tính}}
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}[label=S5]{Các thông tin vị trí có ích lớn ở nơi ít tin rao}
+  \begin{columns}[T]
+    \column{0.43\textwidth}
+    \vspace{3mm}
+    \scriptsize\setlength{\tabcolsep}{2pt}
+    \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccc@{}}
+      \toprule
+      & & \multicolumn{2}{p{2.7cm}}{\centering Tỉ lệ đóng góp tính bằng Shapley, khi chia fold theo cấp} \\
+      \cmidrule(l){3-4}
+      Nguồn vị trí & R² tăng thêm & đơn vị & phường \\
+      \midrule
+      Mức giá khu vực & +0,342 & 23\% & $-$1\% \\
+      Tọa độ & +0,376 & 25\% & 31\% \\
+      OSM & +0,380 & 27\% & \textbf{43\%} \\
+      Ảnh vệ tinh & +0,371 & 25\% & 27\% \\
+      \midrule
+      Cả bốn nguồn & \textbf{+0,385} & 100\% & 100\% \\
+      \bottomrule
+    \end{tabular*}\\[1mm]
+    \tiny R² tăng thêm so với LightGBM không dùng thông tin vị trí (R² = 0,445).
+    \column{0.55\textwidth}
+    \centering\includegraphics[width=\linewidth]{n_do_thua.png}
+  \end{columns}
+  \chan{TT4 Bảng 3, Bảng 4, mục 2.2.1; T3 Bảng 7–8}{\sangpl{PLB}{Phụ lục B: cách tính Shapley}}
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}[label=S6]{Vị trí cụ thể ảnh hưởng lớn đến giá}
+  \begin{columns}[T]
+    \column{0.47\textwidth}
+    \footnotesize\textbf{Trong kiệt so với mặt tiền (Đà Nẵng)}\\[0.5mm]
+    \centering
+    \begin{tikzpicture}[x=1cm,y=1cm]
+      \useasboundingbox (-0.2,-0.5) rectangle (5.8,1.75);
+      \fill[black!18] (0,0) rectangle (5.6,0.32);
+      \node[font=\tiny,text=black!70] at (2.8,-0.3) {một đơn vị: một tên đường trong một phường};
+      \foreach \x in {0.3,1.1,1.9,3.9,4.7} \node[draw=structure.fg,fill=structure.fg!20,minimum size=0.42cm,inner sep=0pt,font=\tiny] at (\x,0.6) {MT};
+      \fill[black!12] (2.75,0.32) rectangle (3.05,1.8);
+      \foreach \y in {0.75,1.4} \node[draw=cam,fill=cam!25,minimum size=0.42cm,inner sep=0pt,font=\tiny] at (3.45,\y) {K};
+      \draw[<->,thick,black!70] (1.9,0.86) to[bend left=30] node[above,font=\tiny]{so sánh} (3.2,1.4);
+    \end{tikzpicture}\\[1mm]
+    \raggedright\vspace{1mm}
+    \footnotesize
+    \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}p{0.56\linewidth}cc@{}}
+      \toprule
+      & Đất & Nhà \\
+      \midrule
+      Số đơn vị dùng để so & 206 & 238 \\
+      Giá/\mii{} trong kiệt thấp hơn mặt tiền & \textbf{36,9\%} & \textbf{37,3\%} \\
+      \bottomrule
+    \end{tabular*}\\[1mm]
+    \tiny Kiệt/mặt tiền đọc từ mô tả, kiểm tay đúng 72–86\%.
+    \column{0.49\textwidth}
+    \footnotesize\textbf{Bộ tin rao thứ hai (TP. HCM), có tọa độ từng tin}\\[0.5mm]
+    \centering
+    \begin{tikzpicture}[x=1cm,y=1cm]
+      \useasboundingbox (-0.2,-0.5) rectangle (5.8,1.75);
+      \fill[black!18] (0,0) rectangle (5.6,0.32);
+      \node[font=\tiny,text=black!70] at (2.8,-0.3) {một đơn vị: một tên đường trong một phường};
+      \foreach \x in {0.3,1.1,1.9,2.7,3.5,4.3,5.1} {\node[draw=black!50,fill=black!6,minimum size=0.42cm,inner sep=0pt] at (\x,0.6) {}; \fill[red!70!black] (\x,0.6) circle (0.05);}
+      \fill[black] (2.8,0.16) circle (0.09);
+      \node[font=\tiny,anchor=west] at (0.05,1.35) {\textcolor{black}{$\bullet$} tọa độ chung của đơn vị \quad \textcolor{red!70!black}{$\bullet$} tọa độ từng tin};
+    \end{tikzpicture}\\[1mm]
+    \raggedright\vspace{1mm}
+    \footnotesize
+    \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}p{0.62\linewidth}cc@{}}
+      \toprule
+      Mô hình & R² & MdAPE \\
+      \midrule
+      Chỉ biết vị trí ở mức đơn vị & 0,847 & 23,8\% \\
+      Tọa độ đúng của từng tin & 0,865 & 23,2\% \\
+      \textbf{Thêm đặc trưng vị trí chi tiết (gần hẻm, cách đường lớn)} & \textbf{0,879} & \textbf{21,7\%} \\
+      \bottomrule
+    \end{tabular*}\\[1mm]
+    \tiny Mô hình LightGBM riêng của bộ này; ba dòng chỉ khác tọa độ đưa vào. Tập kiểm tra riêng: 1.920 tin.
+  \end{columns}
+  \chan{TT4 Bảng 5, Bảng 7, Bảng 8, mục 2.4.2}{\sangpl{PLC}{Phụ lục C: cách tính}}
+\end{frame}
+
+% ----------------------------------------------------------------
+\section{Mô hình định giá}
+\begin{frame}{Độ chính xác qua các phiên bản mô hình (nhà đất Đà Nẵng)}
+  \vspace{3mm}
+  \centering\footnotesize
+  \renewcommand{\arraystretch}{1.12}
+  \begin{tabular}{@{}llccc@{}}
+    \toprule
+    & Thêm vào & MdAPE & R² & Mức tăng R² \\
+    \midrule
+    v0 & Hồi quy tuyến tính: ln diện tích, loại hình & 41,4\% & 0,052 & \\
+    v1 & LightGBM: các cột của tin rao, tháng đăng, mức giá quận và phường & 20,6\% & 0,726 & +0,674 \\
+    v2 & + thông tin đọc từ mô tả (regex) & 17,2\% & 0,791 & +0,065 \\
+    v3 & + tọa độ đơn vị & 14,9\% & 0,823 & +0,032 \\
+    v4 & + 53 cột OSM & 14,0\% & 0,836 & +0,012 \\
+    \textcolor{black!45}{v5} & \textcolor{black!45}{+ 55 cột ảnh vệ tinh (không giữ)} & \textcolor{black!45}{13,9\%} & \textcolor{black!45}{0,835} & \textcolor{black!45}{$-$0,001} \\
+    v6 & v4 + tinh chỉnh tham số & 13,4\% & 0,841 & +0,005 \\
+    v7 & + vector câu của mô tả (32 chiều) & 13,5\% & 0,847 & +0,006 \\
+    \textbf{v8} & \textbf{+ giá ước tính từ mô tả (Ridge trên TF-IDF)} & \textbf{12,8\%} & \textbf{0,865} & \textbf{+0,018} \\
+    \bottomrule
+  \end{tabular}\\[2mm]
+  \raggedright\scriptsize Giá/\mii{} trung vị trên toàn bộ dữ liệu: 86,0 triệu đồng.
+  \chan{Báo cáo tổng kết Bảng 3; T2 Bảng 11; T4 Bảng 12}{}
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}[label=S8]{Nội dung mô tả tin rao giúp tăng độ chính xác ở cả ba thành phố}
+  \centering\vspace{1mm}
+  \footnotesize
+  \begin{tabular}{@{}lccc@{}}
+    \toprule
+    Mô hình cuối & Đà Nẵng & TP. HCM & Hà Nội \\
+    \midrule
+    MdAPE xác thực chéo & 12,8\% & 15,0\% & 14,8\% \\
+    MdAE tập kiểm tra cuối (triệu đồng/\mii) & 8,9 & 17,5 & 33,4 \\
+    Giá rao trung vị, tập kiểm tra cuối (triệu đồng/\mii) & 84,0 & 129,6 & 250,0 \\
+    Số tin tập kiểm tra cuối & 8.324 & 50.213 & 41.458 \\
+    \bottomrule
+  \end{tabular}\\[2.5mm]
+  \includegraphics[width=0.80\textwidth]{n_ket_qua.png}
+  \chan{T4 Bảng 25, Bảng 27; TT4 Bảng 1, Bảng 10}{\sangpl{PLD}{Phụ lục D: cách dùng mô tả}}
+\end{frame}
+
+% ----------------------------------------------------------------
+\section{Hạn chế}
+\begin{frame}[label=S9]{Thông tin cấp đơn vị chỉ còn tăng R² được khoảng 0,02}
+  \centering
+  \includegraphics[width=0.64\textwidth]{n_tran.png}\\[1mm]
+  {\tiny Mô hình cuối của mỗi thành phố.}
+  \chan{T3 mục 3.4; T4 Bảng 13, Bảng 26}{\sangpl{PLE}{Phụ lục E: cách tính}}
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}{Mô hình dự đoán kém với dự án mới và tin đăng ở các tháng sau}
+  \begin{columns}[T]
+    \column{0.55\textwidth}
+    \footnotesize\textbf{Căn hộ: giá phụ thuộc chủ yếu vào dự án (chung cư Đà Nẵng)}\\[1mm]
+    \centering\includegraphics[width=\linewidth]{n_can_ho.png}\\[1mm]
+    \footnotesize
+    \begin{tabular*}{0.8\linewidth}{@{\extracolsep{\fill}}lcc@{}}
+      \toprule
+      & Dự án đã có tin & Dự án mới \\
+      \midrule
+      R² & 0,683 & 0,198 \\
+      MdAPE & 8,7\% & \textbf{18,6\%} \\
+      \bottomrule
+    \end{tabular*}
+    \column{0.42\textwidth}
+    \footnotesize\textbf{Tin đăng ở các tháng sau: mô hình đoán thấp dần}\\[1mm]
+    \centering\includegraphics[width=\linewidth]{n_thang_sau.png}
+  \end{columns}
+  \chan{T4 mục 6.4, Bảng 13; T4 mục 7.5}{}
+\end{frame}
+
+% ----------------------------------------------------------------
+\section{Kết luận}
+\begin{frame}{Kết luận}
+  \small
+  \begin{enumerate}\setlength{\itemsep}{3mm}
+    \item \textbf{Vị trí là yếu tố ảnh hưởng lớn nhất đến giá/\mii:} thêm thông tin vị trí, MdAPE giảm từ 28,8\% xuống 13,9\%; tọa độ và OSM có ích nhất ở nơi ít tin rao.
+\item \textbf{Thông tin chung của cả đơn vị gần như đã khai thác hết:} tối đa tăng thêm được R² khoảng 0,02. Phần sai số còn lại nằm giữa các BĐS trong cùng đơn vị, cần vị trí cụ thể của từng căn (ví dụ trong kiệt rẻ hơn mặt tiền khoảng 37\%).
+\item \textbf{Ngoài vị trí, nội dung mô tả tin rao giúp tăng độ chính xác} ở cả ba thành phố: trên tập kiểm tra cuối, MdAPE giảm 0,5 điểm ở Đà Nẵng, 1,7 điểm ở TP. HCM và 3,0 điểm ở Hà Nội.
+\item \textbf{Mô hình cuối ở Đà Nẵng} có MdAPE = 11,2\% và MdAE = 8,9 triệu đồng/\mii{} trên tập kiểm tra cuối, với giá rao trung vị 84 triệu đồng/\mii. Ở TP. HCM và Hà Nội, MdAPE khoảng 15\%.
+  \end{enumerate}
+  \vspace{3mm}
+  \textbf{Để cải thiện cần:} dữ liệu của từng BĐS (địa chỉ hoặc tọa độ từng căn), giá giao dịch thật thay cho giá rao, và huấn luyện lại mô hình định kỳ theo thời gian.
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}
+  \centering\vspace{1.6cm}
+  {\huge\bfseries\color{structure.fg} Cảm ơn anh chị đã lắng nghe}
+\end{frame}
+
+% ----------------------------------------------------------------
+\appendix
+\section*{Phụ lục}
+\begin{frame}[label=PLA]{Phụ lục A. MdAPE theo cấp vị trí}
+  \begin{multicols}{2}\chupl
+    \mucpl{Trực giác}
+    Để thấy mỗi cấp vị trí giúp đoán giá đến đâu, thử đoán giá của mỗi tin chỉ bằng giá của các tin khác ở cùng quận, rồi cùng phường, rồi cùng đơn vị, sau khi đã chỉnh theo diện tích và loại hình. Nhóm càng nhỏ thì các tin trong nhóm càng giống nhau, nên cách đoán này càng sát giá thật. Tin đang được đoán không được dùng để đoán chính nó.\\[1.2mm]
+    Biểu đồ LightGBM thì trả lời câu hỏi khác: đơn vị cần đoán chưa có tin nào trong tập huấn luyện, nên mô hình phải dựa vào tọa độ, OSM, ảnh vệ tinh và mức giá khu vực. Vì vậy hai biểu đồ không so trực tiếp với nhau được.
+    \mucpl{Cách tính}
+    \begin{itemize}\setlength{\itemsep}{0.6mm}
+      \item Dữ liệu: 43.187 tin nhà đất Đà Nẵng ở phần xác thực chéo. $y_i$ = ln(giá/\mii) của tin $i$; $x_i$ gồm ln diện tích và loại hình.
+      \item Với mỗi cấp $g$ (quận, phường hoặc đơn vị), hồi quy $y_i = x_i^{\top}\beta + \mu_{g(i)} + \varepsilon_i$. Trong đó $\mu_g$ là mức giá nền riêng của nhóm $g$ (hệ số chặn của nhóm), còn $\beta$ là ảnh hưởng của diện tích và loại hình, chung cho mọi nhóm.
+      \item Dự đoán cho tin $i$ dùng các tin khác cùng nhóm, bỏ chính tin $i$:
+        \[ \hat y_i = x_i^{\top}\hat\beta + \frac{1}{n_{g(i)}-1}\sum_{k \in g(i),\, k\neq i} \big(y_k - x_k^{\top}\hat\beta\big). \]
+        Nhóm chỉ có 1 tin (815 đơn vị) thì dùng dự đoán của cấp lớn hơn.
+      \item LightGBM: dự đoán out-of-fold đã lưu của mô hình không dùng vị trí (L0) và mô hình dùng mọi thông tin vị trí (v5), GroupKFold theo đơn vị.
+      \item MdAPE là trung vị của $|\text{giá dự đoán} - \text{giá rao}|\,/\,\text{giá rao} = |e^{\hat y_i - y_i} - 1|$. R² trên slide tính từ cùng các dự đoán này.
+    \end{itemize}
+  \end{multicols}
+  \chan{lam\_viec/tinh\_mdape\_vi\_tri.py (03/12, phân tích làm sau, không huấn luyện lại mô hình)}{\vechinh{S4}{Về slide}}
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}[label=PLB]{Phụ lục B. Cách tính tỉ lệ đóng góp bằng Shapley}
+  \begin{columns}[T]
+    \column{0.50\textwidth}
+    \chupl
+    \mucpl{Trực giác}
+    Giống việc chia công cho nhiều người cùng làm một việc: người vào trước làm phần lớn việc, người vào sau còn rất ít việc để làm. Bốn nguồn vị trí cũng vậy, vì chúng trùng thông tin nhau: nguồn nào được thêm vào mô hình trước sẽ làm R² tăng nhiều, nguồn thêm sau gần như không làm R² tăng thêm. Để chia công bằng, lấy trung bình phần đóng góp của mỗi nguồn qua mọi thứ tự thêm vào.\\[1.2mm]
+    \mucpl{Cách tính}
+    \begin{itemize}\setlength{\itemsep}{0.6mm}
+      \item $v(S)$: mức tăng R² so với LightGBM không dùng vị trí, khi mô hình dùng tập nguồn $S$.
+      \item Với một thứ tự thêm bốn nguồn, phần đóng góp của nguồn $k$ là $v(\text{các nguồn đứng trước } k \text{ cùng } k) - v(\text{các nguồn đứng trước } k)$.
+      \item Giá trị Shapley $\varphi_k$ là trung bình phần đóng góp đó qua $4! = 24$ thứ tự. Tổng $\varphi$ của bốn nguồn bằng đúng mức tăng khi dùng cả bốn (+0,385).
+      \item Tỉ lệ đóng góp của nguồn $k$ = $\varphi_k$ / 0,385.
+    \end{itemize}
+    \column{0.46\textwidth}
+    \begin{block}{Ví dụ với hai nguồn}
+      \scriptsize Chỉ thêm mức giá khu vực: R² tăng +0,342. Chỉ thêm tọa độ: R² tăng +0,376. Thêm cả hai: R² tăng +0,375.\\[2mm]
+      \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcc@{}}
+        Thứ tự thêm vào mô hình & Mức giá & Tọa độ \\
+        \midrule
+        Mức giá trước, tọa độ sau & +0,342 & +0,033 \\
+        Tọa độ trước, mức giá sau & $-$0,001 & +0,376 \\
+        \midrule
+        \textbf{Trung bình (Shapley)} & \textbf{0,171} & \textbf{0,204} \\
+      \end{tabular*}\\[1.5mm]
+      Ví dụ: thêm mức giá trước thì tọa độ chỉ còn thêm được $0{,}375 - 0{,}342 = 0{,}033$.
+    \end{block}
+  \end{columns}
+  \chan{TT4 mục 2.2.1; src/w4/w6\_shapley\_vi\_tri.py}{\vechinh{S5}{Về slide}}
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}[label=PLC]{Phụ lục C. Cách tính mức chênh giá/\mii{} trong kiệt so với mặt tiền}
+  \begin{multicols}{2}\chupl
+    \mucpl{Trực giác}
+    Trên mỗi đơn vị có cả tin trong kiệt và tin mặt tiền, đo xem tin trong kiệt rẻ hơn bao nhiêu, sau khi đã trừ ảnh hưởng của diện tích, mặt tiền, lô góc và các đặc điểm khác. Ví dụ trên đường A tin trong kiệt rẻ hơn 30\%, trên đường B rẻ hơn 45\%. Con số 37\% về bản chất là trung bình các mức chênh như vậy trên 206 đơn vị; đơn vị có nhiều tin và có số tin kiệt, mặt tiền cân bằng thì được tính nặng hơn.\\[1.2mm]
+    Phải so trong từng đơn vị để tránh lẫn vị trí: tin trong kiệt hay nằm ở những đường vốn rẻ, nên nếu so trên toàn bộ dữ liệu, mức chênh sẽ bị phóng đại.\\[1.2mm]
+    \mucpl{Mẫu}
+    Phần xác thực chéo, các đơn vị có ít nhất 2 tin mặt tiền và 2 tin trong kiệt. Đất: 206 đơn vị, 8.589 tin (1.729 tin trong kiệt). Nhà: 238 đơn vị.
+    \mucpl{Cách tính}
+    \begin{itemize}\setlength{\itemsep}{0.6mm}
+      \item Mô hình, với tin $i$ của đơn vị $j$:
+        \[ y_{j,i} = \alpha_j + \beta\, K_{j,i} + \delta\, U_{j,i} + \gamma^{\top} X_{j,i} + \varepsilon_{j,i} \]
+        $y_{j,i}$: ln(giá/\mii). $\alpha_j$: mức giá nền riêng của đơn vị $j$. $K_{j,i} = 1$ nếu tin trong kiệt; $U_{j,i} = 1$ nếu mô tả không nói rõ; tin mặt tiền là mốc so sánh. $X_{j,i}$: ln diện tích, mặt tiền/$\sqrt{\text{diện tích}}$, lô góc, hai mặt tiền, có sổ, tháng đăng (với nhà thêm loại hình, số tầng, số phòng ngủ, nhà cấp 4, nội thất).
+      \item Ước lượng: lấy mỗi biến ($y$, $K$, $U$, $X$) trừ đi trung bình của nó trong đơn vị. Sau bước này, mỗi tin được so với mức trung bình của chính đơn vị nó, $\alpha_j$ biến mất và chỉ còn chênh lệch giữa các tin cùng đơn vị. Kết quả giống hệt việc thêm một biến giả cho mỗi đơn vị. Sau đó ước lượng bằng OLS.
+      \item Vì $y$ là ln(giá/\mii), $e^{\beta}$ là tỉ số giá/\mii{} giữa tin trong kiệt và tin mặt tiền. Đất: $\hat\beta \approx -0{,}460$, nên $1 - e^{\hat\beta} = 36{,}9\%$ [33,6; 40,1]. Nhà: $37{,}3\%$ [35,0; 39,5].
+      \item Khoảng tin cậy 95\% tính bằng sai số chuẩn theo cụm: cho phép các tin trên cùng một đường có sai số liên quan với nhau (nếu coi từng tin độc lập, khoảng tin cậy sẽ hẹp hơn thực tế). Kiểm lại bằng bootstrap theo đơn vị.
+      \item Nhãn kiệt/mặt tiền đọc từ mô tả, kiểm tay đúng 72–86\%. Nhãn sai thường làm mức chênh đo được nhỏ đi, nên 37\% nhiều khả năng là mức thấp.
+    \end{itemize}
+  \end{multicols}
+  \chan{TT4 mục 2.4.2; T4 mục 5.7; src/w4/abc\_b2\_hedonic.py}{\vechinh{S6}{Về slide}}
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}[label=PLD]{Phụ lục D. Cách dùng nội dung mô tả và kiểm tra rò rỉ}
+  \centering
+  \begin{tikzpicture}[node distance=5mm]
+    \node[sbox,text width=2.9cm,minimum height=0.95cm] (a) {Tiêu đề và mô tả, che mọi con số};
+    \node[sbox,text width=2.9cm,minimum height=0.95cm,right=of a] (b) {TF-IDF (khoảng 50.000 cụm từ)};
+    \node[sbox,text width=2.9cm,minimum height=0.95cm,right=of b] (c) {Ridge dự đoán ln(giá/\mii), out-of-fold};
+    \node[hbox,font=\scriptsize,text width=3.1cm,minimum height=0.95cm,right=of c] (d) {Thêm cột giá ước tính từ mô tả vào LightGBM (v8)};
+    \draw[arr] (a)--(b); \draw[arr] (b)--(c); \draw[arr] (c)--(d);
+  \end{tikzpicture}\\[3mm]
+  \begin{columns}[T]
+    \column{0.44\textwidth}
+    \fcolorbox{black!35}{black!3}{\parbox{0.95\linewidth}{\scriptsize\textbf{Ví dụ: mô tả trước và sau khi che số}\\[1mm]
+      \textit{Trước:} Nhà 2 tầng kiệt 18/42 Phan Kế Bính, Thuận Phước, Hải Châu, Đà Nẵng. … DT: 53.3m2, ngang 4.8m. … Giá: 3 tỷ 930 tr (TL nhẹ, bàn giao nhà sau 5 ngày).\\[1mm]
+      \textit{Sau:} Nhà \so{} tầng kiệt \so{} Phan Kế Bính, Thuận Phước, Hải Châu, Đà Nẵng. … DT: \so{} ngang \so{} … Giá: \so{} \dv{} \so{} \dv{} (TL nhẹ, bàn giao nhà sau \so{} ngày).\\[1mm]
+      {\tiny \so: con số; \dv: đơn vị tiền hoặc diện tích.}}}
+    \column{0.53\textwidth}
+    \scriptsize\textbf{Kiểm tra rò rỉ (Đà Nẵng, xác thực chéo)}\\[1mm]
+    \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lc@{}}
+      \toprule
+      Phép kiểm & Mức tăng R² \\
+      \midrule
+      Mô tả thật của từng tin & \textbf{+0,018} \\
+      Bỏ mọi cụm từ có thể chứa giá & +0,017 \\
+      Năm cách chia fold khác & +0,016 đến +0,020 \\
+      Mô tả xáo ngẫu nhiên giữa các tin (placebo) & +0,0004 \\
+      \bottomrule
+    \end{tabular*}\\[1mm]
+    {\tiny Mức tăng R² so với v7 (R² = 0,847), mô hình chưa có giá ước tính từ mô tả.}\\[2mm]
+    Placebo: xáo mô tả giữa các tin rồi chạy lại đúng quy trình. Nếu mức tăng chỉ đến từ cách dựng quy trình, mô tả bị xáo vẫn cho mức tăng; thực tế mức tăng về gần 0, nên mức tăng +0,018 đến từ nội dung mô tả của chính tin đó.
+  \end{columns}
+  \chan{TT4 mục 2.4; T4 mục 3, 5.4, Bảng 14}{\vechinh{S8}{Về slide}}
+\end{frame}
+
+% ----------------------------------------------------------------
+\begin{frame}[label=PLE]{Phụ lục E. Sai số giữa và trong đơn vị, và trần R²}
+  \begin{multicols}{2}\fontsize{6.1}{7.3}\selectfont
+    \mucpl{Trực giác}
+    Tọa độ, OSM, ảnh vệ tinh và mức giá khu vực có cùng một giá trị cho mọi tin trên một đơn vị. Dù mô hình dùng chúng khéo đến đâu, chúng chỉ có thể nâng hoặc hạ dự đoán của cả đơn vị cùng lúc, chứ không phân biệt được hai căn trên cùng một đường.\\[1mm]
+    Vì thế sai số của mỗi tin được tách làm hai phần: sai số trung bình của đơn vị chứa tin đó (cả đường bị đoán cao hay thấp), và phần chênh của từng tin quanh mức trung bình ấy. Ví dụ: một đường có hai tin bị đoán thấp 30\% và 10\%, tức trung bình thấp 20\%. Nâng cả đường lên 20\% thì hai tin còn sai +10\% và $-$10\%; phần này không thể giảm thêm bằng thông tin chung của đường.\\[1mm]
+    Trần R² là R² đạt được nếu sai số trung bình của mọi đơn vị bị xóa hết.\\[1.2mm]
+    \mucpl{Cách tính}
+    \begin{itemize}\setlength{\itemsep}{0.5mm}
+      \item $r_{j,i} = y_{j,i} - \hat y_{j,i}$: sai số out-of-fold (thang ln) của tin $i$ trong đơn vị $j$. $N$ tin, $J$ đơn vị, $n_j$ tin trong đơn vị $j$; $\bar r_j$: sai số trung bình của đơn vị $j$; $V$: phương sai của $y$, nên $1 - R^2 = \sum r_{j,i}^2 / (N V)$.
+      \item Tách tổng bình phương sai số (đẳng thức đúng chính xác): $\sum_{j,i} r_{j,i}^2 = G + T$, với $G = \sum_j n_j \bar r_j^2$ (phần giữa các đơn vị) và $T = \sum_{j,i} (r_{j,i} - \bar r_j)^2$ (phần trong đơn vị).
+      \item Hiệu chỉnh cho đơn vị ít tin: ở đơn vị chỉ có 1–2 tin, $\bar r_j$ lệch khỏi 0 một phần chỉ do ngẫu nhiên (đơn vị 1 tin thì toàn bộ sai số của tin bị tính vào $\bar r_j$). Phần ngẫu nhiên này góp vào $G$ trung bình khoảng $s^2$ cho mỗi đơn vị, với $s^2 = T/(N - J)$ là phương sai trong đơn vị. Vì vậy dùng $G^{*} = G - J s^2$ (cách hiệu chỉnh của phân tích phương sai một yếu tố).
+      \item Nếu sai số trung bình của mọi đơn vị về 0, tổng bình phương sai số giảm đúng $G^{*}$. Do đó trần R² $= R^2 + G^{*}/(N V)$.
+      \item Mô hình cuối, xác thực chéo. Đà Nẵng: $1 - R^2 = 0{,}135$; $G^{*}/(NV) = 0{,}021$; trần R² $\approx 0{,}886$. TP. HCM: 0,016, trần $\approx 0{,}858$. Hà Nội: 0,024, trần $\approx 0{,}838$.
+    \end{itemize}
+    \mucpl{Độ tin cậy của con số trần}
+    \begin{itemize}\setlength{\itemsep}{0.5mm}
+      \item \textbf{Sai số thống kê:} khoảng tin cậy 95\% (bootstrap theo đơn vị) của phần sai số giữa các đơn vị ở Đà Nẵng là 0,018–0,024, tức trần R² khoảng 0,883–0,889.
+      \item \textbf{Trần là mức lạc quan:} muốn đạt trần, mô hình phải đoán đúng mức lệch của mọi đơn vị, kể cả đơn vị chưa có tin nào trong tập huấn luyện.
+      \item \textbf{Phần có thể vượt trần nhỏ:} LightGBM có thể kết hợp thông tin chung của đơn vị với đặc điểm riêng của từng tin (ví dụ gần biển làm giá nhà mặt tiền tăng nhiều hơn nhà trong kiệt), nên về lý thuyết có thể giảm cả phần chênh trong đơn vị. Phần này đo được: khi thêm OSM (tuần 3), sai số giữa các đơn vị giảm 0,009, còn sai số trong đơn vị chỉ giảm 0,003.
+    \end{itemize}
+  \end{multicols}
+  \chan{T3 mục 3.4; T4 Bảng 13, Bảng 26}{\vechinh{S9}{Về slide}}
+\end{frame}
+
+\end{document}

@@ -1,0 +1,89 @@
+
+--- Tiêu đề có chữ thuê, không có từ bán: 231 tin (0.46%)
+  [r185163] 10.500 tỷ | 54.0 m² | 194.4 tr/m² | Nhà 3 tầng MT kinh doanh Lý Tự Trọng Hải Châu Đang cho thuê 15tr/tháng-Chỉ 10,x tỷ
+  [r124731] 5.500 tỷ | 52.4 m² | 105.0 tr/m² | Căn hộ 4 tầng, 5 phòng ngủ đang sẵn hợp đồng cho thuê full khách. Ngang 5m2. Sau lưng nhà mặt t
+  [r156640] 18.000 tỷ | 235.0 m² | 76.6 tr/m² | Hot!!! Quỹ căn shop Khối Đế Peninsula trực diện ven Sông Hàn - Khai thác cho thuê 200-300tr/thá
+  [r110436] 15.000 tỷ | 185.0 m² | 81.1 tr/m² | Lô góc 2 mặt tiền, sẵn 7 kiot cho thuê, vị trí đẹp, 185m2 chỉ 15 tỷ Phan Kế Bính, Hải Châu
+  [r74072] 10.800 tỷ | 55.0 m² | 196.4 tr/m² | Ngộp bank! Mặt Phố Nguyễn Duy Hiệu, ngang 6,3m cho thuê 16 tr/tháng
+  [r75655] 14.200 tỷ | 98.0 m² | 144.9 tr/m² | 98m2, ngay chợ, 2 nhà đều cho thuê, vị trí kinh doanh đỉnh, mặt tiền Lê Tấn Trung chỉ 14.2 tỷ.
+  [r12750] 3.890 tỷ | 80.0 m² | 48.6 tr/m² | (Vừa ở vừa cho thuê) chỉ 3tỉ89 nhà cấp 4 mặt tiền Chơn Tâm 8 | tặng 2 phòng trọ - Liên Chiểu
+  [r134091] 8.300 tỷ | 118.0 m² | 70.3 tr/m² | DT gần 120m2 sát biển Mỹ Khê kiệt oto Võ Nguyên Giáp và Trần VD. Nhà đang cho thuê 15tr/th giá 
+
+--- Có giá theo tháng và tổng giá < 1 tỷ: 0 tin (0.00%)
+
+Đọc được giá trong văn bản: 38,764/50,537 (76.7%)
+Tỉ lệ giá văn bản / cột giá (phân vị): {0.01: 0.808, 0.05: 0.964, 0.25: 1.0, 0.5: 1.0, 0.75: 1.0, 0.95: 1.0, 0.99: 1.039}
+Lệch > 20%: 487 (1.26% số đọc được); lệch gấp đôi trở lên: 255
+
+--- Giá văn bản lệch cột giá gấp đôi trở lên: 255 tin (0.50%)
+  [r64756] 8.700 tỷ | 74.8 m² | 116.3 tr/m² | - Bán nhà đường 15m5 Trần Nhân Tông Đoạn víp Sơn Trà P.An Hải Bắc
+  [r182556] 7.000 tỷ | 100.0 m² | 70.0 tr/m² | Chỉ từ 1,2 tỷ sở hữu nhà 3,5 tầng tại đà nẵng
+  [r138477] 22.000 tỷ | 110.0 m² | 200.0 tr/m² | Bán cắt lỗ 1 tỷ căn shophouse 7 tầng ngay chân cầu Trần Thị Lý
+  [r92656] 6.700 tỷ | 146.0 m² | 45.9 tr/m² | 3 mặt kiệt K49 Hà Huy Tập - 2 nhà cấp 4 + 4 phòng trọ full dòng tiền 15 triệu
+  [r115866] 33.000 tỷ | 243.0 m² | 135.8 tr/m² | Bán 243m2 Đất Biển Mỹ Khê, gần Phạm Văn Đồng
+  [r156640] 18.000 tỷ | 235.0 m² | 76.6 tr/m² | Hot!!! Quỹ căn shop Khối Đế Peninsula trực diện ven Sông Hàn - Khai thác cho thuê 200-300tr/thá
+  [r13960] 17.500 tỷ | 246.5 m² | 71.0 tr/m² | Cần bán lô góc khu E Kim Long có quán cafe và doanh thu cao, vị trí đẹp siêu hiếm và khó tìm
+  [r62544] 16.160 tỷ | 199.5 m² | 81.0 tr/m² | [HOT] Shophouse Peninsula Đà Nẵng ven sông Hàn - 2 Mặt tiền, Sở hữu lâu dài, Đầu tư sinh lời ca
+  [r14995] 26.500 tỷ | 268.0 m² | 98.9 tr/m² | Siêu phẩm 268m2 đất 2 mặt kiệt phan tứ phố biển mỹ an giá tốt đầu tư - chủ cần bán gấp
+  [r126802] 17.600 tỷ | 234.8 m² | 75.0 tr/m² | Shophouse khối đế - Peninsula Da Nang 2 tầng, trực diện sông, sở hữu lâu dài chỉ từ 5,4 tỷ, CK 
+  [r182145] 9.600 tỷ | 107.5 m² | 89.3 tr/m² | Shophouse Futa Kim Phát mở bán giỏ căn đẹp đợt 2 - chỉ 2.7 tỷ sở hữu ngay nhà 4 tầng Liên Chiểu
+  [r29498] 34.500 tỷ | 161.0 m² | 214.3 tr/m² | Tổng hợp bất động sản hàng hiệu khu phố Tây An Thượng
+
+Tin nhà có ghi rõ diện tích đất: 3,623; có nhắc diện tích sàn/sử dụng: 2,744
+  Cột area / diện tích đất trong văn bản: bằng nhau (±5%) 97.4%; lớn hơn > 1,3 lần 1.5%; nhỏ hơn < 0,7 lần 0.1%
+
+--- Nhà: cột diện tích lớn hơn 1,3 lần diện tích đất ghi trong văn bản (có thể là diện tích sàn): 54 tin (0.11%)
+  [r178467] 14.000 tỷ | 100.0 m² | 140.0 tr/m² | 14 tỷ để sở hữu nhà mặt tiền luxury 3 tầng thanh khê!!!
+  [r179096] 16.500 tỷ | 101.0 m² | 163.4 tr/m² | Siêu phẩm tòa căn hộ 4 tầng đường nguyễn hữu dật sẵn dòng tiền 50tr/tháng
+  [r159331] 2.250 tỷ | 32.0 m² | 70.3 tr/m² | Bán nhà quận trung tâm Đà Nẵng - Giá chỉ 2,25 tỷ - Vị trí đắc địa đầy đủ tiện ích - Sát biển
+  [r102249] 33.000 tỷ | 300.0 m² | 110.0 tr/m² | CC bán biệt thự 3 tầng full hồ bơi view chính diện sông dòng tiền 80 tr/tháng - sổ hồng lâu dài
+  [r61404] 78.000 tỷ | 825.0 m² | 94.5 tr/m² | Bán nhà mặt tiền đường Nguyễn Chích,Hòa Minh, Liên Chiểu, Đà Nẵng LH [phone_number] Sắc Nguyễn
+  [r61120] 25.000 tỷ | 108.9 m² | 229.6 tr/m² | Gia chủ cần sang nhượng lại toà căn hộ biển Tp Đà Nẵng. Có dòng tiền doanh thu cao
+  [r11337] 7.200 tỷ | 72.0 m² | 100.0 tr/m² | Bán nhà nguyên căn tại 27 hà huy giáp, đà nẵng giá bán: 7,2 tỷ (ra công chứng)
+  [r112172] 6.600 tỷ | 153.9 m² | 42.9 tr/m² | Chính chủ bán nhà Trưng Nữ Vương trung tâm Đà Nẵng, thu nhập ổn định 35 triệu/tháng 10 phòng fu
+  Trung vị giá/m²: nghi diện tích sàn 95.0 | nhà còn lại có ghi diện tích đất 100.0 triệu/m²
+
+--- Tin có dấu hiệu nhiều lô/nhiều căn: 4,235 tin (8.38%)
+  [r14186] 48.000 tỷ | 283.0 m² | 169.6 tr/m² | Giảm giá ngay 2 tỷ bán gấp cặp đất đường Dương Đình Nghệ, vị trí cách biển 400m - LH [phone_num
+  [r122627] 39.000 tỷ | 196.0 m² | 199.0 tr/m² | Bán cặp đất đường Châu Thị Vĩnh Tế, tuyến phố ẩm thực
+  [r158900] 37.000 tỷ | 180.0 m² | 205.6 tr/m² | Hiếm có sót lại cặp đất Dương Tự Minh ngay Hồ Nghinh, ra bãi tắm Mỹ Khê vài bước chân
+  [r113220] 3.300 tỷ | 140.0 m² | 23.6 tr/m² | 2 lô kiệt xe tăng đường Hoàng Văn Thái
+  [r71149] 64.500 tỷ | 245.0 m² | 263.3 tr/m² | Bán Cặp Đất Siêu Đẹp Mặt Tiền Hồ Nghinh, 245m2 giá 6x Tỷ
+  [r72494] 84.000 tỷ | 400.0 m² | 210.0 tr/m² | Cơ hội đầu tư vàng bán gấp 4 lô liền kề mặt tiền Trần Hưng Đạo
+  [r14795] 53.000 tỷ | 500.0 m² | 106.0 tr/m² | Bán 4 lô liền kê Nguyễn Tất Thành
+  [r140594] 8.000 tỷ | 107.5 m² | 74.4 tr/m² | Mở bán nhà phố liền kề nằm trong khu phức hợp Phương Trang C5B Liên Chiểu
+
+--- Tin dự án: 1,425 tin (2.82%)
+  [r126704] 26.000 tỷ | 107.8 m² | 241.2 tr/m² | Townhouse 5 tầng- mặt tiền Trần Hưng Đạo Sun SymphonY Residence- Giá chỉ từ 25 tỷ- CK 10% htvay
+  [r143679] 8.650 tỷ | 100.0 m² | 86.5 tr/m² | Suất ngoại giao C5B Liên Chiểu, hàng kín giá tốt phù hợp cho NĐT đi tắt đón đầu LH
+  [r98166] 19.320 tỷ | 257.6 m² | 75.0 tr/m² | Cơ hội đầu tư hiếm 10 căn nhà phố thương mại sát sông Hàn, trung tâm Đà Nẵng
+  [r158331] 15.800 tỷ | 130.0 m² | 121.5 tr/m² | Mặt tiền vị trí đẹp - trung tâm Sơn Trà - cho thuê 50tr/tháng - tặng full nội thất - đủ tiện íc
+  [r98738] 32.000 tỷ | 230.0 m² | 139.1 tr/m² | Căn shophouse ngoại giao, giá trực tiếp CĐT không chênh, sở hữu lâu dài
+  [r22712] 9.732 tỷ | 98.3 m² | 99.0 tr/m² | Booking shophouse khối đế Sun Cosmo - Ponte - Symphony | đón đầu làn sóng đầu tư mới
+  Trung vị giá/m²: tin dự án 85.9 | còn lại 85.9 triệu/m²
+
+Sai số tuyệt đối trung bình trên thang ln (mô hình M6, kịch bản đường chưa thấy):
+  toàn bộ: 0.216
+  thue_tieu_de: có cờ 0.258 (n=231) | không cờ 0.215
+  gia_lech_20pct: có cờ 0.278 (n=487) | không cờ 0.215
+  gia_lech_gap_doi: có cờ 0.315 (n=255) | không cờ 0.215
+  dt_la_san: có cờ 0.345 (n=54) | không cờ 0.216
+  nhieu_lo: có cờ 0.254 (n=4,235) | không cờ 0.212
+  tin_du_an: có cờ 0.262 (n=1,425) | không cờ 0.214
+R² toàn bộ 0.7971; bỏ tin thuê nghi ngờ và giá lệch gấp đôi (484 tin) 0.7989
+
+12 tin mô hình sai nhiều nhất:
+  [r21556] thực 7.6 | dự đoán 108.5 tr/m² | 1.36 tỷ, 180.0 m², Lê Văn Tâm, Khuê Mỹ | Đất đường Lê Văn Tâm 180m2, 13,6 tỷ. Hướng Nam, rẻ nhất biển Sơn Thủy
+  [r53731] thực 10.4 | dự đoán 138.4 tr/m² | 1.30 tỷ, 125.0 m², Minh Mạng, Khuê Mỹ | Hàng vip - đất MT Minh Mạng - sát Nguyễn Khắc Viện + bãi tắm Sơn Thuỷ 
+  [r128675] thực 380.0 | dự đoán 37.9 tr/m² | 34.20 tỷ, 90.0 m², Tô Hiệu, Hòa Minh | Căn này dễ mua nè nhà kiệt ô tô mới xây, diện tích 90m2 ngang 10m
+  [r69587] thực 80.0 | dự đoán 8.1 tr/m² | 12.00 tỷ, 150.0 m², Nam Sơn, Hòa Tiến | Đất Hòa Tiến sát đường nhựa, đầu tư sinh lời ngay
+  [r68465] thực 8.5 | dự đoán 81.0 tr/m² | 8.08 tỷ, 950.0 m², Lê Quang Hòa, Hòa Xuân | HÀNG VIP Cặp đất siêu rộng mặt tiền Lê Quang Hoà Đảo 1 Hoà Xuân ngay k
+  [r111413] thực 290.8 | dự đoán 32.1 tr/m² | 28.50 tỷ, 98.0 m², Mai Đăng Chơn, Hòa Quý | Bán đất tại Mai Đăng Chơn, Hòa Quý, Ngũ Hành Sơn, Đà Nẵng, 28,5 tỷ, 98
+  [r20799] thực 15.2 | dự đoán 130.0 tr/m² | 4.10 tỷ, 270.0 m², Đinh Thị Hòa, An Hải Bắc | Bán 3 lô đất liền kề 270m ngang 13m mặt tiền đường Đinh Thị Hòa sát Ph
+  [r6110] thực 9.9 | dự đoán 84.3 tr/m² | 1.00 tỷ, 101.0 m², Phạm Vấn, Mân Thái | Bán đất đường Phạm Vấn, gần biển Mân Thái, thích hợp đầu tư
+  [r24147] thực 9.0 | dự đoán 76.1 tr/m² | 13.00 tỷ, 1446.6 m², Hoàng Trọng Mậu, Khuê Mỹ | Chỉ 13 tỷ/ 146.6m2 có lô góc sơn thuỷ - đối diện công viên, ngang 8m
+  [r184625] thực 345.0 | dự đoán 43.0 tr/m² | 34.50 tỷ, 100.0 m², 5, Hòa Hiệp Nam | Bán lô đất MT Dragon City Liên Chiểu gần Vin Làng Vân có sổ ngay, giá 
+  [r60867] thực 8.5 | dự đoán 61.3 tr/m² | 8.07 tỷ, 950.0 m², Lê Quang Hòa, Hòa Xuân | Hàng Vip cặp đất siêu rộng mặt tiền Lê Quang Hoà, Đảo 1 Hoà Xuân ngay 
+  [r731] thực 300.0 | dự đoán 44.6 tr/m² | 30.00 tỷ, 100.0 m², Bùi Bỉnh Uyên, Hòa Hải | Bán đất tái định cư ven biển Ngũ Hành Sơn, 100m2, cách biển 500m, giá 
+
+Đã lưu W2/eval/data_flags.parquet: (50537, 9)

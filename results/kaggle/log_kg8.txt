@@ -1,0 +1,42 @@
+Độ tản R_u (trung vị khoảng cách tới tâm đơn vị), theo tin: trung vị 228 m, p75 645 m; R_u = 0: 10.4% tin
+Kiểm: OSM tính lại ở U và EX (seed 42) trùng kg5 (30 s)
+seed 42 xong (79 s)
+seed 43 xong (130 s)
+seed 44 xong (180 s)
+seed 45 xong (229 s)
+seed 46 xong (278 s)
+
+Hiệu R² theo seed (KTC 95% bootstrap theo đơn vị):
+phep  E_xáo − U_nhiễu  K6 họ B  K6 họ B+D  U_nhiễu − U
+seed                                                  
+42             0.0131   0.0107     0.0033      -0.0025
+43             0.0149   0.0135     0.0059      -0.0014
+44             0.0135   0.0127     0.0100      -0.0008
+45             0.0137   0.0069     0.0048      -0.0068
+46             0.0099   0.0124     0.0057       0.0025
+ seed            phep                 so_sanh     dR2      lo     hi
+   42         K6 họ B       (B,E_xáo) − (B,U)  0.0107  0.0020 0.0185
+   42       K6 họ B+D   (B+D,E_xáo) − (B+D,U)  0.0033 -0.0016 0.0080
+   42     U_nhiễu − U     (B,U_nhiễu) − (B,U) -0.0025 -0.0095 0.0045
+   42 E_xáo − U_nhiễu (B,E_xáo) − (B,U_nhiễu)  0.0131  0.0042 0.0212
+   43         K6 họ B       (B,E_xáo) − (B,U)  0.0135  0.0046 0.0234
+   43       K6 họ B+D   (B+D,E_xáo) − (B+D,U)  0.0059  0.0001 0.0128
+   43     U_nhiễu − U     (B,U_nhiễu) − (B,U) -0.0014 -0.0088 0.0059
+   43 E_xáo − U_nhiễu (B,E_xáo) − (B,U_nhiễu)  0.0149  0.0076 0.0222
+   44         K6 họ B       (B,E_xáo) − (B,U)  0.0127  0.0029 0.0233
+   44       K6 họ B+D   (B+D,E_xáo) − (B+D,U)  0.0100  0.0031 0.0169
+   44     U_nhiễu − U     (B,U_nhiễu) − (B,U) -0.0008 -0.0090 0.0072
+   44 E_xáo − U_nhiễu (B,E_xáo) − (B,U_nhiễu)  0.0135  0.0061 0.0201
+   45         K6 họ B       (B,E_xáo) − (B,U)  0.0069 -0.0011 0.0163
+   45       K6 họ B+D   (B+D,E_xáo) − (B+D,U)  0.0048 -0.0009 0.0111
+   45     U_nhiễu − U     (B,U_nhiễu) − (B,U) -0.0068 -0.0132 0.0000
+   45 E_xáo − U_nhiễu (B,E_xáo) − (B,U_nhiễu)  0.0137  0.0055 0.0224
+   46         K6 họ B       (B,E_xáo) − (B,U)  0.0124  0.0034 0.0215
+   46       K6 họ B+D   (B+D,E_xáo) − (B+D,U)  0.0057 -0.0007 0.0121
+   46     U_nhiễu − U     (B,U_nhiễu) − (B,U)  0.0025 -0.0038 0.0091
+   46 E_xáo − U_nhiễu (B,E_xáo) − (B,U_nhiễu)  0.0099  0.0032 0.0158
+
+Kiểm: K6 họ B ở seed 42 = +0.0107, khớp NK6 (+0,0107).
+K6 họ B dương ở 5/5 seed; trung bình 5 seed: K6 họ B +0.0112, K6 họ B+D +0.0059, U_nhiễu − U -0.0018, E_xáo − U_nhiễu +0.0130
+LUẬT NK7: K6 dương ở ≥ 4/5 seed nhưng |E_xáo − U_nhiễu| > 0,005 → giải thích 1 KHÔNG được chấp nhận. DỪNG và báo.
+Tổng thời gian 278 s

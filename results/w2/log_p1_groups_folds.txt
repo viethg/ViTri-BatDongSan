@@ -1,0 +1,41 @@
+df_scope_p1.parquet: 51,511 tin
+
+2. Tên đường gốc 1,945 → khóa 1,931; đơn vị (đường × phường) 3,986; đơn vị ≥ 10 tin 1,180 (chứa 43,192 tin = 83.9%); phường 47
+
+3. Tiêu đề trống: 0 tin (không nối qua khóa tiêu đề)
+Nhóm tài sản: 49,955 nhóm | nhóm ≥ 2 tin 1,503 (3,059 tin) | lớn nhất 4 tin
+Nhóm đơn vị: 3,986 đơn vị → 3,882 nhóm | nhóm ≥ 2 đơn vị 93 | lớn nhất 921 tin (5 đơn vị) | nhóm trải ≥ 2 phường: 0 (kỳ vọng 0)
+   riêng (i): 3,882 nhóm; riêng (iv): 3,986 nhóm
+
+4. Tin được bảo vệ: 1,016 id từ 30 nguồn; trong df_scope_p1: 475; thuộc 330 nhóm đơn vị
+   File audit đã quét: m2_vao_mo_hinh.csv, bao_cao_ra_soat_1111.txt, buoc2_canho_10.txt, buoc4_khop_20.txt, buoc5_doc_40.txt, dedup_mau.txt, doc_tay_1111_d.csv, doc_tay_1111_e.csv, doc_tay_1111_f.csv, duong20_goc_doc.txt, duong20_kiet_regex_20.txt, hop_ly_vi_du.txt, khoang_cach_vi_du.txt, log_audit_1111.txt, log_audit_1111_b.txt, log_audit_1111_c.txt, log_audit_1111_d.txt, log_audit_1111_e.txt, log_audit_1111_f.txt, m2_20_ca.txt, mota_chung_doc.txt, nguong_doc.txt, nhieu_lo_doc.txt, nhom_bac_cau_10.txt, nhom_tron_loai_20.txt, p1_iqr_doc.txt, sau_duoi_3m_goc.txt, thue_lot_doc.txt
+Tập kiểm tra cuối: 8,324 tin (16.2%), 909 nhóm đơn vị | phần CV: 43,187 tin
+Tỉ lệ nhà: tập khóa 42.7% | toàn bộ 44.4% | phần CV 44.7%
+Phân bố theo tháng đăng:
+              toàn bộ %  tập khóa %  chênh (điểm %)
+published_at                                       
+06/2025            9.19        9.63            0.44
+07/2025           13.08       13.25            0.17
+08/2025           12.11       12.10           -0.01
+09/2025           10.44        9.85           -0.59
+10/2025           10.21       10.44            0.23
+11/2025            8.92        9.17            0.24
+12/2025            9.33        8.89           -0.44
+01/2026            6.77        6.70           -0.07
+02/2026            5.89        5.44           -0.45
+03/2026           14.06       14.52            0.46
+Tỉ lệ tập khóa theo phường: nhỏ nhất 8.3%, trung vị 15.8%, lớn nhất 19.8% (Thạch Thang); phường có tỉ lệ 0: không có
+5 phường ít tin nhất ở phần CV: Hòa Bắc 42.0 (khóa 6.0/48.0), Hòa Nhơn 66.0 (khóa 12.0/78.0), Hòa Phú 74.0 (khóa 7.0/81.0), Hòa Phong 90.0 (khóa 17.0/107.0), Hòa Phước 94.0 (khóa 20.0/114.0)
+Nhóm tài sản có tin ở cả tập khóa và phần CV: 11 nhóm, 23 tin (nối qua liên kết (ii) khác phường; PROTOCOL 1.8 chọn theo nhóm đơn vị nên không chặn)
+
+5. Assert đạt: mỗi nhóm đơn vị (5 lần chia), nhóm tài sản, phường nằm gọn trong một fold; tập khóa không giao phần CV; không id bảo vệ nào trong tập khóa.
+   fold_don_vi_s42   : cỡ [8620, 8626, 8696, 8622, 8623] | lớn/nhỏ 1.009
+   fold_don_vi_s43   : cỡ [8625, 8663, 8645, 8624, 8630] | lớn/nhỏ 1.005
+   fold_don_vi_s44   : cỡ [8597, 8598, 8755, 8595, 8642] | lớn/nhỏ 1.019
+   fold_don_vi_s45   : cỡ [8666, 8683, 8617, 8600, 8621] | lớn/nhỏ 1.010
+   fold_don_vi_s46   : cỡ [8666, 8634, 8627, 8631, 8629] | lớn/nhỏ 1.005
+   fold_ngau_nhien   : cỡ [8638, 8638, 8637, 8637, 8637] | lớn/nhỏ 1.000
+   fold_phuong       : cỡ [8655, 8625, 8616, 8616, 8675] | lớn/nhỏ 1.007
+   fold_thoi_gian    : cỡ [31642, 11545] | lớn/nhỏ 2.741
+   Nhóm tài sản trải ≥ 2 fold của kịch bản chính (s42): 19 nhóm, 38 tin
+Đã lưu W2/eval/folds_p1.parquet

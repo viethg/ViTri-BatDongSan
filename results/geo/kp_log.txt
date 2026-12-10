@@ -1,0 +1,127 @@
+
+===== kp1_dac_trung 2026-12-09 16:23:09 =====
+Tin phát triển: 38,480; đường OSM đã nạp: 1,564,157
+  [chinh] Tỉnh Bà Rịa - Vũng Tàu: 2,161 tin, 0 trong khối (0.0%), giữ 10,704 / bỏ >1km² 292 (1.5 s)
+  [chinh] Tỉnh Bình Dương: 5,903 tin, 0 trong khối (0.0%), giữ 32,206 / bỏ >1km² 613 (6.0 s)
+  [chinh] Tỉnh Bình Phước: 1,509 tin, 0 trong khối (0.0%), giữ 6,338 / bỏ >1km² 597 (1.2 s)
+  [chinh] Tỉnh Đăk Lăk: 3,976 tin, 0 trong khối (0.0%), giữ 16,981 / bỏ >1km² 808 (3.0 s)
+  [chinh] Tỉnh Phú Yên: 62 tin, 0 trong khối (0.0%), giữ 6,637 / bỏ >1km² 148 (1.6 s)
+  [chinh] Tỉnh Đồng Nai: 2,330 tin, 0 trong khối (0.0%), giữ 32,890 / bỏ >1km² 903 (12.4 s)
+  [chinh] Thành phố Hà Nội: 3,882 tin, 0 trong khối (0.0%), giữ 76,558 / bỏ >1km² 785 (23.0 s)
+  [chinh] Tỉnh Hải Dương: 21 tin, 0 trong khối (0.0%), giữ 19,480 / bỏ >1km² 292 (3.0 s)
+  [chinh] Thành phố Hải Phòng: 1,194 tin, 0 trong khối (0.0%), giữ 14,738 / bỏ >1km² 285 (2.4 s)
+  [chinh] Tỉnh Khánh Hòa: 1,734 tin, 0 trong khối (0.0%), giữ 9,414 / bỏ >1km² 209 (1.6 s)
+  [chinh] Tỉnh Ninh Thuận: 64 tin, 0 trong khối (0.0%), giữ 4,839 / bỏ >1km² 89 (0.6 s)
+  [chinh] Tỉnh Lâm Đồng: 1,090 tin, 0 trong khối (0.0%), giữ 7,193 / bỏ >1km² 630 (1.9 s)
+  [chinh] Tỉnh Bình Thuận: 913 tin, 0 trong khối (0.0%), giữ 10,820 / bỏ >1km² 396 (2.6 s)
+  [chinh] Tỉnh Đăk Nông: 100 tin, 0 trong khối (0.0%), giữ 2,917 / bỏ >1km² 420 (0.9 s)
+  [chinh] Tỉnh Quảng Ninh: 1,164 tin, 0 trong khối (0.0%), giữ 18,500 / bỏ >1km² 481 (4.2 s)
+  [chinh] Tỉnh Tây Ninh: 700 tin, 0 trong khối (0.0%), giữ 10,001 / bỏ >1km² 584 (1.5 s)
+  [chinh] Tỉnh Long An: 1,204 tin, 0 trong khối (0.0%), giữ 42,723 / bỏ >1km² 1,109 (7.8 s)
+  [chinh] Thành phố Hồ Chí Minh: 10,473 tin, 0 trong khối (0.0%), giữ 61,876 / bỏ >1km² 784 (11.5 s)
+[chinh] xong trong 88.3 s; tỷ lệ tin nằm trong khối: 0.0%
+  [service] Tỉnh Bà Rịa - Vũng Tàu: 2,161 tin, 0 trong khối (0.0%), giữ 13,879 / bỏ >1km² 286 (1.8 s)
+  [service] Tỉnh Bình Dương: 5,903 tin, 0 trong khối (0.0%), giữ 45,236 / bỏ >1km² 609 (6.4 s)
+  [service] Tỉnh Bình Phước: 1,509 tin, 0 trong khối (0.0%), giữ 7,967 / bỏ >1km² 607 (1.6 s)
+  [service] Tỉnh Đăk Lăk: 3,976 tin, 0 trong khối (0.0%), giữ 17,991 / bỏ >1km² 817 (2.3 s)
+  [service] Tỉnh Phú Yên: 62 tin, 0 trong khối (0.0%), giữ 6,935 / bỏ >1km² 150 (1.0 s)
+  [service] Tỉnh Đồng Nai: 2,330 tin, 0 trong khối (0.0%), giữ 44,292 / bỏ >1km² 910 (7.7 s)
+  [service] Thành phố Hà Nội: 3,882 tin, 0 trong khối (0.0%), giữ 101,643 / bỏ >1km² 741 (13.9 s)
+  [service] Tỉnh Hải Dương: 21 tin, 0 trong khối (0.0%), giữ 20,775 / bỏ >1km² 281 (3.2 s)
+  [service] Thành phố Hải Phòng: 1,194 tin, 0 trong khối (0.0%), giữ 22,889 / bỏ >1km² 278 (3.1 s)
+  [service] Tỉnh Khánh Hòa: 1,734 tin, 0 trong khối (0.0%), giữ 11,804 / bỏ >1km² 208 (1.6 s)
+  [service] Tỉnh Ninh Thuận: 64 tin, 0 trong khối (0.0%), giữ 5,478 / bỏ >1km² 92 (0.6 s)
+  [service] Tỉnh Lâm Đồng: 1,090 tin, 0 trong khối (0.0%), giữ 8,504 / bỏ >1km² 643 (1.7 s)
+  [service] Tỉnh Bình Thuận: 913 tin, 0 trong khối (0.0%), giữ 12,795 / bỏ >1km² 400 (2.4 s)
+  [service] Tỉnh Đăk Nông: 100 tin, 0 trong khối (0.0%), giữ 3,202 / bỏ >1km² 420 (0.7 s)
+  [service] Tỉnh Quảng Ninh: 1,164 tin, 0 trong khối (0.0%), giữ 24,428 / bỏ >1km² 508 (5.9 s)
+  [service] Tỉnh Tây Ninh: 700 tin, 0 trong khối (0.0%), giữ 13,044 / bỏ >1km² 592 (2.7 s)
+  [service] Tỉnh Long An: 1,204 tin, 0 trong khối (0.0%), giữ 63,648 / bỏ >1km² 1,090 (11.1 s)
+  [service] Thành phố Hồ Chí Minh: 10,473 tin, 0 trong khối (0.0%), giữ 91,749 / bỏ >1km² 761 (15.5 s)
+[service] xong trong 84.7 s; tỷ lệ tin nằm trong khối: 0.0%
+Đã vẽ figures/fig_geo_kp_ban_do.png (0 khối trong khung)
+kp1 xong.
+
+===== kp1_dac_trung 2026-12-09 16:27:00 =====
+Tin phát triển: 38,480; đường OSM đã nạp: 1,564,157
+  [chinh] Tỉnh Bà Rịa - Vũng Tàu: 2,161 tin, 1,624 trong khối (75.2%), giữ 10,704 / bỏ >1km² 292 (1.7 s)
+  [chinh] Tỉnh Bình Dương: 5,903 tin, 4,191 trong khối (71.0%), giữ 32,206 / bỏ >1km² 613 (4.5 s)
+  [chinh] Tỉnh Bình Phước: 1,509 tin, 332 trong khối (22.0%), giữ 6,338 / bỏ >1km² 597 (1.2 s)
+  [chinh] Tỉnh Đăk Lăk: 3,976 tin, 2,632 trong khối (66.2%), giữ 16,981 / bỏ >1km² 808 (3.0 s)
+  [chinh] Tỉnh Phú Yên: 62 tin, 32 trong khối (51.6%), giữ 6,637 / bỏ >1km² 148 (1.4 s)
+  [chinh] Tỉnh Đồng Nai: 2,330 tin, 1,355 trong khối (58.2%), giữ 32,890 / bỏ >1km² 903 (6.4 s)
+  [chinh] Thành phố Hà Nội: 3,882 tin, 3,550 trong khối (91.4%), giữ 76,558 / bỏ >1km² 785 (12.1 s)
+  [chinh] Tỉnh Hải Dương: 21 tin, 12 trong khối (57.1%), giữ 19,480 / bỏ >1km² 292 (3.0 s)
+  [chinh] Thành phố Hải Phòng: 1,194 tin, 681 trong khối (57.0%), giữ 14,738 / bỏ >1km² 285 (2.4 s)
+  [chinh] Tỉnh Khánh Hòa: 1,734 tin, 1,038 trong khối (59.9%), giữ 9,414 / bỏ >1km² 209 (1.8 s)
+  [chinh] Tỉnh Ninh Thuận: 64 tin, 48 trong khối (75.0%), giữ 4,839 / bỏ >1km² 89 (0.8 s)
+  [chinh] Tỉnh Lâm Đồng: 1,090 tin, 385 trong khối (35.3%), giữ 7,193 / bỏ >1km² 630 (2.3 s)
+  [chinh] Tỉnh Bình Thuận: 913 tin, 350 trong khối (38.3%), giữ 10,820 / bỏ >1km² 396 (2.3 s)
+  [chinh] Tỉnh Đăk Nông: 100 tin, 20 trong khối (20.0%), giữ 2,917 / bỏ >1km² 420 (0.6 s)
+  [chinh] Tỉnh Quảng Ninh: 1,164 tin, 854 trong khối (73.4%), giữ 18,500 / bỏ >1km² 481 (4.1 s)
+  [chinh] Tỉnh Tây Ninh: 700 tin, 374 trong khối (53.4%), giữ 10,001 / bỏ >1km² 584 (1.4 s)
+  [chinh] Tỉnh Long An: 1,204 tin, 811 trong khối (67.4%), giữ 42,723 / bỏ >1km² 1,109 (7.9 s)
+  [chinh] Thành phố Hồ Chí Minh: 10,473 tin, 8,439 trong khối (80.6%), giữ 61,876 / bỏ >1km² 784 (11.5 s)
+[chinh] xong trong 70.0 s; tỷ lệ tin nằm trong khối: 69.5%
+  [service] Tỉnh Bà Rịa - Vũng Tàu: 2,161 tin, 1,661 trong khối (76.9%), giữ 13,879 / bỏ >1km² 286 (2.2 s)
+  [service] Tỉnh Bình Dương: 5,903 tin, 4,354 trong khối (73.8%), giữ 45,236 / bỏ >1km² 609 (7.3 s)
+  [service] Tỉnh Bình Phước: 1,509 tin, 337 trong khối (22.3%), giữ 7,967 / bỏ >1km² 607 (1.9 s)
+  [service] Tỉnh Đăk Lăk: 3,976 tin, 2,716 trong khối (68.3%), giữ 17,991 / bỏ >1km² 817 (2.5 s)
+  [service] Tỉnh Phú Yên: 62 tin, 32 trong khối (51.6%), giữ 6,935 / bỏ >1km² 150 (0.9 s)
+  [service] Tỉnh Đồng Nai: 2,330 tin, 1,407 trong khối (60.4%), giữ 44,292 / bỏ >1km² 910 (7.6 s)
+  [service] Thành phố Hà Nội: 3,882 tin, 3,680 trong khối (94.8%), giữ 101,643 / bỏ >1km² 741 (15.2 s)
+  [service] Tỉnh Hải Dương: 21 tin, 12 trong khối (57.1%), giữ 20,775 / bỏ >1km² 281 (2.9 s)
+  [service] Thành phố Hải Phòng: 1,194 tin, 1,044 trong khối (87.4%), giữ 22,889 / bỏ >1km² 278 (3.1 s)
+  [service] Tỉnh Khánh Hòa: 1,734 tin, 1,167 trong khối (67.3%), giữ 11,804 / bỏ >1km² 208 (1.6 s)
+  [service] Tỉnh Ninh Thuận: 64 tin, 48 trong khối (75.0%), giữ 5,478 / bỏ >1km² 92 (0.6 s)
+  [service] Tỉnh Lâm Đồng: 1,090 tin, 414 trong khối (38.0%), giữ 8,504 / bỏ >1km² 643 (1.8 s)
+  [service] Tỉnh Bình Thuận: 913 tin, 362 trong khối (39.6%), giữ 12,795 / bỏ >1km² 400 (2.5 s)
+  [service] Tỉnh Đăk Nông: 100 tin, 23 trong khối (23.0%), giữ 3,202 / bỏ >1km² 420 (0.7 s)
+  [service] Tỉnh Quảng Ninh: 1,164 tin, 880 trong khối (75.6%), giữ 24,428 / bỏ >1km² 508 (5.0 s)
+  [service] Tỉnh Tây Ninh: 700 tin, 387 trong khối (55.3%), giữ 13,044 / bỏ >1km² 592 (2.3 s)
+  [service] Tỉnh Long An: 1,204 tin, 842 trong khối (69.9%), giữ 63,648 / bỏ >1km² 1,090 (10.0 s)
+  [service] Thành phố Hồ Chí Minh: 10,473 tin, 8,982 trong khối (85.8%), giữ 91,749 / bỏ >1km² 761 (15.7 s)
+[service] xong trong 85.6 s; tỷ lệ tin nằm trong khối: 73.7%
+Đã vẽ figures/fig_geo_kp_ban_do.png (176 khối trong khung)
+kp1 xong.
+
+===== kp2_mo_hinh 2026-12-09 16:30:05 =====
+E++: 66 cột; khối phố: 8 cột; nhóm A: 8 cột
+  seed 42 E++ nền: MdAPE = 25.643% (23 s)
+  Điểm dừng 1 đạt: E++ s42 = 25.643% (lệch vs t2_oof: 0.0000)
+  seed 42 xong tất cả mô hình (64 s)
+  seed 43 E++ nền: MdAPE = 25.483% (88 s)
+  seed 43 xong tất cả mô hình (121 s)
+  [s42] E++ + khối phố − E++ (chính): ΔMdAPE +0.022 [-0.259; +0.315], ΔR2 +0.0007 [+0.0000; +0.0013] → KHÔNG ĐẠT
+  [s43] E++ + khối phố − E++ (nhắc lại): ΔMdAPE -0.232 [-0.482; +0.036], ΔR2 -0.0001 [-0.0013; +0.0010] → KHÔNG ĐẠT
+  [s42] E++ + nhóm A + khối phố − (E++ + nhóm A): ΔMdAPE -0.089 [-0.339; +0.147], ΔR2 +0.0002 [-0.0004; +0.0008] → KHÔNG ĐẠT
+  [s43] E++ + nhóm A + khối phố − (E++ + nhóm A): ΔMdAPE -0.143 [-0.370; +0.130], ΔR2 +0.0009 [+0.0001; +0.0019] → KHÔNG ĐẠT
+  [s42] E++ + khối phố (có service) − E++ (độ nhạy): ΔMdAPE -0.065 [-0.320; +0.214], ΔR2 +0.0000 [-0.0007; +0.0007] → KHÔNG ĐẠT
+  [s42] E++ + nhóm A − E++ (tham khảo): ΔMdAPE -0.287 [-0.569; -0.019], ΔR2 +0.0011 [+0.0003; +0.0017] → ĐẠT
+  [s43] E++ + nhóm A − E++ (tham khảo): ΔMdAPE -0.324 [-0.582; -0.048], ΔR2 +0.0002 [-0.0011; +0.0013] → KHÔNG ĐẠT
+kp2 xong (136 s) → results/geo/kp_bang.csv
+
+===== kp3_do_sau 2026-12-09 16:32:25 =====
+Phần phát triển: 38,480 tin, 8,271 đơn vị; tin thiếu/vô hạn ở biến kiểm soát vị trí (bị loại): 60
+Biến kiểm soát: 12 cột (+ 8 cột hướng tự khai khi không phải phần B)
+Tin trong khối: 26,728; trên mép (≤ 15 m): 11,066; bên trong (> 15 m): 15,662; trung vị độ sâu tương đối bên trong = 0.1382
+[kp_do_sau] Gộp: 34,597 tin, 4,437 đơn vị, 3,123 đơn vị thay đổi bên trong (30,470 tin) — xong (13 s)
+[kp_do_sau] TP. HCM cũ: 9,405 tin, 1,481 đơn vị, 1,081 đơn vị thay đổi bên trong (8,233 tin) — xong (16 s)
+[kp_do_sau] Ngoài TP. HCM cũ: 25,192 tin, 2,956 đơn vị, 2,042 đơn vị thay đổi bên trong (22,237 tin) — xong (27 s)
+[kp_do_sau] Độ sâu tương đối trong khối phố:
+                   so_sanh       vai          pham_vi  n_tin  n_dv_thay_doi  n_dv_co_ca_hai_muc     pct  pct_lo  pct_hi  p_gia  p_cum
+Nông vs. Trên mép (≤ 15 m)     mo_ta              Gộp  34597           3123                1605  -4.093  -6.414  -1.912  0.000  0.000
+ Sâu vs. Trên mép (≤ 15 m)     mo_ta              Gộp  34597           3123                1616 -13.357 -15.164 -11.442  0.000  0.000
+ Sâu vs. Nông (trong khối)     mo_ta              Gộp  34597           3123                1477  -9.660 -11.738  -7.352  0.000  0.000
+   Ngoài khối vs. Trên mép tham_khao              Gộp  34597           3123                 851 -17.177 -19.554 -14.541  0.000  0.000
+Nông vs. Trên mép (≤ 15 m)     mo_ta       TP. HCM cũ   9405           1081                 600  -0.076  -3.551   3.419  0.964  0.966
+ Sâu vs. Trên mép (≤ 15 m)     mo_ta       TP. HCM cũ   9405           1081                 621 -11.072 -14.239  -7.357  0.000  0.000
+ Sâu vs. Nông (trong khối)     mo_ta       TP. HCM cũ   9405           1081                 512 -11.005 -14.493  -6.840  0.000  0.000
+   Ngoài khối vs. Trên mép tham_khao       TP. HCM cũ   9405           1081                 227 -15.954 -22.193  -8.898  0.000  0.000
+Nông vs. Trên mép (≤ 15 m)     mo_ta Ngoài TP. HCM cũ  25192           2042                1005  -5.513  -7.991  -2.621  0.000  0.000
+ Sâu vs. Trên mép (≤ 15 m)     mo_ta Ngoài TP. HCM cũ  25192           2042                 995 -13.683 -15.915 -11.301  0.000  0.000
+ Sâu vs. Nông (trong khối)     mo_ta Ngoài TP. HCM cũ  25192           2042                 965  -8.648 -11.514  -6.097  0.000  0.000
+   Ngoài khối vs. Trên mép tham_khao Ngoài TP. HCM cũ  25192           2042                 624 -17.359 -20.246 -14.521  0.000  0.000
+Đã vẽ figures/fig_geo_kp_do_sau.png
+kp3 xong (28.2 s) → results/geo/kp_do_sau.csv
+Đã vẽ figures/fig_geo_kp_do_sau.png

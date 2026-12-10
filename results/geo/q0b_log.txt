@@ -1,0 +1,62 @@
+
+===== q0b phễu + khóa 2026-12-06 23:15:29 =====
+md5 file nguồn: c15ffa124982d525f7a68f2d02de5c88
+0. Toàn bộ file: 236,226 dòng
+Nhãn tỉnh có ≥ 1.500 tin có tọa độ: {'tp-ho-chi-minh': 21698, 'binh-duong': 7777, 'dong-nai': 6233, 'dak-lak': 5543, 'ha-noi': 4813, 'lam-dong': 3186, 'binh-phuoc': 2822, 'ba-ria-vung-tau': 2786, 'khanh-hoa': 2773, 'tay-ninh': 2483, 'hai-phong': 1623, 'quang-ninh': 1613}
+1. Nhãn tỉnh có ≥ 1.500 tin có tọa độ                còn  189,592  loại   46,634  (tỉnh ít tin có tọa độ)
+2. Có tọa độ                                         còn   63,350  loại  126,242  (thiếu Latitude/Longitude)
+3. Tọa độ trong khung Việt Nam                       còn   62,907  loại      443  (tọa độ hỏng hoặc đảo lat/lon)
+   Cách làm: điểm nằm trong đa giác tỉnh cũ (Kontur 2023, admin_level 4) thuộc lãnh thổ tỉnh mới (sáp nhập 07/2025) của nhãn; ngoài mọi đa giác 8, trong tỉnh khác lãnh thổ 55
+4. Tọa độ trong ranh tỉnh (lãnh thổ tỉnh mới của nhãn) còn   62,844  loại       63  (tọa độ ngoài ranh tỉnh của nhãn)
+   Loại hình × slug: {'can-ho-chung-cu': {'Căn hộ chung cư': 158, 'Kho, nhà xưởng': 0, 'Khách sạn': 0, 'Nhà riêng': 0, 'Nhà trọ': 0, 'Văn phòng': 0, 'Đất': 0}, 'dat-tho-cu': {'Căn hộ chung cư': 0, 'Kho, nhà xưởng': 0, 'Khách sạn': 0, 'Nhà riêng': 0, 'Nhà trọ': 0, 'Văn phòng': 0, 'Đất': 49871}, 'khach-san': {'Căn hộ chung cư': 0, 'Kho, nhà xưởng': 0, 'Khách sạn': 22, 'Nhà riêng': 0, 'Nhà trọ': 0, 'Văn phòng': 0, 'Đất': 0}, 'kho-nha-xuong': {'Căn hộ chung cư': 0, 'Kho, nhà xưởng': 168, 'Khách sạn': 0, 'Nhà riêng': 0, 'Nhà trọ': 0, 'Văn phòng': 0, 'Đất': 0}, 'nha-mat-pho-mat-tien': {'Căn hộ chung cư': 0, 'Kho, nhà xưởng': 0, 'Khách sạn': 0, 'Nhà riêng': 12533, 'Nhà trọ': 0, 'Văn phòng': 0, 'Đất': 0}, 'phong-tro': {'Căn hộ chung cư': 0, 'Kho, nhà xưởng': 0, 'Khách sạn': 0, 'Nhà riêng': 0, 'Nhà trọ': 84, 'Văn phòng': 0, 'Đất': 0}, 'van-phong': {'Căn hộ chung cư': 0, 'Kho, nhà xưởng': 0, 'Khách sạn': 0, 'Nhà riêng': 0, 'Nhà trọ': 0, 'Văn phòng': 8, 'Đất': 0}}
+5. Đất hoặc Nhà riêng (slug dat-tho-cu, nha-mat-pho-mat-tien) còn   62,404  loại      440  (kho xưởng, căn hộ, nhà trọ, văn phòng, khách sạn)
+6. Tin bán                                           còn   62,331  loại       73  (tiêu đề 'cho thuê'/'cần thuê' không có chữ 'bán')
+7. Giá > 0 và diện tích > 0                          còn   62,324  loại        7  (giá hoặc diện tích thiếu/≤ 0)
+   Kiểm đơn vị: 34,434 tiêu đề có 'x tỷ'; Price/1000 ÷ x: trung vị 1.000, khớp ±10%: 95.3%
+8. Giá/m² trong [0,5; 1.500] triệu                   còn   57,903  loại    4,421  (giá/m² ngoài ngưỡng tuyệt đối)
+9. Khử trùng lặp theo Listing ID                     còn   46,240  loại   11,663  (trùng Listing ID, giữ bản mới nhất)
+10. Khử trùng lặp (tọa độ 5 chữ số, diện tích, giá)  còn   44,407  loại    1,833  (cùng tọa độ làm tròn, diện tích, giá; giữ tin mới nhất)
+11. Có phường trong Location                         còn   44,407  loại        0  (Location không có Phường/Xã)
+Phễu theo nhãn tỉnh (số còn lại sau mỗi bước) → results/geo/q0_pheu_bang.csv
+buoc             1. Nhãn tỉnh có ≥ 1.500 tin có tọa độ  2. Có tọa độ  3. Tọa độ trong khung Việt Nam  8. Giá/m² trong [0,5; 1.500] triệu  9. Khử trùng lặp theo Listing ID
+nhan                                                                                                                                                                      
+ba-ria-vung-tau                                   5800          2786                            2755                                2680                               251
+binh-duong                                       19566          7777                            7481                                7259                              1317
+binh-phuoc                                        4494          2822                            2819                                1767                               407
+dak-lak                                           6101          5543                            5540                                4947                              4947
+dong-nai                                         11443          6233                            6210                                4924                              4521
+ha-noi                                           45762          4813                            4800                                4750                              4750
+hai-phong                                         4196          1623                            1621                                1607                              1607
+khanh-hoa                                         7620          2773                            2770                                2472                              2472
+lam-dong                                          6064          3186                            3181                                2637                              2637
+quang-ninh                                        2779          1613                            1612                                1569                              1569
+tay-ninh                                          3325          2483                            2480                                2280                              2280
+tp-ho-chi-minh                                   72442         21698                           21638                               21011                             19482
+Tin theo vùng (tỉnh cũ theo tọa độ): {'Thành phố Hồ Chí Minh': 10473, 'Tỉnh Bình Dương': 7181, 'Tỉnh Đăk Lăk': 4645, 'Thành phố Hà Nội': 4610, 'Tỉnh Đồng Nai': 3029, 'Tỉnh Bà Rịa - Vũng Tàu': 2593, 'Tỉnh Khánh Hòa': 2279, 'Tỉnh Bình Phước': 1671, 'Tỉnh Quảng Ninh': 1485, 'Thành phố Hải Phòng': 1484, 'Tỉnh Long An': 1373, 'Tỉnh Lâm Đồng': 1319, 'Tỉnh Bình Thuận': 1097, 'Tỉnh Tây Ninh': 826, 'Tỉnh Phú Yên': 119, 'Tỉnh Đăk Nông': 111, 'Tỉnh Ninh Thuận': 85, 'Tỉnh Hải Dương': 27}
+Đối chiếu kg0 (TP. HCM cũ): kg_scope 10,473 tin; geo_q TP. HCM cũ 10,473; chung 10,473; chỉ kg0 0; chỉ geo_q 0
+Way highway 1,564,157; có tên 157,521; có tên không phải hẻm 115,255
+Đơn vị: 9,708; mức phường 28.8% tin; tin/đơn vị trung vị 2, p75 4, max 295
+ĐÃ GHI KHÓA data/lockbox/geo_q_test_ids.csv: 5,927 tin, 1,437 đơn vị; md5 9650a1f636c5dade16986a5fb518c153
+Theo vùng:
+                          tin  don_vi  tin_kiem_tra
+vung                                               
+Thành phố Hà Nội         4610    2016           728
+Thành phố Hải Phòng      1484     193           290
+Thành phố Hồ Chí Minh   10473    2522             0
+Tỉnh Bà Rịa - Vũng Tàu   2593     598           432
+Tỉnh Bình Dương          7181    1135          1278
+Tỉnh Bình Phước          1671     102           162
+Tỉnh Bình Thuận          1097     201           184
+Tỉnh Hải Dương             27      25             6
+Tỉnh Khánh Hòa           2279     472           545
+Tỉnh Long An             1373     297           169
+Tỉnh Lâm Đồng            1319     309           229
+Tỉnh Ninh Thuận            85      57            21
+Tỉnh Phú Yên              119      44            57
+Tỉnh Quảng Ninh          1485     333           321
+Tỉnh Tây Ninh             826     298           126
+Tỉnh Đăk Lăk             4645     549           669
+Tỉnh Đăk Nông             111      47            11
+Tỉnh Đồng Nai            3029     510           699
+Phát triển 38,480 tin (TP. HCM cũ 10,473); kiểm tra cuối mới 5,927 tin
+Đã lưu data/interim/geo_q/q_scope.parquet (44,407 dòng, 14 s)

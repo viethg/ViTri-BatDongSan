@@ -1,0 +1,32 @@
+10 tin ngẫu nhiên (seed 42) trong 2557; dấu: [căn hộ]/[chung cư]/[cc]
+
+ 1. r11137 | Nhà | 17.8 tỷ | 100 m² | [căn hộ]
+    tiêu đề: Tòa căn hộ 6 tầng mới xây MT Lê Văn Hưu - Mỹ An, Dòng tiền 80 tr/tháng, chỉ 17 tỷ x
+    mô tả  : Tòa căn hộ 6 tầng mới xây MT Lê Văn Hưu - Mỹ An, dòng tiền 80 tr/tháng, chỉ 17 tỷ x. Toà căn hộ 6 tầng, 9 phòng căn hộ mini, hệ thống PCCC cặp nhật đầy đủ, có t
+ 2. r149645 | Nhà | 13.9 tỷ | 100 m² | [cc]
+    tiêu đề: Bán gấp toà CHDV 4T-Sát Lê Thanh Nghị-Sẵn dòng tiền vip-Vận hành ngay-Pháp lý chuẩn-Làm việc CC
+    mô tả  : Đường Hàn Thuyên, Hòa Cường Bắc, Hải Châu Đà Nẵng [phone_number]Văn Trưởng). Thông tin chi tiết: Diện tích: 100m2 - 4 tầng gồm 12 phòng khép kín, đang cho thuê 
+ 3. r11675 | Nhà | 13.5 tỷ | 198 m² | [căn hộ]
+    tiêu đề: Tòa căn hộ sát biển Trần Văn Dư, diện tích khủng 198m2, ngang 9,6m, dòng tiền 40 tr, nhỉnh 13 tỷ
+    mô tả  : Tòa căn hộ sát biển Trần Văn Dư, diện tích khủng 198m2, ngang 9,6m, dòng tiền 40 tr/tháng, nhỉnh 13 tỷ. = Tòa căn hộ 4 tầng gồm 8 phòng cho thuê, dòng tiền 40 t
+ 4. r120217 | Nhà | 16.5 tỷ | 82 m² | [căn hộ]
+    tiêu đề: Sở hữu tòa căn hộ 5 tầng 7 phòng gần biển mỹ khê dòng tiền ổn định 7p nhỉnh 16 tỷ
+    mô tả  : SỞ HỮU TÒA CĂN HỘ 5 TẦNG 7 PHÒNG GẦN BIỂN MỸ KHÊ DÒNG TIỀN ỔN ĐỊNH DT: 82m Kết cấu đẹp 5 tầng 7 phòng full nội thất Khai thác ổn định 50 triệu/tháng Khu du lịch
+ 5. r74405 | Nhà | 15.99 tỷ | 87 m² | [căn hộ]
+    tiêu đề: CHÀO BÁN TOÀ CĂN HỘ 5 TẦNG THANG MÁY SÁT BIỂN MỸ KHÊ Sẵn dòng tiền: 55 triệu/tháng
+    mô tả  : CHÀO BÁN TOÀ CĂN HỘ 5 TẦNG THANG MÁY SÁT BIỂN MỸ KHÊ Sẵn dòng tiền: 55 triệu/tháng Giá chỉ 15,99 tỷ Mô tả sản phẩm: Toà căn hộ 5 tầng kiên cố + thang máy Gồm 7 
+ 6. r72946 | Nhà | 14.2 tỷ | 150 m² | [căn hộ]
+    tiêu đề: TÒA CĂN HỘ _ LÔ GÓC- GẦN BIỂN NGUYỄN TẤT THÀNH, THU 50TR/TH. Hạ Hồi 150 3 tầng ngang lên đến 11m
+    mô tả  : TÒA CĂN HỘ _ LÔ GÓC- GẦN BIỂN NGUYỄN TẤT THÀNH, THU 50TR/TH. Hạ Hồi 150 3 tầng ngang lên đến 11m Nhà lô góc đẹp thoáng, trước nhiều ô tô đậu đỗ ngày đêm thỏa má
+ 7. r129204 | Nhà | 15.5 tỷ | 105 m² | [căn hộ]
+    tiêu đề: Tòa căn hộ gồm 13P- dòng tiền 80 triệu/th, sát sông Hàn, gần biển- Mỹ Khê, TP ĐN- giá chỉ 15 tỷ 5
+    mô tả  : Tòa căn hộ dòng tiền 80 triệu/tháng, sát sông Hàn, gần biển - view công viên - Mỹ Khuê - NHS - TP ĐN - giá chỉ: 15 tỷ 5. - LH ngay: Đô xem nhà. - Mặt tiền đường
+ 8. r12160 | Nhà | 22.5 tỷ | 79 m² | [căn hộ]
+    tiêu đề: Cần bán nhanh toà căn hộ 7 tầng, có dòng tiền tốt hằng tháng , ngay biển Mỹ Khê
+    mô tả  : CHÀO BÁN TOÀ CĂN HỘ CAO CẤP 7 TẦNG CÓ THANG MÁY - HỆ THỐNG PCCC HIỆN ĐẠI BẬC NHẤT, CÁCH BIỂN MỸ KHÊ VÀI PHÚT, DOANH THU GẦN 2 TỶ. DT: ~80m2 mặt tiền 5m vuông vứ
+ 9. r29009 | Nhà | 8.4 tỷ | 90 m² | [căn hộ]
+    tiêu đề: Bán tòa căn hộ 5 tầng ngay Làng Đại Học - Ngũ Hành Sơn, 14 phòng gần Huỳnh Văn Nghệ, Võ Chí Công
+    mô tả  : Bán tòa căn hộ 5 tầng ngay Làng Đại Học - Ngũ Hành Sơn | 14 phòng | dòng tiền 40tr/tháng | giá 8, x tỷ. + Vị trí tọa lại tại đường Khái Đông ngay làng Đại Học, 
+10. r164263 | Nhà | 7.95 tỷ | 67.5 m² | [cc]
+    tiêu đề: CC bán nhà Hoà Minh 15, mới 100%, gần biển
+    mô tả  : - Thân gửi ACE 1%. - Mình bán nhà: 14 Hoà Minh 15 - Đà Nẵng - đường 5,5m lề 3m - có thể cho thuê ngay 25 triệu/tháng. - DT sử dụng: 207m2, 3 tầng mới 100% - hướ

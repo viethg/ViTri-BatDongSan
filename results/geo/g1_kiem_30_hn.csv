@@ -1,0 +1,31 @@
+﻿unit_id,ten_duong,phuong,nguon_phuong,ly_do,n_tin,chieu_dai_m,lat,lon,trong_phuong_300m,duong_gan_nhat,kc_duong_gan_nhat_m,kc_duong_cung_ten_m,kc_tam_phuong_m,ban_kinh_tuong_duong_m,xa_tam,sai
+hang thung|Hoàn Kiếm|Hàng Đào,Hàng Thùng,Hoàn Kiếm|Hàng Đào,kontur,giap_ranh,1,69,21.03218,105.85422,True,Phố Hàng Thùng,0.0,0.0,537,149,True,False
+huong vien|Hai Bà Trưng|Đồng Nhân,Hương Viên,Hai Bà Trưng|Đồng Nhân,kontur,exact,33,555,21.01163,105.85648,True,Phố Hương Viên,7.7,7.7,63,219,False,False
+vu quynh|Nam Từ Liêm|Mễ Trì,Vũ Quỳnh,Nam Từ Liêm|Mễ Trì,kontur,exact,1,1270,21.01585,105.77288,True,Phố Vũ Quỳnh,7.1,7.1,1529,1200,False,False
+chan cam|Hoàn Kiếm|Hàng Trống,Chân Cầm,Hoàn Kiếm|Hàng Trống,kontur,exact,5,135,21.03027,105.84829,True,Phố Chân Cầm,0.0,0.0,253,342,False,False
+phuc thanh|Hà Đông|Yên Nghĩa,Phúc Thành,Hà Đông|Yên Nghĩa,kontur,giap_ranh,1,548,20.93286,105.71469,True,Phố Phúc Thành,19.3,19.3,2962,1570,False,False
+hai boi|Đông Anh|Hải Bối,Hải Bối,Đông Anh|Hải Bối,osm_cu,exact,99,800,21.11464,105.80189,True,Đường Hải Bối,0.3,0.3,622,1583,False,False
+tran dang ninh|Cầu Giấy|Nghĩa Tân,Trần Đăng Ninh,Cầu Giấy|Nghĩa Tân,osm_cu,giap_ranh,14,518,21.03795,105.7935,True,Phố Trần Đăng Ninh,0.6,0.6,851,579,False,False
+huu hoa|Thanh Trì|Hữu Hòa,Hữu Hòa,Thanh Trì|Hữu Hòa,osm_cu,exact,64,3113,20.9435,105.80252,True,Hữu Hòa,313.7,313.7,364,966,False,False
+nguyet que 15|Long Biên|Việt Hưng,Nguyệt Quế 15,Long Biên|Việt Hưng,kontur,giap_ranh,1,201,21.04511,105.90592,True,Nguyệt Quế 15,0.0,0.0,860,1084,False,False
+an trach|Đống Đa|Ô Chợ Dừa,An Trạch,Đống Đa|Ô Chợ Dừa,kontur,exact,20,163,21.02724,105.82836,True,Phố An Trạch,0.0,0.0,776,600,False,False
+hoa phuong 5|Long Biên|Phúc Lợi,Hoa Phượng 5,Long Biên|Phúc Lợi,kontur,exact,3,196,21.04389,105.91748,True,Hoa Phượng 5,0.0,0.0,872,1408,False,False
+duc giang|Long Biên|Ngọc Thụy,Đức Giang,Long Biên|Ngọc Thụy,kontur,giap_ranh,1,363,21.069,105.88218,True,Phố Đức Giang,0.0,0.0,2506,1694,False,False
+son tay|Ba Đình|Kim Mã,Sơn Tây,Ba Đình|Kim Mã,kontur,exact,25,190,21.03296,105.83115,True,Phố Sơn Tây,0.0,0.0,684,375,False,False
+ngoc ha|Ba Đình|Điện Biên,Ngọc Hà,Ba Đình|Điện Biên,kontur,exact,5,193,21.03382,105.83148,True,Phố Ngọc Hà,0.0,0.0,666,548,False,False
+ngo thi nham|Hai Bà Trưng|Nguyễn Du,Ngô Thì Nhậm,Hai Bà Trưng|Nguyễn Du,kontur,giap_ranh,1,538,21.01666,105.85318,True,Phố Trần Xuân Soạn,21.5,22.0,379,402,False,False
+quang trung|Hoàn Kiếm|Hàng Trống,Quang Trung,Hoàn Kiếm|Hàng Trống,kontur,exact,1,209,21.02582,105.84991,True,Phố Quang Trung,0.0,0.0,376,342,False,False
+ngoc trai 8|Gia Lâm|Dương Xá,Ngọc Trai 8,Gia Lâm|Dương Xá,kontur,giap_ranh,10,227,20.99684,105.94849,True,Ngọc Trai 8,0.0,0.0,1890,1254,False,False
+179|Gia Lâm|Dương Xá,179,Gia Lâm|Dương Xá,kontur,ref,1,231,21.00192,105.96651,True,Đường Ỷ Lan,0.0,,74,1254,False,True
+lam du|Long Biên|Bồ Đề,Lâm Du,Long Biên|Bồ Đề,kontur,exact,122,1560,21.03558,105.8728,True,Đường Lâm Du,0.7,0.7,90,1147,False,False
+tho thap|Cầu Giấy|Quan Hoa,Thọ Tháp,Cầu Giấy|Quan Hoa,osm_cu,giap_ranh,1,181,21.03029,105.79362,True,Phố Thọ Tháp,0.0,0.0,837,584,False,False
+van khe|Hà Đông|Kiến Hưng,Văn Khê,Hà Đông|Kiến Hưng,kontur,exact,2,1565,20.95336,105.77983,True,Phố Văn Khê,11.9,11.9,590,1161,False,False
+tinh lo 312|Mê Linh|Thạch Đà,Tỉnh lộ 312,Mê Linh|Thạch Đà,osm_cu,ref,3,2316,21.17642,105.67896,True,Đường tỉnh 312,219.3,,914,1562,False,True
+nui truc|Ba Đình|Ngọc Khánh,Núi Trúc,Ba Đình|Ngọc Khánh,kontur,giap_ranh,4,9,21.03143,105.8216,True,Phố Núi Trúc,0.0,0.0,1269,580,True,False
+tran hung dao|Hoàn Kiếm|Hàng Bài,Trần Hưng Đạo,Hoàn Kiếm|Hàng Bài,kontur,exact,3,529,21.02105,105.85201,True,Phố Trần Hưng Đạo,0.7,0.7,25,292,False,False
+hoe thi|Nam Từ Liêm|Phương Canh,Hòe Thị,Nam Từ Liêm|Phương Canh,kontur,exact,59,34,21.03497,105.7402,True,Phố Hòe Thị,0.0,0.0,1000,941,False,False
+quoc lo 21a|Chương Mỹ|Mỹ Lương,Quốc lộ 21A,Chương Mỹ|Mỹ Lương,osm_cu,ref,1,1083,20.82681,105.64281,True,Quốc lộ 21A - Đường Hồ Chí Minh,24.5,,2191,1508,False,True
+yet kieu|Hoàn Kiếm|Trần Hưng Đạo,Yết Kiêu,Hoàn Kiếm|Trần Hưng Đạo,kontur,exact,7,240,21.02143,105.84305,True,Phố Yết Kiêu,0.0,0.0,453,383,False,False
+phu my|Nam Từ Liêm|Mỹ Đình 1,Phú Mỹ,Nam Từ Liêm|Mỹ Đình 1,kontur,giap_ranh,186,399,21.02999,105.77066,True,Đường Phú Mỹ,12.0,12.0,1157,843,False,False
+nguy nhu kon tum|Thanh Xuân|Thanh Xuân Bắc,Ngụy Như Kon Tum,Thanh Xuân|Thanh Xuân Bắc,kontur,giap_ranh,33,300,20.99839,105.7998,True,Phố Ngụy Như Kon Tum,1.3,1.3,545,398,False,False
+duc dien|Bắc Từ Liêm|Minh Khai,Đức Diễn,Bắc Từ Liêm|Minh Khai,kontur,giap_ranh,8,21,21.04936,105.74931,True,Đường Đức Diễn,0.0,0.0,1157,1252,False,False

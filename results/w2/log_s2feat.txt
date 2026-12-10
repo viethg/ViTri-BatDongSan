@@ -1,0 +1,25 @@
+Ảnh (6, 3198, 5078); điểm ảnh hợp lệ 100.0%; điểm lấy mẫu 6,349
+  ndvi: trung vị tại điểm (500 m) 0.226
+  ndbi: trung vị tại điểm (500 m) 0.061
+  mndwi: trung vị tại điểm (500 m) -0.286
+  do_sang: trung vị tại điểm (500 m) 0.140
+  ti_le_xay_dung: trung vị tại điểm (500 m) 0.607
+  ti_le_nuoc: trung vị tại điểm (500 m) 0.002
+  W2\sat\listing_sat_indices.parquet: (50537, 25); thiếu 0.00%
+Khoảng kéo giãn RGB (p1–p99): [157.0, 350.0, 222.0] [2384.0, 2283.0, 2013.0]
+  imagenet 1120 m: PCA 32 chiều giữ 66.2% phương sai; 8 chiều đầu 43.3%
+    biến thiên giữa đơn vị / trong đơn vị (8 chiều đầu): 0.889 / 0.209
+  W2\sat\listing_sat_imagenet_112.parquet: (50537, 50); thiếu 0.00%
+  imagenet 2240 m: PCA 32 chiều giữ 72.1% phương sai; 8 chiều đầu 46.6%
+    biến thiên giữa đơn vị / trong đơn vị (8 chiều đầu): 0.916 / 0.112
+  W2\sat\listing_sat_imagenet_224.parquet: (50537, 50); thiếu 0.00%
+  SSL4EO: thiếu ['fc.weight', 'fc.bias'], thừa []
+  ssl4eo cửa sổ 1120 m: (6349, 2048), 470 giây
+  ssl4eo 1120 m: PCA 32 chiều giữ 89.0% phương sai; 8 chiều đầu 70.9%
+    biến thiên giữa đơn vị / trong đơn vị (8 chiều đầu): 0.877 / 0.158
+  W2\sat\listing_sat_ssl4eo_112.parquet: (50537, 50); thiếu 0.00%
+  ssl4eo cửa sổ 2240 m: (6349, 2048), 444 giây
+  ssl4eo 2240 m: PCA 32 chiều giữ 92.1% phương sai; 8 chiều đầu 76.6%
+    biến thiên giữa đơn vị / trong đơn vị (8 chiều đầu): 0.901 / 0.068
+  W2\sat\listing_sat_ssl4eo_224.parquet: (50537, 50); thiếu 0.00%
+Xong

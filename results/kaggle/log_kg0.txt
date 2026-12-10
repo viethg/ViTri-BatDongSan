@@ -1,0 +1,28 @@
+md5 file nguồn: c15ffa124982d525f7a68f2d02de5c88
+0. Toàn bộ file: 236,226 dòng
+1. TP. HCM (Province)                            còn   72,442  loại  163,784  (Province khác tp-ho-chi-minh)
+2. Có tọa độ                                     còn   21,698  loại   50,744  (thiếu Latitude/Longitude)
+   (trong đó tọa độ đảo lat/lon: 4; không sửa, loại cùng bước 3)
+   tọa độ ngoài khung Việt Nam (lat 8–24, lon 102–110, gồm giá trị hỏng): 60
+   trong hình chữ nhật bao TP. HCM cũ: 17,055; trong đa giác: 11,198 (hình chữ nhật gồm cả phần Bình Dương, Long An, Đồng Nai)
+3. Tọa độ trong TP. HCM cũ (đa giác Kontur 2023) còn   11,198  loại   10,500  (tọa độ hỏng, đảo, hoặc ngoài ranh TP. HCM cũ (Bình Dương, BR-VT…))
+   Loại hình trước bước 4: {'Đất': 5949, 'Nhà riêng': 5030, 'Kho, nhà xưởng': 111, 'Nhà trọ': 55, 'Căn hộ chung cư': 47, 'Văn phòng': 5, 'Khách sạn': 1}
+4. Loại hình Đất hoặc Nhà riêng                  còn   10,979  loại      219  (kho xưởng, căn hộ, nhà trọ, văn phòng, khách sạn)
+   Slug: {'dat-tho-cu': 5949, 'nha-mat-pho-mat-tien': 5030} | tiêu đề 'cho thuê' không có 'bán': 36 | tiêu đề có cả 'thuê' và 'bán': 27 (giữ)
+5. Tin bán                                       còn   10,943  loại       36  (tiêu đề 'cho thuê'/'cần thuê' không có chữ 'bán')
+6. Giá > 0 và diện tích > 0                      còn   10,943  loại        0  (giá hoặc diện tích thiếu/≤ 0)
+   Kiểm đơn vị: 6,532 tiêu đề có 'x tỷ'; Price/1000 ÷ x: trung vị 1.000, khớp ±10%: 87.2%, lệch ~1000 lần: 0.0%
+   giá/m² (triệu): p1 1.04, trung vị 47.77, p99 425.00
+7. Giá/m² trong [0,5; 1.500] triệu               còn   10,878  loại       65  (giá/m² ngoài ngưỡng tuyệt đối (PROTOCOL 1.2))
+8. Khử trùng lặp theo Listing ID                 còn   10,878  loại        0  (trùng Listing ID, giữ bản cập nhật mới nhất)
+9. Khử trùng lặp (tọa độ 5 chữ số, diện tích, giá) còn   10,473  loại      405  (cùng tọa độ làm tròn, diện tích, giá; giữ tin mới nhất)
+   Location: có phường 100.0% (113 phường/xã); có tên đường 27.8% (chỉ ghi nhận, không dùng)
+   Location có hậu tố '(Mới)': 100.0%
+10. Có phường trong Location                     còn   10,473  loại        0  (Location không có Phường/Xã)
+
+Phạm vi cuối: 10473 | loại: {'Đất': 5632, 'Nhà riêng': 4841} | Position: {'Đường chính': 4438, nan: 3348, 'Trong hẻm': 2687}
+Ngày cập nhật: từ 2025-08-14 18:36:00 đến 2025-09-13 20:58:00 | theo tháng: {Period('2025-08', 'M'): 3215, Period('2025-09', 'M'): 7258}
+Tỉ lệ có giá trị: {'Width': 0.919, 'Length': 0.686, 'Bedrooms': 0.374, 'Bathrooms': 0.239, 'Floors': 0.382, 'Direction': 0.285, 'Position': 0.68, 'Alley Width': 0.421, 'Road Type': 0.4}
+Alley Width theo Position (trung vị, n): {'median': {'Trong hẻm': 6.0, 'thiếu': 8.0, 'Đường chính': 10.0}, 'count': {'Trong hẻm': 1564, 'thiếu': 392, 'Đường chính': 2454}}
+giá/m² phạm vi cuối (triệu): p25 14.1, trung vị 48.5, p75 100.8
+Đã lưu data\interim\kaggle\kg_scope.parquet md5 ef9933b9f2afbf23879c14e4a4f2a43e

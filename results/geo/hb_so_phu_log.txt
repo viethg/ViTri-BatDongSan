@@ -1,0 +1,19 @@
+
+===== hb3 số phụ 2026-12-09 15:03:09 | RAM trống 4.8 GB =====
+Đà Nẵng: trong hành lang (mọi tin CV) 1,561; gần đường sắp có ≤ 500 m 12,626
+  dn nen: MdAPE 13.387% (209 s)
+  dn h1: MdAPE 13.391% (206 s)
+  dn h2: MdAPE 13.424% (183 s)
+Kiểm tái tạo L3 S1: MdAPE tính lại 13.387% so với đã lưu 13.387%; lệch dự đoán lớn nhất 0.00e+00
+  Đà Nẵng + h1: Δ MdAPE +0.003 [-0.084; +0.098]
+  Đà Nẵng + h2: Δ MdAPE +0.037 [-0.068; +0.117]
+Bộ thứ hai: trong hành lang 446; gần đường sắp có ≤ 500 m (TP. HCM cũ) 1,889
+  E++ nen: MdAPE 25.643% (17 s)
+  E++ h1: MdAPE 25.553% (18 s)
+  E++ h2: MdAPE 25.580% (18 s)
+Kiểm tái tạo E++: MdAPE tính lại 25.643% so với geo_t 25.643%; lệch dự đoán lớn nhất 0.00e+00
+  Gộp + h1: Δ MdAPE -0.090 [-0.340; +0.189]
+  Gộp + h2: Δ MdAPE -0.063 [-0.299; +0.187]
+  TP. HCM cũ + h1: Δ MdAPE +0.109 [-0.321; +0.480]
+  TP. HCM cũ + h2: Δ MdAPE +0.147 [-0.294; +0.586]
+đã ghi results/geo/hb_so_phu.csv

@@ -1,0 +1,32 @@
+{
+ "cau_hinh": "v6_thu_24",
+ "R2_s42": 0.8409741560087558,
+ "tham_so": {
+  "n_estimators": 2000,
+  "learning_rate": 0.01,
+  "num_leaves": 63,
+  "min_child_samples": 30,
+  "subsample": 0.7,
+  "subsample_freq": 1,
+  "colsample_bytree": 0.8,
+  "reg_lambda": 1.0,
+  "random_state": 42,
+  "n_jobs": 8,
+  "verbose": -1
+ },
+ "co_toa_can_ho": "co",
+ "dR2_s42": 0.005321314134479449,
+ "lo": 0.003363160998369885,
+ "hi": 0.007353325747638034,
+ "dR2_5_lan": {
+  "fold_don_vi_s42": 0.005321314134479449,
+  "fold_don_vi_s43": 0.005834925928419499,
+  "fold_don_vi_s44": 0.005713676479216279,
+  "fold_don_vi_s45": 0.005317352335053149,
+  "fold_don_vi_s46": 0.006451768277452863
+ },
+ "dR2_tb_s43_s46": 0.005829430755035447,
+ "luat_a": true,
+ "luat_b": true,
+ "bac_cuoi": "v6"
+}

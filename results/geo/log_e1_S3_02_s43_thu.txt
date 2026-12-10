@@ -1,0 +1,11 @@
+
+===== 2026-12-05 22:21 | S3_02_s43 (fold_don_vi_s43, mức học 2%) | thử=True | pid 388 =====
+S3: giữ 60/2,973 nhóm đơn vị; tin học mỗi fold 1,713–1,713
+L0: thử 1 fold, R² -0.0646 (0 giây)
+L0nn: thử 1 fold, R² 0.0278 (0 giây)
+K1: thử 1 fold, R² 0.1609 (0 giây)
+K2: thử 1 fold, R² 0.3451 (0 giây)
+K3: thử 1 fold, R² 0.2630 (0 giây)
+K5: thử 1 fold, R² 0.2276 (0 giây)
+K5nn: thử 1 fold, R² 0.2639 (0 giây)
+Xong S3_02_s43 (0.0 phút)

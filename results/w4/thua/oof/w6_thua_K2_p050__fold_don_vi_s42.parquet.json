@@ -1,0 +1,11 @@
+{
+ "md5": {
+  "data/processed/df_scope_p1.parquet": "0028bac9c33c79cef81b40871f2d728a",
+  "results/w2/folds_p1.parquet": "c81f8c0cf0d4055866bb14169f6cf4e3",
+  "results/w2/groups_p1.parquet": "8913ac8b93c017431d13520e174ff9d3"
+ },
+ "git_commit": "d1c413fa30714e4d84865b9289a64ba8c2827277",
+ "muc": 0.5,
+ "seed_rut": 42,
+ "cau_hinh": "PARAMS_V4"
+}

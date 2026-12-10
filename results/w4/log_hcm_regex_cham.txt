@@ -1,0 +1,42 @@
+  lệch số tầng (không lửng): h593956 nhãn 4.0 regex 3.0
+  lệch số tầng (không lửng): h962894 nhãn 3.0 regex 6.0
+  lệch số tầng (không lửng): h104420 nhãn 1.0 regex 5.0
+  lệch số tầng (không lửng): h979457 nhãn 3.0 regex 4.0
+  cờ co_kiet đọc thừa: h1246177
+  cờ co_mat_tien đọc thừa: h828125
+  cờ co_mat_tien đọc thừa: h1123045
+  cờ co_mat_tien đọc thừa: h962894
+  cờ co_mat_tien đọc thừa: h1333558
+  cờ co_mat_tien đọc thừa: h899507
+  cờ co_mat_tien đọc thừa: h843601
+  cờ co_mat_tien đọc thừa: h93077
+  cờ co_mat_tien đọc thừa: h1045956
+  cờ co_kinh_doanh đọc thừa: h526968
+  cờ co_dang_thue đọc thừa: h744653
+  cờ co_khu_do_thi đọc thừa: h662670
+  cờ co_khu_do_thi đọc thừa: h1123045
+  cờ co_khu_do_thi đọc thừa: h46134
+  cờ co_khu_do_thi đọc thừa: h1301731
+  cờ co_khu_do_thi đọc thừa: h1351009
+  cờ co_can_gap đọc thừa: h894740
+
+ loai               truong  n_ca_hai  precision bo_sot doc_thua  n_regex_1  n_nhan_1  recall                    dat
+số đo             mặt tiền      41.0      1.000   2/43      0/7        NaN       NaN     NaN                    đạt
+số đo        độ rộng đường      21.0      1.000   1/22     1/28        NaN       NaN     NaN                    đạt
+số đo số tầng (không lửng)      40.0      0.900   1/41      1/5        NaN       NaN     NaN                    đạt
+số đo            phòng ngủ      25.0      1.000   0/25     0/25        NaN       NaN     NaN                    đạt
+số đo             phòng WC      20.0      1.000   0/20     0/30        NaN       NaN     NaN                    đạt
+   cờ              co_kiet       NaN      0.963    NaN      NaN       27.0      27.0   0.963                    đạt
+   cờ          co_mat_tien       NaN      0.667    NaN      NaN       24.0      16.0   1.000      KHÔNG ĐẠT (< 0,8)
+   cờ            co_lo_goc       NaN      1.000    NaN      NaN        6.0       6.0   1.000                    đạt
+   cờ        co_2_mat_tien       NaN      1.000    NaN      NaN        4.0       7.0   0.571                    đạt
+   cờ              co_cap4       NaN      1.000    NaN      NaN        6.0       6.0   1.000                    đạt
+   cờ                co_so       NaN      1.000    NaN      NaN       24.0      28.0   0.857                    đạt
+   cờ               co_oto       NaN      1.000    NaN      NaN       19.0      24.0   0.792                    đạt
+   cờ        co_kinh_doanh       NaN      0.947    NaN      NaN       19.0      20.0   0.900                    đạt
+   cờ          co_gan_bien       NaN      1.000    NaN      NaN        1.0       1.0   1.000                    đạt
+   cờ          co_noi_that       NaN      1.000    NaN      NaN       10.0      10.0   1.000                    đạt
+   cờ         co_dang_thue       NaN      0.875    NaN      NaN        8.0      11.0   0.636                    đạt
+   cờ        co_khu_do_thi       NaN      0.000    NaN      NaN        5.0       1.0   0.000      KHÔNG ĐẠT (< 0,8)
+   cờ           co_can_gap       NaN      0.875    NaN      NaN        8.0      10.0   0.700                    đạt
+   cờ        co_toa_can_ho       NaN        NaN    NaN      NaN        0.0       0.0     NaN không có tin regex = 1

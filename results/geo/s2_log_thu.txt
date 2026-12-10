@@ -1,0 +1,19 @@
+
+===== S2 biểu diễn mạng đường THỬ 2026-12-07 00:38:40 (pid 14432) =====
+1,485 tin (gồm tập kiểm tra, chỉ tọa độ); lãnh thổ: {'quangninh': 1485}
+Đọc đường xong (2 s); way giữ: quangninh 117,099
+  [quangninh] đồ thị: 1,193,576 nút OSM → 213,935 nút giao/đầu mút, 242,157 cạnh (3 s)
+
+===== S2 biểu diễn mạng đường THỬ 2026-12-07 00:51:21 (pid 31084) =====
+1,485 tin (gồm tập kiểm tra, chỉ tọa độ); lãnh thổ: {'quangninh': 1485}
+Đọc đường xong (1 s); way giữ: quangninh 117,099
+  [quangninh] đồ thị: 1,193,576 nút OSM → 213,935 nút giao/đầu mút, 242,157 cạnh (2 s)
+
+===== S2 biểu diễn mạng đường THỬ 2026-12-07 01:03:40 (pid 5492) =====
+1,485 tin (gồm tập kiểm tra, chỉ tọa độ); lãnh thổ: {'quangninh': 1485}
+Đọc đường xong (2 s); way giữ: quangninh 117,099
+  [quangninh] đồ thị: 1,193,576 nút OSM → 36,375 nút giao/đầu mút, 45,345 cạnh (2 s)
+  [quangninh] epoch 1: 82,213,579 cặp, loss 0.060 (184 s, 0.45 triệu cặp/s)
+  [quangninh] epoch 2: 164,427,551 cặp, loss 0.037 (376 s, 0.44 triệu cặp/s)
+  [quangninh] xong (380 s), khoảng cách tới nút gần nhất trung vị 34 m
+S2 xong 382 s; tỉ lệ tin thiếu véc-tơ 0.0000

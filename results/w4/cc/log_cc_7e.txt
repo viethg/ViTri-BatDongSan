@@ -1,0 +1,45 @@
+
+===== 2026-11-26 16:16 | qd | điểm 382 | commit 38fd1bfe08893ed6ef130c88b324766a8fa063d2 =====
+Phần CV chung cư: 7,848 tin; 58 dự án; 140 nhóm dự án; phương sai y 0.1720
+Cột điều chế, tỷ lệ có giá trị / tỷ lệ bằng 1: do_sau_lo 0.6%; dien_tich_san 0.4%; hem_xe_hoi 100.0%/0.1%; no_hau 100.0%/0.1%; top_hau 100.0%/0.0%; lo_goc 100.0%/18.2%; so_rieng 100.0%/3.5%; chinh_chu 100.0%/8.8%; ban_gap 100.0%/4.9%; nha_nat_dat_trong 100.0%/0.1%; kinh_doanh 100.0%/4.3%; view 100.0%/44.5%; phap_ly_yeu 100.0%/0.4%; thang_may 100.0%/3.0%; dong_tien 100.0%/15.3%
+Kho đếm: 23,760 cụm (≥ 20 văn bản); loại 0 cụm lóng giá (15 giây)
+  c3 + c3_7e fold 0: xong (4 giây)
+  c3 + c3_7e fold 1: xong (9 giây)
+  c3 + c3_7e fold 2: xong (13 giây)
+  c3 + c3_7e fold 3: xong (20 giây)
+  c3 + c3_7e fold 4: xong (25 giây)
+Kiểm c3: lệch lớn nhất so với OOF c3b đã lưu 0.00e+00
+c3: R² 0.1982 | MdAPE 18.59%
+c3_7e: R² 0.2719 | MdAPE 17.81%
+c3_7e − c3: R² 0.1982 → 0.2719 | ΔR² +0.0737 [+0.0125; +0.1701] | ΔMdAPE -0.77 [-2.44; +0.56] | ΔMAE -0.65 [-1.93; +0.48] | ΔPPE10 +1.04 [-0.67; +3.02] | ΔPPE20 +1.49 [-1.62; +4.61] → QUA LUẬT nhưng ΔR² > 0,02: chỉ GIỮ khi kiểm rò rỉ (chế độ kiem) đạt
+Kết thúc 16:17
+
+===== 2026-11-26 16:17 | kiem | điểm 382 | commit 38fd1bfe08893ed6ef130c88b324766a8fa063d2 =====
+Phần CV chung cư: 7,848 tin; 58 dự án; 140 nhóm dự án; phương sai y 0.1720
+Cột điều chế, tỷ lệ có giá trị / tỷ lệ bằng 1: do_sau_lo 0.6%; dien_tich_san 0.4%; hem_xe_hoi 100.0%/0.1%; no_hau 100.0%/0.1%; top_hau 100.0%/0.0%; lo_goc 100.0%/18.2%; so_rieng 100.0%/3.5%; chinh_chu 100.0%/8.8%; ban_gap 100.0%/4.9%; nha_nat_dat_trong 100.0%/0.1%; kinh_doanh 100.0%/4.3%; view 100.0%/44.5%; phap_ly_yeu 100.0%/0.4%; thang_may 100.0%/3.0%; dong_tien 100.0%/15.3%
+Kho đếm: 23,760 cụm (≥ 20 văn bản); loại 0 cụm lóng giá (9 giây)
+Quét: từ vựng 23,704 cụm; la_gia 1,201 (4.2% |hệ số|); có đơn vị giá 0 (0.00%); số liền đơn vị giá 0
+  20 cụm |hệ số| lớn nhất: landmark +1.00; square +0.92; times square +0.87; times +0.86; the legend +0.77; ori -0.71; legend +0.66; m landmark +0.63; fpt -0.48; chiểu -0.43; liên chiểu -0.43; ori garden -0.42; mia -0.41; chung cư -0.40; m +0.40; chung -0.40; plaza -0.39; the legend đà +0.38; toà căn hộ +0.37; square đà nẵng +0.35
+
+===== 2026-11-26 16:18 | kiem | điểm 382 | commit 38fd1bfe08893ed6ef130c88b324766a8fa063d2+sua_chua_commit =====
+Phần CV chung cư: 7,848 tin; 58 dự án; 140 nhóm dự án; phương sai y 0.1720
+Cột điều chế, tỷ lệ có giá trị / tỷ lệ bằng 1: do_sau_lo 0.6%; dien_tich_san 0.4%; hem_xe_hoi 100.0%/0.1%; no_hau 100.0%/0.1%; top_hau 100.0%/0.0%; lo_goc 100.0%/18.2%; so_rieng 100.0%/3.5%; chinh_chu 100.0%/8.8%; ban_gap 100.0%/4.9%; nha_nat_dat_trong 100.0%/0.1%; kinh_doanh 100.0%/4.3%; view 100.0%/44.5%; phap_ly_yeu 100.0%/0.4%; thang_may 100.0%/3.0%; dong_tien 100.0%/15.3%
+Kho đếm: 23,760 cụm (≥ 20 văn bản); loại 0 cụm lóng giá (16 giây)
+Quét: từ vựng 23,704 cụm; la_gia 1,201 (4.2% |hệ số|); có đơn vị giá 0 (0.00%); số liền đơn vị giá 0
+  20 cụm |hệ số| lớn nhất: landmark +1.00; square +0.92; times square +0.87; times +0.86; the legend +0.77; ori -0.71; legend +0.66; m landmark +0.63; fpt -0.48; chiểu -0.43; liên chiểu -0.43; ori garden -0.42; mia -0.41; chung cư -0.40; m +0.40; chung -0.40; plaza -0.39; the legend đà +0.38; toà căn hộ +0.37; square đà nẵng +0.35
+Gần trùng (văn bản đã che trùng + diện tích ±1%): 0 tin; tin mẫu: 0 tin
+  gần trùng: CÓ: n 0 (< 30)
+  gần trùng: KHÔNG   n   7,848 | ΔR² +0.0737 [+0.0125; +0.1701] | phần giảm SSE 100.0%
+  tin mẫu: CÓ: n 0 (< 30)
+  tin mẫu: KHÔNG     n   7,848 | ΔR² +0.0737 [+0.0125; +0.1701] | phần giảm SSE 100.0%
+gần trùng: nhóm KHÔNG ΔR² +0.0737; nhóm CÓ 0.0% phần giảm SSE → đạt
+tin mẫu: nhóm KHÔNG ΔR² +0.0737; nhóm CÓ 0.0% phần giảm SSE → đạt
+Phép giả: xáo văn bản giữa các tin (seed 42); chỉ điểm Ridge, không 15 cột điều chế.
+  c3_7e-giả fold 0: xong (9 giây)
+  c3_7e-giả fold 1: xong (20 giây)
+  c3_7e-giả fold 2: xong (25 giây)
+  c3_7e-giả fold 3: xong (31 giây)
+  c3_7e-giả fold 4: xong (37 giây)
+c3_7e-giả − c3: R² 0.1982 → 0.1949 | ΔR² -0.0033 [-0.0354; +0.0258] → KHÔNG đạt
+Kết luận kiểm rò rỉ: CÓ MỤC KHÔNG ĐẠT → không giữ c3_7e cho tới khi người dùng quyết
+Kết thúc 16:19

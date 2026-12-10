@@ -1,0 +1,96 @@
+﻿nhan,phep,nhom,chi_so,gia_tri,ktc_lo,ktc_hi,n_tin,n_pk,ghi_chu
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT đã thấy,SSE_c0,429.26136533780596,,,7435.0,14.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT đã thấy,MdAPE_c0,14.274646990210849,11.973104355725972,17.240554599235796,7435.0,14.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT đã thấy,MdPE_c0,6.412211738040252,,,7435.0,14.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT đã thấy,R2_c0,-0.15409156737263263,-0.9626713109449626,0.29263205759566857,7435.0,14.0,R² trong nhóm
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT đã thấy,SSE_c1,623.3186350869273,,,7435.0,14.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT đã thấy,MdAPE_c1,15.34731913106111,8.326618211355088,36.133046804822726,7435.0,14.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT đã thấy,MdPE_c1,6.32123116736536,,,7435.0,14.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT đã thấy,R2_c1,-0.6758246574879583,-2.4330743079967236,0.3431086635315243,7435.0,14.0,R² trong nhóm
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT đã thấy,SSE_c2,237.30816572379007,,,7435.0,14.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT đã thấy,MdAPE_c2,7.561198401099589,5.796392870581435,10.869985673210294,7435.0,14.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT đã thấy,MdPE_c2,-0.6478489866504455,,,7435.0,14.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT đã thấy,R2_c2,0.3619846204538628,-0.011793333703481361,0.6001932176654317,7435.0,14.0,R² trong nhóm
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT đã thấy,SSE_c3,267.44018894861716,,,7435.0,14.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT đã thấy,MdAPE_c3,9.645029676961524,6.976777898248482,14.026284751436982,7435.0,14.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT đã thấy,MdPE_c3,-0.10050926662954485,,,7435.0,14.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT đã thấy,R2_c3,0.2809731045810493,-0.01029975156675174,0.4431753286507696,7435.0,14.0,R² trong nhóm
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT đã thấy,dSSE_c1-c0,194.05726974912142,-44.68814425809775,496.33898906804046,7435.0,14.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT đã thấy,dR2_c1-c0,-0.5217330901153256,-1.5740895008313522,0.11160383550078554,7435.0,14.0,R² trong nhóm
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT đã thấy,dSSE_c2-c0,-191.95319961401583,-414.496546884824,-10.956926654844326,7435.0,14.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT đã thấy,dR2_c2-c0,0.5160761878264954,0.02389971434826827,1.2386255633449854,7435.0,14.0,R² trong nhóm
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT đã thấy,dSSE_c3-c0,-161.82117638918876,-386.41183922723195,3.466903515850138,7435.0,14.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT đã thấy,dR2_c3-c0,0.4350646719536819,-0.009480573992950225,1.2196363724374981,7435.0,14.0,R² trong nhóm
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT chưa thấy,SSE_c0,279.9930691501463,,,2114.0,12.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT chưa thấy,MdAPE_c0,22.672428006984408,17.82690680392167,32.90137222499278,2114.0,12.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT chưa thấy,MdPE_c0,-13.715942319477787,,,2114.0,12.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT chưa thấy,R2_c0,-0.6717177707410975,-2.080997817663997,-0.34968242487268714,2114.0,12.0,R² trong nhóm
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT chưa thấy,SSE_c1,267.48425912403764,,,2114.0,12.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT chưa thấy,MdAPE_c1,22.850285462797725,14.560451776534231,42.34027099967103,2114.0,12.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT chưa thấy,MdPE_c1,8.020632227845947,,,2114.0,12.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT chưa thấy,R2_c1,-0.5970330648841227,-2.42167062104736,0.05494582685035145,2114.0,12.0,R² trong nhóm
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT chưa thấy,SSE_c2,266.7427118444855,,,2114.0,12.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT chưa thấy,MdAPE_c2,26.13890140063183,15.739270739674959,40.78905966229258,2114.0,12.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT chưa thấy,MdPE_c2,0.14365900036538148,,,2114.0,12.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT chưa thấy,R2_c2,-0.5926056061301088,-2.2312150585308643,-0.2938170580518852,2114.0,12.0,R² trong nhóm
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT chưa thấy,SSE_c3,166.8122074703635,,,2114.0,12.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT chưa thấy,MdAPE_c3,16.189544950922752,11.616314250653392,24.45247319191107,2114.0,12.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT chưa thấy,MdPE_c3,-2.0909491966693117,,,2114.0,12.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT chưa thấy,R2_c3,0.004036305430056064,-0.6160604548940986,0.13828883597063193,2114.0,12.0,R² trong nhóm
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT chưa thấy,dSSE_c1-c0,-12.508810026108645,-146.25074754502623,143.6521494589788,2114.0,12.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT chưa thấy,dR2_c1-c0,0.07468470585697484,-1.1329282986003504,1.3803889888185856,2114.0,12.0,R² trong nhóm
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT chưa thấy,dSSE_c2-c0,-13.250357305660845,-135.34127947794477,118.64025861017524,2114.0,12.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT chưa thấy,dR2_c2-c0,0.07911216461098869,-0.876528383137764,1.4627126569234803,2114.0,12.0,R² trong nhóm
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT chưa thấy,dSSE_c3-c0,-113.18086167978281,-209.10026056071544,-40.569425897534714,2114.0,12.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT chưa thấy,dR2_c3-c0,0.6757540761711536,0.3906200405568813,1.7288928517892173,2114.0,12.0,R² trong nhóm
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,toàn bộ,SSE_c0,709.2544344879523,,,9549.0,26.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,toàn bộ,MdAPE_c0,15.588106764082998,13.409991372171186,18.881352355395343,9549.0,26.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,toàn bộ,MdPE_c0,3.333934796011162,,,9549.0,26.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,toàn bộ,R2_c0,0.34975856464693034,-0.009960555912343263,0.5221282635738761,9549.0,26.0,R² trong nhóm
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,toàn bộ,SSE_c1,890.802894210965,,,9549.0,26.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,toàn bộ,MdAPE_c1,16.97479899152905,10.136795818074582,31.217073414093157,9549.0,26.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,toàn bộ,MdPE_c1,6.655973390308434,,,9549.0,26.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,toàn bộ,R2_c1,0.18331571241202338,-0.4960498257003114,0.5460775069490836,9549.0,26.0,R² trong nhóm
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,toàn bộ,SSE_c2,504.0508775682755,,,9549.0,26.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,toàn bộ,MdAPE_c2,9.586560056676197,6.980489023823542,15.661884076761979,9549.0,26.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,toàn bộ,MdPE_c2,-0.5931593133017388,,,9549.0,26.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,toàn bộ,R2_c2,0.5378883089288076,0.25665302268380746,0.6813452245852417,9549.0,26.0,R² trong nhóm
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,toàn bộ,SSE_c3,434.25239641898065,,,9549.0,26.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,toàn bộ,MdAPE_c3,10.758465981718501,8.058308558030543,14.85548104936199,9549.0,26.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,toàn bộ,MdPE_c3,-0.4890467608794524,,,9549.0,26.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,toàn bộ,R2_c3,0.6018792582427137,0.4412115065400855,0.6715447305964535,9549.0,26.0,R² trong nhóm
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,toàn bộ,dSSE_c1-c0,181.54845972301277,-107.14916304267794,500.016400781499,9549.0,26.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,toàn bộ,dR2_c1-c0,-0.16644285223490696,-0.5765753345545194,0.10007614293178252,9549.0,26.0,R² trong nhóm
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,toàn bộ,dSSE_c2-c0,-205.20355691967669,-446.9786343404324,31.481718469039777,9549.0,26.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,toàn bộ,dR2_c2-c0,0.18812974428187723,-0.032986521383797936,0.48180679815810284,9549.0,26.0,R² trong nhóm
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,toàn bộ,dSSE_c3-c0,-275.0020380689716,-485.43144470761104,-103.2004213083285,9549.0,26.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,toàn bộ,dR2_c3-c0,0.2521206935957834,0.09622086186436916,0.5285414620776203,9549.0,26.0,R² trong nhóm
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT đã thấy,ti_le_giam_SSE_c1-c0,106.89006673215142,-353.7678668203739,496.53231472255845,7435.0,14.0,% của ΔSSE toàn bộ
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT chưa thấy,ti_le_giam_SSE_c1-c0,-6.890066732151431,-396.5323147225594,453.7678668203738,2114.0,12.0,% của ΔSSE toàn bộ
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT đã thấy,ti_le_giam_SSE_c2-c0,93.54282279285857,-23.03047912347852,339.21850160447707,7435.0,14.0,% của ΔSSE toàn bộ
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT chưa thấy,ti_le_giam_SSE_c2-c0,6.457177207141426,-239.2185016044779,123.03047912347822,2114.0,12.0,% của ΔSSE toàn bộ
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT đã thấy,ti_le_giam_SSE_c3-c0,58.84362804198686,-1.225198975930549,84.84288592385661,7435.0,14.0,% của ΔSSE toàn bộ
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K1,ĐT chưa thấy,ti_le_giam_SSE_c3-c0,41.156371958013125,15.157114076143193,101.22519897593085,2114.0,12.0,% của ΔSSE toàn bộ
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K2,ĐT đã thấy,MdAPE (a) TB tin ĐT,9.726519410000535,8.514989984286096,11.485389942838117,7435.0,14.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K2,ĐT đã thấy,MdPE (a) TB tin ĐT,-1.692360504420376,-6.484906998447826,3.818545303857922,7435.0,14.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K2,ĐT đã thấy,R2 (a) TB tin ĐT,0.3007433766864668,0.0037606934133364617,0.47795583412808157,7435.0,14.0,R² trong nhóm
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K2,ĐT đã thấy,MdAPE (b) TB phân khu ĐT,9.787092832851085,8.393083966031776,11.744567094495146,7435.0,14.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K2,ĐT đã thấy,MdPE (b) TB phân khu ĐT,-2.495410022133615,-7.088479201922593,2.283123189024827,7435.0,14.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K2,ĐT đã thấy,R2 (b) TB phân khu ĐT,0.28702374962457267,-0.04335842425051869,0.489448167627878,7435.0,14.0,R² trong nhóm
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K2,ĐT đã thấy,MdAPE c3,9.645029676961524,6.976777898248482,14.026284751436982,7435.0,14.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K2,ĐT đã thấy,MdPE c3,-0.10050926662954485,-7.5473618455104585,7.291645874185182,7435.0,14.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K2,ĐT đã thấy,R2 c3,0.2809731045810493,-0.01029975156675174,0.4431753286507696,7435.0,14.0,R² trong nhóm
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K2,ĐT đã thấy,MdAPE c0,14.274646990210849,11.973104355725972,17.240554599235796,7435.0,14.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K2,ĐT đã thấy,MdPE c0,6.412211738040252,-4.6605289479339085,14.955999610113533,7435.0,14.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K2,ĐT đã thấy,R2 c0,-0.15409156737263263,-0.9626713109449626,0.29263205759566857,7435.0,14.0,R² trong nhóm
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K2,ĐT đã thấy,MdAPE c1,15.34731913106111,8.326618211355088,36.133046804822726,7435.0,14.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K2,ĐT đã thấy,MdPE c1,6.32123116736536,-5.086261878723279,35.776509131309545,7435.0,14.0,
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K2,ĐT đã thấy,R2 c1,-0.6758246574879583,-2.4330743079967236,0.3431086635315243,7435.0,14.0,R² trong nhóm
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K2,ĐT đã thấy,dMdAPE c3 − (a) TB tin ĐT,-0.08148973303900853,-2.309848930505117,3.3585053333193744,7435.0,14.0,"điểm %, KTC theo cặp"
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K2,ĐT đã thấy,dMdAPE c3 − (b) TB phân khu ĐT,-0.1420631558895602,-2.3941323233662364,3.3938795497396512,7435.0,14.0,"điểm %, KTC theo cặp"
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K2,ĐT đã thấy,dMdAPE c1 − (a) TB tin ĐT,5.6207997210605765,-1.1946572743316863,26.96795890516068,7435.0,14.0,"điểm %, KTC theo cặp"
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K3,ĐT đã thấy [đủ],ti_le_gan_nhat_osm_cung_dt,78.57142857142857,,,,14.0,đơn vị = phân khu kiểm tra; hòa tính theo tỉ lệ
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K3,ĐT đã thấy [đủ],ti_le_gan_nhat_xy_cung_dt,100.0,,,,14.0,đơn vị = phân khu kiểm tra; hòa tính theo tỉ lệ
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K3,ĐT đã thấy [bỏ 5 PK thô],ti_le_gan_nhat_osm_cung_dt,66.66666666666666,,,,9.0,đơn vị = phân khu kiểm tra; hòa tính theo tỉ lệ
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),K3,ĐT đã thấy [bỏ 5 PK thô],ti_le_gan_nhat_xy_cung_dt,100.0,,,,9.0,đơn vị = phân khu kiểm tra; hòa tính theo tỉ lệ
+MÔ TẢ SAU KHI MỞ TẬP KHÓA (V16; không đổi mô hình),luật,toàn bộ,ket_luan,,,,,,chưa rõ

@@ -1,0 +1,89 @@
+
+===== g2_mo_hinh hcm THỬ 2026-12-06 02:11:52, pid 4744 =====
+hcm: 14,768 tin phần CV; 250 nhóm đơn vị; 11 phường; muc_toa_do {'duong': 14449, 'tam_phuong': 319}; bộ nhớ 0.4 GB
+  bậc: L0: 21 cột; K1: 21 cột + mức giá khu vực; K2: 23 cột; K3: 74 cột; K5: 77 cột + mức giá khu vực
+  hcm_S1_L0_p100: R² 0.5543, MdAPE 19.46% (3 s; tổng 5 s; RAM trống 5.2 GB)
+  hcm_S1_K1_p100: R² 0.5456, MdAPE 19.85% (4 s; tổng 9 s; RAM trống 5.5 GB)
+  hcm_S1_K2_p100: R² 0.5503, MdAPE 19.54% (3 s; tổng 12 s; RAM trống 5.5 GB)
+  hcm_S1_K3_p100: R² 0.5466, MdAPE 19.85% (6 s; tổng 18 s; RAM trống 5.3 GB)
+  hcm_S1_K5_p100: R² 0.5461, MdAPE 19.83% (7 s; tổng 25 s; RAM trống 5.4 GB)
+  hcm_S1_L0_p002: R² 0.2720, MdAPE 26.31% (1 s; tổng 25 s; RAM trống 5.4 GB)
+LỖI hcm_S1_K1_p002:
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\Desktop\New folder\src\geo\g2_mo_hinh.py", line 84, in <module>
+    LOCC[fo] = loc(trk, te, grp_in)
+               ~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\Desktop\New folder\src\geo\g2_mo_hinh.py", line 56, in loc
+    parts = [LocationEncoder().fit(b.iloc[trk[a]], y[trk[a]]).transform(b.iloc[trk[c]]) for a, c in sp]
+                                                                                                    ^^
+  File "C:\Users\ADMIN\miniconda3\Lib\site-packages\sklearn\model_selection\_split.py", line 412, in split
+    for train, test in super().split(X, y, groups):
+                       ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\miniconda3\Lib\site-packages\sklearn\model_selection\_split.py", line 143, in split
+    for test_index in self._iter_test_masks(X, y, groups):
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\miniconda3\Lib\site-packages\sklearn\model_selection\_split.py", line 155, in _iter_test_masks
+    for test_index in self._iter_test_indices(X, y, groups):
+                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\miniconda3\Lib\site-packages\sklearn\model_selection\_split.py", line 621, in _iter_test_indices
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Cannot have number of splits n_splits=5 greater than the number of groups: 2.
+
+  hcm_S1_K2_p002: R² 0.2532, MdAPE 26.80% (0 s; tổng 26 s; RAM trống 5.4 GB)
+  hcm_S1_K3_p002: R² 0.1895, MdAPE 28.35% (1 s; tổng 27 s; RAM trống 5.4 GB)
+LỖI hcm_S1_K5_p002:
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\Desktop\New folder\src\geo\g2_mo_hinh.py", line 84, in <module>
+    LOCC[fo] = loc(trk, te, grp_in)
+               ~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\Desktop\New folder\src\geo\g2_mo_hinh.py", line 56, in loc
+    parts = [LocationEncoder().fit(b.iloc[trk[a]], y[trk[a]]).transform(b.iloc[trk[c]]) for a, c in sp]
+                                                                                                    ^^
+  File "C:\Users\ADMIN\miniconda3\Lib\site-packages\sklearn\model_selection\_split.py", line 412, in split
+    for train, test in super().split(X, y, groups):
+                       ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\miniconda3\Lib\site-packages\sklearn\model_selection\_split.py", line 143, in split
+    for test_index in self._iter_test_masks(X, y, groups):
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\miniconda3\Lib\site-packages\sklearn\model_selection\_split.py", line 155, in _iter_test_masks
+    for test_index in self._iter_test_indices(X, y, groups):
+                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\miniconda3\Lib\site-packages\sklearn\model_selection\_split.py", line 621, in _iter_test_indices
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Cannot have number of splits n_splits=5 greater than the number of groups: 2.
+
+  hcm_S2_L0_p100: R² 0.5443, MdAPE 19.74% (3 s; tổng 30 s; RAM trống 5.4 GB)
+  hcm_S2_K1_p100: R² 0.5396, MdAPE 19.99% (4 s; tổng 34 s; RAM trống 5.4 GB)
+  hcm_S2_K2_p100: R² 0.5341, MdAPE 20.12% (3 s; tổng 37 s; RAM trống 5.5 GB)
+  hcm_S2_K3_p100: R² 0.5401, MdAPE 19.71% (6 s; tổng 43 s; RAM trống 5.3 GB)
+  hcm_S2_K5_p100: R² 0.5336, MdAPE 20.22% (6 s; tổng 49 s; RAM trống 5.3 GB)
+  hcm_S1_L0_p025: R² 0.4485, MdAPE 22.86% (2 s; tổng 51 s; RAM trống 5.4 GB)
+  hcm_S1_K1_p025: R² 0.3903, MdAPE 24.35% (2 s; tổng 53 s; RAM trống 5.4 GB)
+  hcm_S1_K2_p025: R² 0.4482, MdAPE 23.06% (1 s; tổng 54 s; RAM trống 5.3 GB)
+  hcm_S1_K3_p025: R² 0.4355, MdAPE 22.60% (2 s; tổng 56 s; RAM trống 5.3 GB)
+  hcm_S1_K5_p025: R² 0.4499, MdAPE 22.80% (2 s; tổng 59 s; RAM trống 5.3 GB)
+  hcm_S1_L0_p010: R² 0.3614, MdAPE 24.84% (1 s; tổng 60 s; RAM trống 5.5 GB)
+  hcm_S1_K1_p010: R² 0.2958, MdAPE 25.95% (2 s; tổng 61 s; RAM trống 5.4 GB)
+  hcm_S1_K2_p010: R² 0.3263, MdAPE 25.41% (1 s; tổng 62 s; RAM trống 5.4 GB)
+  hcm_S1_K3_p010: R² 0.1987, MdAPE 27.89% (1 s; tổng 63 s; RAM trống 5.4 GB)
+  hcm_S1_K5_p010: R² 0.2131, MdAPE 27.66% (1 s; tổng 64 s; RAM trống 5.3 GB)
+g2_mo_hinh hcm xong: 2 ô lỗi (64 s)
+  hcm S1 100% tat_ca: R² L0/K1/K2/K3/K5 0.554 / 0.546 / 0.550 / 0.547 / 0.546; K5−K1 +0.0005 [-0.0183; +0.0180], MdAPE -0.02 điểm %
+  hcm S1 100% duong: R² L0/K1/K2/K3/K5 0.551 / 0.542 / 0.548 / 0.545 / 0.544; K5−K1 +0.0012 [-0.0181; +0.0195], MdAPE -0.03 điểm %
+  hcm S3 25% tat_ca: R² L0/K1/K2/K3/K5 0.449 / 0.390 / 0.448 / 0.435 / 0.450; K5−K1 +0.0595 [+0.0286; +0.0944], MdAPE -1.55 điểm %
+  hcm S3 25% duong: R² L0/K1/K2/K3/K5 0.444 / 0.385 / 0.445 / 0.433 / 0.448; K5−K1 +0.0626 [+0.0314; +0.0995], MdAPE -1.61 điểm %
+  hcm S3 10% tat_ca: R² L0/K1/K2/K3/K5 0.361 / 0.296 / 0.326 / 0.199 / 0.213; K5−K1 -0.0827 [-0.1327; -0.0284], MdAPE +1.71 điểm %
+  hcm S3 10% duong: R² L0/K1/K2/K3/K5 0.356 / 0.290 / 0.321 / 0.193 / 0.208; K5−K1 -0.0824 [-0.1342; -0.0272], MdAPE +1.65 điểm %
+  hcm S3 2% tat_ca: R² L0/K1/K2/K3/K5 0.272 / nan / 0.253 / 0.190 / nan; K5−K1 +nan [+nan; +nan], MdAPE +nan điểm %
+  hcm S3 2% duong: R² L0/K1/K2/K3/K5 0.268 / nan / 0.249 / 0.185 / nan; K5−K1 +nan [+nan; +nan], MdAPE +nan điểm %
+  hcm S2 100% tat_ca: R² L0/K1/K2/K3/K5 0.544 / 0.540 / 0.534 / 0.540 / 0.534; K5−K1 -0.0061 [-0.0278; +0.0131], MdAPE +0.23 điểm %
+  hcm S2 100% duong: R² L0/K1/K2/K3/K5 0.541 / 0.537 / 0.532 / 0.538 / 0.531; K5−K1 -0.0053 [-0.0274; +0.0141], MdAPE +0.19 điểm %
+  PHÉP CHÍNH hcm S2 tat_ca: K3 − K1 +0.0005 [-0.0185; +0.0176]
+  PHÉP CHÍNH hcm S2 duong: K3 − K1 +0.0010 [-0.0193; +0.0182]
+g2_tong_hop: thiếu results/geo/g_thu/g_oof/hn_khung.parquet → bỏ hn
+Đã ghi results/geo/g2_bang.csv (10 dòng), results/geo/g2_phep_chinh.csv (2 dòng)
+Đã vẽ figures/fig_geo_g_thua_bon_bo.png

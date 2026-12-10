@@ -1,0 +1,64 @@
+Đã chạy bộ phân loại trên 51.511 tin (đặc trưng cho mọi tin); lưu W2/vi_tri_vi_mo_p1.parquet. Mọi thống kê dưới đây chỉ trên phần CV.
+
+Phần CV: 43.187 tin, 3.060 đơn vị
+
+1. Bảng chéo lớp vị trí × (Nhà, Đất), phần CV:
+   Nhà (gồm biệt thự/nhà liền kề, Shophouse)  MT 9.470 (49,1%) | KIET 4.327 (22,4%) | KHONG_RO 5.509 (28,5%) | cộng 19.306
+   Đất                                        MT 13.401 (56,1%) | KIET 2.148 (9,0%) | KHONG_RO 8.332 (34,9%) | cộng 23.881
+   Tổng                                       MT 22.871 (53,0%) | KIET 6.475 (15,0%) | KHONG_RO 13.841 (32,0%) | cộng 43.187
+   Theo bốn loại hình: Biệt thự/Nhà liền kề: MT 495, KIET 50, KHONG_RO 640; Nhà: MT 8.394, KIET 4.267, KHONG_RO 4.630; Shophouse: MT 581, KIET 10, KHONG_RO 239; Đất: MT 13.401, KIET 2.148, KHONG_RO 8.332
+
+2. Bảng chéo lớp mới × cờ cũ (co_kiet, co_mat_tien), phần CV:
+   Chỉ nhắc mặt tiền    tổng 20.320 (47,1%) → MT 20.149 (99,2%) | KIET 85 (0,4%) | KHONG_RO 86 (0,4%)
+   Chỉ nhắc kiệt/hẻm    tổng 4.889 (11,3%) → MT 0 (0,0%) | KIET 4.646 (95,0%) | KHONG_RO 243 (5,0%)
+   Nhắc cả hai          tổng 4.294 (9,9%) → MT 2.722 (63,4%) | KIET 1.571 (36,6%) | KHONG_RO 1 (0,0%)
+   Không nhắc           tổng 13.684 (31,7%) → MT 0 (0,0%) | KIET 173 (1,3%) | KHONG_RO 13.511 (98,7%)
+   (tham chiếu đặc tả, đếm 15/11/2026: chỉ MT 20.320; chỉ kiệt 4.889; cả hai 4.294; không nhắc 13.684)
+
+3. Trong lớp KIET (n 6.475 tin, 874 đơn vị):
+   có độ rộng hẻm: 4.242 (65,5%); có độ sâu: 405 (6,3%)
+   độ rộng hẻm (m), n 4.242: p0 1,0 | p5 2,5 | p25 3,0 | p50 4,5 | p75 5,5 | p95 7,5 | p100 60,0
+   độ sâu (m), n 405: p0 3,0 | p5 10,0 | p25 20,0 | p50 35,0 | p75 60,0 | p95 150,0 | p100 300,0
+   Chéo độ rộng × độ sâu: có cả hai 280; chỉ độ rộng 3.962; chỉ độ sâu 125; không có gì 2.108
+
+4. Số tin KIET theo bốn nhóm độ rộng của bảng giá đất nhà nước và theo năm khoảng độ sâu:
+   độ rộng dưới 1,7 m             12 tin
+   độ rộng 1,7 đến dưới 3 m      490 tin
+   độ rộng 3 đến dưới 4,5 m    1.563 tin
+   độ rộng từ 4,5 m            2.177 tin
+   độ rộng thiếu              2.233 tin
+   độ sâu dưới 50 m               221 tin
+   độ sâu 50 đến dưới 100 m       111 tin
+   độ sâu 100 đến dưới 150 m       33 tin
+   độ sâu 150 đến dưới 200 m       22 tin
+   độ sâu từ 200 m                 18 tin
+   độ sâu không ghi           6.070 tin
+
+5. Đơn vị (đường × phường) có từ 2 tin MT và từ 2 tin KIET, phần CV:
+   Tổng: 395/3.060 đơn vị; chứa 5.736 tin KIET (88,6% số tin KIET) và 10.090 tin MT
+   Theo quận (đơn vị; tin KIET trong đó):
+      Hải Châu         87 đơn vị; 1.076 tin KIET; 1.539 tin MT
+      Sơn Trà          78 đơn vị; 1.107 tin KIET; 2.966 tin MT
+      Ngũ Hành Sơn     65 đơn vị; 1.026 tin KIET; 2.572 tin MT
+      Thanh Khê        65 đơn vị; 1.298 tin KIET; 1.037 tin MT
+      Liên Chiểu       51 đơn vị;   888 tin KIET; 1.384 tin MT
+      Cẩm Lệ           28 đơn vị;   265 tin KIET;   317 tin MT
+      Hòa Vang         21 đơn vị;    76 tin KIET;   275 tin MT
+   (tham chiếu đặc tả theo cờ cũ chỉ-kiệt và chỉ-mặt-tiền: 337 đơn vị; 4.280 tin kiệt; Hải Châu 72, Sơn Trà 72, Thanh Khê 61, Ngũ Hành Sơn 50, Liên Chiểu 42, Cẩm Lệ 25, Hòa Vang 15)
+
+6. Mỗi luật quyết định bao nhiêu tin (phần CV):
+   luật 1 (cách mặt tiền/đường chính X m)        405 tin (0,9%); từ tiêu đề 121, từ mô tả 284
+   luật 2 (K/H liền số)                          369 tin (0,9%); từ tiêu đề 270, từ mô tả 99
+   luật 3 (mặt tiền kiệt/hẻm)                    713 tin (1,7%); từ tiêu đề 567, từ mô tả 146
+   luật 4 (từ kiệt/hẻm/ngõ/ngách)              4.988 tin (11,5%); từ tiêu đề 3.671, từ mô tả 1.317
+   luật 5 (mặt tiền/mặt phố/MT)               22.871 tin (53,0%); từ tiêu đề 15.785, từ mô tả 7.086
+   luật 6 (còn lại → KHONG_RO)                13.841 tin (32,0%)
+
+7. Quan sát thêm, phần CV (số đếm, không đổi luật nào):
+   Tin KIET do luật 4 có kèm cụm phủ định ("không (phải) kiệt/hẻm/ngõ"): 4/4.988
+   Tin MT do luật 5 mà "mặt tiền" được viết liền một con số (có thể là bề ngang lô, không phải mặt đường) và không có "mặt tiền đường/phố": 4.474/22.871
+   Tin KIET không do luật 1 mà mô tả có cụm "cách mặt tiền/đường chính X m" hợp lệ (độ sâu có thể bổ sung, hiện để trống): 391/6.070
+   Tiêu đề quyết định MT (luật 5) nhưng mô tả một mình sẽ cho KIET: 611/15.785
+   Tin có ít nhất một đoạn văn rỗng: tiêu đề 0, mô tả 0
+
+Xong trong 15,6 giây.

@@ -1,0 +1,23 @@
+{
+ "tong": "xong_thu",
+ "pid": 6472,
+ "lenh_chay_lai": [
+  "src/geo/f0_chay.py",
+  "--thu"
+ ],
+ "dn_K1__S2": {
+  "trang_thai": "xong",
+  "giay": 1,
+  "luc": "2026-12-06 02:06:50"
+ },
+ "dn_L0nn__S2": {
+  "trang_thai": "xong",
+  "giay": 0,
+  "luc": "2026-12-06 02:06:50"
+ },
+ "dn_K1nn__S2": {
+  "trang_thai": "xong",
+  "giay": 0,
+  "luc": "2026-12-06 02:06:51"
+ }
+}

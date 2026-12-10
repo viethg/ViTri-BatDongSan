@@ -1,0 +1,128 @@
+
+===== 2026-12-06 17:26 | n1_tien =====
+Nạp Đà Nẵng (HF): 43187 tin phần CV; diện tích: data/processed/df_scope_p1.parquet, cột area (m²); y = ln(price_vnd/area/1e6); giá cả căn trung vị 9640 triệu đồng (diện tích trung vị 107 m²) (0 giây)
+Nạp TP. HCM (HF): 256354 tin phần CV; diện tích: data/processed/df_scope_hcm.parquet, cột area (m²); y = ln(price_vnd/area/1e6); giá cả căn trung vị 8600 triệu đồng (diện tích trung vị 74 m²) (0 giây)
+Nạp Hà Nội (HF): 227281 tin phần CV; diện tích: data/processed/df_scope_hn.parquet, cột area (m²); y = ln(price_vnd/area/1e6); giá cả căn trung vị 13400 triệu đồng (diện tích trung vị 56 m²) (0 giây)
+Nạp TP. HCM (Kaggle): 8553 tin phần CV; diện tích: data/interim/kaggle/kg_scope.parquet, cột Area (m²), Price (triệu đồng); y = ln(Price/Area); giá cả căn trung vị 7400 triệu đồng (diện tích trung vị 144 m²) (0 giây)
+Số file OOF liệt kê: 462
+Đã đo 462 / 462 OOF; số dòng thiếu dự đoán (n < số tin): 0
+Đối chiếu a0_thuoc_do.csv: 24 ô, thiếu file 0, lệch MdAPE lớn nhất 3.55e-15 điểm %, PPE10 lệch lớn nhất 3.55e-15
+Đối chiếu g2_bang.csv: 50 ô, thiếu file 0, lệch MdAPE lớn nhất 3.55e-15 điểm %
+Đối chiếu d1_thua_ba_tp.csv: 56 ô, thiếu file 0, lệch MdAPE lớn nhất 7.11e-15 điểm %
+Đối chiếu đạt (mọi ô lệch ≤ 0,05 điểm %).
+
+===== 2026-12-06 17:28 | n2_bang =====
+
+(a) Đà Nẵng, thang A0
+  bootstrap dn S1: 4 mô hình, 4 hiệu (2 giây)
+  bootstrap dn S3_10: 4 mô hình, 4 hiệu (1 giây)
+  bootstrap dn S3_02: 4 mô hình, 4 hiệu (1 giây)
+  bootstrap dn S2: 4 mô hình, 4 hiệu (1 giây)
+
+(b) Bốn bộ, đường cong độ thưa
+  bootstrap dn S1: 2 mô hình, 1 hiệu (1 giây)
+  dn 100%: KTC Δ MdAPE bảng [-4.09; -3.01], bootstrap n2 [-4.09; -3.01]
+  bootstrap dn S1: 2 mô hình, 1 hiệu (1 giây)
+  dn 25%: KTC Δ MdAPE bảng [-3.21; -1.93], bootstrap n2 [-3.21; -1.93]
+  bootstrap dn S1: 2 mô hình, 1 hiệu (1 giây)
+  dn 10%: KTC Δ MdAPE bảng [-3.66; -2.03], bootstrap n2 [-3.66; -2.03]
+  bootstrap dn S1: 2 mô hình, 1 hiệu (1 giây)
+  dn 2%: KTC Δ MdAPE bảng [-5.67; -2.52], bootstrap n2 [-5.67; -2.52]
+  bootstrap dn S2: 2 mô hình, 1 hiệu (1 giây)
+  bootstrap kg S1: 2 mô hình, 1 hiệu (0 giây)
+  kg 100%: KTC Δ MdAPE bảng [-5.07; -2.99], bootstrap n2 [-5.07; -2.99]
+  bootstrap kg S1: 2 mô hình, 1 hiệu (0 giây)
+  kg 25%: KTC Δ MdAPE bảng [-8.28; -5.33], bootstrap n2 [-8.28; -5.33]
+  bootstrap kg S1: 2 mô hình, 1 hiệu (0 giây)
+  kg 10%: KTC Δ MdAPE bảng [-9.90; -5.41], bootstrap n2 [-9.90; -5.41]
+  bootstrap kg S1: 2 mô hình, 1 hiệu (0 giây)
+  kg 2%: KTC Δ MdAPE bảng [-11.78; -6.76], bootstrap n2 [-11.78; -6.76]
+  bootstrap hcm S1: 2 mô hình, 1 hiệu (7 giây)
+  hcm 100%: KTC Δ MdAPE bảng [-0.43; -0.14], bootstrap n2 [-0.43; -0.14]
+  bootstrap hcm S1: 2 mô hình, 1 hiệu (7 giây)
+  hcm 25%: KTC Δ MdAPE bảng [-0.67; -0.14], bootstrap n2 [-0.67; -0.14]
+  bootstrap hcm S1: 2 mô hình, 1 hiệu (7 giây)
+  hcm 10%: KTC Δ MdAPE bảng [-0.99; -0.07], bootstrap n2 [-0.99; -0.07]
+  bootstrap hcm S1: 2 mô hình, 1 hiệu (7 giây)
+  hcm 2%: KTC Δ MdAPE bảng [-1.30; 0.03], bootstrap n2 [-1.30; 0.03]
+  bootstrap hcm S2: 2 mô hình, 1 hiệu (6 giây)
+  bootstrap hn S1: 2 mô hình, 1 hiệu (7 giây)
+  hn 100%: KTC Δ MdAPE bảng [-1.19; -0.41], bootstrap n2 [-1.19; -0.41]
+  bootstrap hn S1: 2 mô hình, 1 hiệu (6 giây)
+  hn 25%: KTC Δ MdAPE bảng [-1.63; -0.62], bootstrap n2 [-1.63; -0.62]
+  bootstrap hn S1: 2 mô hình, 1 hiệu (6 giây)
+  hn 10%: KTC Δ MdAPE bảng [-1.89; -0.91], bootstrap n2 [-1.89; -0.91]
+  bootstrap hn S1: 2 mô hình, 1 hiệu (6 giây)
+  hn 2%: KTC Δ MdAPE bảng [-3.75; -1.72], bootstrap n2 [-3.75; -1.72]
+  bootstrap hn S2: 2 mô hình, 1 hiệu (6 giây)
+
+(c) Nguồn × tình huống
+  e_oof L0__S1 so với w4_2a_L0__fold_don_vi_s42: lệch dự đoán lớn nhất 0.00e+00
+  e_oof K2__S1 so với w4_2a_K2__fold_don_vi_s42: lệch dự đoán lớn nhất 0.00e+00
+  e_oof K3__S1 so với w4_2a_K3__fold_don_vi_s42: lệch dự đoán lớn nhất 0.00e+00
+  e_oof L0__S2 so với w4_2a_L0__fold_phuong: lệch dự đoán lớn nhất 0.00e+00
+  e_oof K2__S2 so với w4_2a_K2__fold_phuong: lệch dự đoán lớn nhất 0.00e+00
+  e_oof K3__S2 so với w4_2a_K3__fold_phuong: lệch dự đoán lớn nhất 0.00e+00
+  bootstrap dn S1: 23 mô hình, 18 hiệu (7 giây)
+  bootstrap hcm S1: 7 mô hình, 4 hiệu (25 giây)
+  bootstrap hn S1: 7 mô hình, 4 hiệu (22 giây)
+  bootstrap dn S2: 21 mô hình, 17 hiệu (6 giây)
+  bootstrap hcm S2: 7 mô hình, 4 hiệu (21 giây)
+  bootstrap hn S2: 7 mô hình, 4 hiệu (19 giây)
+  Đối chiếu Δ MdAPE phần (c) với bảng nguồn: 33 ô, thiếu 0, lệch lớn nhất 3.55e-15 điểm %
+
+(d) Thành phố mới
+  Tỉ số sai số tiền thật / (MdAPE × giá cả căn trung vị), dn: trung vị 0.948, khoảng [0.909; 1.020] trên 231 OOF
+  Tỉ số sai số tiền thật / (MdAPE × giá cả căn trung vị), hcm: trung vị 1.018, khoảng [0.960; 1.206] trên 86 OOF
+  Tỉ số sai số tiền thật / (MdAPE × giá cả căn trung vị), hn: trung vị 0.940, khoảng [0.896; 0.986] trên 85 OOF
+  Tỉ số sai số tiền thật / (MdAPE × giá cả căn trung vị), kg: trung vị 0.960, khoảng [0.918; 1.078] trên 60 OOF
+
+(e) Độ chính xác tọa độ
+
+Ghi results/geo/n_bang_slide.csv: 251 dòng; theo phần: {'a': 32, 'b': 20, 'c': 62, 'd': 123, 'e': 14}; ô chưa đo: 12
+Xong n2.
+
+===== 2026-12-06 18:25 | n5_ngau_nhien dn | pid 18760 =====
+  Kiểm đường code: L1 ở S1 (n_jobs 3) so với a0_L1__S1 (n_jobs 6): lệch dự đoán lớn nhất 0.00e+00; MdAPE 16.8545 so với 16.8545 (35 giây)
+  dn L1 ngẫu nhiên: MdAPE 11.29% R² 0.8779 (22 cột + mức giá khu vực; 38 giây)
+
+===== 2026-12-06 18:26 | n4_luat =====
+  Tọa độ (ii) = L3 − L1_osm: p thô S1 0.872, S2 0.0442; p Holm khi thêm vào họ Δ MdAPE geo_a (94 phép): S1 1, S2 1
+  51 ô; đổi kết luận so với KTC thô: 10
+    dn S1 bảng giá đất nhà nước (ii): -0.21 — không lặp lại ở seed 44 (+0.08 [-0.11; +0.27])
+    hcm S1 bảng giá đất nhà nước (i_L1): -0.12 — không lặp lại ở seed 43 (-0.00 [-0.11; +0.10]); không lặp lại ở seed 44 (+0.01 [-0.09; +0.09])
+    dn S2 tọa độ (i_L1): -11.71 — không qua Holm (p 0.51)
+    dn S2 tọa độ (ii): -0.26 — không qua Holm (p 1)
+    dn S2 OSM (i_L1): -14.86 — không qua Holm (p 0.27)
+    dn S2 OSM (ii): -3.42 — không qua Holm (p 0.35); không lặp lại ở seed 43 (-2.43 [-7.43; +0.03])
+    dn S2 SatCLIP (i_L1): -14.10 — không qua Holm (p 0.25)
+    dn S2 GeoCLIP (i_L1): -13.37 — không qua Holm (p 0.35)
+    dn S2 bảng giá đất nhà nước (i_L1): -4.30 — không qua Holm (p 0.062)
+    dn S2 giá đơn vị lân cận (ii): -0.53 — không qua Holm (p 0.49)
+Xong n4.
+  dn L3 ngẫu nhiên: MdAPE 10.11% R² 0.8885 (77 cột + mức giá khu vực; 91 giây)
+Xong n5 dn.
+
+===== 2026-12-06 18:28 | n5_ngau_nhien hcm | pid 1784 =====
+  hcm: 256,354 tin; 251,367 nhóm tài sản; cỡ fold ngẫu nhiên [51271, 51271, 51271, 51271, 51270]; nhóm tài sản nằm ở > 1 fold: 0
+  Kiểm đường code: K1 S1 fold 0 (n_jobs 3) so với g_oof (n_jobs 2): lệch dự đoán lớn nhất 0.00e+00 (6 giây)
+  hcm K1 ngẫu nhiên: MdAPE 16.14% R² 0.8038 (21 cột + mức giá khu vực; 32 giây)
+  hcm K5 ngẫu nhiên: MdAPE 15.93% R² 0.8074 (77 cột + mức giá khu vực; 65 giây)
+Xong n5 hcm.
+
+===== 2026-12-06 18:29 | n5_ngau_nhien hn | pid 16636 =====
+  hn: 227,281 tin; 221,471 nhóm tài sản; cỡ fold ngẫu nhiên [45457, 45456, 45456, 45456, 45456]; nhóm tài sản nằm ở > 1 fold: 0
+  Kiểm đường code: K1 S1 fold 0 (n_jobs 3) so với g_oof (n_jobs 2): lệch dự đoán lớn nhất 0.00e+00 (6 giây)
+  hn K1 ngẫu nhiên: MdAPE 15.85% R² 0.7952 (21 cột + mức giá khu vực; 29 giây)
+  hn K5 ngẫu nhiên: MdAPE 15.67% R² 0.7986 (75 cột + mức giá khu vực; 58 giây)
+Xong n5 hn.
+
+===== 2026-12-06 18:31 | n6_bang_ngau_nhien =====
+  dn: L1 MdAPE 11.29% [10.97; 11.65] PPE10 45.4 tiền 1056; L3 MdAPE 10.11% PPE10 49.6 tiền 946; Δ MdAPE -1.18 [-1.32; -1.04], Δ PPE10 +4.21 [+3.69; +4.72], Δ tiền -110 [-128; -93] (1 giây)
+  hcm: K1 MdAPE 16.14% [15.76; 16.55] PPE10 33.2 tiền 1416; K5 MdAPE 15.93% PPE10 33.6 tiền 1401; Δ MdAPE -0.21 [-0.27; -0.15], Δ PPE10 +0.41 [+0.27; +0.55], Δ tiền -15 [-20; -9] (7 giây)
+  hn: K1 MdAPE 15.85% [15.58; 16.11] PPE10 33.3 tiền 2004; K5 MdAPE 15.67% PPE10 33.7 tiền 1985; Δ MdAPE -0.19 [-0.24; -0.13], Δ PPE10 +0.46 [+0.33; +0.60], Δ tiền -19 [-26; -9] (6 giây)
+  mốc tuần 2–4 (v2, fold_ngau_nhien): MdAPE 12.06%, PPE10 42.9%, tiền 1131 triệu
+  mốc tuần 2–4 (v4, fold_ngau_nhien): MdAPE 11.20%, PPE10 45.8%, tiền 1032 triệu
+  mốc tuần 2–4 (v6, fold_ngau_nhien): MdAPE 10.10%, PPE10 49.6%, tiền 950 triệu
+  mốc tuần 2–4 (w6_7e, fold_ngau_nhien): MdAPE 10.39%, PPE10 48.5%, tiền 955 triệu
+  Ghi n_bang_slide.csv: 260 dòng (phần f: 9). Xong n6.

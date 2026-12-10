@@ -1,0 +1,174 @@
+
+===== i1_du_lieu 2026-12-06 08:55:49, pid 8368 =====
+Đà Nẵng: 43,187 tin phần CV (loại 8,324 tin tập kiểm tra cuối theo cột tap)
+hcm: 256,354 tin phần CV; L0 21 cột; OSM 53 cột
+hn: 227,281 tin phần CV; L0 21 cột; OSM 51 cột
+L0 chung 21 cột; bỏ (chỉ có ở một phần thành phố): {'dn': ['co_mat_tien'], 'hcm': [], 'hn': []}
+OSM chung 51 cột; bỏ: {'dn': ['kc_bien_m', 'kc_bien_m_min'], 'hcm': ['kc_bien_m', 'kc_bien_m_min'], 'hn': []}
+Tâm thành phố cho kc_trung_tam_m: dn: trọng tâm đường OSM 'Cầu Rồng' (src/w2/p1_osm_features.py); hcm: điểm (10,7725; 106,6980), quận 1 (src/geo/g_lib.py, như src/w5/c1a_vi_tri.py); hn: điểm (21,0287; 105,8524), Hồ Hoàn Kiếm (src/geo/g_lib.py)
+  dn: ghi 43,187 dòng × 79 cột; y trung bình 4.449 (exp 86.0 triệu/m² trung vị); có ln_gia_nn 74.6% (trung vị exp 30.6); OSM trống 0.0%; nhóm đơn vị 2,973; loai ['Biệt thự/Nhà liền kề', 'Nhà', 'Shophouse', 'Đất']
+  hcm: ghi 256,354 dòng × 79 cột; y trung bình 4.819 (exp 127.3 triệu/m² trung vị); có ln_gia_nn 75.9% (trung vị exp 103.7); OSM trống 0.1%; nhóm đơn vị 6,504; loai ['Biệt thự/Nhà liền kề', 'Nhà', 'Shophouse', 'Đất']
+  hn: ghi 227,281 dòng × 79 cột; y trung bình 5.411 (exp 239.1 triệu/m² trung vị); có ln_gia_nn 82.0% (trung vị exp 100.9); OSM trống 1.4%; nhóm đơn vị 4,576; loai ['Biệt thự/Nhà liền kề', 'Nhà', 'Shophouse', 'Đất']
+i1_du_lieu xong
+[i0 09:01:18] ===== geo_i runner bắt đầu, pid 30004 =====
+[i0 09:01:18] du_lieu: đã có, bỏ qua
+
+===== i2_mo_hinh 2026-12-06 09:01:20, pid 5192 =====
+Rút nguồn (seed 42): dn 43,187/43,187; hcm 150,000/256,354; hn 150,000/227,281
+  dn ← hcm+hn T0 (21 cột, học 300,000 tin): thô R² 0.1087, MdAPE 38.55%, PPE10 13.6%; trung vị phần dư +0.012 (5 s; tổng 6 s; RAM trống 3.7 GB)
+  dn ← hcm+hn T1 (72 cột, học 300,000 tin): thô R² -0.4852, MdAPE 119.30%, PPE10 3.3%; trung vị phần dư -0.785 (13 s; tổng 20 s; RAM trống 3.6 GB)
+  dn ← hcm+hn T2 (23 cột, học 300,000 tin): thô R² 0.2183, MdAPE 35.96%, PPE10 13.3%; trung vị phần dư +0.231 (6 s; tổng 26 s; RAM trống 3.5 GB)
+  dn ← hcm+hn T3 (74 cột, học 300,000 tin): thô R² -0.2541, MdAPE 102.14%, PPE10 4.3%; trung vị phần dư -0.704 (14 s; tổng 40 s; RAM trống 3.6 GB)
+  hcm ← dn+hn T0 (21 cột, học 193,187 tin): thô R² 0.2196, MdAPE 41.38%, PPE10 14.1%; trung vị phần dư -0.273 (6 s; tổng 47 s; RAM trống 3.6 GB)
+  hcm ← dn+hn T1 (72 cột, học 193,187 tin): thô R² 0.4088, MdAPE 35.59%, PPE10 11.8%; trung vị phần dư +0.325 (16 s; tổng 63 s; RAM trống 3.5 GB)
+  hcm ← dn+hn T2 (23 cột, học 193,187 tin): thô R² 0.2479, MdAPE 46.74%, PPE10 12.4%; trung vị phần dư -0.359 (10 s; tổng 73 s; RAM trống 3.5 GB)
+  hcm ← dn+hn T3 (74 cột, học 193,187 tin): thô R² 0.5139, MdAPE 30.47%, PPE10 15.8%; trung vị phần dư +0.188 (15 s; tổng 88 s; RAM trống 3.4 GB)
+  hn ← dn+hcm T0 (21 cột, học 193,187 tin): thô R² 0.0424, MdAPE 35.86%, PPE10 14.6%; trung vị phần dư +0.337 (7 s; tổng 95 s; RAM trống 3.5 GB)
+  hn ← dn+hcm T1 (72 cột, học 193,187 tin): thô R² -0.2734, MdAPE 46.08%, PPE10 5.9%; trung vị phần dư +0.597 (18 s; tổng 114 s; RAM trống 3.4 GB)
+  hn ← dn+hcm T2 (23 cột, học 193,187 tin): thô R² 0.1908, MdAPE 36.02%, PPE10 12.6%; trung vị phần dư +0.383 (7 s; tổng 121 s; RAM trống 3.5 GB)
+  hn ← dn+hcm T3 (74 cột, học 193,187 tin): thô R² -0.0748, MdAPE 42.79%, PPE10 7.4%; trung vị phần dư +0.534 (13 s; tổng 134 s; RAM trống 3.6 GB)
+i2_mo_hinh xong: 0 ô lỗi (134 s)
+[i0 09:03:34] mo_hinh: xong sau 137 s (lần 1)
+
+===== i3_tong_hop 2026-12-06 09:03:37 =====
+  dn T0: thô R² 0.1087, MdAPE 38.55%, PPE10 13.6% | hiệu chỉnh R² 0.1047, MdAPE 38.70% [37.72; 39.91], PPE10 13.6%; độ lệch mức +0.012, số hiệu chỉnh +0.000 ± 0.045
+  dn T1: thô R² -0.4852, MdAPE 119.30%, PPE10 3.3% | hiệu chỉnh R² 0.6247, MdAPE 25.82% [25.36; 26.83], PPE10 21.1%; độ lệch mức -0.785, số hiệu chỉnh -0.788 ± 0.029
+  dn T2: thô R² 0.2183, MdAPE 35.96%, PPE10 13.3% | hiệu chỉnh R² 0.3051, MdAPE 34.52% [34.18; 36.22], PPE10 15.6%; độ lệch mức +0.231, số hiệu chỉnh +0.226 ± 0.045
+  dn T3: thô R² -0.2541, MdAPE 102.14%, PPE10 4.3% | hiệu chỉnh R² 0.6308, MdAPE 26.10% [25.72; 26.75], PPE10 20.6%; độ lệch mức -0.704, số hiệu chỉnh -0.702 ± 0.028
+  dn T1 − T0 (tho): ΔR² -0.5938 [-0.7686; -0.4444], Δ MdAPE +80.75 điểm % [+74.31; +86.86]
+  dn T1 − T0 (hc): ΔR² +0.5201 [+0.4594; +0.5800], Δ MdAPE -12.88 điểm % [-15.03; -10.89]
+  dn T3 − T1 (tho): ΔR² +0.2310 [+0.1985; +0.2705], Δ MdAPE -17.16 điểm % [-18.58; -15.91]
+  dn T3 − T1 (hc): ΔR² +0.0061 [-0.0048; +0.0208], Δ MdAPE +0.28 điểm % [-0.31; +0.81]
+  dn T2 − T0 (tho): ΔR² +0.1096 [+0.0592; +0.1623], Δ MdAPE -2.60 điểm % [-3.90; -1.21]
+  dn T2 − T0 (hc): ΔR² +0.2004 [+0.1452; +0.2637], Δ MdAPE -4.18 điểm % [-6.33; -2.11]
+  tham chiếu dn S2 L0: R² 0.3875, MdAPE 30.88%, PPE10 17.6%
+  tham chiếu dn S2 L0 + OSM (K3): R² 0.7853, MdAPE 16.65%, PPE10 31.9%
+  tham chiếu dn S2 L0 + giá NN: R² 0.5713, MdAPE 23.23%, PPE10 23.5%
+  tham chiếu dn S2 đầy đủ: + mức giá khu vực + tọa độ + OSM (A0 L3): R² 0.8102, MdAPE 15.89%, PPE10 33.5%
+  hcm T0: thô R² 0.2196, MdAPE 41.38%, PPE10 14.1% | hiệu chỉnh R² 0.3730, MdAPE 32.43% [32.15; 33.62], PPE10 16.2%; độ lệch mức -0.273, số hiệu chỉnh -0.266 ± 0.042
+  hcm T1: thô R² 0.4088, MdAPE 35.59%, PPE10 11.8% | hiệu chỉnh R² 0.5195, MdAPE 26.89% [26.71; 27.21], PPE10 19.5%; độ lệch mức +0.325, số hiệu chỉnh +0.332 ± 0.033
+  hcm T2: thô R² 0.2479, MdAPE 46.74%, PPE10 12.4% | hiệu chỉnh R² 0.5034, MdAPE 28.38% [28.21; 29.34], PPE10 19.0%; độ lệch mức -0.359, số hiệu chỉnh -0.351 ± 0.026
+  hcm T3: thô R² 0.5139, MdAPE 30.47%, PPE10 15.8% | hiệu chỉnh R² 0.5336, MdAPE 27.37% [27.24; 27.71], PPE10 19.2%; độ lệch mức +0.188, số hiệu chỉnh +0.198 ± 0.034
+  hcm T1 − T0 (tho): ΔR² +0.1893 [+0.1464; +0.2284], Δ MdAPE -5.78 điểm % [-8.18; -3.44]
+  hcm T1 − T0 (hc): ΔR² +0.1465 [+0.1170; +0.1684], Δ MdAPE -5.54 điểm % [-7.03; -4.38]
+  hcm T3 − T1 (tho): ΔR² +0.1051 [+0.0890; +0.1228], Δ MdAPE -5.13 điểm % [-5.87; -4.38]
+  hcm T3 − T1 (hc): ΔR² +0.0141 [-0.0032; +0.0296], Δ MdAPE +0.48 điểm % [-0.12; +1.02]
+  hcm T2 − T0 (tho): ΔR² +0.0283 [-0.0007; +0.0546], Δ MdAPE +5.37 điểm % [+3.65; +7.29]
+  hcm T2 − T0 (hc): ΔR² +0.1304 [+0.1121; +0.1505], Δ MdAPE -4.05 điểm % [-4.86; -3.24]
+  tham chiếu hcm S2 L0: R² 0.5486, MdAPE 25.34%, PPE10 21.4%
+  tham chiếu hcm S2 L0 + OSM (K3): R² 0.7641, MdAPE 18.08%, PPE10 29.8%
+  tham chiếu hcm S2 L0 + giá NN: R² 0.6839, MdAPE 20.90%, PPE10 25.8%
+  tham chiếu hcm S2 đầy đủ: + mức giá khu vực + tọa độ + OSM (K5): R² 0.7732, MdAPE 17.53%, PPE10 30.6%
+  hn T0: thô R² 0.0424, MdAPE 35.86%, PPE10 14.6% | hiệu chỉnh R² 0.3168, MdAPE 33.03% [31.99; 34.98], PPE10 15.4%; độ lệch mức +0.337, số hiệu chỉnh +0.333 ± 0.042
+  hn T1: thô R² -0.2734, MdAPE 46.08%, PPE10 5.9% | hiệu chỉnh R² 0.4901, MdAPE 27.59% [27.15; 28.83], PPE10 19.3%; độ lệch mức +0.597, số hiệu chỉnh +0.585 ± 0.031
+  hn T2: thô R² 0.1908, MdAPE 36.02%, PPE10 12.6% | hiệu chỉnh R² 0.4985, MdAPE 28.16% [27.85; 28.64], PPE10 18.4%; độ lệch mức +0.383, số hiệu chỉnh +0.376 ± 0.031
+  hn T3: thô R² -0.0748, MdAPE 42.79%, PPE10 7.4% | hiệu chỉnh R² 0.5215, MdAPE 26.58% [26.29; 27.28], PPE10 19.8%; độ lệch mức +0.534, số hiệu chỉnh +0.518 ± 0.028
+  hn T1 − T0 (tho): ΔR² -0.3158 [-0.3952; -0.2549], Δ MdAPE +10.22 điểm % [+9.19; +11.36]
+  hn T1 − T0 (hc): ΔR² +0.1733 [+0.1340; +0.2120], Δ MdAPE -5.44 điểm % [-7.21; -4.08]
+  hn T3 − T1 (tho): ΔR² +0.1986 [+0.1723; +0.2302], Δ MdAPE -3.29 điểm % [-3.72; -2.80]
+  hn T3 − T1 (hc): ΔR² +0.0314 [+0.0242; +0.0394], Δ MdAPE -1.01 điểm % [-1.72; -0.56]
+  hn T2 − T0 (tho): ΔR² +0.1484 [+0.1023; +0.1895], Δ MdAPE +0.17 điểm % [-0.74; +1.09]
+  hn T2 − T0 (hc): ΔR² +0.1816 [+0.1527; +0.2112], Δ MdAPE -4.87 điểm % [-6.81; -3.64]
+  tham chiếu hn S2 L0: R² 0.5445, MdAPE 22.57%, PPE10 23.9%
+  tham chiếu hn S2 L0 + OSM (K3): R² 0.7345, MdAPE 18.21%, PPE10 29.2%
+  tham chiếu hn S2 L0 + giá NN: R² 0.6733, MdAPE 19.65%, PPE10 27.2%
+  tham chiếu hn S2 đầy đủ: + mức giá khu vực + tọa độ + OSM (K5): R² 0.7459, MdAPE 17.91%, PPE10 29.6%
+Ghi results/geo/i_bang.csv (12 dòng), i_hieu.csv (18 dòng), i_tham_chieu.csv (12 dòng)
+Ghi hình figures/fig_geo_i_thanh_pho_moi.png
+i3_tong_hop xong
+[i0 09:06:13] tong_hop: xong sau 159 s (lần 1)
+[i0 09:06:13] ===== geo_i runner kết thúc; bước lỗi: không có =====
+
+===== i3_tong_hop 2026-12-06 09:06:40 =====
+  dn T0: thô R² 0.1087, MdAPE 38.55%, PPE10 13.6% | hiệu chỉnh R² 0.1047, MdAPE 38.70% [37.72; 39.91], PPE10 13.6%; độ lệch mức +0.012, số hiệu chỉnh +0.000 ± 0.045
+  dn T1: thô R² -0.4852, MdAPE 119.30%, PPE10 3.3% | hiệu chỉnh R² 0.6247, MdAPE 25.82% [25.36; 26.83], PPE10 21.1%; độ lệch mức -0.785, số hiệu chỉnh -0.788 ± 0.029
+  dn T2: thô R² 0.2183, MdAPE 35.96%, PPE10 13.3% | hiệu chỉnh R² 0.3051, MdAPE 34.52% [34.18; 36.22], PPE10 15.6%; độ lệch mức +0.231, số hiệu chỉnh +0.226 ± 0.045
+  dn T3: thô R² -0.2541, MdAPE 102.14%, PPE10 4.3% | hiệu chỉnh R² 0.6308, MdAPE 26.10% [25.72; 26.75], PPE10 20.6%; độ lệch mức -0.704, số hiệu chỉnh -0.702 ± 0.028
+  dn T1 − T0 (tho): ΔR² -0.5938 [-0.7686; -0.4444], Δ MdAPE +80.75 điểm % [+74.31; +86.86]
+  dn T1 − T0 (hc): ΔR² +0.5201 [+0.4594; +0.5800], Δ MdAPE -12.88 điểm % [-15.03; -10.89]
+  dn T3 − T1 (tho): ΔR² +0.2310 [+0.1985; +0.2705], Δ MdAPE -17.16 điểm % [-18.58; -15.91]
+  dn T3 − T1 (hc): ΔR² +0.0061 [-0.0048; +0.0208], Δ MdAPE +0.28 điểm % [-0.31; +0.81]
+  dn T2 − T0 (tho): ΔR² +0.1096 [+0.0592; +0.1623], Δ MdAPE -2.60 điểm % [-3.90; -1.21]
+  dn T2 − T0 (hc): ΔR² +0.2004 [+0.1452; +0.2637], Δ MdAPE -4.18 điểm % [-6.33; -2.11]
+  tham chiếu dn S2 L0: R² 0.3875, MdAPE 30.88%, PPE10 17.6%
+  tham chiếu dn S2 L0 + OSM (K3): R² 0.7853, MdAPE 16.65%, PPE10 31.9%
+  tham chiếu dn S2 L0 + giá NN: R² 0.5713, MdAPE 23.23%, PPE10 23.5%
+  tham chiếu dn S2 đầy đủ: + mức giá khu vực + tọa độ + OSM (A0 L3): R² 0.8102, MdAPE 15.89%, PPE10 33.5%
+  hcm T0: thô R² 0.2196, MdAPE 41.38%, PPE10 14.1% | hiệu chỉnh R² 0.3730, MdAPE 32.43% [32.15; 33.62], PPE10 16.2%; độ lệch mức -0.273, số hiệu chỉnh -0.266 ± 0.042
+  hcm T1: thô R² 0.4088, MdAPE 35.59%, PPE10 11.8% | hiệu chỉnh R² 0.5195, MdAPE 26.89% [26.71; 27.21], PPE10 19.5%; độ lệch mức +0.325, số hiệu chỉnh +0.332 ± 0.033
+  hcm T2: thô R² 0.2479, MdAPE 46.74%, PPE10 12.4% | hiệu chỉnh R² 0.5034, MdAPE 28.38% [28.21; 29.34], PPE10 19.0%; độ lệch mức -0.359, số hiệu chỉnh -0.351 ± 0.026
+  hcm T3: thô R² 0.5139, MdAPE 30.47%, PPE10 15.8% | hiệu chỉnh R² 0.5336, MdAPE 27.37% [27.24; 27.71], PPE10 19.2%; độ lệch mức +0.188, số hiệu chỉnh +0.198 ± 0.034
+  hcm T1 − T0 (tho): ΔR² +0.1893 [+0.1464; +0.2284], Δ MdAPE -5.78 điểm % [-8.18; -3.44]
+  hcm T1 − T0 (hc): ΔR² +0.1465 [+0.1170; +0.1684], Δ MdAPE -5.54 điểm % [-7.03; -4.38]
+  hcm T3 − T1 (tho): ΔR² +0.1051 [+0.0890; +0.1228], Δ MdAPE -5.13 điểm % [-5.87; -4.38]
+  hcm T3 − T1 (hc): ΔR² +0.0141 [-0.0032; +0.0296], Δ MdAPE +0.48 điểm % [-0.12; +1.02]
+  hcm T2 − T0 (tho): ΔR² +0.0283 [-0.0007; +0.0546], Δ MdAPE +5.37 điểm % [+3.65; +7.29]
+  hcm T2 − T0 (hc): ΔR² +0.1304 [+0.1121; +0.1505], Δ MdAPE -4.05 điểm % [-4.86; -3.24]
+  tham chiếu hcm S2 L0: R² 0.5486, MdAPE 25.34%, PPE10 21.4%
+  tham chiếu hcm S2 L0 + OSM (K3): R² 0.7641, MdAPE 18.08%, PPE10 29.8%
+  tham chiếu hcm S2 L0 + giá NN: R² 0.6839, MdAPE 20.90%, PPE10 25.8%
+  tham chiếu hcm S2 đầy đủ: + mức giá khu vực + tọa độ + OSM (K5): R² 0.7732, MdAPE 17.53%, PPE10 30.6%
+  hn T0: thô R² 0.0424, MdAPE 35.86%, PPE10 14.6% | hiệu chỉnh R² 0.3168, MdAPE 33.03% [31.99; 34.98], PPE10 15.4%; độ lệch mức +0.337, số hiệu chỉnh +0.333 ± 0.042
+  hn T1: thô R² -0.2734, MdAPE 46.08%, PPE10 5.9% | hiệu chỉnh R² 0.4901, MdAPE 27.59% [27.15; 28.83], PPE10 19.3%; độ lệch mức +0.597, số hiệu chỉnh +0.585 ± 0.031
+  hn T2: thô R² 0.1908, MdAPE 36.02%, PPE10 12.6% | hiệu chỉnh R² 0.4985, MdAPE 28.16% [27.85; 28.64], PPE10 18.4%; độ lệch mức +0.383, số hiệu chỉnh +0.376 ± 0.031
+  hn T3: thô R² -0.0748, MdAPE 42.79%, PPE10 7.4% | hiệu chỉnh R² 0.5215, MdAPE 26.58% [26.29; 27.28], PPE10 19.8%; độ lệch mức +0.534, số hiệu chỉnh +0.518 ± 0.028
+  hn T1 − T0 (tho): ΔR² -0.3158 [-0.3952; -0.2549], Δ MdAPE +10.22 điểm % [+9.19; +11.36]
+  hn T1 − T0 (hc): ΔR² +0.1733 [+0.1340; +0.2120], Δ MdAPE -5.44 điểm % [-7.21; -4.08]
+  hn T3 − T1 (tho): ΔR² +0.1986 [+0.1723; +0.2302], Δ MdAPE -3.29 điểm % [-3.72; -2.80]
+  hn T3 − T1 (hc): ΔR² +0.0314 [+0.0242; +0.0394], Δ MdAPE -1.01 điểm % [-1.72; -0.56]
+  hn T2 − T0 (tho): ΔR² +0.1484 [+0.1023; +0.1895], Δ MdAPE +0.17 điểm % [-0.74; +1.09]
+  hn T2 − T0 (hc): ΔR² +0.1816 [+0.1527; +0.2112], Δ MdAPE -4.87 điểm % [-6.81; -3.64]
+  tham chiếu hn S2 L0: R² 0.5445, MdAPE 22.57%, PPE10 23.9%
+  tham chiếu hn S2 L0 + OSM (K3): R² 0.7345, MdAPE 18.21%, PPE10 29.2%
+  tham chiếu hn S2 L0 + giá NN: R² 0.6733, MdAPE 19.65%, PPE10 27.2%
+  tham chiếu hn S2 đầy đủ: + mức giá khu vực + tọa độ + OSM (K5): R² 0.7459, MdAPE 17.91%, PPE10 29.6%
+Ghi results/geo/i_bang.csv (12 dòng), i_hieu.csv (18 dòng), i_tham_chieu.csv (12 dòng)
+Ghi hình figures/fig_geo_i_thanh_pho_moi.png
+i3_tong_hop xong
+
+===== i3_tong_hop 2026-12-06 09:09:25 =====
+  dn T0: thô R² 0.1087, MdAPE 38.55%, PPE10 13.6% | hiệu chỉnh R² 0.1047, MdAPE 38.70% [37.72; 39.91], PPE10 13.6%; độ lệch mức +0.012, số hiệu chỉnh +0.000 ± 0.045
+  dn T1: thô R² -0.4852, MdAPE 119.30%, PPE10 3.3% | hiệu chỉnh R² 0.6247, MdAPE 25.82% [25.36; 26.83], PPE10 21.1%; độ lệch mức -0.785, số hiệu chỉnh -0.788 ± 0.029
+  dn T2: thô R² 0.2183, MdAPE 35.96%, PPE10 13.3% | hiệu chỉnh R² 0.3051, MdAPE 34.52% [34.18; 36.22], PPE10 15.6%; độ lệch mức +0.231, số hiệu chỉnh +0.226 ± 0.045
+  dn T3: thô R² -0.2541, MdAPE 102.14%, PPE10 4.3% | hiệu chỉnh R² 0.6308, MdAPE 26.10% [25.72; 26.75], PPE10 20.6%; độ lệch mức -0.704, số hiệu chỉnh -0.702 ± 0.028
+  dn T1 − T0 (tho): ΔR² -0.5938 [-0.7686; -0.4444], Δ MdAPE +80.75 điểm % [+74.31; +86.86]
+  dn T1 − T0 (hc): ΔR² +0.5201 [+0.4594; +0.5800], Δ MdAPE -12.88 điểm % [-15.03; -10.89]
+  dn T3 − T1 (tho): ΔR² +0.2310 [+0.1985; +0.2705], Δ MdAPE -17.16 điểm % [-18.58; -15.91]
+  dn T3 − T1 (hc): ΔR² +0.0061 [-0.0048; +0.0208], Δ MdAPE +0.28 điểm % [-0.31; +0.81]
+  dn T2 − T0 (tho): ΔR² +0.1096 [+0.0592; +0.1623], Δ MdAPE -2.60 điểm % [-3.90; -1.21]
+  dn T2 − T0 (hc): ΔR² +0.2004 [+0.1452; +0.2637], Δ MdAPE -4.18 điểm % [-6.33; -2.11]
+  tham chiếu dn S2 L0: R² 0.3875, MdAPE 30.88%, PPE10 17.6%
+  tham chiếu dn S2 L0 + OSM (K3): R² 0.7853, MdAPE 16.65%, PPE10 31.9%
+  tham chiếu dn S2 L0 + giá NN: R² 0.5713, MdAPE 23.23%, PPE10 23.5%
+  tham chiếu dn S2 đầy đủ: + mức giá khu vực + tọa độ + OSM (A0 L3): R² 0.8102, MdAPE 15.89%, PPE10 33.5%
+  hcm T0: thô R² 0.2196, MdAPE 41.38%, PPE10 14.1% | hiệu chỉnh R² 0.3730, MdAPE 32.43% [32.15; 33.62], PPE10 16.2%; độ lệch mức -0.273, số hiệu chỉnh -0.266 ± 0.042
+  hcm T1: thô R² 0.4088, MdAPE 35.59%, PPE10 11.8% | hiệu chỉnh R² 0.5195, MdAPE 26.89% [26.71; 27.21], PPE10 19.5%; độ lệch mức +0.325, số hiệu chỉnh +0.332 ± 0.033
+  hcm T2: thô R² 0.2479, MdAPE 46.74%, PPE10 12.4% | hiệu chỉnh R² 0.5034, MdAPE 28.38% [28.21; 29.34], PPE10 19.0%; độ lệch mức -0.359, số hiệu chỉnh -0.351 ± 0.026
+  hcm T3: thô R² 0.5139, MdAPE 30.47%, PPE10 15.8% | hiệu chỉnh R² 0.5336, MdAPE 27.37% [27.24; 27.71], PPE10 19.2%; độ lệch mức +0.188, số hiệu chỉnh +0.198 ± 0.034
+  hcm T1 − T0 (tho): ΔR² +0.1893 [+0.1464; +0.2284], Δ MdAPE -5.78 điểm % [-8.18; -3.44]
+  hcm T1 − T0 (hc): ΔR² +0.1465 [+0.1170; +0.1684], Δ MdAPE -5.54 điểm % [-7.03; -4.38]
+  hcm T3 − T1 (tho): ΔR² +0.1051 [+0.0890; +0.1228], Δ MdAPE -5.13 điểm % [-5.87; -4.38]
+  hcm T3 − T1 (hc): ΔR² +0.0141 [-0.0032; +0.0296], Δ MdAPE +0.48 điểm % [-0.12; +1.02]
+  hcm T2 − T0 (tho): ΔR² +0.0283 [-0.0007; +0.0546], Δ MdAPE +5.37 điểm % [+3.65; +7.29]
+  hcm T2 − T0 (hc): ΔR² +0.1304 [+0.1121; +0.1505], Δ MdAPE -4.05 điểm % [-4.86; -3.24]
+  tham chiếu hcm S2 L0: R² 0.5486, MdAPE 25.34%, PPE10 21.4%
+  tham chiếu hcm S2 L0 + OSM (K3): R² 0.7641, MdAPE 18.08%, PPE10 29.8%
+  tham chiếu hcm S2 L0 + giá NN: R² 0.6839, MdAPE 20.90%, PPE10 25.8%
+  tham chiếu hcm S2 đầy đủ: + mức giá khu vực + tọa độ + OSM (K5): R² 0.7732, MdAPE 17.53%, PPE10 30.6%
+  hn T0: thô R² 0.0424, MdAPE 35.86%, PPE10 14.6% | hiệu chỉnh R² 0.3168, MdAPE 33.03% [31.99; 34.98], PPE10 15.4%; độ lệch mức +0.337, số hiệu chỉnh +0.333 ± 0.042
+  hn T1: thô R² -0.2734, MdAPE 46.08%, PPE10 5.9% | hiệu chỉnh R² 0.4901, MdAPE 27.59% [27.15; 28.83], PPE10 19.3%; độ lệch mức +0.597, số hiệu chỉnh +0.585 ± 0.031
+  hn T2: thô R² 0.1908, MdAPE 36.02%, PPE10 12.6% | hiệu chỉnh R² 0.4985, MdAPE 28.16% [27.85; 28.64], PPE10 18.4%; độ lệch mức +0.383, số hiệu chỉnh +0.376 ± 0.031
+  hn T3: thô R² -0.0748, MdAPE 42.79%, PPE10 7.4% | hiệu chỉnh R² 0.5215, MdAPE 26.58% [26.29; 27.28], PPE10 19.8%; độ lệch mức +0.534, số hiệu chỉnh +0.518 ± 0.028
+  hn T1 − T0 (tho): ΔR² -0.3158 [-0.3952; -0.2549], Δ MdAPE +10.22 điểm % [+9.19; +11.36]
+  hn T1 − T0 (hc): ΔR² +0.1733 [+0.1340; +0.2120], Δ MdAPE -5.44 điểm % [-7.21; -4.08]
+  hn T3 − T1 (tho): ΔR² +0.1986 [+0.1723; +0.2302], Δ MdAPE -3.29 điểm % [-3.72; -2.80]
+  hn T3 − T1 (hc): ΔR² +0.0314 [+0.0242; +0.0394], Δ MdAPE -1.01 điểm % [-1.72; -0.56]
+  hn T2 − T0 (tho): ΔR² +0.1484 [+0.1023; +0.1895], Δ MdAPE +0.17 điểm % [-0.74; +1.09]
+  hn T2 − T0 (hc): ΔR² +0.1816 [+0.1527; +0.2112], Δ MdAPE -4.87 điểm % [-6.81; -3.64]
+  tham chiếu hn S2 L0: R² 0.5445, MdAPE 22.57%, PPE10 23.9%
+  tham chiếu hn S2 L0 + OSM (K3): R² 0.7345, MdAPE 18.21%, PPE10 29.2%
+  tham chiếu hn S2 L0 + giá NN: R² 0.6733, MdAPE 19.65%, PPE10 27.2%
+  tham chiếu hn S2 đầy đủ: + mức giá khu vực + tọa độ + OSM (K5): R² 0.7459, MdAPE 17.91%, PPE10 29.6%
+Ghi results/geo/i_bang.csv (12 dòng), i_hieu.csv (18 dòng), i_tham_chieu.csv (12 dòng)
+Ghi hình figures/fig_geo_i_thanh_pho_moi.png
+i3_tong_hop xong

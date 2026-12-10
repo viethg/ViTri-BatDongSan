@@ -1,0 +1,14 @@
+v6: md5 7 file khớp registry → dùng lại dự đoán ngoài fold đã lưu; R² 0.8410
+v2: md5 7 file khớp registry → dùng lại dự đoán ngoài fold đã lưu; R² 0.7908
+D_txt: R² 0.8469 (124 giây)
+A_txt: R² 0.8041 (18 giây)
+
+PCA 32 thành phần, phương sai giữ lại theo fold: D_txt f0 64.1%; D_txt f1 64.1%; D_txt f2 64.1%; D_txt f3 64.1%; D_txt f4 64.2%; A_txt f0 64.1%; A_txt f1 64.1%; A_txt f2 64.1%; A_txt f3 64.1%; A_txt f4 64.2%
+
+=== Phép thử ===
+  D_txt (QĐ) = v6 + 32 PCA văn bản: R² 0.8410 → 0.8469 | ΔR² +0.0059 [+0.0036; +0.0089] | MdAPE 13.38% → 13.45% | ΔMAE -0.27 triệu/m² | GIỮ: là v7, dùng cho tập kiểm tra cuối ở tuần 6, không tinh chỉnh lại tham số
+  A_txt (PT) = v2 + 32 PCA văn bản: R² 0.7908 → 0.8041 | ΔR² +0.0133 [+0.0100; +0.0170] | MdAPE 17.16% → 16.90% | ΔMAE -0.78 triệu/m² | có đóng góp
+
+=== Phân rã sai số giữa/trong đơn vị (G*, như T11b) ===
+  v6: 1 − R² 0.1590 = giữa đơn vị G*/(NV) 0.0360 [0.0292; 0.0440] + trong đơn vị 0.1230; phần giữa 22.7% [19.1; 26.3] của Σr²
+  D_txt: 1 − R² 0.1531 = giữa đơn vị G*/(NV) 0.0328 [0.0272; 0.0392] + trong đơn vị 0.1203; phần giữa 21.4% [18.3; 24.9] của Σr²

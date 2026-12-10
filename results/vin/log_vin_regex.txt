@@ -1,0 +1,21 @@
+Regex Vinhomes (V9), 50 tin phần CV seed 42; nhãn mù: phiên kiến trúc sư (không xem code). Mã: cc_regex_v2.py nguyên văn + view_ho.
+đặc trưng    nhãn=1 regex=1  TP precision  recall kết luận
+tang_so           2       1   1      1.00    0.50 GIỮ
+tang_nhom        10      10   9      0.90    0.90 GIỮ
+view_bien         0       0   0       nan     nan BỎ (không đo được: nhãn và regex đều 0)
+view_song         2       4   2      0.50    1.00 BỎ (precision < 0,8; chưa sửa)
+view_tp           2       0   0       nan    0.00 BỎ (regex không bắt tin nào)
+view_ho           6       6   3      0.50    0.50 BỎ (precision < 0,8; chưa sửa)
+ph_so            13       8   8      1.00    0.62 GIỮ
+ph_lau_dai        3       5   3      0.60    1.00 BỎ (precision < 0,8; chưa sửa)
+ph_50nam          0       1   0      0.00     nan BỎ (precision < 0,8; chưa sửa)
+ph_hdmb           5       5   5      1.00    1.00 GIỮ
+nt_day_du        17      13  12      0.92    0.71 GIỮ
+nt_co_ban        15       8   7      0.88    0.47 GIỮ
+can_goc           7       2   2      1.00    0.29 GIỮ
+studio            3       6   3      0.50    1.00 BỎ (precision < 0,8; chưa sửa)
+duplex            0       1   0      0.00     nan BỎ (precision < 0,8; chưa sửa)
+condotel          0       0   0       nan     nan BỎ (không đo được: nhãn và regex đều 0)
+cho_thue          1       1   1      1.00    1.00 GIỮ
+Giữ: tang_so, tang_nhom, ph_so, ph_hdmb, nt_day_du, nt_co_ban, can_goc, cho_thue | Bỏ: view_bien, view_song, view_tp, view_ho, ph_lau_dai, ph_50nam, studio, duplex, condotel
+Đã ghi cache/vin/vin_regex_kiem_15.txt (không vào git)

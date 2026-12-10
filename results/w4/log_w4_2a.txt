@@ -1,0 +1,31 @@
+L0: 22 cột (V2 bỏ ['co_gan_bien', 'co_khu_do_thi']); K2 +2, K3 +53, K4 +55, K6 +2; tham số PARAMS_V4
+fold_don_vi_s42  L0: R² 0.4452 (4 giây)
+fold_don_vi_s42  K1: R² 0.7886 (7 giây)
+fold_don_vi_s42  K2: R² 0.8217 (4 giây)
+fold_don_vi_s42  K3: R² 0.8286 (8 giây)
+fold_don_vi_s42  K4: R² 0.8179 (11 giây)
+fold_don_vi_s42  K6: R² 0.5027 (5 giây)
+fold_don_vi_s42  K5: dùng lại dự đoán của v5 (md5 7 file khớp registry); R² 0.8345
+fold_phuong      L0: R² 0.3875 (6 giây)
+fold_phuong      K1: R² 0.3349 (10 giây)
+fold_phuong      K2: R² 0.7326 (7 giây)
+fold_phuong      K3: R² 0.7853 (13 giây)
+fold_phuong      K4: R² 0.7157 (13 giây)
+fold_phuong      K6: R² 0.4516 (5 giây)
+fold_phuong      K5: dùng lại dự đoán của v5 (md5 7 file khớp registry); R² 0.8013
+
+=== ΔR² so với L0 (KTC 95%), ΔMAE triệu đồng/m² ===
+  fold_don_vi_s42  K1 mức giá khu vực        R² 0.7886 | ΔR² +0.3434 [+0.3220; +0.3652] | ΔMAE -12.61 [-14.21; -10.94] | 88% của K5 | có đóng góp khi đứng riêng
+  fold_don_vi_s42  K2 tọa độ                 R² 0.8217 | ΔR² +0.3766 [+0.3570; +0.3980] | ΔMAE -15.92 [-17.63; -14.09] | 97% của K5 | có đóng góp khi đứng riêng
+  fold_don_vi_s42  K3 OSM                    R² 0.8286 | ΔR² +0.3834 [+0.3602; +0.4071] | ΔMAE -16.63 [-18.49; -14.76] | 98% của K5 | có đóng góp khi đứng riêng
+  fold_don_vi_s42  K4 ảnh (55 cột)           R² 0.8179 | ΔR² +0.3727 [+0.3527; +0.3944] | ΔMAE -15.93 [-17.78; -14.10] | 96% của K5 | có đóng góp khi đứng riêng
+  fold_don_vi_s42  K6 vị trí đọc từ mô tả    R² 0.5027 | ΔR² +0.0576 [+0.0475; +0.0671] | ΔMAE -1.82 [-2.21; -1.39] | 15% của K5 | có đóng góp khi đứng riêng
+  fold_don_vi_s42  K5 cả năm dạng (= v5)     R² 0.8345 | ΔR² +0.3894 [+0.3684; +0.4118] | ΔMAE -16.79 [-18.66; -14.93] | 100% của K5 | có đóng góp khi đứng riêng
+  fold_phuong      K1 mức giá khu vực        R² 0.3349 | ΔR² -0.0526 [-0.2945; +0.2577] | ΔMAE +4.21 [-5.02; +12.05] | -13% của K5 | không phân biệt được với 0
+  fold_phuong      K2 tọa độ                 R² 0.7326 | ΔR² +0.3450 [+0.2563; +0.4283] | ΔMAE -14.22 [-19.05; -8.95] | 83% của K5 | có đóng góp khi đứng riêng
+  fold_phuong      K3 OSM                    R² 0.7853 | ΔR² +0.3978 [+0.3190; +0.4723] | ΔMAE -16.06 [-22.02; -9.62] | 96% của K5 | có đóng góp khi đứng riêng
+  fold_phuong      K4 ảnh (55 cột)           R² 0.7157 | ΔR² +0.3282 [+0.1836; +0.4268] | ΔMAE -13.74 [-19.07; -7.88] | 79% của K5 | có đóng góp khi đứng riêng
+  fold_phuong      K6 vị trí đọc từ mô tả    R² 0.4516 | ΔR² +0.0641 [+0.0340; +0.0896] | ΔMAE -1.86 [-3.25; -0.46] | 15% của K5 | có đóng góp khi đứng riêng
+  fold_phuong      K5 cả năm dạng (= v5)     R² 0.8013 | ΔR² +0.4137 [+0.3577; +0.4821] | ΔMAE -16.46 [-21.95; -10.77] | 100% của K5 | có đóng góp khi đứng riêng
+fold_don_vi_s42: R² L0 0.4452; tổng đứng riêng (K1+K2+K3+K4+K6) +1.5337; K5 +0.3894; mức trùng (mô tả) +1.1443
+fold_phuong: R² L0 0.3875; tổng đứng riêng (K1+K2+K3+K4+K6) +1.0825; K5 +0.4137; mức trùng (mô tả) +0.6688

@@ -1,0 +1,114 @@
+
+===== 2026-11-27 09:49:59 | kiểm khoảng 90% PoC (điểm 404) =====
+  [ĐẠT] dn một tin | khoang_90 = exp(y + q), giá đoán trong khoảng | giá 79.8, khoảng 54.9–119.3 triệu/m²; lệch 0.0e+00
+  [ĐẠT] hcm hằng số | khoang.json (md5 khớp MANIFEST khi nạp) = khoang_tp.csv | q -0.4585/+0.4531
+  [ĐẠT] hcm một tin | khoang_90 = exp(y + q), giá đoán trong khoảng | giá 154.7, khoảng 97.8–243.4 triệu/m²; lệch 0.0e+00
+  [ĐẠT] hn hằng số | khoang.json (md5 khớp MANIFEST khi nạp) = khoang_tp.csv | q -0.4165/+0.4241
+  [ĐẠT] hn một tin | khoang_90 = exp(y + q), giá đoán trong khoảng | giá 36.3, khoảng 23.9–55.4 triệu/m²; lệch 0.0e+00
+  [ĐẠT] app dn | màn Định giá một tin (bấm Định giá) | 2 giây
+  [ĐẠT] app dn | màn Độ tin cậy theo phường | 
+  [ĐẠT] app hcm | màn Định giá một tin (bấm Định giá) | 1 giây
+  [ĐẠT] app hcm | màn Độ tin cậy theo phường | 
+  [ĐẠT] app hn | màn Định giá một tin (bấm Định giá) | 1 giây
+  [ĐẠT] app hn | màn Độ tin cậy theo phường | 
+  [ĐẠT] app | màn Tra tin tập kiểm tra cuối | 
+  [ĐẠT] app | màn Giới hạn | 
+  [ĐẠT] app dn khoảng | màn Định giá hiện khoảng 90% và câu giải thích | 48.2 – 104.8 triệu |  được che (<số>, <đv>) nên mô hình không đọc giá hay diện tích từ mô tả. PoC chạy cục bộ, không cần mạng. Mô hình v8 (đã chấm tập kiểm tra cuối), không học lại.
+  [ĐẠT] app hcm khoảng | màn Định giá hiện khoảng 90% và câu giải thích | 106.4 – 264.7 triệu |  được che (<số>, <đv>) nên mô hình không đọc giá hay diện tích từ mô tả. PoC chạy cục bộ, không cần mạng. Mô hình v8 (đã chấm tập kiểm tra cuối), không học lại.
+  [ĐẠT] app hn khoảng | màn Định giá hiện khoảng 90% và câu giải thích | 21.1 – 49.0 triệu |  được che (<số>, <đv>) nên mô hình không đọc giá hay diện tích từ mô tả. PoC chạy cục bộ, không cần mạng. Mô hình v8 (đã chấm tập kiểm tra cuối), không học lại.
+Kết quả: 16/16 mục đạt (11 giây cho app)
+
+===== 2026-11-27 09:50:46 | kiểm khoảng 90% PoC (điểm 404) =====
+  [ĐẠT] dn một tin | khoang_90 = exp(y + q), giá đoán trong khoảng | giá 79.8, khoảng 54.9–119.3 triệu/m²; lệch 0.0e+00
+  [ĐẠT] hcm hằng số | khoang.json (md5 khớp MANIFEST khi nạp) = khoang_tp.csv | q -0.4585/+0.4531
+  [ĐẠT] hcm một tin | khoang_90 = exp(y + q), giá đoán trong khoảng | giá 154.7, khoảng 97.8–243.4 triệu/m²; lệch 0.0e+00
+  [ĐẠT] hn hằng số | khoang.json (md5 khớp MANIFEST khi nạp) = khoang_tp.csv | q -0.4165/+0.4241
+  [ĐẠT] hn một tin | khoang_90 = exp(y + q), giá đoán trong khoảng | giá 36.3, khoảng 23.9–55.4 triệu/m²; lệch 0.0e+00
+  [ĐẠT] app dn | màn Định giá một tin (bấm Định giá) | 1 giây
+  [ĐẠT] app dn | màn Độ tin cậy theo phường | 
+  [ĐẠT] app hcm | màn Định giá một tin (bấm Định giá) | 1 giây
+  [ĐẠT] app hcm | màn Độ tin cậy theo phường | 
+  [ĐẠT] app hn | màn Định giá một tin (bấm Định giá) | 1 giây
+  [ĐẠT] app hn | màn Độ tin cậy theo phường | 
+  [ĐẠT] app | màn Tra tin tập kiểm tra cuối | 
+  [ĐẠT] app | màn Giới hạn | 
+  [ĐẠT] app dn khoảng | màn Định giá hiện khoảng 90% và câu giải thích | 48.2 – 104.8 triệu | Khoảng 90% theo cách U0: trên tập kiểm tra cuối phủ 93,2% số tin, trên CV 90,7%. Cả hai đều đo trên đoạn đường chưa thấy
+  [ĐẠT] app hcm khoảng | màn Định giá hiện khoảng 90% và câu giải thích | 106.4 – 264.7 triệu | Khoảng 90% lấy từ phân vị phần dư ngoài fold của h8s trên phần CV (khác cách U0 của Đà Nẵng): trên tập kiểm tra cuối phủ
+  [ĐẠT] app hn khoảng | màn Định giá hiện khoảng 90% và câu giải thích | 21.1 – 49.0 triệu | Khoảng 90% lấy từ phân vị phần dư ngoài fold của hn_7e trên phần CV (khác cách U0 của Đà Nẵng): trên tập kiểm tra cuối p
+Kết quả: 16/16 mục đạt (10 giây cho app)
+
+===== 2026-11-27 16:23:53 | kiểm khoảng 90% PoC (điểm 404) =====
+  [ĐẠT] dn một tin | khoang_90 = exp(y + q), giá đoán trong khoảng | giá 79.8, khoảng 54.9–119.3 triệu/m²; lệch 0.0e+00
+  [ĐẠT] hcm hằng số | khoang.json (md5 khớp MANIFEST khi nạp) = khoang_tp.csv | q -0.4585/+0.4531
+  [ĐẠT] hcm một tin | khoang_90 = exp(y + q), giá đoán trong khoảng | giá 154.7, khoảng 97.8–243.4 triệu/m²; lệch 0.0e+00
+  [ĐẠT] hn hằng số | khoang.json (md5 khớp MANIFEST khi nạp) = khoang_tp.csv | q -0.4165/+0.4241
+  [ĐẠT] hn một tin | khoang_90 = exp(y + q), giá đoán trong khoảng | giá 36.3, khoảng 23.9–55.4 triệu/m²; lệch 0.0e+00
+  [ĐẠT] app dn | màn Định giá một tin (bấm Định giá) | 3 giây
+  [ĐẠT] app dn | màn Độ tin cậy theo phường | 
+  [ĐẠT] app hcm | màn Định giá một tin (bấm Định giá) | 1 giây
+  [ĐẠT] app hcm | màn Độ tin cậy theo phường | 
+  [ĐẠT] app hn | màn Định giá một tin (bấm Định giá) | 1 giây
+  [ĐẠT] app hn | màn Độ tin cậy theo phường | 
+  [ĐẠT] app | màn Tra tin tập kiểm tra cuối | 
+  [ĐẠT] app | màn Giới hạn | 
+  [ĐẠT] app dn khoảng | màn Định giá hiện khoảng 90% và câu giải thích | 48.2 – 104.8 triệu | Khoảng 90% theo cách U0: trên tập kiểm tra cuối phủ 93,2% số tin, trên CV 90,7%. Cả hai đều đo trên đoạn đường chưa thấy
+  [ĐẠT] app hcm khoảng | màn Định giá hiện khoảng 90% và câu giải thích | 106.4 – 264.7 triệu | Khoảng 90% lấy từ phân vị phần dư ngoài fold của h8s trên phần CV (khác cách U0 của Đà Nẵng): trên tập kiểm tra cuối phủ
+  [ĐẠT] app hn khoảng | màn Định giá hiện khoảng 90% và câu giải thích | 21.1 – 49.0 triệu | Khoảng 90% lấy từ phân vị phần dư ngoài fold của hn_7e trên phần CV (khác cách U0 của Đà Nẵng): trên tập kiểm tra cuối p
+Kết quả: 16/16 mục đạt (17 giây cho app)
+
+===== 2026-11-27 16:39:18 | kiểm khoảng 90% PoC (điểm 404) =====
+  [ĐẠT] dn một tin | khoang_90 = exp(y + q), giá đoán trong khoảng | giá 79.8, khoảng 54.9–119.3 triệu/m²; lệch 0.0e+00
+  [ĐẠT] hcm hằng số | khoang.json (md5 khớp MANIFEST khi nạp) = khoang_tp.csv | q -0.4585/+0.4531
+  [ĐẠT] hcm một tin | khoang_90 = exp(y + q), giá đoán trong khoảng | giá 154.7, khoảng 97.8–243.4 triệu/m²; lệch 0.0e+00
+  [ĐẠT] hn hằng số | khoang.json (md5 khớp MANIFEST khi nạp) = khoang_tp.csv | q -0.4165/+0.4241
+  [ĐẠT] hn một tin | khoang_90 = exp(y + q), giá đoán trong khoảng | giá 36.3, khoảng 23.9–55.4 triệu/m²; lệch 0.0e+00
+  [ĐẠT] app dn | màn Định giá một tin (bấm Định giá) | 2 giây
+  [ĐẠT] app dn | màn Độ tin cậy theo phường | 
+  [ĐẠT] app hcm | màn Định giá một tin (bấm Định giá) | 2 giây
+  [ĐẠT] app hcm | màn Độ tin cậy theo phường | 
+  [ĐẠT] app hn | màn Định giá một tin (bấm Định giá) | 1 giây
+  [ĐẠT] app hn | màn Độ tin cậy theo phường | 
+  [ĐẠT] app | màn Tra tin tập kiểm tra cuối | 
+  [ĐẠT] app | màn Giới hạn | 
+  [ĐẠT] app dn khoảng | màn Định giá hiện khoảng 90% và câu giải thích | 48,2 – 104,8 triệu | Khoảng 90%: giá thật của khoảng 9/10 tin tương tự nằm trong khoảng này (đã kiểm trên tin mô hình chưa từng thấy).
+  [ĐẠT] app hcm khoảng | màn Định giá hiện khoảng 90% và câu giải thích | 106,4 – 264,7 triệu | Khoảng 90%: giá thật của khoảng 9/10 tin tương tự nằm trong khoảng này (đã kiểm trên tin mô hình chưa từng thấy).
+  [ĐẠT] app hn khoảng | màn Định giá hiện khoảng 90% và câu giải thích | 21,1 – 49,0 triệu | Khoảng 90%: giá thật của khoảng 9/10 tin tương tự nằm trong khoảng này (đã kiểm trên tin mô hình chưa từng thấy).
+Kết quả: 16/16 mục đạt (18 giây cho app)
+
+===== 2026-12-01 16:11:33 | kiểm khoảng 90% PoC (điểm 404) =====
+  [ĐẠT] dn một tin | khoang_90 = exp(y + q), giá đoán trong khoảng | giá 79.8, khoảng 54.9–119.3 triệu/m²; lệch 0.0e+00
+  [ĐẠT] hcm hằng số | khoang.json (md5 khớp MANIFEST khi nạp) = khoang_tp.csv | q -0.4585/+0.4531
+  [ĐẠT] hcm một tin | khoang_90 = exp(y + q), giá đoán trong khoảng | giá 154.7, khoảng 97.8–243.4 triệu/m²; lệch 0.0e+00
+  [ĐẠT] hn hằng số | khoang.json (md5 khớp MANIFEST khi nạp) = khoang_tp.csv | q -0.4165/+0.4241
+  [ĐẠT] hn một tin | khoang_90 = exp(y + q), giá đoán trong khoảng | giá 36.3, khoảng 23.9–55.4 triệu/m²; lệch 0.0e+00
+  [ĐẠT] app dn | màn Định giá một tin (bấm Định giá) | 3 giây
+  [ĐẠT] app dn | màn Độ tin cậy theo phường | 
+  [ĐẠT] app hcm | màn Định giá một tin (bấm Định giá) | 2 giây
+  [ĐẠT] app hcm | màn Độ tin cậy theo phường | 
+  [ĐẠT] app hn | màn Định giá một tin (bấm Định giá) | 1 giây
+  [ĐẠT] app hn | màn Độ tin cậy theo phường | 
+  [ĐẠT] app | màn Tra tin tập kiểm tra cuối | 
+  [ĐẠT] app | màn Giới hạn | 
+  [ĐẠT] app dn khoảng | màn Định giá hiện khoảng 90% và câu giải thích | 48,2 – 104,8 triệu | Khoảng 90%: giá rao của khoảng 9/10 tin tương tự nằm trong khoảng này (đã kiểm trên tin mô hình chưa từng thấy).
+  [ĐẠT] app hcm khoảng | màn Định giá hiện khoảng 90% và câu giải thích | 106,4 – 264,7 triệu | Khoảng 90%: giá rao của khoảng 9/10 tin tương tự nằm trong khoảng này (đã kiểm trên tin mô hình chưa từng thấy).
+  [ĐẠT] app hn khoảng | màn Định giá hiện khoảng 90% và câu giải thích | 21,1 – 49,0 triệu | Khoảng 90%: giá rao của khoảng 9/10 tin tương tự nằm trong khoảng này (đã kiểm trên tin mô hình chưa từng thấy).
+Kết quả: 16/16 mục đạt (19 giây cho app)
+
+===== 2026-12-02 15:21:25 | kiểm khoảng 90% PoC (điểm 404) =====
+  [ĐẠT] dn một tin | khoang_90 = exp(y + q), giá đoán trong khoảng | giá 79.8, khoảng 54.9–119.3 triệu/m²; lệch 0.0e+00
+  [ĐẠT] hcm hằng số | khoang.json (md5 khớp MANIFEST khi nạp) = khoang_tp.csv | q -0.4585/+0.4531
+  [ĐẠT] hcm một tin | khoang_90 = exp(y + q), giá đoán trong khoảng | giá 154.7, khoảng 97.8–243.4 triệu/m²; lệch 0.0e+00
+  [ĐẠT] hn hằng số | khoang.json (md5 khớp MANIFEST khi nạp) = khoang_tp.csv | q -0.4165/+0.4241
+  [ĐẠT] hn một tin | khoang_90 = exp(y + q), giá đoán trong khoảng | giá 36.3, khoảng 23.9–55.4 triệu/m²; lệch 0.0e+00
+  [ĐẠT] app dn | màn Định giá một tin (bấm Định giá) | 2 giây
+  [ĐẠT] app dn | màn Độ tin cậy theo phường | 
+  [ĐẠT] app hcm | màn Định giá một tin (bấm Định giá) | 1 giây
+  [ĐẠT] app hcm | màn Độ tin cậy theo phường | 
+  [ĐẠT] app hn | màn Định giá một tin (bấm Định giá) | 1 giây
+  [ĐẠT] app hn | màn Độ tin cậy theo phường | 
+  [ĐẠT] app | màn Tra tin tập kiểm tra cuối | 
+  [ĐẠT] app | màn Giới hạn | 
+  [ĐẠT] app dn khoảng | màn Định giá hiện khoảng 90% và câu giải thích | 48,2 – 104,8 triệu | Khoảng 90%: giá rao của khoảng 9/10 tin tương tự nằm trong khoảng này (đã kiểm trên tin mô hình chưa từng thấy).
+  [ĐẠT] app hcm khoảng | màn Định giá hiện khoảng 90% và câu giải thích | 106,4 – 264,7 triệu | Khoảng 90%: giá rao của khoảng 9/10 tin tương tự nằm trong khoảng này (đã kiểm trên tin mô hình chưa từng thấy).
+  [ĐẠT] app hn khoảng | màn Định giá hiện khoảng 90% và câu giải thích | 21,1 – 49,0 triệu | Khoảng 90%: giá rao của khoảng 9/10 tin tương tự nằm trong khoảng này (đã kiểm trên tin mô hình chưa từng thấy).
+Kết quả: 16/16 mục đạt (15 giây cho app)

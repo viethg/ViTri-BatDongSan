@@ -1,0 +1,103 @@
+Hà Nội, 10 shard: 1,140,542 tin (mọi loại hình). Theo loại hình: {'Nhà': 549408, 'Căn hộ chung cư': 303589, 'Đất': 181534, 'Biệt thự/Nhà liền kề': 92936, 'Shophouse': 13075}
+
+--- Bước 1. Loại tin có tên bắt đầu bằng 'cho thuê' | trước 1,140,542 → sau 1,140,471 | bị loại 71 (0.01%)
+    5 ví dụ bị loại (seed 42):
+    - n419292 | Nhà | Trung Văn / Đại Mỗ / Nam Từ Liêm | giá 170000000.0 | 147.0 m² | 1.16 tr/m² | Cần cho thuê tòa văn phòng 9 tầng mặt phố Trung Văn. Dt 147m2, Mt 7,2m. Giá Thuê
+    - n7275 | Căn hộ chung cư | Lê Duẩn / Nguyễn Du / Hai Bà Trưng | giá 6500000.0 | 65.0 m² | 0.1 tr/m² | Cho thuê căn hộ DT 65m2 tầng 2 thông 3 nhà thoáng sạch đẹp ngõ thông mấy bước ch
+    - n922296 | Nhà | Tô Hiệu /  / Hà Đông | giá 0.0 | 33.0 m² | 0 tr/m² | Cho thuê nhà nguyên căn Tổ 3 Đa Sĩ, Kiến Hưng, Hà Đông
+    - n37965 | Biệt thự/Nhà liền kề | Đại lộ Thăng Long / An Khánh / Hoài Đức | giá nan | 270.0 m² | nan tr/m² | Cần cho thuê biệt thự splendora bắc an khánh diện tích 270m nhà sạch sẽ thoáng m
+    - n961923 | Căn hộ chung cư | Phùng Hưng / Phúc La / Hà Đông | giá 3600000000.0 | 53.0 m² | 67.9 tr/m² | Cho thuê căn hộ chung cư Xa La 53m2, SĐCC, 3.x tỷ
+
+--- Bước 2. Giữ Đất, Nhà, Biệt thự/Nhà liền kề, Shophouse | trước 1,140,471 → sau 836,895 | bị loại 303,576 (26.62%)
+    5 ví dụ bị loại (seed 42):
+    - n929512 | Căn hộ chung cư | nan /  / Long Biên | giá 5300000000.0 | 80.0 m² | 66.2 tr/m² | Hiếm: Toà No08A-1 sài đồng long biên 3 pn giá chỉ 5,3 tỷ . lh [phone_number]
+    - n1129831 | Căn hộ chung cư | Trần Khánh Dư /  / Hoàn Kiếm | giá 5799000000.0 | 150.0 m² | 38.7 tr/m² | Nhà duplex rộng - tập thể Quân Đội - khu vực dành cho cán bộ BV 108 - Trần Khánh
+    - n519606 | Căn hộ chung cư | Hàm Nghi / Cầu Diễn / Nam Từ Liêm | giá nan | 70.0 m² | nan tr/m² | Cần bán căn hộ chung cư KĐT Mỹ Đình 1, dt 70m,2pn,1 vs,nguyên bản giá 4 tỷ xx,lh
+    - n908854 | Căn hộ chung cư | Quốc lộ 32 / Đức Thượng / Hoài Đức | giá 0.0 | 82.0 m² | 0 tr/m² | Chính chủ bán căn hộ 82m2 2pn tân việt tower full nội thất có sổ sẵn
+    - n658194 | Căn hộ chung cư | nan / Tây Mỗ / Nam Từ Liêm | giá 3500000000.0 | 43.0 m² | 81.4 tr/m² | Rẻ nhất thị trường! Căn 1N + giá chỉ 3,5 tỷ - liên hệ ngay: [phone_number]
+
+--- Bước 3. Giá > 0 và diện tích > 0 | trước 836,895 → sau 778,152 | bị loại 58,743 (7.02%)
+    5 ví dụ bị loại (seed 42):
+    - n494315 | Shophouse | nan / Tây Mỗ / Nam Từ Liêm | giá nan | 80.0 m² | nan tr/m² | Từ 5 tỷ đồng sở hữu shop đế lâu dài Vinhomes Tây Mỗ, dòng tiền 80tr/th, nhận nhà
+    - n938399 | Nhà | nan / Tràng Tiền / Hoàn Kiếm | giá 0.0 | 45.0 m² | 0 tr/m² | 45m2 6 tầng thang máy ô tô gần vườn hoa công viên sát phố chỉ 12 tỷ tẹo tìm đâu 
+    - n276683 | Nhà | nan / Vạn Phúc / Hà Đông | giá nan | 32.0 m² | nan tr/m² | Nhà 5 tầng thang máy khu Galaxy Vạn Phúc, Hà Đông, ô tô đỗ cửa
+    - n663332 | Biệt thự/Nhà liền kề | nan / Đông Anh / Đông Anh | giá nan | 70.0 m² | nan tr/m² | Bán biệt thự tại Happy Land 1-5 Đông Anh, giá thỏa thuận, 70m2, ngõ rộng 13m, ph
+    - n247458 | Đất | nan /  / Đông Anh | giá nan | 108.0 m² | nan tr/m² | Bán đất đại mạch đông anh - ô tô 7 chỗ ngủ trong đất chỉ 4,3 tỷ hơn 100m- cạnh k
+    trong bước 4: thiếu quận (có đường và phường) 0
+    nhiễu sai thành phố: 289 tin = 0.056% số tin có đủ đường/phường/quận (tên quận TP. HCM dùng để dò: 12; bỏ tên trùng Hà Nội) → ≤ 1%: loại ở bước 4
+
+--- Bước 4. Có đủ tên đường, phường và quận; loại tin nhiễu sai thành phố | trước 778,152 → sau 514,873 | bị loại 263,279 (33.83%)
+    5 ví dụ bị loại (seed 42):
+    - n23974 | Đất | nan / Tiền Phong / Mê Linh | giá 11400000000.0 | 300.0 m² | 38 tr/m² | Chính chủ gửi bán mảnh đất biệt thự KĐT Cienco5 sổ đỏ trao tay, giá siêu hợp lý 
+    - n807169 | Nhà | nan /  / Quốc Oai | giá 6150000000.0 | 66.0 m² | 93.2 tr/m² | Ở sướng. Bán nhà Đại Thành, Quốc Oai. 66m2, 4 tầng, giá chỉ 6,15 tỷ, ngõ thông, 
+    - n1133295 | Đất | nan / Phú Sơn / Gia Lâm | giá 2300000000.0 | 41.0 m² | 56.1 tr/m² | CHỈ 2 TỶ 300 TR SỞ HỮU NGAY MẢNH ĐẤT 42M GIAO TẤT A, KIM SƠN, GIA LÂM NGÕ ĐẸP, T
+    - n492046 | Nhà | Láng Hạ /  / Đống Đa | giá 26600000000.0 | 62.0 m² | 429 tr/m² | Bán nhà phân lô Láng Hạ, 62m2, 6 tầng, 26.6 tỷ. Ngõ thông, ô tô dừng đỗ, thoáng 
+    - n990072 | Đất | nan / Dục Tú / Đông Anh | giá 3850000000.0 | 44.2 m² | 87.1 tr/m² | BÁN LÔ ĐẤT ĐẸP 44.2M ĐÔNG ANH, HÀ NỘI Vị trí: Thôn Dục Tú, xã Dục Tú,Đông Anh, T
+
+--- Bước 5. Giá/m² trong [0.5; 1500] triệu/m² | trước 514,873 → sau 514,278 | bị loại 595 (0.12%)
+    5 ví dụ bị loại (seed 42):
+    - n165716 | Nhà | Bảo Khánh / Hàng Trống / Hoàn Kiếm | giá 320000000000.0 | 132.0 m² | 2.42e+03 tr/m² | Bán khách sạn 5 * mặt phố Bảo Khánh, Hoàn Kiếm, 320 tỷ, 132m2 x 12 tầng, mặt tiề
+    - n238751 | Nhà | Bảo Khánh / Hàng Trống / Hoàn Kiếm | giá 380000000000.0 | 132.0 m² | 2.88e+03 tr/m² | Cần bán tòa nhà 35 phòng khách sạn mặt phố Bảo Khánh, cạnh Hồ Gươm, Tháp Rùa, LH
+    - n851460 | Nhà | Thành Công / Thành Công / Ba Đình | giá 79500000000.0 | 38.0 m² | 2.09e+03 tr/m² | [duy nhất 1 căn] nhà đẹp 5 tầng mới tinh trung tâm ba đình 7.8 tỷ
+    - n855829 | Nhà | Xuân Diệu / Quảng An / Tây Hồ | giá 385000000000.0 | 245.0 m² | 1.57e+03 tr/m² | Sở hữu ngay 1 căn mặt phố Xuân Diệu, diện tích lớn, view trực diện Hồ Tây, hồ Tứ
+    - n160424 | Nhà | Nguyễn Chí Thanh / Láng Thượng / Đống Đa | giá 184900000000.0 | 65.0 m² | 2.84e+03 tr/m² | HOT ! Bán Nhà Dân Xây Nguyễn Chí Thanh, Kinh Doanh, Ngõ Thông, Ô Tô Đỗ Gần, Sổ Đ
+    dưới 0.5: 138 | trên 1500 (chạm trần): 457 = 0.089% số tin sau bước 4 → không dừng (≤ 0,5%)
+    giá/m² sau bước 4: trung vị 242.8, p99 836.5, p99,9 1402.3 triệu/m²
+    20 ví dụ chạm trần (seed 42):
+    - n759516 | Nhà | Hà Trì / Kiến Hưng / Hà Đông | 84.5 tỷ | 52 m² | 1,625 tr/m² | Siêu phẩm Hà Trì lô góc 4 mặt thoáng xung quanh
+    - n78263 | Nhà | Cầu Gỗ / Hàng Trống / Hoàn Kiếm | 65 tỷ | 29 m² | 2,241 tr/m² | Nhà hiếm hoàn kiếm - vị trí đắc địa - mặt tiền - dòng tiền khủng - 29m - chỉ 65 
+    - n869317 | Nhà | Ngọc Hồi / Hoàng Liệt / Hoàng Mai | 7.75 tỷ | 3.5 m² | 2,214 tr/m² | Chính chủ gửi bán nhà Ngọc Hồi Hoàng Mai DT 35m2, giá hơn 7 tỷ ô tô đỏ ngõ nhà d
+    - n537760 | Nhà | Đê La Thành / Ô Chợ Dừa / Đống Đa | 7100 tỷ | 50 m² | 142,000 tr/m² | Chính Chủ cần bán căn Đê Là Thành nhỏ gần phố vài bước ra Xã Đàn gần trường tiểu
+    - n400672 | Biệt thự/Nhà liền kề | Trường Sa / Đông Hội / Đông Anh | 32500 tỷ | 75 m² | 433,333 tr/m² | Hàng chủ đầu tư Vinhomes k phải chuyển nhượng căn NS9-04, 75m2 nhìn hồ, mặt công
+    - n495088 | Nhà | Bảo Khánh / Hàng Trống / Hoàn Kiếm | 378 tỷ | 132 m² | 2,864 tr/m² | Bán Toà Khách Sạn 5 Sao 12 Tầng tại Mặt phố Báo Khánh, Dt 132m2, Mt 8m, Tổng 35 
+    - n429096 | Nhà | Vương Thừa Vũ / Khương Trung / Thanh Xuân | 13790 tỷ | 35 m² | 394,000 tr/m² | Bán nhà phố Vương Thừa Vũ-Trường Chinh,lô góc 5 Tầng, full nội thất, ngõ thông, 
+    - n211313 | Nhà | Bảo Khánh / Hàng Trống / Hoàn Kiếm | 320 tỷ | 132 m² | 2,424 tr/m² | Khách sạn 5 sao phố cổ Bảo Khánh 12 tầng doanh thu gần 800tr/tháng
+    - n1041976 | Nhà | Lý Đạo Thành / Tràng Tiền / Hoàn Kiếm | 48 tỷ | 26 m² | 1,846 tr/m² | Phố Lý Đạo Thành sau Nhà hát Lớn Hà Nội, view Sofitel Legend Metropole Hanoi
+    - n44598 | Nhà | Thợ Nhuộm / Trần Hưng Đạo / Hoàn Kiếm | 1600 tỷ | 776 m² | 2,062 tr/m² | Chuyển nhượng KS 12 tầng vận hành ổn định phố Thợ Nhuộm, Hoàn Kiếm, Hà Nội, pháp
+    - n136514 | Nhà | Phố Huế / Lê Đại Hành / Hai Bà Trưng | 700 tỷ | 300 m² | 2,333 tr/m² | Bán Toà nhà mặt phố Huế, 300m2 10 tầng giá 699 tỷ, sổ đỏ chính chủ, sẵn sàng gia
+    - n419978 | Đất | Lý Thường Kiệt / Cửa Đông / Hoàn Kiếm | 750 tỷ | 486 m² | 1,543 tr/m² | Bán lô (đất) vàng mp lý thường kiệt 486m, mt 14m, 750tỷ - hoàn kiếm, [phone_numb
+    - n356784 | Nhà | Chính Kinh / Nhân Chính / Thanh Xuân | 9810 tỷ | 42 m² | 233,571 tr/m² | Bán nhà phố Chính Kinh ,ngõ trước nhà 3 gac tránh , ô tô cách 30m ,ra xe buýt 70
+    - n946919 | Nhà | Phố Lụa / Vạn Phúc / Hà Đông | 68.9 tỷ | 32 m² | 2,153 tr/m² | Bán nhà rẻ nhất phố lụa vạn phúc - đường thông sang galaxy - roman plaza - hơn 6
+    - n1005803 | Nhà | Nguyễn Thị Định / Trung Hòa / Cầu Giấy | 279 tỷ | 70 m² | 3,986 tr/m² | Bán tòa văn phòng! Nguyễn Thị Định, thang máy, ô tô tránh, vỉa hè, thông thẳng p
+    - n100304 | Nhà | Hàng Trống / Hàng Trống / Hoàn Kiếm | 1300 tỷ | 495 m² | 2,626 tr/m² | Bán Khách sạn 5 sao mặt phố Hàng Trống, Hoàn Kiếm, 495m2, 14 tầng, 120 phòng, do
+    - n982752 | Nhà | Hàng Chuối / Phạm Đình Hổ / Hai Bà Trưng | 900 tỷ | 560 m² | 1,607 tr/m² | Bán nhà mặt phố Hàng Chuối, DT 560m2, xây 14 tầng nổi + 2 hầm, MT 13.2m, giá 900
+    - n723904 | Nhà | Láng Hạ / Láng Hạ / Đống Đa | 1600 tỷ | 996 m² | 1,606 tr/m² | Chuyển nhượng khách sạn vị trí kim cương Đống Đa, diện tích khủng, full thổ cư. 
+    - n1100627 | Nhà | Hàng Bông / Hàng Bông / Hoàn Kiếm | 777 tỷ | 370 m² | 2,100 tr/m² | Bán khách sạn 11 tầng 5 sao mặt phố lớn quận Hoàn Kiếm sổ đỏ 370m2 lô góc 3 mặt 
+    - n164815 | Đất | Phúc Lợi / Phúc Lợi / Long Biên | 10000 tỷ | 45 m² | 222,222 tr/m² | Đẳng cấp, 45m2 phố Phúc Lợi, Long Biên, đường vỉa hè 15m, kinh doanh tốt
+
+--- Bước 6 (chỉ gắn cờ, không loại): nhà nghi mạnh ghi diện tích sàn 3,371/439,325 (0.77%). Đà Nẵng loại ở bước này 202 tin (0,5%).
+
+--- Bước 7. Khử trùng lặp, quy tắc A, khóa thuộc tính có quận (giữ tin mới nhất) | trước 514,278 → sau 268,739 | bị loại 245,539 (47.74%)
+    5 ví dụ bị loại (seed 42):
+    - n165121 | Nhà | Lai Xá / Kim Chung / Hoài Đức | giá 5250000000.0 | 35.0 m² | 150 tr/m² | Bán nhà 5 tầng - Lai Xá Hoài Đức gần đại học công nghiệp Nhổn
+    - n428851 | Nhà | Kim Đồng / Giáp Bát / Hoàng Mai | giá 14680000000.0 | 70.0 m² | 210 tr/m² | Bán nhà Kim Đồng / Giáp Bát 70 m2 x 6 tầng tổng 9 phòng doanh thu ~ 450tr/năm
+    - n1085967 | Nhà | Lạc Long Quân / Xuân La / Tây Hồ | giá 14000000000.0 | 48.0 m² | 292 tr/m² | Siêu phẩm Tây Hồ ngõ thông Trích Sài ô tô gần nhà dòng tiền cao 48m2 5 tầng, MT 
+    - n180369 | Đất | Bà Triệu / Hà Cầu / Hà Đông | giá 12500000000.0 | 55.0 m² | 227 tr/m² | Bà triệu kéo dài --nhìn công viên 365 -- đất đấu giá -- giá đầu tư -- hàng quá h
+    - n376664 | Nhà | Phương Canh / Phương Canh / Nam Từ Liêm | giá 6400000000.0 | 46.0 m² | 139 tr/m² | Chủ thanh khoản gấp nhà Phương Canh 48m2, 6,4 tỷ ô tô đỗ cổng nhà thông 2 ngõ xe
+    nhóm ≥ 2 tin: 136,061; nhóm lớn nhất 259 tin; so sánh: khóa thuộc tính không có quận (như Đà Nẵng) → còn 268,739 tin
+
+Đã lưu data/processed/df_scope_hn.parquet: 268,739 tin | nhà 226,528 / đất 42,211
+ buoc                                                              quy_tac   truoc     sau  bi_loai  pct_loai  pct_con_so_voi_ban_dau
+    0                                                       Toàn bộ Hà Nội 1140542 1140542        0      0.00                  100.00
+    1                              Loại tin có tên bắt đầu bằng 'cho thuê' 1140542 1140471       71      0.01                   99.99
+    2                        Giữ Đất, Nhà, Biệt thự/Nhà liền kề, Shophouse 1140471  836895   303576     26.62                   73.38
+    3                                             Giá > 0 và diện tích > 0  836895  778152    58743      7.02                   68.23
+    4        Có đủ tên đường, phường và quận; loại tin nhiễu sai thành phố  778152  514873   263279     33.83                   45.14
+    5                                    Giá/m² trong [0.5; 1500] triệu/m²  514873  514278      595      0.12                   45.09
+    6                                        Cờ diện tích sàn (chỉ gắn cờ)  514278  514278        0      0.00                   45.09
+    7 Khử trùng lặp, quy tắc A, khóa thuộc tính có quận (giữ tin mới nhất)  514278  268739   245539     47.74                   23.56
+Cờ: gia_m2_bien 1,306; nhieu_so_m2 14,389 (5.4%); nghi_dt_san 1,803 (0.67%)
+y = ln(giá/m², triệu đồng): trung bình 5.417, phương sai 0.4851
+
+=== Đơn vị hành chính và đơn vị (spec mục 2) ===
+Quận 30, phường (quận|phường) 494, tên phường 470, đơn vị (đường|quận|phường) 8,247; đơn vị ≥ 10 tin 2,478 chứa 253,595 tin (94.4%)
+Tên phường lặp ở ≥ 2 quận: 23; tin có tên phường lặp: 8.5%
+Số tin theo quận: Cầu Giấy 28,933; Long Biên 27,491; Hà Đông 25,362; Đống Đa 25,302; Thanh Xuân 20,007; Hoàng Mai 19,236; Nam Từ Liêm 18,707; Tây Hồ 17,423; Hai Bà Trưng 17,006; Ba Đình 14,921; Bắc Từ Liêm 11,586; Đông Anh 7,945; Hoài Đức 6,339; Thanh Trì 6,267; Gia Lâm 5,091; Hoàn Kiếm 3,304; Quốc Oai 2,400; Sơn Tây 1,927; Thạch Thất 1,664; Chương Mỹ 1,621; Sóc Sơn 1,601; Đan Phượng 1,227; Mê Linh 873; Thanh Oai 662; Thường Tín 662; Ba Vì 542; Mỹ Đức 214; Phúc Thọ 183; Ứng Hòa 144; Phú Xuyên 99
+20 khóa đường gộp nhiều tên gốc nhất: 'bac ha' ← 2 tên; 'hang giay' ← 2 tên; '32' ← 2 tên; 'yen phu' ← 2 tên; 'hang dau' ← 2 tên; 'dong quan' ← 2 tên; 'phan phu tien' ← 2 tên; 'phu xa' ← 2 tên; 'tan xa' ← 2 tên; 'van ho 3' ← 2 tên; 'van phuc' ← 2 tên; 'van tri' ← 2 tên; 'viet hung' ← 2 tên; 'y' ← 2 tên; 'yen' ← 2 tên; 'yen hoa' ← 2 tên; 'yen vien' ← 1 tên; 'yen vinh' ← 1 tên; 'yen xa' ← 1 tên; 'yet kieu' ← 1 tên
+Khóa đường rỗng: 0 tin
+Phường dưới 20 tin: 164 / 494 phường
+  nội thành (12 quận): 229,278 tin, 5,676 đơn vị, đơn vị 1 tin 1,775
+  ngoại thành: 39,461 tin, 2,571 đơn vị, đơn vị 1 tin 877
+  quận không khớp danh sách 12 quận nội thành nhưng có tên lạ (kiểm tra chuẩn hóa): ['Ba Vì', 'Chương Mỹ', 'Gia Lâm', 'Hoài Đức', 'Mê Linh', 'Mỹ Đức', 'Phú Xuyên', 'Phúc Thọ', 'Quốc Oai', 'Sóc Sơn', 'Sơn Tây', 'Thanh Oai', 'Thanh Trì', 'Thường Tín', 'Thạch Thất', 'Đan Phượng', 'Đông Anh', 'Ứng Hòa']
+
+Mẫu đọc tay (c): cache\w6\hn\hn_doc_mau_c.txt (chỉ trên máy, không vào git); bảng nhãn cache\w6\hn\hn_doc_mau_c_nhan.csv

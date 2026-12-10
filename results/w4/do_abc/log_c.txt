@@ -1,0 +1,128 @@
+
+===== 2026-11-28 21:37 | phép C (điểm 414) | commit 5e91d6b7842fdc97d816619d0eee21cea6d5a214 | 2,973 nhóm đơn vị ở phần CV =====
+K1, K5 seed 42: OOF đã lưu (mức 100%: w4_2a_K1, v5; các mức thưa: results/w6/thua/oof/, md5 đầu vào khớp)
+  K1_s42_p002: R² 0.4182 (2 giây)
+Kiểm tái lập K1 mức 2% seed 42 qua đường code này: lệch lớn nhất 0.00e+00
+  K5_s42_p002: R² 0.6196 (3 giây)
+Kiểm tái lập K5 mức 2% seed 42 qua đường code này: lệch lớn nhất 0.00e+00
+
+Mức 100% (seed rút 42):
+Đo thời gian: một fold mức 100% (Ridge lồng nhau + LightGBM K1T) 67 giây → ước toàn bộ khoảng 21 phút (xong khoảng 21:59)
+  K1T_s42_p100: R² 0.8351 (319 giây)
+  K5T_s42_p100: R² 0.8585 (17 giây)
+
+Mức 2% (seed rút 42):
+  K1T_s42_p002: R² 0.4609 (26 giây)
+  K5T_s42_p002: R² 0.6385 (4 giây)
+  K1T_xao_s42_p002: R² 0.4180 (25 giây)
+  K5T_xao_s42_p002: R² 0.6228 (3 giây)
+
+Mức 25% (seed rút 42):
+  K1T_s42_p025: R² 0.7854 (87 giây)
+  K5T_s42_p025: R² 0.8165 (8 giây)
+
+Mức 10% (seed rút 42):
+  K1T_s42_p010: R² 0.7359 (48 giây)
+  K5T_s42_p010: R² 0.7796 (7 giây)
+
+Mức 5% (seed rút 42):
+  K1T_s42_p005: R² 0.6649 (66 giây)
+  K5T_s42_p005: R² 0.7037 (5 giây)
+
+Seed rút 43, mức 10%:
+  K1_s43_p010: R² 0.6995 (4 giây)
+  K1T_s43_p010: R² 0.7387 (70 giây)
+  K5_s43_p010: R² 0.7279 (5 giây)
+  K5T_s43_p010: R² 0.7629 (5 giây)
+
+Seed rút 43, mức 2%:
+  K1_s43_p002: R² 0.4241 (2 giây)
+  K1T_s43_p002: R² 0.4576 (23 giây)
+  K5_s43_p002: R² 0.6042 (1 giây)
+  K5T_s43_p002: R² 0.6227 (1 giây)
+
+Seed rút 44, mức 10%:
+  K1_s44_p010: R² 0.7025 (5 giây)
+  K1T_s44_p010: R² 0.7410 (81 giây)
+  K5_s44_p010: R² 0.7377 (5 giây)
+  K5T_s44_p010: R² 0.7643 (7 giây)
+
+Seed rút 44, mức 2%:
+  K1_s44_p002: R² 0.4500 (3 giây)
+  K1T_s44_p002: R² 0.5335 (29 giây)
+  K5_s44_p002: R² 0.6384 (2 giây)
+  K5T_s44_p002: R² 0.6665 (2 giây)
+
+=== Phép C (seed rút 42; KTC 95% bootstrap theo cặp 1.000 lần theo nhóm đơn vị) ===
+  100%: R² K1 0.7886 K1T 0.8351 K5 0.8345 K5T 0.8585 | K1T − K1 +0.0466 [+0.0390; +0.0554] | K5T − K5 +0.0240 [+0.0176; +0.0317] | K5 − K1 +0.0460 | tỉ lệ bù 101% [84%; 125%]
+   25%: R² K1 0.7496 K1T 0.7854 K5 0.7935 K5T 0.8165 | K1T − K1 +0.0358 [+0.0306; +0.0415] | K5T − K5 +0.0230 [+0.0174; +0.0294] | K5 − K1 +0.0439 | tỉ lệ bù 82% [66%; 108%]
+   10%: R² K1 0.6874 K1T 0.7359 K5 0.7572 K5T 0.7796 | K1T − K1 +0.0484 [+0.0401; +0.0575] | K5T − K5 +0.0224 [+0.0156; +0.0310] | K5 − K1 +0.0698 | tỉ lệ bù 69% [57%; 91%]
+    5%: R² K1 0.6168 K1T 0.6649 K5 0.6931 K5T 0.7037 | K1T − K1 +0.0481 [+0.0385; +0.0603] | K5T − K5 +0.0105 [+0.0033; +0.0170] | K5 − K1 +0.0764 | tỉ lệ bù 63% [49%; 82%]
+    2%: R² K1 0.4182 K1T 0.4609 K5 0.6196 K5T 0.6385 | K1T − K1 +0.0427 [+0.0314; +0.0562] | K5T − K5 +0.0190 [+0.0110; +0.0288] | K5 − K1 +0.2013 | tỉ lệ bù 21% [16%; 28%]
+
+=== Độ nhạy theo seed rút (điểm ước lượng) ===
+  seed 42 mức 10%: K1T − K1 +0.0484 | K5T − K5 +0.0224 | K5 − K1 +0.0698 | tỉ lệ bù 69%
+  seed 42 mức 2%: K1T − K1 +0.0427 | K5T − K5 +0.0190 | K5 − K1 +0.2013 | tỉ lệ bù 21%
+  seed 43 mức 10%: K1T − K1 +0.0391 | K5T − K5 +0.0350 | K5 − K1 +0.0284 | tỉ lệ bù 138%
+  seed 43 mức 2%: K1T − K1 +0.0335 | K5T − K5 +0.0185 | K5 − K1 +0.1801 | tỉ lệ bù 19%
+  seed 44 mức 10%: K1T − K1 +0.0385 | K5T − K5 +0.0266 | K5 − K1 +0.0352 | tỉ lệ bù 109%
+  seed 44 mức 2%: K1T − K1 +0.0835 | K5T − K5 +0.0281 | K5 − K1 +0.1883 | tỉ lệ bù 44%
+
+=== Kiểm rò rỉ (xáo văn bản giữa các tin, mức 2%; đạt khi |ΔR²| ≤ 0,002 ở cả hai) ===
+  K1T_xáo − K1 @ 2%: ΔR² -0.0003 [-0.0046; +0.0040] → đạt
+  K5T_xáo − K5 @ 2%: ΔR² +0.0033 [-0.0014; +0.0081] → KHÔNG ĐẠT (nghi rò rỉ)
+  G* mức 100%, K5T − K5: Δgiữa -0.0165 [-0.0227; -0.0116] | Δtrong -0.0074 [-0.0104; -0.0046]
+  G* mức 2%, K5T − K5: Δgiữa -0.0168 [-0.0254; -0.0089] | Δtrong -0.0021 [-0.0038; -0.0004]
+  R² ngoài fold của riêng điểm Ridge, mức 100%: 0.7346
+  R² ngoài fold của riêng điểm Ridge, mức 25%: 0.6601
+  R² ngoài fold của riêng điểm Ridge, mức 10%: 0.5902
+  R² ngoài fold của riêng điểm Ridge, mức 5%: 0.4728
+  R² ngoài fold của riêng điểm Ridge, mức 2%: 0.3476
+
+Xong (14.7 phút). Hình: figures/fig_w6_abc_c_thua.png
+
+===== 2026-11-28 21:52 | phép C (điểm 414) | commit 5e91d6b7842fdc97d816619d0eee21cea6d5a214+sua_chua_commit | 2,973 nhóm đơn vị ở phần CV =====
+K1, K5 seed 42: OOF đã lưu (mức 100%: w4_2a_K1, v5; các mức thưa: results/w6/thua/oof/, md5 đầu vào khớp)
+Kiểm tái lập K1 mức 2% seed 42 qua đường code này: lệch lớn nhất 0.00e+00
+Kiểm tái lập K5 mức 2% seed 42 qua đường code này: lệch lớn nhất 0.00e+00
+
+Mức 100% (seed rút 42):
+
+Mức 2% (seed rút 42):
+
+Mức 25% (seed rút 42):
+
+Mức 10% (seed rút 42):
+
+Mức 5% (seed rút 42):
+
+Seed rút 43, mức 10%:
+
+Seed rút 43, mức 2%:
+
+Seed rút 44, mức 10%:
+
+Seed rút 44, mức 2%:
+
+=== Phép C (seed rút 42; KTC 95% bootstrap theo cặp 1.000 lần theo nhóm đơn vị) ===
+  100%: R² K1 0.7886 K1T 0.8351 K5 0.8345 K5T 0.8585 | K1T − K1 +0.0466 [+0.0390; +0.0554] | K5T − K5 +0.0240 [+0.0176; +0.0317] | K5 − K1 +0.0460 | tỉ lệ bù 101% [84%; 125%]
+   25%: R² K1 0.7496 K1T 0.7854 K5 0.7935 K5T 0.8165 | K1T − K1 +0.0358 [+0.0306; +0.0415] | K5T − K5 +0.0230 [+0.0174; +0.0294] | K5 − K1 +0.0439 | tỉ lệ bù 82% [66%; 108%]
+   10%: R² K1 0.6874 K1T 0.7359 K5 0.7572 K5T 0.7796 | K1T − K1 +0.0484 [+0.0401; +0.0575] | K5T − K5 +0.0224 [+0.0156; +0.0310] | K5 − K1 +0.0698 | tỉ lệ bù 69% [57%; 91%]
+    5%: R² K1 0.6168 K1T 0.6649 K5 0.6931 K5T 0.7037 | K1T − K1 +0.0481 [+0.0385; +0.0603] | K5T − K5 +0.0105 [+0.0033; +0.0170] | K5 − K1 +0.0764 | tỉ lệ bù 63% [49%; 82%]
+    2%: R² K1 0.4182 K1T 0.4609 K5 0.6196 K5T 0.6385 | K1T − K1 +0.0427 [+0.0314; +0.0562] | K5T − K5 +0.0190 [+0.0110; +0.0288] | K5 − K1 +0.2013 | tỉ lệ bù 21% [16%; 28%]
+
+=== Độ nhạy theo seed rút (điểm ước lượng) ===
+  seed 42 mức 10%: K1T − K1 +0.0484 | K5T − K5 +0.0224 | K5 − K1 +0.0698 | tỉ lệ bù 69%
+  seed 42 mức 2%: K1T − K1 +0.0427 | K5T − K5 +0.0190 | K5 − K1 +0.2013 | tỉ lệ bù 21%
+  seed 43 mức 10%: K1T − K1 +0.0391 | K5T − K5 +0.0350 | K5 − K1 +0.0284 | tỉ lệ bù 138%
+  seed 43 mức 2%: K1T − K1 +0.0335 | K5T − K5 +0.0185 | K5 − K1 +0.1801 | tỉ lệ bù 19%
+  seed 44 mức 10%: K1T − K1 +0.0385 | K5T − K5 +0.0266 | K5 − K1 +0.0352 | tỉ lệ bù 109%
+  seed 44 mức 2%: K1T − K1 +0.0835 | K5T − K5 +0.0281 | K5 − K1 +0.1883 | tỉ lệ bù 44%
+
+=== Kiểm rò rỉ (xáo văn bản giữa các tin, mức 2%; đạt khi |ΔR²| ≤ 0,002 ở cả hai) ===
+  K1T_xáo − K1 @ 2%: ΔR² -0.0003 [-0.0046; +0.0040] → đạt
+  K5T_xáo − K5 @ 2%: ΔR² +0.0033 [-0.0014; +0.0081] → KHÔNG ĐẠT (nghi rò rỉ)
+  G* mức 100%, K5T − K5: Δgiữa -0.0165 [-0.0227; -0.0116] | Δtrong -0.0074 [-0.0104; -0.0046]
+  G* mức 2%, K5T − K5: Δgiữa -0.0168 [-0.0254; -0.0089] | Δtrong -0.0021 [-0.0038; -0.0004]
+
+Xong (0.2 phút). Hình: figures/fig_w6_abc_c_thua.png

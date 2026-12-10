@@ -1,0 +1,9 @@
+﻿buoc,quy_tac,truoc,sau,bi_loai,pct_loai,pct_con_so_voi_ban_dau
+0,Toàn bộ TP. HCM,1357526,1357526,0,0.0,100.0
+1,Loại tin có tên bắt đầu bằng 'cho thuê',1357526,1357391,135,0.01,99.99
+2,"Giữ Đất, Nhà, Biệt thự/Nhà liền kề, Shophouse",1357391,1077497,279894,20.62,79.37
+3,Giá > 0 và diện tích > 0,1077497,1013963,63534,5.9,74.69
+4,"Có đủ tên đường, phường và quận",1013963,633543,380420,37.52,46.67
+5,Giá/m² trong [0.5; 1500] triệu/m²,633543,632922,621,0.1,46.62
+6,Cờ diện tích sàn (chỉ gắn cờ),632922,632922,0,0.0,46.62
+7,"Khử trùng lặp, quy tắc A, khóa thuộc tính có quận (giữ tin mới nhất)",632922,306567,326355,51.56,22.58

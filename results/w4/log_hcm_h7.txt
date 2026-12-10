@@ -1,0 +1,9 @@
+  fold 0: PCA giữ 64.5% phương sai
+  fold 1: PCA giữ 64.5% phương sai
+  fold 2: PCA giữ 64.6% phương sai
+  fold 3: PCA giữ 64.5% phương sai
+  fold 4: PCA giữ 64.5% phương sai
+Kiểm h2p chạy lại khớp đã lưu: sai lệch lớn nhất 0.00e+00
+
+h7 − h2p: R² 0.7858 → 0.8004; ΔR² +0.0146 [+0.0132; +0.0161]; MdAPE 16.80% → 16.54% → GIỮ → h7 là bậc cuối TP. HCM
+Phân rã h7: giữa 0.0249 + trong 0.1747; phần giữa 12.5% [11.0; 14.0]

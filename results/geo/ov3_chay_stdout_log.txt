@@ -1,0 +1,19 @@
+
+===== ov3 2026-12-09 14:12:19 (pid 29848) | RAM trống 3.0 GB =====
+Tin phát triển: 38,480; TP. HCM cũ 10,473, ngoài 28,007
+Kiểm tái tạo 22 cột tiện ích so với q1_osm_E: lệch lớn nhất 0
+Overture khung lon 105.259–109.596, lat 9.800–21.688: 1,621,807 điểm; thuộc 7 nhóm 406,518; nguồn OSM 0
+  ≥ 0.5: Overture 306,607; có OSM cùng nhóm trong 50 m 45,665; thêm 260,942; OSM 7 nhóm 42,129 | thêm theo nhóm {'an_uong': 180883, 'truong': 30950, 'benh_vien_phong_kham': 21060, 'sieu_thi_chtl': 19893, 'ngan_hang_atm': 5626, 'cong_vien': 1892, 'cho': 638}
+  gop05: POI 357,422 (OSM 96,480); nhóm cột gốc {'giao_duc': 39368, 'y_te': 25286, 'cho_sieu_thi': 29509, 'an_uong': 196511, 'tai_chinh': 9917, 'du_lich': 8238, 'giai_tri': 14335, 'ton_giao': 5338, 'cua_hang': 39976}; n_poi_500m trung vị 5 (OSM 1)
+  ≥ 0.8: Overture 113,902; có OSM cùng nhóm trong 50 m 20,202; thêm 93,700; OSM 7 nhóm 42,129 | thêm theo nhóm {'an_uong': 63560, 'truong': 15813, 'benh_vien_phong_kham': 6873, 'sieu_thi_chtl': 5735, 'ngan_hang_atm': 1303, 'cong_vien': 326, 'cho': 90}
+  gop08: POI 190,180 (OSM 96,480); nhóm cột gốc {'giao_duc': 24231, 'y_te': 11099, 'cho_sieu_thi': 14803, 'an_uong': 79188, 'tai_chinh': 5594, 'du_lich': 8238, 'giai_tri': 12769, 'ton_giao': 5338, 'cua_hang': 25818}; n_poi_500m trung vị 2 (OSM 1)
+[fold 42] goc (OSM): (B,E+) MdAPE 26.453% (20 s)
+ĐIỂM DỪNG 1: (B,E+) 26.453% so với 26,453% → lệch 0.000 điểm %; lệch dự đoán lớn nhất so OOF geo_q 0.00e+00
+[fold 42] bo_poi: (B,E+) MdAPE 26.678% (21 s; tổng 113 s)
+[fold 42] gop05: (B,E+) MdAPE 26.115% (19 s; tổng 132 s)
+[fold 42] gop08: (B,E+) MdAPE 26.266% (18 s; tổng 150 s)
+[fold 43] goc (OSM): (B,E+) MdAPE 26.238% (23 s)
+[fold 43] bo_poi: (B,E+) MdAPE 26.626% (18 s; tổng 251 s)
+[fold 43] gop05: (B,E+) MdAPE 25.841% (22 s; tổng 273 s)
+[fold 43] gop08: (B,E+) MdAPE 25.971% (28 s; tổng 301 s)
+ov3 xong (301 s)

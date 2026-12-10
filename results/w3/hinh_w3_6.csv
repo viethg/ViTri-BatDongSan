@@ -1,0 +1,73 @@
+﻿bo_ma_hoa,goc,hang,don_vi,cosin
+DINOv3,"Trường Sơn, Hòa Thọ Tây",0,"Trường Sơn, Hòa Thọ Tây",1.0
+DINOv3,"Trường Sơn, Hòa Thọ Tây",1,"Trường Chinh, Hòa Phát",0.9489762187004089
+DINOv3,"Trường Sơn, Hòa Thọ Tây",2,"Trường Sơn, Hòa Nhơn",0.9432774782180786
+DINOv3,"Trường Sơn, Hòa Thọ Tây",3,"Cẩm Bắc 4, Hòa Thọ Đông",0.9308727979660034
+DINOv3,"Trường Sơn, Hòa Thọ Tây",4,"Hoàng Đạo Thúy, Hòa Thọ Đông",0.9275010228157043
+DINOv3,"Trường Sơn, Hòa Thọ Tây",5,"Lê Đại Hành, Hòa Phát",0.9255056381225586
+DINOv3,"Phan Châu Trinh, Bình Thuận",0,"Phan Châu Trinh, Bình Thuận",1.0
+DINOv3,"Phan Châu Trinh, Bình Thuận",1,"Đống Đa, Thạch Thang",0.9372044801712036
+DINOv3,"Phan Châu Trinh, Bình Thuận",2,"Đống Đa, Thuận Phước",0.9290957450866699
+DINOv3,"Phan Châu Trinh, Bình Thuận",3,"Trần Hưng Đạo, Nại Hiên Đông",0.9270972013473511
+DINOv3,"Phan Châu Trinh, Bình Thuận",4,"Nguyễn Trung Trực, Nại Hiên Đông",0.9270784854888916
+DINOv3,"Phan Châu Trinh, Bình Thuận",5,"Ngô Quyền, An Hải Bắc",0.9268379211425781
+DINOv3,"Phan Văn Định, Hòa Khánh Bắc",0,"Phan Văn Định, Hòa Khánh Bắc",1.0
+DINOv3,"Phan Văn Định, Hòa Khánh Bắc",1,"Kinh Dương Vương, Hòa Minh",0.9250154495239258
+DINOv3,"Phan Văn Định, Hòa Khánh Bắc",2,"Ngọc Hồi, Thanh Khê Tây",0.9129188060760498
+DINOv3,"Phan Văn Định, Hòa Khánh Bắc",3,"Hà Hồi, Hòa Minh",0.9127177000045776
+DINOv3,"Phan Văn Định, Hòa Khánh Bắc",4,"Nguyễn Thị Thập, Thanh Khê Tây",0.9125452041625977
+DINOv3,"Phan Văn Định, Hòa Khánh Bắc",5,"Lê Văn Thịnh, Hòa Minh",0.9106700420379639
+DINOv3,"Nguyễn Thức Tự, Hòa Hải",0,"Nguyễn Thức Tự, Hòa Hải",1.0
+DINOv3,"Nguyễn Thức Tự, Hòa Hải",1,"Đoàn Trần Nghiệp, Hòa Khánh Bắc",0.8535964488983154
+DINOv3,"Nguyễn Thức Tự, Hòa Hải",2,"Đặng Dung, Hòa Khánh Nam",0.8439266681671143
+DINOv3,"Nguyễn Thức Tự, Hòa Hải",3,"Bàu Gia Thượng 2, Hòa Phát",0.8394734859466553
+DINOv3,"Nguyễn Thức Tự, Hòa Hải",4,"Phú Thạnh 4, Hòa Minh",0.8394379615783691
+DINOv3,"Nguyễn Thức Tự, Hòa Hải",5,"Ngô Sĩ Liên, Hòa Khánh Bắc",0.8380419611930847
+DINOv3,"Phước Trường 15, Phước Mỹ",0,"Phước Trường 15, Phước Mỹ",1.0
+DINOv3,"Phước Trường 15, Phước Mỹ",1,"Phan Thúc Duyện, Mỹ An",0.9129589200019836
+DINOv3,"Phước Trường 15, Phước Mỹ",2,"Trần Khánh Dư, Mỹ An",0.9111533164978027
+DINOv3,"Phước Trường 15, Phước Mỹ",3,"Đỗ Bá, Mỹ An",0.9056006669998169
+DINOv3,"Phước Trường 15, Phước Mỹ",4,"Trần Văn Thành, Mỹ An",0.9052425622940063
+DINOv3,"Phước Trường 15, Phước Mỹ",5,"Trần Văn Thành, Khuê Mỹ",0.9052425622940063
+DINOv3,"Lý Triện, An Khê",0,"Lý Triện, An Khê",1.0
+DINOv3,"Lý Triện, An Khê",1,"Mộc Bài 7, Hòa Minh",0.9474883079528809
+DINOv3,"Lý Triện, An Khê",2,"Hoàng Trung Thông, Hòa Minh",0.9466082453727722
+DINOv3,"Lý Triện, An Khê",3,"Nguyễn Khuyến, Hòa Khánh Nam",0.9441284537315369
+DINOv3,"Lý Triện, An Khê",4,"Tôn Đức Thắng, Hòa Khánh Nam",0.9425077438354492
+DINOv3,"Lý Triện, An Khê",5,"Trần Triệu Luật, Hòa Minh",0.9420363306999207
+ResNet50 (SSL4EO),"Trường Sơn, Hòa Thọ Tây",0,"Trường Sơn, Hòa Thọ Tây",1.0
+ResNet50 (SSL4EO),"Trường Sơn, Hòa Thọ Tây",1,"Trường Sơn, Hòa Nhơn",0.9272617101669312
+ResNet50 (SSL4EO),"Trường Sơn, Hòa Thọ Tây",2,"Trường Chinh, Hòa Phát",0.9243093729019165
+ResNet50 (SSL4EO),"Trường Sơn, Hòa Thọ Tây",3,"Nam Kỳ Khởi Nghĩa, Hòa Quý",0.910480260848999
+ResNet50 (SSL4EO),"Trường Sơn, Hòa Thọ Tây",4,"Trần Quốc Vượng, Hòa Hải",0.9104739427566528
+ResNet50 (SSL4EO),"Trường Sơn, Hòa Thọ Tây",5,"Lê Trọng Tấn, Hòa Phát",0.9018382430076599
+ResNet50 (SSL4EO),"Phan Châu Trinh, Bình Thuận",0,"Phan Châu Trinh, Bình Thuận",1.0
+ResNet50 (SSL4EO),"Phan Châu Trinh, Bình Thuận",1,"Lý Tự Trọng, Thạch Thang",0.9618200659751892
+ResNet50 (SSL4EO),"Phan Châu Trinh, Bình Thuận",2,"Ba Đình, Thạch Thang",0.9607256650924683
+ResNet50 (SSL4EO),"Phan Châu Trinh, Bình Thuận",3,"Ba Đình, Hải Châu",0.9607256650924683
+ResNet50 (SSL4EO),"Phan Châu Trinh, Bình Thuận",4,"Đống Đa, Thạch Thang",0.9586957693099976
+ResNet50 (SSL4EO),"Phan Châu Trinh, Bình Thuận",5,"Nguyễn Chí Thanh, Thạch Thang",0.9562903642654419
+ResNet50 (SSL4EO),"Phan Văn Định, Hòa Khánh Bắc",0,"Phan Văn Định, Hòa Khánh Bắc",1.0
+ResNet50 (SSL4EO),"Phan Văn Định, Hòa Khánh Bắc",1,"Kinh Dương Vương, Hòa Minh",0.9247535467147827
+ResNet50 (SSL4EO),"Phan Văn Định, Hòa Khánh Bắc",2,"Trần Anh Tông, Hòa Minh",0.9222168326377869
+ResNet50 (SSL4EO),"Phan Văn Định, Hòa Khánh Bắc",3,"Phạm Đình Hổ, Hòa Minh",0.9212157726287842
+ResNet50 (SSL4EO),"Phan Văn Định, Hòa Khánh Bắc",4,"Phạm Đình Hổ, Thanh Khê Tây",0.9212157726287842
+ResNet50 (SSL4EO),"Phan Văn Định, Hòa Khánh Bắc",5,"Xuân Thiều 2, Hòa Hiệp Nam",0.9211708307266235
+ResNet50 (SSL4EO),"Nguyễn Thức Tự, Hòa Hải",0,"Nguyễn Thức Tự, Hòa Hải",1.0
+ResNet50 (SSL4EO),"Nguyễn Thức Tự, Hòa Hải",1,"Trương Vĩnh Ký, Hòa Xuân",0.9237818717956543
+ResNet50 (SSL4EO),"Nguyễn Thức Tự, Hòa Hải",2,"Huỳnh Tịnh Của, Hòa Xuân",0.9200277924537659
+ResNet50 (SSL4EO),"Nguyễn Thức Tự, Hòa Hải",3,"Quốc Lộ 1, Hòa Xuân",0.913658618927002
+ResNet50 (SSL4EO),"Nguyễn Thức Tự, Hòa Hải",4,"Vũ Miên, Hòa Phước",0.9131031036376953
+ResNet50 (SSL4EO),"Nguyễn Thức Tự, Hòa Hải",5,"Kiều Phụng, Hòa Xuân",0.9125257730484009
+ResNet50 (SSL4EO),"Phước Trường 15, Phước Mỹ",0,"Phước Trường 15, Phước Mỹ",1.0
+ResNet50 (SSL4EO),"Phước Trường 15, Phước Mỹ",1,"Thạch Lam, Mỹ An",0.9452385902404785
+ResNet50 (SSL4EO),"Phước Trường 15, Phước Mỹ",2,"An Thượng 26, Mỹ An",0.9451402425765991
+ResNet50 (SSL4EO),"Phước Trường 15, Phước Mỹ",3,"Nguyễn Văn Thoại, Phước Mỹ",0.9422475695610046
+ResNet50 (SSL4EO),"Phước Trường 15, Phước Mỹ",4,"An Thượng 29, Mỹ An",0.9400702118873596
+ResNet50 (SSL4EO),"Phước Trường 15, Phước Mỹ",5,"Lê Quang Đạo, Phước Mỹ",0.9378944635391235
+ResNet50 (SSL4EO),"Lý Triện, An Khê",0,"Lý Triện, An Khê",1.0
+ResNet50 (SSL4EO),"Lý Triện, An Khê",1,"Ngô Sĩ Liên, Hòa Khánh Nam",0.947515606880188
+ResNet50 (SSL4EO),"Lý Triện, An Khê",2,"Phú Thạnh 4, Hòa Minh",0.9467883110046387
+ResNet50 (SSL4EO),"Lý Triện, An Khê",3,"Ngô Sĩ Liên, Hòa Khánh Bắc",0.9463791251182556
+ResNet50 (SSL4EO),"Lý Triện, An Khê",4,"Mộc Bài 2, Hòa Khánh Nam",0.94524085521698
+ResNet50 (SSL4EO),"Lý Triện, An Khê",5,"Trương Văn Đa, Hòa Khánh Nam",0.9446007013320923

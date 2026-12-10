@@ -1,0 +1,68 @@
+2026-12-05 15:25:40 [onehousing] BẮT ĐẦU thư mục C:\Users\ADMIN\Desktop\New folder\data\raw\vin2\onehousing\20261205 | thử=None | đã có 0 tin
+2026-12-05 15:25:41 [onehousing] tổng căn hộ hiển thị 1238 → 62 trang
+2026-12-05 15:25:41 [onehousing] trang 1/62: 20 mục, 9 tin V
+2026-12-05 15:25:46 [onehousing] trang 2/62: 20 mục, 14 tin V
+2026-12-05 15:25:54 [onehousing] trang 3/62: 20 mục, 10 tin V
+2026-12-05 15:26:02 [onehousing] trang 4/62: 20 mục, 10 tin V
+2026-12-05 15:26:10 [onehousing] trang 5/62: 20 mục, 15 tin V
+2026-12-05 15:26:15 [onehousing] trang 6/62: 20 mục, 4 tin V
+2026-12-05 15:26:22 [onehousing] trang 7/62: 20 mục, 1 tin V
+2026-12-05 15:26:30 [onehousing] trang 8/62: 20 mục, 9 tin V
+2026-12-05 15:26:37 [onehousing] trang 9/62: 20 mục, 7 tin V
+2026-12-05 15:26:43 [onehousing] trang 10/62: 20 mục, 9 tin V
+2026-12-05 15:26:48 [onehousing] trang 11/62: 20 mục, 6 tin V
+2026-12-05 15:26:55 [onehousing] trang 12/62: 20 mục, 11 tin V
+2026-12-05 15:27:01 [onehousing] trang 13/62: 20 mục, 6 tin V
+2026-12-05 15:27:09 [onehousing] trang 14/62: 20 mục, 11 tin V
+2026-12-05 15:27:16 [onehousing] trang 15/62: 20 mục, 5 tin V
+2026-12-05 15:30:13 [onehousing] BẮT ĐẦU thư mục C:\Users\ADMIN\Desktop\New folder\data\raw\vin2\onehousing\20261205 | thử=None | đã có 0 tin
+2026-12-05 15:30:13 [onehousing] trang 16/62: 20 mục, 8 tin V
+2026-12-05 15:30:19 [onehousing] trang 17/62: 20 mục, 4 tin V
+2026-12-05 15:30:25 [onehousing] trang 18/62: 20 mục, 13 tin V
+2026-12-05 15:30:33 [onehousing] trang 19/62: 20 mục, 10 tin V
+2026-12-05 15:30:39 [onehousing] trang 20/62: 20 mục, 8 tin V
+2026-12-05 15:30:46 [onehousing] trang 21/62: 20 mục, 7 tin V
+2026-12-05 15:30:54 [onehousing] trang 22/62: 20 mục, 10 tin V
+2026-12-05 15:31:01 [onehousing] trang 23/62: 20 mục, 6 tin V
+2026-12-05 15:31:08 [onehousing] trang 24/62: 20 mục, 6 tin V
+2026-12-05 15:31:14 [onehousing] trang 25/62: 20 mục, 13 tin V
+2026-12-05 15:31:20 [onehousing] trang 26/62: 20 mục, 12 tin V
+2026-12-05 15:31:26 [onehousing] trang 27/62: 20 mục, 7 tin V
+2026-12-05 15:31:33 [onehousing] trang 28/62: 20 mục, 8 tin V
+2026-12-05 15:31:39 [onehousing] trang 29/62: 20 mục, 9 tin V
+2026-12-05 15:31:48 [onehousing] trang 30/62: 20 mục, 9 tin V
+2026-12-05 15:31:55 [onehousing] trang 31/62: 20 mục, 10 tin V
+2026-12-05 15:32:01 [onehousing] trang 32/62: 20 mục, 10 tin V
+2026-12-05 15:32:06 [onehousing] trang 33/62: 20 mục, 11 tin V
+2026-12-05 15:32:13 [onehousing] trang 34/62: 20 mục, 11 tin V
+2026-12-05 15:32:21 [onehousing] trang 35/62: 20 mục, 9 tin V
+2026-12-05 15:32:27 [onehousing] trang 36/62: 20 mục, 4 tin V
+2026-12-05 15:32:33 [onehousing] trang 37/62: 20 mục, 9 tin V
+2026-12-05 15:32:40 [onehousing] trang 38/62: 20 mục, 13 tin V
+2026-12-05 15:32:47 [onehousing] trang 39/62: 20 mục, 8 tin V
+2026-12-05 15:32:55 [onehousing] trang 40/62: 20 mục, 9 tin V
+2026-12-05 15:33:03 [onehousing] trang 41/62: 20 mục, 7 tin V
+2026-12-05 15:33:10 [onehousing] trang 42/62: 20 mục, 5 tin V
+2026-12-05 15:33:15 [onehousing] trang 43/62: 20 mục, 7 tin V
+2026-12-05 15:33:20 [onehousing] trang 44/62: 20 mục, 14 tin V
+2026-12-05 15:33:28 [onehousing] trang 45/62: 20 mục, 12 tin V
+2026-12-05 15:33:37 [onehousing] trang 46/62: 20 mục, 6 tin V
+2026-12-05 15:33:43 [onehousing] trang 47/62: 20 mục, 4 tin V
+2026-12-05 15:33:50 [onehousing] trang 48/62: 20 mục, 4 tin V
+2026-12-05 15:33:58 [onehousing] trang 49/62: 20 mục, 7 tin V
+2026-12-05 15:34:05 [onehousing] trang 50/62: 20 mục, 10 tin V
+2026-12-05 15:34:12 [onehousing] trang 51/62: 20 mục, 5 tin V
+2026-12-05 15:34:18 [onehousing] trang 52/62: 20 mục, 8 tin V
+2026-12-05 15:34:26 [onehousing] trang 53/62: 20 mục, 6 tin V
+2026-12-05 15:34:33 [onehousing] trang 54/62: 20 mục, 7 tin V
+2026-12-05 15:34:41 [onehousing] trang 55/62: 20 mục, 8 tin V
+2026-12-05 15:34:49 [onehousing] trang 56/62: 20 mục, 9 tin V
+2026-12-05 15:34:55 [onehousing] trang 57/62: 20 mục, 5 tin V
+2026-12-05 15:35:02 [onehousing] trang 58/62: 20 mục, 4 tin V
+2026-12-05 15:35:07 [onehousing] trang 59/62: 20 mục, 7 tin V
+2026-12-05 15:35:14 [onehousing] trang 60/62: 20 mục, 10 tin V
+2026-12-05 15:35:22 [onehousing] trang 61/62: 20 mục, 8 tin V
+2026-12-05 15:35:27 [onehousing] trang 62/62: 18 mục, 9 tin V
+2026-12-05 15:35:27 [onehousing] hàng đợi chi tiết: 513 tin V (đã ghi 0)
+2026-12-05 15:46:49 [onehousing] đã ghi 100 tin
+2026-12-05 15:58:26 [onehousing] đã ghi 200 tin

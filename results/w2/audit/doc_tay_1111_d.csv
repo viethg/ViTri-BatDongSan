@@ -1,0 +1,41 @@
+tep,stt,id,phan_loai,bang_chung
+khoang_cach_vi_du.txt,1,r44228,không phải khoảng cách,"""hướng ra biển. đường 7m5"": chữ 'ra' thuộc câu trước, 7,5 m là độ rộng đường thật"
+khoang_cach_vi_du.txt,2,r137920,khoảng cách thật,"""cách mặt tiền 50m"""
+khoang_cach_vi_du.txt,3,r114437,không rõ,"""cách đường 7m5x14m"": có thể là kích thước 7,5 × 14, giá trị 7,0 không khớp chữ nào"
+khoang_cach_vi_du.txt,4,r172616,khoảng cách thật,"""cách mt 50m. kiệt 2m5"""
+khoang_cach_vi_du.txt,5,r61064,khoảng cách thật,"""cách mặt tiền 50m"""
+khoang_cach_vi_du.txt,6,r175777,khoảng cách thật,"""cách mặt tiền 30m"""
+khoang_cach_vi_du.txt,7,r99153,khoảng cách thật,"""cách mặt tiền 20m"""
+khoang_cach_vi_du.txt,8,r95303,khoảng cách thật,"""cách mt 30m"""
+khoang_cach_vi_du.txt,9,r115833,khoảng cách thật,"""nhà cách mặt tiền 15m"""
+khoang_cach_vi_du.txt,10,r70837,khoảng cách thật,"""cách mt 30m"""
+sau_duoi_3m_goc.txt,1,r23828,sai,"mặt tiền gốc 75 m cho lô 104 m²; regex đọc 4,8"
+sau_duoi_3m_goc.txt,2,r125902,sai,mặt tiền gốc 65 m cho nhà 130 m²
+sau_duoi_3m_goc.txt,3,r20732,không rõ,"9,8 m cho 26 m² (sâu 2,65 m); mô tả có 'ngang khủng' nhưng bị cắt"
+sau_duoi_3m_goc.txt,4,r114961,sai,mặt tiền gốc 70 = diện tích 70 m²; mô tả 'ngang 11m'
+sau_duoi_3m_goc.txt,5,r73024,sai,mặt tiền gốc 20 m cho nhà 40 m²; '20m' trong mô tả là khoảng cách tới đường ô tô
+sau_duoi_3m_goc.txt,6,r149177,sai,mặt tiền gốc 50 m cho nhà 62 m² trong kiệt
+sau_duoi_3m_goc.txt,7,r135444,sai,"mặt tiền gốc 15 m, mô tả 'ngang 5x7'"
+sau_duoi_3m_goc.txt,8,r181486,sai,mặt tiền gốc 74 = diện tích 74 m²
+sau_duoi_3m_goc.txt,9,r39110,sai,"mặt tiền gốc 48 m, mô tả '(5 x 23,75)m'"
+sau_duoi_3m_goc.txt,10,r143910,sai,mặt tiền gốc 20 = diện tích 20 m²
+duong20_kiet_regex_20.txt,1,r126853,đúng,"""đường nguyễn tất thành 39m 2 làn xe""; 'kiệt' là 'kẹp kiệt sau nhà'"
+duong20_kiet_regex_20.txt,2,r177848,sai (văn bản),"""ngõ vào rộng 48m"" cho nhà 86 m²: số trong văn bản vô lý"
+duong20_kiet_regex_20.txt,3,r38512,sai (regex),"""kiệt ngắn 20m"": chiều dài kiệt bị đọc thành độ rộng"
+duong20_kiet_regex_20.txt,4,r170258,sai (văn bản),"""ngõ rộng 40m"" cho nhà 85 m²"
+duong20_kiet_regex_20.txt,5,r158227,sai (văn bản),"""ngõ vào rộng 33m"" cho nhà 71,7 m²"
+duong20_kiet_regex_20.txt,6,r138171,sai (văn bản),"""ngõ vào rộng 33m"" cho đất 100 m²"
+duong20_kiet_regex_20.txt,7,r27416,sai (văn bản),"""chiều rộng ngõ trước: 21.5m"" cho lô 110 m² mặt tiền 5 m"
+duong20_kiet_regex_20.txt,8,r13932,sai (văn bản),"""chiều rộng ngõ trước: 32m"""
+duong20_kiet_regex_20.txt,9,r105292,sai (văn bản),"""ngõ vào rộng 33m"""
+duong20_kiet_regex_20.txt,10,r93206,sai (regex),"""kiệt đống đa - 37m2"": diện tích đọc thành độ rộng 37,2 m"
+duong20_kiet_regex_20.txt,11,r69509,đúng,"""địa chỉ: đường 33m lề 6m""; 'kẹp kiệt 4m' là kiệt bên hông"
+duong20_kiet_regex_20.txt,12,r170076,đúng,"""mặt tiền đường 33m kẹp kiệt bên hông"""
+duong20_kiet_regex_20.txt,13,r82886,sai (văn bản),"""kiệt rộng 57m"": có thể là 5,7 m mất dấu phẩy trong văn bản"
+duong20_kiet_regex_20.txt,14,r152781,đúng,"""đường rộng 33m vỉa hè 5m"", trục Điện Biên Phủ – Hà Huy Tập"
+duong20_kiet_regex_20.txt,15,r16874,không rõ,"lô 2.375 m², mặt tiền 95 m, ""ngõ vào rộng 33m"""
+duong20_kiet_regex_20.txt,16,r127816,sai (văn bản),"""ngõ trước rộng 42m"" cho lô 194 m²"
+duong20_kiet_regex_20.txt,17,r150474,sai (văn bản),"""đường vào rộng 45m"" và ""ngõ vào thuận tiện"" cho lô 100 m²"
+duong20_kiet_regex_20.txt,18,r72357,sai (văn bản),"""ngõ rộng 56m"" cho nhà 125 m²"
+duong20_kiet_regex_20.txt,19,r117113,sai (văn bản),"""ngõ vào rộng 21m"" cho shophouse"
+duong20_kiet_regex_20.txt,20,r91225,sai (regex),"""kiệt ô tô trưng nữ vương 50m2"": diện tích đọc thành độ rộng 50,2 m"

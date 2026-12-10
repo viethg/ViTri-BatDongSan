@@ -1,0 +1,216 @@
+===== 2026-12-06 04:32 | H1 lần chia 43 | L1,L3 | thử=False | git affab83b5b2418dc960b6ab4429ab3fb801f2c55+sua_chua_commit =====
+  fold_phuong_s43: 47 phường; số tin mỗi fold {0: 10113, 1: 7696, 2: 6952, 3: 9516, 4: 8910}; số phường mỗi fold {0: 16, 1: 9, 2: 7, 3: 7, 4: 8}
+    cặp phường cùng fold ở lần chia gốc mà vẫn cùng fold ở fold_phuong_s43: 17%
+  fold_phuong_s44: 47 phường; số tin mỗi fold {0: 8331, 1: 8489, 2: 9610, 3: 9196, 4: 7561}; số phường mỗi fold {0: 5, 1: 9, 2: 8, 3: 13, 4: 12}
+    cặp phường cùng fold ở lần chia gốc mà vẫn cùng fold ở fold_phuong_s44: 19%
+  h1_L1                        S1_s43 R² 0.7955 MdAPE 16.84% (26 cột, 36 giây)
+  h1_L1                        S2_s43 R² 0.1052 MdAPE 37.60% (26 cột, 39 giây)
+  h1_L1                        S3_10_s43 R² 0.7005 MdAPE 21.17% (26 cột, 21 giây)
+  h1_L1                        S3_02_s43 R² 0.3770 MdAPE 30.10% (26 cột, 11 giây)
+  h1_L3                        S1_s43 R² 0.8373 MdAPE 13.56% (81 cột, 87 giây)
+  h1_L3                        S2_s43 R² 0.7718 MdAPE 17.36% (81 cột, 86 giây)
+  h1_L3                        S3_10_s43 R² 0.7579 MdAPE 18.36% (81 cột, 34 giây)
+  h1_L3                        S3_02_s43 R² 0.6401 MdAPE 23.55% (81 cột, 13 giây)
+Xong phần mô hình (0 lỗi).
+===== 2026-12-06 04:37 | H1 lần chia 44 | L1,L3 | thử=False | git affab83b5b2418dc960b6ab4429ab3fb801f2c55+sua_chua_commit =====
+  fold_phuong_s43: 47 phường; số tin mỗi fold {0: 10113, 1: 7696, 2: 6952, 3: 9516, 4: 8910}; số phường mỗi fold {0: 16, 1: 9, 2: 7, 3: 7, 4: 8}
+    cặp phường cùng fold ở lần chia gốc mà vẫn cùng fold ở fold_phuong_s43: 17%
+  fold_phuong_s44: 47 phường; số tin mỗi fold {0: 8331, 1: 8489, 2: 9610, 3: 9196, 4: 7561}; số phường mỗi fold {0: 5, 1: 9, 2: 8, 3: 13, 4: 12}
+    cặp phường cùng fold ở lần chia gốc mà vẫn cùng fold ở fold_phuong_s44: 19%
+  h1_L1                        S1_s44 R² 0.7902 MdAPE 17.25% (26 cột, 35 giây)
+  h1_L1                        S2_s44 R² 0.2856 MdAPE 32.53% (26 cột, 36 giây)
+  h1_L1                        S3_10_s44 R² 0.7001 MdAPE 21.67% (26 cột, 22 giây)
+  h1_L1                        S3_02_s44 R² 0.4372 MdAPE 29.17% (26 cột, 11 giây)
+  h1_L3                        S1_s44 R² 0.8376 MdAPE 13.59% (81 cột, 87 giây)
+  h1_L3                        S2_s44 R² 0.8057 MdAPE 16.09% (81 cột, 86 giây)
+  h1_L3                        S3_10_s44 R² 0.7546 MdAPE 18.44% (81 cột, 33 giây)
+  h1_L3                        S3_02_s44 R² 0.6368 MdAPE 23.19% (81 cột, 15 giây)
+Xong phần mô hình (0 lỗi).
+===== 2026-12-06 04:43 | H1 lần chia 43 | L0,L2,L5,L4 | thử=False | git affab83b5b2418dc960b6ab4429ab3fb801f2c55+sua_chua_commit =====
+  fold_phuong_s43: 47 phường; số tin mỗi fold {0: 10113, 1: 7696, 2: 6952, 3: 9516, 4: 8910}; số phường mỗi fold {0: 16, 1: 9, 2: 7, 3: 7, 4: 8}
+    cặp phường cùng fold ở lần chia gốc mà vẫn cùng fold ở fold_phuong_s43: 17%
+  fold_phuong_s44: 47 phường; số tin mỗi fold {0: 8331, 1: 8489, 2: 9610, 3: 9196, 4: 7561}; số phường mỗi fold {0: 5, 1: 9, 2: 8, 3: 13, 4: 12}
+    cặp phường cùng fold ở lần chia gốc mà vẫn cùng fold ở fold_phuong_s44: 19%
+  h1_L0                        S1_s43 R² 0.4471 MdAPE 28.44% (22 cột, 31 giây)
+  h1_L0                        S2_s43 R² 0.3298 MdAPE 31.61% (22 cột, 32 giây)
+  h1_L0                        S3_10_s43 R² 0.2784 MdAPE 32.21% (22 cột, 20 giây)
+  h1_L0                        S3_02_s43 R² 0.1206 MdAPE 34.77% (22 cột, 11 giây)
+  h1_L2                        S1_s43 R² 0.8259 MdAPE 14.50% (28 cột, 38 giây)
+  h1_L2                        S2_s43 R² 0.6752 MdAPE 19.79% (28 cột, 37 giây)
+  h1_L2                        S3_10_s43 R² 0.7416 MdAPE 18.89% (28 cột, 22 giây)
+  h1_L2                        S3_02_s43 R² 0.6276 MdAPE 24.08% (28 cột, 11 giây)
+  h1_L5                        S1_s43 R² 0.8627 MdAPE 12.85% (131 cột, 142 giây)
+  Ridge S2_s43 h1 fold 0: 1 biến thể, 56 giây
+  Ridge S2_s43 h1 fold 1: 1 biến thể, 59 giây
+  Ridge S2_s43 h1 fold 2: 1 biến thể, 64 giây
+  Ridge S2_s43 h1 fold 3: 1 biến thể, 56 giây
+  Ridge S2_s43 h1 fold 4: 1 biến thể, 60 giây
+  h1_L5                        S2_s43 R² 0.8175 MdAPE 15.68% (131 cột, 137 giây)
+  Ridge S3_10_s43 h1 fold 0: 1 biến thể, 8 giây
+  Ridge S3_10_s43 h1 fold 1: 1 biến thể, 9 giây
+  Ridge S3_10_s43 h1 fold 2: 1 biến thể, 7 giây
+  Ridge S3_10_s43 h1 fold 3: 1 biến thể, 9 giây
+  Ridge S3_10_s43 h1 fold 4: 1 biến thể, 9 giây
+  h1_L5                        S3_10_s43 R² 0.7826 MdAPE 17.78% (131 cột, 57 giây)
+  Ridge S3_02_s43 h1 fold 0: 1 biến thể, 5 giây
+  Ridge S3_02_s43 h1 fold 1: 1 biến thể, 5 giây
+  Ridge S3_02_s43 h1 fold 2: 1 biến thể, 3 giây
+  Ridge S3_02_s43 h1 fold 3: 1 biến thể, 5 giây
+  Ridge S3_02_s43 h1 fold 4: 1 biến thể, 5 giây
+  h1_L5                        S3_02_s43 R² 0.6478 MdAPE 24.05% (131 cột, 22 giây)
+  h1_L4                        S1_s43 R² 0.8380 MdAPE 13.53% (136 cột, 151 giây)
+  h1_L4                        S2_s43 R² 0.7611 MdAPE 17.29% (136 cột, 155 giây)
+  h1_L4                        S3_10_s43 R² 0.7564 MdAPE 18.31% (136 cột, 52 giây)
+  h1_L4                        S3_02_s43 R² 0.6234 MdAPE 24.47% (136 cột, 16 giây)
+Xong phần mô hình (0 lỗi).
+===== 2026-12-06 05:04 | H1 lần chia 44 | L0,L2,L5,L4 | thử=False | git affab83b5b2418dc960b6ab4429ab3fb801f2c55+sua_chua_commit =====
+  fold_phuong_s43: 47 phường; số tin mỗi fold {0: 10113, 1: 7696, 2: 6952, 3: 9516, 4: 8910}; số phường mỗi fold {0: 16, 1: 9, 2: 7, 3: 7, 4: 8}
+    cặp phường cùng fold ở lần chia gốc mà vẫn cùng fold ở fold_phuong_s43: 17%
+  fold_phuong_s44: 47 phường; số tin mỗi fold {0: 8331, 1: 8489, 2: 9610, 3: 9196, 4: 7561}; số phường mỗi fold {0: 5, 1: 9, 2: 8, 3: 13, 4: 12}
+    cặp phường cùng fold ở lần chia gốc mà vẫn cùng fold ở fold_phuong_s44: 19%
+  h1_L0                        S1_s44 R² 0.4479 MdAPE 28.36% (22 cột, 32 giây)
+  h1_L0                        S2_s44 R² 0.3772 MdAPE 30.47% (22 cột, 32 giây)
+  h1_L0                        S3_10_s44 R² 0.2942 MdAPE 31.79% (22 cột, 20 giây)
+  h1_L0                        S3_02_s44 R² 0.1321 MdAPE 33.85% (22 cột, 11 giây)
+  h1_L2                        S1_s44 R² 0.8242 MdAPE 14.65% (28 cột, 39 giây)
+  h1_L2                        S2_s44 R² 0.7548 MdAPE 18.56% (28 cột, 37 giây)
+  h1_L2                        S3_10_s44 R² 0.7461 MdAPE 19.08% (28 cột, 22 giây)
+  h1_L2                        S3_02_s44 R² 0.6426 MdAPE 23.59% (28 cột, 11 giây)
+  h1_L5                        S1_s44 R² 0.8647 MdAPE 12.82% (131 cột, 140 giây)
+  Ridge S2_s44 h1 fold 0: 1 biến thể, 62 giây
+  Ridge S2_s44 h1 fold 1: 1 biến thể, 57 giây
+  Ridge S2_s44 h1 fold 2: 1 biến thể, 58 giây
+  Ridge S2_s44 h1 fold 3: 1 biến thể, 57 giây
+  Ridge S2_s44 h1 fold 4: 1 biến thể, 60 giây
+  h1_L5                        S2_s44 R² 0.8410 MdAPE 14.89% (131 cột, 136 giây)
+  Ridge S3_10_s44 h1 fold 0: 1 biến thể, 9 giây
+  Ridge S3_10_s44 h1 fold 1: 1 biến thể, 9 giây
+  Ridge S3_10_s44 h1 fold 2: 1 biến thể, 7 giây
+  Ridge S3_10_s44 h1 fold 3: 1 biến thể, 10 giây
+  Ridge S3_10_s44 h1 fold 4: 1 biến thể, 8 giây
+  h1_L5                        S3_10_s44 R² 0.7800 MdAPE 17.87% (131 cột, 60 giây)
+  Ridge S3_02_s44 h1 fold 0: 1 biến thể, 5 giây
+  Ridge S3_02_s44 h1 fold 1: 1 biến thể, 5 giây
+  Ridge S3_02_s44 h1 fold 2: 1 biến thể, 3 giây
+  Ridge S3_02_s44 h1 fold 3: 1 biến thể, 5 giây
+  Ridge S3_02_s44 h1 fold 4: 1 biến thể, 5 giây
+  h1_L5                        S3_02_s44 R² 0.6436 MdAPE 23.46% (131 cột, 22 giây)
+  h1_L4                        S1_s44 R² 0.8375 MdAPE 13.61% (136 cột, 146 giây)
+  h1_L4                        S2_s44 R² 0.7887 MdAPE 15.99% (136 cột, 148 giây)
+  h1_L4                        S3_10_s44 R² 0.7547 MdAPE 18.26% (136 cột, 53 giây)
+  h1_L4                        S3_02_s44 R² 0.6331 MdAPE 23.21% (136 cột, 16 giây)
+Xong phần mô hình (0 lỗi).
+===== 2026-12-06 05:26 | H1 lần chia 43 | danh_gia | thử=False | git affab83b5b2418dc960b6ab4429ab3fb801f2c55+sua_chua_commit =====
+  fold_phuong_s43: 47 phường; số tin mỗi fold {0: 10113, 1: 7696, 2: 6952, 3: 9516, 4: 8910}; số phường mỗi fold {0: 16, 1: 9, 2: 7, 3: 7, 4: 8}
+    cặp phường cùng fold ở lần chia gốc mà vẫn cùng fold ở fold_phuong_s43: 17%
+  fold_phuong_s44: 47 phường; số tin mỗi fold {0: 8331, 1: 8489, 2: 9610, 3: 9196, 4: 7561}; số phường mỗi fold {0: 5, 1: 9, 2: 8, 3: 13, 4: 12}
+    cặp phường cùng fold ở lần chia gốc mà vẫn cùng fold ở fold_phuong_s44: 19%
+  S1_s43 L0 đặc điểm BĐS         R² 0.4471 [0.4204; 0.4697] | MdAPE 28.44% [26.79; 29.95] | PPE10 19.5%
+  S1_s43 L1 + mức giá khu vực    R² 0.7955 [0.7728; 0.8136] | MdAPE 16.84% [16.24; 17.41] | PPE10 31.8%
+  S1_s43 L2 + tọa độ             R² 0.8259 [0.8058; 0.8436] | MdAPE 14.50% [13.96; 15.06] | PPE10 36.4%
+  S1_s43 L3 + OSM                R² 0.8373 [0.8179; 0.8542] | MdAPE 13.56% [13.01; 14.06] | PPE10 39.0%
+  S1_s43 L4 + ảnh (nhánh phụ)    R² 0.8380 [0.8189; 0.8550] | MdAPE 13.53% [13.01; 14.03] | PPE10 39.1%
+  S1_s43 L5 + văn bản (= v8)     R² 0.8627 [0.8470; 0.8765] | MdAPE 12.85% [12.43; 13.29] | PPE10 40.6%
+  S1_s43 L1 − L0: ΔR² +0.3483 [+0.3273; +0.3699] | ΔMdAPE -11.60 [-13.00; -10.21] điểm %
+  S1_s43 L2 − L1: ΔR² +0.0305 [+0.0242; +0.0377] | ΔMdAPE -2.34 [-2.77; -1.91] điểm %
+  S1_s43 L3 − L2: ΔR² +0.0113 [+0.0055; +0.0174] | ΔMdAPE -0.94 [-1.23; -0.67] điểm %
+  S1_s43 L4 − L3: ΔR² +0.0007 [-0.0008; +0.0022] | ΔMdAPE -0.04 [-0.16; +0.12] điểm %
+  S1_s43 L5 − L3: ΔR² +0.0254 [+0.0202; +0.0314] | ΔMdAPE -0.71 [-0.93; -0.48] điểm %
+  S1_s43 L3 − L1: ΔR² +0.0418 [+0.0325; +0.0516] | ΔMdAPE -3.28 [-3.77; -2.79] điểm %
+  S2_s43 L0 đặc điểm BĐS         R² 0.3298 [0.2400; 0.3682] | MdAPE 31.61% [26.80; 36.24] | PPE10 17.4%
+  S2_s43 L1 + mức giá khu vực    R² 0.1052 [-0.4262; 0.5723] | MdAPE 37.60% [25.48; 57.71] | PPE10 16.3%
+  S2_s43 L2 + tọa độ             R² 0.6752 [0.4855; 0.7948] | MdAPE 19.79% [16.70; 25.85] | PPE10 27.6%
+  S2_s43 L3 + OSM                R² 0.7718 [0.6879; 0.8145] | MdAPE 17.36% [15.86; 18.98] | PPE10 31.0%
+  S2_s43 L4 + ảnh (nhánh phụ)    R² 0.7611 [0.6427; 0.8164] | MdAPE 17.29% [15.64; 19.03] | PPE10 30.8%
+  S2_s43 L5 + văn bản (= v8)     R² 0.8175 [0.7614; 0.8466] | MdAPE 15.68% [14.68; 16.78] | PPE10 33.6%
+  S2_s43 L1 − L0: ΔR² -0.2246 [-0.6968; +0.2400] | ΔMdAPE +5.99 [-5.61; +25.06] điểm %
+  S2_s43 L2 − L1: ΔR² +0.5700 [+0.1973; +0.9875] | ΔMdAPE -17.81 [-35.97; -7.59] điểm %
+  S2_s43 L3 − L2: ΔR² +0.0966 [-0.0368; +0.2791] | ΔMdAPE -2.43 [-7.43; +0.03] điểm %
+  S2_s43 L4 − L3: ΔR² -0.0107 [-0.0478; +0.0094] | ΔMdAPE -0.07 [-0.58; +0.44] điểm %
+  S2_s43 L5 − L3: ΔR² +0.0457 [+0.0303; +0.0784] | ΔMdAPE -1.67 [-2.22; -1.15] điểm %
+  S2_s43 L3 − L1: ΔR² +0.6666 [+0.1971; +1.1823] | ΔMdAPE -20.24 [-40.18; -8.11] điểm %
+  S3_10_s43 L0 đặc điểm BĐS         R² 0.2784 [0.2326; 0.3172] | MdAPE 32.21% [30.72; 33.67] | PPE10 17.2%
+  S3_10_s43 L1 + mức giá khu vực    R² 0.7005 [0.6675; 0.7268] | MdAPE 21.17% [20.18; 22.11] | PPE10 25.2%
+  S3_10_s43 L2 + tọa độ             R² 0.7416 [0.7142; 0.7652] | MdAPE 18.89% [18.14; 19.71] | PPE10 28.5%
+  S3_10_s43 L3 + OSM                R² 0.7579 [0.7287; 0.7819] | MdAPE 18.36% [17.50; 19.19] | PPE10 29.4%
+  S3_10_s43 L4 + ảnh (nhánh phụ)    R² 0.7564 [0.7267; 0.7811] | MdAPE 18.31% [17.57; 19.04] | PPE10 29.5%
+  S3_10_s43 L5 + văn bản (= v8)     R² 0.7826 [0.7576; 0.8037] | MdAPE 17.78% [17.10; 18.48] | PPE10 29.8%
+  S3_10_s43 L1 − L0: ΔR² +0.4221 [+0.3935; +0.4560] | ΔMdAPE -11.04 [-12.41; -9.75] điểm %
+  S3_10_s43 L2 − L1: ΔR² +0.0411 [+0.0330; +0.0505] | ΔMdAPE -2.28 [-2.74; -1.73] điểm %
+  S3_10_s43 L3 − L2: ΔR² +0.0163 [+0.0046; +0.0286] | ΔMdAPE -0.54 [-1.24; +0.14] điểm %
+  S3_10_s43 L4 − L3: ΔR² -0.0015 [-0.0082; +0.0043] | ΔMdAPE -0.04 [-0.32; +0.27] điểm %
+  S3_10_s43 L5 − L3: ΔR² +0.0248 [+0.0185; +0.0319] | ΔMdAPE -0.58 [-0.98; -0.10] điểm %
+  S3_10_s43 L3 − L1: ΔR² +0.0574 [+0.0411; +0.0748] | ΔMdAPE -2.81 [-3.73; -1.94] điểm %
+  S3_02_s43 L0 đặc điểm BĐS         R² 0.1206 [0.0504; 0.1791] | MdAPE 34.77% [32.97; 36.45] | PPE10 15.7%
+  S3_02_s43 L1 + mức giá khu vực    R² 0.3770 [0.2953; 0.4439] | MdAPE 30.10% [28.33; 31.97] | PPE10 18.5%
+  S3_02_s43 L2 + tọa độ             R² 0.6276 [0.5922; 0.6568] | MdAPE 24.08% [22.90; 25.24] | PPE10 21.9%
+  S3_02_s43 L3 + OSM                R² 0.6401 [0.6040; 0.6693] | MdAPE 23.55% [22.42; 24.80] | PPE10 23.0%
+  S3_02_s43 L4 + ảnh (nhánh phụ)    R² 0.6234 [0.5867; 0.6557] | MdAPE 24.47% [23.36; 25.84] | PPE10 21.7%
+  S3_02_s43 L5 + văn bản (= v8)     R² 0.6478 [0.6134; 0.6761] | MdAPE 24.05% [22.87; 25.26] | PPE10 22.4%
+  S3_02_s43 L1 − L0: ΔR² +0.2564 [+0.1755; +0.3442] | ΔMdAPE -4.66 [-6.38; -2.89] điểm %
+  S3_02_s43 L2 − L1: ΔR² +0.2507 [+0.1910; +0.3184] | ΔMdAPE -6.02 [-7.41; -4.80] điểm %
+  S3_02_s43 L3 − L2: ΔR² +0.0125 [-0.0114; +0.0355] | ΔMdAPE -0.53 [-1.63; +0.53] điểm %
+  S3_02_s43 L4 − L3: ΔR² -0.0166 [-0.0248; -0.0082] | ΔMdAPE +0.93 [+0.51; +1.40] điểm %
+  S3_02_s43 L5 − L3: ΔR² +0.0077 [+0.0016; +0.0143] | ΔMdAPE +0.50 [+0.15; +0.84] điểm %
+  S3_02_s43 L3 − L1: ΔR² +0.2631 [+0.1961; +0.3353] | ΔMdAPE -6.56 [-8.13; -4.93] điểm %
+  thứ tự: ΔR²(L3−L1) S3_10 − S1 = +0.0156 [-0.0166; +0.0418] (bootstrap theo phường)
+  thứ tự: ΔR²(L3−L1) S3_02 − S3_10 = +0.2058 [+0.0962; +0.3664] (bootstrap theo phường)
+  thứ tự: ΔR²(L3−L1) S2 − S3_02 = +0.4035 [-0.0052; +0.8311] (bootstrap theo phường)
+Xong đánh giá H1.
+===== 2026-12-06 05:26 | H1 lần chia 44 | danh_gia | thử=False | git affab83b5b2418dc960b6ab4429ab3fb801f2c55+sua_chua_commit =====
+  fold_phuong_s43: 47 phường; số tin mỗi fold {0: 10113, 1: 7696, 2: 6952, 3: 9516, 4: 8910}; số phường mỗi fold {0: 16, 1: 9, 2: 7, 3: 7, 4: 8}
+    cặp phường cùng fold ở lần chia gốc mà vẫn cùng fold ở fold_phuong_s43: 17%
+  fold_phuong_s44: 47 phường; số tin mỗi fold {0: 8331, 1: 8489, 2: 9610, 3: 9196, 4: 7561}; số phường mỗi fold {0: 5, 1: 9, 2: 8, 3: 13, 4: 12}
+    cặp phường cùng fold ở lần chia gốc mà vẫn cùng fold ở fold_phuong_s44: 19%
+  S1_s44 L0 đặc điểm BĐS         R² 0.4479 [0.4211; 0.4706] | MdAPE 28.36% [26.80; 29.85] | PPE10 19.6%
+  S1_s44 L1 + mức giá khu vực    R² 0.7902 [0.7663; 0.8098] | MdAPE 17.25% [16.53; 17.88] | PPE10 31.3%
+  S1_s44 L2 + tọa độ             R² 0.8242 [0.8035; 0.8419] | MdAPE 14.65% [14.07; 15.21] | PPE10 36.4%
+  S1_s44 L3 + OSM                R² 0.8376 [0.8186; 0.8548] | MdAPE 13.59% [13.03; 14.13] | PPE10 39.1%
+  S1_s44 L4 + ảnh (nhánh phụ)    R² 0.8375 [0.8186; 0.8547] | MdAPE 13.61% [13.05; 14.15] | PPE10 39.1%
+  S1_s44 L5 + văn bản (= v8)     R² 0.8647 [0.8496; 0.8773] | MdAPE 12.82% [12.35; 13.27] | PPE10 40.6%
+  S1_s44 L1 − L0: ΔR² +0.3423 [+0.3208; +0.3642] | ΔMdAPE -11.10 [-12.40; -9.76] điểm %
+  S1_s44 L2 − L1: ΔR² +0.0340 [+0.0250; +0.0441] | ΔMdAPE -2.60 [-3.10; -2.11] điểm %
+  S1_s44 L3 − L2: ΔR² +0.0134 [+0.0074; +0.0202] | ΔMdAPE -1.06 [-1.38; -0.74] điểm %
+  S1_s44 L4 − L3: ΔR² -0.0001 [-0.0018; +0.0015] | ΔMdAPE +0.02 [-0.13; +0.17] điểm %
+  S1_s44 L5 − L3: ΔR² +0.0271 [+0.0210; +0.0340] | ΔMdAPE -0.77 [-1.02; -0.51] điểm %
+  S1_s44 L3 − L1: ΔR² +0.0474 [+0.0363; +0.0581] | ΔMdAPE -3.66 [-4.21; -3.08] điểm %
+  S2_s44 L0 đặc điểm BĐS         R² 0.3772 [0.2912; 0.4111] | MdAPE 30.47% [25.82; 35.46] | PPE10 18.0%
+  S2_s44 L1 + mức giá khu vực    R² 0.2856 [-0.2041; 0.6487] | MdAPE 32.53% [23.91; 45.03] | PPE10 17.0%
+  S2_s44 L2 + tọa độ             R² 0.7548 [0.6812; 0.8126] | MdAPE 18.56% [16.14; 21.86] | PPE10 28.8%
+  S2_s44 L3 + OSM                R² 0.8057 [0.7337; 0.8452] | MdAPE 16.09% [15.01; 17.41] | PPE10 33.2%
+  S2_s44 L4 + ảnh (nhánh phụ)    R² 0.7887 [0.6856; 0.8409] | MdAPE 15.99% [14.68; 17.83] | PPE10 33.6%
+  S2_s44 L5 + văn bản (= v8)     R² 0.8410 [0.7874; 0.8694] | MdAPE 14.89% [14.05; 15.81] | PPE10 35.3%
+  S2_s44 L1 − L0: ΔR² -0.0915 [-0.5424; +0.2557] | ΔMdAPE +2.07 [-3.90; +11.96] điểm %
+  S2_s44 L2 − L1: ΔR² +0.4691 [+0.1399; +0.8880] | ΔMdAPE -13.98 [-23.91; -7.19] điểm %
+  S2_s44 L3 − L2: ΔR² +0.0510 [-0.0086; +0.1206] | ΔMdAPE -2.47 [-5.30; -0.10] điểm %
+  S2_s44 L4 − L3: ΔR² -0.0170 [-0.0598; +0.0032] | ΔMdAPE -0.10 [-0.64; +0.59] điểm %
+  S2_s44 L5 − L3: ΔR² +0.0353 [+0.0214; +0.0638] | ΔMdAPE -1.20 [-1.79; -0.70] điểm %
+  S2_s44 L3 − L1: ΔR² +0.5201 [+0.1529; +1.0017] | ΔMdAPE -16.44 [-28.41; -8.00] điểm %
+  S3_10_s44 L0 đặc điểm BĐS         R² 0.2942 [0.2493; 0.3318] | MdAPE 31.79% [30.32; 33.13] | PPE10 17.3%
+  S3_10_s44 L1 + mức giá khu vực    R² 0.7001 [0.6685; 0.7258] | MdAPE 21.67% [20.78; 22.57] | PPE10 24.7%
+  S3_10_s44 L2 + tọa độ             R² 0.7461 [0.7203; 0.7687] | MdAPE 19.08% [18.26; 19.84] | PPE10 28.3%
+  S3_10_s44 L3 + OSM                R² 0.7546 [0.7255; 0.7781] | MdAPE 18.44% [17.68; 19.16] | PPE10 29.3%
+  S3_10_s44 L4 + ảnh (nhánh phụ)    R² 0.7547 [0.7246; 0.7790] | MdAPE 18.26% [17.52; 19.05] | PPE10 29.6%
+  S3_10_s44 L5 + văn bản (= v8)     R² 0.7800 [0.7541; 0.8011] | MdAPE 17.87% [17.24; 18.47] | PPE10 29.8%
+  S3_10_s44 L1 − L0: ΔR² +0.4060 [+0.3776; +0.4374] | ΔMdAPE -10.12 [-11.35; -8.88] điểm %
+  S3_10_s44 L2 − L1: ΔR² +0.0460 [+0.0367; +0.0575] | ΔMdAPE -2.59 [-3.06; -2.12] điểm %
+  S3_10_s44 L3 − L2: ΔR² +0.0085 [-0.0052; +0.0220] | ΔMdAPE -0.65 [-1.33; +0.02] điểm %
+  S3_10_s44 L4 − L3: ΔR² +0.0001 [-0.0067; +0.0062] | ΔMdAPE -0.17 [-0.41; +0.13] điểm %
+  S3_10_s44 L5 − L3: ΔR² +0.0255 [+0.0202; +0.0315] | ΔMdAPE -0.56 [-0.89; -0.23] điểm %
+  S3_10_s44 L3 − L1: ΔR² +0.0544 [+0.0366; +0.0745] | ΔMdAPE -3.23 [-4.10; -2.44] điểm %
+  S3_02_s44 L0 đặc điểm BĐS         R² 0.1321 [0.0566; 0.1907] | MdAPE 33.85% [32.16; 35.60] | PPE10 16.3%
+  S3_02_s44 L1 + mức giá khu vực    R² 0.4372 [0.3744; 0.4912] | MdAPE 29.17% [27.79; 30.64] | PPE10 17.9%
+  S3_02_s44 L2 + tọa độ             R² 0.6426 [0.6123; 0.6726] | MdAPE 23.59% [22.24; 24.76] | PPE10 22.5%
+  S3_02_s44 L3 + OSM                R² 0.6368 [0.5929; 0.6710] | MdAPE 23.19% [21.99; 24.39] | PPE10 23.5%
+  S3_02_s44 L4 + ảnh (nhánh phụ)    R² 0.6331 [0.5884; 0.6683] | MdAPE 23.21% [22.05; 24.40] | PPE10 23.4%
+  S3_02_s44 L5 + văn bản (= v8)     R² 0.6436 [0.6037; 0.6762] | MdAPE 23.46% [22.41; 24.63] | PPE10 23.0%
+  S3_02_s44 L1 − L0: ΔR² +0.3050 [+0.2477; +0.3639] | ΔMdAPE -4.68 [-6.08; -3.18] điểm %
+  S3_02_s44 L2 − L1: ΔR² +0.2054 [+0.1548; +0.2605] | ΔMdAPE -5.58 [-6.91; -4.21] điểm %
+  S3_02_s44 L3 − L2: ΔR² -0.0058 [-0.0411; +0.0234] | ΔMdAPE -0.40 [-1.97; +0.93] điểm %
+  S3_02_s44 L4 − L3: ΔR² -0.0036 [-0.0138; +0.0049] | ΔMdAPE +0.02 [-0.38; +0.44] điểm %
+  S3_02_s44 L5 − L3: ΔR² +0.0069 [-0.0010; +0.0148] | ΔMdAPE +0.27 [-0.12; +0.66] điểm %
+  S3_02_s44 L3 − L1: ΔR² +0.1996 [+0.1454; +0.2625] | ΔMdAPE -5.98 [-7.42; -4.59] điểm %
+  thứ tự: ΔR²(L3−L1) S3_10 − S1 = +0.0070 [-0.0286; +0.0329] (bootstrap theo phường)
+  thứ tự: ΔR²(L3−L1) S3_02 − S3_10 = +0.1452 [+0.0485; +0.2435] (bootstrap theo phường)
+  thứ tự: ΔR²(L3−L1) S2 − S3_02 = +0.3205 [-0.0548; +0.8003] (bootstrap theo phường)
+Xong đánh giá H1.

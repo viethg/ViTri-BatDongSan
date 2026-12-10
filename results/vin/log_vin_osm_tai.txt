@@ -1,0 +1,56 @@
+
+===== 2026-11-29 15:30 | vin_osm_tai.py ten | https://overpass-api.de/api/interpreter =====
+  ten_ung_vien_hn.json: HTTP 502 (lần 1): '# 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait a'
+  2026-11-29 15:32:17 ten_ung_vien_hn.json: 319 phần tử, 0.1 MB, 46 s, md5 a6a45ce4765adf5a11c8caec2c077bbb
+    truy vấn: [out:json][timeout:600]; (nwr["name"~"Vinhomes|Vincom|Royal City|Times City|Park Hill|Zurich|Sapphire|Pavilion|Beverly|Origami|Rainbow|Glory Heights|Opus One|Landmark 81|Miami|Victoria|Canopy|Tonkin|Sakura|Cosmopolitan|Symphony|Gardenia|Skylake|Sky Lake|West Point|Metropolis|Green Bay|Galaxy|Green Paradise|Wonder|Golden River|Aqua|Central Park|Grand Park|Smart City|Ocean Park|Global Gate|Green Villas|Sky Park|Mega Complex|Chà Là|Masteri",i][!"highway"](20.85,105.6,21.2,106.05); nwr["name:en"~"Vinhomes|Vincom|Royal City|Times City|Park Hill|Zurich|Sapphire|Pavilion|Beverly|Origami|Rainbow|Glory
+  2026-11-29 15:33:07 ten_ung_vien_hcm.json: 193 phần tử, 0.1 MB, 35 s, md5 baa2c44e97d1915a7ee7650aa66a330f
+    truy vấn: [out:json][timeout:600]; (nwr["name"~"Vinhomes|Vincom|Royal City|Times City|Park Hill|Zurich|Sapphire|Pavilion|Beverly|Origami|Rainbow|Glory Heights|Opus One|Landmark 81|Miami|Victoria|Canopy|Tonkin|Sakura|Cosmopolitan|Symphony|Gardenia|Skylake|Sky Lake|West Point|Metropolis|Green Bay|Galaxy|Green Paradise|Wonder|Golden River|Aqua|Central Park|Grand Park|Smart City|Ocean Park|Global Gate|Green Villas|Sky Park|Mega Complex|Chà Là|Masteri",i][!"highway"](10.3,106.55,10.95,107.05); nwr["name:en"~"Vinhomes|Vincom|Royal City|Times City|Park Hill|Zurich|Sapphire|Pavilion|Beverly|Origami|Rainbow|Glor
+
+===== 2026-11-29 15:33 | vin_osm_tai.py moc | https://overpass-api.de/api/interpreter =====
+  2026-11-29 15:35:12 moc.json: 8 phần tử, 0.0 MB, 109 s, md5 d4e2752cd35cf001bcc364c81cf261b1
+    truy vấn: [out:json][timeout:300]; (nwr["name"~"^(Hồ Hoàn Kiếm|Hồ Gươm|Chợ Bến Thành)$",i]; nwr["aeroway"="aerodrome"]["iata"~"^(HAN|SGN)$"];); out center tags;
+  2026-11-29 15:35:53 metro.json: 64 phần tử, 0.0 MB, 26 s, md5 0a6cd65a73071fb3fd70c30973798397
+    truy vấn: [out:json][timeout:300]; (nwr["railway"~"^(station|halt)$"]["station"~"^(subway|light_rail|monorail)$"](20.85,105.6,21.2,106.05); nwr["railway"~"^(station|halt)$"]["subway"="yes"](20.85,105.6,21.2,106.05); nwr["railway"~"^(station|halt)$"]["light_rail"="yes"](20.85,105.6,21.2,106.05); nwr["railway"~"^(station|halt)$"]["station"~"^(subway|light_rail|monorail)$"](10.3,106.55,10.95,107.05); nwr["railway"~"^(station|halt)$"]["subway"="yes"](10.3,106.55,10.95,107.05); nwr["railway"~"^(station|halt)$"]["light_rail"="yes"](10.3,106.55,10.95,107.05);); out center tags;
+
+===== 2026-11-29 15:38 | vin_osm_tai.py lop | https://overpass-api.de/api/interpreter =====
+  lop_ĐT1_pois.json: HTTP 504 (lần 1): '<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"\n    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">\n<html xmlns="http://www.w3.org/1999/xhtml" xml:'
+  lop_ĐT1_pois.json: HTTP 504 (lần 2): '<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"\n    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">\n<html xmlns="http://www.w3.org/1999/xhtml" xml:'
+
+===== 2026-11-29 15:42 | vin_osm_tai.py hcm | https://overpass-api.de/api/interpreter =====
+
+===== 2026-11-29 15:42 | vin_osm_tai.py lop | https://overpass-api.de/api/interpreter =====
+  lop_ĐT1_pois.json: HTTP 429 (lần 1, https://overpass-api.de/api/interpreter): '# 429 Too Many Requests\n\nThis Overpass API server is currently at capacity. All '
+  hcm_named_highways.json: HTTP 504 (lần 1): '<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"\n    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">\n<html xmlns="http://www.w3.org/1999/xhtml" xml:'
+  lop_ĐT1_pois.json: HTTP 502 (lần 2, https://overpass.private.coffee/api/interpreter): '<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad'
+  lop_ĐT1_pois.json: HTTP 504 (lần 3, https://maps.mail.ru/osm/tools/overpass/api/interpreter): '<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML '
+
+===== 2026-11-29 15:51 | vin_osm_tai.py hcm | https://overpass-api.de/api/interpreter =====
+
+===== 2026-11-29 15:51 | vin_osm_tai.py lop | https://overpass-api.de/api/interpreter =====
+  lop_ĐT1_pois.json: HTTP 502 (lần 1, https://overpass-api.de/api/interpreter): '# 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All qu'
+
+===== 2026-11-29 15:52 | vin_osm_tai.py lop | https://overpass-api.de/api/interpreter =====
+  lop_ĐT1_pois.json: HTTP 504 (lần 1, https://overpass-api.de/api/interpreter): '<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML '
+  lop_ĐT1_pois.json: HTTP 504 (lần 2, https://overpass.private.coffee/api/interpreter): '<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML '
+  2026-11-29 15:56:05 lop_ĐT1_pois.json [https://maps.mail.ru/osm/tools/overpass/api/interpreter]: 767 phần tử, 0.2 MB, 23 s, md5 a8f5eddb0cfd1e35ba2f4d597d9e4a7c
+    truy vấn: [out:json][timeout:900][maxsize:1073741824]; (nwr["amenity"](around:2500,20.993111,105.946366); nwr["shop"](around:2500,20.993111,105.946366); nwr["tourism"](around:2500,20.993111,105.946366); nwr["leisure"](around:2500,20.993111,105.946366);); out center tags;
+  lop_ĐT1_water.json: HTTP 502 (lần 1, https://overpass-api.de/api/interpreter): '# 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All qu'
+
+===== 2026-11-29 15:56 | vin_osm_tai.py lop | https://overpass-api.de/api/interpreter =====
+  bỏ qua (đã có) lop_ĐT1_pois.json
+  2026-11-29 15:56:47 lop_ĐT1_water.json [https://maps.mail.ru/osm/tools/overpass/api/interpreter]: 908 phần tử, 1.4 MB, 14 s, md5 22b7bace4ccfc9a55be8be079d2963df
+    truy vấn: [out:json][timeout:900][maxsize:1073741824]; (way["natural"="coastline"](around:6000,20.993111,105.946366); way["waterway"~"^(river|canal)$"](around:6000,20.993111,105.946366); way["natural"="water"](around:6000,20.993111,105.946366);); out geom;
+  2026-11-29 15:57:02 lop_ĐT1_landuse.json [https://maps.mail.ru/osm/tools/overpass/api/interpreter]: 260 phần tử, 0.3 MB, 7 s, md5 81bd51b1bcdbc4db0e7446a4fc4225d8
+    truy vấn: [out:json][timeout:900][maxsize:1073741824]; (way["landuse"](around:2000,20.993111,105.946366);); out geom;
+  2026-11-29 15:57:15 lop_ĐT1_highways.json [https://maps.mail.ru/osm/tools/overpass/api/interpreter]: 661 phần tử, 0.6 MB, 4 s, md5 0c7afd30a83412cc72d6da56bc066385
+    truy vấn: [out:json][timeout:900][maxsize:1073741824]; (way["highway"]["name"](around:2000,20.993111,105.946366);); out geom;
+  lop_ĐT1_buildings.json: HTTP 504 (lần 1, https://maps.mail.ru/osm/tools/overpass/api/interpreter): '<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML '
+  lop_ĐT1_buildings.json: HTTP 502 (lần 2, https://overpass-api.de/api/interpreter): '# 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All qu'
+  lop_ĐT1_buildings.json: HTTP 504 (lần 3, https://overpass.private.coffee/api/interpreter): '<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML '
+  lop_ĐT1_buildings.json: HTTP 504 (lần 4, https://maps.mail.ru/osm/tools/overpass/api/interpreter): '<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML '
+  lop_ĐT1_buildings.json: HTTP 502 (lần 5, https://overpass-api.de/api/interpreter): '# 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All qu'
+  lop_ĐT1_buildings.json: HTTP 504 (lần 6, https://overpass.private.coffee/api/interpreter): '<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML '
+  2026-11-29 16:22:01 lop_ĐT1_buildings.json [https://maps.mail.ru/osm/tools/overpass/api/interpreter]: 1,617 phần tử, 1.1 MB, 19 s, md5 7dab5ba158abb7da54ccfb4211922971
+    truy vấn: [out:json][timeout:900][maxsize:1073741824]; (way["building"](around:1500,20.993111,105.946366);); out geom;
+  2026-11-29 16:22:20 lop_ĐT7_pois.json [https://maps.mail.ru/osm/tools/overpass/api/interpreter]: 977 phần tử, 0.2 MB, 11 s, md5 1ef1675d389a54ca0adf1d7a791ddb20
+    truy vấn: [out:json][timeout:900][maxsize:1073741824]; (nwr["amenity"](around:2500,20.943385,105.978619); nwr["shop"](around:2500,20.943385,105.978619); nwr["tourism"](around:2500,20.943385,105.978619); nwr["leisure"](around:2500,20.943385,105.978619);); out center tags;

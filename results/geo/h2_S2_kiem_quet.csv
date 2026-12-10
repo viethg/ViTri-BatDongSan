@@ -1,0 +1,525 @@
+﻿kich_ban,bien_the,cum_tu,nhom,so_fold,he_so_tb
+S2,bo_cau_truc,<số> <đv> đồng,khac,4,-0.22126658999999999
+S2,bo_cau_truc,<số> giá chỉ,tiep_thi,1,-0.24822587
+S2,bo_cau_truc,<đv> đồng,khac,4,-0.2486740875
+S2,bo_cau_truc,biển <số> giá,vi_mo,1,0.20580257
+S2,bo_cau_truc,biển giá,tiep_thi,1,0.19231524
+S2,bo_cau_truc,biển giá bán,tiep_thi,1,-0.1792359
+S2,bo_cau_truc,bằng giá,khac,1,-0.20325635
+S2,bo_cau_truc,bớt,tiep_thi,5,-0.20731104
+S2,bo_cau_truc,cánh đồng,khac,2,-0.34137246
+S2,bo_cau_truc,du lịch giá,tiep_thi,1,0.17136486
+S2,bo_cau_truc,dài hạn giá,tiep_thi,1,0.19821994
+S2,bo_cau_truc,giá <số>,khac,1,-0.19040498
+S2,bo_cau_truc,giá bán,tiep_thi,1,0.22425362
+S2,bo_cau_truc,giá bán <số>,tiep_thi,3,0.19729933333333335
+S2,bo_cau_truc,giá bán chính,tiep_thi,4,0.187632035
+S2,bo_cau_truc,giá bán nhanh,tiep_thi,1,-0.21929948
+S2,bo_cau_truc,giá bán đầu,tiep_thi,2,-0.180805275
+S2,bo_cau_truc,giá chào,tiep_thi,4,0.198234115
+S2,bo_cau_truc,giá chào bán,tiep_thi,3,0.22049326333333333
+S2,bo_cau_truc,giá chỉ,tiep_thi,5,-0.591415006
+S2,bo_cau_truc,giá chỉ <số>,tiep_thi,5,-0.322873868
+S2,bo_cau_truc,giá chỉ từ,tiep_thi,5,-0.484004646
+S2,bo_cau_truc,giá còn,tiep_thi,1,-0.21425582
+S2,bo_cau_truc,giá cực,tiep_thi,5,-0.348497952
+S2,bo_cau_truc,giá cực rẻ,tiep_thi,1,-0.19778848
+S2,bo_cau_truc,giá cực tốt,tiep_thi,5,-0.225761944
+S2,bo_cau_truc,giá rẻ,tiep_thi,4,-0.20358721
+S2,bo_cau_truc,giá siêu,tiep_thi,5,-0.34116779799999997
+S2,bo_cau_truc,giá siêu rẻ,tiep_thi,3,-0.19107680666666668
+S2,bo_cau_truc,giá sụp,tiep_thi,1,-0.19147445
+S2,bo_cau_truc,giá trị,khac,5,0.22801115
+S2,bo_cau_truc,giá trị thương,tiep_thi,4,0.19001542
+S2,bo_cau_truc,giá đất,khac,1,-0.21373783
+S2,bo_cau_truc,giá đầu,khac,2,-0.19834086499999998
+S2,bo_cau_truc,giá đầu tư,tiep_thi,3,-0.22280072333333334
+S2,bo_cau_truc,giáng,khac,4,-0.23568277749999997
+S2,bo_cau_truc,giáng <số>,dia_danh,4,-0.2053491975
+S2,bo_cau_truc,giáp,khac,4,-0.2965822975
+S2,bo_cau_truc,giáp <số>,vi_mo,2,0.173932345
+S2,bo_cau_truc,hiếm giá chỉ,tiep_thi,1,-0.175696
+S2,bo_cau_truc,hòa vang giá,dia_danh,1,-0.1954712
+S2,bo_cau_truc,hạn giá,khac,1,0.2179253
+S2,bo_cau_truc,hộ giá <số>,khac,1,-0.17859662
+S2,bo_cau_truc,hợp đồng,khac,5,0.39445980399999997
+S2,bo_cau_truc,kim đồng,dia_danh,4,-0.252136445
+S2,bo_cau_truc,lượng giá tốt,tiep_thi,1,0.1889699
+S2,bo_cau_truc,lịch giá <số>,tiep_thi,3,0.18538829666666667
+S2,bo_cau_truc,lộc,khac,4,-0.2084886625
+S2,bo_cau_truc,mạnh giá,tiep_thi,1,-0.17559487
+S2,bo_cau_truc,mặt tiền giá,vi_mo,3,-0.19806968333333333
+S2,bo_cau_truc,nam giá chỉ,dia_danh,1,0.17966516
+S2,bo_cau_truc,ngay giá bán,khac,1,0.18039422
+S2,bo_cau_truc,nguyên giáp,dia_danh,5,0.319661988
+S2,bo_cau_truc,nhất giá,tiep_thi,2,-0.18979752
+S2,bo_cau_truc,nhận giá tốt,tiep_thi,4,0.183706115
+S2,bo_cau_truc,nẵng <số> giá,khac,2,-0.17879867
+S2,bo_cau_truc,nẵng giá cực,khac,4,-0.2021472025
+S2,bo_cau_truc,nối thương lượng,tiep_thi,1,0.1798645
+S2,bo_cau_truc,phú lộc,dia_danh,2,0.20762009999999997
+S2,bo_cau_truc,phạm văn đồng,dia_danh,5,0.5919719459999999
+S2,bo_cau_truc,ràng giá bán,tiep_thi,1,0.1904963
+S2,bo_cau_truc,sơn giá,khac,1,-0.2031693
+S2,bo_cau_truc,tháng hợp đồng,khac,1,0.1839574
+S2,bo_cau_truc,thông biển giá,khac,1,-0.17781095
+S2,bo_cau_truc,tiền <số> giá,khac,2,0.21245563
+S2,bo_cau_truc,tiền giá,khac,2,-0.191594555
+S2,bo_cau_truc,tư giá chỉ,khac,1,-0.20999123
+S2,bo_cau_truc,tế giá,khac,2,-0.180906695
+S2,bo_cau_truc,tế nhận giá,khac,2,0.18129705000000002
+S2,bo_cau_truc,tỉnh,khac,2,-0.186343745
+S2,bo_cau_truc,vang giá,dia_danh,3,-0.2533742466666667
+S2,bo_cau_truc,view cánh đồng,vi_mo,1,-0.24997713
+S2,bo_cau_truc,võ nguyên giáp,dia_danh,5,0.31507044000000006
+S2,bo_cau_truc,văn giáp,dia_danh,4,-0.2556428075
+S2,bo_cau_truc,văn đồng,dia_danh,5,0.576294144
+S2,bo_cau_truc,xanh đồng,khac,1,-0.17454985
+S2,bo_cau_truc,xanh đồng nghệ,khac,1,-0.17454985
+S2,bo_cau_truc,đường <số> giá,vi_mo,1,0.1986652
+S2,bo_cau_truc,để thương lượng,tiep_thi,1,-0.18521512
+S2,bo_cau_truc,đồng,khac,3,0.2458349
+S2,bo_cau_truc,đồng kè,dia_danh,4,-0.24334219
+S2,bo_cau_truc,đồng nghệ,khac,1,-0.17454985
+S2,bo_cau_truc,đồng xanh,dia_danh,1,-0.18658437
+S2,bo_cau_truc,đồng xanh đồng,dia_danh,1,-0.17454985
+S2,bo_khac,<số> giá chỉ,tiep_thi,1,-0.24822587
+S2,bo_khac,biển <số> giá,vi_mo,1,0.20580257
+S2,bo_khac,biển giá,tiep_thi,1,0.19231524
+S2,bo_khac,biển giá bán,tiep_thi,1,-0.1792359
+S2,bo_khac,bớt,tiep_thi,5,-0.20731104
+S2,bo_khac,du lịch giá,tiep_thi,1,0.17136486
+S2,bo_khac,dài <số> giá,cau_truc,3,0.21632608
+S2,bo_khac,dài hạn giá,tiep_thi,1,0.19821994
+S2,bo_khac,giá bán,tiep_thi,1,0.22425362
+S2,bo_khac,giá bán <số>,tiep_thi,3,0.19729933333333335
+S2,bo_khac,giá bán chính,tiep_thi,4,0.187632035
+S2,bo_khac,giá bán nhanh,tiep_thi,1,-0.21929948
+S2,bo_khac,giá bán đầu,tiep_thi,2,-0.180805275
+S2,bo_khac,giá chào,tiep_thi,4,0.198234115
+S2,bo_khac,giá chào bán,tiep_thi,3,0.22049326333333333
+S2,bo_khac,giá chỉ,tiep_thi,5,-0.591415006
+S2,bo_khac,giá chỉ <số>,tiep_thi,5,-0.322873868
+S2,bo_khac,giá chỉ từ,tiep_thi,5,-0.484004646
+S2,bo_khac,giá còn,tiep_thi,1,-0.21425582
+S2,bo_khac,giá cực,tiep_thi,5,-0.348497952
+S2,bo_khac,giá cực rẻ,tiep_thi,1,-0.19778848
+S2,bo_khac,giá cực tốt,tiep_thi,5,-0.225761944
+S2,bo_khac,giá rẻ,tiep_thi,4,-0.20358721
+S2,bo_khac,giá siêu,tiep_thi,5,-0.34116779799999997
+S2,bo_khac,giá siêu rẻ,tiep_thi,3,-0.19107680666666668
+S2,bo_khac,giá sụp,tiep_thi,1,-0.19147445
+S2,bo_khac,giá trị thương,tiep_thi,4,0.19001542
+S2,bo_khac,giá đầu tư,tiep_thi,3,-0.22280072333333334
+S2,bo_khac,giáng <số>,dia_danh,4,-0.2053491975
+S2,bo_khac,giáp <số>,vi_mo,2,0.173932345
+S2,bo_khac,hiếm giá chỉ,tiep_thi,1,-0.175696
+S2,bo_khac,hòa vang giá,dia_danh,1,-0.1954712
+S2,bo_khac,kim đồng,dia_danh,4,-0.252136445
+S2,bo_khac,lượng giá tốt,tiep_thi,1,0.1889699
+S2,bo_khac,lịch giá <số>,tiep_thi,3,0.18538829666666667
+S2,bo_khac,mạnh giá,tiep_thi,1,-0.17559487
+S2,bo_khac,mặt tiền giá,vi_mo,3,-0.19806968333333333
+S2,bo_khac,nam giá chỉ,dia_danh,1,0.17966516
+S2,bo_khac,nguyên giáp,dia_danh,5,0.319661988
+S2,bo_khac,nhất giá,tiep_thi,2,-0.18979752
+S2,bo_khac,nhận giá tốt,tiep_thi,4,0.183706115
+S2,bo_khac,nối thương lượng,tiep_thi,1,0.1798645
+S2,bo_khac,phú lộc,dia_danh,2,0.20762009999999997
+S2,bo_khac,phạm văn đồng,dia_danh,5,0.5919719459999999
+S2,bo_khac,ràng giá bán,tiep_thi,1,0.1904963
+S2,bo_khac,vang giá,dia_danh,3,-0.2533742466666667
+S2,bo_khac,view cánh đồng,vi_mo,1,-0.24997713
+S2,bo_khac,võ nguyên giáp,dia_danh,5,0.31507044000000006
+S2,bo_khac,văn giáp,dia_danh,4,-0.2556428075
+S2,bo_khac,văn đồng,dia_danh,5,0.576294144
+S2,bo_khac,đường <số> giá,vi_mo,1,0.1986652
+S2,bo_khac,để thương lượng,tiep_thi,1,-0.18521512
+S2,bo_khac,đồng kè,dia_danh,4,-0.24334219
+S2,bo_khac,đồng xanh,dia_danh,1,-0.18658437
+S2,bo_khac,đồng xanh đồng,dia_danh,1,-0.17454985
+S2,bo_phap_ly,<số> <đv> đồng,khac,4,-0.22126658999999999
+S2,bo_phap_ly,<số> giá chỉ,tiep_thi,1,-0.24822587
+S2,bo_phap_ly,<đv> đồng,khac,4,-0.2486740875
+S2,bo_phap_ly,biển <số> giá,vi_mo,1,0.20580257
+S2,bo_phap_ly,biển giá,tiep_thi,1,0.19231524
+S2,bo_phap_ly,biển giá bán,tiep_thi,1,-0.1792359
+S2,bo_phap_ly,bằng giá,khac,1,-0.20325635
+S2,bo_phap_ly,bớt,tiep_thi,5,-0.20731104
+S2,bo_phap_ly,cánh đồng,khac,2,-0.34137246
+S2,bo_phap_ly,du lịch giá,tiep_thi,1,0.17136486
+S2,bo_phap_ly,dài <số> giá,cau_truc,3,0.21632608
+S2,bo_phap_ly,dài hạn giá,tiep_thi,1,0.19821994
+S2,bo_phap_ly,giá <số>,khac,1,-0.19040498
+S2,bo_phap_ly,giá bán,tiep_thi,1,0.22425362
+S2,bo_phap_ly,giá bán <số>,tiep_thi,3,0.19729933333333335
+S2,bo_phap_ly,giá bán chính,tiep_thi,4,0.187632035
+S2,bo_phap_ly,giá bán nhanh,tiep_thi,1,-0.21929948
+S2,bo_phap_ly,giá bán đầu,tiep_thi,2,-0.180805275
+S2,bo_phap_ly,giá chào,tiep_thi,4,0.198234115
+S2,bo_phap_ly,giá chào bán,tiep_thi,3,0.22049326333333333
+S2,bo_phap_ly,giá chỉ,tiep_thi,5,-0.591415006
+S2,bo_phap_ly,giá chỉ <số>,tiep_thi,5,-0.322873868
+S2,bo_phap_ly,giá chỉ từ,tiep_thi,5,-0.484004646
+S2,bo_phap_ly,giá còn,tiep_thi,1,-0.21425582
+S2,bo_phap_ly,giá cực,tiep_thi,5,-0.348497952
+S2,bo_phap_ly,giá cực rẻ,tiep_thi,1,-0.19778848
+S2,bo_phap_ly,giá cực tốt,tiep_thi,5,-0.225761944
+S2,bo_phap_ly,giá rẻ,tiep_thi,4,-0.20358721
+S2,bo_phap_ly,giá siêu,tiep_thi,5,-0.34116779799999997
+S2,bo_phap_ly,giá siêu rẻ,tiep_thi,3,-0.19107680666666668
+S2,bo_phap_ly,giá sụp,tiep_thi,1,-0.19147445
+S2,bo_phap_ly,giá trị,khac,5,0.22801115
+S2,bo_phap_ly,giá trị thương,tiep_thi,4,0.19001542
+S2,bo_phap_ly,giá đất,khac,1,-0.21373783
+S2,bo_phap_ly,giá đầu,khac,2,-0.19834086499999998
+S2,bo_phap_ly,giá đầu tư,tiep_thi,3,-0.22280072333333334
+S2,bo_phap_ly,giáng,khac,4,-0.23568277749999997
+S2,bo_phap_ly,giáng <số>,dia_danh,4,-0.2053491975
+S2,bo_phap_ly,giáp,khac,4,-0.2965822975
+S2,bo_phap_ly,giáp <số>,vi_mo,2,0.173932345
+S2,bo_phap_ly,hiếm giá chỉ,tiep_thi,1,-0.175696
+S2,bo_phap_ly,hòa vang giá,dia_danh,1,-0.1954712
+S2,bo_phap_ly,hạn giá,khac,1,0.2179253
+S2,bo_phap_ly,hộ giá <số>,khac,1,-0.17859662
+S2,bo_phap_ly,hợp đồng,khac,5,0.39445980399999997
+S2,bo_phap_ly,kim đồng,dia_danh,4,-0.252136445
+S2,bo_phap_ly,lượng giá tốt,tiep_thi,1,0.1889699
+S2,bo_phap_ly,lịch giá <số>,tiep_thi,3,0.18538829666666667
+S2,bo_phap_ly,lộc,khac,4,-0.2084886625
+S2,bo_phap_ly,mạnh giá,tiep_thi,1,-0.17559487
+S2,bo_phap_ly,mặt tiền giá,vi_mo,3,-0.19806968333333333
+S2,bo_phap_ly,nam giá chỉ,dia_danh,1,0.17966516
+S2,bo_phap_ly,ngay giá bán,khac,1,0.18039422
+S2,bo_phap_ly,nguyên giáp,dia_danh,5,0.319661988
+S2,bo_phap_ly,nhất giá,tiep_thi,2,-0.18979752
+S2,bo_phap_ly,nhận giá tốt,tiep_thi,4,0.183706115
+S2,bo_phap_ly,nẵng <số> giá,khac,2,-0.17879867
+S2,bo_phap_ly,nẵng giá cực,khac,4,-0.2021472025
+S2,bo_phap_ly,nối thương lượng,tiep_thi,1,0.1798645
+S2,bo_phap_ly,phú lộc,dia_danh,2,0.20762009999999997
+S2,bo_phap_ly,phạm văn đồng,dia_danh,5,0.5919719459999999
+S2,bo_phap_ly,ràng giá bán,tiep_thi,1,0.1904963
+S2,bo_phap_ly,sơn giá,khac,1,-0.2031693
+S2,bo_phap_ly,tháng hợp đồng,khac,1,0.1839574
+S2,bo_phap_ly,thông biển giá,khac,1,-0.17781095
+S2,bo_phap_ly,tiền <số> giá,khac,2,0.21245563
+S2,bo_phap_ly,tiền giá,khac,2,-0.191594555
+S2,bo_phap_ly,tư giá chỉ,khac,1,-0.20999123
+S2,bo_phap_ly,tế giá,khac,2,-0.180906695
+S2,bo_phap_ly,tế nhận giá,khac,2,0.18129705000000002
+S2,bo_phap_ly,tỉnh,khac,2,-0.186343745
+S2,bo_phap_ly,vang giá,dia_danh,3,-0.2533742466666667
+S2,bo_phap_ly,view cánh đồng,vi_mo,1,-0.24997713
+S2,bo_phap_ly,võ nguyên giáp,dia_danh,5,0.31507044000000006
+S2,bo_phap_ly,văn giáp,dia_danh,4,-0.2556428075
+S2,bo_phap_ly,văn đồng,dia_danh,5,0.576294144
+S2,bo_phap_ly,xanh đồng,khac,1,-0.17454985
+S2,bo_phap_ly,xanh đồng nghệ,khac,1,-0.17454985
+S2,bo_phap_ly,đường <số> giá,vi_mo,1,0.1986652
+S2,bo_phap_ly,để thương lượng,tiep_thi,1,-0.18521512
+S2,bo_phap_ly,đồng,khac,3,0.2458349
+S2,bo_phap_ly,đồng kè,dia_danh,4,-0.24334219
+S2,bo_phap_ly,đồng nghệ,khac,1,-0.17454985
+S2,bo_phap_ly,đồng xanh,dia_danh,1,-0.18658437
+S2,bo_phap_ly,đồng xanh đồng,dia_danh,1,-0.17454985
+S2,bo_tiep_thi,<số> <đv> đồng,khac,4,-0.22126658999999999
+S2,bo_tiep_thi,<đv> đồng,khac,4,-0.2486740875
+S2,bo_tiep_thi,biển <số> giá,vi_mo,1,0.20580257
+S2,bo_tiep_thi,bằng giá,khac,1,-0.20325635
+S2,bo_tiep_thi,cánh đồng,khac,2,-0.34137246
+S2,bo_tiep_thi,dài <số> giá,cau_truc,3,0.21632608
+S2,bo_tiep_thi,giá <số>,khac,1,-0.19040498
+S2,bo_tiep_thi,giá trị,khac,5,0.22801115
+S2,bo_tiep_thi,giá đất,khac,1,-0.21373783
+S2,bo_tiep_thi,giá đầu,khac,2,-0.19834086499999998
+S2,bo_tiep_thi,giáng,khac,4,-0.23568277749999997
+S2,bo_tiep_thi,giáng <số>,dia_danh,4,-0.2053491975
+S2,bo_tiep_thi,giáp,khac,4,-0.2965822975
+S2,bo_tiep_thi,giáp <số>,vi_mo,2,0.173932345
+S2,bo_tiep_thi,hòa vang giá,dia_danh,1,-0.1954712
+S2,bo_tiep_thi,hạn giá,khac,1,0.2179253
+S2,bo_tiep_thi,hộ giá <số>,khac,1,-0.17859662
+S2,bo_tiep_thi,hợp đồng,khac,5,0.39445980399999997
+S2,bo_tiep_thi,kim đồng,dia_danh,4,-0.252136445
+S2,bo_tiep_thi,lộc,khac,4,-0.2084886625
+S2,bo_tiep_thi,mặt tiền giá,vi_mo,3,-0.19806968333333333
+S2,bo_tiep_thi,nam giá chỉ,dia_danh,1,0.17966516
+S2,bo_tiep_thi,ngay giá bán,khac,1,0.18039422
+S2,bo_tiep_thi,nguyên giáp,dia_danh,5,0.319661988
+S2,bo_tiep_thi,nẵng <số> giá,khac,2,-0.17879867
+S2,bo_tiep_thi,nẵng giá cực,khac,4,-0.2021472025
+S2,bo_tiep_thi,phú lộc,dia_danh,2,0.20762009999999997
+S2,bo_tiep_thi,phạm văn đồng,dia_danh,5,0.5919719459999999
+S2,bo_tiep_thi,sơn giá,khac,1,-0.2031693
+S2,bo_tiep_thi,tháng hợp đồng,khac,1,0.1839574
+S2,bo_tiep_thi,thông biển giá,khac,1,-0.17781095
+S2,bo_tiep_thi,tiền <số> giá,khac,2,0.21245563
+S2,bo_tiep_thi,tiền giá,khac,2,-0.191594555
+S2,bo_tiep_thi,tư giá chỉ,khac,1,-0.20999123
+S2,bo_tiep_thi,tế giá,khac,2,-0.180906695
+S2,bo_tiep_thi,tế nhận giá,khac,2,0.18129705000000002
+S2,bo_tiep_thi,tỉnh,khac,2,-0.186343745
+S2,bo_tiep_thi,vang giá,dia_danh,3,-0.2533742466666667
+S2,bo_tiep_thi,view cánh đồng,vi_mo,1,-0.24997713
+S2,bo_tiep_thi,võ nguyên giáp,dia_danh,5,0.31507044000000006
+S2,bo_tiep_thi,văn giáp,dia_danh,4,-0.2556428075
+S2,bo_tiep_thi,văn đồng,dia_danh,5,0.576294144
+S2,bo_tiep_thi,xanh đồng,khac,1,-0.17454985
+S2,bo_tiep_thi,xanh đồng nghệ,khac,1,-0.17454985
+S2,bo_tiep_thi,đường <số> giá,vi_mo,1,0.1986652
+S2,bo_tiep_thi,đồng,khac,3,0.2458349
+S2,bo_tiep_thi,đồng kè,dia_danh,4,-0.24334219
+S2,bo_tiep_thi,đồng nghệ,khac,1,-0.17454985
+S2,bo_tiep_thi,đồng xanh,dia_danh,1,-0.18658437
+S2,bo_tiep_thi,đồng xanh đồng,dia_danh,1,-0.17454985
+S2,bo_tinh_trang,<số> <đv> đồng,khac,4,-0.22126658999999999
+S2,bo_tinh_trang,<số> giá chỉ,tiep_thi,1,-0.24822587
+S2,bo_tinh_trang,<đv> đồng,khac,4,-0.2486740875
+S2,bo_tinh_trang,biển <số> giá,vi_mo,1,0.20580257
+S2,bo_tinh_trang,biển giá,tiep_thi,1,0.19231524
+S2,bo_tinh_trang,biển giá bán,tiep_thi,1,-0.1792359
+S2,bo_tinh_trang,bằng giá,khac,1,-0.20325635
+S2,bo_tinh_trang,bớt,tiep_thi,5,-0.20731104
+S2,bo_tinh_trang,cánh đồng,khac,2,-0.34137246
+S2,bo_tinh_trang,du lịch giá,tiep_thi,1,0.17136486
+S2,bo_tinh_trang,dài <số> giá,cau_truc,3,0.21632608
+S2,bo_tinh_trang,dài hạn giá,tiep_thi,1,0.19821994
+S2,bo_tinh_trang,giá <số>,khac,1,-0.19040498
+S2,bo_tinh_trang,giá bán,tiep_thi,1,0.22425362
+S2,bo_tinh_trang,giá bán <số>,tiep_thi,3,0.19729933333333335
+S2,bo_tinh_trang,giá bán chính,tiep_thi,4,0.187632035
+S2,bo_tinh_trang,giá bán nhanh,tiep_thi,1,-0.21929948
+S2,bo_tinh_trang,giá bán đầu,tiep_thi,2,-0.180805275
+S2,bo_tinh_trang,giá chào,tiep_thi,4,0.198234115
+S2,bo_tinh_trang,giá chào bán,tiep_thi,3,0.22049326333333333
+S2,bo_tinh_trang,giá chỉ,tiep_thi,5,-0.591415006
+S2,bo_tinh_trang,giá chỉ <số>,tiep_thi,5,-0.322873868
+S2,bo_tinh_trang,giá chỉ từ,tiep_thi,5,-0.484004646
+S2,bo_tinh_trang,giá còn,tiep_thi,1,-0.21425582
+S2,bo_tinh_trang,giá cực,tiep_thi,5,-0.348497952
+S2,bo_tinh_trang,giá cực rẻ,tiep_thi,1,-0.19778848
+S2,bo_tinh_trang,giá cực tốt,tiep_thi,5,-0.225761944
+S2,bo_tinh_trang,giá rẻ,tiep_thi,4,-0.20358721
+S2,bo_tinh_trang,giá siêu,tiep_thi,5,-0.34116779799999997
+S2,bo_tinh_trang,giá siêu rẻ,tiep_thi,3,-0.19107680666666668
+S2,bo_tinh_trang,giá sụp,tiep_thi,1,-0.19147445
+S2,bo_tinh_trang,giá trị,khac,5,0.22801115
+S2,bo_tinh_trang,giá trị thương,tiep_thi,4,0.19001542
+S2,bo_tinh_trang,giá đất,khac,1,-0.21373783
+S2,bo_tinh_trang,giá đầu,khac,2,-0.19834086499999998
+S2,bo_tinh_trang,giá đầu tư,tiep_thi,3,-0.22280072333333334
+S2,bo_tinh_trang,giáng,khac,4,-0.23568277749999997
+S2,bo_tinh_trang,giáng <số>,dia_danh,4,-0.2053491975
+S2,bo_tinh_trang,giáp,khac,4,-0.2965822975
+S2,bo_tinh_trang,giáp <số>,vi_mo,2,0.173932345
+S2,bo_tinh_trang,hiếm giá chỉ,tiep_thi,1,-0.175696
+S2,bo_tinh_trang,hòa vang giá,dia_danh,1,-0.1954712
+S2,bo_tinh_trang,hạn giá,khac,1,0.2179253
+S2,bo_tinh_trang,hộ giá <số>,khac,1,-0.17859662
+S2,bo_tinh_trang,hợp đồng,khac,5,0.39445980399999997
+S2,bo_tinh_trang,kim đồng,dia_danh,4,-0.252136445
+S2,bo_tinh_trang,lượng giá tốt,tiep_thi,1,0.1889699
+S2,bo_tinh_trang,lịch giá <số>,tiep_thi,3,0.18538829666666667
+S2,bo_tinh_trang,lộc,khac,4,-0.2084886625
+S2,bo_tinh_trang,mạnh giá,tiep_thi,1,-0.17559487
+S2,bo_tinh_trang,mặt tiền giá,vi_mo,3,-0.19806968333333333
+S2,bo_tinh_trang,nam giá chỉ,dia_danh,1,0.17966516
+S2,bo_tinh_trang,ngay giá bán,khac,1,0.18039422
+S2,bo_tinh_trang,nguyên giáp,dia_danh,5,0.319661988
+S2,bo_tinh_trang,nhất giá,tiep_thi,2,-0.18979752
+S2,bo_tinh_trang,nhận giá tốt,tiep_thi,4,0.183706115
+S2,bo_tinh_trang,nẵng <số> giá,khac,2,-0.17879867
+S2,bo_tinh_trang,nẵng giá cực,khac,4,-0.2021472025
+S2,bo_tinh_trang,nối thương lượng,tiep_thi,1,0.1798645
+S2,bo_tinh_trang,phú lộc,dia_danh,2,0.20762009999999997
+S2,bo_tinh_trang,phạm văn đồng,dia_danh,5,0.5919719459999999
+S2,bo_tinh_trang,ràng giá bán,tiep_thi,1,0.1904963
+S2,bo_tinh_trang,sơn giá,khac,1,-0.2031693
+S2,bo_tinh_trang,tháng hợp đồng,khac,1,0.1839574
+S2,bo_tinh_trang,thông biển giá,khac,1,-0.17781095
+S2,bo_tinh_trang,tiền <số> giá,khac,2,0.21245563
+S2,bo_tinh_trang,tiền giá,khac,2,-0.191594555
+S2,bo_tinh_trang,tư giá chỉ,khac,1,-0.20999123
+S2,bo_tinh_trang,tế giá,khac,2,-0.180906695
+S2,bo_tinh_trang,tế nhận giá,khac,2,0.18129705000000002
+S2,bo_tinh_trang,tỉnh,khac,2,-0.186343745
+S2,bo_tinh_trang,vang giá,dia_danh,3,-0.2533742466666667
+S2,bo_tinh_trang,view cánh đồng,vi_mo,1,-0.24997713
+S2,bo_tinh_trang,võ nguyên giáp,dia_danh,5,0.31507044000000006
+S2,bo_tinh_trang,văn giáp,dia_danh,4,-0.2556428075
+S2,bo_tinh_trang,văn đồng,dia_danh,5,0.576294144
+S2,bo_tinh_trang,xanh đồng,khac,1,-0.17454985
+S2,bo_tinh_trang,xanh đồng nghệ,khac,1,-0.17454985
+S2,bo_tinh_trang,đường <số> giá,vi_mo,1,0.1986652
+S2,bo_tinh_trang,để thương lượng,tiep_thi,1,-0.18521512
+S2,bo_tinh_trang,đồng,khac,3,0.2458349
+S2,bo_tinh_trang,đồng kè,dia_danh,4,-0.24334219
+S2,bo_tinh_trang,đồng nghệ,khac,1,-0.17454985
+S2,bo_tinh_trang,đồng xanh,dia_danh,1,-0.18658437
+S2,bo_tinh_trang,đồng xanh đồng,dia_danh,1,-0.17454985
+S2,bo_vi_mo,<số> <đv> đồng,khac,4,-0.22126658999999999
+S2,bo_vi_mo,<số> giá chỉ,tiep_thi,1,-0.24822587
+S2,bo_vi_mo,<đv> đồng,khac,4,-0.2486740875
+S2,bo_vi_mo,biển giá,tiep_thi,1,0.19231524
+S2,bo_vi_mo,biển giá bán,tiep_thi,1,-0.1792359
+S2,bo_vi_mo,bằng giá,khac,1,-0.20325635
+S2,bo_vi_mo,bớt,tiep_thi,5,-0.20731104
+S2,bo_vi_mo,cánh đồng,khac,2,-0.34137246
+S2,bo_vi_mo,du lịch giá,tiep_thi,1,0.17136486
+S2,bo_vi_mo,dài <số> giá,cau_truc,3,0.21632608
+S2,bo_vi_mo,dài hạn giá,tiep_thi,1,0.19821994
+S2,bo_vi_mo,giá <số>,khac,1,-0.19040498
+S2,bo_vi_mo,giá bán,tiep_thi,1,0.22425362
+S2,bo_vi_mo,giá bán <số>,tiep_thi,3,0.19729933333333335
+S2,bo_vi_mo,giá bán chính,tiep_thi,4,0.187632035
+S2,bo_vi_mo,giá bán nhanh,tiep_thi,1,-0.21929948
+S2,bo_vi_mo,giá bán đầu,tiep_thi,2,-0.180805275
+S2,bo_vi_mo,giá chào,tiep_thi,4,0.198234115
+S2,bo_vi_mo,giá chào bán,tiep_thi,3,0.22049326333333333
+S2,bo_vi_mo,giá chỉ,tiep_thi,5,-0.591415006
+S2,bo_vi_mo,giá chỉ <số>,tiep_thi,5,-0.322873868
+S2,bo_vi_mo,giá chỉ từ,tiep_thi,5,-0.484004646
+S2,bo_vi_mo,giá còn,tiep_thi,1,-0.21425582
+S2,bo_vi_mo,giá cực,tiep_thi,5,-0.348497952
+S2,bo_vi_mo,giá cực rẻ,tiep_thi,1,-0.19778848
+S2,bo_vi_mo,giá cực tốt,tiep_thi,5,-0.225761944
+S2,bo_vi_mo,giá rẻ,tiep_thi,4,-0.20358721
+S2,bo_vi_mo,giá siêu,tiep_thi,5,-0.34116779799999997
+S2,bo_vi_mo,giá siêu rẻ,tiep_thi,3,-0.19107680666666668
+S2,bo_vi_mo,giá sụp,tiep_thi,1,-0.19147445
+S2,bo_vi_mo,giá trị,khac,5,0.22801115
+S2,bo_vi_mo,giá trị thương,tiep_thi,4,0.19001542
+S2,bo_vi_mo,giá đất,khac,1,-0.21373783
+S2,bo_vi_mo,giá đầu,khac,2,-0.19834086499999998
+S2,bo_vi_mo,giá đầu tư,tiep_thi,3,-0.22280072333333334
+S2,bo_vi_mo,giáng,khac,4,-0.23568277749999997
+S2,bo_vi_mo,giáng <số>,dia_danh,4,-0.2053491975
+S2,bo_vi_mo,giáp,khac,4,-0.2965822975
+S2,bo_vi_mo,hiếm giá chỉ,tiep_thi,1,-0.175696
+S2,bo_vi_mo,hòa vang giá,dia_danh,1,-0.1954712
+S2,bo_vi_mo,hạn giá,khac,1,0.2179253
+S2,bo_vi_mo,hộ giá <số>,khac,1,-0.17859662
+S2,bo_vi_mo,hợp đồng,khac,5,0.39445980399999997
+S2,bo_vi_mo,kim đồng,dia_danh,4,-0.252136445
+S2,bo_vi_mo,lượng giá tốt,tiep_thi,1,0.1889699
+S2,bo_vi_mo,lịch giá <số>,tiep_thi,3,0.18538829666666667
+S2,bo_vi_mo,lộc,khac,4,-0.2084886625
+S2,bo_vi_mo,mạnh giá,tiep_thi,1,-0.17559487
+S2,bo_vi_mo,nam giá chỉ,dia_danh,1,0.17966516
+S2,bo_vi_mo,ngay giá bán,khac,1,0.18039422
+S2,bo_vi_mo,nguyên giáp,dia_danh,5,0.319661988
+S2,bo_vi_mo,nhất giá,tiep_thi,2,-0.18979752
+S2,bo_vi_mo,nhận giá tốt,tiep_thi,4,0.183706115
+S2,bo_vi_mo,nẵng <số> giá,khac,2,-0.17879867
+S2,bo_vi_mo,nẵng giá cực,khac,4,-0.2021472025
+S2,bo_vi_mo,nối thương lượng,tiep_thi,1,0.1798645
+S2,bo_vi_mo,phú lộc,dia_danh,2,0.20762009999999997
+S2,bo_vi_mo,phạm văn đồng,dia_danh,5,0.5919719459999999
+S2,bo_vi_mo,ràng giá bán,tiep_thi,1,0.1904963
+S2,bo_vi_mo,sơn giá,khac,1,-0.2031693
+S2,bo_vi_mo,tháng hợp đồng,khac,1,0.1839574
+S2,bo_vi_mo,thông biển giá,khac,1,-0.17781095
+S2,bo_vi_mo,tiền <số> giá,khac,2,0.21245563
+S2,bo_vi_mo,tiền giá,khac,2,-0.191594555
+S2,bo_vi_mo,tư giá chỉ,khac,1,-0.20999123
+S2,bo_vi_mo,tế giá,khac,2,-0.180906695
+S2,bo_vi_mo,tế nhận giá,khac,2,0.18129705000000002
+S2,bo_vi_mo,tỉnh,khac,2,-0.186343745
+S2,bo_vi_mo,vang giá,dia_danh,3,-0.2533742466666667
+S2,bo_vi_mo,võ nguyên giáp,dia_danh,5,0.31507044000000006
+S2,bo_vi_mo,văn giáp,dia_danh,4,-0.2556428075
+S2,bo_vi_mo,văn đồng,dia_danh,5,0.576294144
+S2,bo_vi_mo,xanh đồng,khac,1,-0.17454985
+S2,bo_vi_mo,xanh đồng nghệ,khac,1,-0.17454985
+S2,bo_vi_mo,để thương lượng,tiep_thi,1,-0.18521512
+S2,bo_vi_mo,đồng,khac,3,0.2458349
+S2,bo_vi_mo,đồng kè,dia_danh,4,-0.24334219
+S2,bo_vi_mo,đồng nghệ,khac,1,-0.17454985
+S2,bo_vi_mo,đồng xanh,dia_danh,1,-0.18658437
+S2,bo_vi_mo,đồng xanh đồng,dia_danh,1,-0.17454985
+S2,day_du,<số> <đv> đồng,khac,4,-0.22126658999999999
+S2,day_du,<số> giá chỉ,tiep_thi,1,-0.24822587
+S2,day_du,<đv> đồng,khac,4,-0.2486740875
+S2,day_du,biển <số> giá,vi_mo,1,0.20580257
+S2,day_du,biển giá,tiep_thi,1,0.19231524
+S2,day_du,biển giá bán,tiep_thi,1,-0.1792359
+S2,day_du,bằng giá,khac,1,-0.20325635
+S2,day_du,bớt,tiep_thi,5,-0.20731104
+S2,day_du,cánh đồng,khac,2,-0.34137246
+S2,day_du,du lịch giá,tiep_thi,1,0.17136486
+S2,day_du,dài <số> giá,cau_truc,3,0.21632608
+S2,day_du,dài hạn giá,tiep_thi,1,0.19821994
+S2,day_du,giá <số>,khac,1,-0.19040498
+S2,day_du,giá bán,tiep_thi,1,0.22425362
+S2,day_du,giá bán <số>,tiep_thi,3,0.19729933333333335
+S2,day_du,giá bán chính,tiep_thi,4,0.187632035
+S2,day_du,giá bán nhanh,tiep_thi,1,-0.21929948
+S2,day_du,giá bán đầu,tiep_thi,2,-0.180805275
+S2,day_du,giá chào,tiep_thi,4,0.198234115
+S2,day_du,giá chào bán,tiep_thi,3,0.22049326333333333
+S2,day_du,giá chỉ,tiep_thi,5,-0.591415006
+S2,day_du,giá chỉ <số>,tiep_thi,5,-0.322873868
+S2,day_du,giá chỉ từ,tiep_thi,5,-0.484004646
+S2,day_du,giá còn,tiep_thi,1,-0.21425582
+S2,day_du,giá cực,tiep_thi,5,-0.348497952
+S2,day_du,giá cực rẻ,tiep_thi,1,-0.19778848
+S2,day_du,giá cực tốt,tiep_thi,5,-0.225761944
+S2,day_du,giá rẻ,tiep_thi,4,-0.20358721
+S2,day_du,giá siêu,tiep_thi,5,-0.34116779799999997
+S2,day_du,giá siêu rẻ,tiep_thi,3,-0.19107680666666668
+S2,day_du,giá sụp,tiep_thi,1,-0.19147445
+S2,day_du,giá trị,khac,5,0.22801115
+S2,day_du,giá trị thương,tiep_thi,4,0.19001542
+S2,day_du,giá đất,khac,1,-0.21373783
+S2,day_du,giá đầu,khac,2,-0.19834086499999998
+S2,day_du,giá đầu tư,tiep_thi,3,-0.22280072333333334
+S2,day_du,giáng,khac,4,-0.23568277749999997
+S2,day_du,giáng <số>,dia_danh,4,-0.2053491975
+S2,day_du,giáp,khac,4,-0.2965822975
+S2,day_du,giáp <số>,vi_mo,2,0.173932345
+S2,day_du,hiếm giá chỉ,tiep_thi,1,-0.175696
+S2,day_du,hòa vang giá,dia_danh,1,-0.1954712
+S2,day_du,hạn giá,khac,1,0.2179253
+S2,day_du,hộ giá <số>,khac,1,-0.17859662
+S2,day_du,hợp đồng,khac,5,0.39445980399999997
+S2,day_du,kim đồng,dia_danh,4,-0.252136445
+S2,day_du,lượng giá tốt,tiep_thi,1,0.1889699
+S2,day_du,lịch giá <số>,tiep_thi,3,0.18538829666666667
+S2,day_du,lộc,khac,4,-0.2084886625
+S2,day_du,mạnh giá,tiep_thi,1,-0.17559487
+S2,day_du,mặt tiền giá,vi_mo,3,-0.19806968333333333
+S2,day_du,nam giá chỉ,dia_danh,1,0.17966516
+S2,day_du,ngay giá bán,khac,1,0.18039422
+S2,day_du,nguyên giáp,dia_danh,5,0.319661988
+S2,day_du,nhất giá,tiep_thi,2,-0.18979752
+S2,day_du,nhận giá tốt,tiep_thi,4,0.183706115
+S2,day_du,nẵng <số> giá,khac,2,-0.17879867
+S2,day_du,nẵng giá cực,khac,4,-0.2021472025
+S2,day_du,nối thương lượng,tiep_thi,1,0.1798645
+S2,day_du,phú lộc,dia_danh,2,0.20762009999999997
+S2,day_du,phạm văn đồng,dia_danh,5,0.5919719459999999
+S2,day_du,ràng giá bán,tiep_thi,1,0.1904963
+S2,day_du,sơn giá,khac,1,-0.2031693
+S2,day_du,tháng hợp đồng,khac,1,0.1839574
+S2,day_du,thông biển giá,khac,1,-0.17781095
+S2,day_du,tiền <số> giá,khac,2,0.21245563
+S2,day_du,tiền giá,khac,2,-0.191594555
+S2,day_du,tư giá chỉ,khac,1,-0.20999123
+S2,day_du,tế giá,khac,2,-0.180906695
+S2,day_du,tế nhận giá,khac,2,0.18129705000000002
+S2,day_du,tỉnh,khac,2,-0.186343745
+S2,day_du,vang giá,dia_danh,3,-0.2533742466666667
+S2,day_du,view cánh đồng,vi_mo,1,-0.24997713
+S2,day_du,võ nguyên giáp,dia_danh,5,0.31507044000000006
+S2,day_du,văn giáp,dia_danh,4,-0.2556428075
+S2,day_du,văn đồng,dia_danh,5,0.576294144
+S2,day_du,xanh đồng,khac,1,-0.17454985
+S2,day_du,xanh đồng nghệ,khac,1,-0.17454985
+S2,day_du,đường <số> giá,vi_mo,1,0.1986652
+S2,day_du,để thương lượng,tiep_thi,1,-0.18521512
+S2,day_du,đồng,khac,3,0.2458349
+S2,day_du,đồng kè,dia_danh,4,-0.24334219
+S2,day_du,đồng nghệ,khac,1,-0.17454985
+S2,day_du,đồng xanh,dia_danh,1,-0.18658437
+S2,day_du,đồng xanh đồng,dia_danh,1,-0.17454985

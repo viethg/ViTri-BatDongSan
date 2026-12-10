@@ -1,0 +1,136 @@
+
+===== 2026-12-06 09:48:03 | j1_da_nang | thử=True | pid 11764 | git affab83b5b2418dc960b6ab4429ab3fb801f2c55+sua_chua_commit =====
+  kho (nhom_don_vi): {'so_don_vi': 3060, 'don_vi_khong_toa_do': 0, 'hang_khong_toa_do': 0, 'don_vi_thuoc_nhieu_nhom': 0, 'lech_chuan_tam_lon_nhat_m': 0.0, 'hang_thieu_xy_trong_don_vi_co_tam': 0}
+  kho (phuong): {'so_don_vi': 3060, 'don_vi_khong_toa_do': 0, 'hang_khong_toa_do': 0, 'don_vi_thuoc_nhieu_nhom': 0, 'lech_chuan_tam_lon_nhat_m': 0.0, 'hang_thieu_xy_trong_don_vi_co_tam': 0}
+Kiểm tương đương L3 (S2, fold 0, 1,500 hàng kiểm tra, 81 cột): lệch dự báo lớn nhất 3.61e+00 → LỆCH > 1e-6: chạy lại L3 đủ 5 fold cho mọi kịch bản, dùng bản chạy lại làm nền (0 giây)
+
+--- S2 khu chưa có tin (phường chưa thấy) ---
+  mô tả S2: có giá trị 100.0% hàng học, 100.0% hàng kiểm tra; trung vị lag_kc học 0.81 km, kiểm tra 0.73 km; kho ~1213 đơn vị/fold; láng giềng lấy ít nhất 10
+  kiểm rò rỉ S2: 200 (đơn vị, nhóm) học mẫu → 0 láng giềng cùng nhóm loại trừ; đơn vị kiểm tra trong kho 0; vét cạn: lệch kc lớn nhất 8.9e-16 km, 8 lag khác (mẫu có khoảng cách bằng nhau ở biên: 11)
+  j_L3                         S2     R² 0.1223 MdAPE 35.28% (81 cột, 0 giây)
+  j1_J1                        S2     R² 0.1181 MdAPE 35.08% (83 cột, 0 giây)
+    phần dư L0 lồng: 4,000 hàng học, 0 giây → j_du_L0__S2__f0.parquet
+  j1_J2                        S2     R² 0.1230 MdAPE 34.93% (83 cột, 1 giây)
+  L3: R² 0.1223 [-0.3157; 0.3011] | MdAPE 35.28% [21.79; 43.75] | PPE10 13.9%
+  J1: R² 0.1181 [-0.3213; 0.2941] | MdAPE 35.08% [22.24; 43.60] | PPE10 13.6%
+  J2: R² 0.1230 [-0.3106; 0.2928] | MdAPE 34.93% [22.18; 43.74] | PPE10 13.9%
+  J1 − L3: ΔMdAPE -0.21 [-0.97; +0.72] điểm % (p 0.653) | ΔR² -0.0042 [-0.0168; +0.0066] | ΔPPE10 -0.27 [-1.62; +0.67]
+  J2 − L3: ΔMdAPE -0.35 [-0.96; +0.72] điểm % (p 0.438) | ΔR² +0.0007 [-0.0155; +0.0087] | ΔPPE10 +0.07 [-0.51; +1.26]
+  (2 giây)
+
+--- S3 độ thưa 2% ---
+  mô tả S3_02: có giá trị 100.0% hàng học, 100.0% hàng kiểm tra; trung vị lag_kc học 4.67 km, kiểm tra 2.30 km; kho ~50 đơn vị/fold; láng giềng lấy ít nhất 10
+  kiểm rò rỉ S3_02: 50 (đơn vị, nhóm) học mẫu → 0 láng giềng cùng nhóm loại trừ; đơn vị kiểm tra trong kho 0; vét cạn: lệch kc lớn nhất 8.9e-16 km, 0 lag khác (mẫu có khoảng cách bằng nhau ở biên: 0)
+  j_L3                         S3_02  R² -0.1155 MdAPE 43.25% (81 cột, 0 giây)
+  j1_J1                        S3_02  R² -0.1169 MdAPE 43.48% (83 cột, 0 giây)
+    phần dư L0 lồng: 1,538 hàng học, 0 giây → j_du_L0__S3_02__f0.parquet
+  j1_J2                        S3_02  R² -0.1173 MdAPE 43.51% (83 cột, 1 giây)
+  L3: R² -0.1155 [-0.3892; 0.0878] | MdAPE 43.25% [39.52; 47.50] | PPE10 9.8%
+  J1: R² -0.1169 [-0.3916; 0.0865] | MdAPE 43.48% [39.49; 47.33] | PPE10 9.6%
+  J2: R² -0.1173 [-0.3922; 0.0863] | MdAPE 43.51% [39.51; 47.45] | PPE10 9.6%
+  J1 − L3: ΔMdAPE +0.23 [-0.32; +0.41] điểm % (p 0.223) | ΔR² -0.0014 [-0.0046; +0.0022] | ΔPPE10 -0.20 [-0.75; +0.37]
+  J2 − L3: ΔMdAPE +0.27 [-0.33; +0.46] điểm % (p 0.178) | ΔR² -0.0018 [-0.0051; +0.0019] | ΔPPE10 -0.20 [-0.72; +0.35]
+  (1 giây)
+
+--- S3 độ thưa 10% ---
+  mô tả S3_10: có giá trị 100.0% hàng học, 100.0% hàng kiểm tra; trung vị lag_kc học 1.19 km, kiểm tra 0.77 km; kho ~230 đơn vị/fold; láng giềng lấy ít nhất 10
+  kiểm rò rỉ S3_10: 200 (đơn vị, nhóm) học mẫu → 0 láng giềng cùng nhóm loại trừ; đơn vị kiểm tra trong kho 0; vét cạn: lệch kc lớn nhất 1.8e-15 km, 26 lag khác (mẫu có khoảng cách bằng nhau ở biên: 46)
+  j_L3                         S3_10  R² 0.1896 MdAPE 36.63% (81 cột, 1 giây)
+  j1_J1                        S3_10  R² 0.1870 MdAPE 36.83% (83 cột, 0 giây)
+    phần dư L0 lồng: 3,493 hàng học, 0 giây → j_du_L0__S3_10__f0.parquet
+  j1_J2                        S3_10  R² 0.1851 MdAPE 37.18% (83 cột, 1 giây)
+  L3: R² 0.1896 [0.0394; 0.2860] | MdAPE 36.63% [32.95; 40.98] | PPE10 13.0%
+  J1: R² 0.1870 [0.0343; 0.2857] | MdAPE 36.83% [33.26; 41.06] | PPE10 13.1%
+  J2: R² 0.1851 [0.0351; 0.2846] | MdAPE 37.18% [33.07; 41.29] | PPE10 13.1%
+  J1 − L3: ΔMdAPE +0.20 [-0.32; +0.82] điểm % (p 0.51) | ΔR² -0.0026 [-0.0106; +0.0047] | ΔPPE10 +0.13 [-0.56; +0.91]
+  J2 − L3: ΔMdAPE +0.55 [-0.16; +1.05] điểm % (p 0.074) | ΔR² -0.0044 [-0.0128; +0.0029] | ΔPPE10 +0.13 [-0.57; +0.95]
+  (2 giây)
+
+--- S1 có lịch sử giá (đơn vị chưa thấy) ---
+  mô tả S1: có giá trị 100.0% hàng học, 100.0% hàng kiểm tra; trung vị lag_kc học 0.29 km, kiểm tra 0.30 km; kho ~1075 đơn vị/fold; láng giềng lấy ít nhất 10
+  kiểm rò rỉ S1: 200 (đơn vị, nhóm) học mẫu → 0 láng giềng cùng nhóm loại trừ; đơn vị kiểm tra trong kho 0; vét cạn: lệch kc lớn nhất 4.4e-16 km, 34 lag khác (mẫu có khoảng cách bằng nhau ở biên: 41)
+  j_L3                         S1     R² 0.3184 MdAPE 34.31% (81 cột, 1 giây)
+  j1_J1                        S1     R² 0.3226 MdAPE 34.67% (83 cột, 0 giây)
+    phần dư L0 lồng: 4,000 hàng học, 0 giây → j_du_L0__S1__f0.parquet
+  j1_J2                        S1     R² 0.3210 MdAPE 34.66% (83 cột, 1 giây)
+  L3: R² 0.3184 [0.2725; 0.3426] | MdAPE 34.31% [30.59; 38.56] | PPE10 14.4%
+  J1: R² 0.3226 [0.2753; 0.3457] | MdAPE 34.67% [30.35; 38.32] | PPE10 13.6%
+  J2: R² 0.3210 [0.2723; 0.3454] | MdAPE 34.66% [30.34; 38.32] | PPE10 13.9%
+  J1 − L3: ΔMdAPE +0.36 [-0.62; +0.67] điểm % (p 0.291) | ΔR² +0.0042 [-0.0019; +0.0095] | ΔPPE10 -0.80 [-1.57; -0.07]
+  J2 − L3: ΔMdAPE +0.35 [-0.47; +0.82] điểm % (p 0.278) | ΔR² +0.0026 [-0.0038; +0.0081] | ΔPPE10 -0.47 [-1.19; +0.22]
+  (2 giây)
+
+=== Holm trên 8 phép (p của Δ MdAPE) ===
+  S2     J1 − L3: ΔMdAPE -0.21 [-0.97; +0.72] p Holm 1 | ΔR² -0.0042 [-0.0168; +0.0066] → không đạt
+  S2     J2 − L3: ΔMdAPE -0.35 [-0.96; +0.72] p Holm 1 | ΔR² +0.0007 [-0.0155; +0.0087] → không đạt
+  S3_02  J1 − L3: ΔMdAPE +0.23 [-0.32; +0.41] p Holm 1 | ΔR² -0.0014 [-0.0046; +0.0022] → không đạt
+  S3_02  J2 − L3: ΔMdAPE +0.27 [-0.33; +0.46] p Holm 1 | ΔR² -0.0018 [-0.0051; +0.0019] → không đạt
+  S3_10  J1 − L3: ΔMdAPE +0.20 [-0.32; +0.82] p Holm 1 | ΔR² -0.0026 [-0.0106; +0.0047] → không đạt
+  S3_10  J2 − L3: ΔMdAPE +0.55 [-0.16; +1.05] p Holm 0.592 | ΔR² -0.0044 [-0.0128; +0.0029] → không đạt
+  S1     J1 − L3: ΔMdAPE +0.36 [-0.62; +0.67] p Holm 1 | ΔR² +0.0042 [-0.0019; +0.0095] → không đạt
+  S1     J2 − L3: ΔMdAPE +0.35 [-0.47; +0.82] p Holm 1 | ΔR² +0.0026 [-0.0038; +0.0081] → không đạt
+Chọn: J2 — ở S2 Δ MdAPE J1 -0.206, J2 -0.351 điểm %; cách nhau 0.145 ≥ 0,1 → chọn biến thể nhỏ hơn: J2; phần 2: False — ở cả S2 và S3 2% không biến thể nào đạt (Δ MdAPE < 0, ΔR² > 0, hai KTC không chứa 0, Holm) → KHÔNG chạy phần 2
+j1_da_nang xong: 0 kịch bản lỗi
+
+===== j2_kiem_chung hn THỬ 2026-12-06 09:49:04, pid 3948 =====
+Biến thể: ['J1', 'J2'] (ở S2 Δ MdAPE J1 -0.206, J2 -0.351 điểm %; cách nhau 0.145 ≥ 0,1 → chọn biến thể nhỏ hơn: J2)
+hn: 227,281 tin phần CV; 4,953 đơn vị; 4,576 nhóm đơn vị; 494 phường; K5 75 cột + mức giá khu vực; L0 21 cột; bộ nhớ 0.9 GB
+  kho (nhóm đơn vị): {'so_don_vi': 4953, 'don_vi_khong_toa_do': 212, 'hang_khong_toa_do': 3245, 'don_vi_thuoc_nhieu_nhom': 0, 'lech_chuan_tam_lon_nhat_m': 0.0, 'hang_thieu_xy_trong_don_vi_co_tam': 0}
+  kho (phường): {'so_don_vi': 4953, 'don_vi_khong_toa_do': 212, 'hang_khong_toa_do': 3245, 'don_vi_thuoc_nhieu_nhom': 0, 'lech_chuan_tam_lon_nhat_m': 0.0, 'hang_thieu_xy_trong_don_vi_co_tam': 0}
+Kiểm tương đương K5 Hà Nội (S2, fold 0, 4,000 hàng kiểm tra): lệch dự báo lớn nhất 1.65e+00 → LỆCH > 1e-6: chạy lại nền K5 cho mọi kịch bản (1 giây)
+
+--- hn S2 (S2, p100): cần chạy ['K5', 'J1', 'J2'] ---
+  mô tả: có giá trị 98.2% hàng học, 99.8% hàng kiểm tra; trung vị lag_kc học 0.80 km, kiểm tra 0.66 km; kho ~1737 đơn vị/fold; láng giềng lấy ít nhất 10
+  kiểm rò rỉ: 200 (đơn vị, nhóm) học mẫu → 0 láng giềng cùng nhóm loại trừ; đơn vị kiểm tra trong kho 0; vét cạn: lệch kc lớn nhất 2.7e-15 km, 0 lag khác ở mẫu không có khoảng cách bằng nhau ở biên (phải 0); mẫu có khoảng cách bằng nhau ở biên: 36, trong đó lag khác 28 (chọn đơn vị ngang khoảng cách là tùy ý)
+  hn_S2_K5_p100: R² 0.6131, MdAPE 20.77% (79 cột; 2 s; tổng 5 s; RAM trống 4.3 GB)
+  hn_S2_J1_p100: R² 0.6140, MdAPE 20.57% (81 cột; 1 s; tổng 6 s; RAM trống 4.3 GB)
+    phần dư L0 lồng: 15,000 hàng học, 1 giây → hn_S2_p100_du_L0_f0.parquet
+  hn_S2_J2_p100: R² 0.6125, MdAPE 20.56% (81 cột; 1 s; tổng 7 s; RAM trống 4.3 GB)
+
+--- hn S3_02 (S1, p002): cần chạy ['K5', 'J1', 'J2'] ---
+  mô tả: có giá trị 98.0% hàng học, 98.6% hàng kiểm tra; trung vị lag_kc học 2.52 km, kiểm tra 2.52 km; kho ~77 đơn vị/fold; láng giềng lấy ít nhất 10
+  kiểm rò rỉ: 77 (đơn vị, nhóm) học mẫu → 0 láng giềng cùng nhóm loại trừ; đơn vị kiểm tra trong kho 0; vét cạn: lệch kc lớn nhất 1.8e-15 km, 0 lag khác ở mẫu không có khoảng cách bằng nhau ở biên (phải 0); mẫu có khoảng cách bằng nhau ở biên: 4, trong đó lag khác 0 (chọn đơn vị ngang khoảng cách là tùy ý)
+  hn_S1_K5_p002: R² 0.4855, MdAPE 25.70% (79 cột; 1 s; tổng 8 s; RAM trống 4.3 GB)
+  hn_S1_J1_p002: R² 0.4991, MdAPE 25.11% (81 cột; 0 s; tổng 8 s; RAM trống 4.3 GB)
+    phần dư L0 lồng: 3,782 hàng học, 0 giây → hn_S1_p002_du_L0_f0.parquet
+  hn_S1_J2_p002: R² 0.4985, MdAPE 25.11% (81 cột; 1 s; tổng 9 s; RAM trống 4.3 GB)
+
+--- hn S1 (S1, p100): cần chạy ['K5', 'J1', 'J2'] ---
+  mô tả: có giá trị 98.6% hàng học, 98.6% hàng kiểm tra; trung vị lag_kc học 0.48 km, kiểm tra 0.48 km; kho ~1655 đơn vị/fold; láng giềng lấy ít nhất 10
+  kiểm rò rỉ: 200 (đơn vị, nhóm) học mẫu → 0 láng giềng cùng nhóm loại trừ; đơn vị kiểm tra trong kho 0; vét cạn: lệch kc lớn nhất 8.9e-16 km, 0 lag khác ở mẫu không có khoảng cách bằng nhau ở biên (phải 0); mẫu có khoảng cách bằng nhau ở biên: 25, trong đó lag khác 15 (chọn đơn vị ngang khoảng cách là tùy ý)
+  hn_S1_K5_p100: R² 0.6115, MdAPE 22.24% (79 cột; 1 s; tổng 10 s; RAM trống 4.3 GB)
+  hn_S1_J1_p100: R² 0.6040, MdAPE 22.48% (81 cột; 1 s; tổng 10 s; RAM trống 4.3 GB)
+    phần dư L0 lồng: 15,000 hàng học, 0 giây → hn_S1_p100_du_L0_f0.parquet
+  hn_S1_J2_p100: R² 0.6096, MdAPE 22.30% (81 cột; 1 s; tổng 11 s; RAM trống 4.3 GB)
+j2_kiem_chung hn xong: 0 ô lỗi (11 s)
+
+===== j2_kiem_chung hcm THỬ 2026-12-06 09:49:25, pid 32364 =====
+Biến thể: ['J1', 'J2'] (ở S2 Δ MdAPE J1 -0.206, J2 -0.351 điểm %; cách nhau 0.145 ≥ 0,1 → chọn biến thể nhỏ hơn: J2)
+hcm: 256,354 tin phần CV; 6,740 đơn vị; 6,504 nhóm đơn vị; 272 phường; K5 77 cột + mức giá khu vực; L0 21 cột; bộ nhớ 1.0 GB
+  kho (nhóm đơn vị): {'so_don_vi': 6740, 'don_vi_khong_toa_do': 19, 'hang_khong_toa_do': 137, 'don_vi_thuoc_nhieu_nhom': 0, 'lech_chuan_tam_lon_nhat_m': 0.0, 'hang_thieu_xy_trong_don_vi_co_tam': 0}
+  kho (phường): {'so_don_vi': 6740, 'don_vi_khong_toa_do': 19, 'hang_khong_toa_do': 137, 'don_vi_thuoc_nhieu_nhom': 0, 'lech_chuan_tam_lon_nhat_m': 0.0, 'hang_thieu_xy_trong_don_vi_co_tam': 0}
+
+--- hcm S2 (S2, p100): cần chạy ['K5', 'J1', 'J2'] ---
+  mô tả: có giá trị 100.0% hàng học, 99.8% hàng kiểm tra; trung vị lag_kc học 0.72 km, kiểm tra 0.66 km; kho ~2124 đơn vị/fold; láng giềng lấy ít nhất 10
+  kiểm rò rỉ: 200 (đơn vị, nhóm) học mẫu → 0 láng giềng cùng nhóm loại trừ; đơn vị kiểm tra trong kho 0; vét cạn: lệch kc lớn nhất 1.8e-15 km, 0 lag khác ở mẫu không có khoảng cách bằng nhau ở biên (phải 0); mẫu có khoảng cách bằng nhau ở biên: 26, trong đó lag khác 21 (chọn đơn vị ngang khoảng cách là tùy ý)
+  hcm_S2_K5_p100: R² 0.5390, MdAPE 21.66% (81 cột; 1 s; tổng 4 s; RAM trống 4.3 GB)
+  hcm_S2_J1_p100: R² 0.5346, MdAPE 21.99% (83 cột; 1 s; tổng 5 s; RAM trống 4.4 GB)
+    phần dư L0 lồng: 15,000 hàng học, 0 giây → hcm_S2_p100_du_L0_f0.parquet
+  hcm_S2_J2_p100: R² 0.5333, MdAPE 21.74% (83 cột; 1 s; tổng 6 s; RAM trống 4.4 GB)
+
+--- hcm S3_02 (S1, p002): cần chạy ['K5', 'J1', 'J2'] ---
+  mô tả: có giá trị 100.0% hàng học, 99.9% hàng kiểm tra; trung vị lag_kc học 2.02 km, kiểm tra 2.04 km; kho ~104 đơn vị/fold; láng giềng lấy ít nhất 10
+  kiểm rò rỉ: 104 (đơn vị, nhóm) học mẫu → 0 láng giềng cùng nhóm loại trừ; đơn vị kiểm tra trong kho 0; vét cạn: lệch kc lớn nhất 1.8e-15 km, 0 lag khác ở mẫu không có khoảng cách bằng nhau ở biên (phải 0); mẫu có khoảng cách bằng nhau ở biên: 1, trong đó lag khác 1 (chọn đơn vị ngang khoảng cách là tùy ý)
+  hcm_S1_K5_p002: R² 0.5450, MdAPE 24.32% (81 cột; 1 s; tổng 7 s; RAM trống 4.4 GB)
+  hcm_S1_J1_p002: R² 0.5429, MdAPE 24.44% (83 cột; 0 s; tổng 7 s; RAM trống 4.4 GB)
+    phần dư L0 lồng: 3,197 hàng học, 0 giây → hcm_S1_p002_du_L0_f0.parquet
+  hcm_S1_J2_p002: R² 0.5426, MdAPE 24.81% (83 cột; 0 s; tổng 8 s; RAM trống 4.4 GB)
+
+--- hcm S1 (S1, p100): cần chạy ['K5', 'J1', 'J2'] ---
+  mô tả: có giá trị 100.0% hàng học, 99.9% hàng kiểm tra; trung vị lag_kc học 0.42 km, kiểm tra 0.43 km; kho ~2158 đơn vị/fold; láng giềng lấy ít nhất 10
+  kiểm rò rỉ: 200 (đơn vị, nhóm) học mẫu → 0 láng giềng cùng nhóm loại trừ; đơn vị kiểm tra trong kho 0; vét cạn: lệch kc lớn nhất 8.9e-16 km, 0 lag khác ở mẫu không có khoảng cách bằng nhau ở biên (phải 0); mẫu có khoảng cách bằng nhau ở biên: 21, trong đó lag khác 16 (chọn đơn vị ngang khoảng cách là tùy ý)
+  hcm_S1_K5_p100: R² 0.6372, MdAPE 23.21% (81 cột; 1 s; tổng 9 s; RAM trống 4.4 GB)
+  hcm_S1_J1_p100: R² 0.6409, MdAPE 23.17% (83 cột; 1 s; tổng 10 s; RAM trống 4.4 GB)
+    phần dư L0 lồng: 15,000 hàng học, 0 giây → hcm_S1_p100_du_L0_f0.parquet
+  hcm_S1_J2_p100: R² 0.6417, MdAPE 23.02% (83 cột; 1 s; tổng 11 s; RAM trống 4.4 GB)
+j2_kiem_chung hcm xong: 0 ô lỗi (11 s)

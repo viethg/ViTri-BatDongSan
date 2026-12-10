@@ -1,0 +1,119 @@
+===== phép B2 (điểm 413) | commit 28a28f32a878032642a273406d9f3511717acffd+sua_chua_commit | NHÃN: bộ phân loại chưa đạt; tạm =====
+B1: p_MT 0.86, p_KIET 0.72, p_A 0.50 → bản chính dùng `vi_tri_r8`
+Phần CV: 43,187 tin. Lớp bản chính: MT 18,397, KHONG_RO 18,315, KIET 6,475
+
+Cổng G2 (gộp): 375 đơn vị nhận dạng, 5,607 tin KIET trong đó (cần ≥ 200 và ≥ 2.000). Mẫu con: Đất 206 đơn vị, Nhà 238 đơn vị (hợp 320).
+
+=== M1 (KIET, KHONG_RO so với MT; hiệu ứng cố định unit_cv; SE theo cụm nhom_don_vi) ===
+  Đất : 206 đơn vị nhận dạng, 8,589 tin (1,729 KIET); KIET -36.9% [-40.1; -33.6]; phần phương sai trong đơn vị do khối vị trí: 16.64%
+  Nhà : 238 đơn vị nhận dạng, 8,970 tin (3,373 KIET); KIET -37.3% [-39.5; -35.0]; phần phương sai trong đơn vị do khối vị trí: 21.97%
+  Gộp : 375 đơn vị nhận dạng, 20,385 tin (5,607 KIET); KIET -36.7% [-38.7; -34.6]; phần phương sai trong đơn vị do khối vị trí: 17.61%
+  Kiểm chéo Đất: KTC β theo cụm [-0.5126; -0.4089], bootstrap [-0.5153; -0.4112]; tỉ số độ rộng 1.00
+  Kiểm chéo Nhà: KTC β theo cụm [-0.5026; -0.4303], bootstrap [-0.5013; -0.4325]; tỉ số độ rộng 0.95
+
+=== M2 (6 nhóm hẻm theo độ rộng; gốc MT) ===
+  M2 Gộp:
+    nhóm độ rộng trước gộp: <1,7 m 12, 1,7–3 m 411, 3–4,5 m 1359, ≥4,5 m 1862 | sau gộp: ['<1,7 m + 1,7–3 m', '3–4,5 m', '≥4,5 m'] | thiếu+ô tô 993, thiếu không ô tô 970
+    R:<1,7 m + 1,7–3 m               n   423   -46.0% [ -48.4;  -43.5]
+    R:3–4,5 m                        n  1359   -40.5% [ -43.0;  -38.0]
+    R:≥4,5 m                         n  1862   -30.5% [ -32.8;  -28.0]
+    R:thiếu độ rộng, có ô tô         n   993   -37.6% [ -39.9;  -35.2]
+    R:thiếu độ rộng, không ô tô      n   970   -40.4% [ -42.8;  -37.9]
+    KHONG_RO                         n  6715   -13.2% [ -15.1;  -11.3]
+    phần phương sai trong đơn vị do khối vị trí: 18.73%
+  M2 Đất:
+    nhóm độ rộng trước gộp: <1,7 m 4, 1,7–3 m 64, 3–4,5 m 356, ≥4,5 m 800 | sau gộp: ['<1,7 m + 1,7–3 m + 3–4,5 m', '≥4,5 m'] | thiếu+ô tô 293, thiếu không ô tô 212
+    R:<1,7 m + 1,7–3 m + 3–4,5 m     n   424   -45.2% [ -48.9;  -41.2]
+    R:≥4,5 m                         n   800   -30.1% [ -33.5;  -26.4]
+    R:thiếu độ rộng, có ô tô         n   293   -39.8% [ -43.3;  -36.0]
+    R:thiếu độ rộng, không ô tô      n   212   -41.5% [ -46.7;  -35.7]
+    KHONG_RO                         n  3078   -12.5% [ -15.2;   -9.8]
+    phần phương sai trong đơn vị do khối vị trí: 18.04%
+  M2 Nhà:
+    nhóm độ rộng trước gộp: <1,7 m 7, 1,7–3 m 308, 3–4,5 m 857, ≥4,5 m 899 | sau gộp: ['<1,7 m + 1,7–3 m', '3–4,5 m', '≥4,5 m'] | thiếu+ô tô 619, thiếu không ô tô 683
+    R:<1,7 m + 1,7–3 m               n   315   -44.1% [ -46.8;  -41.1]
+    R:3–4,5 m                        n   857   -40.0% [ -42.5;  -37.3]
+    R:≥4,5 m                         n   899   -31.7% [ -34.4;  -28.9]
+    R:thiếu độ rộng, có ô tô         n   619   -37.1% [ -39.6;  -34.6]
+    R:thiếu độ rộng, không ô tô      n   683   -39.6% [ -42.2;  -36.9]
+    KHONG_RO                         n  2517   -15.4% [ -18.1;  -12.6]
+    phần phương sai trong đơn vị do khối vị trí: 22.97%
+
+=== M3 (thêm độ sâu; chỉ khi ≥ 300 tin KIET có độ sâu trong đơn vị nhận dạng gộp) ===
+  Tin KIET có độ sâu trong đơn vị nhận dạng gộp: 350
+  M3 Gộp:
+    nhóm độ rộng trước gộp: <1,7 m 12, 1,7–3 m 411, 3–4,5 m 1359, ≥4,5 m 1862 | sau gộp: ['<1,7 m + 1,7–3 m', '3–4,5 m', '≥4,5 m'] | thiếu+ô tô 993, thiếu không ô tô 970
+    nhóm độ sâu trước gộp: <50 m 194, 50–100 m 90, 100–150 m 29, 150–200 m 21, ≥200 m 16 | sau gộp: ['<50 m', '50–100 m + 100–150 m + 150–200 m + ≥200 m'] | KIET không ghi độ sâu 5257
+    gốc của độ sâu: <50 m
+    R:<1,7 m + 1,7–3 m               n   423   -45.7% [ -49.3;  -41.9]
+    R:3–4,5 m                        n  1359   -40.2% [ -44.0;  -36.1]
+    R:≥4,5 m                         n  1862   -30.0% [ -33.9;  -26.0]
+    R:thiếu độ rộng, có ô tô         n   993   -37.2% [ -41.1;  -33.1]
+    R:thiếu độ rộng, không ô tô      n   970   -40.0% [ -43.9;  -35.9]
+    KHONG_RO                         n  6715   -13.2% [ -15.1;  -11.3]
+    S:50–100 m + 100–150 m + 150–200 m + ≥200 m n   156    -1.3% [  -9.6;   +7.6]
+    S:không ghi độ sâu               n  5257    -0.6% [  -5.5;   +4.5]
+    phần phương sai trong đơn vị do khối vị trí: 18.73%
+
+=== M4 (KIET theo quận; gộp) ===
+  Cẩm Lệ          28 đơn vị nhận dạng,   265 tin KIET (không đủ: không báo)
+  Hòa Vang        21 đơn vị nhận dạng,    76 tin KIET (không đủ: không báo)
+  Hải Châu        77 đơn vị nhận dạng,   993 tin KIET (đủ điều kiện): -44.3% [-48.5; -39.7]
+  Liên Chiểu      48 đơn vị nhận dạng,   876 tin KIET (đủ điều kiện): -31.9% [-36.2; -27.3]
+  Ngũ Hành Sơn    63 đơn vị nhận dạng,  1019 tin KIET (đủ điều kiện): -36.1% [-42.1; -29.4]
+  Sơn Trà         77 đơn vị nhận dạng,  1105 tin KIET (đủ điều kiện): -36.2% [-39.6; -32.7]
+  Thanh Khê       61 đơn vị nhận dạng,  1273 tin KIET (đủ điều kiện): -39.7% [-43.7; -35.4]
+  5 quận; χ² 16.55, p = 0.0024
+
+=== Kiểm độ vững (hệ số KIET; % chênh so với MT) ===
+  R2  Đất : -32.6% [-36.2; -28.8] (bản chính -36.9%)
+  R3  Đất : -36.7% [-39.9; -33.4] (bản chính -36.9%)
+  R4  Đất : -37.3% [-41.0; -33.4] (bản chính -36.9%)
+  R5  Đất : -38.0% [-41.4; -34.5] (bản chính -36.9%)
+  R8  Đất : -35.4% [-38.7; -31.9] (bản chính -36.9%)
+  R2  Nhà : -33.3% [-35.6; -31.0] (bản chính -37.3%)
+  R3  Nhà : -37.2% [-39.4; -34.9] (bản chính -37.3%)
+  R4  Nhà : -38.8% [-41.3; -36.1] (bản chính -37.3%)
+  R5  Nhà : -40.7% [-43.0; -38.3] (bản chính -37.3%)
+  R8  Nhà : -35.1% [-37.3; -32.8] (bản chính -37.3%)
+  R1 = M1 Đất (bản chính).
+  R6  Đất : 682 cặp ở 200 đơn vị; -33.8% [-38.1; -28.9]
+  R6  Nhà : 851 cặp ở 227 đơn vị; -41.2% [-44.4; -37.6]
+  R7  Đất : × 1.724 → -54.8% [-58.7; -50.6]
+  R7  Nhà : × 1.724 → -55.3% [-58.0; -52.4]
+
+=== Tính đại diện của đơn vị nhận dạng (gộp) ===
+  (i) nhận dạng: 375 đơn vị, 20,385 tin (5,607 KIET); giá/m² trung vị đơn vị 89.4 tr; độ dài trung vị 786 m; tin/đơn vị 31; đất 49%; chỉ biết phường 10%
+      quận: Sơn Trà 25%; Ngũ Hành Sơn 25%; Liên Chiểu 15%; Hải Châu 14%; Thanh Khê 13%; Hòa Vang 4%; Cẩm Lệ 3%
+  (ii) có KIET, không nhận dạng: 499 đơn vị, 5,541 tin (868 KIET); giá/m² trung vị đơn vị 73.5 tr; độ dài trung vị 737 m; tin/đơn vị 4; đất 58%; chỉ biết phường 20%
+      quận: Ngũ Hành Sơn 27%; Sơn Trà 20%; Liên Chiểu 19%; Hải Châu 15%; Thanh Khê 7%; Cẩm Lệ 7%; Hòa Vang 5%
+  (iii) mọi đơn vị: 3,060 đơn vị, 43,187 tin (6,475 KIET); giá/m² trung vị đơn vị 80.9 tr; độ dài trung vị 628 m; tin/đơn vị 4; đất 55%; chỉ biết phường 14%
+      quận: Ngũ Hành Sơn 27%; Sơn Trà 24%; Liên Chiểu 16%; Hải Châu 12%; Cẩm Lệ 10%; Thanh Khê 8%; Hòa Vang 3%
+  Độ phủ: đơn vị nhận dạng chứa 86.6% tin KIET và 47.2% tin phần CV.
+  Tính lại trọng số theo quận: β -0.4690 [-0.5017; -0.4349] = -37.4% [-39.4; -35.3]; tin KIET ngoài phạm vi kết luận 6.6%
+      Cẩm Lệ: 28 đơn vị, 265 KIET, tỉ lệ KIET đích 4.9%, β +nan ngoài phạm vi kết luận
+      Hòa Vang: 21 đơn vị, 76 KIET, tỉ lệ KIET đích 1.7%, β +nan ngoài phạm vi kết luận
+      Hải Châu: 77 đơn vị, 993 KIET, tỉ lệ KIET đích 19.9%, β -0.5299 
+      Liên Chiểu: 48 đơn vị, 876 KIET, tỉ lệ KIET đích 15.3%, β -0.4343 
+      Ngũ Hành Sơn: 63 đơn vị, 1019 KIET, tỉ lệ KIET đích 17.2%, β -0.4345 
+      Sơn Trà: 77 đơn vị, 1105 KIET, tỉ lệ KIET đích 18.6%, β -0.4042 
+      Thanh Khê: 61 đơn vị, 1273 KIET, tỉ lệ KIET đích 22.5%, β -0.5188 
+  Tính lại trọng số theo mức giá đơn vị: β -0.4553 [-0.4850; -0.4245] = -36.6% [-38.4; -34.6]; tin KIET ngoài phạm vi kết luận 0.0%
+      cao: 150 đơn vị, 1925 KIET, tỉ lệ KIET đích 31.9%, β -0.5043 
+      thấp: 105 đơn vị, 1478 KIET, tỉ lệ KIET đích 27.2%, β -0.3768 
+      vừa: 120 đơn vị, 2204 KIET, tỉ lệ KIET đích 40.9%, β -0.4695 
+
+=== Bảng cân bằng trong đơn vị nhận dạng gộp ===
+  MT  : 8,063 tin; đất 56%; diện tích trung vị 126 m²; số tầng trung vị (nhà) 3; cờ kinh doanh 48%
+  KIET: 5,607 tin; đất 34%; diện tích trung vị 82 m²; số tầng trung vị (nhà) 2; cờ kinh doanh 16%
+
+=== Luật (NHÃN: bộ phân loại chưa đạt; tạm) ===
+  G2: ĐẠT | ≥ 200 đơn vị nhận dạng và ≥ 2.000 tin KIET (gộp) | 375 đơn vị; 5607 tin KIET
+  V1: ĐẠT | hệ số KIET của M1 âm, KTC không chứa 0, ở cả Đất và Nhà | Đất -36.9% [-40.1; -33.6]; Nhà -37.3% [-39.5; -35.0]
+  V2: ĐẠT | hẻm hẹp nhất khác nhóm ≥ 4,5 m (KTC hiệu không chứa 0) | <1,7 m + 1,7–3 m − ≥4,5 m: β -0.2535 [-0.2980; -0.2090] (= -22.4% [-25.8; -18.9])
+  V3: ĐẠT | Wald (vững theo cụm): mức chênh như nhau ở các quận đủ điều kiện, p < 0,05 | 5 quận; χ² 16.55, p = 0.0024
+  V4: KHÔNG ĐẠT | M3 chạy được; nhóm sâu nhất khác nhóm gần nhất (KTC không chứa 0) | 50–100 m + 100–150 m + 150–200 m + ≥200 m: -1.3% [-9.6; +7.6]
+  V5: ĐẠT | R1, R4, R6, R8 cùng dấu với bản chính, lệch ≤ ½ độ lớn (Đất và Nhà) | R1 Đất β -0.461 đạt; R4 Đất β -0.467 đạt; R6 Đất β -0.412 đạt; R8 Đất β -0.437 đạt; R4 Nhà β -0.490 đạt; R6 Nhà β -0.530 đạt; R8 Nhà β -0.432 đạt
+  V6: ĐẠT | hai ước tính lại trọng số cùng dấu với KIET của M1 gộp, lệch ≤ ½ độ lớn | M1 gộp β -0.4572; theo quận -0.4690; theo mức giá đơn vị -0.4553
+
+Xong. Hình: figures/fig_w6_abc_b_vi_mo.png

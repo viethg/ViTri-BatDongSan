@@ -1,0 +1,13 @@
+﻿bien,tinh,so_tin,ty_le_co_thong_tin,phan_bo,so_du_an_ge2_muc,so_du_an
+noi_that,Hà Nội,40314,0.5776,"khong_ro: 17,029 (42.2%); day_du: 16,972 (42.1%); co_ban: 3,423 (8.5%); cao_cap: 2,721 (6.7%); tho: 169 (0.4%)",307.0,369
+noi_that,Hồ Chí Minh,31787,0.4127,"khong_ro: 18,667 (58.7%); day_du: 7,367 (23.2%); co_ban: 3,292 (10.4%); cao_cap: 2,114 (6.7%); tho: 347 (1.1%)",258.0,340
+so_hong,Hà Nội,40314,0.4496,"khong_ro: 22,189 (55.0%); co_so: 17,090 (42.4%); hdmb: 867 (2.2%); cho_so: 168 (0.4%)",111.0,369
+so_hong,Hồ Chí Minh,31787,0.3668,"khong_ro: 20,128 (63.3%); co_so: 10,460 (32.9%); hdmb: 869 (2.7%); cho_so: 330 (1.0%)",115.0,340
+nguoi_dang,Hà Nội,40314,0.4345,"khong_ro: 22,798 (56.6%); ban_lai: 14,636 (36.3%); chu_dau_tu: 2,880 (7.1%)",179.0,369
+nguoi_dang,Hồ Chí Minh,31787,0.3544,"khong_ro: 20,523 (64.6%); ban_lai: 7,273 (22.9%); chu_dau_tu: 3,991 (12.6%)",162.0,340
+uu_dai,Hà Nội,40314,,"khong: 37,635 (93.4%); co: 2,679 (6.6%)",237.0,369
+uu_dai,Hồ Chí Minh,31787,,"khong: 28,042 (88.2%); co: 3,745 (11.8%)",217.0,340
+tinh_trang,Hà Nội,40314,0.141,"khong_ro: 34,628 (85.9%); da_ban_giao: 5,108 (12.7%); dang_xay: 578 (1.4%)",87.0,369
+tinh_trang,Hồ Chí Minh,31787,0.1603,"khong_ro: 26,690 (84.0%); da_ban_giao: 4,779 (15.0%); dang_xay: 318 (1.0%)",38.0,340
+chiet_khau_pct,Hà Nội,40314,0.0228,trung vị 11.5%,,369
+chiet_khau_pct,Hồ Chí Minh,31787,0.0394,trung vị 12.5%,,340

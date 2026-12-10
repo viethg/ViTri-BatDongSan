@@ -1,0 +1,5 @@
+
+===== 2026-12-05 22:21 | V8_s44 (fold_don_vi_s44, mức học 100%) | thử=True | pid 26128 =====
+v8: R² 0.2601 | MdAPE 40.86% (2 giây)
+v8nn: R² 0.2598 | MdAPE 40.96% (2 giây)
+Xong V8_s44 (0.1 phút)

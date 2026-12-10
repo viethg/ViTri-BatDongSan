@@ -1,0 +1,70 @@
+=== B2. Cặp diện tích – mặt tiền: Pearson r và 1/(1−r²) (VIF của cặp hai biến) ===
+      nguon_mat_tien nhom                                cap     n     r  vif_cap
+             cột gốc  Nhà         ln diện tích – ln mặt tiền 16194 0.637    1.683
+             cột gốc  Nhà ln diện tích – mặt tiền/√diện tích 16194 0.003    1.000
+             cột gốc  Đất         ln diện tích – ln mặt tiền 22317 0.849    3.575
+             cột gốc  Đất ln diện tích – mặt tiền/√diện tích 22317 0.178    1.033
+hợp nhất gốc + regex  Nhà         ln diện tích – ln mặt tiền 18484 0.669    1.808
+hợp nhất gốc + regex  Nhà ln diện tích – mặt tiền/√diện tích 18484 0.012    1.000
+hợp nhất gốc + regex  Đất         ln diện tích – ln mặt tiền 24949 0.847    3.541
+hợp nhất gốc + regex  Đất ln diện tích – mặt tiền/√diện tích 24949 0.309    1.106
+
+=== B3. VIF bộ đặc trưng số của mô hình nền (giá trị hợp nhất: cột gốc trước, regex bổ sung; chỉ tin đủ mọi cột) ===
+nhom                                                                                 bo     n  n_nhom  ln diện tích  mặt tiền/√diện tích  ln độ rộng đường  số tầng  phòng ngủ  phòng tắm
+ Nhà ln diện tích, mặt tiền/√diện tích, ln độ rộng đường, số tầng, phòng ngủ, phòng tắm  7990   22514          1.31                 1.00              1.21     1.71       6.20       6.97
+ Đất ln diện tích, mặt tiền/√diện tích, ln độ rộng đường, số tầng, phòng ngủ, phòng tắm    74   28023          1.69                 1.19              1.47     1.16       3.92       3.75
+ Đất                                ln diện tích, mặt tiền/√diện tích, ln độ rộng đường 19556   28023          1.25                 1.11              1.14      NaN        NaN        NaN
+  nguồn frontage_width: {'Nhà': {'goc': 16186, 'thieu': 4030, 'regex': 2298}, 'Đất': {'goc': 22308, 'thieu': 3074, 'regex': 2641}}
+  nguồn road_width: {'Nhà': {'thieu': 9696, 'regex': 8657, 'goc': 4161}, 'Đất': {'goc': 10611, 'regex': 10358, 'thieu': 7054}}
+  nguồn floor_count: {'Nhà': {'regex': 12229, 'goc': 7207, 'thieu': 3078}, 'Đất': {'thieu': 26096, 'regex': 1881, 'goc': 46}}
+  nguồn bedroom_count: {'Nhà': {'goc': 14945, 'thieu': 5741, 'regex': 1828}, 'Đất': {'thieu': 27822, 'regex': 168, 'goc': 33}}
+  nguồn bathroom_count: {'Nhà': {'goc': 14109, 'thieu': 7318, 'regex': 1087}, 'Đất': {'thieu': 27892, 'regex': 99, 'goc': 32}}
+
+=== B4. Độ rộng đường theo nhóm (giá trị hợp nhất) ===
+nhom  do_rong_duong    n  pct  gia_m2_trung_vi
+ Nhà          < 3 m  573  2.5             68.3
+ Nhà      3 – < 5 m 1804  8.0             74.8
+ Nhà    5 – < 7,5 m 4808 21.4             92.4
+ Nhà 7,5 – < 10,5 m 3041 13.5            102.0
+ Nhà       ≥ 10,5 m 2592 11.5            124.5
+ Nhà          Thiếu 9696 43.1            111.7
+ Đất          < 3 m  134  0.5             44.9
+ Đất      3 – < 5 m  852  3.0             45.7
+ Đất    5 – < 7,5 m 6857 24.5             60.2
+ Đất 7,5 – < 10,5 m 7430 26.5             66.5
+ Đất       ≥ 10,5 m 5696 20.3             89.8
+ Đất          Thiếu 7054 25.2             82.0
+
+=== A. Pearson vs Spearman (cột gốc; ≤ 0 coi là thiếu trước khi lấy log) ===
+  Số tin có giá trị ≤ 0 (hình cũ: log = −∞, Spearman vẫn xếp hạng): {'frontage_width': 0, 'road_width': 0, 'floor_count': 0, 'bedroom_count': 0, 'bathroom_count': 0}
+nhom                               cap     n  pearson  spearman  chenh  pearson_cat_1_99  lech_a  lech_c
+ Nhà      ln(diện tích) – ln(mặt tiền) 16194    0.637     0.597 -0.040             0.658    1.04    4.35
+ Nhà ln(diện tích) – ln(độ rộng đường)  4180    0.427     0.561  0.133             0.476    1.06    1.50
+ Nhà           ln(diện tích) – số tầng  7212    0.106     0.141  0.035             0.109    1.11   10.86
+ Nhà      ln(diện tích) – số phòng ngủ 14956    0.246     0.277  0.031             0.221    1.23    6.26
+ Nhà      ln(diện tích) – số phòng tắm 14122    0.257     0.250 -0.007             0.230    1.21    5.90
+ Nhà        ln(diện tích) – ln(giá/m²) 22514    0.040     0.050  0.010             0.045    1.11    0.15
+ Nhà  ln(mặt tiền) – ln(độ rộng đường)  3738    0.315     0.360  0.045             0.317    1.52    1.29
+ Nhà            ln(mặt tiền) – số tầng  5649    0.113     0.098 -0.016             0.067    1.62    2.03
+ Nhà       ln(mặt tiền) – số phòng ngủ 11961    0.172     0.172 -0.000             0.174    6.02    6.02
+ Nhà       ln(mặt tiền) – số phòng tắm 11469    0.186     0.177 -0.009             0.190    6.18    5.58
+ Nhà         ln(mặt tiền) – ln(giá/m²) 16194    0.119     0.094 -0.025             0.097    4.35    0.15
+ Nhà       ln(độ rộng đường) – số tầng  3674    0.237     0.281  0.044             0.238    1.57    1.00
+ Nhà  ln(độ rộng đường) – số phòng ngủ  3727    0.134     0.294  0.160             0.177    1.67    3.93
+ Nhà  ln(độ rộng đường) – số phòng tắm  3588    0.162     0.329  0.167             0.204    1.67    3.81
+ Nhà    ln(độ rộng đường) – ln(giá/m²)  4180    0.311     0.380  0.069             0.312    1.50    0.14
+ Nhà            số tầng – số phòng ngủ  6081    0.557     0.635  0.079             0.577    1.59    5.00
+ Nhà            số tầng – số phòng tắm  5753    0.590     0.711  0.120             0.629    1.64    4.81
+ Nhà              số tầng – ln(giá/m²)  7212    0.471     0.500  0.029             0.503   10.86    0.24
+ Nhà       số phòng ngủ – số phòng tắm 13889    0.940     0.785 -0.155             0.872    6.50    5.91
+ Nhà         số phòng ngủ – ln(giá/m²) 14956    0.182     0.266  0.084             0.245    6.26    0.13
+ Nhà         số phòng tắm – ln(giá/m²) 14122    0.227     0.330  0.103             0.299    5.90    0.13
+ Đất      ln(diện tích) – ln(mặt tiền) 22317    0.849     0.800 -0.048             0.833    1.83    1.49
+ Đất ln(diện tích) – ln(độ rộng đường) 10628    0.369     0.349 -0.019             0.331    1.92    1.48
+ Đất        ln(diện tích) – ln(giá/m²) 28023    0.131     0.177  0.046             0.191    1.91   -0.31
+ Đất  ln(mặt tiền) – ln(độ rộng đường)  9835    0.302     0.261 -0.041             0.265    1.49    1.49
+ Đất         ln(mặt tiền) – ln(giá/m²) 22317    0.222     0.257  0.036             0.255    1.49   -0.34
+ Đất    ln(độ rộng đường) – ln(giá/m²) 10628    0.271     0.311  0.040             0.277    1.48   -0.42
+
+Cặp chênh > 0,10: 6
+Đã lưu figures/fig_pearson_spearman_gap.png

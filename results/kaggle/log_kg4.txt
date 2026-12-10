@@ -1,0 +1,5 @@
+2026-11-29 17:02 | PBF md5 71d560aa2fc71e87908af6272b571be6
+Đọc PBF xong (469 s); RSS lớn nhất ~ 0.98 GB
+  data/external/osm_kaggle/pbf_poi.json: 28,482 phần tử, 6.3 MB, md5 cb4e78b2cb8a2f0a8a16ef7f106c1a4f
+  data/external/osm_kaggle/pbf_nuoc.json: 5,813 phần tử, 11.4 MB, md5 ecb4a4675c0f8ea6d5372cfa1a92fadf
+File chỉ mục tạm cache/kaggle/nodes_31020.idx (cache/, ngoài git) xóa tay sau khi tiến trình thoát

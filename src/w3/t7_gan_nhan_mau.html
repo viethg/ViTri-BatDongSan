@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gán nhãn đặc trưng tin</title>
+<style>
+:root { --bg:#ffffff; --fg:#1d232b; --mu:#5b6573; --bd:#d5dbe3; --pn:#f5f7fa; --ac:#1f4fbf; --so:#fff1b8; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.5 system-ui, "Segoe UI", Arial, sans-serif; }
+header { padding:10px 16px; border-bottom:1px solid var(--bd); display:flex; gap:14px; align-items:center; flex-wrap:wrap; }
+header h1 { font-size:16px; margin:0; }
+#tien_do { color:var(--mu); }
+main { display:flex; gap:20px; padding:12px 16px; flex-wrap:wrap; }
+#van_ban { flex:1 1 520px; min-width:300px; }
+#nhap { flex:0 1 380px; min-width:300px; }
+.loai { display:inline-block; padding:2px 8px; border-radius:10px; background:#e8efff; color:var(--ac); font-size:13px; margin-bottom:6px; }
+.tieu_de { font-size:18px; font-weight:600; margin:0 0 8px; }
+.mo_ta { white-space:pre-wrap; background:var(--pn); border:1px solid var(--bd); border-radius:6px; padding:10px 12px; max-height:70vh; overflow:auto; }
+mark { background:var(--so); padding:0 1px; border-radius:2px; }
+.o { display:grid; grid-template-columns:150px 1fr 34px; gap:6px; align-items:center; margin-bottom:8px; }
+.o label { font-weight:600; font-size:14px; }
+.o input[type=text] { font:inherit; padding:6px 8px; border:1px solid var(--bd); border-radius:6px; width:100%; }
+.o input[type=text]:focus { outline:2px solid var(--ac); }
+.hoi { font:inherit; padding:4px 0; border:1px solid var(--bd); border-radius:6px; background:#fff; cursor:pointer; }
+.hoi.bat { background:#ffe2e2; border-color:#d33; color:#a00; font-weight:700; }
+.lung { grid-column:2 / 4; font-size:14px; }
+.huong_dan { font-size:13px; color:var(--mu); background:var(--pn); border:1px solid var(--bd); border-radius:6px; padding:8px 10px; margin-top:10px; }
+.huong_dan li { margin-bottom:2px; }
+button { font:inherit; padding:7px 10px; border:1px solid var(--bd); border-radius:6px; background:#fff; cursor:pointer; }
+button:focus-visible { outline:3px solid var(--ac); }
+.nut { display:flex; gap:6px; flex-wrap:wrap; margin-top:8px; }
+.loi { color:#a00; font-size:13px; min-height:18px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Gán nhãn đặc trưng tin (T7)</h1>
+  <span id="tien_do"></span>
+  <label><input type="checkbox" id="to_so" checked> Tô nền con số</label>
+  <button id="tai">Tải t7_nhan.csv</button>
+  <small style="color:var(--mu)">Tab chuyển ô · Enter lưu và sang tin kế · Alt+← / Alt+→ chuyển tin · tự lưu trong trình duyệt này</small>
+</header>
+<main>
+  <div id="van_ban">
+    <span class="loai" id="loai"></span>
+    <p class="tieu_de" id="tieu_de"></p>
+    <div class="mo_ta" id="mo_ta"></div>
+  </div>
+  <div id="nhap">
+    <div id="o_nhap"></div>
+    <div class="loi" id="loi"></div>
+    <div class="nut">
+      <button id="truoc">← Tin trước</button>
+      <button id="luu">Lưu và sang tin kế (Enter)</button>
+      <button id="chua">Đến tin chưa gán</button>
+    </div>
+    <div class="huong_dan">
+      <b>Quy ước</b> (ghi theo đúng điều tin viết; để trống nếu tin không ghi; bấm <b>?</b> nếu tin ghi mâu thuẫn hoặc không rõ):
+      <ul>
+        <li><b>Mặt tiền (m):</b> bề ngang lô. Lô nở hậu lấy bề ngang phía trước. Dạng "5x20" lấy số đầu. Nhận "5,5" hoặc "5.5".</li>
+        <li><b>Độ rộng đường (m):</b> đường hoặc kiệt ngay trước lô; không lấy đường lớn ở xa ("kiệt 3m thông đường 7m5" ghi 3).</li>
+        <li><b>Số tầng không kể lửng:</b> số nguyên, số tầng hiện có, không lấy số tầng "được phép xây". "1 trệt 2 lầu" = 3; nhà cấp 4 = 1; "1 trệt 1 lửng 2 lầu" = 3 và đánh dấu "có lửng".</li>
+        <li><b>Phòng vệ sinh:</b> gồm WC, toilet, phòng tắm.</li>
+      </ul>
+    </div>
+  </div>
+</main>
+<script>
+const DATA = /*DATA*/[];
+const KEY = "t7_nhan_v1";
+const O_NHA = [["mat_tien", "Mặt tiền (m)", "met"], ["duong", "Độ rộng đường (m)", "met"], ["tang", "Số tầng không kể lửng", "nguyen"],
+               ["phong_ngu", "Phòng ngủ", "nguyen"], ["ve_sinh", "Phòng vệ sinh", "nguyen"]];
+const O_DAT = O_NHA.slice(0, 2);
+let st = {};
+try { st = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { st = {}; }
+function luu_bo_nho() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }
+let i = 0;
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const o_cua = d => d.nhom === "nha" ? O_NHA : O_DAT;
+
+function to_so(s) { return $("to_so").checked ? esc(s).replace(/\d+(?:[.,]\d+)?/g, m => `<mark>${m}</mark>`) : esc(s); }
+function ve() {
+  const d = DATA[i], cur = st[d.ma] || {};
+  $("loai").textContent = d.loai + (d.nhom === "nha" ? " (nhóm nhà: 5 trường)" : " (đất: 2 trường)");
+  $("tieu_de").innerHTML = to_so(d.tieu_de);
+  $("mo_ta").innerHTML = to_so(d.mo_ta);
+  $("o_nhap").innerHTML = o_cua(d).map(([k, t]) =>
+    `<div class="o"><label for="o_${k}">${t}</label><input type="text" id="o_${k}" inputmode="decimal" autocomplete="off" value="${esc(cur[k] ?? "")}">` +
+    `<button class="hoi ${cur[k + "_hoi"] ? "bat" : ""}" data-k="${k}" tabindex="-1" title="Tin ghi mâu thuẫn hoặc không rõ">?</button>` +
+    (k === "tang" ? `<label class="lung"><input type="checkbox" id="o_co_lung" ${cur.co_lung ? "checked" : ""}> có lửng (gác lửng, tầng lửng)</label>` : "") + `</div>`).join("");
+  document.querySelectorAll(".hoi").forEach(b => b.onclick = () => { b.classList.toggle("bat"); ghi(false); });
+  document.querySelectorAll("#o_nhap input").forEach(x => x.addEventListener("input", () => ghi(false)));
+  $("loi").textContent = "";
+  const xong = DATA.filter(x => st[x.ma] && st[x.ma].da_luu).length;
+  $("tien_do").textContent = `Tin ${i + 1}/${DATA.length} (${d.ma}) · đã lưu ${xong}/${DATA.length}`;
+  const f = document.querySelector("#o_nhap input[type=text]"); if (f) f.focus();
+}
+function doc_so(v, kieu) {
+  v = v.trim().replace(",", ".");
+  if (v === "") return { ok: true, v: "" };
+  if (kieu === "met" ? !/^\d+(\.\d+)?$/.test(v) : !/^\d+$/.test(v)) return { ok: false };
+  return { ok: true, v };
+}
+function ghi(da_luu) {
+  const d = DATA[i], s = { ...(st[d.ma] || {}) };
+  let loi = [];
+  for (const [k, t, kieu] of o_cua(d)) {
+    const r = doc_so($("o_" + k).value, kieu);
+    if (!r.ok) loi.push(`${t}: ${kieu === "met" ? "nhập số (ví dụ 5,5)" : "nhập số nguyên"}`);
+    s[k] = $("o_" + k).value.trim();
+    s[k + "_hoi"] = document.querySelector(`.hoi[data-k="${k}"]`).classList.contains("bat");
+  }
+  if (d.nhom === "nha") s.co_lung = $("o_co_lung").checked;
+  if (da_luu) { if (loi.length) { $("loi").textContent = loi.join("; "); return false; } s.da_luu = true; s.thoi_diem = new Date().toISOString(); }
+  st[d.ma] = s; luu_bo_nho(); return true;
+}
+$("luu").onclick = () => { if (ghi(true)) { if (i < DATA.length - 1) i++; ve(); } };
+$("truoc").onclick = () => { ghi(false); if (i > 0) { i--; ve(); } };
+$("chua").onclick = () => { ghi(false); const k = DATA.findIndex(x => !(st[x.ma] && st[x.ma].da_luu)); if (k >= 0) { i = k; ve(); } };
+$("to_so").onchange = () => { const d = DATA[i]; $("tieu_de").innerHTML = to_so(d.tieu_de); $("mo_ta").innerHTML = to_so(d.mo_ta); };
+document.addEventListener("keydown", e => {
+  if (e.key === "Enter") { e.preventDefault(); $("luu").click(); }
+  else if (e.altKey && e.key === "ArrowLeft") { e.preventDefault(); $("truoc").click(); }
+  else if (e.altKey && e.key === "ArrowRight") { e.preventDefault(); ghi(false); if (i < DATA.length - 1) { i++; ve(); } }
+});
+$("tai").onclick = () => {
+  const q = x => '"' + String(x ?? "").replace(/"/g, '""') + '"';
+  const cot = ["ma_the", "id", "nhom", "mat_tien", "mat_tien_hoi", "duong", "duong_hoi", "tang", "tang_hoi", "co_lung",
+               "phong_ngu", "phong_ngu_hoi", "ve_sinh", "ve_sinh_hoi", "da_luu", "thoi_diem"];
+  const rows = [cot.join(",")].concat(DATA.map(d => { const s = st[d.ma] || {};
+    return [d.ma, d.id, d.nhom, s.mat_tien, s.mat_tien_hoi, s.duong, s.duong_hoi, s.tang, s.tang_hoi, s.co_lung,
+            s.phong_ngu, s.phong_ngu_hoi, s.ve_sinh, s.ve_sinh_hoi, s.da_luu, s.thoi_diem].map(q).join(","); }));
+  const blob = new Blob(["﻿" + rows.join("\n")], { type: "text/csv;charset=utf-8" });
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "t7_nhan.csv"; a.click();
+};
+ve();
+</script>
+</body>
+</html>

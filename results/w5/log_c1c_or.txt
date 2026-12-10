@@ -1,0 +1,43 @@
+[2026-12-04 21:26:58] ===== w5 Bước 1c — OpenRouter trả phí deepseek/deepseek-v4.1-flash-1017 @ sail-research/fp4 (--thu) =====
+[2026-12-04 21:27:08]     thử lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 9.05, 'token_vao': 9119, 'token_ra': 889, 'chi_phi_usd': 0.00036018, 'finish': 'stop', 'nha_cung_cap': 'Sail Research'}
+[2026-12-04 21:27:17]     thử lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 9.62, 'token_vao': 9184, 'token_ra': 868, 'chi_phi_usd': 0.000318368, 'finish': 'stop', 'nha_cung_cap': 'Sail Research'}
+[2026-12-04 21:27:26]     thử lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 9.02, 'token_vao': 12462, 'token_ra': 973, 'chi_phi_usd': 0.000404928, 'finish': 'stop', 'nha_cung_cap': 'Sail Research'}
+[2026-12-04 21:27:33]     thử lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 6.24, 'token_vao': 9447, 'token_ra': 1043, 'chi_phi_usd': 0.000358628, 'finish': 'stop', 'nha_cung_cap': 'Sail Research'}
+[2026-12-04 21:27:38]     thử lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 5.71, 'token_vao': 9617, 'token_ra': 990, 'chi_phi_usd': 0.000351428, 'finish': 'stop', 'nha_cung_cap': 'Sail Research'}
+[2026-12-04 21:27:45]     thử lượt: {'trang_thai': 'ok', 'http': 200, 'so_tin': 25, 'khop': 25, 'json_doc_duoc': True, 'giay': 6.47, 'token_vao': 10292, 'token_ra': 987, 'chi_phi_usd': 0.000364328, 'finish': 'stop', 'nha_cung_cap': 'Sail Research'}
+[2026-12-04 21:27:45]   Nhà cung cấp trả lời: ['Sail Research']; chi phí cộng dồn 0.00216 USD
+[2026-12-04 21:27:45]   cột            | 150 tin: P (n gán) R | ngẫu nhiên: P (n)
+[2026-12-04 21:27:45]   tang_so        | 1.0 (13) 0.867 | 1.0 (2)
+[2026-12-04 21:27:45]   tang_nhom      | 0.964 (28) 0.844 | 0.857 (7)
+[2026-12-04 21:27:45]   can_goc        | 1.0 (28) 0.966 | 1.0 (6)
+[2026-12-04 21:27:45]   view_dep       | 0.958 (24) 0.92 | 0.75 (4)
+[2026-12-04 21:27:45]   nhieu_can      | 0.81 (21) 0.773 | 1.0 (4)
+[2026-12-04 21:27:45]   view           | 0.902 (41) 0.822 | 0.714 (7)
+[2026-12-04 21:27:45]   nguoi_dang     | 0.947 (75) 0.732 | 0.957 (23)
+[2026-12-04 21:27:45]   so_hong        | 0.967 (60) 0.866 | 1.0 (20)
+[2026-12-04 21:27:45]   noi_that       | 0.857 (77) 0.846 | 0.889 (36)
+[2026-12-04 21:27:45]   uu_dai         | 0.912 (34) 0.838 | 0.857 (7)
+[2026-12-04 21:27:45]   tinh_trang     | 1.0 (24) 0.407 | 1.0 (3)
+[2026-12-04 21:27:45]   loai_hinh      | 1.0 (9) 0.9 | nan (0)
+[2026-12-04 21:27:45]   chiet_khau_pct | 0.952 (21) 0.952 | 1.0 (2)
+[2026-12-04 21:27:45]   Điều kiện điểm 433 (precision 150 tin ≥ 0,9): {'tang_so': True, 'tang_nhom': True, 'can_goc': True, 'view_dep': True} → ĐẠT, được chạy
+[2026-12-04 21:27:56] ===== w5 Bước 1c — OpenRouter trả phí deepseek/deepseek-v4.1-flash-1017 @ sail-research/fp4 (--chay) =====
+[2026-12-04 21:28:07]   Tin có từ khóa cột đợt 1: 56,060 ({'kham_pha': 30106, 'kiem_chung': 25954}); nhà cung cấp ghim sail-research/fp4, allow_fallbacks = false; 4 luồng; chi phí đã dùng 0.00216 / 1.0 USD
+[2026-12-04 21:28:19]   === PHA 1 (khám phá còn lại): 13,906 tin phần kham_pha ===
+[2026-12-04 21:38:19]   TIẾN ĐỘ PHA 1 (khám phá còn lại): lượt ok 272, tin khớp 6,800/13,906; lượt lỗi 0; chi phí cộng dồn 0.0939 USD; nhà cung cấp {'Sail Research': 285}
+[2026-12-04 21:43:39]     [lỗi] luồng 0: HTTP 429: openrouter/deepseek/deepseek-v4.1-flash-1017 lần 1; {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"deepseek/deepseek-v4.1-flash-1017 is temporarily rate-limited upstream. Please retry shortly, or add your own provider key t
+[2026-12-04 21:48:19]   TIẾN ĐỘ PHA 1 (khám phá còn lại): lượt ok 552, tin khớp 13,729/13,906; lượt lỗi 0; chi phí cộng dồn 0.1842 USD; nhà cung cấp {'Sail Research': 559}
+[2026-12-04 21:48:55]   PHA 1 (khám phá còn lại) kết thúc (1236 s): ['xong', 'xong', 'xong', 'xong']; lượt ok 560, lỗi 0; tin khớp 13,906/13,906; token vào 4,801,495, ra 553,290; chi phí cộng dồn 0.1863 USD; nhà cung cấp {'Sail Research': 566}
+[2026-12-04 21:48:56]   Gộp: 40,856 lượt đọc → 40,856 tin; theo phần × mô hình {('kham_pha', 'baidu/ernie-5.5-flash-preview:free'): 15700, ('kham_pha', 'deepseek-flash'): 500, ('kham_pha', 'deepseek/deepseek-v4.1-flash-1017'): 13906, ('kiem_chung', 'deepseek-flash'): 10750}; data/processed/w5/dac_diem_llm.parquet md5 690cb17f54ab33f1759fcb38b1b6b106; bảng mọi lượt đọc data/processed/w5/dac_diem_llm_tat_ca.parquet
+[2026-12-04 21:48:56]   Chụp bản kham_pha cho 1c: data/processed/w5/dac_diem_llm_kham_pha_or.parquet md5 8a198da0d236c15fa7f5f8f413fe60be (30,106 tin)
+[2026-12-04 21:48:56]   XONG PHA 1 (xong)
+[2026-12-04 21:49:07]   === PHA 2 (kiểm chứng còn lại): 15,204 tin phần kiem_chung ===
+[2026-12-04 21:59:07]   TIẾN ĐỘ PHA 2 (kiểm chứng còn lại): lượt ok 360, tin khớp 9,000/15,204; lượt lỗi 0; chi phí cộng dồn 0.3059 USD; nhà cung cấp {'Sail Research': 930}
+[2026-12-04 22:06:16]   PHA 2 (kiểm chứng còn lại) kết thúc (1029 s): ['xong', 'xong', 'xong', 'xong']; lượt ok 612, lỗi 0; tin khớp 15,204/15,204; token vào 5,236,837, ra 606,985; chi phí cộng dồn 0.3885 USD; nhà cung cấp {'Sail Research': 1178}
+[2026-12-04 22:06:21]   Gộp: 56,060 lượt đọc → 56,060 tin; theo phần × mô hình {('kham_pha', 'baidu/ernie-5.5-flash-preview:free'): 15700, ('kham_pha', 'deepseek-flash'): 500, ('kham_pha', 'deepseek/deepseek-v4.1-flash-1017'): 13906, ('kiem_chung', 'deepseek-flash'): 10750, ('kiem_chung', 'deepseek/deepseek-v4.1-flash-1017'): 15204}; data/processed/w5/dac_diem_llm.parquet md5 f342ed9f1e76e03e1cb98e3132950ebe; bảng mọi lượt đọc data/processed/w5/dac_diem_llm_tat_ca.parquet
+[2026-12-04 22:06:21]   XONG PHA 2 (xong)
+[2026-12-04 22:06:46]   === PHA 3 (đọc lại tin ernie): 15,700 tin phần kham_pha ===
+[2026-12-04 22:16:46]   TIẾN ĐỘ PHA 3 (đọc lại tin ernie): lượt ok 348, tin khớp 8,700/15,700; lượt lỗi 0; chi phí cộng dồn 0.5010 USD; nhà cung cấp {'Sail Research': 1530}
+[2026-12-04 22:24:55]   PHA 3 (đọc lại tin ernie) kết thúc (1089 s): ['xong', 'xong', 'xong', 'xong']; lượt ok 628, lỗi 0; tin khớp 15,700/15,700; token vào 4,974,166, ra 634,972; chi phí cộng dồn 0.5906 USD; nhà cung cấp {'Sail Research': 1806}
+[2026-12-04 22:24:57]   Gộp: 71,760 lượt đọc → 56,060 tin; theo phần × mô hình {('kham_pha', 'deepseek-flash'): 500, ('kham_pha', 'deepseek/deepseek-v4.1-flash-1017'): 29606, ('kiem_chung', 'deepseek-flash'): 10750, ('kiem_chung', 'deepseek/deepseek-v4.1-flash-1017'): 15204}; data/processed/w5/dac_diem_llm.parquet md5 9a64da315ab65bfc5232b988d1b2f29c; bảng mọi lượt đọc data/processed/w5/dac_diem_llm_tat_ca.parquet
+[2026-12-04 22:24:57]   XONG PHA 3 (xong)

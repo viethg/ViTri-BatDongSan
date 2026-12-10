@@ -1,0 +1,41 @@
+﻿id,nguyen_nhan,muc_chac,ghi_chu
+r1358,lỗi nhập giá/diện tích,chắc,mô tả ghi giá 230 tr/m²; cột giá ghi 230 triệu (đơn giá điền vào ô tổng giá)
+r165214,lỗi nhập giá/diện tích,chắc,tiêu đề 320 tr/m²; cột giá ghi 320 triệu (đơn giá điền vào ô tổng giá)
+r38528,lỗi nhập giá/diện tích,chắc,tiêu đề 129 tr/m²; cột giá ghi 129 triệu (đơn giá điền vào ô tổng giá)
+r58784,lỗi nhập giá/diện tích,chắc,"mô tả ""Giá bán 2x tỷ""; cột giá 180 triệu; diện tích mô tả 212,7 m² khác cột 180 m²"
+r4463,lỗi nhập giá/diện tích,chắc,mô tả 190 tr/m²; cột giá ghi 190 triệu (đơn giá điền vào ô tổng giá)
+r17670,lỗi nhập giá/diện tích,chắc,tiêu đề 53 triệu/m²; cột giá ghi 53 triệu (đơn giá điền vào ô tổng giá)
+r12923,lỗi nhập giá/diện tích,nghi,"cột giá 156 triệu cho tòa 5 tầng 7 phòng studio gần biển; mô tả không ghi giá (""ib""); nhiều khả năng đơn giá 156 tr/m²"
+r14083,lỗi nhập giá/diện tích,chắc,"mô tả 11,5 tỷ; cột giá 115 triệu"
+r70114,dự án,chắc,căn hộ dự án Spana Tower (KĐT Hòa Xuân) gắn loại Biệt thự; giá 74 triệu là vốn ban đầu/đặt cọc
+r181644,thiếu đặc trưng,chắc,đất cây lâu năm làm kho xưởng 6.000 m²; giá thật thấp; mô hình không có biến loại đất (thổ cư/nông nghiệp)
+r167033,thiếu đặc trưng,chắc,đất 5.000 m² làm kho bãi; giá thật thấp; mô tả ghi phường Hải Vân; không có biến loại đất
+r5529,thiếu đặc trưng,chắc,đất trồng cây lâu năm 386 m² ven ĐT 602; giá thấp là thật; không có biến loại đất
+r1304,lỗi nhập giá/diện tích,nghi,khách sạn 15 tầng 127 phòng trên 1.150 m² đất mà giá 25 tỷ; tiêu đề lại ghi diện tích 99 m²; số liệu mâu thuẫn
+r124893,không rõ,,"1.749,5 m² ở Hòa Quý giá 5,2 tỷ (3 tr/m²); mô tả dạng văn bản mẫu; không xác định được loại đất hay lỗi giá"
+r74860,lỗi nhập giá/diện tích,chắc,"nhà kiệt 81 m² giá 100,01 tỷ; rõ ràng thừa chữ số"
+r103868,lỗi nhập giá/diện tích,chắc,"mô tả 21,5 tỷ; cột giá 2,15 tỷ"
+r12487,lỗi nhập giá/diện tích,nghi,"lô góc 280 m² cách biển 300 m giá 1,83 tỷ; mô tả không ghi giá; nhiều khả năng thiếu một chữ số"
+r40612,vị trí sai,chắc,mô tả ghi P. Bàn Thạch (mới) và gần KCN; không thuộc Hòa Quý / Minh Mạng của Đà Nẵng
+r17008,lỗi nhập giá/diện tích,chắc,"mô tả ""nhỉnh 8 tỷ""; cột giá 85 tỷ"
+r69587,lỗi nhập giá/diện tích,nghi,Hòa Tiến 150 m² giá 12 tỷ (80 tr/m²); mô tả cũng ghi 12.xx tỷ; giá không hợp với khu vực
+r72439,lỗi nhập giá/diện tích,nghi,"nhà 4 tầng 60 m² phố Tây An Thượng giá 1,48 tỷ; mô tả ""thương lượng""; nhiều khả năng thiếu một chữ số"
+r132846,thiếu đặc trưng,chắc,"khách sạn 5 sao 265 phòng giá 1.186 tỷ là giá thật; giá chủ yếu là công trình và doanh thu, mô hình không có biến này"
+r111413,lỗi nhập giá/diện tích,nghi,"Hòa Quý 98 m² giá 28,5 tỷ (291 tr/m²); mô tả dạng văn bản mẫu; nhiều khả năng thừa một chữ số"
+r100483,thiếu đặc trưng,chắc,đất trồng cây hằng năm 333 m² giá 270 triệu là giá thật; không có biến loại đất
+r6598,không rõ,,Hòa Sơn 100 m² giá 187 triệu; mô tả dạng văn bản mẫu ghi cùng giá; không xác định được
+r68465,nhiều lô,chắc,"cặp 2 lô 950 m²; mô tả ""cả cặp 6x tỷ"" còn cột giá 8,08 tỷ"
+r134230,không rõ,,"1.000 m² Huỳnh Bá Chánh giá 1,9 tỷ ""đang chờ sổ""; mô tả dạng văn bản mẫu"
+r66009,lỗi nhập giá/diện tích,chắc,"mô tả 4,8x tỷ; cột giá 486 triệu"
+r34195,lỗi nhập giá/diện tích,nghi,"nhà 90 m² 1 phòng ngủ ở Thọ Quang giá 65,5 tỷ; mô tả dạng văn bản mẫu; nhiều khả năng thừa một chữ số"
+r101751,nhiều lô,chắc,"tin liệt kê 5 lô; lô đầu giá 8,550 tỷ bị đọc thành 85,5 tỷ"
+r88312,dự án,chắc,shophouse khối đế Sun Symphony đang mở bán; giá và diện tích là số quảng cáo của dự án
+r62571,dự án,chắc,"shophouse khối đế Peninsula; 5,8 tỷ là vốn tự có (vay 70%), không phải giá căn"
+r92601,vị trí sai,chắc,"villa 3 mặt tiền, một mặt sông Hàn, 329 m², 139 tỷ: trùng thông số với căn The Sonata S5-21 (Trần Hưng Đạo, r120298) nhưng gắn đường Minh Mạng, Hòa Quý"
+r117256,dự án,chắc,khối đế Sun Ponte; diện tích ghi là khoảng 60–226 m² của cả dự án
+r84798,dự án,chắc,Nam Ô Heritage đang nhận giữ chỗ; giá là giá dự kiến của dự án
+r38372,dự án,chắc,"The Sonata; mô tả 16,7 tỷ/căn nhưng cột giá 5 tỷ (nhiều khả năng là tiền đặt cọc hoặc vốn ban đầu)"
+r83271,dự án,chắc,Sun Cosmo; giá 7 tỷ là số quảng cáo (hỗ trợ lãi suất); diện tích sử dụng 600 m²
+r120298,dự án,chắc,"The Sonata S5-21: giá chủ đầu tư 139,4 tỷ cho 328,9 m² đất và 880 m² xây dựng; giá thật của sản phẩm cao cấp nằm trong dự án"
+r30243,dự án,chắc,"khối đế Sun Ponte ""chỉ từ 7 tỷ""; số quảng cáo của dự án"
+r121719,dự án,chắc,shophouse khối đế nhà ở xã hội Hòa Khánh (block 12–15 tầng); 54 m² là diện tích sàn của căn

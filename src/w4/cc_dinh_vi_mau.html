@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Định vị dự án chung cư</title>
+<style>
+:root { --bg:#ffffff; --fg:#1d232b; --mu:#5b6573; --bd:#d5dbe3; --pn:#f5f7fa; --ac:#1f4fbf; --ok:#1a7f37; --warn:#9a6700; }
+* { box-sizing:border-box; }
+html, body { overflow-x:hidden; }
+body { margin:0; background:var(--bg); color:var(--fg); font:14px/1.45 system-ui, "Segoe UI", Arial, sans-serif; }
+header { padding:8px 16px; border-bottom:1px solid var(--bd); display:flex; gap:14px; align-items:center; flex-wrap:wrap; }
+header h1 { font-size:16px; margin:0; }
+#tien_do { color:var(--mu); }
+main { display:flex; gap:14px; padding:10px 16px; flex-wrap:wrap; }
+#khung { flex:1 1 560px; min-width:300px; }
+#ban_do { position:relative; width:100%; height:min(72vh, 760px); min-height:380px; overflow:hidden; border:1px solid var(--bd); background:#f2efe9; touch-action:none; cursor:crosshair; user-select:none; }
+#o_ban_do img { position:absolute; width:256px; height:256px; pointer-events:none; }
+#nen, #lop_ve { position:absolute; left:0; top:0; }
+#ghi_nguon { position:absolute; right:0; bottom:0; background:rgba(255,255,255,.85); font-size:11px; padding:1px 5px; }
+#nhan_che_do { position:absolute; left:8px; bottom:6px; background:rgba(255,255,255,.9); border:1px solid var(--bd); border-radius:6px; font-size:12px; padding:2px 8px; }
+.dieu_khien { display:flex; gap:6px; margin-top:6px; flex-wrap:wrap; align-items:center; }
+#ben { flex:0 1 430px; min-width:300px; }
+.ten { font-size:19px; font-weight:600; margin:0; }
+.phu { color:var(--mu); margin:2px 0 8px; }
+.khoi { background:var(--pn); border:1px solid var(--bd); border-radius:6px; padding:7px 10px; margin-bottom:8px; }
+.khoi h3 { font-size:12px; margin:0 0 4px; color:var(--mu); font-weight:600; }
+button { font:inherit; padding:6px 10px; border:1px solid var(--bd); border-radius:6px; background:#fff; cursor:pointer; }
+button:hover { background:#f0f4ff; }
+button.chon { outline:3px solid var(--ac); background:#e8efff; }
+button:focus-visible, select:focus-visible, textarea:focus-visible, input:focus-visible { outline:3px solid var(--ac); }
+.nut { display:grid; grid-template-columns:1fr 1fr; gap:6px; margin-bottom:6px; }
+.uv { display:block; width:100%; text-align:left; margin-bottom:4px; }
+.uv small { color:var(--mu); }
+textarea { width:100%; font:inherit; padding:6px 8px; border:1px solid var(--bd); border-radius:6px; min-height:52px; }
+input[type=search] { width:100%; font:inherit; padding:6px 8px; border:1px solid var(--bd); border-radius:6px; }
+select { font:inherit; padding:5px; border:1px solid var(--bd); border-radius:6px; max-width:100%; }
+kbd { border:1px solid var(--bd); border-bottom-width:2px; border-radius:4px; padding:0 4px; font-size:12px; background:#fff; }
+.trang_thai { font-weight:600; }
+.trang_thai.xong { color:var(--ok); }
+.trang_thai.chua { color:var(--warn); }
+small { color:var(--mu); }
+.chu_giai span { display:inline-block; margin-right:10px; white-space:nowrap; font-size:12px; }
+.mau { display:inline-block; width:16px; height:0; vertical-align:middle; margin-right:4px; }
+.o_mau { display:inline-block; width:12px; height:10px; vertical-align:middle; margin-right:4px; border:1px solid #8a7c6f; }
+#kq_tim { max-height:190px; overflow:auto; margin-top:4px; }
+#kq_tim button { display:block; width:100%; text-align:left; margin-bottom:3px; padding:4px 8px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Định vị dự án chung cư</h1>
+  <span id="tien_do"></span>
+  <button id="xuat">Xuất cc_du_an_toa_do.csv</button>
+  <small>Tự lưu trong trình duyệt này. Phím: <kbd>1</kbd> chắc · <kbd>2</kbd> tương đối · <kbd>3</kbd> không tìm thấy · <kbd>4</kbd> gộp với… · <kbd>→</kbd>/<kbd>N</kbd> tiếp · <kbd>←</kbd>/<kbd>P</kbd> lùi · <kbd>+</kbd>/<kbd>−</kbd> phóng · <kbd>G</kbd> về khu vực gợi ý · <kbd>M</kbd> đổi bản đồ · <kbd>/</kbd> tìm · <kbd>O</kbd> mở OSM (cần mạng)</small>
+</header>
+<main>
+  <div id="khung">
+    <div id="ban_do" aria-label="Bản đồ: bấm để đặt điểm (bấm vào khối công trình thì lấy tâm khối), kéo điểm đỏ để chỉnh, kéo nền để di chuyển, cuộn để phóng">
+      <div id="o_ban_do"></div>
+      <canvas id="nen"></canvas>
+      <svg id="lop_ve"></svg>
+      <div id="ghi_nguon">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a></div>
+      <div id="nhan_che_do"></div>
+      <div id="loi_o" hidden style="position:absolute;left:8px;top:8px;background:#fff8c5;border:1px solid #d4a72c;border-radius:6px;padding:4px 8px;font-size:12px">Không tải được ô bản đồ nền trực tuyến: đã chuyển sang bản đồ cục bộ (dữ liệu OSM có sẵn trên máy).</div>
+    </div>
+    <div class="dieu_khien">
+      <button id="phong_to" title="Phóng to (+)">+</button>
+      <button id="thu_nho" title="Thu nhỏ (−)">−</button>
+      <button id="ve_goi_y" title="Về khu vực gợi ý (G)">Về khu vực gợi ý</button>
+      <button id="doi_che_do" title="Đổi bản đồ cục bộ / trực tuyến (M)"></button>
+      <button id="mo_osm" title="Mở openstreetmap.org ở vị trí đang xem (O); cần mạng">Mở openstreetmap.org</button>
+      <button id="xoa_diem">Xóa điểm</button>
+      <span id="toa_do"></span>
+    </div>
+    <div class="chu_giai">
+      <span><i class="mau" style="border-top:4px solid #d1242f"></i>đường phổ biến (trong phường)</span>
+      <span><i class="mau" style="border-top:2px dashed #1f4fbf"></i>ranh giới phường</span>
+      <span>● cam: ứng viên OSM có tên gần giống</span>
+      <span>● đỏ: điểm đã đặt</span>
+      <span id="chu_giai_cb"><i class="o_mau" style="background:#d9d0c9"></i>khối thường <i class="o_mau" style="background:#b5a596"></i>khối lớn ≥ 1.500 m² <i class="o_mau" style="background:#6f5b4b"></i>cao tầng ≥ 10 tầng / ≥ 30 m (theo thẻ OSM, ít khối có thẻ)</span>
+    </div>
+  </div>
+  <div id="ben">
+    <p class="ten" id="ten"></p>
+    <div class="phu" id="phu"></div>
+    <div class="khoi"><h3>Thông tin dự án</h3><div id="thong_tin"></div></div>
+    <div class="khoi"><h3>Ứng viên trong dữ liệu OSM có sẵn (bấm để nhận tọa độ)</h3><div id="ung_vien"></div></div>
+    <div class="khoi">
+      <h3>Mốc nhắc trong tin đăng của dự án <small id="n_vb"></small></h3>
+      <div id="moc"></div>
+      <details><summary><small>Câu chỉ vị trí trích từ tin (đã bỏ giá)</small></summary><div id="trich" style="font-size:12px;color:#3a4350"></div></details>
+    </div>
+    <div class="khoi">
+      <h3>Tìm tên đường hoặc công trình (dữ liệu có sẵn trên máy)</h3>
+      <input type="search" id="tim" placeholder="Gõ ít nhất 2 ký tự, ví dụ: masteri, quy mỹ" autocomplete="off">
+      <div id="kq_tim"></div>
+    </div>
+    <div class="khoi">
+      <h3>Kết luận cho dự án này</h3>
+      <div class="nut">
+        <button id="b_chac">1 · Chắc</button>
+        <button id="b_tuong_doi">2 · Tương đối</button>
+        <button id="b_khong">3 · Không tìm thấy</button>
+        <button id="b_gop">4 · Gộp với…</button>
+      </div>
+      <div id="o_gop" hidden><select id="gop_voi"></select></div>
+      <div style="margin-top:6px"><textarea id="ghi_chu" placeholder="Ghi chú tự do (lưu tự động)"></textarea></div>
+      <div>Trạng thái: <span id="trang_thai" class="trang_thai"></span></div>
+    </div>
+    <div class="dieu_khien">
+      <button id="lui">← Lùi</button>
+      <button id="tiep">Tiếp →</button>
+      <select id="nhay" aria-label="Nhảy tới dự án"></select>
+    </div>
+    <pre id="kq_tu_kiem" hidden></pre>
+  </div>
+</main>
+<script>
+const DATA = /*DATA*/null;
+const TU_KIEM = location.hash === "#tu_kiem";
+const KHOA_LUU = "cc_dinh_vi_v1";
+const NHAN = {chac: "chắc", tuong_doi: "tương đối", khong: "không tìm thấy", gop: "gộp"};
+const DS = DATA.du_an.filter(d => d.con).sort((a, b) => b.so_tin - a.so_tin || a.ma.localeCompare(b.ma));
+const TONG_TIN = DS.reduce((s, d) => s + d.so_tin, 0);
+const doc = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+let KQ = {};
+if (!TU_KIEM) { try { KQ = JSON.parse(doc(KHOA_LUU) || "{}"); } catch (e) { KQ = {}; } }
+let viTri = TU_KIEM ? 0 : Math.min(DS.length - 1, Math.max(0, parseInt(doc(KHOA_LUU + "_vi_tri") || "0", 10) || 0));
+let cheDo = TU_KIEM ? "cuc_bo" : (doc(KHOA_LUU + "_che_do") || "truc_tuyen");
+const luu = () => { if (TU_KIEM) return; try { localStorage.setItem(KHOA_LUU, JSON.stringify(KQ)); localStorage.setItem(KHOA_LUU + "_vi_tri", String(viTri)); localStorage.setItem(KHOA_LUU + "_che_do", cheDo); } catch (e) {} };
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const boDau = s => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d").replace(/Đ/g, "d").toLowerCase();
+const kq = () => (KQ[DS[viTri].ma] = KQ[DS[viTri].ma] || {});
+const xong = r => r && ((r.muc === "chac" || r.muc === "tuong_doi") ? (r.la != null) : (r.muc === "khong" || (r.muc === "gop" && r.gop_voi)));
+function datDiem(la, lo, nguon_ten) { const r = kq(); r.la = la; r.lo = lo; r.tu_ung_vien = nguon_ten || ""; r.nguon_cd = cheDo; }
+
+// ---------- phép chiếu Web Mercator ----------
+const T = 256, bd = $("ban_do"), lop = $("o_ban_do"), svg = $("lop_ve"), cv = $("nen");
+let z = 16, cx = 0, cy = 0;
+const S = zz => T * Math.pow(2, zz);
+const chieu = (la, lo, zz) => { const s = Math.sin(la * Math.PI / 180); return {x: (lo + 180) / 360 * S(zz), y: (0.5 - Math.log((1 + s) / (1 - s)) / (4 * Math.PI)) * S(zz)}; };
+const nguoc = (x, y, zz) => { const n = Math.PI - 2 * Math.PI * y / S(zz); return {la: 180 / Math.PI * Math.atan(0.5 * (Math.exp(n) - Math.exp(-n))), lo: x / S(zz) * 360 - 180}; };
+const kich = () => ({w: bd.clientWidth, h: bd.clientHeight});
+const raMan = (la, lo) => { const {w, h} = kich(), p = chieu(la, lo, z); return {x: p.x - cx + w / 2, y: p.y - cy + h / 2}; };
+const tuMan = (sx, sy) => { const {w, h} = kich(); return nguoc(cx - w / 2 + sx, cy - h / 2 + sy, z); };
+const datTam = (la, lo, zz) => { if (zz != null) z = zz; const p = chieu(la, lo, z); cx = p.x; cy = p.y; ve(); };
+
+// ---------- bản đồ trực tuyến (ô OSM) ----------
+const oCache = new Map(); let oDaTai = 0, oLoi = 0;
+function veO() {
+  const {w, h} = kich(), n = Math.pow(2, z), x0 = Math.floor((cx - w / 2) / T), x1 = Math.floor((cx + w / 2) / T), y0 = Math.floor((cy - h / 2) / T), y1 = Math.floor((cy + h / 2) / T);
+  const can = new Set();
+  for (let x = x0; x <= x1; x++) for (let y = y0; y <= y1; y++) {
+    if (y < 0 || y >= n) continue;
+    const xx = ((x % n) + n) % n, k = z + "/" + xx + "/" + y; can.add(k);
+    let im = oCache.get(k);
+    if (!im) {
+      im = new Image(); im.alt = "";
+      im.onerror = () => { im.style.visibility = "hidden"; oLoi++; if (oDaTai === 0 && cheDo === "truc_tuyen") { $("loi_o").hidden = false; doiCheDo("cuc_bo", true); } };
+      im.onload = () => { oDaTai++; };
+      im.src = "https://tile.openstreetmap.org/" + k + ".png"; oCache.set(k, im);
+    }
+    im.style.left = (x * T - cx + w / 2) + "px"; im.style.top = (y * T - cy + h / 2) + "px";
+    if (im.parentNode !== lop) lop.appendChild(im);
+  }
+  for (const [k, im] of oCache) if (!can.has(k)) { if (im.parentNode) im.parentNode.removeChild(im); if (!k.startsWith(z + "/")) oCache.delete(k); }
+}
+
+// ---------- bản đồ cục bộ (dữ liệu OSM có sẵn, không gọi mạng) ----------
+const giai = a => { const o = []; let la = 0, lo = 0; for (let i = 0; i < a.length; i += 2) { la += a[i]; lo += a[i + 1]; o.push([la / 1e5, lo / 1e5]); } return o; };
+const oGiai = new Map();                                // ô 0,01° → {d: [[tên, loại, điểm]], k: [[cờ, tên, điểm, tầng, bbox, tâm]]}; chỉ giải mã ô đang xem
+function layO(k) {
+  if (oGiai.has(k)) return oGiai.get(k);
+  const s = DATA.o[k]; if (!s) { oGiai.set(k, null); return null; }
+  const v = JSON.parse(s);
+  const kq_ = {d: v.d.map(([t, l, a]) => [t, l, giai(a)]), k: v.k.map(([c, t, a, tg]) => {
+    const p = giai(a); let la0 = 90, lo0 = 180, la1 = -90, lo1 = -180, sa = 0, so = 0;
+    for (const [la, lo] of p) { la0 = Math.min(la0, la); la1 = Math.max(la1, la); lo0 = Math.min(lo0, lo); lo1 = Math.max(lo1, lo); sa += la; so += lo; }
+    return [c, t, p, tg, [la0, lo0, la1, lo1], [sa / p.length, so / p.length]]; })};
+  oGiai.set(k, kq_); return kq_;
+}
+const NUOC = DATA.nuoc.map(([b, a]) => [b, null, a]), KHU = DATA.khu.map(([b, t, a]) => [b, t, a, null]);
+function oTrongKhung() {
+  const {w, h} = kich(), a = tuMan(0, h), b = tuMan(w, 0), ks = [];
+  for (let i = Math.floor(a.la / 0.01) - 1; i <= Math.floor(b.la / 0.01) + 1; i++) for (let j = Math.floor(a.lo / 0.01) - 1; j <= Math.floor(b.lo / 0.01) + 1; j++) ks.push(i + "_" + j);
+  return {ks, la0: a.la, lo0: a.lo, la1: b.la, lo1: b.lo};
+}
+const giao = (bb, k) => !(bb[2] < k.la0 || bb[0] > k.la1 || bb[3] < k.lo0 || bb[1] > k.lo1);
+const BE_RONG = {motorway: 7, trunk: 7, primary: 6, secondary: 5, tertiary: 4, residential: 3, unclassified: 3, living_street: 2.5, service: 2, pedestrian: 2, footway: 1.2, path: 1.2, track: 1.5};
+function veNen() {
+  const {w, h} = kich(), dpr = window.devicePixelRatio || 1;
+  if (cv.width !== Math.round(w * dpr) || cv.height !== Math.round(h * dpr)) { cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr); cv.style.width = w + "px"; cv.style.height = h + "px"; }
+  const c = cv.getContext("2d"); c.setTransform(dpr, 0, 0, dpr, 0, 0);
+  c.fillStyle = "#f2efe9"; c.fillRect(0, 0, w, h);
+  const K = oTrongKhung(), heSo = z >= 17 ? 1.6 : z >= 16 ? 1.25 : z >= 15 ? 1 : 0.7;
+  const duongNet = (p) => { c.beginPath(); p.forEach(([la, lo], i) => { const q = raMan(la, lo); i ? c.lineTo(q.x, q.y) : c.moveTo(q.x, q.y); }); };
+  for (const v of NUOC) if (giao(v[0], K)) { if (!v[1]) v[1] = giai(v[2]); duongNet(v[1]); c.closePath(); c.fillStyle = "#aad3df"; c.fill(); }
+  for (const v of KHU) if (giao(v[0], K)) { if (!v[3]) v[3] = giai(v[2]); duongNet(v[3]); c.closePath(); c.fillStyle = "rgba(226,214,180,0.55)"; c.fill(); c.strokeStyle = "#c3ae78"; c.lineWidth = 1; c.stroke(); }
+  const oS = K.ks.map(layO).filter(Boolean);
+  if (z >= 15) for (const o of oS) for (const b of o.k) {
+    if (!giao(b[4], K)) continue;
+    duongNet(b[2]); c.closePath(); c.fillStyle = b[0] === 2 ? "#6f5b4b" : b[0] === 1 ? "#b5a596" : "#d9d0c9"; c.fill();
+    if (z >= 16) { c.strokeStyle = "#a89a8c"; c.lineWidth = 0.6; c.stroke(); }
+  }
+  const daVe = new Set();
+  for (const pass of [0, 1]) for (const o of oS) for (const d of o.d) {
+    const bw = (BE_RONG[d[1]] || 2) * heSo; if (z < 14 && bw < 4) continue;
+    duongNet(d[2]); c.lineCap = "round"; c.lineJoin = "round";
+    if (pass === 0) { c.strokeStyle = "#b9b1a6"; c.lineWidth = bw + 1.6; } else { c.strokeStyle = ["primary", "trunk", "motorway"].includes(d[1]) ? "#fcd6a4" : d[1] === "secondary" ? "#f7fabf" : "#ffffff"; c.lineWidth = bw; }
+    c.stroke();
+  }
+  // nhãn: tên đường dọc đoạn dài nhất; tên công trình và điểm khi phóng gần
+  const chiem = [];
+  const trong = (x, y, ww, hh) => { for (const r of chiem) if (x < r[0] + r[2] && x + ww > r[0] && y < r[1] + r[3] && y + hh > r[1]) return false; chiem.push([x, y, ww, hh]); return true; };
+  c.font = "11px system-ui, Segoe UI, Arial"; c.textBaseline = "middle";
+  if (z >= 15) for (const o of oS) for (const d of o.d) {
+    if (!d[0] || daVe.has(d[0] + "|" + Math.round(d[2][0][0] * 200))) continue;
+    let tot = null;
+    for (let i = 0; i + 1 < d[2].length; i++) { const a = raMan(...d[2][i]), b = raMan(...d[2][i + 1]), L = Math.hypot(b.x - a.x, b.y - a.y); if (!tot || L > tot.L) tot = {a, b, L}; }
+    const tw = c.measureText(d[0]).width; if (!tot || tot.L < tw + 10) continue;
+    const mx = (tot.a.x + tot.b.x) / 2, my = (tot.a.y + tot.b.y) / 2; if (mx < 0 || my < 0 || mx > w || my > h) continue;
+    if (!trong(mx - tw / 2 - 2, my - 8, tw + 4, 16)) continue;
+    daVe.add(d[0] + "|" + Math.round(d[2][0][0] * 200));
+    let goc = Math.atan2(tot.b.y - tot.a.y, tot.b.x - tot.a.x); if (goc > Math.PI / 2) goc -= Math.PI; if (goc < -Math.PI / 2) goc += Math.PI;
+    c.save(); c.translate(mx, my); c.rotate(goc); c.lineWidth = 3; c.strokeStyle = "rgba(255,255,255,0.9)"; c.strokeText(d[0], -tw / 2, 0); c.fillStyle = "#333"; c.fillText(d[0], -tw / 2, 0); c.restore();
+  }
+  if (z >= 16) {
+    c.font = "600 11px system-ui, Segoe UI, Arial";
+    for (const o of oS) for (const b of o.k) if (b[1]) {
+      const q = raMan(...b[5]); if (q.x < 0 || q.y < 0 || q.x > w || q.y > h) continue;
+      const tw = c.measureText(b[1]).width; if (!trong(q.x - tw / 2, q.y - 7, tw, 14)) continue;
+      c.lineWidth = 3; c.strokeStyle = "rgba(255,255,255,0.9)"; c.strokeText(b[1], q.x - tw / 2, q.y); c.fillStyle = "#4a2d1a"; c.fillText(b[1], q.x - tw / 2, q.y);
+    }
+    c.font = "11px system-ui, Segoe UI, Arial";
+    for (const [t, la, lo] of DATA.diem) {
+      if (la < K.la0 || la > K.la1 || lo < K.lo0 || lo > K.lo1) continue;
+      const q = raMan(la, lo); c.beginPath(); c.arc(q.x, q.y, 3, 0, 2 * Math.PI); c.fillStyle = "#6a3d9a"; c.fill();
+      if (z >= 17) { const tw = c.measureText(t).width; if (trong(q.x + 5, q.y - 7, tw, 14)) { c.lineWidth = 3; c.strokeStyle = "rgba(255,255,255,0.9)"; c.strokeText(t, q.x + 5, q.y); c.fillStyle = "#3d2160"; c.fillText(t, q.x + 5, q.y); } }
+    }
+  }
+}
+// bấm vào khối công trình → tâm khối; bấm gần điểm có tên → điểm đó
+function trongDaGiac(la, lo, p) { let o = false; for (let i = 0, j = p.length - 1; i < p.length; j = i++) { const [ai, oi] = p[i], [aj, oj] = p[j]; if ((ai > la) !== (aj > la) && lo < (oj - oi) * (la - ai) / (aj - ai) + oi) o = !o; } return o; }
+function timKhoi(la, lo) {
+  let tot = null; const i = Math.floor(la / 0.01), j = Math.floor(lo / 0.01);
+  for (let a = i - 1; a <= i + 1; a++) for (let b = j - 1; b <= j + 1; b++) {
+    const o = layO(a + "_" + b); if (!o) continue;
+    for (const k of o.k) { const bb = k[4]; if (la < bb[0] || la > bb[2] || lo < bb[1] || lo > bb[3]) continue;
+      if (trongDaGiac(la, lo, k[2])) { const dt = (bb[2] - bb[0]) * (bb[3] - bb[1]); if (!tot || dt < tot.dt) tot = {dt, k}; } }
+  }
+  return tot ? tot.k : null;
+}
+function timDiemTen(mx, my) { let tot = null; for (const [t, la, lo] of DATA.diem) { const q = raMan(la, lo), d = Math.hypot(q.x - mx, q.y - my); if (d <= 8 && (!tot || d < tot.d)) tot = {d, t, la, lo}; } return tot; }
+
+function ve() {
+  const {w, h} = kich();
+  if (cheDo === "truc_tuyen") { lop.style.display = ""; cv.style.display = "none"; veO(); } else { lop.style.display = "none"; cv.style.display = ""; veNen(); }
+  $("nhan_che_do").textContent = cheDo === "cuc_bo" ? "Bản đồ cục bộ (OSM có sẵn trên máy, không cần mạng)" : "Bản đồ trực tuyến (ô OSM)";
+  $("doi_che_do").textContent = cheDo === "cuc_bo" ? "Dùng bản đồ trực tuyến" : "Dùng bản đồ cục bộ";
+  $("chu_giai_cb").style.display = cheDo === "cuc_bo" ? "" : "none";
+  svg.setAttribute("width", w); svg.setAttribute("height", h); svg.setAttribute("viewBox", `0 0 ${w} ${h}`);
+  const d = DS[viTri], r = KQ[d.ma] || {}, wd = DATA.phuong[d.phuong];
+  let s = "";
+  if (wd) for (const v of wd.vong) s += `<polygon points="${v.map(([lo, la]) => { const p = raMan(la, lo); return p.x.toFixed(1) + "," + p.y.toFixed(1); }).join(" ")}" fill="rgba(31,79,191,0.03)" stroke="#1f4fbf" stroke-width="2" stroke-dasharray="6 4"/>`;
+  const net = l => l.map(([la, lo]) => { const p = raMan(la, lo); return p.x.toFixed(1) + "," + p.y.toFixed(1); }).join(" ");
+  const nhanDuong = (l, chu, mau) => { const m = l[Math.floor(l.length / 2)], p = raMan(m[0], m[1]); return `<text x="${p.x}" y="${p.y - 10}" text-anchor="middle" font-size="13" font-weight="700" fill="${mau}" stroke="#fff" stroke-width="4" paint-order="stroke">${esc(chu)}</text>`; };
+  for (const l of d.duong_hinh) s += `<polyline points="${net(l)}" fill="none" stroke="#d1242f" stroke-width="7" stroke-opacity="0.7" stroke-linecap="round"/>`;
+  if (d.duong_hinh.length) { const dai = d.duong_hinh.reduce((a, b) => b.length > a.length ? b : a); s += nhanDuong(dai, "Đường gợi ý: " + d.duong, "#a40e26"); }
+  const mc = mocChon != null ? d.moc[mocChon] : null;
+  if (mc && mc.loai === "đường") {
+    for (const l of mc.hinh) s += `<polyline points="${net(l)}" fill="none" stroke="#ffb000" stroke-width="14" stroke-opacity="0.55" stroke-linecap="round"/>`;
+    const dai = mc.hinh.reduce((a, b) => b.length > a.length ? b : a); s += nhanDuong(dai, mc.ten, "#7a4b00");
+  }
+  d.moc.forEach((m, i) => { if (m.loai === "đường") return; const p = raMan(m.la, m.lo), on = mocChon === i;
+    s += `<g data-moc="${i}" style="cursor:pointer"><rect x="${p.x - (on ? 9 : 7)}" y="${p.y - (on ? 9 : 7)}" width="${on ? 18 : 14}" height="${on ? 18 : 14}" transform="rotate(45 ${p.x} ${p.y})" fill="${m.loai === "giao lộ" ? "#6f42c1" : "#0a7d8c"}" stroke="#fff" stroke-width="2"/>`
+       + (on ? `<text x="${p.x + 14}" y="${p.y + 4}" font-size="12" font-weight="700" fill="#3d2160" stroke="#fff" stroke-width="4" paint-order="stroke">${esc(m.ten)}</text>` : "") + `</g>`; });
+  if (danhDau) { const p = raMan(danhDau.la, danhDau.lo); s += `<circle cx="${p.x}" cy="${p.y}" r="13" fill="none" stroke="#1f4fbf" stroke-width="3"/>`; }
+  d.ung_vien.forEach((u, i) => { const p = raMan(u.la, u.lo); s += `<g data-uv="${i}" style="cursor:pointer"><circle cx="${p.x}" cy="${p.y}" r="9" fill="#e36209" stroke="#fff" stroke-width="2"/><text x="${p.x}" y="${p.y + 4}" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">${i + 1}</text></g>`; });
+  if (r.la != null) { const p = raMan(r.la, r.lo); s += `<g id="diem" style="cursor:grab"><circle cx="${p.x}" cy="${p.y}" r="18" fill="rgba(209,36,47,0.15)"/><circle cx="${p.x}" cy="${p.y}" r="8" fill="#d1242f" stroke="#fff" stroke-width="3"/></g>`; }
+  svg.innerHTML = s;
+  $("toa_do").textContent = r.la != null ? `Điểm: ${r.la.toFixed(5)}, ${r.lo.toFixed(5)}${r.tu_ung_vien ? " (" + r.tu_ung_vien + ")" : ""}` : "Chưa đặt điểm (bấm lên bản đồ, vào khối công trình, hoặc chọn ứng viên)";
+}
+let danhDau = null, mocChon = null;
+function chonMoc(i) {
+  const m = DS[viTri].moc[i]; mocChon = i;
+  if (m.loai === "đường") vuaKhung(m.b[0], m.b[1], m.b[2], m.b[3]); else datTam(m.la, m.lo, Math.max(z, 17));
+  capNhat();
+}
+function datTaiMoc(i) { const m = DS[viTri].moc[i]; datDiem(m.la, m.lo, (m.loai === "giao lộ" ? "giao lộ " : "mốc trong tin: ") + m.ten); mocChon = i; luu(); capNhat(); }
+function doiCheDo(m, tuDong) { cheDo = m; luu(); ve(); if (!tuDong) $("loi_o").hidden = true; }
+function vuaKhung(la0, lo0, la1, lo1) {
+  const {w, h} = kich();
+  for (let zz = 18; zz >= 10; zz--) { const a = chieu(la1, lo0, zz), b = chieu(la0, lo1, zz); if (Math.abs(b.x - a.x) <= w * 0.8 && Math.abs(b.y - a.y) <= h * 0.8) { z = zz; break; } }
+  datTam((la0 + la1) / 2, (lo0 + lo1) / 2);
+}
+function veGoiY() {
+  const d = DS[viTri], r = KQ[d.ma] || {};
+  if (r.la != null) return datTam(r.la, r.lo, 17);
+  let pts = [];
+  if (d.duong_hinh.length) d.duong_hinh.forEach(l => l.forEach(([la, lo]) => pts.push([la, lo])));
+  else if (DATA.phuong[d.phuong]) DATA.phuong[d.phuong].vong.forEach(v => v.forEach(([lo, la]) => pts.push([la, lo])));
+  if (!pts.length) return datTam(d.tam[0], d.tam[1], 15);
+  const las = pts.map(p => p[0]), los = pts.map(p => p[1]);
+  vuaKhung(Math.min(...las), Math.min(...los), Math.max(...las), Math.max(...los));
+}
+// kéo nền, bấm đặt điểm, kéo điểm
+let keo = null;
+bd.addEventListener("pointerdown", e => {
+  if (e.button !== 0) return;
+  const rr = bd.getBoundingClientRect(), mx = e.clientX - rr.left, my = e.clientY - rr.top;
+  const uv = e.target.closest && e.target.closest("[data-uv]"), mo = e.target.closest && e.target.closest("[data-moc]");
+  keo = {x: e.clientX, y: e.clientY, cx, cy, diem: !!(e.target.closest && e.target.closest("#diem")), uv: uv ? +uv.dataset.uv : null, moc: mo ? +mo.dataset.moc : null, doi: false, mx, my};
+  bd.setPointerCapture(e.pointerId);
+});
+bd.addEventListener("pointermove", e => {
+  if (!keo) return;
+  const dx = e.clientX - keo.x, dy = e.clientY - keo.y;
+  if (Math.abs(dx) + Math.abs(dy) > 4) keo.doi = true;
+  if (!keo.doi) return;
+  if (keo.diem) { const p = tuMan(keo.mx + dx, keo.my + dy); datDiem(p.la, p.lo, ""); ve(); }
+  else { cx = keo.cx - dx; cy = keo.cy - dy; ve(); }
+});
+bd.addEventListener("pointerup", () => {
+  if (!keo) return;
+  const k = keo; keo = null;
+  if (k.doi) { if (k.diem) { luu(); capNhat(); } return; }
+  if (k.uv != null) return chonUngVien(k.uv);
+  if (k.moc != null) return datTaiMoc(k.moc);
+  if (k.diem) return;
+  bamBanDo(k.mx, k.my);
+});
+function bamBanDo(mx, my) {
+  const p = tuMan(mx, my);
+  if (cheDo === "cuc_bo") {
+    const dt = timDiemTen(mx, my); if (dt) { datDiem(dt.la, dt.lo, "điểm OSM: " + dt.t); luu(); capNhat(); return; }
+    const kh = timKhoi(p.la, p.lo); if (kh) { datDiem(kh[5][0], kh[5][1], "tâm khối công trình OSM" + (kh[1] ? ": " + kh[1] : "") + (kh[3] ? `, ${kh[3]} tầng` : "")); luu(); capNhat(); return; }
+  }
+  datDiem(p.la, p.lo, ""); luu(); capNhat();
+}
+bd.addEventListener("wheel", e => {
+  e.preventDefault();
+  const rr = bd.getBoundingClientRect(), mx = e.clientX - rr.left, my = e.clientY - rr.top, p = tuMan(mx, my);
+  const z2 = Math.max(10, Math.min(19, z + (e.deltaY < 0 ? 1 : -1))); if (z2 === z) return;
+  z = z2; const q = chieu(p.la, p.lo, z), {w, h} = kich(); cx = q.x - (mx - w / 2); cy = q.y - (my - h / 2); ve();
+}, {passive: false});
+const phong = k => { const {w, h} = kich(), c = tuMan(w / 2, h / 2); datTam(c.la, c.lo, Math.max(10, Math.min(19, z + k))); };
+
+// ---------- tìm kiếm trên dữ liệu có sẵn ----------
+const CM = DATA.chi_muc.map(x => Object.assign({k: boDau(x.t)}, x));
+function tim(q) {
+  const t = boDau(q).trim().split(/\s+/).filter(Boolean); if (!t.length || q.trim().length < 2) return [];
+  const uu = {"công trình": 0, "khu đất": 1, "điểm": 2, "đường": 3};
+  return CM.filter(x => t.every(w => x.k.includes(w))).sort((a, b) => (a.k.startsWith(t[0]) ? 0 : 1) - (b.k.startsWith(t[0]) ? 0 : 1) || uu[a.l] - uu[b.l] || a.t.length - b.t.length).slice(0, 15);
+}
+let kqTim = [];
+$("tim").addEventListener("input", e => {
+  kqTim = tim(e.target.value);
+  $("kq_tim").innerHTML = kqTim.length ? kqTim.map((x, i) => `<button data-i="${i}">${esc(x.t)} <small>· ${x.l}</small></button>`).join("") : (e.target.value.trim().length >= 2 ? "<small>Không có tên nào khớp trong dữ liệu có sẵn.</small>" : "");
+  document.querySelectorAll("#kq_tim button").forEach(b => b.onclick = () => denKetQua(kqTim[+b.dataset.i]));
+});
+function denKetQua(x) { danhDau = {la: x.la, lo: x.lo}; if (x.b) vuaKhung(x.b[0], x.b[1], x.b[2], x.b[3]); else datTam(x.la, x.lo, 17); if (z > 18) datTam(x.la, x.lo, 18); }
+
+// ---------- bảng bên ----------
+function chonUngVien(i) { const u = DS[viTri].ung_vien[i]; datDiem(u.la, u.lo, "ứng viên OSM: " + u.ten); luu(); datTam(u.la, u.lo, Math.max(z, 17)); capNhat(); }
+function datMuc(m) {
+  const r = kq();
+  if ((m === "chac" || m === "tuong_doi") && r.la == null) { alert("Chưa đặt điểm: bấm lên bản đồ hoặc chọn một ứng viên trước."); return; }
+  r.muc = m; $("o_gop").hidden = m !== "gop";
+  if (m === "gop") { $("gop_voi").focus(); if (!r.gop_voi) r.gop_voi = ""; }
+  luu(); capNhat();
+}
+function capNhat() {
+  const d = DS[viTri], r = KQ[d.ma] || {};
+  $("ten").textContent = `${d.ma} · ${d.pho_bien}`;
+  $("phu").textContent = `Tên chuẩn hóa: ${d.ten} · ${d.so_tin.toLocaleString("vi-VN")} tin · dự án ${viTri + 1}/${DS.length}`;
+  $("thong_tin").innerHTML = `<div><b>Biến thể tên:</b> ${esc(d.bien_the)}</div>
+    <div><b>Đường phổ biến:</b> ${esc(d.duong || "(không có)")}${d.duong && !d.co_duong ? " <small>(không có hình học đơn vị; bản đồ phóng tới phường)</small>" : ""}</div>
+    <div><b>Phường / quận phổ biến:</b> ${esc(d.phuong)} / ${esc(d.quan)}</div>
+    ${d.thay_doi ? `<div><b>Thay đổi so với bản đầu:</b> ${esc(d.thay_doi)}</div>` : ""}
+    ${d.gan_giong ? `<div><b>Tên gần giống:</b> ${esc(d.gan_giong)}</div>` : ""}`;
+  $("ung_vien").innerHTML = d.ung_vien.length ? d.ung_vien.map((u, i) => `<button class="uv" data-i="${i}">${i + 1}. ${esc(u.ten)} <small>· ${esc(u.loai)} · giống ${u.diem} · cách khu vực gợi ý ${u.km} km</small></button>`).join("")
+    : "<small>Không có phần tử OSM nào có tên gần giống. Dùng ô tìm kiếm, hoặc bấm vào khối công trình trên bản đồ.</small>";
+  document.querySelectorAll("#ung_vien .uv").forEach(b => b.onclick = () => chonUngVien(+b.dataset.i));
+  const BIEU = {"đường": "🛣️", "giao lộ": "✚", "công trình": "🏢", "khu đất": "▦", "điểm": "📍"};
+  $("n_vb").textContent = `(đọc ${d.n_vb.toLocaleString("vi-VN")} tin; không đọc tin tập khóa)`;
+  $("moc").innerHTML = d.moc.length ? d.moc.map((m, i) => `<div style="display:flex;gap:4px;margin-bottom:3px"><button class="uv${mocChon === i ? " chon" : ""}" data-moc-nut="${i}" style="margin:0;flex:1">${BIEU[m.loai] || "•"} ${esc(m.ten)} <small>· ${m.loai} · ${Math.round(m.ty_le * 100)}% tin (${m.n})</small></button>`
+      + (m.loai !== "đường" ? `<button data-dat="${i}" title="Đặt điểm tại mốc này">Đặt điểm</button>` : "") + `</div>`).join("")
+    : "<small>Không tìm thấy tên đường hay công trình nào (trong dữ liệu OSM có sẵn) được nhắc lặp lại trong tin của dự án này.</small>";
+  document.querySelectorAll("[data-moc-nut]").forEach(b => b.onclick = () => chonMoc(+b.dataset.mocNut));
+  document.querySelectorAll("[data-dat]").forEach(b => b.onclick = () => datTaiMoc(+b.dataset.dat));
+  $("trich").innerHTML = d.trich.length ? d.trich.map(t => `<p style="margin:4px 0">${esc(t)}</p>`).join("") : "<small>Không có.</small>";
+  for (const [id, m] of [["b_chac", "chac"], ["b_tuong_doi", "tuong_doi"], ["b_khong", "khong"], ["b_gop", "gop"]]) $(id).classList.toggle("chon", r.muc === m);
+  $("o_gop").hidden = r.muc !== "gop";
+  const gv = $("gop_voi");
+  gv.innerHTML = `<option value="">— chọn dự án để gộp —</option>` + DS.filter(x => x.ma !== d.ma).map(x => `<option value="${x.ma}">${x.ma} · ${esc(x.pho_bien)}</option>`).join("");
+  gv.value = r.gop_voi || "";
+  if (document.activeElement !== $("ghi_chu")) $("ghi_chu").value = r.ghi_chu || "";
+  const tt = $("trang_thai"), ok = xong(r);
+  tt.textContent = ok ? (NHAN[r.muc] + (r.muc === "gop" ? " " + r.gop_voi : "")) : (r.muc ? NHAN[r.muc] + " (chưa đủ)" : "chưa làm");
+  tt.className = "trang_thai " + (ok ? "xong" : "chua");
+  const lam = DS.filter(x => xong(KQ[x.ma])), co_diem = lam.filter(x => KQ[x.ma].la != null && (KQ[x.ma].muc === "chac" || KQ[x.ma].muc === "tuong_doi"));
+  $("tien_do").textContent = `Đã làm ${lam.length}/${DS.length} dự án · có tọa độ ${co_diem.length} · phủ ${(100 * co_diem.reduce((s, x) => s + x.so_tin, 0) / TONG_TIN).toFixed(1)}% số tin`;
+  $("nhay").innerHTML = DS.map((x, i) => `<option value="${i}">${xong(KQ[x.ma]) ? "✓" : "·"} ${x.ma} · ${esc(x.pho_bien)} (${x.so_tin})</option>`).join("");
+  $("nhay").value = String(viTri);
+  ve();
+}
+function chuyen(k) { viTri = Math.max(0, Math.min(DS.length - 1, viTri + k)); danhDau = null; mocChon = null; luu(); capNhat(); veGoiY(); }
+$("b_chac").onclick = () => datMuc("chac"); $("b_tuong_doi").onclick = () => datMuc("tuong_doi"); $("b_khong").onclick = () => datMuc("khong"); $("b_gop").onclick = () => datMuc("gop");
+$("gop_voi").onchange = e => { const r = kq(); r.muc = "gop"; r.gop_voi = e.target.value; luu(); capNhat(); };
+$("ghi_chu").oninput = e => { kq().ghi_chu = e.target.value; luu(); };
+$("ghi_chu").onblur = () => capNhat();
+$("lui").onclick = () => chuyen(-1); $("tiep").onclick = () => chuyen(1);
+$("nhay").onchange = e => { viTri = +e.target.value; danhDau = null; mocChon = null; luu(); capNhat(); veGoiY(); };
+$("phong_to").onclick = () => phong(1); $("thu_nho").onclick = () => phong(-1); $("ve_goi_y").onclick = veGoiY;
+$("doi_che_do").onclick = () => doiCheDo(cheDo === "cuc_bo" ? "truc_tuyen" : "cuc_bo");
+$("xoa_diem").onclick = () => { const r = kq(); delete r.la; delete r.lo; r.tu_ung_vien = ""; if (r.muc === "chac" || r.muc === "tuong_doi") delete r.muc; luu(); capNhat(); };
+const moOSM = () => { const {w, h} = kich(), c = tuMan(w / 2, h / 2); window.open(`https://www.openstreetmap.org/#map=${z}/${c.la.toFixed(5)}/${c.lo.toFixed(5)}`, "_blank", "noopener"); };
+$("mo_osm").onclick = moOSM;
+document.addEventListener("keydown", e => {
+  const t = e.target.tagName; if (t === "TEXTAREA" || t === "INPUT" || t === "SELECT" || e.ctrlKey || e.metaKey || e.altKey) return;
+  const k = e.key.toLowerCase();
+  const f = {"1": () => datMuc("chac"), "2": () => datMuc("tuong_doi"), "3": () => datMuc("khong"), "4": () => datMuc("gop"), arrowright: () => chuyen(1), n: () => chuyen(1),
+             arrowleft: () => chuyen(-1), p: () => chuyen(-1), o: moOSM, "+": () => phong(1), "=": () => phong(1), "-": () => phong(-1), g: veGoiY,
+             m: () => doiCheDo(cheDo === "cuc_bo" ? "truc_tuyen" : "cuc_bo"), "/": () => $("tim").focus()}[k];
+  if (f) { e.preventDefault(); f(); }
+});
+window.addEventListener("resize", ve);
+
+// ---------- xuất CSV (đúng cột của data/labels/w4/cc_du_an_can_dinh_vi.csv) ----------
+function taoCSV() {
+  const now = new Date(), ngay = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+  const q = v => { v = v == null ? "" : String(v); return /[",\r\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
+  const dong = [DATA.cot.map(q).join(",")];
+  for (const row of DATA.dong) {
+    const o = Object.assign({}, row), r = KQ[row.ma_du_an];
+    if (r && xong(r)) {
+      const coDiem = (r.muc === "chac" || r.muc === "tuong_doi");
+      o.vi_do = coDiem ? r.la.toFixed(4) : ""; o.kinh_do = coDiem ? r.lo.toFixed(4) : "";
+      o.nguon = coDiem ? (r.nguon_cd === "cuc_bo" ? `OSM cục bộ, tra tay qua công cụ, ${ngay}` : `OSM, tra tay qua công cụ, ${ngay}`) : "";
+      const muc = r.muc === "gop" ? `gộp với ${r.gop_voi}` : NHAN[r.muc];
+      o.ghi_chu = muc + (r.tu_ung_vien && coDiem ? `; điểm từ ${r.tu_ung_vien}` : "") + ((r.ghi_chu || "").trim() ? "; " + r.ghi_chu.trim() : "");
+    }
+    dong.push(DATA.cot.map(c => q(o[c])).join(","));
+  }
+  return "﻿" + dong.join("\r\n") + "\r\n";
+}
+$("xuat").onclick = () => {
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([taoCSV()], {type: "text/csv;charset=utf-8"}));
+  a.download = "cc_du_an_toa_do.csv"; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+};
+
+// ---------- khởi động ----------
+capNhat(); veGoiY();
+if (TU_KIEM) {                                          // tự kiểm ở chế độ cục bộ: không đụng bộ nhớ trình duyệt, không gọi mạng
+  const a = DS[0], b = DS[1], c = DS[2], d = DS[3], ghi = [];
+  // khối công trình: lấy một khối có trong ô quanh tâm dự án a, bấm vào giữa khối qua hàm bấm bản đồ
+  const o = layO(Math.floor(a.tam[0] / 0.01) + "_" + Math.floor(a.tam[1] / 0.01)); const kh = o && o.k.find(k => k[2].length >= 4 && trongDaGiac(k[5][0], k[5][1], k[2]) && !timDiemTen(...Object.values(raMan(k[5][0], k[5][1]))));
+  datTam(kh[5][0], kh[5][1], 18); const q = raMan(kh[5][0], kh[5][1]); bamBanDo(q.x, q.y);
+  ghi.push("KHOI: " + (KQ[a.ma] && KQ[a.ma].tu_ung_vien.startsWith("tâm khối") ? "ok " + KQ[a.ma].la.toFixed(5) + "," + KQ[a.ma].lo.toFixed(5) : "LOI"));
+  KQ[a.ma].muc = "chac"; KQ[a.ma].ghi_chu = 'thử, có dấu phẩy và "ngoặc"';
+  ghi.push("TIM masteri: " + tim("masteri").length + " kết quả; TIM quy my: " + tim("quy my").length + " kết quả");
+  // mốc trong tin: dự án b; chọn một đường (tô sáng), rồi đặt điểm tại giao lộ đầu tiên nếu có
+  viTri = 1; const iDuong = b.moc.findIndex(m => m.loai === "đường"), iGiao = b.moc.findIndex(m => m.loai === "giao lộ");
+  if (iDuong >= 0) chonMoc(iDuong);
+  const toSang = document.querySelectorAll('#lop_ve polyline[stroke="#ffb000"]').length;
+  if (iGiao >= 0) datTaiMoc(iGiao); else KQ[b.ma] = {la: b.tam[0] + 0.00123, lo: b.tam[1] - 0.00045, nguon_cd: "cuc_bo"};
+  KQ[b.ma].muc = "tuong_doi"; KQ[b.ma].ghi_chu = "";
+  ghi.push(`MOC ${b.ma}: ${b.moc.length} mốc; tô sáng đường: ${toSang} đoạn; giao lộ: ${iGiao >= 0 ? KQ[b.ma].tu_ung_vien : "không có"}`);
+  KQ[c.ma] = {muc: "khong", ghi_chu: "không thấy trên OSM"};
+  KQ[d.ma] = {muc: "gop", gop_voi: a.ma, ghi_chu: ""};
+  ghi.push("O_DA_GIAI: " + [...oGiai.values()].filter(Boolean).length + "/" + Object.keys(DATA.o).length);
+  viTri = 1; capNhat(); if (iDuong >= 0) chonMoc(iDuong);          // để ảnh chụp tự kiểm thấy đường được tô sáng
+  const p = $("kq_tu_kiem"); p.hidden = false; p.textContent = ghi.join("\n") + "\nBAT_DAU_CSV\n" + taoCSV() + "KET_THUC_CSV";
+}
+</script>
+</body>
+</html>

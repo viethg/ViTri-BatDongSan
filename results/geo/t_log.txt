@@ -1,0 +1,235 @@
+
+===== T0a chọn ô 2026-12-07 00:11:13 =====
+Tin (phát triển + kiểm tra cuối mới, chỉ tọa độ): 44,407; vùng: 18
+  o  n_tin  n_vung  http    gb cho_range  ti_le_tin   tai
+317  33189      13   200 1.913     bytes      0.747  True
+313   4694       4   200 3.724     bytes      0.106  True
+311   3610       5   200 3.282     bytes      0.081 False
+315   2912       2   200 0.575     bytes      0.066 False
+319      2       1   200 0.025     bytes      0.000 False
+tổng 9.52 GB > trần 6.0 GB → chỉ tải ô chứa 85.3% số tin (5.64 GB)
+Ô theo vùng:
+vung
+Thành phố Hà Nội              313
+Thành phố Hải Phòng       313,315
+Thành phố Hồ Chí Minh     311,317
+Tỉnh Bà Rịa - Vũng Tàu    317,319
+Tỉnh Bình Dương           311,317
+Tỉnh Bình Phước           311,317
+Tỉnh Bình Thuận               317
+Tỉnh Hải Dương                313
+Tỉnh Khánh Hòa                317
+Tỉnh Long An              311,317
+Tỉnh Lâm Đồng                 317
+Tỉnh Ninh Thuận               317
+Tỉnh Phú Yên                  317
+Tỉnh Quảng Ninh           313,315
+Tỉnh Tây Ninh                 311
+Tỉnh Đăk Lăk                  317
+Tỉnh Đăk Nông                 317
+Tỉnh Đồng Nai                 317
+
+===== T0a chọn ô 2026-12-07 00:13:26 =====
+Tin (phát triển + kiểm tra cuối mới, chỉ tọa độ): 44,407; vùng: 18
+  o  n_tin  n_vung  http    gb cho_range  ti_le_tin   tai
+317  33189      13   200 1.913     bytes      0.747  True
+313   4694       4   200 3.724     bytes      0.106 False
+311   3610       5   200 3.282     bytes      0.081  True
+315   2912       2   200 0.575     bytes      0.066  True
+319      2       1   200 0.025     bytes      0.000  True
+tổng 9.52 GB > trần 6.0 GB → tải tập ô chứa nhiều tin nhất trong trần: ['317', '311', '315', '319'], 89.4% số tin (5.80 GB)
+Ô theo vùng:
+vung
+Thành phố Hà Nội              313
+Thành phố Hải Phòng       313,315
+Thành phố Hồ Chí Minh     311,317
+Tỉnh Bà Rịa - Vũng Tàu    317,319
+Tỉnh Bình Dương           311,317
+Tỉnh Bình Phước           311,317
+Tỉnh Bình Thuận               317
+Tỉnh Hải Dương                313
+Tỉnh Khánh Hòa                317
+Tỉnh Long An              311,317
+Tỉnh Lâm Đồng                 317
+Tỉnh Ninh Thuận               317
+Tỉnh Phú Yên                  317
+Tỉnh Quảng Ninh           313,315
+Tỉnh Tây Ninh                 311
+Tỉnh Đăk Lăk                  317
+Tỉnh Đăk Nông                 317
+Tỉnh Đồng Nai                 317
+T0c 319: đọc 278,718 dòng → qua lưới thô 0 → giữ 0 công trình ≤ 150 m quanh tin (loại 278,718: xa tin); theo vùng: {}; 0 MB; 1 s
+T1a: đọc 1,570,076 way → giữ 319,460 đường có đoạn ≤ 250 m quanh tin (41 MB; 10 s)
+
+===== T0a chọn ô 2026-12-07 00:21:49 =====
+Tin (phát triển + kiểm tra cuối mới, chỉ tọa độ): 44,407; vùng: 18
+  o  n_tin  n_vung  http    gb cho_range  ti_le_tin  tai
+317  33189      13   200 1.913     bytes      0.747 True
+313   4694       4   200 3.724     bytes      0.106 True
+311   3610       5   200 3.282     bytes      0.081 True
+315   2912       2   200 0.575     bytes      0.066 True
+319      2       1   200 0.025     bytes      0.000 True
+tổng 9.52 GB ≤ trần 20.0 GB → tải mọi ô
+Ô theo vùng:
+vung
+Thành phố Hà Nội              313
+Thành phố Hải Phòng       313,315
+Thành phố Hồ Chí Minh     311,317
+Tỉnh Bà Rịa - Vũng Tàu    317,319
+Tỉnh Bình Dương           311,317
+Tỉnh Bình Phước           311,317
+Tỉnh Bình Thuận               317
+Tỉnh Hải Dương                313
+Tỉnh Khánh Hòa                317
+Tỉnh Long An              311,317
+Tỉnh Lâm Đồng                 317
+Tỉnh Ninh Thuận               317
+Tỉnh Phú Yên                  317
+Tỉnh Quảng Ninh           313,315
+Tỉnh Tây Ninh                 311
+Tỉnh Đăk Lăk                  317
+Tỉnh Đăk Nông                 317
+Tỉnh Đồng Nai                 317
+T0c 319: ob_319.parquet đã lọc (0 công trình gần tin; 2 tin cách công trình gần nhất 16,7 km) → XÓA file gốc data/external/open_buildings/319_buildings.csv.gz (00:21:56)
+  T0c 315: đọc 5 triệu dòng, giữ 229,334 (28 s, RAM tiến trình 0.42 GB)
+T0c 315: đã kiểm số dòng (285,266) → XÓA file gốc D:/geo_tam/open_buildings/315_buildings.csv.gz để lấy lại chỗ
+T0c 315: đọc 6,222,368 dòng → qua lưới thô 1,076,068 → giữ 285,266 công trình ≤ 150 m quanh tin (loại 5,937,102: xa tin; trong đó 0 hình hỏng hoặc < 1 m²); theo vùng: {'haiphong': 155378, 'quangninh': 129740, 'haiduong': 148}; 37 MB; 37 s
+  T0c 317: đọc 5 triệu dòng, giữ 696,290 (59 s, RAM tiến trình 0.56 GB)
+  T0c 317: đọc 10 triệu dòng, giữ 1,392,191 (132 s, RAM tiến trình 0.77 GB)
+  T0c 317: đọc 15 triệu dòng, giữ 2,088,908 (214 s, RAM tiến trình 0.91 GB)
+  T0c 317: đọc 20 triệu dòng, giữ 2,784,962 (304 s, RAM tiến trình 1.08 GB)
+T0c 317: đã kiểm số dòng (2,837,949) → XÓA file gốc D:/geo_tam/open_buildings/317_buildings.csv.gz để lấy lại chỗ
+T0c 317: đọc 20,380,767 dòng → qua lưới thô 9,090,280 → giữ 2,837,949 công trình ≤ 150 m quanh tin (loại 17,542,818: xa tin; trong đó 0 hình hỏng hoặc < 1 m²); theo vùng: {'hochiminh': 1232014, 'binhduong': 406699, 'daklak': 272466, 'dongnai': 262696, 'khanhhoa': 220950, 'bariavungtau': 203530, 'lamdong': 85075, 'binhthuan': 70789, 'binhphuoc': 26849, 'longan': 22559, 'phuyen': 18150, 'ninhthuan': 11790, 'daknong': 4382}; 371 MB; 322 s
+
+===== T1 đặc trưng hình thái 2026-12-07 00:28:33; vùng: ['phuyen', 'khanhhoa'] =====
+
+===== T1 đặc trưng hình thái 2026-12-07 00:51:41; vùng: ['phuyen', 'khanhhoa'] =====
+T1 phuyen: 119 tin, 18,150 công trình; khớp 73.1% (chứa điểm 22.7%); A–C,G 0 s, D–E 0 s, F 0 s; RAM 0.50 GB
+T1 khanhhoa: 2,279 tin, 220,950 công trình; khớp 68.8% (chứa điểm 16.2%); A–C,G 1 s, D–E 1 s, F 2 s; RAM 0.53 GB
+  T0c 311: đọc 5 triệu dòng, giữ 33,452 (28 s, RAM tiến trình 0.34 GB)
+  T0c 311: đọc 10 triệu dòng, giữ 66,878 (56 s, RAM tiến trình 0.38 GB)
+  T0c 311: đọc 15 triệu dòng, giữ 100,263 (86 s, RAM tiến trình 0.40 GB)
+  T0c 311: đọc 20 triệu dòng, giữ 133,495 (114 s, RAM tiến trình 0.41 GB)
+  T0c 311: đọc 25 triệu dòng, giữ 166,933 (143 s, RAM tiến trình 0.42 GB)
+  T0c 311: đọc 30 triệu dòng, giữ 200,393 (172 s, RAM tiến trình 0.43 GB)
+T0c 311: đã kiểm số dòng (230,148) → XÓA file gốc D:/geo_tam/open_buildings/311_buildings.csv.gz để lấy lại chỗ
+T0c 311: đọc 34,450,503 dòng → qua lưới thô 1,299,573 → giữ 230,148 công trình ≤ 150 m quanh tin (loại 34,220,355: xa tin; trong đó 0 hình hỏng hoặc < 1 m²); theo vùng: {'hochiminh': 84256, 'longan': 69054, 'tayninh': 67936, 'binhduong': 8498, 'binhphuoc': 404}; 30 MB; 198 s
+  T0c 313: đọc 5 triệu dòng, giữ 88,597 (31 s, RAM tiến trình 0.39 GB)
+  T0c 313: đọc 10 triệu dòng, giữ 176,413 (62 s, RAM tiến trình 0.41 GB)
+  T0c 313: đọc 15 triệu dòng, giữ 264,921 (93 s, RAM tiến trình 0.43 GB)
+  T0c 313: đọc 20 triệu dòng, giữ 353,130 (124 s, RAM tiến trình 0.44 GB)
+  T0c 313: đọc 25 triệu dòng, giữ 441,958 (157 s, RAM tiến trình 0.46 GB)
+  T0c 313: đọc 30 triệu dòng, giữ 530,400 (188 s, RAM tiến trình 0.48 GB)
+  T0c 313: đọc 35 triệu dòng, giữ 618,218 (219 s, RAM tiến trình 0.50 GB)
+T0c 313: đã kiểm số dòng (696,577) → XÓA file gốc D:/geo_tam/open_buildings/313_buildings.csv.gz để lấy lại chỗ
+T0c 313: đọc 39,426,781 dòng → qua lưới thô 2,035,998 → giữ 696,577 công trình ≤ 150 m quanh tin (loại 38,730,204: xa tin; trong đó 0 hình hỏng hoặc < 1 m²); theo vùng: {'hanoi': 684911, 'haiphong': 5969, 'haiduong': 4677, 'quangninh': 1020}; 92 MB; 252 s
+
+===== T1 đặc trưng hình thái 2026-12-07 01:02:30; vùng: ['haiduong', 'ninhthuan', 'daknong', 'phuyen', 'tayninh', 'binhthuan', 'lamdong', 'longan', 'haiphong', 'quangninh', 'binhphuoc', 'khanhhoa', 'bariavungtau', 'dongnai', 'hanoi', 'daklak', 'binhduong', 'hochiminh'] =====
+T1 haiduong: 27 tin, 4,825 công trình; khớp 81.5% (chứa điểm 14.8%); A–C,G 0 s, D–E 0 s, F 0 s; RAM 0.40 GB
+T1 ninhthuan: 85 tin, 11,790 công trình; khớp 57.6% (chứa điểm 12.9%); A–C,G 0 s, D–E 0 s, F 0 s; RAM 0.45 GB
+T1 daknong: 111 tin, 4,382 công trình; khớp 47.7% (chứa điểm 9.0%); A–C,G 0 s, D–E 0 s, F 0 s; RAM 0.48 GB
+T1 phuyen: 119 tin, 18,150 công trình; khớp 73.1% (chứa điểm 22.7%); A–C,G 0 s, D–E 0 s, F 0 s; RAM 0.50 GB
+T1 tayninh: 826 tin, 67,936 công trình; khớp 60.8% (chứa điểm 15.3%); A–C,G 1 s, D–E 0 s, F 1 s; RAM 0.58 GB
+T1 binhthuan: 1,097 tin, 70,789 công trình; khớp 46.3% (chứa điểm 9.8%); A–C,G 1 s, D–E 0 s, F 1 s; RAM 0.60 GB
+T1 lamdong: 1,319 tin, 85,075 công trình; khớp 43.8% (chứa điểm 10.3%); A–C,G 1 s, D–E 0 s, F 1 s; RAM 0.65 GB
+T1 longan: 1,373 tin, 91,613 công trình; khớp 53.5% (chứa điểm 11.2%); A–C,G 0 s, D–E 0 s, F 1 s; RAM 0.68 GB
+T1 haiphong: 1,484 tin, 161,347 công trình; khớp 89.1% (chứa điểm 15.4%); A–C,G 1 s, D–E 0 s, F 2 s; RAM 0.76 GB
+T1 quangninh: 1,485 tin, 130,760 công trình; khớp 75.2% (chứa điểm 16.4%); A–C,G 1 s, D–E 0 s, F 2 s; RAM 0.75 GB
+T1 binhphuoc: 1,671 tin, 27,253 công trình; khớp 24.2% (chứa điểm 4.8%); A–C,G 0 s, D–E 0 s, F 1 s; RAM 0.70 GB
+T1 khanhhoa: 2,279 tin, 220,950 công trình; khớp 68.8% (chứa điểm 16.2%); A–C,G 1 s, D–E 1 s, F 2 s; RAM 0.89 GB
+T1 bariavungtau: 2,593 tin, 203,530 công trình; khớp 52.4% (chứa điểm 12.1%); A–C,G 1 s, D–E 1 s, F 2 s; RAM 0.93 GB
+T1 dongnai: 3,029 tin, 262,696 công trình; khớp 51.6% (chứa điểm 15.2%); A–C,G 1 s, D–E 1 s, F 2 s; RAM 1.06 GB
+T1 hanoi: 4,610 tin, 684,911 công trình; khớp 93.9% (chứa điểm 45.8%); A–C,G 2 s, D–E 2 s, F 7 s; RAM 1.12 GB
+T1 daklak: 4,645 tin, 272,466 công trình; khớp 65.2% (chứa điểm 16.0%); A–C,G 2 s, D–E 1 s, F 4 s; RAM 0.83 GB
+T1 binhduong: 7,181 tin, 415,197 công trình; khớp 68.7% (chứa điểm 20.9%); A–C,G 2 s, D–E 2 s, F 7 s; RAM 0.93 GB
+T1 hochiminh: 10,473 tin, 1,316,270 công trình; khớp 80.0% (chứa điểm 28.6%); A–C,G 5 s, D–E 7 s, F 14 s; RAM 1.65 GB
+Độ phủ khớp khối theo vùng:
+                  vung  n_tin  ti_le_khop  ti_le_chua_diem
+      Thành phố Hà Nội   4610       0.939            0.458
+   Thành phố Hải Phòng   1484       0.891            0.154
+ Thành phố Hồ Chí Minh  10473       0.800            0.286
+Tỉnh Bà Rịa - Vũng Tàu   2593       0.524            0.121
+       Tỉnh Bình Dương   7181       0.687            0.209
+       Tỉnh Bình Phước   1671       0.242            0.048
+       Tỉnh Bình Thuận   1097       0.463            0.098
+        Tỉnh Hải Dương     27       0.815            0.148
+        Tỉnh Khánh Hòa   2279       0.688            0.162
+          Tỉnh Long An   1373       0.535            0.112
+         Tỉnh Lâm Đồng   1319       0.438            0.103
+       Tỉnh Ninh Thuận     85       0.576            0.129
+          Tỉnh Phú Yên    119       0.731            0.227
+       Tỉnh Quảng Ninh   1485       0.752            0.164
+         Tỉnh Tây Ninh    826       0.608            0.153
+          Tỉnh Đăk Lăk   4645       0.652            0.160
+         Tỉnh Đăk Nông    111       0.477            0.090
+         Tỉnh Đồng Nai   3029       0.516            0.152
+                   Gộp  44407       0.688            0.217
+T1 xong: 44,407 tin × 36 cột (89 s)
+
+===== T2 đánh giá 2026-12-07 01:04:02 (pid 29668) =====
+38,480 tin phát triển, 8,271 đơn vị, 18 vùng; E++ 66 cột; cột hình thái: A 7, B 5, C 1, D 18, E 3, F 1, G 1, GOI 36
+  seed 42: xong (155 s); MdAPE nền 25.643%
+  seed 43: xong (313 s); MdAPE nền 25.483%
+(a) xong (355 s)
+  bỏ hochiminh (10,473 tin): Δ MdAPE gói -2.14 điểm % (382 s)
+  bỏ binhduong (5,903 tin): Δ MdAPE gói -2.23 điểm % (411 s)
+  bỏ daklak (3,976 tin): Δ MdAPE gói +1.45 điểm % (439 s)
+  bỏ hanoi (3,882 tin): Δ MdAPE gói -2.02 điểm % (466 s)
+  bỏ dongnai (2,330 tin): Δ MdAPE gói -1.72 điểm % (495 s)
+  bỏ bariavungtau (2,161 tin): Δ MdAPE gói -1.24 điểm % (525 s)
+  bỏ khanhhoa (1,734 tin): Δ MdAPE gói +5.23 điểm % (554 s)
+  bỏ binhphuoc (1,509 tin): Δ MdAPE gói -24.63 điểm % (584 s)
+  bỏ longan (1,204 tin): Δ MdAPE gói -1.14 điểm % (614 s)
+  bỏ haiphong (1,194 tin): Δ MdAPE gói -2.15 điểm % (644 s)
+  bỏ quangninh (1,164 tin): Δ MdAPE gói -1.56 điểm % (673 s)
+  bỏ lamdong (1,090 tin): Δ MdAPE gói +4.12 điểm % (702 s)
+  bỏ binhthuan (913 tin): Δ MdAPE gói -2.28 điểm % (732 s)
+  bỏ tayninh (700 tin): Δ MdAPE gói -0.66 điểm % (761 s)
+  bỏ daknong (100 tin): Δ MdAPE gói +8.55 điểm % (791 s)
+  bỏ ninhthuan (64 tin): Δ MdAPE gói -18.39 điểm % (820 s)
+  bỏ phuyen (62 tin): Δ MdAPE gói -12.64 điểm % (850 s)
+  bỏ haiduong (21 tin): Δ MdAPE gói +7.44 điểm % (879 s)
+(a)+(b):
+  y  seed  n_cot  MdAPE_nen  dMdAPE  dMdAPE_lo  dMdAPE_hi  dMdAPE_lo_holm  dMdAPE_hi_holm    dR2  dR2_lo  dR2_hi  dPPE10  n_vung_cai_thien
+  A    42      7    25.6429  0.0069    -0.2487     0.2688         -0.2487          0.2688 0.0004 -0.0002  0.0011  0.3560                 9
+  B    42      5    25.6429  0.1162    -0.1248     0.3683         -0.1983          0.4385 0.0002 -0.0004  0.0008  0.1195                 8
+  C    42      1    25.6429 -0.0716    -0.3445     0.1952         -0.3873          0.2488 0.0010  0.0002  0.0017  0.1247                 7
+  D    42     18    25.6429 -0.7053    -1.0542    -0.3665         -1.1857         -0.2658 0.0033  0.0023  0.0045  0.6497                11
+  E    42      3    25.6429 -0.0960    -0.3750     0.1837         -0.4643          0.2612 0.0005 -0.0006  0.0015  0.3015                 8
+  F    42      1    25.6429 -0.1980    -0.4835     0.0458         -0.5760          0.1533 0.0012  0.0005  0.0019  0.1273                 9
+  G    42      1    25.6429 -0.0509    -0.3475     0.2610         -0.4024          0.2965 0.0008 -0.0001  0.0015  0.3067                10
+GOI    42     36    25.6429 -0.5420    -0.8868    -0.2147         -1.0042         -0.1021 0.0029  0.0018  0.0040  0.4886                13
+  A    43      7    25.4833 -0.0467    -0.2414     0.1784             NaN             NaN 0.0005 -0.0002  0.0012  0.2209                 9
+  B    43      5    25.4833 -0.0810    -0.2894     0.1763             NaN             NaN 0.0005 -0.0002  0.0012  0.0520                 8
+  C    43      1    25.4833 -0.1954    -0.4118     0.0749             NaN             NaN 0.0007 -0.0000  0.0014  0.0364                 7
+  D    43     18    25.4833 -0.5924    -0.8633    -0.2985             NaN             NaN 0.0030  0.0020  0.0041  0.2885                11
+  E    43      3    25.4833 -0.2208    -0.4258     0.0772             NaN             NaN 0.0007 -0.0001  0.0016  0.1559                 8
+  F    43      1    25.4833 -0.1662    -0.3609     0.1221             NaN             NaN 0.0003 -0.0007  0.0011 -0.0130                 9
+  G    43      1    25.4833 -0.1306    -0.3691     0.1284             NaN             NaN 0.0007 -0.0002  0.0015  0.1195                10
+GOI    43     36    25.4833 -0.4794    -0.7380    -0.1823             NaN             NaN 0.0022  0.0011  0.0034  0.1637                13
+Kết luận:
+  A: không đạt (Holm s42 không; s43 cùng dấu có; vùng cải thiện 9/18)
+  B: không đạt (Holm s42 không; s43 cùng dấu có; vùng cải thiện 8/18)
+  C: không đạt (Holm s42 không; s43 cùng dấu có; vùng cải thiện 7/18)
+  D: đạt (Holm s42 có; s43 cùng dấu có; vùng cải thiện 11/18)
+  E: không đạt (Holm s42 không; s43 cùng dấu có; vùng cải thiện 8/18)
+  F: không đạt (Holm s42 không; s43 cùng dấu có; vùng cải thiện 9/18)
+  G: không đạt (Holm s42 không; s43 cùng dấu có; vùng cải thiện 10/18)
+  GOI: đạt (Holm s42 có; s43 cùng dấu có; vùng cải thiện 13/18)
+Mô tả (seed 42, cả gói):
+        pham_vi     n  dMdAPE  dMdAPE_lo  dMdAPE_hi   dR2
+            Gộp 38480  -0.542     -0.887     -0.215 0.003
+Nhà (không Đất)  9564  -0.346     -0.783      0.028 0.004
+            Đất 28916  -0.626     -0.999     -0.270 0.005
+  Tin khớp khối 26393  -0.195     -0.503      0.116 0.003
+ Tin không khớp 12087  -1.620     -2.589     -0.787 0.007
+    Nhà và khớp  9153  -0.221     -0.692      0.083 0.003
+T2 xong (963 s)
+
+===== T2b kiểm thêm 2026-12-07 01:20:55 =====
+Phép giả D xáo: Δ MdAPE +0.120 [-0.150; +0.391], ΔR² -0.0002 [-0.0010; +0.0006]
+Đã vẽ lại figures/fig_geo_t_nhom.png
+
+===== T2b kiểm thêm 2026-12-07 05:20:24 =====
+Phép giả D xáo: Δ MdAPE +0.120 [-0.150; +0.391], ΔR² -0.0002 [-0.0010; +0.0006]
+Đã vẽ lại figures/fig_geo_t_nhom.png

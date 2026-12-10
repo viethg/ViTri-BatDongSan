@@ -1,0 +1,5 @@
+===== w5 kiểm chứng đợt 2 — phần kiem_chung (2026-12-05 10:59) =====
+  cấu hình results/w5/c2b_cau_hinh_dot2.json md5 d413f66cc8a7063dbb1a26b6db73059e (da_khoa = True); script md5 b441333dabe1fb84346ce2e2a2512786; do_dot2_lib md5 3063bbe6638aceeb81a9846480556a2c; do_dot1_lib md5 28cbad80ead53ba3002b0cb164517c27; bảng biến dự án md5 7516df1e0fb46ebce151e1346bbcbd2b
+  Mẫu: 61,974 tin phần kiem_chung có dự án; {'Hà Nội': 352, 'Hồ Chí Minh': 293} dự án; 536 khu
+  30 lượt cấp căn + giữa dự án (6 đặc tả); 2000 lần bootstrap theo khu, seed 42; 6 tiến trình
+  có phép so trong phường (P3 cấp tin): nạp thêm mọi tin của phần, kể cả tin không có dự án; nhóm FE = phường, bootstrap riêng theo nhom_chia

@@ -1,0 +1,73 @@
+{
+ "tong": "xong",
+ "pid": 21280,
+ "lenh_chay_lai": [
+  "src/geo/t0_chay.py"
+ ],
+ "t0a_o": {
+  "trang_thai": "bo_qua_da_co"
+ },
+ "t0c_loc_319": {
+  "trang_thai": "bo_qua_da_co"
+ },
+ "t0c_loc_315": {
+  "trang_thai": "xong",
+  "ma_thoat": 0,
+  "giay": 39,
+  "lan": 1,
+  "luc": "2026-12-07 00:22:36"
+ },
+ "t0c_loc_317": {
+  "trang_thai": "xong",
+  "ma_thoat": 0,
+  "giay": 324,
+  "lan": 1,
+  "luc": "2026-12-07 00:28:00"
+ },
+ "t0c_loc_311": {
+  "trang_thai": "xong",
+  "ma_thoat": 0,
+  "giay": 1752,
+  "lan": 1,
+  "luc": "2026-12-07 00:58:13"
+ },
+ "t0c_loc_313": {
+  "trang_thai": "xong",
+  "ma_thoat": 0,
+  "giay": 254,
+  "lan": 1,
+  "luc": "2026-12-07 01:02:27"
+ },
+ "t1a_duong": {
+  "trang_thai": "bo_qua_da_co"
+ },
+ "t1_dac_trung": {
+  "trang_thai": "xong",
+  "ma_thoat": 0,
+  "giay": 92,
+  "lan": 1,
+  "luc": "2026-12-07 01:03:59"
+ },
+ "t2_danh_gia": {
+  "trang_thai": "xong",
+  "ma_thoat": 0,
+  "giay": 966,
+  "lan": 1,
+  "luc": "2026-12-07 01:20:06"
+ },
+ "t9_cham": {
+  "trang_thai": "xong",
+  "ma_thoat": 0,
+  "giay": 10,
+  "lan": 2,
+  "luc": "2026-12-07 05:27:32"
+ },
+ "t8_tong_hop": {
+  "trang_thai": "xong",
+  "ma_thoat": 0,
+  "giay": 1,
+  "lan": 1,
+  "luc": "2026-12-07 05:27:33"
+ },
+ "buoc_loi": []
+}

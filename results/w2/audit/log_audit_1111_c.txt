@@ -1,0 +1,79 @@
+
+====================================================================================================
+A1. SỐ TIN THEO 3 QUY TẮC; THÊM BAO NHIÊU TIN, ĐƠN VỊ; MẪU 150 TIN
+====================================================================================================
+Quy tắc A: còn 50,537 tin (thêm +0 so với A) | đơn vị 3,962 (thêm +0) | đơn vị ≥10 tin 1,166 | mọi tin A còn trong A: True | 150 tin mẫu còn trong A: 150/150 | nhà/đất 22,514/28,023
+Quy tắc B: còn 51,768 tin (thêm +1,231 so với A) | đơn vị 3,962 (thêm +0) | đơn vị ≥10 tin 1,184 | mọi tin A còn trong B: True | 150 tin mẫu còn trong B: 150/150 | nhà/đất 23,375/28,393
+Quy tắc C: còn 51,240 tin (thêm +703 so với A) | đơn vị 3,963 (thêm +1) | đơn vị ≥10 tin 1,175 | mọi tin A còn trong C: True | 150 tin mẫu còn trong C: 150/150 | nhà/đất 22,778/28,462
+Cách đo: chạy lại dedup_labels (nguyên văn notebook R2) trên df_scope_nodedup; giữ tin mới nhất mỗi nhóm; đơn vị = norm_key(tên đường)|phường như eval_lib.
+Mẫu 150 tin: W2/step_a_e.py dòng 84–89 giữ nguyên label_sample.csv nếu file đã có, nên chạy lại không đổi mẫu.
+
+====================================================================================================
+A2. GIÁ TRỊ KHÁC NHAU TRONG NHÓM (QUY TẮC A, CỘT GỐC CHƯA LÀM SẠCH, BỎ Ô TRỐNG)
+====================================================================================================
+Mặt tiền: 1,978 nhóm có ≥2 giá trị khác nhau. Tỉ số lớn nhất/nhỏ nhất: phân vị 25/50/75/90/99 = 1.04 / 1.11 / 1.41 / 2.00 / 6.60; lớn nhất 25.2
+  lệch > 20% (tỉ số > 1,2): 700 nhóm; tỉ số ≥ 9 (nghi lỗi ×10): 17 nhóm
+Số tầng: 232 nhóm có ≥2 giá trị khác; lệch ≥ 2 tầng: 33 nhóm; phân bố độ lệch: {1.0: 199, 2.0: 21, 3.0: 8, 4.0: 3, 5.0: 1}
+Giá trong 662 nhóm bắc cầu: lệch > 10%: 97 nhóm; giá giống hệt (chỉ khác diện tích): 121; diện tích lệch > 10%: 39; phân vị 50/90 tỉ số giá 1.014/1.140
+Cách đo: cột gốc frontage_width/floor_count của df_scope_nodedup, chỉ giá trị > 0; tỉ số trong từng nhóm theo quy tắc A có ≥2 tin.
+
+====================================================================================================
+A3. MẪU NHÓM ĐỂ ĐỌC → W2/audit/dedup_mau.txt
+====================================================================================================
+Đã ghi; 20 nhóm trộn loại (T01–T20, seed 42, cùng cách chọn với nhom_tron_loai_20.txt) và 10 nhóm bắc cầu lớn nhất (B01–B10).
+
+====================================================================================================
+B1. NHÓM CHIA FOLD = ĐƠN VỊ + LIÊN KẾT GẦN TRÙNG (i), (iii) + LIÊN KẾT BẮC CẦU BỊ TÁCH THEO QUY TẮC C
+====================================================================================================
+A, chỉ đơn vị (hiện tại): 50,537 tin | 3,962 đơn vị → 3,962 nhóm | nhóm lớn nhất 647 tin | nhóm ≥2 đơn vị: 0 | cỡ 5 fold: [9532, 10776, 10553, 10378, 9298] (lệch lớn/nhỏ 1.16)
+A + (i) + (iii): 50,537 tin | 3,962 đơn vị → 3,858 nhóm | nhóm lớn nhất 909 tin | nhóm ≥2 đơn vị: 93 | cỡ 5 fold: [11320, 9206, 9413, 9672, 10926] (lệch lớn/nhỏ 1.23)
+C, chỉ đơn vị: 51,240 tin | 3,963 đơn vị → 3,963 nhóm | nhóm lớn nhất 654 tin | nhóm ≥2 đơn vị: 0 | cỡ 5 fold: [9883, 11714, 10998, 9850, 8795] (lệch lớn/nhỏ 1.33)
+C + (i) + (iii) + bắc cầu của A: 51,240 tin | 3,963 đơn vị → 3,807 nhóm | nhóm lớn nhất 921 tin | nhóm ≥2 đơn vị: 127 | cỡ 5 fold: [10307, 9938, 9926, 11607, 9462] (lệch lớn/nhỏ 1.23)
+Ghi chú: (iii) nối các tin cùng đơn vị nên không làm gộp thêm đơn vị nào; vẫn đưa vào cho đúng yêu cầu.
+
+====================================================================================================
+B2. PHƯỜNG CHƯA THẤY: TIN TRONG NHÓM GẦN TRÙNG KHÁC PHƯỜNG
+====================================================================================================
+Tập A (50,537 tin): (ii) cùng (tiêu đề, giá, diện tích) khác phường: 68 tin
+Tập C (51,240 tin): (ii) cùng (tiêu đề, giá, diện tích) khác phường: 68 tin | tin C nằm trong nhóm A trải ≥2 phường: 60
+Nhóm fold B1 (C + liên kết) trải ≥2 phường: 24 nhóm, 5,212 tin
+
+====================================================================================================
+B3. ĐỊNH NGHĨA GẦN TRÙNG (ii) VÀ VÌ SAO 34 ≠ 354
+====================================================================================================
+Khóa (tiêu đề chuẩn hóa, giá, diện tích), khác phường: 34 nhóm / 68 tin
+Khóa (tiêu đề chuẩn hóa, giá, diện tích), khác đơn vị (khác đường HOẶC khác phường): 354 nhóm / 710 tin
+Tiêu đề chuẩn hóa = NFC, chữ thường, gộp mọi khoảng trắng thành một, bỏ khoảng trắng đầu/cuối; giá = price_vnd; diện tích = area; phường = ward_name (NFC); đơn vị = unit_cv.
+
+====================================================================================================
+C. REGEX "m2": PHÂN LOẠI TOÀN BỘ CA (từ W2/audit/m2_tat_ca.csv)
+====================================================================================================
+Thứ tự xét: (a) số ≥ 10 + 'm2' (kể cả số có phần lẻ); (b) số < 10 có phần lẻ + 'm2'; (c) số nguyên 1 chữ số + 'm2'; (d) còn lại.
+Trong (a): số có phần lẻ 12 ca (ví dụ 13,8m2, 51,6m2).
+    dac_trung loai  so_ca  vao_mo_hinh  co_cot_goc  goc_khop_x  goc_khop_x_cong_0_2  ti_le_khop_x  ti_le_khop_x_cong_0_2
+     mặt tiền    a     38            8          30          21                    2         0.700                  0.067
+     mặt tiền    b     21            3          18          16                    0         0.889                  0.000
+     mặt tiền    c    110           20          90          19                   63         0.211                  0.700
+     mặt tiền    d     12            1          10           0                    0         0.000                  0.000
+độ rộng đường    a     43           28          15           5                    0         0.333                  0.000
+độ rộng đường    b      4            3           1           1                    0         1.000                  0.000
+độ rộng đường    c     14            8           6           1                    4         0.167                  0.667
+x = số đứng trước 'm2'; x + 0,2 = giá trị regex hiện tại; khớp = lệch ≤ 0,05 m.
+Nếu áp quy tắc (a) bỏ, (b) lấy x, (c) để trống trừ khi có cột gốc, (d) giữ: số giá trị mô hình đổi:
+dac_trung      loai_m2
+mặt tiền       a           8
+               b           3
+               c          20
+độ rộng đường  a          28
+               b           3
+               c           8
+Tổng đổi: 70 (thành trống: 64; thành x: 6)
+
+====================================================================================================
+D. TÍNH HỢP LÝ TRÊN MỌI GIÁ TRỊ HỢP NHẤT (tab_features.parquet; chỉ đếm)
+====================================================================================================
+độ rộng đường ≥ 20 m và mô tả có kiệt/hẻm/ngõ: 304 tin | nguồn giá trị: {'regex': 187, 'goc': 117} | trong đó thuộc ca 'm2' đã vào mô hình: 20
+chiều sâu = diện tích/mặt tiền < 3 m: 45 tin | nguồn giá trị: {'goc': 29, 'regex': 16} | trong đó thuộc ca 'm2' đã vào mô hình: 1
+chiều sâu = diện tích/mặt tiền > 60 m: 170 tin | nguồn giá trị: {'goc': 155, 'regex': 15} | trong đó thuộc ca 'm2' đã vào mô hình: 0
+mặt tiền > 30 m ở nhóm nhà (Nhà, Biệt thự/Nhà liền kề, Shophouse): 66 tin | nguồn giá trị: {'goc': 57, 'regex': 9} | trong đó thuộc ca 'm2' đã vào mô hình: 0
+5 ví dụ mỗi loại: W2/audit/hop_ly_vi_du.txt

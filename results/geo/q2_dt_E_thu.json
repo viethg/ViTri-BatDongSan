@@ -1,0 +1,53 @@
+{
+ "nhom": "E",
+ "bat_dau": "2026-12-06 23:17:22",
+ "so_phan_tu": {
+  "E1__duong_sat": 1186,
+  "E2__cong_nghiep": 1922,
+  "E3__nghia_trang": 2476,
+  "E4__cao_toc_trunk": 18892,
+  "E5__kenh_rach": 11792,
+  "E6__song_ho": 10433,
+  "E7__cong_vien_xanh": 14320,
+  "E8__chua_nha_tho": 5338
+ },
+ "trang_thai": "xong",
+ "giay": 2,
+ "cot": [
+  "E1__duong_sat_kc_m",
+  "E1__duong_sat_trong_300m",
+  "E2__cong_nghiep_kc_m",
+  "E2__cong_nghiep_trong_300m",
+  "E3__nghia_trang_kc_m",
+  "E3__nghia_trang_trong_300m",
+  "E4__cao_toc_trunk_kc_m",
+  "E4__cao_toc_trunk_trong_100m",
+  "E5__kenh_rach_kc_m",
+  "E5__kenh_rach_trong_100m",
+  "E6__song_ho_kc_m",
+  "E6__song_ho_trong_200m",
+  "E7__cong_vien_xanh_kc_m",
+  "E7__cong_vien_xanh_trong_300m",
+  "E8__chua_nha_tho_kc_m",
+  "E8__chua_nha_tho_trong_100m"
+ ],
+ "ti_le_thieu": {
+  "E1__duong_sat_kc_m": 0.0,
+  "E1__duong_sat_trong_300m": 0.0,
+  "E2__cong_nghiep_kc_m": 0.0,
+  "E2__cong_nghiep_trong_300m": 0.0,
+  "E3__nghia_trang_kc_m": 0.0,
+  "E3__nghia_trang_trong_300m": 0.0,
+  "E4__cao_toc_trunk_kc_m": 0.0,
+  "E4__cao_toc_trunk_trong_100m": 0.0,
+  "E5__kenh_rach_kc_m": 0.0,
+  "E5__kenh_rach_trong_100m": 0.0,
+  "E6__song_ho_kc_m": 0.0,
+  "E6__song_ho_trong_200m": 0.0,
+  "E7__cong_vien_xanh_kc_m": 0.0,
+  "E7__cong_vien_xanh_trong_300m": 0.0,
+  "E8__chua_nha_tho_kc_m": 0.0,
+  "E8__chua_nha_tho_trong_100m": 0.0
+ },
+ "ket_thuc": "2026-12-06 23:17:24"
+}

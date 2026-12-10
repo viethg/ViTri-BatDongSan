@@ -1,0 +1,31 @@
+10 tin bị hàng rào IQR (thang log, theo loại hình) cắt mà ngưỡng chọn [0.5; 1500] giữ lại; ngẫu nhiên seed 42 trong 1,743 tin (dưới hàng rào 1554, trên 189).
+ 1. r95944 | Nhà | Cẩm Lệ / Hòa An / Hoàng Văn Thái | 1.65 tỷ | 120 m² | 13.8 tr/m² | dưới hàng rào
+    tiêu đề: Bán nhà 3 tầng mặt tiền 120m2, ô tô thông thoáng tại Hoàng Văn Thái, Đà Nẵng
+    mô tả  : Nhà ba lá Hoàng Văn Thái, Kiệt ô tô thông. Diện tích khủng 120m2. Công năng sử dụng 4 phòng ngủ, WC, phòng khách, sân để ô tô. Bán công chứng vi bằng. Giá chào bán 1 tỷ 650 triệu đồng, có thương lượng
+ 2. r99370 | Đất | Hòa Vang / Hòa Tiến / ĐT 605 | 1.35 tỷ | 126 m² | 10.7 tr/m² | dưới hàng rào
+    tiêu đề: Cần bán lô đất Hoà Tiến - Gần Chợ Lệ Trạch - Đà Nẵng
+    mô tả  : Một siêu phẩm đến từ Hòa Tiến, Đà Nẵng, gần chợ Lệ Trạch Diện tích: 126m2 ( 6 x 21 ) Hướng: Tây Nam Đường: ôtô 5m - thoáng mát Giá: 1 tỷ 350 triệu Cách chợ Lệ Trạch 1,5km, cách đường chính chỉ 150m, s
+ 3. r58869 | Đất | Hòa Vang / Hòa Tiến / ĐT 605 | 1.195 tỷ | 100 m² | 11.9 tr/m² | dưới hàng rào
+    tiêu đề: Đất đẹp thôn La Bông gần ADB5, ĐT 605 giá chỉ 1,195 tỷ
+    mô tả  : Diện tích: 100m² (5x20m), vuông vức. Hướng Đông mát mẻ, thông thoáng, view cánh đồng đẹp. Đường 4m, ô tô thông ra vào dễ dàng. 100m ra trục chính ADB5, 500m ra Nam Kỳ Khởi Nghĩa (Vành đai). Trường học
+ 4. r76446 | Đất | Hòa Vang / Hòa Khương / 14B | 0.76 tỷ | 125 m² | 6.08 tr/m² | dưới hàng rào
+    tiêu đề: CHỈ CÒN VÀI LÔ ĐẤT TRỤC CHÍNH ĐẠI HIỆP GIÁP RANH HOÀ KHƯƠNG GIÁ TỪ 760TRIỆU
+    mô tả  : CHỈ CÒN VÀI LÔ ĐẤT TRỤC CHÍNH ĐẠI HIỆP GIÁP RANH HOÀ KHƯƠNG GIÁ TỪ 760TRIỆU Giá chỉ: 760 TRIỆU / LÔ - 130m2 Vị trí cực đẹp Mặt tiền đường ô tô 5m, trục chính giao thông thuận tiện Cách tỉnh lộ chỉ 400
+ 5. r77680 | Đất | Hòa Vang / Hòa Phong / 14B | 2.3 tỷ | 695.7 m² | 3.31 tr/m² | dưới hàng rào
+    tiêu đề: Cơ hội siêu hời ngay trung tâm Hòa Vang anh chị nào đang tìm đất rộng, có sẵn nhà xưởng
+    mô tả  : Cơ hội siêu hời ngay trung tâm Hòa Vang. Anh chị nào đang tìm đất rộng, có sẵn nhà xưởng, đường ô tô tận nơi thì tin này không nên bỏ qua! Ngay UBND xã Hòa Vang. Tổng diện tích 695.7 m2. Trong đó có 2
+ 6. r72894 | Đất | Hòa Vang / Hòa Khương / 14B | 0.89 tỷ | 120 m² | 7.42 tr/m² | dưới hàng rào
+    tiêu đề: Bán nhanh 5 lô liền kề - Đối diện khu TDC Hoà Khương-Ngay vành đai Nam Kì Khởi Nghĩa
+    mô tả  : Bán nhanh 5 lô liền kề - Đối diện khu TDC Hoà Khương-Ngay vành đai Nam Kì Khởi Nghĩa Vị trí đắc địa: cách QL14B giao Vành Đai Nam Kỳ Khởi Nghĩa chỉ 800m, kết nối đường Biển & Bà Nà Hill Diện tích :120
+ 7. r33412 | Nhà | Ngũ Hành Sơn / Mỹ An / Trần Bạch Đằng | 145 tỷ | 243 m² | 597 tr/m² | trên hàng rào
+    tiêu đề: Chủ cần bán khách sạn 10T lô góc đường Trần Bạch Đằng doanh thu từ 600 tr. Khu An Thượng Đà Nẵng
+    mô tả  : Khách sạn đẳng cấp, Trần Bạch Đằng và An Thượng. Diện tích 243 m2 mặt tiền 18.5m đường 10.5 m vỉa hè 4m. + Khách sạn đẳng cấp sát biển, lô góc Trần Bạch Đằng. + Khách sạn cách biển Mỹ Khê chỉ 150m với
+ 8. r164470 | Đất | Hòa Vang / Hòa Ninh / ĐT 602 | 5.85 tỷ | 900 m² | 6.5 tr/m² | dưới hàng rào
+    tiêu đề: Đất biệt thự nhà vườn Xã Bà Nà. Diện tích 900m2 full thổ cư
+    mô tả  : Đất biệt thự nhà vườn Xã Bà Nà. Diện tích 900m2 full thổ cư. - Vị trí: Dưới chân Bà Nà. Khu vực sầm uất nhất khu vực. Tập trung nhiều nhà vườn nhất Hòa Ninh. - DT: 900m2. Ngang 30m dài 30m. Vuông vức.
+ 9. r96581 | Đất | Hòa Vang / Hòa Sơn / DH2 | 1.4 tỷ | 125 m² | 11.2 tr/m² | dưới hàng rào
+    tiêu đề: Chủ gửi bán lô đất kiệt ô tô thông tổ dân phố Xuân Phú- Phường Hòa Khánh- TP Đà Nẵng. Gần đường DH2
+    mô tả  : Chính chủ gửi bán lô đất kiệt tổ dân phố Xuân Phú, Phường Hòa Khánh mới, TP. Đà Nẵng. Diện tích: 125m2/lô (5x25)m (đất ở đô thị). Hướng: Tây Bắc. Đường ô tô thông, cách đường nhựa 7m5 chỉ 80m, cách đư
+10. r185328 | Nhà | Ngũ Hành Sơn / Mỹ An / An Thượng 2 | 44 tỷ | 90 m² | 489 tr/m² | trên hàng rào
+    tiêu đề: Bán toà căn hộ 7 tầng đường An Thượng 2 Khu phố Tây An Thượng Dòng tiền 105triệu/tháng
+    mô tả  : Bán toà căn hộ 7 tầng đường An Thượng 2 Khu phố Tây An Thượng Dòng tiền 105triệu/tháng Diện tích: 90m² ngang 5m Diện tích sàn : 542m2 Thiết kế 7 tầng 8 căn hộ khép kín và mặt bằng cho thuê. tiềm năng 

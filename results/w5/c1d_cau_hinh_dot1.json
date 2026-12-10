@@ -1,0 +1,279 @@
+{
+ "phien_ban": "khóa 04/12 tối — điều phối, decision_log điểm 434",
+ "da_khoa": true,
+ "seed": 42,
+ "n_boot": 2000,
+ "alpha": 0.05,
+ "nguong_khong_hieu_ung_pct": 1.0,
+ "min_du_an_bien_doi": 5,
+ "llm": {
+  "kham_pha": {
+   "duong_dan": "data/processed/w5/dac_diem_llm_kham_pha_or.parquet",
+   "md5": "8a198da0d236c15fa7f5f8f413fe60be"
+  },
+  "kiem_chung": {
+   "duong_dan": "data/processed/w5/dac_diem_llm.parquet",
+   "md5": "9a64da315ab65bfc5232b988d1b2f29c",
+   "ghi_chu": "bản gộp cuối, một bộ đọc (OpenRouter DeepSeek flash, Sail Research)"
+  }
+ },
+ "nguon": {
+  "can_goc": "regex",
+  "view_dep": "llm",
+  "tang_so": "llm (ưu tiên OpenRouter-DeepSeek > DeepSeek gọi thẳng > ernie, điểm 433)",
+  "tang_nhom": "chỉ DeepSeek (gọi thẳng hoặc qua OpenRouter); ernie → thiếu",
+  "nhieu_can": "llm; tin không gửi LLM = 0"
+ },
+ "nhom_b": {
+  "n_min_du_an": 20,
+  "tran_trong_so": 200,
+  "gay_km": 15,
+  "bien": {
+   "B2": "metro_800m",
+   "B8": "nuoc_cv_500m",
+   "B9": "mall_1km",
+   "B10": "kho_chiu_500m"
+  }
+ },
+ "gia_thuyet": [
+  {
+   "ma": "L0",
+   "loai": "mo_ta",
+   "ten": "phân rã phương sai quận → phường → dự án → trong dự án"
+  },
+  {
+   "ma": "B1",
+   "loai": "quyet_dinh",
+   "chieu": "-",
+   "ten": "xa trung tâm rẻ dần (dốc 0–15 km, % mỗi km)",
+   "nhom_b": [
+    "B1",
+    "dốc 0–15 km (mỗi km)"
+   ]
+  },
+  {
+   "ma": "B2",
+   "loai": "quyet_dinh",
+   "chieu": "+",
+   "ten": "ga metro trong 800 m",
+   "nhom_b": [
+    "B2",
+    "metro_800m"
+   ]
+  },
+  {
+   "ma": "B8",
+   "loai": "quyet_dinh",
+   "chieu": "+",
+   "ten": "mặt nước / công viên lớn trong 500 m",
+   "nhom_b": [
+    "B8",
+    "nuoc_cv_500m"
+   ]
+  },
+  {
+   "ma": "B9",
+   "loai": "quyet_dinh",
+   "chieu": "+",
+   "ten": "trung tâm thương mại trong 1 km (định nghĩa sửa ở điểm 430)",
+   "nhom_b": [
+    "B9",
+    "mall_1km"
+   ]
+  },
+  {
+   "ma": "B10",
+   "loai": "quyet_dinh",
+   "chieu": "-",
+   "ten": "nghĩa trang / bãi rác / khu công nghiệp trong 500 m",
+   "nhom_b": [
+    "B10",
+    "kho_chiu_500m"
+   ]
+  },
+  {
+   "ma": "A1",
+   "loai": "quyet_dinh",
+   "chieu": "+",
+   "ten": "tầng cao đắt hơn (tuyến tính; báo % mỗi 10 tầng = e^(10β) − 1)",
+   "mo_hinh": {
+    "mau": "tin có tang_so",
+    "bien": [
+     "tang_so0"
+    ],
+    "huong": false
+   },
+   "dai_luong": "tang_so0",
+   "nhan": 10
+  },
+  {
+   "ma": "A3",
+   "loai": "quyet_dinh",
+   "chieu": "-",
+   "ten": "ban công Tây + Tây Nam so với Đông Nam + Nam (như 1a, mọi tin)",
+   "mo_hinh": {
+    "mau": "tất cả tin",
+    "bien": [],
+    "huong": true
+   },
+   "dai_luong": "A3"
+  },
+  {
+   "ma": "A4",
+   "loai": "phu",
+   "chieu": "+",
+   "ten": "view mặt nước / công viên (LLM; xuống phụ theo luật điểm 432)",
+   "mo_hinh": {
+    "mau": "bỏ nhieu_can",
+    "bien": [
+     "view_dep"
+    ],
+    "huong": false
+   },
+   "dai_luong": "view_dep"
+  },
+  {
+   "ma": "A5",
+   "loai": "quyet_dinh",
+   "chieu": "+",
+   "ten": "căn góc (regex, mọi tin)",
+   "mo_hinh": {
+    "mau": "bỏ nhieu_can",
+    "bien": [
+     "can_goc"
+    ],
+    "huong": false
+   },
+   "dai_luong": "can_goc"
+  }
+ ],
+ "phep_phu": [
+  {
+   "ma": "A1",
+   "chieu": "-",
+   "ten": "cờ tầng ≤ 3 so với > 3",
+   "mo_hinh": {
+    "mau": "tin có tang_so",
+    "bien": [
+     "tang_le3"
+    ],
+    "huong": false
+   },
+   "dai_luong": "tang_le3"
+  },
+  {
+   "ma": "A1",
+   "chieu": "+",
+   "ten": "gãy khúc tại tầng 20: dốc tầng 1–20",
+   "mo_hinh": {
+    "mau": "tin có tang_so",
+    "bien": [
+     "tang_s1_20",
+     "tang_s2_20"
+    ],
+    "huong": false
+   },
+   "dai_luong": "tang_s1_20"
+  },
+  {
+   "ma": "A1",
+   "chieu": "+",
+   "ten": "gãy khúc tại tầng 20: dốc trên tầng 20",
+   "mo_hinh": {
+    "mau": "tin có tang_so",
+    "bien": [
+     "tang_s1_20",
+     "tang_s2_20"
+    ],
+    "huong": false
+   },
+   "dai_luong": "tang_s2_20"
+  },
+  {
+   "ma": "A2",
+   "chieu": "-",
+   "ten": "tầng 4, 13, 14 (kiểm soát tang_so)",
+   "mo_hinh": {
+    "mau": "tin có tang_so",
+    "bien": [
+     "tang_so0",
+     "tang_xau"
+    ],
+    "huong": false
+   },
+   "dai_luong": "tang_xau"
+  },
+  {
+   "ma": "A3",
+   "chieu": "-",
+   "ten": "cơ chế: A3 có kiểm soát view_dep + căn góc",
+   "mo_hinh": {
+    "mau": "bỏ nhieu_can",
+    "bien": [
+     "view_dep",
+     "can_goc"
+    ],
+    "huong": true
+   },
+   "dai_luong": "A3"
+  },
+  {
+   "ma": "A4",
+   "chieu": "+",
+   "ten": "view_dep chỉ trên tin đã đọc LLM",
+   "mo_hinh": {
+    "mau": "bỏ nhieu_can, chỉ tin đã đọc LLM",
+    "bien": [
+     "view_dep"
+    ],
+    "huong": false
+   },
+   "dai_luong": "view_dep"
+  },
+  {
+   "ma": "CHUNG",
+   "chieu": "+",
+   "ten": "đo chung A1 + A3 + A4 + A5 (tin có tang_so): tang_so",
+   "mo_hinh": {
+    "mau": "tin có tang_so",
+    "bien": [
+     "tang_so0",
+     "view_dep",
+     "can_goc"
+    ],
+    "huong": true
+   },
+   "dai_luong": "tang_so0"
+  },
+  {
+   "ma": "CHUNG",
+   "chieu": "+",
+   "ten": "đo chung A3 + A4 + A5 (mọi tin): view_dep",
+   "mo_hinh": {
+    "mau": "bỏ nhieu_can",
+    "bien": [
+     "view_dep",
+     "can_goc"
+    ],
+    "huong": true
+   },
+   "dai_luong": "view_dep"
+  },
+  {
+   "ma": "CHUNG",
+   "chieu": "+",
+   "ten": "đo chung A3 + A4 + A5 (mọi tin): căn góc",
+   "mo_hinh": {
+    "mau": "bỏ nhieu_can",
+    "bien": [
+     "view_dep",
+     "can_goc"
+    ],
+    "huong": true
+   },
+   "dai_luong": "can_goc"
+  }
+ ],
+ "tinh_chinh": "chung",
+ "ghi_chu": "Đại lượng quyết định đọc ở dòng 'chung' (gộp hai tỉnh, FE tỉnh × tháng); dòng từng tỉnh báo kèm. A3: kiểm cơ chế TP. HCM ≤ Hà Nội (mức giảm TP. HCM lớn hơn) đọc từ hai dòng tỉnh, không vào Holm. Holm: p hai phía từ bootstrap, p = 2·min((1 + #B ≤ 0), (1 + #B ≥ 0)) / (NB + 1); KTC sau hiệu chỉnh của giả thuyết hạng i (m giả thuyết) là KTC mức 1 − α/(m − i + 1). Luật đọc mục 3.3 áp trên KTC sau hiệu chỉnh; < min_du_an_bien_doi dự án có biến đổi → không đủ dữ liệu."
+}

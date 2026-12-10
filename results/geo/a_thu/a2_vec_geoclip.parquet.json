@@ -1,0 +1,5 @@
+{
+ "nguon": "pip geoclip 1.3.0, LocationEncoder() trọng số kèm gói (location_encoder_weights.pth 37,8 MB); đầu vào (vĩ độ, kinh độ)",
+ "so_diem": 200,
+ "so_chieu": 512
+}

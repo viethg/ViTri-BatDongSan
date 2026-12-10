@@ -1,0 +1,18 @@
+
+===== m1_tinh dn THỬ 2026-12-06 13:51:13 pid 29040 (bootstrap 50) =====
+dn: 43,187 tin, 74 cột + 4 cột mức giá khu vực; 2973 nhóm đơn vị; 27,369 khóa đăng lại; RAM trống 3.7 GB
+  dn n=200 lần 0: MdAPE (tập chính, 42,359 tin, bỏ đăng lại 628) A 24.04 | B 22.07 | C 20.87; vòng B 351 C 222; k 3.9 — 5 s; RAM trống 3.5 GB
+  dn n=200 lần 1: MdAPE (tập chính, 42,309 tin, bỏ đăng lại 678) A 24.15 | B 22.42 | C 21.10; vòng B 355 C 103; k 3.7 — 4 s; RAM trống 3.5 GB
+kiểm tương đương dn: 2/3 khớp; lệch tập đủ lớn nhất 0.00e+00; TB tập chính 24.10 vs 23.65 (lệch +0.45)
+KHÔNG KHỚP → dừng dn.
+  dich                                                            muc  gia_tri_m  gia_tri_k  nguong      lech   khop
+2   dn  A tập chính, TB 2 lần rút vs k_duong_cong_n H1 n=200 (20 lần)  24.095215  23.648511     0.3  0.446704  False
+
+===== m1_tinh dn THỬ 2026-12-06 13:52:13 pid 20912 (bootstrap 50) =====
+dn: 43,187 tin, 74 cột + 4 cột mức giá khu vực; 2973 nhóm đơn vị; 27,369 khóa đăng lại; RAM trống 3.5 GB
+  dn n=200 lần 0: đã có, bỏ qua
+  dn n=200 lần 1: đã có, bỏ qua
+kiểm tương đương dn: 3/4 khớp; lệch tập đủ lớn nhất 0.00e+00; TB tập chính 24.10 vs 23.65 (lệch +0.45); chính geo_k cùng 2 lần rút: 24.09
+  dn n=1000 lần 0: MdAPE (tập chính, 39,717 tin, bỏ đăng lại 2,470) A 23.12 | B 17.11 | C 17.58; vòng B 227 C 162; k 3.6 — 7 s; RAM trống 3.5 GB
+  dn n=1000 lần 1: MdAPE (tập chính, 39,806 tin, bỏ đăng lại 2,381) A 23.29 | B 16.93 | C 17.18; vòng B 210 C 227; k 4.0 — 7 s; RAM trống 3.7 GB
+m1_tinh dn xong (14 s); ô lỗi: không có

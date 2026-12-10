@@ -1,0 +1,105 @@
+===== w5 Bước 0b: gán dự án, tọa độ dự án, chia 45/40/15, mẫu gán tay (2026-12-04 14:47) =====
+  đầu vào data/processed/w5/df_cc_hn_hcm.parquet: md5 bed29976fbdad403e06f68a561eb529e (khớp)
+  đầu vào data/processed/w5/df_cc_hn_hcm_nodedup.parquet: md5 e42c78bf3381ae567adf55a64c174e39 (khớp)
+  đầu vào data/labels/w5/khu_du_an.csv: md5 6153468bcc5928c160a20a1cb72e868a (khớp)
+
+--- (A) Gán dự án và khu ---
+  khu_du_an.csv: 1,598 dòng; {'Hà Nội': 847, 'Hồ Chí Minh': 749} dự án; {'Hà Nội': 716, 'Hồ Chí Minh': 673} khu
+  tin có du_an_tin: 157,580; nối được 157,580; thiếu 0 → ĐẠT
+  nhom_chia: 3,799 nhóm (có dự án 1,389; không dự án 2,410, 15,229 tin); nhóm nằm ở 2 tỉnh: 0
+
+--- (B) Tọa độ dự án ---
+  Kontur Hà Nội: 30 quận/huyện, 287 phường/xã (gán quận được 287); khung lat 20.55–21.40, lon 105.28–106.03
+  Kontur Hồ Chí Minh: 22 quận/huyện, 312 phường/xã (gán quận được 312); khung lat 10.13–11.17, lon 106.35–107.04
+  Dùng cache cache/w5/osm_ten_hn_hcm.parquet (md5 7c5ce7698cf163f032f2e601b9300fa5): 53,428 đối tượng
+  Loại thẻ chính (thẻ đầu): amenity 20,631; building 14,909; shop 8,653; place 4,146; tourism 2,064; leisure 1,710; landuse 1,315
+  Tên OSM sau chuẩn hóa khác rỗng: 53,385 đối tượng, 37,924 tên
+  Dự án: 1,596 (Hà Nội 847; TP. HCM 749); quận chính tính lại khác quan_chinh của khu_du_an.csv: 0; quận của cặp (quận, phường) chính khác quận chính: 0
+  Quận chính không có đa giác Kontur: 0 []
+  Hà Nội: 847 dự án, 90,875 tin có dự án
+    osm_ten          :   275 dự án ( 32.5%);  42,829 tin ( 47.1%)
+    osm_mot_phan     :   248 dự án ( 29.3%);  24,685 tin ( 27.2%)
+    tam_phuong_du_an :   278 dự án ( 32.8%);  21,641 tin ( 23.8%)
+    tam_phuong       :    24 dự án (  2.8%);   1,038 tin (  1.1%)
+    tam_quan         :    22 dự án (  2.6%);     682 tin (  0.8%)
+    mơ hồ (không nhận OSM): 32 dự án, 2,919 tin; OSM có tên trùng nhưng trượt kiểm quận: 71 dự án
+    khớp OSM (osm_ten + osm_mot_phan): 61.7% dự án, 74.3% tin; trong top 150 dự án của tỉnh: 78.0%
+  Hồ Chí Minh: 749 dự án, 66,705 tin có dự án
+    osm_ten          :   274 dự án ( 36.6%);  30,293 tin ( 45.4%)
+    osm_mot_phan     :   164 dự án ( 21.9%);  16,406 tin ( 24.6%)
+    tam_phuong_du_an :   247 dự án ( 33.0%);  16,708 tin ( 25.0%)
+    tam_phuong       :    64 dự án (  8.5%);   3,298 tin (  4.9%)
+    tam_quan         :     0 dự án (  0.0%);       0 tin (  0.0%)
+    mơ hồ (không nhận OSM): 16 dự án, 1,014 tin; OSM có tên trùng nhưng trượt kiểm quận: 61 dự án
+    khớp OSM (osm_ten + osm_mot_phan): 58.5% dự án, 70.0% tin; trong top 150 dự án của tỉnh: 70.7%
+  Ghi results/w5/c0b_toa_do_du_an.csv (1,596 dòng), results/w5/c0b_soat_toa_do_top150.csv (150 dòng)
+
+--- (C) Chia 45/40/15 theo nhom_chia, mục tiêu theo số tin (bản sửa 20261204_w5_b0b_sua.md) ---
+  Nhóm V (sửa lần 2, mục 5): rút ngẫu nhiên các cách gán (seed 2026), giữ cách đạt ±3 điểm % ở Hà Nội × V và ở từng tỉnh (giả định không V đúng 45/40/15) (V gộp và TP. HCM × V chỉ báo), chọn đều một cách.
+  Nhóm không V: tầng tỉnh × cỡ, gán tham lam (seed 2026 + k; k tăng tới khi từng tỉnh và từng tỉnh × không V đạt ±3 điểm %, tối đa 100).
+  V của nhóm không dự án: la_V ≥ 0,5 trong nhóm → 12 nhóm (21 tin)
+  Nhóm V: 32 nhóm (Hà Nội 25, TP. HCM 7), 17,500 tin; số cách gán 3^32 = 1,853,020,188,851,841
+  Cách gán đã xét (rút ngẫu nhiên): 2,000,000; đạt Hà Nội × V: 20,840 lượt; đạt Hà Nội × V và từng tỉnh (không V giả định đúng mục tiêu): 5,458 cách (khác nhau)
+    V gộp (chỉ báo): kham_pha 56.7%, kiem_chung 32.5%, giu_lai 10.8%
+    Hà Nội × V: kham_pha 46.0%, kiem_chung 37.5%, giu_lai 16.5%
+    TP. HCM × V (chỉ báo): kham_pha 77.1%, kiem_chung 22.9%, giu_lai 0.0%
+  Nhóm không V: đạt ở k = 0 (hạt giống 2026)
+    tầng Hà Nội | không V | 30–199: 408 nhóm, 34,973 tin → kham_pha 45.0%, kiem_chung 40.0%, giu_lai 15.1%
+    tầng Hà Nội | không V | <30: 1,726 nhóm, 8,486 tin → kham_pha 45.0%, kiem_chung 40.0%, giu_lai 15.0%
+    tầng Hà Nội | không V | ≥200: 125 nhóm, 47,594 tin → kham_pha 44.5%, kiem_chung 40.3%, giu_lai 15.1%
+    tầng Hồ Chí Minh | không V | 30–199: 314 nhóm, 27,965 tin → kham_pha 44.8%, kiem_chung 40.1%, giu_lai 15.0%
+    tầng Hồ Chí Minh | không V | <30: 1,113 nhóm, 5,618 tin → kham_pha 45.0%, kiem_chung 40.0%, giu_lai 15.0%
+    tầng Hồ Chí Minh | không V | ≥200: 81 nhóm, 30,673 tin → kham_pha 44.5%, kiem_chung 40.1%, giu_lai 15.4%
+  Kiểm: mỗi nhom_chia thuộc đúng một phần → ĐẠT
+  Bảng phần × tỉnh × V (xét ngưỡng: từng tỉnh; từng tỉnh × không V; Hà Nội × V):
+  Tổng                           [172,809 tin]: kham_pha 79,379 tin (45.9%), 1,702 nhóm, 709 dự án | kiem_chung 68,026 tin (39.4%), 1,539 nhóm, 645 dự án | giu_lai 25,404 tin (14.7%), 558 nhóm, 242 dự án
+  Hà Nội                         [102,509 tin]: kham_pha 46,002 tin (44.9%), 1,020 nhóm, 369 dự án | kiem_chung 40,873 tin (39.9%), 937 nhóm, 352 dự án | giu_lai 15,634 tin (15.3%), 327 nhóm, 126 dự án
+  Hồ Chí Minh                    [70,300 tin]: kham_pha 33,377 tin (47.5%), 682 nhóm, 340 dự án | kiem_chung 27,153 tin (38.6%), 602 nhóm, 293 dự án | giu_lai 9,770 tin (13.9%), 231 nhóm, 116 dự án
+  V gộp hai tỉnh (chỉ báo)       [17,500 tin]: kham_pha 9,928 tin (56.7% lệch, không xét), 14 nhóm, 18 dự án | kiem_chung 5,681 tin (32.5% lệch, không xét), 8 nhóm, 19 dự án | giu_lai 1,891 tin (10.8% lệch, không xét), 10 nhóm, 13 dự án
+  không V gộp (chỉ báo)          [155,309 tin]: kham_pha 69,451 tin (44.7%), 1,688 nhóm, 691 dự án | kiem_chung 62,345 tin (40.1%), 1,531 nhóm, 626 dự án | giu_lai 23,513 tin (15.1%), 548 nhóm, 229 dự án
+  Hà Nội × V                     [11,456 tin]: kham_pha 5,268 tin (46.0%), 8 nhóm, 9 dự án | kiem_chung 4,297 tin (37.5%), 7 nhóm, 16 dự án | giu_lai 1,891 tin (16.5%), 10 nhóm, 13 dự án
+  Hà Nội × không V               [91,053 tin]: kham_pha 40,734 tin (44.7%), 1,012 nhóm, 360 dự án | kiem_chung 36,576 tin (40.2%), 930 nhóm, 336 dự án | giu_lai 13,743 tin (15.1%), 317 nhóm, 113 dự án
+  Hồ Chí Minh × V (chỉ báo)      [6,044 tin]: kham_pha 4,660 tin (77.1% lệch, không xét), 6 nhóm, 9 dự án | kiem_chung 1,384 tin (22.9% lệch, không xét), 1 nhóm, 3 dự án | giu_lai 0 tin (0.0% lệch, không xét), 0 nhóm, 0 dự án
+  Hồ Chí Minh × không V          [64,256 tin]: kham_pha 28,717 tin (44.7%), 676 nhóm, 331 dự án | kiem_chung 25,769 tin (40.1%), 601 nhóm, 290 dự án | giu_lai 9,770 tin (15.2%), 231 nhóm, 116 dự án
+  Tỉ lệ theo tin trong ±3 điểm % ở các mức xét → ĐẠT
+  Bản trước khử trùng lặp: 384,174 tin, nhận phần theo (tinh, nhom_C): kham_pha 176,841, kiem_chung 152,782, giu_lai 54,551
+
+--- (D) Mẫu 150 tin gán tay (phần kham_pha, tin có dự án, seed 2026) ---
+  Regex các họ (NFC, chữ thường, tiêu đề + ' . ' + mô tả):
+    can_goc: căn\s*góc|(?:hai|2|ba|3)\s*mặt\s*thoáng
+    loai_can_dac_biet: studio|duplex|penthouse|thông\s*tầng|dual\s*key|sky\s*villa|shophouse|ki[\s-]?ốt|kiot
+    loai_hinh: nhà\s*ở\s*xã\s*hội|\bnoxh\b|tái\s*định\s*cư|tập\s*thể|\bktt\b|chung\s*cư\s*mini|\bccmn\b|condotel|officetel|50\s*năm
+    so_hong_hdmb: sổ\s*(?:hồng|đỏ)|đã\s*có\s*sổ|chờ\s*sổ|sắp\s*ra\s*sổ|hđmb|hợp\s*đồng\s*mua\s*bán
+    uu_dai: chiết\s*khấu|ưu\s*đãi|hỗ\s*trợ\s*lãi\s*suất|ân\s*hạn|giãn\s*(?:tiến\s*độ|thanh\s*toán)|\bck\s*\d
+    dang_xay_ban_giao: đang\s*xây|dự\s*kiến\s*bàn\s*giao|bàn\s*giao\s*(?:vào\s*)?(?:quý|năm|q\s*\d|tháng)|đã\s*bàn\s*giao|cất\s*nóc
+    tang_ma_can: (hàm tang_so của src/w4/cc_regex_v2.py: 'tầng/lầu N' trừ tầng tòa, hầm, tiến độ thi công; hoặc mã căn kiểu a-12-05)
+    view_doi_tuong: (?:view|hướng|nhìn(?:\s*ra)?)\s*(?:trực\s*diện\s*)?(?:biển|sông|hồ|công\s*viên|thành\s*phố|landmark|pháo\s*hoa|nội\s*khu|bể\s*bơi|núi|cầu)
+  Che SĐT: \+?\d(?:[\s.\-]?\d){8,} → [SĐT]; email: [\w.+\-]+@[\w\-]+(?:\.[\w\-]+)+ → [EMAIL]
+  Kho rút: 72,101 tin; theo tầng: Hà Nội|V 5,260; Hà Nội|khong_V 35,054; Hồ Chí Minh|V 4,656; Hồ Chí Minh|khong_V 27,131
+  Tin có từ khóa theo họ (đếm, trên kho rút): can_goc 10,152 (14.1%); loai_can_dac_biet 6,714 (9.3%); loai_hinh 2,357 (3.3%); so_hong_hdmb 30,757 (42.7%); uu_dai 5,758 (8.0%); dang_xay_ban_giao 1,041 (1.4%); tang_ma_can 4,808 (6.7%); view_doi_tuong 13,442 (18.6%)
+  50 ngẫu nhiên theo tầng: Hà Nội|V 4; Hà Nội|khong_V 24; Hồ Chí Minh|V 3; Hồ Chí Minh|khong_V 19
+    giau:dang_xay_ban_giao: kho 1,041, còn chưa chọn 1,040 → lấy 13
+    giau:loai_hinh: kho 2,357, còn chưa chọn 2,355 → lấy 13
+    giau:tang_ma_can: kho 4,808, còn chưa chọn 4,800 → lấy 13
+    giau:uu_dai: kho 5,758, còn chưa chọn 5,743 → lấy 13
+    giau:loai_can_dac_biet: kho 6,714, còn chưa chọn 6,696 → lấy 12
+    giau:can_goc: kho 10,152, còn chưa chọn 10,135 → lấy 12
+    giau:view_doi_tuong: kho 13,442, còn chưa chọn 13,406 → lấy 12
+    giau:so_hong_hdmb: kho 30,757, còn chưa chọn 30,689 → lấy 12
+  Che: 4 chuỗi số ≥ 9 chữ số → [SĐT], 1 email → [EMAIL]; còn sót sau che: 0
+  Mẫu: 150 tin; giau:can_goc 12; giau:dang_xay_ban_giao 13; giau:loai_can_dac_biet 12; giau:loai_hinh 13; giau:so_hong_hdmb 12; giau:tang_ma_can 13; giau:uu_dai 13; giau:view_doi_tuong 12; ngau_nhien 50
+  Người gán: dieu_phoi 100; nguoi_dung 50; người dùng: ngẫu nhiên 17, làm giàu 33
+  Theo tầng tỉnh|V (cả 150): Hà Nội|V 10; Hà Nội|khong_V 64; Hồ Chí Minh|V 15; Hồ Chí Minh|khong_V 61
+  Excel người dùng: 50 tin, 13 cột có ràng buộc giá trị, mô tả bị cắt (> 32.000 ký tự): 0; trang 'huong_dan' chép bảng nhãn
+
+--- md5 đầu ra ---
+  3772046aa4f2edcc93374dd6344e7dc3  results/w5/c0b_toa_do_du_an.csv  (241,042 byte)
+  d543290f1b7354cdf40814ac018bbecb  results/w5/c0b_soat_toa_do_top150.csv  (21,668 byte)
+  e1caed169544b94f022d698685a23791  results/w5/c0b_chia.csv  (16,295,620 byte)
+  a938b43155983dedacefe74d69b996a4  data/processed/w5/df_cc_b0b.parquet  (85,866,076 byte)
+  bd7fb77e16ab49ac57164c7ff940f603  data/processed/w5/df_cc_b0b_nodedup.parquet  (190,362,390 byte)
+  7c5ce7698cf163f032f2e601b9300fa5  cache/w5/osm_ten_hn_hcm.parquet  (2,746,114 byte)
+  1e51052c6920ffcedf079f2cd6f99a88  data/labels/w5/mau_150_van_ban.csv  (179,618 byte)
+  95a4ec515096b1d70c8d0acf0dd4a451  data/labels/w5/mau_50_nguoi_dung_van_ban.xlsx  (32,235 byte)
+  32fa669e009757f080c50eb5ecb50a44  data/labels/w5/mau_150_id.csv  (5,843 byte)
+  184d3f6c1b635fb214733a440d790a69  src/w5/c0b_chuan_bi.py  (34,756 byte)

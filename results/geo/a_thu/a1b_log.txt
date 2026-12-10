@@ -1,0 +1,87 @@
+===== 2026-12-05 21:54 | A1(b) ['S1', 'S2'] | thử=True | 12 biến thể; số cụm mỗi nhóm: {'dia_danh': np.int64(20), 'vi_mo': np.int64(8), 'cau_truc': np.int64(6), 'khac': np.int64(5), 'phap_ly': np.int64(1)} =====
+
+--- S1 có lịch sử giá (đơn vị chưa thấy) ---
+  Ridge S1 a1 fold 0: 12 biến thể, 12 giây
+  a1_v7                        S1     R² 0.3189 MdAPE 34.49% (115 cột, 1 giây)
+  a1_day_du                    S1     R² 0.3350 MdAPE 34.03% (116 cột, 1 giây)
+  a1_chi_2000                  S1     R² 0.3217 MdAPE 34.33% (116 cột, 1 giây)
+  a1_chi_vi_mo                 S1     R² 0.3207 MdAPE 34.34% (116 cột, 1 giây)
+  a1_bo_vi_mo                  S1     R² 0.3332 MdAPE 34.47% (116 cột, 1 giây)
+  a1_chi_dia_danh              S1     R² 0.3197 MdAPE 34.47% (116 cột, 1 giây)
+  a1_bo_dia_danh               S1     R² 0.3341 MdAPE 34.05% (116 cột, 1 giây)
+  a1_chi_cau_truc              S1     R² 0.3197 MdAPE 34.52% (116 cột, 1 giây)
+  a1_bo_cau_truc               S1     R² 0.3343 MdAPE 33.83% (116 cột, 1 giây)
+  a1_chi_phap_ly               S1     R² 0.3197 MdAPE 34.37% (116 cột, 1 giây)
+  a1_bo_phap_ly                S1     R² 0.3346 MdAPE 33.96% (116 cột, 0 giây)
+  a1_chi_khac                  S1     R² 0.3188 MdAPE 34.73% (116 cột, 1 giây)
+  a1_bo_khac                   S1     R² 0.3351 MdAPE 33.93% (116 cột, 1 giây)
+  day_du           ΔR² +0.0161 [+0.0112; +0.0225] | ΔMdAPE -0.46 [-1.40; +0.14] | tỉ trọng R² 100% | tăng giữa +0.0088 trong +0.0073 (45% trong)
+  chi_2000         ΔR² +0.0029 [-0.0012; +0.0072] | ΔMdAPE -0.16 [-1.05; +0.30] | tỉ trọng R² 18% | tăng giữa +0.0012 trong +0.0017 (58% trong)
+  chi_vi_mo        ΔR² +0.0018 [+0.0000; +0.0038] | ΔMdAPE -0.16 [-0.91; +0.25] | tỉ trọng R² 11% | tăng giữa +0.0017 trong +0.0001 (5% trong)
+  bo_vi_mo         ΔR² +0.0144 [+0.0097; +0.0209] | ΔMdAPE -0.02 [-1.19; +0.39] | tỉ trọng R² 89% | tăng giữa +0.0079 trong +0.0064 (45% trong)
+  chi_dia_danh     ΔR² +0.0008 [-0.0016; +0.0029] | ΔMdAPE -0.02 [-0.87; +0.29] | tỉ trọng R² 5% | tăng giữa +0.0013 trong -0.0005 (-61% trong)
+  bo_dia_danh      ΔR² +0.0152 [+0.0102; +0.0214] | ΔMdAPE -0.45 [-1.39; +0.14] | tỉ trọng R² 94% | tăng giữa +0.0084 trong +0.0068 (45% trong)
+  chi_cau_truc     ΔR² +0.0008 [-0.0022; +0.0033] | ΔMdAPE +0.03 [-0.81; +0.38] | tỉ trọng R² 5% | tăng giữa +0.0010 trong -0.0002 (-25% trong)
+  bo_cau_truc      ΔR² +0.0154 [+0.0102; +0.0213] | ΔMdAPE -0.66 [-1.46; +0.08] | tỉ trọng R² 96% | tăng giữa +0.0088 trong +0.0067 (43% trong)
+  chi_phap_ly      ΔR² +0.0008 [-0.0016; +0.0029] | ΔMdAPE -0.12 [-0.85; +0.24] | tỉ trọng R² 5% | tăng giữa +0.0013 trong -0.0005 (-59% trong)
+  bo_phap_ly       ΔR² +0.0157 [+0.0111; +0.0212] | ΔMdAPE -0.53 [-1.34; +0.25] | tỉ trọng R² 98% | tăng giữa +0.0088 trong +0.0070 (44% trong)
+  chi_khac         ΔR² -0.0001 [-0.0025; +0.0019] | ΔMdAPE +0.24 [-0.69; +0.39] | tỉ trọng R² -1% | tăng giữa +0.0006 trong -0.0007 (642% trong)
+  bo_khac          ΔR² +0.0162 [+0.0110; +0.0220] | ΔMdAPE -0.57 [-1.50; +0.12] | tỉ trọng R² 101% | tăng giữa +0.0091 trong +0.0071 (44% trong)
+  Bản có ΔR² > 0,02 (kiểm rò rỉ): không có
+  (0.4 phút)
+
+--- S2 khu chưa có tin (phường chưa thấy) ---
+  Ridge S2 a1 fold 0: 12 biến thể, 12 giây
+  a1_v7                        S2     R² 0.1304 MdAPE 35.15% (115 cột, 1 giây)
+  a1_day_du                    S2     R² 0.1343 MdAPE 35.14% (116 cột, 1 giây)
+  a1_chi_2000                  S2     R² 0.1341 MdAPE 35.37% (116 cột, 0 giây)
+  a1_chi_vi_mo                 S2     R² 0.1291 MdAPE 35.20% (116 cột, 1 giây)
+  a1_bo_vi_mo                  S2     R² 0.1353 MdAPE 35.14% (116 cột, 0 giây)
+  a1_chi_dia_danh              S2     R² 0.1280 MdAPE 35.27% (116 cột, 0 giây)
+  a1_bo_dia_danh               S2     R² 0.1307 MdAPE 35.38% (116 cột, 1 giây)
+  a1_chi_cau_truc              S2     R² 0.1294 MdAPE 35.32% (116 cột, 1 giây)
+  a1_bo_cau_truc               S2     R² 0.1333 MdAPE 35.28% (116 cột, 1 giây)
+  a1_chi_phap_ly               S2     R² 0.1280 MdAPE 35.29% (116 cột, 1 giây)
+  a1_bo_phap_ly                S2     R² 0.1365 MdAPE 35.00% (116 cột, 1 giây)
+  a1_chi_khac                  S2     R² 0.1284 MdAPE 35.21% (116 cột, 0 giây)
+  a1_bo_khac                   S2     R² 0.1360 MdAPE 35.10% (116 cột, 0 giây)
+  day_du           ΔR² +0.0038 [-0.0079; +0.0272] | ΔMdAPE -0.02 [-1.49; +0.57] | tỉ trọng R² 100% | tăng giữa -0.0026 trong +0.0065 (169% trong)
+  chi_2000         ΔR² +0.0037 [-0.0126; +0.0127] | ΔMdAPE +0.22 [-1.02; +1.15] | tỉ trọng R² 96% | tăng giữa +0.0050 trong -0.0014 (-37% trong)
+  chi_vi_mo        ΔR² -0.0014 [-0.0099; +0.0049] | ΔMdAPE +0.05 [-0.36; +0.76] | tỉ trọng R² -36% | tăng giữa -0.0009 trong -0.0004 (31% trong)
+  bo_vi_mo         ΔR² +0.0048 [-0.0049; +0.0267] | ΔMdAPE -0.01 [-1.40; +0.66] | tỉ trọng R² 126% | tăng giữa -0.0020 trong +0.0068 (141% trong)
+  chi_dia_danh     ΔR² -0.0025 [-0.0097; +0.0043] | ΔMdAPE +0.12 [-0.27; +0.73] | tỉ trọng R² -65% | tăng giữa -0.0020 trong -0.0005 (18% trong)
+  bo_dia_danh      ΔR² +0.0002 [-0.0148; +0.0260] | ΔMdAPE +0.22 [-1.19; +0.75] | tỉ trọng R² 6% | tăng giữa -0.0068 trong +0.0070 (2944% trong)
+  chi_cau_truc     ΔR² -0.0011 [-0.0081; +0.0052] | ΔMdAPE +0.17 [-0.34; +0.76] | tỉ trọng R² -27% | tăng giữa -0.0014 trong +0.0003 (-31% trong)
+  bo_cau_truc      ΔR² +0.0029 [-0.0092; +0.0278] | ΔMdAPE +0.13 [-1.17; +0.76] | tỉ trọng R² 75% | tăng giữa -0.0038 trong +0.0066 (232% trong)
+  chi_phap_ly      ΔR² -0.0025 [-0.0096; +0.0046] | ΔMdAPE +0.13 [-0.28; +0.73] | tỉ trọng R² -64% | tăng giữa -0.0022 trong -0.0003 (10% trong)
+  bo_phap_ly       ΔR² +0.0060 [-0.0032; +0.0281] | ΔMdAPE -0.15 [-1.54; +0.59] | tỉ trọng R² 157% | tăng giữa -0.0009 trong +0.0069 (114% trong)
+  chi_khac         ΔR² -0.0020 [-0.0093; +0.0046] | ΔMdAPE +0.05 [-0.31; +0.71] | tỉ trọng R² -53% | tăng giữa -0.0018 trong -0.0003 (13% trong)
+  bo_khac          ΔR² +0.0056 [-0.0037; +0.0265] | ΔMdAPE -0.06 [-1.51; +0.71] | tỉ trọng R² 145% | tăng giữa -0.0007 trong +0.0063 (112% trong)
+  Bản có ΔR² > 0,02 (kiểm rò rỉ): không có
+  (0.3 phút)
+Xong A1(b).
+===== 2026-12-05 21:55 | A1(b) ['S1'] | thử=True | 12 biến thể; số cụm mỗi nhóm: {'dia_danh': np.int64(20), 'vi_mo': np.int64(8), 'cau_truc': np.int64(6), 'khac': np.int64(5), 'phap_ly': np.int64(1)} =====
+
+--- S1 có lịch sử giá (đơn vị chưa thấy) ---
+  day_du           ΔR² +0.0161 [+0.0112; +0.0225] | ΔMdAPE -0.46 [-1.40; +0.14] | tỉ trọng R² 100% | tăng giữa +0.0088 trong +0.0073 (45% trong)
+  chi_2000         ΔR² +0.0029 [-0.0012; +0.0072] | ΔMdAPE -0.16 [-1.05; +0.30] | tỉ trọng R² 18% | tăng giữa +0.0012 trong +0.0017 (58% trong)
+  chi_vi_mo        ΔR² +0.0018 [+0.0000; +0.0038] | ΔMdAPE -0.16 [-0.91; +0.25] | tỉ trọng R² 11% | tăng giữa +0.0017 trong +0.0001 (5% trong)
+  bo_vi_mo         ΔR² +0.0144 [+0.0097; +0.0209] | ΔMdAPE -0.02 [-1.19; +0.39] | tỉ trọng R² 89% | tăng giữa +0.0079 trong +0.0064 (45% trong)
+  chi_dia_danh     ΔR² +0.0008 [-0.0016; +0.0029] | ΔMdAPE -0.02 [-0.87; +0.29] | tỉ trọng R² 5% | tăng giữa +0.0013 trong -0.0005 (-61% trong)
+  bo_dia_danh      ΔR² +0.0152 [+0.0102; +0.0214] | ΔMdAPE -0.45 [-1.39; +0.14] | tỉ trọng R² 94% | tăng giữa +0.0084 trong +0.0068 (45% trong)
+  chi_cau_truc     ΔR² +0.0008 [-0.0022; +0.0033] | ΔMdAPE +0.03 [-0.81; +0.38] | tỉ trọng R² 5% | tăng giữa +0.0010 trong -0.0002 (-25% trong)
+  bo_cau_truc      ΔR² +0.0154 [+0.0102; +0.0213] | ΔMdAPE -0.66 [-1.46; +0.08] | tỉ trọng R² 96% | tăng giữa +0.0088 trong +0.0067 (43% trong)
+  chi_phap_ly      ΔR² +0.0008 [-0.0016; +0.0029] | ΔMdAPE -0.12 [-0.85; +0.24] | tỉ trọng R² 5% | tăng giữa +0.0013 trong -0.0005 (-59% trong)
+  bo_phap_ly       ΔR² +0.0157 [+0.0111; +0.0212] | ΔMdAPE -0.53 [-1.34; +0.25] | tỉ trọng R² 98% | tăng giữa +0.0088 trong +0.0070 (44% trong)
+  chi_khac         ΔR² -0.0001 [-0.0025; +0.0019] | ΔMdAPE +0.24 [-0.69; +0.39] | tỉ trọng R² -1% | tăng giữa +0.0006 trong -0.0007 (642% trong)
+  bo_khac          ΔR² +0.0162 [+0.0110; +0.0220] | ΔMdAPE -0.57 [-1.50; +0.12] | tỉ trọng R² 101% | tăng giữa +0.0091 trong +0.0071 (44% trong)
+  Bản có ΔR² > 0,02 (kiểm rò rỉ): ['day_du', 'chi_2000']
+  (1) quét từ vựng (trong 2.000 cụm đã gán): 0 cụm có từ chỉ giá/tiền hoặc chữ số → a1b_S1_kiem_quet.csv
+  (2) gần trùng: 0.0% tin kiểm tra có tin học gần trùng; day_du co_gan_trung +nan; day_du khong_gan_trung +0.0161; chi_2000 co_gan_trung +nan; chi_2000 khong_gan_trung +0.0029
+  Ridge S1 a1_xao fold 0: 2 biến thể, 11 giây
+  a1_xao_day_du                S1     R² 0.3195 MdAPE 34.50% (116 cột, 1 giây)
+  (3) phép giả day_du: ΔR² +0.0007 [-0.0018; +0.0028] (đạt nếu KTC chứa 0 hoặc âm)
+  a1_xao_chi_2000              S1     R² 0.3196 MdAPE 34.43% (116 cột, 1 giây)
+  (3) phép giả chi_2000: ΔR² +0.0008 [-0.0017; +0.0029] (đạt nếu KTC chứa 0 hoặc âm)
+  (0.3 phút)
+Xong A1(b).

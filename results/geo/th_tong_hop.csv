@@ -1,0 +1,19 @@
+﻿,chung,nha_rieng,dat
+n_mau,50.0,25.0,25.0
+n_da_goi,50.0,25.0,25.0
+n_co_thua,33.0,16.0,17.0
+n_locked,4.0,3.0,1.0
+n_khac,13.0,6.0,7.0
+ty_le_co_thua,0.66,0.64,0.68
+n_diem_trong_thua,33.0,16.0,17.0
+kc_toi_ranh_trung_vi_m,0.0,0.0,0.0
+ty_le_dt_trung_vi,4.594,2.969,4.889
+n_lech_le_20,9.0,5.0,4.0
+n_lech_le_50,10.0,6.0,4.0
+ty_le_lech_le_20_tren_mau,0.18,0.2,0.16
+ty_le_lech_le_50_tren_mau,0.2,0.24,0.16
+ty_le_lech_le_20_tren_co_thua,0.273,0.312,0.235
+n_thua_gap_2_tro_len,21.0,9.0,12.0
+n_thua_nho_hon_nua,1.0,0.0,1.0
+dt_ghi_vs_hinh_hoc_trung_vi,1.0,1.0,1.0
+doc_theo_luat_503,khong du (< 25%),,

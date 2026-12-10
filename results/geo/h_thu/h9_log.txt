@@ -1,0 +1,17 @@
+===== 2026-12-06 02:06 | H9 tổng hợp | thử=True =====
+Holm: 92 phép (họ 92); H2 qua Holm ΔR²: 8/32, ΔMdAPE: 0/32
+===== 2026-12-06 02:07 | H9 tổng hợp | thử=True =====
+Holm: 92 phép (họ 92); H2 qua Holm ΔR²: 8/32, ΔMdAPE: 0/32
+  lần chia 44 S1: thiếu L1/L3 → bỏ
+  lần chia 44 S3_10: thiếu L1/L3 → bỏ
+  lần chia 44 S3_02: thiếu L1/L3 → bỏ
+  lần chia 44 S2: thiếu L1/L3 → bỏ
+ΔR²(L3 − L1) kịch bản × lần chia:
+lan_chia      42      43
+kich_ban                
+S1       +0.0448 +0.0100
+S3_10    +0.0700 -0.0059
+S3_02    +0.1998 +0.0299
+S2       +0.4681 -0.0187
+Thứ tự S1 < S3 10% < S3 2% < S2 giữ (điểm): {42: True, 43: False}
+Đã ghi bản tự sinh: C:\Users\ADMIN\Desktop\New folder\results\geo\h_thu\h9_bao_cao_thu.md

@@ -1,0 +1,11 @@
+Xáo trong đơn vị: 75.8% tin đổi tọa độ (đơn vị 1 tin hoặc tọa độ trùng thì không đổi); tâm đơn vị sau xáo trùng tâm trước xáo: True
+POI (PBF): 28482 {'giao_duc': 2265, 'y_te': 1098, 'cho_sieu_thi': 2498, 'an_uong': 5529, 'tai_chinh': 1460, 'du_lich': 1621, 'giai_tri': 3865, 'ton_giao': 1699, 'cua_hang': 6689}
+Đối chiếu: POI Overpass (NK2, có relation, không dùng) 28,575
+Chợ Bến Thành trong PBF: 1 [{'amenity': 'marketplace'}]
+Sân bay Tân Sơn Nhất: nguồn PBF, 1 điểm
+Sông/kênh: 1,504 way; mặt nước: 4,284 way
+E: 10,288 điểm khác nhau → 28 cột OSM; ví dụ trung vị: kc_trung_tam 12843 m, n_poi_500m 4, dai_duong_500m 5.89 km (29 s)
+U: 2,522 điểm khác nhau → 28 cột OSM; ví dụ trung vị: kc_trung_tam 12941 m, n_poi_500m 4, dai_duong_500m 5.77 km (35 s)
+P: 113 điểm khác nhau → 28 cột OSM; ví dụ trung vị: kc_trung_tam 12371 m, n_poi_500m 3, dai_duong_500m 4.52 km (35 s)
+EX: 10,288 điểm khác nhau → 28 cột OSM; ví dụ trung vị: kc_trung_tam 12843 m, n_poi_500m 4, dai_duong_500m 5.89 km (53 s)
+Cột: ['n_giao_duc_500m', 'n_giao_duc_1000m', 'n_y_te_500m', 'n_y_te_1000m', 'n_cho_sieu_thi_500m', 'n_cho_sieu_thi_1000m', 'n_an_uong_500m', 'n_an_uong_1000m', 'n_tai_chinh_500m', 'n_tai_chinh_1000m', 'n_du_lich_500m', 'n_du_lich_1000m', 'n_giai_tri_500m', 'n_giai_tri_1000m', 'n_ton_giao_500m', 'n_ton_giao_1000m', 'n_cua_hang_500m', 'n_cua_hang_1000m', 'n_poi_500m', 'kc_truong_m', 'kc_benh_vien_m', 'kc_cho_m', 'kc_song_m', 'kc_mat_nuoc_m', 'kc_trung_tam_m', 'kc_san_bay_m', 'dai_duong_250m_km', 'dai_duong_500m_km']

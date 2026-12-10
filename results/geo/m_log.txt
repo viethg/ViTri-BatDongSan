@@ -1,0 +1,169 @@
+[m0 13:53:19] ===== geo_m runner bắt đầu, pid 25856 =====
+
+===== m1_tinh dn 2026-12-06 13:53:23 pid 2876 (bootstrap 1000) =====
+dn: 43,187 tin, 74 cột + 4 cột mức giá khu vực; 2973 nhóm đơn vị; 27,369 khóa đăng lại; RAM trống 3.5 GB
+  dn n=200 lần 0: MdAPE (tập chính, 42,359 tin, bỏ đăng lại 628) A 24.04 | B 22.07 | C 20.87; vòng B 351 C 222; k 3.9 — 7 s; RAM trống 3.4 GB
+  dn n=200 lần 1: MdAPE (tập chính, 42,309 tin, bỏ đăng lại 678) A 24.15 | B 22.42 | C 21.10; vòng B 355 C 103; k 3.7 — 7 s; RAM trống 3.5 GB
+  dn n=200 lần 2: MdAPE (tập chính, 42,318 tin, bỏ đăng lại 669) A 23.83 | B 22.99 | C 21.21; vòng B 348 C 170; k 2.4 — 7 s; RAM trống 3.5 GB
+  dn n=200 lần 3: MdAPE (tập chính, 42,254 tin, bỏ đăng lại 733) A 23.30 | B 22.30 | C 21.13; vòng B 395 C 205; k 7.6 — 8 s; RAM trống 3.5 GB
+  dn n=200 lần 4: MdAPE (tập chính, 42,330 tin, bỏ đăng lại 657) A 24.42 | B 20.50 | C 20.54; vòng B 334 C 257; k 5.0 — 8 s; RAM trống 3.6 GB
+  dn n=200 lần 5: MdAPE (tập chính, 42,328 tin, bỏ đăng lại 659) A 23.69 | B 22.45 | C 22.02; vòng B 340 C 94; k 5.8 — 8 s; RAM trống 3.5 GB
+  dn n=200 lần 6: MdAPE (tập chính, 42,286 tin, bỏ đăng lại 701) A 23.27 | B 23.14 | C 21.28; vòng B 388 C 175; k 3.4 — 8 s; RAM trống 3.6 GB
+  dn n=200 lần 7: MdAPE (tập chính, 42,439 tin, bỏ đăng lại 548) A 23.57 | B 22.70 | C 22.18; vòng B 439 C 64; k 6.8 — 7 s; RAM trống 3.6 GB
+  dn n=200 lần 8: MdAPE (tập chính, 42,197 tin, bỏ đăng lại 790) A 23.13 | B 21.74 | C 21.96; vòng B 238 C 61; k 5.4 — 7 s; RAM trống 3.5 GB
+  dn n=200 lần 9: MdAPE (tập chính, 42,527 tin, bỏ đăng lại 460) A 23.57 | B 21.45 | C 20.58; vòng B 438 C 228; k 7.4 — 8 s; RAM trống 3.5 GB
+kiểm tương đương dn: 12/12 khớp; lệch tập đủ lớn nhất 0.00e+00; TB tập chính 23.70 vs 23.65 (lệch +0.05); chính geo_k cùng 10 lần rút: 23.66
+  dn n=500 lần 0: MdAPE (tập chính, 41,263 tin, bỏ đăng lại 1,424) A 23.37 | B 19.21 | C 19.33; vòng B 213 C 88; k 8.0 — 8 s; RAM trống 3.5 GB
+  dn n=500 lần 1: MdAPE (tập chính, 41,215 tin, bỏ đăng lại 1,472) A 23.60 | B 19.61 | C 18.68; vòng B 342 C 159; k 4.2 — 8 s; RAM trống 3.5 GB
+  dn n=500 lần 2: MdAPE (tập chính, 41,279 tin, bỏ đăng lại 1,408) A 23.25 | B 19.15 | C 19.48; vòng B 234 C 110; k 5.6 — 8 s; RAM trống 3.5 GB
+  dn n=500 lần 3: MdAPE (tập chính, 41,240 tin, bỏ đăng lại 1,447) A 23.39 | B 19.12 | C 19.08; vòng B 322 C 341; k 3.9 — 9 s; RAM trống 3.5 GB
+  dn n=500 lần 4: MdAPE (tập chính, 41,257 tin, bỏ đăng lại 1,430) A 23.48 | B 19.59 | C 19.05; vòng B 286 C 125; k 6.9 — 8 s; RAM trống 3.5 GB
+  dn n=500 lần 5: MdAPE (tập chính, 41,122 tin, bỏ đăng lại 1,565) A 23.23 | B 18.86 | C 18.68; vòng B 327 C 155; k 3.6 — 8 s; RAM trống 3.5 GB
+  dn n=500 lần 6: MdAPE (tập chính, 41,111 tin, bỏ đăng lại 1,576) A 23.57 | B 19.40 | C 19.84; vòng B 227 C 143; k 5.9 — 8 s; RAM trống 3.6 GB
+  dn n=500 lần 7: MdAPE (tập chính, 41,100 tin, bỏ đăng lại 1,587) A 23.86 | B 19.74 | C 19.00; vòng B 930 C 144; k 3.0 — 11 s; RAM trống 3.5 GB
+  dn n=500 lần 8: MdAPE (tập chính, 41,087 tin, bỏ đăng lại 1,600) A 23.90 | B 19.93 | C 20.56; vòng B 420 C 96; k 4.4 — 9 s; RAM trống 3.5 GB
+  dn n=500 lần 9: MdAPE (tập chính, 41,260 tin, bỏ đăng lại 1,427) A 23.10 | B 19.12 | C 18.81; vòng B 261 C 167; k 5.5 — 7 s; RAM trống 3.6 GB
+  dn n=1000 lần 0: MdAPE (tập chính, 39,717 tin, bỏ đăng lại 2,470) A 23.12 | B 17.11 | C 17.58; vòng B 227 C 162; k 3.6 — 10 s; RAM trống 3.5 GB
+  dn n=1000 lần 1: MdAPE (tập chính, 39,806 tin, bỏ đăng lại 2,381) A 23.29 | B 16.93 | C 17.18; vòng B 210 C 227; k 4.0 — 11 s; RAM trống 3.5 GB
+  dn n=1000 lần 2: MdAPE (tập chính, 39,886 tin, bỏ đăng lại 2,301) A 23.15 | B 16.27 | C 16.76; vòng B 286 C 509; k 5.1 — 14 s; RAM trống 3.6 GB
+  dn n=1000 lần 3: MdAPE (tập chính, 39,702 tin, bỏ đăng lại 2,485) A 23.49 | B 17.14 | C 17.46; vòng B 535 C 245; k 3.0 — 15 s; RAM trống 3.4 GB
+  dn n=1000 lần 4: MdAPE (tập chính, 39,790 tin, bỏ đăng lại 2,397) A 23.30 | B 16.65 | C 16.98; vòng B 525 C 218; k 3.8 — 14 s; RAM trống 3.5 GB
+  dn n=1000 lần 5: MdAPE (tập chính, 39,831 tin, bỏ đăng lại 2,356) A 23.27 | B 16.76 | C 16.87; vòng B 414 C 448; k 4.4 — 14 s; RAM trống 3.5 GB
+  dn n=1000 lần 6: MdAPE (tập chính, 39,792 tin, bỏ đăng lại 2,395) A 23.19 | B 16.41 | C 17.09; vòng B 282 C 208; k 4.2 — 11 s; RAM trống 3.6 GB
+  dn n=1000 lần 7: MdAPE (tập chính, 39,806 tin, bỏ đăng lại 2,381) A 23.18 | B 16.82 | C 17.46; vòng B 310 C 291; k 4.6 — 11 s; RAM trống 3.6 GB
+  dn n=1000 lần 8: MdAPE (tập chính, 39,646 tin, bỏ đăng lại 2,541) A 23.22 | B 17.33 | C 17.20; vòng B 276 C 272; k 4.7 — 10 s; RAM trống 3.6 GB
+  dn n=1000 lần 9: MdAPE (tập chính, 39,973 tin, bỏ đăng lại 2,214) A 23.24 | B 16.94 | C 17.13; vòng B 479 C 276; k 4.8 — 12 s; RAM trống 3.6 GB
+  dn n=2000 lần 0: MdAPE (tập chính, 37,082 tin, bỏ đăng lại 4,105) A 23.45 | B 15.58 | C 16.06; vòng B 327 C 285; k 3.6 — 15 s; RAM trống 3.7 GB
+  dn n=2000 lần 1: MdAPE (tập chính, 37,206 tin, bỏ đăng lại 3,981) A 23.21 | B 15.25 | C 15.92; vòng B 426 C 248; k 4.6 — 16 s; RAM trống 3.6 GB
+  dn n=2000 lần 2: MdAPE (tập chính, 37,178 tin, bỏ đăng lại 4,009) A 23.42 | B 15.59 | C 15.70; vòng B 438 C 324; k 3.7 — 17 s; RAM trống 3.6 GB
+  dn n=2000 lần 3: MdAPE (tập chính, 37,170 tin, bỏ đăng lại 4,017) A 23.35 | B 15.37 | C 15.79; vòng B 278 C 229; k 5.2 — 15 s; RAM trống 3.6 GB
+  dn n=2000 lần 4: MdAPE (tập chính, 36,911 tin, bỏ đăng lại 4,276) A 23.33 | B 15.31 | C 16.05; vòng B 281 C 205; k 4.6 — 14 s; RAM trống 3.7 GB
+  dn n=2000 lần 5: MdAPE (tập chính, 36,950 tin, bỏ đăng lại 4,237) A 23.46 | B 15.42 | C 15.58; vòng B 317 C 472; k 4.7 — 19 s; RAM trống 3.6 GB
+  dn n=2000 lần 6: MdAPE (tập chính, 37,133 tin, bỏ đăng lại 4,054) A 23.03 | B 15.04 | C 15.82; vòng B 296 C 381; k 4.3 — 20 s; RAM trống 3.6 GB
+  dn n=2000 lần 7: MdAPE (tập chính, 36,885 tin, bỏ đăng lại 4,302) A 23.41 | B 15.53 | C 15.61; vòng B 290 C 325; k 4.0 — 16 s; RAM trống 3.6 GB
+  dn n=2000 lần 8: MdAPE (tập chính, 37,131 tin, bỏ đăng lại 4,056) A 23.35 | B 15.31 | C 15.59; vòng B 266 C 322; k 3.8 — 19 s; RAM trống 3.4 GB
+  dn n=2000 lần 9: MdAPE (tập chính, 37,206 tin, bỏ đăng lại 3,981) A 23.25 | B 15.76 | C 16.05; vòng B 287 C 209; k 4.0 — 14 s; RAM trống 3.7 GB
+  dn n=5000 lần 0: MdAPE (tập chính, 30,937 tin, bỏ đăng lại 7,250) A 23.45 | B 13.95 | C 14.50; vòng B 434 C 403; k 4.3 — 22 s; RAM trống 3.8 GB
+  dn n=5000 lần 1: MdAPE (tập chính, 30,924 tin, bỏ đăng lại 7,263) A 23.41 | B 14.01 | C 14.32; vòng B 354 C 363; k 4.1 — 24 s; RAM trống 3.7 GB
+  dn n=5000 lần 2: MdAPE (tập chính, 31,093 tin, bỏ đăng lại 7,094) A 23.50 | B 13.83 | C 14.31; vòng B 403 C 379; k 4.7 — 23 s; RAM trống 3.8 GB
+  dn n=5000 lần 3: MdAPE (tập chính, 31,026 tin, bỏ đăng lại 7,161) A 23.62 | B 13.87 | C 14.47; vòng B 446 C 379; k 4.1 — 22 s; RAM trống 3.9 GB
+  dn n=5000 lần 4: MdAPE (tập chính, 31,305 tin, bỏ đăng lại 6,882) A 23.34 | B 14.08 | C 14.76; vòng B 322 C 261; k 5.9 — 19 s; RAM trống 4.1 GB
+  dn n=20000 lần 0: MdAPE (tập chính, 14,193 tin, bỏ đăng lại 8,994) A 23.92 | B 12.97 | C 13.00; vòng B 911 C 1130; k 4.6 — 59 s; RAM trống 4.1 GB
+  dn n=20000 lần 1: MdAPE (tập chính, 14,321 tin, bỏ đăng lại 8,866) A 23.50 | B 12.76 | C 13.03; vòng B 940 C 1050; k 4.7 — 58 s; RAM trống 4.0 GB
+  dn n=20000 lần 2: MdAPE (tập chính, 14,225 tin, bỏ đăng lại 8,962) A 23.94 | B 12.68 | C 12.78; vòng B 1051 C 1286; k 4.4 — 72 s; RAM trống 4.0 GB
+m1_tinh dn xong (750 s); ô lỗi: không có
+[m0 14:05:53] m1_dn: xong (mã 0) sau 754 s (lần 1)
+
+===== m1_tinh hcm 2026-12-06 14:05:57 pid 7420 (bootstrap 1000) =====
+hcm: 256,354 tin, 74 cột + 4 cột mức giá khu vực; 6504 nhóm đơn vị; 190,549 khóa đăng lại; RAM trống 3.8 GB
+Holm: 2/6 phép chính có đủ dữ liệu
+m2_tong_hop xong: 6 ô (thành phố × n); bảng 18 dòng, hiệu 24 dòng
+  hcm n=200 lần 0: MdAPE (tập chính, 255,964 tin, bỏ đăng lại 190) A 22.33 | B 26.40 | C 23.17; vòng B 201 C 131; k 1.3 — 38 s; RAM trống 3.9 GB
+  hcm n=200 lần 1: MdAPE (tập chính, 255,868 tin, bỏ đăng lại 286) A 21.36 | B 25.87 | C 22.07; vòng B 290 C 115; k 1.4 — 48 s; RAM trống 3.8 GB
+  hcm n=200 lần 2: MdAPE (tập chính, 255,947 tin, bỏ đăng lại 207) A 22.62 | B 25.21 | C 23.17; vòng B 154 C 65; k 3.8 — 34 s; RAM trống 3.8 GB
+  hcm n=200 lần 3: MdAPE (tập chính, 255,953 tin, bỏ đăng lại 201) A 22.84 | B 28.24 | C 23.93; vòng B 241 C 149; k 2.2 — 21 s; RAM trống 3.8 GB
+  hcm n=200 lần 4: MdAPE (tập chính, 255,872 tin, bỏ đăng lại 282) A 22.20 | B 24.28 | C 22.58; vòng B 148 C 70; k 2.8 — 21 s; RAM trống 3.9 GB
+  hcm n=200 lần 5: MdAPE (tập chính, 255,923 tin, bỏ đăng lại 231) A 22.15 | B 27.10 | C 23.24; vòng B 213 C 106; k 1.4 — 21 s; RAM trống 3.8 GB
+  hcm n=200 lần 6: MdAPE (tập chính, 255,956 tin, bỏ đăng lại 198) A 24.09 | B 27.79 | C 23.24; vòng B 208 C 44; k 2.5 — 20 s; RAM trống 3.8 GB
+  hcm n=200 lần 7: MdAPE (tập chính, 255,874 tin, bỏ đăng lại 280) A 22.53 | B 27.33 | C 22.99; vòng B 347 C 91; k 2.4 — 21 s; RAM trống 3.8 GB
+  hcm n=200 lần 8: MdAPE (tập chính, 255,904 tin, bỏ đăng lại 250) A 21.87 | B 27.42 | C 22.02; vòng B 288 C 73; k 2.2 — 21 s; RAM trống 3.8 GB
+  hcm n=200 lần 9: MdAPE (tập chính, 255,896 tin, bỏ đăng lại 258) A 23.24 | B 26.95 | C 22.77; vòng B 555 C 110; k 1.9 — 22 s; RAM trống 3.9 GB
+kiểm tương đương hcm: 12/12 khớp; lệch tập đủ lớn nhất 0.00e+00; TB tập chính 22.52 vs 22.57 (lệch -0.05); chính geo_k cùng 10 lần rút: 22.52
+  hcm n=500 lần 0: MdAPE (tập chính, 255,279 tin, bỏ đăng lại 575) A 21.22 | B 22.02 | C 20.85; vòng B 177 C 89; k 1.7 — 23 s; RAM trống 3.9 GB
+  hcm n=500 lần 1: MdAPE (tập chính, 255,217 tin, bỏ đăng lại 637) A 22.07 | B 23.49 | C 22.71; vòng B 298 C 178; k 2.1 — 23 s; RAM trống 4.0 GB
+  hcm n=500 lần 2: MdAPE (tập chính, 255,355 tin, bỏ đăng lại 499) A 21.37 | B 22.12 | C 20.57; vòng B 193 C 95; k 2.1 — 22 s; RAM trống 4.0 GB
+  hcm n=500 lần 3: MdAPE (tập chính, 255,266 tin, bỏ đăng lại 588) A 21.71 | B 22.87 | C 21.09; vòng B 281 C 112; k 3.1 — 23 s; RAM trống 4.0 GB
+  hcm n=500 lần 4: MdAPE (tập chính, 255,314 tin, bỏ đăng lại 540) A 21.90 | B 24.01 | C 22.81; vòng B 163 C 163; k 2.9 — 23 s; RAM trống 3.9 GB
+  hcm n=500 lần 5: MdAPE (tập chính, 255,348 tin, bỏ đăng lại 506) A 21.37 | B 22.26 | C 20.59; vòng B 306 C 99; k 1.9 — 23 s; RAM trống 4.3 GB
+  hcm n=500 lần 6: MdAPE (tập chính, 255,281 tin, bỏ đăng lại 573) A 22.65 | B 22.93 | C 21.50; vòng B 121 C 60; k 5.1 — 21 s; RAM trống 4.2 GB
+  hcm n=500 lần 7: MdAPE (tập chính, 255,291 tin, bỏ đăng lại 563) A 22.99 | B 24.19 | C 22.77; vòng B 332 C 93; k 6.0 — 23 s; RAM trống 4.2 GB
+  hcm n=500 lần 8: MdAPE (tập chính, 255,264 tin, bỏ đăng lại 590) A 21.52 | B 21.94 | C 20.86; vòng B 175 C 60; k 3.3 — 22 s; RAM trống 4.1 GB
+  hcm n=500 lần 9: MdAPE (tập chính, 255,421 tin, bỏ đăng lại 433) A 22.43 | B 22.76 | C 21.09; vòng B 270 C 91; k 1.8 — 22 s; RAM trống 4.2 GB
+  hcm n=1000 lần 0: MdAPE (tập chính, 254,230 tin, bỏ đăng lại 1,124) A 21.16 | B 20.54 | C 19.96; vòng B 160 C 106; k 2.3 — 23 s; RAM trống 4.2 GB
+  hcm n=1000 lần 1: MdAPE (tập chính, 254,300 tin, bỏ đăng lại 1,054) A 21.61 | B 21.87 | C 21.27; vòng B 258 C 115; k 4.0 — 26 s; RAM trống 4.2 GB
+  hcm n=1000 lần 2: MdAPE (tập chính, 254,227 tin, bỏ đăng lại 1,127) A 21.92 | B 20.76 | C 20.39; vòng B 170 C 110; k 3.4 — 24 s; RAM trống 4.2 GB
+  hcm n=1000 lần 3: MdAPE (tập chính, 254,099 tin, bỏ đăng lại 1,255) A 21.20 | B 20.69 | C 20.24; vòng B 138 C 68; k 3.1 — 23 s; RAM trống 4.2 GB
+  hcm n=1000 lần 4: MdAPE (tập chính, 254,126 tin, bỏ đăng lại 1,228) A 21.75 | B 20.66 | C 20.82; vòng B 147 C 117; k 3.7 — 23 s; RAM trống 4.2 GB
+  hcm n=1000 lần 5: MdAPE (tập chính, 254,203 tin, bỏ đăng lại 1,151) A 21.48 | B 21.09 | C 20.76; vòng B 238 C 146; k 1.8 — 26 s; RAM trống 4.2 GB
+  hcm n=1000 lần 6: MdAPE (tập chính, 254,221 tin, bỏ đăng lại 1,133) A 21.28 | B 20.75 | C 20.32; vòng B 199 C 93; k 2.3 — 25 s; RAM trống 4.2 GB
+  hcm n=1000 lần 7: MdAPE (tập chính, 254,301 tin, bỏ đăng lại 1,053) A 21.25 | B 20.43 | C 20.19; vòng B 254 C 131; k 2.2 — 26 s; RAM trống 4.2 GB
+  hcm n=1000 lần 8: MdAPE (tập chính, 254,423 tin, bỏ đăng lại 931) A 21.32 | B 21.19 | C 20.72; vòng B 195 C 102; k 2.4 — 25 s; RAM trống 4.2 GB
+  hcm n=1000 lần 9: MdAPE (tập chính, 254,132 tin, bỏ đăng lại 1,222) A 21.34 | B 20.68 | C 20.52; vòng B 178 C 115; k 2.0 — 25 s; RAM trống 4.3 GB
+  hcm n=2000 lần 0: MdAPE (tập chính, 252,240 tin, bỏ đăng lại 2,114) A 21.68 | B 19.13 | C 19.39; vòng B 182 C 140; k 2.8 — 28 s; RAM trống 4.2 GB
+  hcm n=2000 lần 1: MdAPE (tập chính, 252,249 tin, bỏ đăng lại 2,105) A 21.63 | B 19.45 | C 19.41; vòng B 133 C 141; k 3.0 — 26 s; RAM trống 4.3 GB
+  hcm n=2000 lần 2: MdAPE (tập chính, 251,926 tin, bỏ đăng lại 2,428) A 21.37 | B 19.75 | C 19.79; vòng B 176 C 179; k 2.6 — 29 s; RAM trống 4.2 GB
+  hcm n=2000 lần 3: MdAPE (tập chính, 252,195 tin, bỏ đăng lại 2,159) A 21.27 | B 19.66 | C 19.99; vòng B 151 C 102; k 3.1 — 25 s; RAM trống 4.2 GB
+  hcm n=2000 lần 4: MdAPE (tập chính, 252,139 tin, bỏ đăng lại 2,215) A 21.15 | B 19.10 | C 19.50; vòng B 275 C 207; k 2.1 — 35 s; RAM trống 4.3 GB
+  hcm n=2000 lần 5: MdAPE (tập chính, 252,140 tin, bỏ đăng lại 2,214) A 21.26 | B 19.72 | C 20.11; vòng B 180 C 128; k 2.8 — 27 s; RAM trống 4.4 GB
+  hcm n=2000 lần 6: MdAPE (tập chính, 251,997 tin, bỏ đăng lại 2,357) A 21.64 | B 20.01 | C 20.31; vòng B 164 C 153; k 3.3 — 28 s; RAM trống 4.4 GB
+  hcm n=2000 lần 7: MdAPE (tập chính, 251,882 tin, bỏ đăng lại 2,472) A 21.04 | B 19.18 | C 19.50; vòng B 211 C 179; k 2.2 — 30 s; RAM trống 4.4 GB
+  hcm n=2000 lần 8: MdAPE (tập chính, 252,239 tin, bỏ đăng lại 2,115) A 21.29 | B 19.68 | C 19.62; vòng B 176 C 142; k 2.2 — 28 s; RAM trống 4.4 GB
+  hcm n=2000 lần 9: MdAPE (tập chính, 252,078 tin, bỏ đăng lại 2,276) A 21.56 | B 19.79 | C 20.09; vòng B 216 C 169; k 2.6 — 30 s; RAM trống 4.3 GB
+  hcm n=5000 lần 0: MdAPE (tập chính, 246,259 tin, bỏ đăng lại 5,095) A 21.28 | B 18.29 | C 18.57; vòng B 191 C 179; k 2.5 — 32 s; RAM trống 4.4 GB
+  hcm n=5000 lần 1: MdAPE (tập chính, 245,987 tin, bỏ đăng lại 5,367) A 21.29 | B 18.15 | C 18.54; vòng B 206 C 194; k 2.6 — 32 s; RAM trống 4.4 GB
+  hcm n=5000 lần 2: MdAPE (tập chính, 246,197 tin, bỏ đăng lại 5,157) A 21.19 | B 18.36 | C 18.71; vòng B 216 C 162; k 2.3 — 32 s; RAM trống 4.4 GB
+  hcm n=5000 lần 3: MdAPE (tập chính, 246,218 tin, bỏ đăng lại 5,136) A 21.32 | B 18.42 | C 18.99; vòng B 215 C 208; k 2.1 — 33 s; RAM trống 4.3 GB
+  hcm n=5000 lần 4: MdAPE (tập chính, 246,177 tin, bỏ đăng lại 5,177) A 21.26 | B 18.30 | C 18.67; vòng B 222 C 194; k 2.4 — 33 s; RAM trống 4.3 GB
+  hcm n=20000 lần 0: MdAPE (tập chính, 219,131 tin, bỏ đăng lại 17,223) A 21.42 | B 16.90 | C 17.25; vòng B 527 C 563; k 2.6 — 59 s; RAM trống 4.3 GB
+  hcm n=20000 lần 1: MdAPE (tập chính, 219,447 tin, bỏ đăng lại 16,907) A 21.41 | B 17.04 | C 17.24; vòng B 516 C 594; k 2.7 — 60 s; RAM trống 4.4 GB
+  hcm n=20000 lần 2: MdAPE (tập chính, 219,171 tin, bỏ đăng lại 17,183) A 21.29 | B 16.81 | C 17.09; vòng B 513 C 608; k 2.5 — 60 s; RAM trống 4.4 GB
+m1_tinh hcm xong (1373 s); ô lỗi: không có
+[m0 14:28:50] m1_hcm: xong (mã 0) sau 1378 s (lần 1)
+
+===== m1_tinh hn 2026-12-06 14:28:53 pid 6028 (bootstrap 1000) =====
+hn: 227,281 tin, 74 cột + 4 cột mức giá khu vực; 4576 nhóm đơn vị; 154,516 khóa đăng lại; RAM trống 4.3 GB
+  hn n=200 lần 0: MdAPE (tập chính, 226,380 tin, bỏ đăng lại 701) A 27.95 | B 25.36 | C 23.96; vòng B 215 C 237; k 1.0 — 19 s; RAM trống 4.3 GB
+  hn n=200 lần 1: MdAPE (tập chính, 226,334 tin, bỏ đăng lại 747) A 26.96 | B 25.33 | C 23.05; vòng B 185 C 62; k 4.7 — 18 s; RAM trống 4.3 GB
+  hn n=200 lần 2: MdAPE (tập chính, 226,659 tin, bỏ đăng lại 422) A 27.89 | B 24.90 | C 23.75; vòng B 224 C 157; k 2.9 — 19 s; RAM trống 4.3 GB
+  hn n=200 lần 3: MdAPE (tập chính, 226,576 tin, bỏ đăng lại 505) A 27.75 | B 26.08 | C 22.40; vòng B 147 C 106; k 4.4 — 18 s; RAM trống 4.3 GB
+  hn n=200 lần 4: MdAPE (tập chính, 226,615 tin, bỏ đăng lại 466) A 27.55 | B 24.99 | C 22.42; vòng B 86 C 54; k 4.6 — 18 s; RAM trống 4.3 GB
+  hn n=200 lần 5: MdAPE (tập chính, 226,340 tin, bỏ đăng lại 741) A 26.87 | B 27.01 | C 24.84; vòng B 407 C 102; k 1.9 — 21 s; RAM trống 4.4 GB
+  hn n=200 lần 6: MdAPE (tập chính, 226,603 tin, bỏ đăng lại 478) A 26.99 | B 26.31 | C 24.76; vòng B 214 C 223; k 1.2 — 19 s; RAM trống 4.5 GB
+  hn n=200 lần 7: MdAPE (tập chính, 226,661 tin, bỏ đăng lại 420) A 27.88 | B 26.63 | C 23.94; vòng B 245 C 155; k 2.6 — 19 s; RAM trống 4.4 GB
+  hn n=200 lần 8: MdAPE (tập chính, 226,634 tin, bỏ đăng lại 447) A 27.53 | B 25.77 | C 22.43; vòng B 212 C 134; k 5.4 — 19 s; RAM trống 4.5 GB
+  hn n=200 lần 9: MdAPE (tập chính, 226,641 tin, bỏ đăng lại 440) A 28.49 | B 26.65 | C 22.82; vòng B 284 C 127; k 3.6 — 19 s; RAM trống 4.4 GB
+kiểm tương đương hn: 12/12 khớp; lệch tập đủ lớn nhất 0.00e+00; TB tập chính 27.59 vs 27.62 (lệch -0.03); chính geo_k cùng 10 lần rút: 27.58
+  hn n=500 lần 0: MdAPE (tập chính, 225,463 tin, bỏ đăng lại 1,318) A 27.18 | B 21.24 | C 21.23; vòng B 208 C 176; k 5.8 — 21 s; RAM trống 4.4 GB
+  hn n=500 lần 1: MdAPE (tập chính, 225,437 tin, bỏ đăng lại 1,344) A 26.96 | B 21.57 | C 21.57; vòng B 247 C 257; k 1.9 — 23 s; RAM trống 4.4 GB
+  hn n=500 lần 2: MdAPE (tập chính, 225,350 tin, bỏ đăng lại 1,431) A 27.75 | B 21.55 | C 21.36; vòng B 169 C 147; k 2.2 — 20 s; RAM trống 4.4 GB
+  hn n=500 lần 3: MdAPE (tập chính, 225,399 tin, bỏ đăng lại 1,382) A 26.88 | B 21.78 | C 21.21; vòng B 209 C 74; k 2.6 — 20 s; RAM trống 4.4 GB
+  hn n=500 lần 4: MdAPE (tập chính, 225,774 tin, bỏ đăng lại 1,007) A 26.98 | B 22.35 | C 21.36; vòng B 247 C 246; k 4.1 — 22 s; RAM trống 4.3 GB
+  hn n=500 lần 5: MdAPE (tập chính, 225,793 tin, bỏ đăng lại 988) A 26.75 | B 21.73 | C 21.99; vòng B 207 C 196; k 2.5 — 21 s; RAM trống 4.3 GB
+  hn n=500 lần 6: MdAPE (tập chính, 225,546 tin, bỏ đăng lại 1,235) A 27.85 | B 22.47 | C 21.45; vòng B 349 C 155; k 4.0 — 22 s; RAM trống 4.3 GB
+  hn n=500 lần 7: MdAPE (tập chính, 225,332 tin, bỏ đăng lại 1,449) A 27.72 | B 22.02 | C 22.39; vòng B 249 C 272; k 2.5 — 22 s; RAM trống 4.4 GB
+  hn n=500 lần 8: MdAPE (tập chính, 225,637 tin, bỏ đăng lại 1,144) A 26.97 | B 22.11 | C 23.05; vòng B 235 C 488; k 2.4 — 24 s; RAM trống 4.4 GB
+  hn n=500 lần 9: MdAPE (tập chính, 225,309 tin, bỏ đăng lại 1,472) A 27.47 | B 21.90 | C 21.43; vòng B 161 C 142; k 2.4 — 20 s; RAM trống 4.4 GB
+  hn n=1000 lần 0: MdAPE (tập chính, 223,816 tin, bỏ đăng lại 2,465) A 27.19 | B 19.75 | C 20.52; vòng B 256 C 187; k 2.3 — 24 s; RAM trống 4.3 GB
+  hn n=1000 lần 1: MdAPE (tập chính, 223,551 tin, bỏ đăng lại 2,730) A 27.28 | B 20.12 | C 20.51; vòng B 247 C 196; k 1.9 — 24 s; RAM trống 4.4 GB
+  hn n=1000 lần 2: MdAPE (tập chính, 224,335 tin, bỏ đăng lại 1,946) A 27.03 | B 19.86 | C 20.22; vòng B 179 C 249; k 2.5 — 24 s; RAM trống 4.3 GB
+  hn n=1000 lần 3: MdAPE (tập chính, 223,947 tin, bỏ đăng lại 2,334) A 26.73 | B 20.11 | C 20.36; vòng B 178 C 134; k 4.1 — 22 s; RAM trống 4.4 GB
+  hn n=1000 lần 4: MdAPE (tập chính, 223,777 tin, bỏ đăng lại 2,504) A 27.34 | B 19.97 | C 20.32; vòng B 255 C 226; k 2.3 — 25 s; RAM trống 4.3 GB
+  hn n=1000 lần 5: MdAPE (tập chính, 223,816 tin, bỏ đăng lại 2,465) A 26.85 | B 20.28 | C 19.86; vòng B 179 C 172; k 3.2 — 23 s; RAM trống 4.8 GB
+  hn n=1000 lần 6: MdAPE (tập chính, 224,044 tin, bỏ đăng lại 2,237) A 27.17 | B 19.95 | C 20.61; vòng B 139 C 169; k 4.6 — 23 s; RAM trống 4.8 GB
+  hn n=1000 lần 7: MdAPE (tập chính, 223,818 tin, bỏ đăng lại 2,463) A 27.19 | B 19.98 | C 20.26; vòng B 206 C 224; k 3.1 — 24 s; RAM trống 4.8 GB
+  hn n=1000 lần 8: MdAPE (tập chính, 223,946 tin, bỏ đăng lại 2,335) A 26.84 | B 20.76 | C 20.40; vòng B 236 C 197; k 2.0 — 24 s; RAM trống 4.8 GB
+  hn n=1000 lần 9: MdAPE (tập chính, 224,037 tin, bỏ đăng lại 2,244) A 27.26 | B 20.04 | C 20.32; vòng B 158 C 143; k 4.1 — 22 s; RAM trống 4.8 GB
+  hn n=2000 lần 0: MdAPE (tập chính, 221,559 tin, bỏ đăng lại 3,722) A 26.78 | B 19.28 | C 19.74; vòng B 131 C 145; k 4.1 — 25 s; RAM trống 4.8 GB
+  hn n=2000 lần 1: MdAPE (tập chính, 220,806 tin, bỏ đăng lại 4,475) A 26.92 | B 19.12 | C 19.55; vòng B 169 C 200; k 4.5 — 27 s; RAM trống 4.8 GB
+  hn n=2000 lần 2: MdAPE (tập chính, 221,398 tin, bỏ đăng lại 3,883) A 26.67 | B 18.48 | C 19.11; vòng B 238 C 209; k 3.7 — 32 s; RAM trống 4.8 GB
+  hn n=2000 lần 3: MdAPE (tập chính, 221,355 tin, bỏ đăng lại 3,926) A 26.88 | B 19.41 | C 19.56; vòng B 226 C 220; k 2.6 — 30 s; RAM trống 4.8 GB
+  hn n=2000 lần 4: MdAPE (tập chính, 221,015 tin, bỏ đăng lại 4,266) A 26.75 | B 18.95 | C 19.42; vòng B 146 C 161; k 3.6 — 26 s; RAM trống 5.0 GB
+  hn n=2000 lần 5: MdAPE (tập chính, 221,080 tin, bỏ đăng lại 4,201) A 26.75 | B 19.40 | C 19.77; vòng B 168 C 230; k 3.1 — 28 s; RAM trống 4.9 GB
+  hn n=2000 lần 6: MdAPE (tập chính, 221,010 tin, bỏ đăng lại 4,271) A 26.98 | B 19.26 | C 19.64; vòng B 149 C 237; k 2.9 — 28 s; RAM trống 5.4 GB
+  hn n=2000 lần 7: MdAPE (tập chính, 221,073 tin, bỏ đăng lại 4,208) A 27.16 | B 19.13 | C 19.47; vòng B 237 C 294; k 3.1 — 31 s; RAM trống 5.4 GB
+  hn n=2000 lần 8: MdAPE (tập chính, 220,832 tin, bỏ đăng lại 4,449) A 27.07 | B 19.23 | C 19.46; vòng B 130 C 221; k 3.4 — 26 s; RAM trống 5.4 GB
+  hn n=2000 lần 9: MdAPE (tập chính, 220,731 tin, bỏ đăng lại 4,550) A 26.75 | B 19.24 | C 19.52; vòng B 164 C 244; k 3.5 — 28 s; RAM trống 5.4 GB
+  hn n=5000 lần 0: MdAPE (tập chính, 213,043 tin, bỏ đăng lại 9,238) A 26.70 | B 17.96 | C 18.45; vòng B 184 C 183; k 2.4 — 29 s; RAM trống 5.3 GB
+  hn n=5000 lần 1: MdAPE (tập chính, 213,042 tin, bỏ đăng lại 9,239) A 26.97 | B 17.80 | C 18.26; vòng B 235 C 238; k 3.8 — 32 s; RAM trống 5.3 GB
+  hn n=5000 lần 2: MdAPE (tập chính, 212,956 tin, bỏ đăng lại 9,325) A 26.79 | B 18.07 | C 18.34; vòng B 239 C 216; k 3.5 — 31 s; RAM trống 5.3 GB
+  hn n=5000 lần 3: MdAPE (tập chính, 213,728 tin, bỏ đăng lại 8,553) A 26.80 | B 17.71 | C 18.10; vòng B 226 C 205; k 2.6 — 31 s; RAM trống 5.3 GB
+  hn n=5000 lần 4: MdAPE (tập chính, 212,987 tin, bỏ đăng lại 9,294) A 26.90 | B 17.83 | C 18.50; vòng B 233 C 242; k 2.9 — 32 s; RAM trống 5.3 GB
+  hn n=20000 lần 0: MdAPE (tập chính, 182,159 tin, bỏ đăng lại 25,122) A 26.82 | B 16.67 | C 17.01; vòng B 593 C 669; k 2.9 — 62 s; RAM trống 5.1 GB
+  hn n=20000 lần 1: MdAPE (tập chính, 182,112 tin, bỏ đăng lại 25,169) A 26.75 | B 16.72 | C 17.08; vòng B 476 C 587; k 3.0 — 56 s; RAM trống 4.8 GB
+  hn n=20000 lần 2: MdAPE (tập chính, 181,753 tin, bỏ đăng lại 25,528) A 26.79 | B 16.69 | C 17.18; vòng B 554 C 550; k 3.3 — 57 s; RAM trống 4.8 GB
+m1_tinh hn xong (1256 s); ô lỗi: không có
+[m0 14:49:49] m1_hn: xong (mã 0) sau 1258 s (lần 1)
+Holm: 6/6 phép chính có đủ dữ liệu
+m2_tong_hop xong: 18 ô (thành phố × n); bảng 54 dòng, hiệu 72 dòng
+[m0 14:49:53] m2_tong_hop: xong (mã 0) sau 4 s (lần 1)
+[m0 14:49:53] ===== geo_m runner kết thúc; bước lỗi: không có =====

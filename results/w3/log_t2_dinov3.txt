@@ -1,0 +1,5 @@
+[17:36:35] ===== T2 chế độ buoc0 | commit b965b88 | torch 2.12.0+cpu | luồng CPU 8 =====
+[17:36:40] (a) Tái lập PCA + gộp SSL4EO từ W2/cache/emb_ssl4eo_224_p1.npz: 32 cột × 51,511 tin; lệch tuyệt đối lớn nhất 0.000e+00 → khớp
+[17:36:52] Khoảng kéo giãn RGB p1–p99 (đỏ, lục, lam): [157.0, 350.0, 222.0] – [2384.0, 2283.0, 2013.0]
+[17:37:42] (b) DINOv3 64 điểm: 0.71 giây mỗi ảnh; vector (64, 1024), hữu hạn True; ước tổng 6.357 điểm: 1.3 giờ → ≤ 6 giờ
+[17:37:42] Điều kiện điểm 159: ĐẠT → chạy tiếp phần trích toàn bộ

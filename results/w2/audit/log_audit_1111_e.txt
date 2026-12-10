@@ -1,0 +1,73 @@
+Dựng lại phễu: sau bước 3 144,876 | sau bước 4 100,934 | sau bước 5 98,920 | sau khử trùng lặp 50,537 (kỳ vọng 144.876 / 100.934 / 98.920 / 50.537)
+Khớp đúng tập raw_row của df_scope (W2/scope_ids.csv).
+
+====================================================================================================
+5. BƯỚC 4: THIẾU TÊN ĐƯỜNG / PHƯỜNG (trên tin sau bước 3)
+====================================================================================================
+a. Thiếu đường, có phường: 32,371 | có đường, thiếu phường: 5,271 | thiếu cả hai: 6,300 | tổng 43,942 (kỳ vọng 43.942)
+   theo loại hình (thiếu đường, có phường): {'Đất': 23023, 'Nhà': 6997, 'Biệt thự/Nhà liền kề': 1549, 'Shophouse': 802}
+b. Trong 32,371 tin có phường mà thiếu đường: khớp đúng 1 street_key của phường: 11,326 (35.0%) | khớp ≥2 khóa: 8,580 (26.5%) | không khớp: 12,465 (38.5%)
+   phường không có danh sách tên (không tin nào ở bước 4): 0 tin
+   20 ca để đọc: W2/audit/buoc4_khop_20.txt
+c. Thêm mọi tin có phường thiếu đường: 32,371 tin → qua ngưỡng p1–p99 hiện tại 30,859 → sau khử trùng lặp còn 63,933 (+13,396 so với df_scope); tin mới được giữ 14,216; tin cũ của df_scope bị thay 820
+c. Thêm chỉ tin khớp đúng 1 tên đường: 11,326 tin → qua ngưỡng p1–p99 hiện tại 10,780 → sau khử trùng lặp còn 56,268 (+5,731 so với df_scope); tin mới được giữ 6,002; tin cũ của df_scope bị thay 271
+d. Trung vị ln(giá/m², triệu đ) theo property_type_name: nhóm thiếu đường (đã qua p1–p99, chưa khử trùng lặp) so với df_scope
+                      median_thieu_duong  size_thieu_duong  median_df_scope  size_df_scope  chênh  chênh_%_giá
+property_type_name                                                                                            
+Biệt thự/Nhà liền kề               4.435              1517            4.605           1336 -0.170      -15.623
+Nhà                                4.428              6637            4.605          20306 -0.177      -16.237
+Shophouse                          4.907               770            4.578            872  0.329       38.895
+Đất                                4.105             21935            4.281          28023 -0.176      -16.163
+d. Trung vị ln(giá/m², triệu đ) theo district_name: nhóm thiếu đường (đã qua p1–p99, chưa khử trùng lặp) so với df_scope
+               median_thieu_duong  size_thieu_duong  median_df_scope  size_df_scope  chênh  chênh_%_giá
+district_name                                                                                          
+Cẩm Lệ                      4.108              8099            4.117           4993 -0.009       -0.903
+Hòa Vang                    2.565              2275            2.915           1359 -0.350      -29.529
+Hải Châu                    4.852              1210            4.708           6146  0.144       15.512
+Liên Chiểu                  4.052              3510            4.000           8024  0.052        5.330
+Ngũ Hành Sơn                4.174              9980            4.472          13445 -0.297      -25.714
+Sơn Trà                     4.919              5371            4.872          12394  0.047        4.783
+Thanh Khê                   4.340               414            4.436           4176 -0.096       -9.184
+
+====================================================================================================
+6. BƯỚC 5 (p1–p99)
+====================================================================================================
+a. Ngưỡng (triệu đ/m²) theo loại hình:
+                          p1      p99
+property_type_name                   
+Biệt thự/Nhà liền kề  25.848  314.685
+Nhà                   25.197  425.000
+Shophouse             42.249  357.143
+Đất                    7.134  348.824
+   Bị cắt: 2,014 (dưới p1 1,009, trên p99 1,005)
+                      dưới p1  trên p99  sau bước 4
+property_type_name                                 
+Đất                       607       607       60633
+Nhà                       358       359       36054
+Biệt thự/Nhà liền kề       28        24        2731
+Shophouse                  16        15        1516
+               dưới p1  trên p99  sau bước 4  % bị cắt
+district_name                                         
+Cẩm Lệ              25         7       10324      0.31
+Hòa Vang           672         1        2814     23.92
+Hải Châu             9        92       10846      0.93
+Liên Chiểu         196         9       16183      1.27
+Ngũ Hành Sơn        85       500       28358      2.06
+Sơn Trà             20       388       24674      1.65
+Thanh Khê            2         8        7735      0.13
+   giá/m² dưới p1: phân vị 5/25/50/75/95 = 0.65 / 5.21 / 6.44 / 18.95 / 24.70 triệu/m²
+   giá/m² trên p99: phân vị 5/25/50/75/95 = 350.00 / 376.81 / 416.67 / 468.75 / 866.67 triệu/m²
+b. 40 tin để đọc: W2/audit/buoc5_doc_40.txt
+c. Ngưỡng tuyệt đối [3; 1,500] triệu/m² (mọi loại hình): sau bước 5 còn 100,769 (cắt 165: dưới 137, trên 28) → sau khử trùng lặp 51,573 (+1,036 so với df_scope)
+   cắt theo loại hình: {'Đất': 130, 'Nhà': 31, 'Biệt thự/Nhà liền kề': 3, 'Shophouse': 1}
+c. Ngưỡng tuyệt đối [5; 1,000] triệu/m² (mọi loại hình): sau bước 5 còn 100,653 (cắt 281: dưới 236, trên 45) → sau khử trùng lặp 51,489 (+952 so với df_scope)
+   cắt theo loại hình: {'Đất': 233, 'Nhà': 43, 'Biệt thự/Nhà liền kề': 3, 'Shophouse': 2}
+c. Ngưỡng tuyệt đối [5; 800] triệu/m² (mọi loại hình): sau bước 5 còn 100,636 (cắt 298: dưới 236, trên 62) → sau khử trùng lặp 51,475 (+938 so với df_scope)
+   cắt theo loại hình: {'Đất': 234, 'Nhà': 58, 'Biệt thự/Nhà liền kề': 4, 'Shophouse': 2}
+
+====================================================================================================
+7. BƯỚC 2: TIN NHÀ / BIỆT THỰ / SHOPHOUSE TRONG df_scope CÓ 'căn hộ', 'chung cư', 'CC' TRONG TIÊU ĐỀ
+====================================================================================================
+Nhóm nhà trong df_scope: 22,514. Tiêu đề có 'căn hộ': 2432 | 'chung cư': 75 | 'cc' (từ đứng riêng): 60 | ít nhất một: 2557
+   theo loại hình: {'Nhà': 2466, 'Shophouse': 58, 'Biệt thự/Nhà liền kề': 33}
+10 ca để đọc: W2/audit/buoc2_canho_10.txt

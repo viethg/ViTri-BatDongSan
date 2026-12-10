@@ -1,0 +1,63 @@
+v3: R² 0,8232 | n 43,187 (đối chiếu sổ: v3 0,8232; v4 0,8357; v6 0,8410)
+v4: R² 0,8357 | n 43,187 (đối chiếu sổ: v3 0,8232; v4 0,8357; v6 0,8410)
+v6: R² 0,8410 | n 43,187 (đối chiếu sổ: v3 0,8232; v4 0,8357; v6 0,8410)
+Bootstrap: 1000 lần, lấy mẫu lại 2,973 nhóm đơn vị, seed 42
+
+===== PHÉP 1. Sai số nằm giữa các đơn vị (đường × phường) hay trong đơn vị =====
+Sai số r = ln giá thật − ln giá đoán, OOF lần chia s42. Con số áp bảng luật: v6, mọi tin, đã hiệu chỉnh.
+  v6, mọi tin: n 43,187 tin, 3,060 đơn vị | sai số trung bình 0,0099 | MSE 0,0832
+     tỉ lệ GIỮA các đơn vị: thô 28,0% | đã hiệu chỉnh 22,6% [19,1; 26,1] | ước lượng ANOVA ngẫu nhiên (kiểm chéo) 22,6%
+  (v6: bỏ 87 tin lệch quá 5 lần = 0,20%)
+  v6, bỏ tin lệch quá 5 lần: n 43,100 tin, 3,058 đơn vị | sai số trung bình 0,0114 | MSE 0,0701
+     tỉ lệ GIỮA các đơn vị: thô 32,3% | đã hiệu chỉnh 27,1% [23,1; 31,0] | ước lượng ANOVA ngẫu nhiên (kiểm chéo) 27,1%
+  v4, mọi tin: n 43,187 tin, 3,060 đơn vị | sai số trung bình 0,0086 | MSE 0,0860
+     tỉ lệ GIỮA các đơn vị: thô 28,1% | đã hiệu chỉnh 22,7% [19,5; 25,9] | ước lượng ANOVA ngẫu nhiên (kiểm chéo) 22,7%
+  (v4: bỏ 92 tin lệch quá 5 lần = 0,21%)
+  v4, bỏ tin lệch quá 5 lần: n 43,095 tin, 3,058 đơn vị | sai số trung bình 0,0101 | MSE 0,0726
+     tỉ lệ GIỮA các đơn vị: thô 32,2% | đã hiệu chỉnh 27,0% [23,6; 30,5] | ước lượng ANOVA ngẫu nhiên (kiểm chéo) 27,1%
+  v3, mọi tin: n 43,187 tin, 3,060 đơn vị | sai số trung bình 0,0116 | MSE 0,0925
+     tỉ lệ GIỮA các đơn vị: thô 31,3% | đã hiệu chỉnh 26,1% [23,1; 29,4] | ước lượng ANOVA ngẫu nhiên (kiểm chéo) 26,1%
+  (v3: bỏ 98 tin lệch quá 5 lần = 0,23%)
+  v3, bỏ tin lệch quá 5 lần: n 43,089 tin, 3,057 đơn vị | sai số trung bình 0,0129 | MSE 0,0787
+     tỉ lệ GIỮA các đơn vị: thô 35,7% | đã hiệu chỉnh 30,7% [27,8; 33,8] | ước lượng ANOVA ngẫu nhiên (kiểm chéo) 30,8%
+  Cỡ đơn vị (phần CV): 3,060 đơn vị; trung vị 4 tin; 1 tin 815 đơn vị; ≥ 5 tin 1,460; ≥ 10 tin 950
+
+===== PHÉP 2 và 3. OSM (v4 so với v3) giảm sai số bình phương bao nhiêu, theo lát cắt =====
+Tin có tọa độ mức đường × phường: 37,002/43,187 (85,7%); chỉ biết phường: 6,185
+Toàn phần CV: MSE v3 0,0925, v4 0,0860, mức giảm 0,0065 (7,0% của MSE v3)
+  Ngưỡng chia mật độ (số tin học trong 500 m): ≤ 166 | (166; 432] | > 432
+
+  Phép 2: theo mật độ dữ liệu giá quanh đơn vị
+    thưa nhất                          n 12,412 tin,   782 đơn vị | MSE v3 0,1013 | mức giảm 0,0083 [0,0029; 0,0143] | 8,2% của MSE v3
+    vừa                                n 12,295 tin,   679 đơn vị | MSE v3 0,0837 | mức giảm 0,0099 [0,0064; 0,0138] | 11,8% của MSE v3
+    dày nhất                           n 12,295 tin,   464 đơn vị | MSE v3 0,0762 | mức giảm 0,0065 [0,0043; 0,0089] | 8,5% của MSE v3
+    chỉ biết phường                    n  6,185 tin, 1,135 đơn vị | MSE v3 0,1248 | mức giảm -0,0037 [-0,0124; 0,0037] | -3,0% của MSE v3
+    Hiệu (thưa nhất − dày nhất): 0,0018 [-0,0039; 0,0082] | tỉ số 1,28 lần (bootstrap: trung vị 1,25, 10,9% số lần ≥ 2)
+  Ngưỡng chia độ dài đơn vị (m): ≤ 460 | (460; 1.179] | > 1.179
+
+  Phép 3: theo độ dài đơn vị
+    ngắn nhất                          n 12,379 tin, 1,267 đơn vị | MSE v3 0,0640 | mức giảm 0,0067 [0,0047; 0,0091] | 10,5% của MSE v3
+    vừa                                n 12,321 tin,   472 đơn vị | MSE v3 0,0870 | mức giảm 0,0084 [0,0044; 0,0138] | 9,7% của MSE v3
+    dài nhất                           n 12,302 tin,   186 đơn vị | MSE v3 0,1105 | mức giảm 0,0095 [0,0045; 0,0146] | 8,6% của MSE v3
+    chỉ biết phường                    n  6,185 tin, 1,135 đơn vị | MSE v3 0,1248 | mức giảm -0,0037 [-0,0124; 0,0037] | -3,0% của MSE v3
+    Hiệu (ngắn nhất − dài nhất): -0,0027 [-0,0081; 0,0028] | tỉ số 0,71 lần (bootstrap: trung vị 0,73, 1,2% số lần ≥ 2)
+
+  Bảng chéo mật độ × độ dài (tin mức đường × phường): số tin | mức giảm MSE của OSM
+    mật độ thưa nhất  ngắn nhất: 2,895 | 0,0062   vừa: 3,265 | 0,0120   dài nhất: 6,252 | 0,0073
+    mật độ vừa        ngắn nhất: 4,029 | 0,0078   vừa: 4,260 | 0,0088   dài nhất: 4,006 | 0,0130
+    mật độ dày nhất   ngắn nhất: 5,455 | 0,0062   vừa: 4,796 | 0,0056   dài nhất: 2,044 | 0,0093
+  Tương quan hạng giữa mật độ và độ dài đơn vị (tin mức đường × phường): -0,352
+
+===== PHÉP 4. Tài sản phần CV có đổi giá giữa lần đăng đầu và lần đăng cuối =====
+Tin gốc thiếu ngày đăng (bỏ khỏi phép đếm): 0/84,548
+Tài sản phần CV: 41,863 (từ 84,548 tin gốc trước khử trùng lặp)
+  có từ 2 tin gốc: 20,968
+  có từ 2 mức giá (bất kể ngày): 1,426
+  giá tin đầu khác giá tin cuối (|ln P2/P1| > 0,005): 963
+  ... và hai tin cách nhau ≥ 14 ngày  →  SỐ ÁP CỔNG B2: 773
+  ... sau khi bỏ thay đổi quá 50% (P2/P1 > 1,5 hoặc < 1/1,5): 762 (bỏ 11)
+  Trong 773 tài sản áp cổng: nối qua một nhóm trùng 198; qua liên kết nhóm tài sản (≥ 2 nhóm trùng) 575
+  Diện tích tin đầu và tin cuối lệch quá 1%: 15
+  Mô tả 762 tài sản dùng được: số ngày giữa hai tin trung vị 68 (phân vị 25–75%: 38–118); |thay đổi giá| trung vị 5,7%; hạ giá 30,3%, tăng giá 69,7%
+
+Xong. Không học mô hình nào; không đọc tập kiểm tra cuối.

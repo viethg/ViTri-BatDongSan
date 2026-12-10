@@ -1,0 +1,457 @@
+﻿bo_ma_hoa,thanh_phan,chi_so,ten_chi_so,spearman
+resnet,1,s2_ndvi_150m,NDVI 300 m,-0.6197044131780093
+resnet,1,s2_ndvi_500m,NDVI 1 km,-0.6177497691486937
+resnet,1,s2_ndvi_1500m,NDVI 3 km,-0.6415099383976666
+resnet,1,s2_ndbi_150m,NDBI 300 m,0.48354043484725706
+resnet,1,s2_ndbi_500m,NDBI 1 km,0.5942355710126743
+resnet,1,s2_ndbi_1500m,NDBI 3 km,0.6731148645404958
+resnet,1,s2_mndwi_150m,MNDWI 300 m,0.5571309366897592
+resnet,1,s2_mndwi_500m,MNDWI 1 km,0.4605283851166502
+resnet,1,s2_mndwi_1500m,MNDWI 3 km,0.4982199372383897
+resnet,1,s2_do_sang_150m,Độ sáng 300 m,0.48800403940633325
+resnet,1,s2_do_sang_500m,Độ sáng 1 km,0.6617289513946382
+resnet,1,s2_do_sang_1500m,Độ sáng 3 km,0.4186249218807021
+resnet,1,s2_ti_le_xay_dung_150m,Tỉ lệ xây dựng 300 m,0.588057214777302
+resnet,1,s2_ti_le_xay_dung_500m,Tỉ lệ xây dựng 1 km,0.6809482567846888
+resnet,1,s2_ti_le_xay_dung_1500m,Tỉ lệ xây dựng 3 km,0.599779641482203
+resnet,1,s2_ti_le_nuoc_150m,Tỉ lệ nước 300 m,-0.1814191146434311
+resnet,1,s2_ti_le_nuoc_500m,Tỉ lệ nước 1 km,-0.10696245091435541
+resnet,1,s2_ti_le_nuoc_1500m,Tỉ lệ nước 3 km,0.35413529930924054
+resnet,1,s2_ndvi_dolech_500m,Độ lệch NDVI 1 km,-0.415962839043044
+resnet,2,s2_ndvi_150m,NDVI 300 m,0.1458703469081172
+resnet,2,s2_ndvi_500m,NDVI 1 km,-0.1741615804168868
+resnet,2,s2_ndvi_1500m,NDVI 3 km,-0.48861492980107946
+resnet,2,s2_ndbi_150m,NDBI 300 m,-0.20918041556620687
+resnet,2,s2_ndbi_500m,NDBI 1 km,-0.08407765469329577
+resnet,2,s2_ndbi_1500m,NDBI 3 km,-0.08594185619275224
+resnet,2,s2_mndwi_150m,MNDWI 300 m,-0.14533053478388439
+resnet,2,s2_mndwi_500m,MNDWI 1 km,0.24774338061359616
+resnet,2,s2_mndwi_1500m,MNDWI 3 km,0.7190943794664512
+resnet,2,s2_do_sang_150m,Độ sáng 300 m,-0.08711669730420057
+resnet,2,s2_do_sang_500m,Độ sáng 1 km,-0.19511320496183723
+resnet,2,s2_do_sang_1500m,Độ sáng 3 km,-0.716271789919358
+resnet,2,s2_ti_le_xay_dung_150m,Tỉ lệ xây dựng 300 m,-0.21807934882087507
+resnet,2,s2_ti_le_xay_dung_500m,Tỉ lệ xây dựng 1 km,-0.28491286133479876
+resnet,2,s2_ti_le_xay_dung_1500m,Tỉ lệ xây dựng 3 km,-0.5577279085957628
+resnet,2,s2_ti_le_nuoc_150m,Tỉ lệ nước 300 m,0.14478849287578618
+resnet,2,s2_ti_le_nuoc_500m,Tỉ lệ nước 1 km,0.5255819419135421
+resnet,2,s2_ti_le_nuoc_1500m,Tỉ lệ nước 3 km,0.8451396283998208
+resnet,2,s2_ndvi_dolech_500m,Độ lệch NDVI 1 km,0.32985274238398926
+resnet,3,s2_ndvi_150m,NDVI 300 m,-0.2420215763462746
+resnet,3,s2_ndvi_500m,NDVI 1 km,-0.28405828448497267
+resnet,3,s2_ndvi_1500m,NDVI 3 km,-0.2858498298293678
+resnet,3,s2_ndbi_150m,NDBI 300 m,0.10193631218662531
+resnet,3,s2_ndbi_500m,NDBI 1 km,0.11785297108517598
+resnet,3,s2_ndbi_1500m,NDBI 3 km,0.18672915056749584
+resnet,3,s2_mndwi_150m,MNDWI 300 m,0.21390471097063385
+resnet,3,s2_mndwi_500m,MNDWI 1 km,0.2215026656326188
+resnet,3,s2_mndwi_1500m,MNDWI 3 km,0.22120079184106223
+resnet,3,s2_do_sang_150m,Độ sáng 300 m,0.11741421303019328
+resnet,3,s2_do_sang_500m,Độ sáng 1 km,0.08170664921016843
+resnet,3,s2_do_sang_1500m,Độ sáng 3 km,-0.0762432688710045
+resnet,3,s2_ti_le_xay_dung_150m,Tỉ lệ xây dựng 300 m,0.1425483711527895
+resnet,3,s2_ti_le_xay_dung_500m,Tỉ lệ xây dựng 1 km,0.06607033707382699
+resnet,3,s2_ti_le_xay_dung_1500m,Tỉ lệ xây dựng 3 km,0.004391602020782404
+resnet,3,s2_ti_le_nuoc_150m,Tỉ lệ nước 300 m,0.03160551841012527
+resnet,3,s2_ti_le_nuoc_500m,Tỉ lệ nước 1 km,0.15950470188171514
+resnet,3,s2_ti_le_nuoc_1500m,Tỉ lệ nước 3 km,0.2335958731973737
+resnet,3,s2_ndvi_dolech_500m,Độ lệch NDVI 1 km,0.0749038722185316
+resnet,4,s2_ndvi_150m,NDVI 300 m,-0.10133811100740034
+resnet,4,s2_ndvi_500m,NDVI 1 km,0.034658568130236635
+resnet,4,s2_ndvi_1500m,NDVI 3 km,0.02263097838440726
+resnet,4,s2_ndbi_150m,NDBI 300 m,0.2616294405556509
+resnet,4,s2_ndbi_500m,NDBI 1 km,0.3179849433273732
+resnet,4,s2_ndbi_1500m,NDBI 3 km,0.2817623408511784
+resnet,4,s2_mndwi_150m,MNDWI 300 m,-0.10740953963406452
+resnet,4,s2_mndwi_500m,MNDWI 1 km,-0.2635034226274517
+resnet,4,s2_mndwi_1500m,MNDWI 3 km,-0.08268898936162626
+resnet,4,s2_do_sang_150m,Độ sáng 300 m,0.04808160016647556
+resnet,4,s2_do_sang_500m,Độ sáng 1 km,0.30087468388327177
+resnet,4,s2_do_sang_1500m,Độ sáng 3 km,0.06268864662219123
+resnet,4,s2_ti_le_xay_dung_150m,Tỉ lệ xây dựng 300 m,0.2281188311183583
+resnet,4,s2_ti_le_xay_dung_500m,Tỉ lệ xây dựng 1 km,0.35668389436761233
+resnet,4,s2_ti_le_xay_dung_1500m,Tỉ lệ xây dựng 3 km,0.20637502474929167
+resnet,4,s2_ti_le_nuoc_150m,Tỉ lệ nước 300 m,-0.28580069248505463
+resnet,4,s2_ti_le_nuoc_500m,Tỉ lệ nước 1 km,-0.35177497640076866
+resnet,4,s2_ti_le_nuoc_1500m,Tỉ lệ nước 3 km,-0.04561984087282086
+resnet,4,s2_ndvi_dolech_500m,Độ lệch NDVI 1 km,-0.4137404390039744
+resnet,5,s2_ndvi_150m,NDVI 300 m,0.3245347434657716
+resnet,5,s2_ndvi_500m,NDVI 1 km,0.25179329855970367
+resnet,5,s2_ndvi_1500m,NDVI 3 km,0.12948496165816414
+resnet,5,s2_ndbi_150m,NDBI 300 m,-0.35525602341132073
+resnet,5,s2_ndbi_500m,NDBI 1 km,-0.3637924487367085
+resnet,5,s2_ndbi_1500m,NDBI 3 km,-0.2811766731943417
+resnet,5,s2_mndwi_150m,MNDWI 300 m,-0.2772284606281875
+resnet,5,s2_mndwi_500m,MNDWI 1 km,-0.20752603046067128
+resnet,5,s2_mndwi_1500m,MNDWI 3 km,-0.06136620195621366
+resnet,5,s2_do_sang_150m,Độ sáng 300 m,-0.21284057671005657
+resnet,5,s2_do_sang_500m,Độ sáng 1 km,-0.24866737315230783
+resnet,5,s2_do_sang_1500m,Độ sáng 3 km,-0.19016440994445186
+resnet,5,s2_ti_le_xay_dung_150m,Tỉ lệ xây dựng 300 m,-0.3631208648365828
+resnet,5,s2_ti_le_xay_dung_500m,Tỉ lệ xây dựng 1 km,-0.36433615918536943
+resnet,5,s2_ti_le_xay_dung_1500m,Tỉ lệ xây dựng 3 km,-0.4021782852253365
+resnet,5,s2_ti_le_nuoc_150m,Tỉ lệ nước 300 m,0.048347201925337764
+resnet,5,s2_ti_le_nuoc_500m,Tỉ lệ nước 1 km,0.11332943589766889
+resnet,5,s2_ti_le_nuoc_1500m,Tỉ lệ nước 3 km,0.06404655838687735
+resnet,5,s2_ndvi_dolech_500m,Độ lệch NDVI 1 km,0.1682172017687284
+resnet,6,s2_ndvi_150m,NDVI 300 m,0.0772834782128159
+resnet,6,s2_ndvi_500m,NDVI 1 km,0.14593700754253358
+resnet,6,s2_ndvi_1500m,NDVI 3 km,0.10223111213858879
+resnet,6,s2_ndbi_150m,NDBI 300 m,0.01406677750837783
+resnet,6,s2_ndbi_500m,NDBI 1 km,0.005130043519884539
+resnet,6,s2_ndbi_1500m,NDBI 3 km,-0.11596442750274301
+resnet,6,s2_mndwi_150m,MNDWI 300 m,-0.13623518697141543
+resnet,6,s2_mndwi_500m,MNDWI 1 km,-0.13801479000232594
+resnet,6,s2_mndwi_1500m,MNDWI 3 km,-0.024318934445925262
+resnet,6,s2_do_sang_150m,Độ sáng 300 m,-0.041487948934111826
+resnet,6,s2_do_sang_500m,Độ sáng 1 km,-0.08347210966666539
+resnet,6,s2_do_sang_1500m,Độ sáng 3 km,-0.22026584398456084
+resnet,6,s2_ti_le_xay_dung_150m,Tỉ lệ xây dựng 300 m,-0.042139111257432985
+resnet,6,s2_ti_le_xay_dung_500m,Tỉ lệ xây dựng 1 km,-0.08432169892555605
+resnet,6,s2_ti_le_xay_dung_1500m,Tỉ lệ xây dựng 3 km,-0.16562673631984764
+resnet,6,s2_ti_le_nuoc_150m,Tỉ lệ nước 300 m,-0.012863619271949999
+resnet,6,s2_ti_le_nuoc_500m,Tỉ lệ nước 1 km,0.01254426980658812
+resnet,6,s2_ti_le_nuoc_1500m,Tỉ lệ nước 3 km,0.009013030860618448
+resnet,6,s2_ndvi_dolech_500m,Độ lệch NDVI 1 km,-0.014026398585248932
+resnet,7,s2_ndvi_150m,NDVI 300 m,-0.041008093637449415
+resnet,7,s2_ndvi_500m,NDVI 1 km,-0.11708437023576437
+resnet,7,s2_ndvi_1500m,NDVI 3 km,-0.00814392647681601
+resnet,7,s2_ndbi_150m,NDBI 300 m,-0.03686819504358944
+resnet,7,s2_ndbi_500m,NDBI 1 km,-0.08643820926465635
+resnet,7,s2_ndbi_1500m,NDBI 3 km,-0.1783529910302915
+resnet,7,s2_mndwi_150m,MNDWI 300 m,0.1414134764346464
+resnet,7,s2_mndwi_500m,MNDWI 1 km,0.1828253112999354
+resnet,7,s2_mndwi_1500m,MNDWI 3 km,0.008431252214911856
+resnet,7,s2_do_sang_150m,Độ sáng 300 m,-0.04763893591873062
+resnet,7,s2_do_sang_500m,Độ sáng 1 km,-0.18209563599068482
+resnet,7,s2_do_sang_1500m,Độ sáng 3 km,-0.028271605928875208
+resnet,7,s2_ti_le_xay_dung_150m,Tỉ lệ xây dựng 300 m,-0.009992430189708253
+resnet,7,s2_ti_le_xay_dung_500m,Tỉ lệ xây dựng 1 km,-0.07681287325030725
+resnet,7,s2_ti_le_xay_dung_1500m,Tỉ lệ xây dựng 3 km,-0.07989169320581431
+resnet,7,s2_ti_le_nuoc_150m,Tỉ lệ nước 300 m,0.19893605352189367
+resnet,7,s2_ti_le_nuoc_500m,Tỉ lệ nước 1 km,0.19736697196531308
+resnet,7,s2_ti_le_nuoc_1500m,Tỉ lệ nước 3 km,-0.029040185426879028
+resnet,7,s2_ndvi_dolech_500m,Độ lệch NDVI 1 km,0.20692240727639888
+resnet,8,s2_ndvi_150m,NDVI 300 m,-0.12238443571924734
+resnet,8,s2_ndvi_500m,NDVI 1 km,0.06681397692292307
+resnet,8,s2_ndvi_1500m,NDVI 3 km,0.05642001515576422
+resnet,8,s2_ndbi_150m,NDBI 300 m,0.19861992838136933
+resnet,8,s2_ndbi_500m,NDBI 1 km,0.12286830485212205
+resnet,8,s2_ndbi_1500m,NDBI 3 km,0.01718501852456502
+resnet,8,s2_mndwi_150m,MNDWI 300 m,0.04992378949284753
+resnet,8,s2_mndwi_500m,MNDWI 1 km,-0.1846899770989697
+resnet,8,s2_mndwi_1500m,MNDWI 3 km,-0.09024044094329112
+resnet,8,s2_do_sang_150m,Độ sáng 300 m,0.11752235277587113
+resnet,8,s2_do_sang_500m,Độ sáng 1 km,0.08577266865867117
+resnet,8,s2_do_sang_1500m,Độ sáng 3 km,0.041059478664776085
+resnet,8,s2_ti_le_xay_dung_150m,Tỉ lệ xây dựng 300 m,0.12697249443709685
+resnet,8,s2_ti_le_xay_dung_500m,Tỉ lệ xây dựng 1 km,0.12468951246490646
+resnet,8,s2_ti_le_xay_dung_1500m,Tỉ lệ xây dựng 3 km,0.05888607089741498
+resnet,8,s2_ti_le_nuoc_150m,Tỉ lệ nước 300 m,-0.04719438249550628
+resnet,8,s2_ti_le_nuoc_500m,Tỉ lệ nước 1 km,-0.17438310278708755
+resnet,8,s2_ti_le_nuoc_1500m,Tỉ lệ nước 3 km,-0.08625394744166799
+resnet,8,s2_ndvi_dolech_500m,Độ lệch NDVI 1 km,-0.2119964614820709
+dv3,1,s2_ndvi_150m,NDVI 300 m,0.23184717108343897
+dv3,1,s2_ndvi_500m,NDVI 1 km,0.4309203946386613
+dv3,1,s2_ndvi_1500m,NDVI 3 km,0.7693563565083098
+dv3,1,s2_ndbi_150m,NDBI 300 m,-0.13767186438970078
+dv3,1,s2_ndbi_500m,NDBI 1 km,-0.2970750543843472
+dv3,1,s2_ndbi_1500m,NDBI 3 km,-0.3324244573756279
+dv3,1,s2_mndwi_150m,MNDWI 300 m,-0.16205697841617084
+dv3,1,s2_mndwi_500m,MNDWI 1 km,-0.35944298349656884
+dv3,1,s2_mndwi_1500m,MNDWI 3 km,-0.8648782194565379
+dv3,1,s2_do_sang_150m,Độ sáng 300 m,-0.21171060266148378
+dv3,1,s2_do_sang_500m,Độ sáng 1 km,-0.2225104187090649
+dv3,1,s2_do_sang_1500m,Độ sáng 3 km,0.35187472892543104
+dv3,1,s2_ti_le_xay_dung_150m,Tỉ lệ xây dựng 300 m,-0.16277628417737355
+dv3,1,s2_ti_le_xay_dung_500m,Tỉ lệ xây dựng 1 km,-0.16538868620388725
+dv3,1,s2_ti_le_xay_dung_1500m,Tỉ lệ xây dựng 3 km,0.1264745509795615
+dv3,1,s2_ti_le_nuoc_150m,Tỉ lệ nước 300 m,0.01246024743163594
+dv3,1,s2_ti_le_nuoc_500m,Tỉ lệ nước 1 km,-0.31129184863356346
+dv3,1,s2_ti_le_nuoc_1500m,Tỉ lệ nước 3 km,-0.9060203605794346
+dv3,1,s2_ndvi_dolech_500m,Độ lệch NDVI 1 km,0.028872005832847634
+dv3,2,s2_ndvi_150m,NDVI 300 m,-0.32959131985208995
+dv3,2,s2_ndvi_500m,NDVI 1 km,-0.40051460290515695
+dv3,2,s2_ndvi_1500m,NDVI 3 km,-0.2612590656437806
+dv3,2,s2_ndbi_150m,NDBI 300 m,0.11541547736336621
+dv3,2,s2_ndbi_500m,NDBI 1 km,0.1419962026266443
+dv3,2,s2_ndbi_1500m,NDBI 3 km,0.3276735943682482
+dv3,2,s2_mndwi_150m,MNDWI 300 m,0.4877918429283739
+dv3,2,s2_mndwi_500m,MNDWI 1 km,0.45024692683830925
+dv3,2,s2_mndwi_1500m,MNDWI 3 km,0.08756760957822261
+dv3,2,s2_do_sang_150m,Độ sáng 300 m,0.23956955812243233
+dv3,2,s2_do_sang_500m,Độ sáng 1 km,0.202760246780592
+dv3,2,s2_do_sang_1500m,Độ sáng 3 km,0.5682074953841646
+dv3,2,s2_ti_le_xay_dung_150m,Tỉ lệ xây dựng 300 m,0.2304633017378583
+dv3,2,s2_ti_le_xay_dung_500m,Tỉ lệ xây dựng 1 km,0.24429988330384578
+dv3,2,s2_ti_le_xay_dung_1500m,Tỉ lệ xây dựng 3 km,0.5079944046769111
+dv3,2,s2_ti_le_nuoc_150m,Tỉ lệ nước 300 m,0.08425942429104341
+dv3,2,s2_ti_le_nuoc_500m,Tỉ lệ nước 1 km,0.0637858337994164
+dv3,2,s2_ti_le_nuoc_1500m,Tỉ lệ nước 3 km,-0.08558901986316067
+dv3,2,s2_ndvi_dolech_500m,Độ lệch NDVI 1 km,0.027732841770173405
+dv3,3,s2_ndvi_150m,NDVI 300 m,-0.27767307182094086
+dv3,3,s2_ndvi_500m,NDVI 1 km,-0.07412771304300998
+dv3,3,s2_ndvi_1500m,NDVI 3 km,-0.02448027854946685
+dv3,3,s2_ndbi_150m,NDBI 300 m,0.4285217389036975
+dv3,3,s2_ndbi_500m,NDBI 1 km,0.5140338311635565
+dv3,3,s2_ndbi_1500m,NDBI 3 km,0.5533520434007391
+dv3,3,s2_mndwi_150m,MNDWI 300 m,0.096600223152555
+dv3,3,s2_mndwi_500m,MNDWI 1 km,-0.1508620468171686
+dv3,3,s2_mndwi_1500m,MNDWI 3 km,-0.13239205145196312
+dv3,3,s2_do_sang_150m,Độ sáng 300 m,0.1961024691506259
+dv3,3,s2_do_sang_500m,Độ sáng 1 km,0.43156560721545295
+dv3,3,s2_do_sang_1500m,Độ sáng 3 km,0.3903585384809654
+dv3,3,s2_ti_le_xay_dung_150m,Tỉ lệ xây dựng 300 m,0.4062657759362596
+dv3,3,s2_ti_le_xay_dung_500m,Tỉ lệ xây dựng 1 km,0.5560979410480856
+dv3,3,s2_ti_le_xay_dung_1500m,Tỉ lệ xây dựng 3 km,0.6210217352703676
+dv3,3,s2_ti_le_nuoc_150m,Tỉ lệ nước 300 m,-0.2900525598527252
+dv3,3,s2_ti_le_nuoc_500m,Tỉ lệ nước 1 km,-0.46023563254296207
+dv3,3,s2_ti_le_nuoc_1500m,Tỉ lệ nước 3 km,-0.2260621104904929
+dv3,3,s2_ndvi_dolech_500m,Độ lệch NDVI 1 km,-0.5007791279171199
+dv3,4,s2_ndvi_150m,NDVI 300 m,0.1693704511967835
+dv3,4,s2_ndvi_500m,NDVI 1 km,0.16377362426384168
+dv3,4,s2_ndvi_1500m,NDVI 3 km,0.1713111746499662
+dv3,4,s2_ndbi_150m,NDBI 300 m,-0.21334321119471739
+dv3,4,s2_ndbi_500m,NDBI 1 km,-0.23614867621103694
+dv3,4,s2_ndbi_1500m,NDBI 3 km,-0.2387627366700335
+dv3,4,s2_mndwi_150m,MNDWI 300 m,-0.0440517935617468
+dv3,4,s2_mndwi_500m,MNDWI 1 km,0.02754187501707209
+dv3,4,s2_mndwi_1500m,MNDWI 3 km,-0.023034858447402183
+dv3,4,s2_do_sang_150m,Độ sáng 300 m,-0.038060067201896614
+dv3,4,s2_do_sang_500m,Độ sáng 1 km,-0.15424871361543524
+dv3,4,s2_do_sang_1500m,Độ sáng 3 km,-0.3286587347540653
+dv3,4,s2_ti_le_xay_dung_150m,Tỉ lệ xây dựng 300 m,-0.16010744733319562
+dv3,4,s2_ti_le_xay_dung_500m,Tỉ lệ xây dựng 1 km,-0.19534954031336169
+dv3,4,s2_ti_le_xay_dung_1500m,Tỉ lệ xây dựng 3 km,-0.25044823803701044
+dv3,4,s2_ti_le_nuoc_150m,Tỉ lệ nước 300 m,0.08569561918312679
+dv3,4,s2_ti_le_nuoc_500m,Tỉ lệ nước 1 km,0.12548332422054292
+dv3,4,s2_ti_le_nuoc_1500m,Tỉ lệ nước 3 km,0.029731057463876352
+dv3,4,s2_ndvi_dolech_500m,Độ lệch NDVI 1 km,0.20718474831398576
+dv3,5,s2_ndvi_150m,NDVI 300 m,0.31121279655059064
+dv3,5,s2_ndvi_500m,NDVI 1 km,0.32601057421262003
+dv3,5,s2_ndvi_1500m,NDVI 3 km,0.309224204820208
+dv3,5,s2_ndbi_150m,NDBI 300 m,-0.2297503756820743
+dv3,5,s2_ndbi_500m,NDBI 1 km,-0.29889334910409904
+dv3,5,s2_ndbi_1500m,NDBI 3 km,-0.42136114426126503
+dv3,5,s2_mndwi_150m,MNDWI 300 m,-0.2983870734364385
+dv3,5,s2_mndwi_500m,MNDWI 1 km,-0.22937777863478812
+dv3,5,s2_mndwi_1500m,MNDWI 3 km,-0.16761473262095491
+dv3,5,s2_do_sang_150m,Độ sáng 300 m,-0.1995209858257625
+dv3,5,s2_do_sang_500m,Độ sáng 1 km,-0.10093329055984657
+dv3,5,s2_do_sang_1500m,Độ sáng 3 km,-0.04989962236332566
+dv3,5,s2_ti_le_xay_dung_150m,Tỉ lệ xây dựng 300 m,-0.2517993601062905
+dv3,5,s2_ti_le_xay_dung_500m,Tỉ lệ xây dựng 1 km,-0.20092120793444157
+dv3,5,s2_ti_le_xay_dung_1500m,Tỉ lệ xây dựng 3 km,-0.29715844174775924
+dv3,5,s2_ti_le_nuoc_150m,Tỉ lệ nước 300 m,-0.04757353296252071
+dv3,5,s2_ti_le_nuoc_500m,Tỉ lệ nước 1 km,-0.08447212786161612
+dv3,5,s2_ti_le_nuoc_1500m,Tỉ lệ nước 3 km,-0.10918874192431034
+dv3,5,s2_ndvi_dolech_500m,Độ lệch NDVI 1 km,-0.0853075052113318
+dv3,6,s2_ndvi_150m,NDVI 300 m,-0.07331087382253115
+dv3,6,s2_ndvi_500m,NDVI 1 km,-0.07520389385850887
+dv3,6,s2_ndvi_1500m,NDVI 3 km,-0.07279143530455344
+dv3,6,s2_ndbi_150m,NDBI 300 m,0.10846634930977367
+dv3,6,s2_ndbi_500m,NDBI 1 km,0.023932485794546234
+dv3,6,s2_ndbi_1500m,NDBI 3 km,-0.13902148232981573
+dv3,6,s2_mndwi_150m,MNDWI 300 m,0.08369072579620938
+dv3,6,s2_mndwi_500m,MNDWI 1 km,0.09868195401066392
+dv3,6,s2_mndwi_1500m,MNDWI 3 km,0.11377137909780896
+dv3,6,s2_do_sang_150m,Độ sáng 300 m,0.004449913609367168
+dv3,6,s2_do_sang_500m,Độ sáng 1 km,-0.08595026324753624
+dv3,6,s2_do_sang_1500m,Độ sáng 3 km,-0.00747953060552418
+dv3,6,s2_ti_le_xay_dung_150m,Tỉ lệ xây dựng 300 m,0.07343781143707181
+dv3,6,s2_ti_le_xay_dung_500m,Tỉ lệ xây dựng 1 km,0.009632928246561744
+dv3,6,s2_ti_le_xay_dung_1500m,Tỉ lệ xây dựng 3 km,-0.014667383715133072
+dv3,6,s2_ti_le_nuoc_150m,Tỉ lệ nước 300 m,0.1136204880536975
+dv3,6,s2_ti_le_nuoc_500m,Tỉ lệ nước 1 km,0.09681795875550127
+dv3,6,s2_ti_le_nuoc_1500m,Tỉ lệ nước 3 km,0.03548628863928591
+dv3,6,s2_ndvi_dolech_500m,Độ lệch NDVI 1 km,0.025712630565594034
+dv3,7,s2_ndvi_150m,NDVI 300 m,0.07205587206174642
+dv3,7,s2_ndvi_500m,NDVI 1 km,-0.1018017864304791
+dv3,7,s2_ndvi_1500m,NDVI 3 km,-0.016145904292085768
+dv3,7,s2_ndbi_150m,NDBI 300 m,-0.1551455536071187
+dv3,7,s2_ndbi_500m,NDBI 1 km,-0.12672522294633287
+dv3,7,s2_ndbi_1500m,NDBI 3 km,-0.07039252555061841
+dv3,7,s2_mndwi_150m,MNDWI 300 m,0.04347804460967563
+dv3,7,s2_mndwi_500m,MNDWI 1 km,0.2111845310520637
+dv3,7,s2_mndwi_1500m,MNDWI 3 km,0.06824560261721983
+dv3,7,s2_do_sang_150m,Độ sáng 300 m,-0.053896932180488306
+dv3,7,s2_do_sang_500m,Độ sáng 1 km,-0.09092259042698893
+dv3,7,s2_do_sang_1500m,Độ sáng 3 km,0.07153896703459911
+dv3,7,s2_ti_le_xay_dung_150m,Tỉ lệ xây dựng 300 m,-0.10597016095480533
+dv3,7,s2_ti_le_xay_dung_500m,Tỉ lệ xây dựng 1 km,-0.12294849323767282
+dv3,7,s2_ti_le_xay_dung_1500m,Tỉ lệ xây dựng 3 km,0.052049332680479246
+dv3,7,s2_ti_le_nuoc_150m,Tỉ lệ nước 300 m,0.10037477956053555
+dv3,7,s2_ti_le_nuoc_500m,Tỉ lệ nước 1 km,0.1463342155193084
+dv3,7,s2_ti_le_nuoc_1500m,Tỉ lệ nước 3 km,0.036705167626279976
+dv3,7,s2_ndvi_dolech_500m,Độ lệch NDVI 1 km,0.2303266151974038
+dv3,8,s2_ndvi_150m,NDVI 300 m,0.3096372396691924
+dv3,8,s2_ndvi_500m,NDVI 1 km,0.34513654749903444
+dv3,8,s2_ndvi_1500m,NDVI 3 km,0.2501696049771571
+dv3,8,s2_ndbi_150m,NDBI 300 m,-0.20695168506576417
+dv3,8,s2_ndbi_500m,NDBI 1 km,-0.21326505241675187
+dv3,8,s2_ndbi_1500m,NDBI 3 km,-0.1930508012921237
+dv3,8,s2_mndwi_150m,MNDWI 300 m,-0.2846072263328207
+dv3,8,s2_mndwi_500m,MNDWI 1 km,-0.33084840086750816
+dv3,8,s2_mndwi_1500m,MNDWI 3 km,-0.20119782057609625
+dv3,8,s2_do_sang_150m,Độ sáng 300 m,-0.18137270296562732
+dv3,8,s2_do_sang_500m,Độ sáng 1 km,-0.19752509071243524
+dv3,8,s2_do_sang_1500m,Độ sáng 3 km,-0.07616486616750322
+dv3,8,s2_ti_le_xay_dung_150m,Tỉ lệ xây dựng 300 m,-0.2821810829020048
+dv3,8,s2_ti_le_xay_dung_500m,Tỉ lệ xây dựng 1 km,-0.2378441547449296
+dv3,8,s2_ti_le_xay_dung_1500m,Tỉ lệ xây dựng 3 km,-0.19822291646785928
+dv3,8,s2_ti_le_nuoc_150m,Tỉ lệ nước 300 m,-0.01233977130341271
+dv3,8,s2_ti_le_nuoc_500m,Tỉ lệ nước 1 km,-0.11111410353767068
+dv3,8,s2_ti_le_nuoc_1500m,Tỉ lệ nước 3 km,-0.13123086451106086
+dv3,8,s2_ndvi_dolech_500m,Độ lệch NDVI 1 km,0.0326507786070522
+a06,1,s2_ndvi_150m,NDVI 300 m,-0.2588654967682417
+a06,1,s2_ndvi_500m,NDVI 1 km,-0.38542257318283674
+a06,1,s2_ndvi_1500m,NDVI 3 km,-0.5013949620737942
+a06,1,s2_ndbi_150m,NDBI 300 m,0.10740017127804752
+a06,1,s2_ndbi_500m,NDBI 1 km,0.23026323073208407
+a06,1,s2_ndbi_1500m,NDBI 3 km,0.3352238470571953
+a06,1,s2_mndwi_150m,MNDWI 300 m,0.29027989985998703
+a06,1,s2_mndwi_500m,MNDWI 1 km,0.33662001214656523
+a06,1,s2_mndwi_1500m,MNDWI 3 km,0.42752316193916895
+a06,1,s2_do_sang_150m,Độ sáng 300 m,0.29791320921211034
+a06,1,s2_do_sang_500m,Độ sáng 1 km,0.3407378860641305
+a06,1,s2_do_sang_1500m,Độ sáng 3 km,0.08450083125622462
+a06,1,s2_ti_le_xay_dung_150m,Tỉ lệ xây dựng 300 m,0.20162665312396216
+a06,1,s2_ti_le_xay_dung_500m,Tỉ lệ xây dựng 1 km,0.25627000206729234
+a06,1,s2_ti_le_xay_dung_1500m,Tỉ lệ xây dựng 3 km,0.09749211616415043
+a06,1,s2_ti_le_nuoc_150m,Tỉ lệ nước 300 m,-0.09732427850462165
+a06,1,s2_ti_le_nuoc_500m,Tỉ lệ nước 1 km,0.07822142831062576
+a06,1,s2_ti_le_nuoc_1500m,Tỉ lệ nước 3 km,0.4123509343635104
+a06,1,s2_ndvi_dolech_500m,Độ lệch NDVI 1 km,-0.14051263085175672
+a06,2,s2_ndvi_150m,NDVI 300 m,-0.682251690609213
+a06,2,s2_ndvi_500m,NDVI 1 km,-0.49434928271070555
+a06,2,s2_ndvi_1500m,NDVI 3 km,-0.37544876944545824
+a06,2,s2_ndbi_150m,NDBI 300 m,0.6418978552493189
+a06,2,s2_ndbi_500m,NDBI 1 km,0.6337252575026594
+a06,2,s2_ndbi_1500m,NDBI 3 km,0.614030689983627
+a06,2,s2_mndwi_150m,MNDWI 300 m,0.603249228812559
+a06,2,s2_mndwi_500m,MNDWI 1 km,0.32076745206120516
+a06,2,s2_mndwi_1500m,MNDWI 3 km,0.18383355727220363
+a06,2,s2_do_sang_150m,Độ sáng 300 m,0.5864631485661063
+a06,2,s2_do_sang_500m,Độ sáng 1 km,0.6905582853628619
+a06,2,s2_do_sang_1500m,Độ sáng 3 km,0.5734550739685838
+a06,2,s2_ti_le_xay_dung_150m,Tỉ lệ xây dựng 300 m,0.7462642834211652
+a06,2,s2_ti_le_xay_dung_500m,Tỉ lệ xây dựng 1 km,0.7905900560921016
+a06,2,s2_ti_le_xay_dung_1500m,Tỉ lệ xây dựng 3 km,0.763805281150277
+a06,2,s2_ti_le_nuoc_150m,Tỉ lệ nước 300 m,-0.2955658886256845
+a06,2,s2_ti_le_nuoc_500m,Tỉ lệ nước 1 km,-0.2906598181766758
+a06,2,s2_ti_le_nuoc_1500m,Tỉ lệ nước 3 km,-0.0228456970800061
+a06,2,s2_ndvi_dolech_500m,Độ lệch NDVI 1 km,-0.4904679494314212
+a06,3,s2_ndvi_150m,NDVI 300 m,0.5560249196715304
+a06,3,s2_ndvi_500m,NDVI 1 km,0.6058873447984313
+a06,3,s2_ndvi_1500m,NDVI 3 km,0.5036053868217729
+a06,3,s2_ndbi_150m,NDBI 300 m,-0.39772292284746513
+a06,3,s2_ndbi_500m,NDBI 1 km,-0.4735026699529486
+a06,3,s2_ndbi_1500m,NDBI 3 km,-0.5023923374849083
+a06,3,s2_mndwi_150m,MNDWI 300 m,-0.5141813655783487
+a06,3,s2_mndwi_500m,MNDWI 1 km,-0.47090877489246
+a06,3,s2_mndwi_1500m,MNDWI 3 km,-0.32302674939619896
+a06,3,s2_do_sang_150m,Độ sáng 300 m,-0.2561684615734246
+a06,3,s2_do_sang_500m,Độ sáng 1 km,-0.3326236849321718
+a06,3,s2_do_sang_1500m,Độ sáng 3 km,-0.28825294707907834
+a06,3,s2_ti_le_xay_dung_150m,Tỉ lệ xây dựng 300 m,-0.4378007519694631
+a06,3,s2_ti_le_xay_dung_500m,Tỉ lệ xây dựng 1 km,-0.4370302136320964
+a06,3,s2_ti_le_xay_dung_1500m,Tỉ lệ xây dựng 3 km,-0.4853603405778849
+a06,3,s2_ti_le_nuoc_150m,Tỉ lệ nước 300 m,-0.07521624892865882
+a06,3,s2_ti_le_nuoc_500m,Tỉ lệ nước 1 km,-0.04079944641423029
+a06,3,s2_ti_le_nuoc_1500m,Tỉ lệ nước 3 km,-0.17982459400272788
+a06,3,s2_ndvi_dolech_500m,Độ lệch NDVI 1 km,0.127024427677471
+a06,4,s2_ndvi_150m,NDVI 300 m,0.2178960908870114
+a06,4,s2_ndvi_500m,NDVI 1 km,-0.04491970280173154
+a06,4,s2_ndvi_1500m,NDVI 3 km,-0.08686507584189558
+a06,4,s2_ndbi_150m,NDBI 300 m,-0.3140708183863514
+a06,4,s2_ndbi_500m,NDBI 1 km,-0.19732638914410602
+a06,4,s2_ndbi_1500m,NDBI 3 km,-0.09748684677831534
+a06,4,s2_mndwi_150m,MNDWI 300 m,-0.040791859218554015
+a06,4,s2_mndwi_500m,MNDWI 1 km,0.19370266227509267
+a06,4,s2_mndwi_1500m,MNDWI 3 km,0.1559811200630779
+a06,4,s2_do_sang_150m,Độ sáng 300 m,-0.2761031864145815
+a06,4,s2_do_sang_500m,Độ sáng 1 km,-0.2887191556771106
+a06,4,s2_do_sang_1500m,Độ sáng 3 km,-0.034021749697495274
+a06,4,s2_ti_le_xay_dung_150m,Tỉ lệ xây dựng 300 m,-0.29115953719145393
+a06,4,s2_ti_le_xay_dung_500m,Tỉ lệ xây dựng 1 km,-0.2589875877361127
+a06,4,s2_ti_le_xay_dung_1500m,Tỉ lệ xây dựng 3 km,-0.07387200982039686
+a06,4,s2_ti_le_nuoc_150m,Tỉ lệ nước 300 m,0.2612003563728657
+a06,4,s2_ti_le_nuoc_500m,Tỉ lệ nước 1 km,0.26831534369529836
+a06,4,s2_ti_le_nuoc_1500m,Tỉ lệ nước 3 km,0.10606281181227069
+a06,4,s2_ndvi_dolech_500m,Độ lệch NDVI 1 km,0.2623838486402036
+a06,5,s2_ndvi_150m,NDVI 300 m,0.17449858782477656
+a06,5,s2_ndvi_500m,NDVI 1 km,-0.09676845238474645
+a06,5,s2_ndvi_1500m,NDVI 3 km,-0.24711880006767228
+a06,5,s2_ndbi_150m,NDBI 300 m,-0.30980216665870663
+a06,5,s2_ndbi_500m,NDBI 1 km,-0.19480958044569593
+a06,5,s2_ndbi_1500m,NDBI 3 km,-0.10840430174468894
+a06,5,s2_mndwi_150m,MNDWI 300 m,-0.062045293543122076
+a06,5,s2_mndwi_500m,MNDWI 1 km,0.1730937608549661
+a06,5,s2_mndwi_1500m,MNDWI 3 km,0.303008819026118
+a06,5,s2_do_sang_150m,Độ sáng 300 m,-0.2791045069589637
+a06,5,s2_do_sang_500m,Độ sáng 1 km,-0.28218244043208246
+a06,5,s2_do_sang_1500m,Độ sáng 3 km,-0.1685104557510087
+a06,5,s2_ti_le_xay_dung_150m,Tỉ lệ xây dựng 300 m,-0.2992868632182708
+a06,5,s2_ti_le_xay_dung_500m,Tỉ lệ xây dựng 1 km,-0.29604864996167846
+a06,5,s2_ti_le_xay_dung_1500m,Tỉ lệ xây dựng 3 km,-0.16051636543524953
+a06,5,s2_ti_le_nuoc_150m,Tỉ lệ nước 300 m,0.24265184458428923
+a06,5,s2_ti_le_nuoc_500m,Tỉ lệ nước 1 km,0.2869514262919756
+a06,5,s2_ti_le_nuoc_1500m,Tỉ lệ nước 3 km,0.31395058625560235
+a06,5,s2_ndvi_dolech_500m,Độ lệch NDVI 1 km,0.33169758526839016
+a06,6,s2_ndvi_150m,NDVI 300 m,-0.044997414117894693
+a06,6,s2_ndvi_500m,NDVI 1 km,-0.012411184388417094
+a06,6,s2_ndvi_1500m,NDVI 3 km,-0.23500122634202242
+a06,6,s2_ndbi_150m,NDBI 300 m,0.09863411444072144
+a06,6,s2_ndbi_500m,NDBI 1 km,0.1495423442941464
+a06,6,s2_ndbi_1500m,NDBI 3 km,0.2135457947539685
+a06,6,s2_mndwi_150m,MNDWI 300 m,-0.004355170440287464
+a06,6,s2_mndwi_500m,MNDWI 1 km,-0.0586143721327657
+a06,6,s2_mndwi_1500m,MNDWI 3 km,0.21049743779318605
+a06,6,s2_do_sang_150m,Độ sáng 300 m,0.1871007398450839
+a06,6,s2_do_sang_500m,Độ sáng 1 km,0.16420053307995003
+a06,6,s2_do_sang_1500m,Độ sáng 3 km,-0.09324692825814924
+a06,6,s2_ti_le_xay_dung_150m,Tỉ lệ xây dựng 300 m,0.10788743974268647
+a06,6,s2_ti_le_xay_dung_500m,Tỉ lệ xây dựng 1 km,0.13744096683246002
+a06,6,s2_ti_le_xay_dung_1500m,Tỉ lệ xây dựng 3 km,0.048927525657535324
+a06,6,s2_ti_le_nuoc_150m,Tỉ lệ nước 300 m,-0.10008302463653923
+a06,6,s2_ti_le_nuoc_500m,Tỉ lệ nước 1 km,-0.06720295815895651
+a06,6,s2_ti_le_nuoc_1500m,Tỉ lệ nước 3 km,0.21039684842064807
+a06,6,s2_ndvi_dolech_500m,Độ lệch NDVI 1 km,-0.08911838522516603
+a06,7,s2_ndvi_150m,NDVI 300 m,-0.17222174299029283
+a06,7,s2_ndvi_500m,NDVI 1 km,-0.20959177838937113
+a06,7,s2_ndvi_1500m,NDVI 3 km,-0.23805397312160673
+a06,7,s2_ndbi_150m,NDBI 300 m,0.2611637717240924
+a06,7,s2_ndbi_500m,NDBI 1 km,0.350020599786182
+a06,7,s2_ndbi_1500m,NDBI 3 km,0.16581801427635237
+a06,7,s2_mndwi_150m,MNDWI 300 m,-0.028431624984753073
+a06,7,s2_mndwi_500m,MNDWI 1 km,0.020955251310458854
+a06,7,s2_mndwi_1500m,MNDWI 3 km,0.22106690688578745
+a06,7,s2_do_sang_150m,Độ sáng 300 m,-0.00515504942413032
+a06,7,s2_do_sang_500m,Độ sáng 1 km,0.08749631146715862
+a06,7,s2_do_sang_1500m,Độ sáng 3 km,-0.07575199976475636
+a06,7,s2_ti_le_xay_dung_150m,Tỉ lệ xây dựng 300 m,0.14297288690108367
+a06,7,s2_ti_le_xay_dung_500m,Tỉ lệ xây dựng 1 km,0.16712081450565475
+a06,7,s2_ti_le_xay_dung_1500m,Tỉ lệ xây dựng 3 km,-0.0313309413595293
+a06,7,s2_ti_le_nuoc_150m,Tỉ lệ nước 300 m,0.04216570388914555
+a06,7,s2_ti_le_nuoc_500m,Tỉ lệ nước 1 km,0.05993535995822232
+a06,7,s2_ti_le_nuoc_1500m,Tỉ lệ nước 3 km,0.25356411837519255
+a06,7,s2_ndvi_dolech_500m,Độ lệch NDVI 1 km,-0.17548298723768266
+a06,8,s2_ndvi_150m,NDVI 300 m,0.015918276993378725
+a06,8,s2_ndvi_500m,NDVI 1 km,-0.070100253540383
+a06,8,s2_ndvi_1500m,NDVI 3 km,-0.20024239378298314
+a06,8,s2_ndbi_150m,NDBI 300 m,0.03276366285775996
+a06,8,s2_ndbi_500m,NDBI 1 km,0.06855555377158278
+a06,8,s2_ndbi_1500m,NDBI 3 km,0.04054225691370367
+a06,8,s2_mndwi_150m,MNDWI 300 m,-0.09442901797575054
+a06,8,s2_mndwi_500m,MNDWI 1 km,0.0527400728933923
+a06,8,s2_mndwi_1500m,MNDWI 3 km,0.18235958918430764
+a06,8,s2_do_sang_150m,Độ sáng 300 m,0.030755643326661124
+a06,8,s2_do_sang_500m,Độ sáng 1 km,0.11566803125349334
+a06,8,s2_do_sang_1500m,Độ sáng 3 km,-0.05015443473390949
+a06,8,s2_ti_le_xay_dung_150m,Tỉ lệ xây dựng 300 m,0.04253838948072741
+a06,8,s2_ti_le_xay_dung_500m,Tỉ lệ xây dựng 1 km,0.09960018139398691
+a06,8,s2_ti_le_xay_dung_1500m,Tỉ lệ xây dựng 3 km,-0.035127068976241946
+a06,8,s2_ti_le_nuoc_150m,Tỉ lệ nước 300 m,-0.061843210546881945
+a06,8,s2_ti_le_nuoc_500m,Tỉ lệ nước 1 km,-0.016830525647510527
+a06,8,s2_ti_le_nuoc_1500m,Tỉ lệ nước 3 km,0.15278848544157858
+a06,8,s2_ndvi_dolech_500m,Độ lệch NDVI 1 km,-0.06093597225918266
